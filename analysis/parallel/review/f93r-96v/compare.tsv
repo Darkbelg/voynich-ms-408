@@ -1,0 +1,41 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+167	16701201	167012003	target	?	[G63]	[G63]	tentative match	-
+167	16701703	167017012	control	G87	G87	G87	firm match	1
+167	16701703	167017013	target	?	[G54]	[G54]	tentative match	-
+167	16702003	167020008	target	?	G87	[G87]	tentative match	-
+168	16801901	168019005	target	?	G296	[G296]	tentative match	-
+168	16802603	168026012	control	G57	G57	G57	firm match	1
+168	16802603	168026014	target	?	[G57]	[G87]	different	-
+168	16808102	168081005	target	?	[G4]	[G87]	different	-
+168	16890101	168901001	target	?	?	?	both open	-
+168	16890101	168901002	target	?	?	?	both open	-
+169	16900802	169008002	target	?	G10	G10	firm match	-
+169	16900802	169008003	control	G87	G87	G87	firm match	1
+169	16990201	169902001	target	?	?	?	both open	-
+170	17000501	170005007	target	?	?	[G9]	different	-
+170	17000905	170009025	control	G8	G8	G8	firm match	1
+170	17000905	170009027	target	?	[G9]	[G9]	tentative match	-
+170	17003009	170030041	target	?	G64	[G64]	tentative match	-
+170	17003510	170035034	target	?	[G63]	[G54]	different	-
+170	17004007	170040028	target	?	[G296]	[G296]	tentative match	-
+171	17100204	171002014	target	?	[G57]	G57	tentative match	-
+171	17100208	171002029	target	?	?	[G9]	different	-
+171	17100403	171004013	control	G57	G57	G57	firm match	1
+171	17100403	171004014	target	?	[G9]	[G9]	tentative match	-
+171	17100404	171004015	target	?	[G5]	[G5]	tentative match	-
+171	17100703	171007010	target	?	[G54]	[G54]	tentative match	-
+171	17100704	171007015	target	?	?	[G57]	different	-
+171	17190201	171902001	target	?	?	?	both open	-
+172	17200101	172001001	target	?	[G7]	[G3]	different	-
+172	17200107	172001029	control	G57	G57	G57	firm match	1
+172	17200107	172001030	target	?	[G63]	[G63]	tentative match	-
+172	17200605	172006019	target	?	G64	G64	firm match	-
+173	17300101	173001001	control	G3	G3	G3	firm match	1
+173	17300101	173001002	target	?	[G57]	[G87]	different	-
+173	17300105	173001024	target	?	G296	G296	firm match	-
+173	17301201	173012001	target	?	?	?	both open	-
+173	17390201	173902001	target	?	?	?	both open	-
+174	17400102	174001006	target	?	[G5]	[G5]	tentative match	-
+174	17400102	174001010	control	G63	[G63]	[G63]	tentative match	1
+174	17400106	174001025	target	?	G7	G7	firm match	-
+174	17420201	174202005	target	?	?	[G63]	different	-

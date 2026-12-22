@@ -1,0 +1,50 @@
+data/split.tsv identical
+data/development.tsv identical
+development 20828 runs
+data/test.tsv identical
+test 17569 runs
+data/anchor.tsv identical
+anchor 853 runs
+{
+  rawCount: 162162,
+  outside: 5143,
+  runCount: 41461,
+  displayRuns: 39608,
+  held: 2231,
+  doubt: 19849,
+  rows: 4564,
+  segments: 8587,
+  level: 4165,
+  levelCount: 156096,
+  count: 176553,
+  aliases: 64,
+  inputs: '8c313af54bb8c5cd3065d8bdc5675002989c92f9de33d1339843042d262ebb3a'
+}
+◇▲■◆●★✚ {
+  indexed: 62,
+  whole: 62,
+  scans: 25,
+  possibleSides: [ 16, 21, 25 ],
+  embedded: 0,
+  split: 0,
+  tentative: 0,
+  positionOnly: 0
+}
+◇▲△◆●★✚ {
+  indexed: 37,
+  whole: 36,
+  scans: 24,
+  possibleSides: [ 16, 8, 12 ],
+  embedded: 1,
+  split: 0,
+  tentative: 0,
+  positionOnly: 1
+}
+
+local links checked 195
+gallery records and scans 1383 117
+gallery photographs and records OK
+source checksums verified on 34 scans containing exact matches
+Viewer files at the time of the second repeat check
+d17e547d08acb227b970b3ada8e3ef0ab652cb3153eba69e253ff080d9b02819  ../parallel/viewer.js
+dabcc650ed678bd8840fc176bde824e10764dfae718a98fd28911747e4278d16  ../parallel/index.html

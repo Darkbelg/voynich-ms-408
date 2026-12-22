@@ -1,0 +1,37 @@
+# Vessel 38 · Earlier comparison using black nightshade
+
+[Current comparison using deadly nightshade](README.md)
+
+[See the vessel and all twelve plants](../../index.html#populeon) · [Compare the saved pictures](../../../visualize-roots/nightshade/index.html#plants) · [Fixed names](../pair-black.tsv) · [Modern effects and risks](modern/README.md)
+
+**The strongest shared medieval property is cooling.** A herbal compiled in 1415 associates henbane with sleep and black nightshade with pain and skin complaints attributed to heat. The whole ointment called *Populeon* was recommended for fever heat and sleeplessness. These are historical claims. Both plants can cause serious poisoning.
+
+## Two fixed assumptions
+
+For this test use the two small drawings beside the lower vessel on [f102r1, scan 180](../../../../images/180_101v_part_and_102r_1006251.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006251)). [The layout](../README.md) makes the grouping plausible. The original bookmarks say “Keep for review” with no species recorded. We chose the second name in each full-plant gallery after seeing the recipe. A match to that recipe is therefore circular evidence for the names.
+
+| Drawing and saved comparison | Working identity | Medieval property | Modern hazard |
+|---|---|---|---|
+| [#203 → f37v](../../../visualize-roots/index.html#203/H072/features/leaf), x2878–3985 y2202–3538 | [Black henbane](../../../visualize-roots/plant-names.tsv#L223), *Hyoscyamus niger* | Classified as cold. Listed among sleep-inducing substances, alongside poppy and mandrake. | Poisoning can cause delirium, hallucinations and a rapid heartbeat. |
+| [#204 → f1v](../../../visualize-roots/index.html#204/H001), x3800–5088 y2053–3369 | [Black nightshade](../../../visualize-roots/plant-names.tsv#L3), *Solanum nigrum* | Cold and dry in the second degree. Associated with headache, earache and skin eruptions attributed to heat. | Leaves and unripe berries can cause abdominal pain, vomiting and diarrhoea. |
+
+Tadhg Ó Cuinn, *An Irish Materia Medica* (1415), translated by Micheál Ó Conchubhair. See §195 [p. 585](../../../recipe-parallels/targeted/originals/G600005.html#p585) ([CELT](https://celt.ucc.ie/published/G600005.html#p585)), §237 [p. 614](../../../recipe-parallels/targeted/originals/G600005.html#p614) ([CELT](https://celt.ucc.ie/published/G600005.html#p614)) and §259 [p. 626](../../../recipe-parallels/targeted/originals/G600005.html#p626) ([CELT](https://celt.ucc.ie/published/G600005.html#p626)). These categories describe medieval ideas about heat and cold. The [modern evidence](modern/README.md) does not establish that the ointment worked.
+
+## The formula
+
+*Unguentum populeon* takes its name from poplar buds. The *Antidotarium Nicolai* credits the compound as a whole with cooling the heat of acute fever, helping sleepless people and promoting sweating. See van den Berg, Latin §137 [p. 169](../../../recipe-parallels/salerno/originals/vandenberg.pdf#page=211) ([original](https://archive.org/download/eenemiddelnederl00nicouoft/eenemiddelnederl00nicouoft.pdf#page=211)).
+
+In the order given by Monica Green in her appendix to *The Trotula*, [pp. 198–199](../../../figures/fertility/comparison/originals/green.pdf#page=217) ([original](https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content#page=217)), the [ingredient register](../../../recipe-parallels/salerno/recipes.tsv#L18) gives this comparison.
+
+**Populeon** = poplar buds + red poppy + mandrake leaves + bramble leaf tips + **henbane + black nightshade** + common stonecrop + lettuce + houseleek + burdock + violet + pennywort. Pork fat and wine bring the input count to fourteen. The two plants at positions five and six account for only a sixth of the plant list.
+
+The Latin has *iusquiami solatri*. In the Old French version the same place reads *foille de chenillee, morelle*. Dorveaux identifies the names as henbane and black nightshade. The French explicitly specifies henbane leaf. A reading that requires two roots would face a problem here. See §73 [pp. 31–32](../../../recipe-parallels/salerno/originals/dorveaux.pdf#page=51) ([original](https://archive.org/download/BIUSante_63370/BIUSante_63370.pdf#page=51)) and glossary [p. 54](../../../recipe-parallels/salerno/originals/dorveaux.pdf#page=73) and [p. 76](../../../recipe-parallels/salerno/originals/dorveaux.pdf#page=95). The Florentine *Ricettario* also places *iusquiamo* before *solatro*, II.XIV.15, ff. 64v B–65r A, [p. 123](../../../recipe-parallels/roots/originals/florence.pdf#page=123) ([original](https://www.pluteus.it/wp-content/uploads/2014/01/nuovo%20ricettario.pdf#page=123)). These are related versions of one recipe.
+
+## What the comparison can distinguish
+
+- **One match within the table.** In 287 complete lists of at least two plants, the [English name keys](../../../recipe-parallels/test/terms.tsv) give six records for henbane including juice, and only one for black nightshade. It is [Populeon](../../../recipe-parallels/test/lists.tsv#L339). The same single overlap holds across 392 records. We excluded unqualified and deadly nightshade. Run `python3 analysis/recipe-reverse/build.py` from the project root to verify the pair against the saved links, gallery and lists. The earlier atlas totals remain separate.
+- **A different cooling formula.** Outside that table, *Oleum frigidissimum* has nightshade, poppy leaves, then henbane. See van den Berg [p. 109](../../../recipe-parallels/salerno/originals/vandenberg.pdf#page=151) ([original](https://archive.org/download/eenemiddelnederl00nicouoft/eenemiddelnederl00nicouoft.pdf#page=151)). Even the two names together cannot identify the preparation.
+- **Reproduction.** *The Trotula* §§65–66 gives henbane and *morella* among remedies for uterine lesions attributed to heat. Green translates *morella* here as deadly nightshade. Keep this as a possible name parallel. In §243 the named ointment soothes skin burned by a depilatory. Neither passage says the pair promotes or prevents conception or gives a lunar rule. See Green [pp. 90–91](../../../figures/fertility/comparison/originals/green.pdf#page=109) ([original](https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content#page=109)), [pp. 166–167](../../../figures/fertility/comparison/originals/green.pdf#page=185) ([original](https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content#page=185)) and [index p. 290](../../../figures/fertility/comparison/originals/green.pdf#page=309) on the ambiguity of *solatrum*.
+- **Reading f102r1.** If the pictures list all plant ingredients, this version of *Populeon* fails. If the writer selected a consecutive pair from a longer list, a stronger test needs independent evidence for the surrounding bramble and stonecrop, or for the distinctive poplar buds. The row supplies no additional separate plant drawings. No word has been read from this comparison.
+
+The original URLs, editions, dates and checksums are in the registers for [Yale](../../../visualize-roots/nightshade/sources.tsv), [Ó Cuinn](../../../recipe-parallels/targeted/sources.tsv), [Green and the related editions](../../../recipe-parallels/salerno/sources.tsv), [Florence](../../../recipe-parallels/roots/sources.tsv) and [modern sources](modern/sources.csv). Green's online copy was unavailable during this check. We used the complete archived edition.

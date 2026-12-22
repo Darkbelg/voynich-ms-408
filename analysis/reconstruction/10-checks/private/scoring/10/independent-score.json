@@ -1,0 +1,3090 @@
+{
+  "R": {
+    "links": [
+      {
+        "source": "11-010",
+        "target": "11-011",
+        "uncertain": false,
+        "excluded": [
+          "11-010",
+          "11-011"
+        ]
+      },
+      {
+        "source": "11-011",
+        "target": "11-010",
+        "uncertain": false,
+        "excluded": [
+          "11-011",
+          "11-010"
+        ]
+      },
+      {
+        "source": "13-024",
+        "target": "13-025",
+        "uncertain": false,
+        "excluded": [
+          "13-025"
+        ]
+      },
+      {
+        "source": "13-025",
+        "target": "13-024",
+        "uncertain": false,
+        "excluded": [
+          "13-025"
+        ]
+      },
+      {
+        "source": "25-007",
+        "target": "25-016",
+        "uncertain": true,
+        "excluded": [
+          "25-007"
+        ]
+      },
+      {
+        "source": "25-016",
+        "target": "25-007",
+        "uncertain": true,
+        "excluded": [
+          "25-007"
+        ]
+      },
+      {
+        "source": "25-085",
+        "target": "25-100",
+        "uncertain": true,
+        "excluded": []
+      },
+      {
+        "source": "25-100",
+        "target": "25-085",
+        "uncertain": true,
+        "excluded": []
+      },
+      {
+        "source": "27-068",
+        "target": "27-069",
+        "uncertain": false,
+        "excluded": [
+          "27-069"
+        ]
+      },
+      {
+        "source": "27-069",
+        "target": "27-068",
+        "uncertain": false,
+        "excluded": [
+          "27-069"
+        ]
+      },
+      {
+        "source": "27-097",
+        "target": "27-100",
+        "uncertain": true,
+        "excluded": [
+          "27-100"
+        ]
+      },
+      {
+        "source": "27-100",
+        "target": "27-097",
+        "uncertain": true,
+        "excluded": [
+          "27-100"
+        ]
+      },
+      {
+        "source": "28-042",
+        "target": "28-048",
+        "uncertain": true,
+        "excluded": [
+          "28-048"
+        ]
+      },
+      {
+        "source": "28-048",
+        "target": "28-042",
+        "uncertain": true,
+        "excluded": [
+          "28-048"
+        ]
+      }
+    ],
+    "unions": [
+      {
+        "key": "03-026",
+        "group": "G021",
+        "members": {
+          "03-026": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "03-048",
+        "group": "G021",
+        "members": {
+          "03-048": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "03-055",
+        "group": "G021",
+        "members": {
+          "03-055": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "04-013",
+        "group": "G021",
+        "members": {
+          "04-013": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "04-014",
+        "group": "G021",
+        "members": {
+          "04-014": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "04-029",
+        "group": "G021",
+        "members": {
+          "04-029": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "04-039",
+        "group": "G021",
+        "members": {
+          "04-039": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "04-051",
+        "group": "G021",
+        "members": {
+          "04-051": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "04-053",
+        "group": "G021",
+        "members": {
+          "04-053": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "05-018",
+        "group": "G033",
+        "members": {
+          "05-018": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "05-025",
+        "group": "G033",
+        "members": {
+          "05-025": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "07-022",
+        "group": "G059",
+        "members": {
+          "07-022": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "07-027",
+        "group": "G059",
+        "members": {
+          "07-027": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "08-020",
+        "group": "G059",
+        "members": {
+          "08-020": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "09-028",
+        "group": "G069",
+        "members": {
+          "09-028": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "11-019",
+        "group": "G079",
+        "members": {
+          "11-019": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "12-033",
+        "group": "G079",
+        "members": {
+          "12-033": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "13-024",
+        "group": "G087",
+        "members": {
+          "13-024": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "13-058",
+        "group": "G087",
+        "members": {
+          "13-058": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "14-017",
+        "group": "G087",
+        "members": {
+          "14-017": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "15-009",
+        "group": "G109",
+        "members": {
+          "15-009": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "15-033",
+        "group": "G109",
+        "members": {
+          "15-033": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "16-023",
+        "group": "G109",
+        "members": {
+          "16-023": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "16-030",
+        "group": "G109",
+        "members": {
+          "16-030": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-015",
+        "group": "G139",
+        "members": {
+          "19-015": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-018",
+        "group": "G139",
+        "members": {
+          "19-018": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-020",
+        "group": "G139",
+        "members": {
+          "19-020": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-026",
+        "group": "G139",
+        "members": {
+          "19-026": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-028",
+        "group": "G139",
+        "members": {
+          "19-028": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-030",
+        "group": "G139",
+        "members": {
+          "19-030": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-035",
+        "group": "G139",
+        "members": {
+          "19-035": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-040",
+        "group": "G139",
+        "members": {
+          "19-040": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-044",
+        "group": "G139",
+        "members": {
+          "19-044": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-045",
+        "group": "G139",
+        "members": {
+          "19-045": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "19-053",
+        "group": "G139",
+        "members": {
+          "19-053": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-055",
+        "group": "G139",
+        "members": {
+          "19-055": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "19-060",
+        "group": "G139",
+        "members": {
+          "19-060": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-065",
+        "group": "G139",
+        "members": {
+          "19-065": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "19-066",
+        "group": "G139",
+        "members": {
+          "19-066": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-069",
+        "group": "G139",
+        "members": {
+          "19-069": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-073",
+        "group": "G139",
+        "members": {
+          "19-073": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "19-076",
+        "group": "G139",
+        "members": {
+          "19-076": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-077",
+        "group": "G139",
+        "members": {
+          "19-077": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-080",
+        "group": "G139",
+        "members": {
+          "19-080": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-085",
+        "group": "G139",
+        "members": {
+          "19-085": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-087",
+        "group": "G139",
+        "members": {
+          "19-087": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "19-088",
+        "group": "G139",
+        "members": {
+          "19-088": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-091",
+        "group": "G139",
+        "members": {
+          "19-091": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "20-030",
+        "group": "G139",
+        "members": {
+          "20-030": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "20-033",
+        "group": "G139",
+        "members": {
+          "20-033": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "20-034",
+        "group": "G139",
+        "members": {
+          "20-034": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "20-042",
+        "group": "G139",
+        "members": {
+          "20-042": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "20-043",
+        "group": "G139",
+        "members": {
+          "20-043": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "20-045",
+        "group": "G139",
+        "members": {
+          "20-045": "NN"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NN"
+      },
+      {
+        "key": "20-053",
+        "group": "G139",
+        "members": {
+          "20-053": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "20-059",
+        "group": "G139",
+        "members": {
+          "20-059": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "20-062",
+        "group": "G139",
+        "members": {
+          "20-062": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "21-011",
+        "group": "G147",
+        "members": {
+          "21-011": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "21-022",
+        "group": "G147",
+        "members": {
+          "21-022": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "21-030",
+        "group": "G147",
+        "members": {
+          "21-030": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "22-026",
+        "group": "G147",
+        "members": {
+          "22-026": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "22-035",
+        "group": "G147",
+        "members": {
+          "22-035": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "22-045",
+        "group": "G147",
+        "members": {
+          "22-045": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "22-051",
+        "group": "G147",
+        "members": {
+          "22-051": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "22-052",
+        "group": "G147",
+        "members": {
+          "22-052": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "22-061",
+        "group": "G147",
+        "members": {
+          "22-061": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "22-075",
+        "group": "G147",
+        "members": {
+          "22-075": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "23-010",
+        "group": "G173",
+        "members": {
+          "23-010": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "23-012",
+        "group": "G173",
+        "members": {
+          "23-012": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "24-009",
+        "group": "G173",
+        "members": {
+          "24-009": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-012",
+        "group": "G187",
+        "members": {
+          "25-012": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-015",
+        "group": "G187",
+        "members": {
+          "25-015": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-016",
+        "group": "G187",
+        "members": {
+          "25-016": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-021",
+        "group": "G187",
+        "members": {
+          "25-021": "NN"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NN"
+      },
+      {
+        "key": "25-022",
+        "group": "G187",
+        "members": {
+          "25-022": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-026",
+        "group": "G187",
+        "members": {
+          "25-026": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-030",
+        "group": "G187",
+        "members": {
+          "25-030": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-035",
+        "group": "G187",
+        "members": {
+          "25-035": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-039",
+        "group": "G187",
+        "members": {
+          "25-039": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-047",
+        "group": "G187",
+        "members": {
+          "25-047": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-070",
+        "group": "G187",
+        "members": {
+          "25-070": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-076",
+        "group": "G187",
+        "members": {
+          "25-076": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-077",
+        "group": "G187",
+        "members": {
+          "25-077": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "25-078",
+        "group": "G187",
+        "members": {
+          "25-078": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-085",
+        "group": "G187",
+        "members": {
+          "25-085": "NY",
+          "25-100": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": true,
+        "status": "U"
+      },
+      {
+        "key": "25-086",
+        "group": "G187",
+        "members": {
+          "25-086": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-088",
+        "group": "G187",
+        "members": {
+          "25-088": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "25-099",
+        "group": "G187",
+        "members": {
+          "25-099": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "25-105",
+        "group": "G187",
+        "members": {
+          "25-105": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "26-012",
+        "group": "G187",
+        "members": {
+          "26-012": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "26-013",
+        "group": "G187",
+        "members": {
+          "26-013": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "26-019",
+        "group": "G187",
+        "members": {
+          "26-019": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "26-024",
+        "group": "G187",
+        "members": {
+          "26-024": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "26-028",
+        "group": "G187",
+        "members": {
+          "26-028": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "26-032",
+        "group": "G187",
+        "members": {
+          "26-032": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "26-045",
+        "group": "G187",
+        "members": {
+          "26-045": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "26-080",
+        "group": "G187",
+        "members": {
+          "26-080": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-014",
+        "group": "G189",
+        "members": {
+          "27-014": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-019",
+        "group": "G189",
+        "members": {
+          "27-019": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-022",
+        "group": "G189",
+        "members": {
+          "27-022": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-033",
+        "group": "G189",
+        "members": {
+          "27-033": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-040",
+        "group": "G189",
+        "members": {
+          "27-040": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-042",
+        "group": "G189",
+        "members": {
+          "27-042": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-048",
+        "group": "G189",
+        "members": {
+          "27-048": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-049",
+        "group": "G189",
+        "members": {
+          "27-049": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-051",
+        "group": "G189",
+        "members": {
+          "27-051": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "27-053",
+        "group": "G189",
+        "members": {
+          "27-053": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-054",
+        "group": "G189",
+        "members": {
+          "27-054": "YY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "YY"
+      },
+      {
+        "key": "27-056",
+        "group": "G189",
+        "members": {
+          "27-056": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-057",
+        "group": "G189",
+        "members": {
+          "27-057": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-067",
+        "group": "G189",
+        "members": {
+          "27-067": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-068",
+        "group": "G189",
+        "members": {
+          "27-068": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-072",
+        "group": "G189",
+        "members": {
+          "27-072": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-075",
+        "group": "G189",
+        "members": {
+          "27-075": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-076",
+        "group": "G189",
+        "members": {
+          "27-076": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-083",
+        "group": "G189",
+        "members": {
+          "27-083": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-084",
+        "group": "G189",
+        "members": {
+          "27-084": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-088",
+        "group": "G189",
+        "members": {
+          "27-088": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "27-097",
+        "group": "G189",
+        "members": {
+          "27-097": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-015",
+        "group": "G189",
+        "members": {
+          "28-015": "NN"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NN"
+      },
+      {
+        "key": "28-042",
+        "group": "G189",
+        "members": {
+          "28-042": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-045",
+        "group": "G189",
+        "members": {
+          "28-045": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-049",
+        "group": "G189",
+        "members": {
+          "28-049": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-059",
+        "group": "G189",
+        "members": {
+          "28-059": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "28-071",
+        "group": "G189",
+        "members": {
+          "28-071": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "28-083",
+        "group": "G189",
+        "members": {
+          "28-083": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "28-091",
+        "group": "G189",
+        "members": {
+          "28-091": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-097",
+        "group": "G189",
+        "members": {
+          "28-097": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "28-098",
+        "group": "G189",
+        "members": {
+          "28-098": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "28-103",
+        "group": "G189",
+        "members": {
+          "28-103": "NY"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "NY"
+      },
+      {
+        "key": "28-111",
+        "group": "G189",
+        "members": {
+          "28-111": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      }
+    ],
+    "leaves": {
+      "G007": {
+        "counts": {},
+        "primary": 0,
+        "adverse": 0
+      },
+      "G021": {
+        "counts": {
+          "YY": 2,
+          "NY": 5,
+          "U": 2
+        },
+        "primary": 5,
+        "adverse": 3
+      },
+      "G033": {
+        "counts": {
+          "U": 2
+        },
+        "primary": 0,
+        "adverse": -2
+      },
+      "G059": {
+        "counts": {
+          "U": 2,
+          "NY": 1
+        },
+        "primary": 1,
+        "adverse": -1
+      },
+      "G069": {
+        "counts": {
+          "U": 1
+        },
+        "primary": 0,
+        "adverse": -1
+      },
+      "G079": {
+        "counts": {
+          "U": 2
+        },
+        "primary": 0,
+        "adverse": -2
+      },
+      "G087": {
+        "counts": {
+          "YY": 1,
+          "NY": 1,
+          "U": 1
+        },
+        "primary": 1,
+        "adverse": 0
+      },
+      "G109": {
+        "counts": {
+          "NY": 1,
+          "U": 3
+        },
+        "primary": 1,
+        "adverse": -2
+      },
+      "G111": {
+        "counts": {},
+        "primary": 0,
+        "adverse": 0
+      },
+      "G139": {
+        "counts": {
+          "NY": 21,
+          "U": 7,
+          "YY": 4,
+          "NN": 1
+        },
+        "primary": 21,
+        "adverse": 14
+      },
+      "G147": {
+        "counts": {
+          "NY": 6,
+          "U": 4
+        },
+        "primary": 6,
+        "adverse": 2
+      },
+      "G173": {
+        "counts": {
+          "NY": 1,
+          "U": 2
+        },
+        "primary": 1,
+        "adverse": -1
+      },
+      "G187": {
+        "counts": {
+          "NY": 12,
+          "U": 8,
+          "NN": 1,
+          "YY": 6
+        },
+        "primary": 12,
+        "adverse": 4
+      },
+      "G189": {
+        "counts": {
+          "NY": 20,
+          "U": 11,
+          "YY": 2,
+          "NN": 1
+        },
+        "primary": 20,
+        "adverse": 9
+      }
+    },
+    "result": {
+      "primary": {
+        "positive": 9,
+        "negative": 0,
+        "zero": 5,
+        "outcome": "supports"
+      },
+      "adverse": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 3,
+        "outcome": "contradicts"
+      }
+    },
+    "reversal": true
+  },
+  "T": {
+    "links": [
+      {
+        "source": "03-026",
+        "target": "03-020",
+        "uncertain": false,
+        "excluded": [
+          "03-020"
+        ]
+      },
+      {
+        "source": "03-048",
+        "target": "03-037",
+        "uncertain": false,
+        "excluded": [
+          "03-037"
+        ]
+      },
+      {
+        "source": "04-013",
+        "target": "04-009",
+        "uncertain": false,
+        "excluded": [
+          "04-009"
+        ]
+      },
+      {
+        "source": "04-029",
+        "target": "04-023",
+        "uncertain": false,
+        "excluded": [
+          "04-023"
+        ]
+      },
+      {
+        "source": "04-051",
+        "target": "04-044",
+        "uncertain": false,
+        "excluded": [
+          "04-044"
+        ]
+      },
+      {
+        "source": "07-022",
+        "target": "07-020",
+        "uncertain": false,
+        "excluded": [
+          "07-020"
+        ]
+      },
+      {
+        "source": "08-020",
+        "target": "08-018",
+        "uncertain": false,
+        "excluded": [
+          "08-018"
+        ]
+      },
+      {
+        "source": "13-024",
+        "target": "13-025",
+        "uncertain": false,
+        "excluded": [
+          "13-025"
+        ]
+      },
+      {
+        "source": "13-058",
+        "target": "13-051",
+        "uncertain": false,
+        "excluded": [
+          "13-051"
+        ]
+      },
+      {
+        "source": "15-033",
+        "target": "15-030",
+        "uncertain": false,
+        "excluded": [
+          "15-030"
+        ]
+      },
+      {
+        "source": "20-033",
+        "target": "20-025",
+        "uncertain": false,
+        "excluded": [
+          "20-025"
+        ]
+      },
+      {
+        "source": "21-030",
+        "target": "21-025",
+        "uncertain": true,
+        "excluded": [
+          "21-025"
+        ]
+      },
+      {
+        "source": "24-009",
+        "target": "24-004",
+        "uncertain": false,
+        "excluded": [
+          "24-004"
+        ]
+      },
+      {
+        "source": "25-012",
+        "target": "25-006",
+        "uncertain": false,
+        "excluded": [
+          "25-006"
+        ]
+      },
+      {
+        "source": "25-016",
+        "target": "25-007",
+        "uncertain": false,
+        "excluded": [
+          "25-007"
+        ]
+      },
+      {
+        "source": "25-076",
+        "target": "25-065",
+        "uncertain": false,
+        "excluded": [
+          "25-065"
+        ]
+      },
+      {
+        "source": "25-076",
+        "target": "25-088",
+        "uncertain": true,
+        "excluded": []
+      },
+      {
+        "source": "25-088",
+        "target": "25-076",
+        "uncertain": true,
+        "excluded": []
+      },
+      {
+        "source": "26-080",
+        "target": "26-077",
+        "uncertain": false,
+        "excluded": [
+          "26-077"
+        ]
+      },
+      {
+        "source": "27-014",
+        "target": "27-004",
+        "uncertain": false,
+        "excluded": [
+          "27-004"
+        ]
+      },
+      {
+        "source": "27-019",
+        "target": "27-017",
+        "uncertain": false,
+        "excluded": [
+          "27-017"
+        ]
+      },
+      {
+        "source": "27-067",
+        "target": "27-061",
+        "uncertain": false,
+        "excluded": [
+          "27-061"
+        ]
+      },
+      {
+        "source": "27-068",
+        "target": "27-062",
+        "uncertain": false,
+        "excluded": [
+          "27-062"
+        ]
+      },
+      {
+        "source": "27-076",
+        "target": "27-069",
+        "uncertain": false,
+        "excluded": [
+          "27-069"
+        ]
+      },
+      {
+        "source": "28-091",
+        "target": "28-087",
+        "uncertain": false,
+        "excluded": [
+          "28-087"
+        ]
+      },
+      {
+        "source": "28-097",
+        "target": "28-088",
+        "uncertain": false,
+        "excluded": [
+          "28-088"
+        ]
+      },
+      {
+        "source": "28-098",
+        "target": "28-089",
+        "uncertain": false,
+        "excluded": [
+          "28-089"
+        ]
+      }
+    ],
+    "unions": [
+      {
+        "key": "03-026",
+        "group": "G021",
+        "members": {
+          "03-026": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "03-048",
+        "group": "G021",
+        "members": {
+          "03-048": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "03-055",
+        "group": "G021",
+        "members": {
+          "03-055": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "04-013",
+        "group": "G021",
+        "members": {
+          "04-013": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "04-029",
+        "group": "G021",
+        "members": {
+          "04-029": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "04-039",
+        "group": "G021",
+        "members": {
+          "04-039": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "04-051",
+        "group": "G021",
+        "members": {
+          "04-051": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "04-053",
+        "group": "G021",
+        "members": {
+          "04-053": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "05-018",
+        "group": "G033",
+        "members": {
+          "05-018": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "07-022",
+        "group": "G059",
+        "members": {
+          "07-022": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "07-027",
+        "group": "G059",
+        "members": {
+          "07-027": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "08-020",
+        "group": "G059",
+        "members": {
+          "08-020": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "09-028",
+        "group": "G069",
+        "members": {
+          "09-028": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "11-019",
+        "group": "G079",
+        "members": {
+          "11-019": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "12-033",
+        "group": "G079",
+        "members": {
+          "12-033": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "13-024",
+        "group": "G087",
+        "members": {
+          "13-024": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "13-058",
+        "group": "G087",
+        "members": {
+          "13-058": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "14-017",
+        "group": "G087",
+        "members": {
+          "14-017": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "15-009",
+        "group": "G109",
+        "members": {
+          "15-009": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "15-033",
+        "group": "G109",
+        "members": {
+          "15-033": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "16-030",
+        "group": "G109",
+        "members": {
+          "16-030": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-015",
+        "group": "G139",
+        "members": {
+          "19-015": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-018",
+        "group": "G139",
+        "members": {
+          "19-018": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "19-020",
+        "group": "G139",
+        "members": {
+          "19-020": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-026",
+        "group": "G139",
+        "members": {
+          "19-026": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-028",
+        "group": "G139",
+        "members": {
+          "19-028": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-030",
+        "group": "G139",
+        "members": {
+          "19-030": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-035",
+        "group": "G139",
+        "members": {
+          "19-035": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-040",
+        "group": "G139",
+        "members": {
+          "19-040": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-044",
+        "group": "G139",
+        "members": {
+          "19-044": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-045",
+        "group": "G139",
+        "members": {
+          "19-045": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "19-053",
+        "group": "G139",
+        "members": {
+          "19-053": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-055",
+        "group": "G139",
+        "members": {
+          "19-055": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "19-060",
+        "group": "G139",
+        "members": {
+          "19-060": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "19-065",
+        "group": "G139",
+        "members": {
+          "19-065": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-066",
+        "group": "G139",
+        "members": {
+          "19-066": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-069",
+        "group": "G139",
+        "members": {
+          "19-069": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-073",
+        "group": "G139",
+        "members": {
+          "19-073": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-076",
+        "group": "G139",
+        "members": {
+          "19-076": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-077",
+        "group": "G139",
+        "members": {
+          "19-077": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-080",
+        "group": "G139",
+        "members": {
+          "19-080": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "19-085",
+        "group": "G139",
+        "members": {
+          "19-085": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-087",
+        "group": "G139",
+        "members": {
+          "19-087": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "19-088",
+        "group": "G139",
+        "members": {
+          "19-088": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "19-091",
+        "group": "G139",
+        "members": {
+          "19-091": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "20-030",
+        "group": "G139",
+        "members": {
+          "20-030": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "20-033",
+        "group": "G139",
+        "members": {
+          "20-033": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "20-034",
+        "group": "G139",
+        "members": {
+          "20-034": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "20-042",
+        "group": "G139",
+        "members": {
+          "20-042": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "20-043",
+        "group": "G139",
+        "members": {
+          "20-043": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "20-053",
+        "group": "G139",
+        "members": {
+          "20-053": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "20-059",
+        "group": "G139",
+        "members": {
+          "20-059": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "20-062",
+        "group": "G139",
+        "members": {
+          "20-062": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "21-011",
+        "group": "G147",
+        "members": {
+          "21-011": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "21-022",
+        "group": "G147",
+        "members": {
+          "21-022": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "21-030",
+        "group": "G147",
+        "members": {
+          "21-030": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "22-026",
+        "group": "G147",
+        "members": {
+          "22-026": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "22-035",
+        "group": "G147",
+        "members": {
+          "22-035": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "22-051",
+        "group": "G147",
+        "members": {
+          "22-051": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "22-052",
+        "group": "G147",
+        "members": {
+          "22-052": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "22-061",
+        "group": "G147",
+        "members": {
+          "22-061": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "22-075",
+        "group": "G147",
+        "members": {
+          "22-075": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "23-010",
+        "group": "G173",
+        "members": {
+          "23-010": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "23-012",
+        "group": "G173",
+        "members": {
+          "23-012": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "24-009",
+        "group": "G173",
+        "members": {
+          "24-009": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-012",
+        "group": "G187",
+        "members": {
+          "25-012": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "25-015",
+        "group": "G187",
+        "members": {
+          "25-015": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-016",
+        "group": "G187",
+        "members": {
+          "25-016": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "25-022",
+        "group": "G187",
+        "members": {
+          "25-022": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-026",
+        "group": "G187",
+        "members": {
+          "25-026": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-030",
+        "group": "G187",
+        "members": {
+          "25-030": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-035",
+        "group": "G187",
+        "members": {
+          "25-035": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "25-039",
+        "group": "G187",
+        "members": {
+          "25-039": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-047",
+        "group": "G187",
+        "members": {
+          "25-047": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-070",
+        "group": "G187",
+        "members": {
+          "25-070": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-076",
+        "group": "G187",
+        "members": {
+          "25-076": "Y",
+          "25-088": "N"
+        },
+        "conflict": true,
+        "uncertain_link": true,
+        "status": "U"
+      },
+      {
+        "key": "25-077",
+        "group": "G187",
+        "members": {
+          "25-077": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "25-085",
+        "group": "G187",
+        "members": {
+          "25-085": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-086",
+        "group": "G187",
+        "members": {
+          "25-086": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "25-099",
+        "group": "G187",
+        "members": {
+          "25-099": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-100",
+        "group": "G187",
+        "members": {
+          "25-100": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "25-105",
+        "group": "G187",
+        "members": {
+          "25-105": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "26-012",
+        "group": "G187",
+        "members": {
+          "26-012": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "26-013",
+        "group": "G187",
+        "members": {
+          "26-013": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "26-019",
+        "group": "G187",
+        "members": {
+          "26-019": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "26-024",
+        "group": "G187",
+        "members": {
+          "26-024": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "26-028",
+        "group": "G187",
+        "members": {
+          "26-028": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "26-032",
+        "group": "G187",
+        "members": {
+          "26-032": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "26-045",
+        "group": "G187",
+        "members": {
+          "26-045": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "26-080",
+        "group": "G187",
+        "members": {
+          "26-080": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-014",
+        "group": "G189",
+        "members": {
+          "27-014": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-019",
+        "group": "G189",
+        "members": {
+          "27-019": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-022",
+        "group": "G189",
+        "members": {
+          "27-022": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-033",
+        "group": "G189",
+        "members": {
+          "27-033": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "27-040",
+        "group": "G189",
+        "members": {
+          "27-040": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-042",
+        "group": "G189",
+        "members": {
+          "27-042": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-049",
+        "group": "G189",
+        "members": {
+          "27-049": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-051",
+        "group": "G189",
+        "members": {
+          "27-051": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-053",
+        "group": "G189",
+        "members": {
+          "27-053": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-054",
+        "group": "G189",
+        "members": {
+          "27-054": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-056",
+        "group": "G189",
+        "members": {
+          "27-056": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-057",
+        "group": "G189",
+        "members": {
+          "27-057": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-067",
+        "group": "G189",
+        "members": {
+          "27-067": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-068",
+        "group": "G189",
+        "members": {
+          "27-068": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-072",
+        "group": "G189",
+        "members": {
+          "27-072": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-075",
+        "group": "G189",
+        "members": {
+          "27-075": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "27-076",
+        "group": "G189",
+        "members": {
+          "27-076": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "27-083",
+        "group": "G189",
+        "members": {
+          "27-083": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-084",
+        "group": "G189",
+        "members": {
+          "27-084": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "27-088",
+        "group": "G189",
+        "members": {
+          "27-088": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "27-097",
+        "group": "G189",
+        "members": {
+          "27-097": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-049",
+        "group": "G189",
+        "members": {
+          "28-049": "U"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "U"
+      },
+      {
+        "key": "28-059",
+        "group": "G189",
+        "members": {
+          "28-059": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "28-071",
+        "group": "G189",
+        "members": {
+          "28-071": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "28-083",
+        "group": "G189",
+        "members": {
+          "28-083": "N"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "N"
+      },
+      {
+        "key": "28-091",
+        "group": "G189",
+        "members": {
+          "28-091": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "28-097",
+        "group": "G189",
+        "members": {
+          "28-097": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "28-098",
+        "group": "G189",
+        "members": {
+          "28-098": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      },
+      {
+        "key": "28-103",
+        "group": "G189",
+        "members": {
+          "28-103": "Y"
+        },
+        "conflict": false,
+        "uncertain_link": false,
+        "status": "Y"
+      }
+    ],
+    "leaves": {
+      "G007": {
+        "counts": {},
+        "primary": 0,
+        "adverse": 0
+      },
+      "G021": {
+        "counts": {
+          "Y": 6,
+          "N": 1,
+          "U": 1
+        },
+        "primary": 5,
+        "adverse": 4
+      },
+      "G033": {
+        "counts": {
+          "N": 1
+        },
+        "primary": -1,
+        "adverse": -1
+      },
+      "G059": {
+        "counts": {
+          "U": 1,
+          "Y": 2
+        },
+        "primary": 2,
+        "adverse": 1
+      },
+      "G069": {
+        "counts": {
+          "U": 1
+        },
+        "primary": 0,
+        "adverse": -1
+      },
+      "G079": {
+        "counts": {
+          "U": 2
+        },
+        "primary": 0,
+        "adverse": -2
+      },
+      "G087": {
+        "counts": {
+          "Y": 2,
+          "U": 1
+        },
+        "primary": 2,
+        "adverse": 1
+      },
+      "G109": {
+        "counts": {
+          "Y": 1,
+          "U": 2
+        },
+        "primary": 1,
+        "adverse": -1
+      },
+      "G111": {
+        "counts": {},
+        "primary": 0,
+        "adverse": 0
+      },
+      "G139": {
+        "counts": {
+          "Y": 13,
+          "N": 7,
+          "U": 12
+        },
+        "primary": 6,
+        "adverse": -6
+      },
+      "G147": {
+        "counts": {
+          "Y": 5,
+          "U": 3,
+          "N": 1
+        },
+        "primary": 4,
+        "adverse": 1
+      },
+      "G173": {
+        "counts": {
+          "U": 3
+        },
+        "primary": 0,
+        "adverse": -3
+      },
+      "G187": {
+        "counts": {
+          "N": 7,
+          "Y": 13,
+          "U": 5
+        },
+        "primary": 6,
+        "adverse": 1
+      },
+      "G189": {
+        "counts": {
+          "Y": 14,
+          "U": 10,
+          "N": 5
+        },
+        "primary": 9,
+        "adverse": -1
+      }
+    },
+    "result": {
+      "primary": {
+        "positive": 8,
+        "negative": 1,
+        "zero": 5,
+        "outcome": "supports"
+      },
+      "adverse": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 2,
+        "outcome": "contradicts"
+      }
+    },
+    "reversal": true
+  }
+}

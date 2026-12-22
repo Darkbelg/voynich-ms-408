@@ -1,0 +1,14 @@
+Same segment Counter({'■■': 20, '△■': 14})
+Consecutive Counter({'△■': 4, '■■': 4})
+f66r 11903006 △◆●★✚ clear ■●★✚ 11903007
+f83r 15102107 ◇▲■◆●★✚ possible ◇▲■●★✚ 15102108
+f85r (part) (part of 85-86 foldout) 15500208 ▲■◆●★✚ possible ▲■●★✚ 15500209
+f85r (part) (part of 85-86 foldout) 15500706 ◇▲■●★✚ possible ◇▲■◆●★✚ 15500707
+f78r 14100303 ◇▲△◆●★✚ clear ◇▲■●★✚ 14100304
+f78v 14201007 ▲■●★✚ possible ▲△◆●★✚ 14201008
+f108r 19302107 ◇▲■●★✚ possible ◇▲△◆●★✚ 19302108
+f115v 20404403 ◇▲■●✚ possible ◇▲■◆●✚ 20404404
+all pairs 34 adjacent 8 expected adjacent if reordered within segment 6.96
+change pairs 14 adjacent 4 expected adjacent if reordered within segment 2.97
+same shapes as f78r pairs 5 adjacent 2 expected adjacent if reordered within segment 0.99
+[('f105r', '18701804', '18701808', 4), ('f113r', '19901303', '19901310', 7), ('f76r', '13700503', '13700507', 4), ('f78r', '14100303', '14100304', 1), ('f108r', '19302107', '19302108', 1)]

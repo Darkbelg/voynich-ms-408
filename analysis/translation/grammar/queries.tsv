@@ -1,0 +1,857 @@
+id	g13	focus	query	change	codes	all	indexed	trial	prose_f27r	prose_f100v_or_f101r	prose_f102v1
+1	parts	19	bare	exact	G87 G3 G57 G8 G8 G9	753	344	343	0	2	0
+2	parts	19	bare	extra1	* G87 G3 G57 G8 G8 G9	731	373	373	0	2	0
+3	parts	19	bare	wild1	* G3 G57 G8 G8 G9	1108	510	511	0	2	0
+4	parts	19	bare	missing1	G3 G57 G8 G8 G9	1121	110	107	0	2	0
+5	parts	19	bare	extra2	G87 * G3 G57 G8 G8 G9	96	35	34	0	0	0
+6	parts	19	bare	wild2	G87 * G57 G8 G8 G9	1509	528	528	1	8	4
+7	parts	19	bare	missing2	G87 G57 G8 G8 G9	112	34	35	0	2	2
+8	parts	19	bare	extra3	G87 G3 * G57 G8 G8 G9	31	15	15	0	0	0
+9	parts	19	bare	wild3	G87 G3 * G8 G8 G9	833	377	376	0	3	0
+10	parts	19	bare	missing3	G87 G3 G8 G8 G9	1	1	1	0	0	0
+11	parts	19	bare	extra4	G87 G3 G57 * G8 G8 G9	21	10	10	0	0	0
+12	parts	19	bare	wild4	G87 G3 G57 * G8 G9	753	344	343	0	2	0
+13	parts	19	bare	missing4	G87 G3 G57 G8 G9	461	181	181	0	0	0
+14	parts	19	bare	extra5	G87 G3 G57 G8 * G8 G9	20	9	9	0	0	0
+15	parts	19	bare	wild5	G87 G3 G57 G8 * G9	753	344	343	0	2	0
+16	parts	19	bare	missing5	G87 G3 G57 G8 G9	461	181	181	0	0	0
+17	parts	19	bare	extra6	G87 G3 G57 G8 G8 * G9	20	9	9	0	0	0
+18	parts	19	bare	wild6	G87 G3 G57 G8 G8 *	798	355	354	0	2	0
+19	parts	19	bare	missing6	G87 G3 G57 G8 G8	798	0	0	0	2	0
+20	parts	19	bare	extra7	G87 G3 G57 G8 G8 G9 *	698	2	2	0	2	0
+21	parts	19	bare	swap1	G3 G57 G8 G8 G9 G87	347	0	0	0	1	0
+22	parts	19	bare	swap2	G57 G8 G8 G9 G87 G3	626	0	0	0	6	0
+23	parts	19	bare	swap3	G8 G8 G9 G87 G3 G57	309	0	0	0	2	0
+24	parts	19	bare	swap4	G8 G9 G87 G3 G57 G8	185	0	0	0	2	0
+25	parts	19	bare	swap5	G9 G87 G3 G57 G8 G8	101	0	0	0	2	0
+26	parts	19	triangle	exact	G1 G87 G3 G57 G8 G8 G9	345	339	338	0	0	0
+27	parts	19	triangle	extra1	* G1 G87 G3 G57 G8 G8 G9	312	2	2	0	0	0
+28	parts	19	triangle	wild1	* G87 G3 G57 G8 G8 G9	731	373	373	0	2	0
+29	parts	19	triangle	missing1	G87 G3 G57 G8 G8 G9	753	344	343	0	2	0
+30	parts	19	triangle	extra2	G1 * G87 G3 G57 G8 G8 G9	1	1	1	0	0	0
+31	parts	19	triangle	wild2	G1 * G3 G57 G8 G8 G9	347	341	340	0	0	0
+32	parts	19	triangle	missing2	G1 G3 G57 G8 G8 G9	2	2	2	0	0	0
+33	parts	19	triangle	extra3	G1 G87 * G3 G57 G8 G8 G9	5	4	4	0	0	0
+34	parts	19	triangle	wild3	G1 G87 * G57 G8 G8 G9	404	389	389	0	0	0
+35	parts	19	triangle	missing3	G1 G87 G57 G8 G8 G9	23	21	21	0	0	0
+36	parts	19	triangle	extra4	G1 G87 G3 * G57 G8 G8 G9	9	5	6	0	0	0
+37	parts	19	triangle	wild4	G1 G87 G3 * G8 G8 G9	387	381	380	0	1	0
+38	parts	19	triangle	missing4	G1 G87 G3 G8 G8 G9	0	0	0	0	0	0
+39	parts	19	triangle	extra5	G1 G87 G3 G57 * G8 G8 G9	9	8	8	0	0	0
+40	parts	19	triangle	wild5	G1 G87 G3 G57 * G8 G9	345	339	338	0	0	0
+41	parts	19	triangle	missing5	G1 G87 G3 G57 G8 G9	247	245	245	0	0	0
+42	parts	19	triangle	extra6	G1 G87 G3 G57 G8 * G8 G9	9	8	8	0	0	0
+43	parts	19	triangle	wild6	G1 G87 G3 G57 G8 * G9	345	339	338	0	0	0
+44	parts	19	triangle	missing6	G1 G87 G3 G57 G8 G9	247	245	245	0	0	0
+45	parts	19	triangle	extra7	G1 G87 G3 G57 G8 G8 * G9	9	8	8	0	0	0
+46	parts	19	triangle	wild7	G1 G87 G3 G57 G8 G8 *	362	346	345	0	0	0
+47	parts	19	triangle	missing7	G1 G87 G3 G57 G8 G8	362	0	0	0	0	0
+48	parts	19	triangle	extra8	G1 G87 G3 G57 G8 G8 G9 *	328	0	0	0	0	0
+49	parts	19	triangle	swap1	G87 G3 G57 G8 G8 G9 G1	53	0	0	0	0	0
+50	parts	19	triangle	swap2	G3 G57 G8 G8 G9 G1 G87	78	0	0	0	0	0
+51	parts	19	triangle	swap3	G57 G8 G8 G9 G1 G87 G3	192	0	0	0	1	2
+52	parts	19	triangle	swap4	G8 G8 G9 G1 G87 G3 G57	78	0	0	0	0	2
+53	parts	19	triangle	swap5	G8 G9 G1 G87 G3 G57 G8	60	0	0	0	0	0
+54	parts	19	triangle	swap6	G9 G1 G87 G3 G57 G8 G8	37	0	0	0	0	0
+55	parts	70	bare	exact	G87 G3 G75	655	224	221	2	2	1
+56	parts	70	bare	extra1	* G87 G3 G75	624	316	320	2	2	1
+57	parts	70	bare	wild1	* G3 G75	1180	343	339	2	3	3
+58	parts	70	bare	missing1	G3 G75	1184	73	58	2	3	3
+59	parts	70	bare	extra2	G87 * G3 G75	70	24	24	0	0	0
+60	parts	70	bare	wild2	G87 * G75	2576	403	397	4	18	17
+61	parts	70	bare	missing2	G87 G75	177	11	11	0	3	0
+62	parts	70	bare	extra3	G87 G3 * G75	685	243	242	1	2	4
+63	parts	70	bare	wild3	G87 G3 *	10184	283	273	9	68	22
+64	parts	70	bare	missing3	G87 G3	10187	16	12	9	68	22
+65	parts	70	bare	extra4	G87 G3 G75 *	522	6	5	2	2	0
+66	parts	70	bare	swap1	G3 G75 G87	184	0	0	0	1	0
+67	parts	70	bare	swap2	G75 G87 G3	1756	0	0	1	8	6
+68	parts	70	triangle	exact	G1 G87 G3 G75	232	221	222	0	1	0
+69	parts	70	triangle	extra1	* G1 G87 G3 G75	223	1	1	0	1	0
+70	parts	70	triangle	wild1	* G87 G3 G75	624	316	320	2	2	1
+71	parts	70	triangle	missing1	G87 G3 G75	655	224	221	2	2	1
+72	parts	70	triangle	extra2	G1 * G87 G3 G75	0	0	0	0	0	0
+73	parts	70	triangle	wild2	G1 * G3 G75	237	226	227	0	1	0
+74	parts	70	triangle	missing2	G1 G3 G75	0	0	0	0	0	0
+75	parts	70	triangle	extra3	G1 G87 * G3 G75	7	6	7	0	0	0
+76	parts	70	triangle	wild3	G1 G87 * G75	297	276	276	0	1	0
+77	parts	70	triangle	missing3	G1 G87 G75	14	8	9	0	0	0
+78	parts	70	triangle	extra4	G1 G87 G3 * G75	305	298	297	1	0	3
+79	parts	70	triangle	wild4	G1 G87 G3 *	4219	256	254	2	14	13
+80	parts	70	triangle	missing4	G1 G87 G3	4221	10	8	2	14	13
+81	parts	70	triangle	extra5	G1 G87 G3 G75 *	188	3	1	0	1	0
+82	parts	70	triangle	swap1	G87 G3 G75 G1	49	0	0	0	0	0
+83	parts	70	triangle	swap2	G3 G75 G1 G87	109	0	0	0	0	1
+84	parts	70	triangle	swap3	G75 G1 G87 G3	2775	0	0	0	6	4
+85	parts	87	bare	exact	G87 G3 G87 G63	145	45	43	0	4	0
+86	parts	87	bare	extra1	* G87 G3 G87 G63	125	64	65	0	4	0
+87	parts	87	bare	wild1	* G3 G87 G63	238	76	74	0	7	1
+88	parts	87	bare	missing1	G3 G87 G63	264	53	53	0	7	1
+89	parts	87	bare	extra2	G87 * G3 G87 G63	17	1	1	0	2	0
+90	parts	87	bare	wild2	G87 * G87 G63	497	104	101	0	11	4
+91	parts	87	bare	missing2	G87 G87 G63	35	4	4	0	3	1
+92	parts	87	bare	extra3	G87 G3 * G87 G63	207	107	105	0	6	3
+93	parts	87	bare	wild3	G87 G3 * G63	820	350	347	0	5	1
+94	parts	87	bare	missing3	G87 G3 G63	2	1	1	0	0	0
+95	parts	87	bare	extra4	G87 G3 G87 * G63	13	3	3	0	1	0
+96	parts	87	bare	wild4	G87 G3 G87 *	802	214	208	0	11	0
+97	parts	87	bare	missing4	G87 G3 G87	804	23	21	0	11	0
+98	parts	87	bare	extra5	G87 G3 G87 G63 *	139	6	6	0	4	0
+99	parts	87	bare	swap1	G3 G87 G63 G87	64	0	0	0	2	0
+100	parts	87	bare	swap2	G87 G63 G87 G3	198	0	0	0	3	0
+101	parts	87	bare	swap3	G63 G87 G3 G87	64	0	0	0	1	0
+102	parts	87	triangle	exact	G1 G87 G3 G87 G63	62	55	55	0	0	0
+103	parts	87	triangle	extra1	* G1 G87 G3 G87 G63	46	1	1	0	0	0
+104	parts	87	triangle	wild1	* G87 G3 G87 G63	125	64	65	0	4	0
+105	parts	87	triangle	missing1	G87 G3 G87 G63	145	45	43	0	4	0
+106	parts	87	triangle	extra2	G1 * G87 G3 G87 G63	0	0	0	0	0	0
+107	parts	87	triangle	wild2	G1 * G3 G87 G63	65	58	58	0	0	0
+108	parts	87	triangle	missing2	G1 G3 G87 G63	1	0	0	0	0	0
+109	parts	87	triangle	extra3	G1 G87 * G3 G87 G63	0	0	0	0	0	0
+110	parts	87	triangle	wild3	G1 G87 * G87 G63	75	64	64	0	0	0
+111	parts	87	triangle	missing3	G1 G87 G87 G63	12	10	10	0	0	1
+112	parts	87	triangle	extra4	G1 G87 G3 * G87 G63	67	61	61	0	1	3
+113	parts	87	triangle	wild4	G1 G87 G3 * G63	297	268	267	0	0	1
+114	parts	87	triangle	missing4	G1 G87 G3 G63	1	0	0	0	0	0
+115	parts	87	triangle	extra5	G1 G87 G3 G87 * G63	4	2	2	0	0	0
+116	parts	87	triangle	wild5	G1 G87 G3 G87 *	291	203	201	0	3	0
+117	parts	87	triangle	missing5	G1 G87 G3 G87	291	13	10	0	3	0
+118	parts	87	triangle	extra6	G1 G87 G3 G87 G63 *	60	0	0	0	0	0
+119	parts	87	triangle	swap1	G87 G3 G87 G63 G1	3	0	0	0	0	0
+120	parts	87	triangle	swap2	G3 G87 G63 G1 G87	8	0	0	0	0	0
+121	parts	87	triangle	swap3	G87 G63 G1 G87 G3	67	0	0	0	1	1
+122	parts	87	triangle	swap4	G63 G1 G87 G3 G87	15	0	0	0	1	0
+123	parts	133	bare	exact	G87 G7 G2 G87 G63	17	8	7	0	0	0
+124	parts	133	bare	extra1	* G87 G7 G2 G87 G63	15	2	2	0	0	0
+125	parts	133	bare	wild1	* G7 G2 G87 G63	29	12	11	0	0	0
+126	parts	133	bare	missing1	G7 G2 G87 G63	38	13	12	0	0	0
+127	parts	133	bare	extra2	G87 * G7 G2 G87 G63	3	1	1	0	0	0
+128	parts	133	bare	wild2	G87 * G2 G87 G63	204	47	46	0	5	0
+129	parts	133	bare	missing2	G87 G2 G87 G63	22	5	5	0	0	1
+130	parts	133	bare	extra3	G87 G7 * G2 G87 G63	0	0	0	0	0	0
+131	parts	133	bare	wild3	G87 G7 * G87 G63	19	9	8	0	0	0
+132	parts	133	bare	missing3	G87 G7 G87 G63	22	7	7	0	0	0
+133	parts	133	bare	extra4	G87 G7 G2 * G87 G63	6	3	3	0	0	0
+134	parts	133	bare	wild4	G87 G7 G2 * G63	33	14	13	0	0	0
+135	parts	133	bare	missing4	G87 G7 G2 G63	5	2	2	0	0	0
+136	parts	133	bare	extra5	G87 G7 G2 G87 * G63	1	0	0	0	0	0
+137	parts	133	bare	wild5	G87 G7 G2 G87 *	50	19	18	0	0	0
+138	parts	133	bare	missing5	G87 G7 G2 G87	50	0	0	0	0	0
+139	parts	133	bare	extra6	G87 G7 G2 G87 G63 *	16	1	1	0	0	0
+140	parts	133	bare	swap1	G7 G2 G87 G63 G87	12	0	0	0	0	0
+141	parts	133	bare	swap2	G2 G87 G63 G87 G7	5	0	0	0	0	0
+142	parts	133	bare	swap3	G87 G63 G87 G7 G2	9	0	0	0	0	0
+143	parts	133	bare	swap4	G63 G87 G7 G2 G87	5	0	0	0	0	0
+144	parts	133	triangle	exact	G1 G87 G7 G2 G87 G63	3	2	2	0	0	0
+145	parts	133	triangle	extra1	* G1 G87 G7 G2 G87 G63	3	0	0	0	0	0
+146	parts	133	triangle	wild1	* G87 G7 G2 G87 G63	15	2	2	0	0	0
+147	parts	133	triangle	missing1	G87 G7 G2 G87 G63	17	8	7	0	0	0
+148	parts	133	triangle	extra2	G1 * G87 G7 G2 G87 G63	0	0	0	0	0	0
+149	parts	133	triangle	wild2	G1 * G7 G2 G87 G63	3	2	2	0	0	0
+150	parts	133	triangle	missing2	G1 G7 G2 G87 G63	0	0	0	0	0	0
+151	parts	133	triangle	extra3	G1 G87 * G7 G2 G87 G63	0	0	0	0	0	0
+152	parts	133	triangle	wild3	G1 G87 * G2 G87 G63	32	28	28	0	0	0
+153	parts	133	triangle	missing3	G1 G87 G2 G87 G63	0	0	0	0	0	0
+154	parts	133	triangle	extra4	G1 G87 G7 * G2 G87 G63	0	0	0	0	0	0
+155	parts	133	triangle	wild4	G1 G87 G7 * G87 G63	3	2	2	0	0	0
+156	parts	133	triangle	missing4	G1 G87 G7 G87 G63	4	4	4	0	0	0
+157	parts	133	triangle	extra5	G1 G87 G7 G2 * G87 G63	3	3	3	0	0	0
+158	parts	133	triangle	wild5	G1 G87 G7 G2 * G63	10	6	6	0	0	0
+159	parts	133	triangle	missing5	G1 G87 G7 G2 G63	1	0	0	0	0	0
+160	parts	133	triangle	extra6	G1 G87 G7 G2 G87 * G63	1	0	0	0	0	0
+161	parts	133	triangle	wild6	G1 G87 G7 G2 G87 *	13	9	9	0	0	0
+162	parts	133	triangle	missing6	G1 G87 G7 G2 G87	13	1	1	0	0	0
+163	parts	133	triangle	extra7	G1 G87 G7 G2 G87 G63 *	3	0	0	0	0	0
+164	parts	133	triangle	swap1	G87 G7 G2 G87 G63 G1	1	0	0	0	0	0
+165	parts	133	triangle	swap2	G7 G2 G87 G63 G1 G87	4	0	0	0	0	0
+166	parts	133	triangle	swap3	G2 G87 G63 G1 G87 G7	1	0	0	0	0	0
+167	parts	133	triangle	swap4	G87 G63 G1 G87 G7 G2	4	0	0	0	0	0
+168	parts	133	triangle	swap5	G63 G1 G87 G7 G2 G87	3	0	0	0	0	0
+169	parts	177	bare	exact	G87 G3 G87 G54	407	148	144	0	3	0
+170	parts	177	bare	extra1	* G87 G3 G87 G54	364	154	155	0	3	0
+171	parts	177	bare	wild1	* G3 G87 G54	569	195	188	1	5	2
+172	parts	177	bare	missing1	G3 G87 G54	623	80	80	1	5	2
+173	parts	177	bare	extra2	G87 * G3 G87 G54	35	3	3	0	2	0
+174	parts	177	bare	wild2	G87 * G87 G54	950	202	197	0	14	1
+175	parts	177	bare	missing2	G87 G87 G54	50	0	0	0	2	2
+176	parts	177	bare	extra3	G87 G3 * G87 G54	343	151	149	0	17	3
+177	parts	177	bare	wild3	G87 G3 * G54	1276	475	469	1	6	1
+178	parts	177	bare	missing3	G87 G3 G54	25	2	2	0	0	0
+179	parts	177	bare	extra4	G87 G3 G87 * G54	8	0	0	0	0	0
+180	parts	177	bare	wild4	G87 G3 G87 *	802	214	208	0	11	0
+181	parts	177	bare	missing4	G87 G3 G87	804	23	21	0	11	0
+182	parts	177	bare	extra5	G87 G3 G87 G54 *	386	12	11	0	3	0
+183	parts	177	bare	swap1	G3 G87 G54 G87	97	0	0	0	2	0
+184	parts	177	bare	swap2	G87 G54 G87 G3	307	0	0	0	13	1
+185	parts	177	bare	swap3	G54 G87 G3 G87	49	0	0	0	2	0
+186	parts	177	triangle	exact	G1 G87 G3 G87 G54	155	135	135	0	1	0
+187	parts	177	triangle	extra1	* G1 G87 G3 G87 G54	134	0	0	0	1	0
+188	parts	177	triangle	wild1	* G87 G3 G87 G54	364	154	155	0	3	0
+189	parts	177	triangle	missing1	G87 G3 G87 G54	407	148	144	0	3	0
+190	parts	177	triangle	extra2	G1 * G87 G3 G87 G54	0	0	0	0	0	0
+191	parts	177	triangle	wild2	G1 * G3 G87 G54	155	135	135	0	1	0
+192	parts	177	triangle	missing2	G1 G3 G87 G54	4	2	2	0	0	1
+193	parts	177	triangle	extra3	G1 G87 * G3 G87 G54	3	2	2	0	0	0
+194	parts	177	triangle	wild3	G1 G87 * G87 G54	194	160	158	0	2	0
+195	parts	177	triangle	missing3	G1 G87 G87 G54	10	4	4	0	0	1
+196	parts	177	triangle	extra4	G1 G87 G3 * G87 G54	112	91	91	0	5	2
+197	parts	177	triangle	wild4	G1 G87 G3 * G54	486	401	401	0	1	1
+198	parts	177	triangle	missing4	G1 G87 G3 G54	14	12	12	0	0	0
+199	parts	177	triangle	extra5	G1 G87 G3 G87 * G54	4	0	0	0	0	0
+200	parts	177	triangle	wild5	G1 G87 G3 G87 *	291	203	201	0	3	0
+201	parts	177	triangle	missing5	G1 G87 G3 G87	291	13	10	0	3	0
+202	parts	177	triangle	extra6	G1 G87 G3 G87 G54 *	155	4	4	0	1	0
+203	parts	177	triangle	swap1	G87 G3 G87 G54 G1	20	0	0	0	0	0
+204	parts	177	triangle	swap2	G3 G87 G54 G1 G87	25	0	0	0	0	0
+205	parts	177	triangle	swap3	G87 G54 G1 G87 G3	195	0	0	0	4	4
+206	parts	177	triangle	swap4	G54 G1 G87 G3 G87	30	0	0	0	1	0
+207	parts	234	bare	exact	G87 G3 G296 G87 G64 G75	133	78	77	0	1	4
+208	parts	234	bare	extra1	* G87 G3 G296 G87 G64 G75	118	49	49	0	1	4
+209	parts	234	bare	wild1	* G3 G296 G87 G64 G75	208	114	113	0	1	4
+210	parts	234	bare	missing1	G3 G296 G87 G64 G75	209	27	27	0	1	5
+211	parts	234	bare	extra2	G87 * G3 G296 G87 G64 G75	11	4	5	0	0	0
+212	parts	234	bare	wild2	G87 * G296 G87 G64 G75	150	84	83	0	1	5
+213	parts	234	bare	missing2	G87 G296 G87 G64 G75	1	0	0	0	0	0
+214	parts	234	bare	extra3	G87 G3 * G296 G87 G64 G75	63	29	29	0	0	0
+215	parts	234	bare	wild3	G87 G3 * G87 G64 G75	155	88	87	0	1	5
+216	parts	234	bare	missing3	G87 G3 G87 G64 G75	48	26	26	0	0	0
+217	parts	234	bare	extra4	G87 G3 G296 * G87 G64 G75	59	26	26	0	0	0
+218	parts	234	bare	wild4	G87 G3 G296 * G64 G75	773	302	300	0	1	5
+219	parts	234	bare	missing4	G87 G3 G296 G64 G75	649	280	278	0	0	0
+220	parts	234	bare	extra5	G87 G3 G296 G87 * G64 G75	6	4	4	0	1	0
+221	parts	234	bare	wild5	G87 G3 G296 G87 * G75	163	88	88	0	2	4
+222	parts	234	bare	missing5	G87 G3 G296 G87 G75	7	4	4	0	0	0
+223	parts	234	bare	extra6	G87 G3 G296 G87 G64 * G75	3	1	1	0	0	0
+224	parts	234	bare	wild6	G87 G3 G296 G87 G64 *	203	80	79	0	2	4
+225	parts	234	bare	missing6	G87 G3 G296 G87 G64	207	9	9	0	2	4
+226	parts	234	bare	extra7	G87 G3 G296 G87 G64 G75 *	110	1	1	0	1	3
+227	parts	234	bare	swap1	G3 G296 G87 G64 G75 G87	44	0	0	0	0	1
+228	parts	234	bare	swap2	G296 G87 G64 G75 G87 G3	84	0	0	0	0	2
+229	parts	234	bare	swap3	G87 G64 G75 G87 G3 G296	60	0	0	0	0	0
+230	parts	234	bare	swap4	G64 G75 G87 G3 G296 G87	60	0	0	0	0	0
+231	parts	234	bare	swap5	G75 G87 G3 G296 G87 G64	49	0	0	0	0	2
+232	parts	234	triangle	exact	G1 G87 G3 G296 G87 G64 G75	45	45	45	0	1	2
+233	parts	234	triangle	extra1	* G1 G87 G3 G296 G87 G64 G75	43	0	0	0	1	2
+234	parts	234	triangle	wild1	* G87 G3 G296 G87 G64 G75	118	49	49	0	1	4
+235	parts	234	triangle	missing1	G87 G3 G296 G87 G64 G75	133	78	77	0	1	4
+236	parts	234	triangle	extra2	G1 * G87 G3 G296 G87 G64 G75	1	0	0	0	0	0
+237	parts	234	triangle	wild2	G1 * G3 G296 G87 G64 G75	46	46	46	0	1	2
+238	parts	234	triangle	missing2	G1 G3 G296 G87 G64 G75	1	1	1	0	0	0
+239	parts	234	triangle	extra3	G1 G87 * G3 G296 G87 G64 G75	0	0	0	0	0	0
+240	parts	234	triangle	wild3	G1 G87 * G296 G87 G64 G75	50	50	50	0	1	3
+241	parts	234	triangle	missing3	G1 G87 G296 G87 G64 G75	0	0	0	0	0	0
+242	parts	234	triangle	extra4	G1 G87 G3 * G296 G87 G64 G75	22	16	18	0	0	0
+243	parts	234	triangle	wild4	G1 G87 G3 * G87 G64 G75	52	51	51	0	1	2
+244	parts	234	triangle	missing4	G1 G87 G3 G87 G64 G75	14	13	13	0	0	0
+245	parts	234	triangle	extra5	G1 G87 G3 G296 * G87 G64 G75	21	15	17	0	0	0
+246	parts	234	triangle	wild5	G1 G87 G3 G296 * G64 G75	439	434	433	0	1	3
+247	parts	234	triangle	missing5	G1 G87 G3 G296 G64 G75	348	347	347	0	0	0
+248	parts	234	triangle	extra6	G1 G87 G3 G296 G87 * G64 G75	1	0	0	0	0	0
+249	parts	234	triangle	wild6	G1 G87 G3 G296 G87 * G75	51	50	50	0	1	2
+250	parts	234	triangle	missing6	G1 G87 G3 G296 G87 G75	2	2	2	0	0	0
+251	parts	234	triangle	extra7	G1 G87 G3 G296 G87 G64 * G75	1	0	0	0	0	0
+252	parts	234	triangle	wild7	G1 G87 G3 G296 G87 G64 *	58	46	46	0	1	2
+253	parts	234	triangle	missing7	G1 G87 G3 G296 G87 G64	59	9	8	0	1	2
+254	parts	234	triangle	extra8	G1 G87 G3 G296 G87 G64 G75 *	42	0	0	0	1	1
+255	parts	234	triangle	swap1	G87 G3 G296 G87 G64 G75 G1	27	0	0	0	0	0
+256	parts	234	triangle	swap2	G3 G296 G87 G64 G75 G1 G87	41	0	0	0	0	0
+257	parts	234	triangle	swap3	G296 G87 G64 G75 G1 G87 G3	102	0	0	0	0	0
+258	parts	234	triangle	swap4	G87 G64 G75 G1 G87 G3 G296	76	0	0	0	0	0
+259	parts	234	triangle	swap5	G64 G75 G1 G87 G3 G296 G87	47	0	0	0	0	0
+260	parts	234	triangle	swap6	G75 G1 G87 G3 G296 G87 G64	38	0	0	0	1	1
+261	parts	19+1+87	as_given	exact	G87 G3 G57 G8 G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+262	parts	19+1+87	as_given	extra1	* G87 G3 G57 G8 G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+263	parts	19+1+87	as_given	wild1	* G3 G57 G8 G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+264	parts	19+1+87	as_given	missing1	G3 G57 G8 G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+265	parts	19+1+87	as_given	extra2	G87 * G3 G57 G8 G8 G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+266	parts	19+1+87	as_given	wild2	G87 * G57 G8 G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+267	parts	19+1+87	as_given	missing2	G87 G57 G8 G8 G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+268	parts	19+1+87	as_given	extra3	G87 G3 * G57 G8 G8 G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+269	parts	19+1+87	as_given	wild3	G87 G3 * G8 G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+270	parts	19+1+87	as_given	missing3	G87 G3 G8 G8 G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+271	parts	19+1+87	as_given	extra4	G87 G3 G57 * G8 G8 G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+272	parts	19+1+87	as_given	wild4	G87 G3 G57 * G8 G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+273	parts	19+1+87	as_given	missing4	G87 G3 G57 G8 G9 G1 G87 G3 G87 G63	2	0	0	0	0	0
+274	parts	19+1+87	as_given	extra5	G87 G3 G57 G8 * G8 G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+275	parts	19+1+87	as_given	wild5	G87 G3 G57 G8 * G9 G1 G87 G3 G87 G63	1	0	0	0	0	0
+276	parts	19+1+87	as_given	missing5	G87 G3 G57 G8 G9 G1 G87 G3 G87 G63	2	0	0	0	0	0
+277	parts	19+1+87	as_given	extra6	G87 G3 G57 G8 G8 * G9 G1 G87 G3 G87 G63	0	0	0	0	0	0
+278	parts	19+1+87	as_given	wild6	G87 G3 G57 G8 G8 * G1 G87 G3 G87 G63	1	0	0	0	0	0
+279	parts	19+1+87	as_given	missing6	G87 G3 G57 G8 G8 G1 G87 G3 G87 G63	0	0	0	0	0	0
+280	parts	19+1+87	as_given	extra7	G87 G3 G57 G8 G8 G9 * G1 G87 G3 G87 G63	0	0	0	0	0	0
+281	parts	19+1+87	as_given	wild7	G87 G3 G57 G8 G8 G9 * G87 G3 G87 G63	1	0	0	0	0	0
+282	parts	19+1+87	as_given	missing7	G87 G3 G57 G8 G8 G9 G87 G3 G87 G63	0	0	0	0	0	0
+283	parts	19+1+87	as_given	extra8	G87 G3 G57 G8 G8 G9 G1 * G87 G3 G87 G63	0	0	0	0	0	0
+284	parts	19+1+87	as_given	wild8	G87 G3 G57 G8 G8 G9 G1 * G3 G87 G63	1	0	0	0	0	0
+285	parts	19+1+87	as_given	missing8	G87 G3 G57 G8 G8 G9 G1 G3 G87 G63	0	0	0	0	0	0
+286	parts	19+1+87	as_given	extra9	G87 G3 G57 G8 G8 G9 G1 G87 * G3 G87 G63	0	0	0	0	0	0
+287	parts	19+1+87	as_given	wild9	G87 G3 G57 G8 G8 G9 G1 G87 * G87 G63	1	0	0	0	0	0
+288	parts	19+1+87	as_given	missing9	G87 G3 G57 G8 G8 G9 G1 G87 G87 G63	0	0	0	0	0	0
+289	parts	19+1+87	as_given	extra10	G87 G3 G57 G8 G8 G9 G1 G87 G3 * G87 G63	0	0	0	0	0	0
+290	parts	19+1+87	as_given	wild10	G87 G3 G57 G8 G8 G9 G1 G87 G3 * G63	3	0	0	0	0	0
+291	parts	19+1+87	as_given	missing10	G87 G3 G57 G8 G8 G9 G1 G87 G3 G63	0	0	0	0	0	0
+292	parts	19+1+87	as_given	extra11	G87 G3 G57 G8 G8 G9 G1 G87 G3 G87 * G63	0	0	0	0	0	0
+293	parts	19+1+87	as_given	wild11	G87 G3 G57 G8 G8 G9 G1 G87 G3 G87 *	1	0	0	0	0	0
+294	parts	19+1+87	as_given	missing11	G87 G3 G57 G8 G8 G9 G1 G87 G3 G87	1	0	0	0	0	0
+295	parts	19+1+87	as_given	extra12	G87 G3 G57 G8 G8 G9 G1 G87 G3 G87 G63 *	1	0	0	0	0	0
+296	parts	19+1+87	as_given	swap1	G3 G57 G8 G8 G9 G1 G87 G3 G87 G63 G87	0	0	0	0	0	0
+297	parts	19+1+87	as_given	swap2	G57 G8 G8 G9 G1 G87 G3 G87 G63 G87 G3	3	0	0	0	0	0
+298	parts	19+1+87	as_given	swap3	G8 G8 G9 G1 G87 G3 G87 G63 G87 G3 G57	0	0	0	0	0	0
+299	parts	19+1+87	as_given	swap4	G8 G9 G1 G87 G3 G87 G63 G87 G3 G57 G8	0	0	0	0	0	0
+300	parts	19+1+87	as_given	swap5	G9 G1 G87 G3 G87 G63 G87 G3 G57 G8 G8	0	0	0	0	0	0
+301	parts	19+1+87	as_given	swap6	G1 G87 G3 G87 G63 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+302	parts	19+1+87	as_given	swap7	G87 G3 G87 G63 G87 G3 G57 G8 G8 G9 G1	0	0	0	0	0	0
+303	parts	19+1+87	as_given	swap8	G3 G87 G63 G87 G3 G57 G8 G8 G9 G1 G87	0	0	0	0	0	0
+304	parts	19+1+87	as_given	swap9	G87 G63 G87 G3 G57 G8 G8 G9 G1 G87 G3	2	0	0	0	0	0
+305	parts	19+1+87	as_given	swap10	G63 G87 G3 G57 G8 G8 G9 G1 G87 G3 G87	0	0	0	0	0	0
+306	parts	87+1+19	as_given	exact	G87 G3 G87 G63 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+307	parts	19+1+133	as_given	exact	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+308	parts	19+1+133	as_given	extra1	* G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+309	parts	19+1+133	as_given	wild1	* G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+310	parts	19+1+133	as_given	missing1	G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+311	parts	19+1+133	as_given	extra2	G87 * G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+312	parts	19+1+133	as_given	wild2	G87 * G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	2	0	0	0	0	0
+313	parts	19+1+133	as_given	missing2	G87 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+314	parts	19+1+133	as_given	extra3	G87 G3 * G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+315	parts	19+1+133	as_given	wild3	G87 G3 * G8 G8 G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+316	parts	19+1+133	as_given	missing3	G87 G3 G8 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+317	parts	19+1+133	as_given	extra4	G87 G3 G57 * G8 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+318	parts	19+1+133	as_given	wild4	G87 G3 G57 * G8 G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+319	parts	19+1+133	as_given	missing4	G87 G3 G57 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+320	parts	19+1+133	as_given	extra5	G87 G3 G57 G8 * G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+321	parts	19+1+133	as_given	wild5	G87 G3 G57 G8 * G9 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+322	parts	19+1+133	as_given	missing5	G87 G3 G57 G8 G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+323	parts	19+1+133	as_given	extra6	G87 G3 G57 G8 G8 * G9 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+324	parts	19+1+133	as_given	wild6	G87 G3 G57 G8 G8 * G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+325	parts	19+1+133	as_given	missing6	G87 G3 G57 G8 G8 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+326	parts	19+1+133	as_given	extra7	G87 G3 G57 G8 G8 G9 * G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+327	parts	19+1+133	as_given	wild7	G87 G3 G57 G8 G8 G9 * G87 G7 G2 G87 G63	1	0	0	0	0	0
+328	parts	19+1+133	as_given	missing7	G87 G3 G57 G8 G8 G9 G87 G7 G2 G87 G63	0	0	0	0	0	0
+329	parts	19+1+133	as_given	extra8	G87 G3 G57 G8 G8 G9 G1 * G87 G7 G2 G87 G63	0	0	0	0	0	0
+330	parts	19+1+133	as_given	wild8	G87 G3 G57 G8 G8 G9 G1 * G7 G2 G87 G63	1	0	0	0	0	0
+331	parts	19+1+133	as_given	missing8	G87 G3 G57 G8 G8 G9 G1 G7 G2 G87 G63	0	0	0	0	0	0
+332	parts	19+1+133	as_given	extra9	G87 G3 G57 G8 G8 G9 G1 G87 * G7 G2 G87 G63	0	0	0	0	0	0
+333	parts	19+1+133	as_given	wild9	G87 G3 G57 G8 G8 G9 G1 G87 * G2 G87 G63	1	0	0	0	0	0
+334	parts	19+1+133	as_given	missing9	G87 G3 G57 G8 G8 G9 G1 G87 G2 G87 G63	0	0	0	0	0	0
+335	parts	19+1+133	as_given	extra10	G87 G3 G57 G8 G8 G9 G1 G87 G7 * G2 G87 G63	0	0	0	0	0	0
+336	parts	19+1+133	as_given	wild10	G87 G3 G57 G8 G8 G9 G1 G87 G7 * G87 G63	1	0	0	0	0	0
+337	parts	19+1+133	as_given	missing10	G87 G3 G57 G8 G8 G9 G1 G87 G7 G87 G63	0	0	0	0	0	0
+338	parts	19+1+133	as_given	extra11	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 * G87 G63	0	0	0	0	0	0
+339	parts	19+1+133	as_given	wild11	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 * G63	1	0	0	0	0	0
+340	parts	19+1+133	as_given	missing11	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G63	0	0	0	0	0	0
+341	parts	19+1+133	as_given	extra12	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 * G63	0	0	0	0	0	0
+342	parts	19+1+133	as_given	wild12	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 *	1	0	0	0	0	0
+343	parts	19+1+133	as_given	missing12	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87	1	0	0	0	0	0
+344	parts	19+1+133	as_given	extra13	G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63 *	1	0	0	0	0	0
+345	parts	19+1+133	as_given	swap1	G3 G57 G8 G8 G9 G1 G87 G7 G2 G87 G63 G87	1	0	0	0	0	0
+346	parts	19+1+133	as_given	swap2	G57 G8 G8 G9 G1 G87 G7 G2 G87 G63 G87 G3	1	0	0	0	0	0
+347	parts	19+1+133	as_given	swap3	G8 G8 G9 G1 G87 G7 G2 G87 G63 G87 G3 G57	1	0	0	0	0	0
+348	parts	19+1+133	as_given	swap4	G8 G9 G1 G87 G7 G2 G87 G63 G87 G3 G57 G8	0	0	0	0	0	0
+349	parts	19+1+133	as_given	swap5	G9 G1 G87 G7 G2 G87 G63 G87 G3 G57 G8 G8	0	0	0	0	0	0
+350	parts	19+1+133	as_given	swap6	G1 G87 G7 G2 G87 G63 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+351	parts	19+1+133	as_given	swap7	G87 G7 G2 G87 G63 G87 G3 G57 G8 G8 G9 G1	0	0	0	0	0	0
+352	parts	19+1+133	as_given	swap8	G7 G2 G87 G63 G87 G3 G57 G8 G8 G9 G1 G87	0	0	0	0	0	0
+353	parts	19+1+133	as_given	swap9	G2 G87 G63 G87 G3 G57 G8 G8 G9 G1 G87 G7	0	0	0	0	0	0
+354	parts	19+1+133	as_given	swap10	G87 G63 G87 G3 G57 G8 G8 G9 G1 G87 G7 G2	0	0	0	0	0	0
+355	parts	19+1+133	as_given	swap11	G63 G87 G3 G57 G8 G8 G9 G1 G87 G7 G2 G87	1	0	0	0	0	0
+356	parts	133+1+19	as_given	exact	G87 G7 G2 G87 G63 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+357	parts	19+1+87ring	as_given	exact	G87 G3 G57 G8 G8 G9 G1 G87	53	0	0	0	0	0
+358	parts	13+1+133	as_given	exact	G57 G8 G8 G9 G1 G87 G7 G2 G87 G63	2	0	0	0	0	0
+359	parts	13+1+87	as_given	exact	G57 G8 G8 G9 G1 G87 G3 G87 G63	6	0	0	0	0	0
+360	parts	1+87+133	as_given	exact	G1 G87 G3 G87 G63 G87 G7 G2 G87 G63	1	0	0	0	0	0
+361	parts	1+133+87	as_given	exact	G1 G87 G7 G2 G87 G63 G87 G3 G87 G63	0	0	0	0	0	0
+362	parts	1+87+133+70	as_given	exact	G1 G87 G3 G87 G63 G87 G7 G2 G87 G63 G87 G3 G75	1	0	0	0	0	0
+363	parts	87+1+133	as_given	exact	G87 G3 G87 G63 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+364	parts	133+1+87	as_given	exact	G87 G7 G2 G87 G63 G1 G87 G3 G87 G63	0	0	0	0	0	0
+365	parts	234stem	as_given	exact	G3 G296 G87 G64 G75	209	27	27	0	1	5
+366	parts	133stem	as_given	exact	G7 G2 G87 G63	38	13	12	0	0	0
+367	parts	234tail	bare	exact	G54 G3 G296 G87 G64 G75	12	4	4	0	0	0
+368	parts	234tail	triangle	exact	G1 G54 G3 G296 G87 G64 G75	0	0	0	0	0	0
+369	parts	133cross	bare	exact	G87 G6 G87 G63	5	1	1	0	0	0
+370	parts	133cross	triangle	exact	G1 G87 G6 G87 G63	0	0	0	0	0	0
+371	parts	133marked	bare	exact	G87 G7 G5 G87 G63	0	0	0	0	0	0
+372	parts	133marked	triangle	exact	G1 G87 G7 G5 G87 G63	0	0	0	0	0	0
+373	parts	234collapsed	bare	exact	G87 G3 G87 G64 G75	48	26	26	0	0	0
+374	parts	234collapsed	triangle	exact	G1 G87 G3 G87 G64 G75	14	13	13	0	0	0
+375	parts	234doubled	as_given	exact	G1 G87 G3 G296 G87 G64 G75 G1 G87 G3 G296 G87 G64 G75	1	0	0	0	0	0
+376	parts	77rframe	as_given	exact	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+377	parts	77rframe	as_given	extra1	* G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+378	parts	77rframe	as_given	wild1	* G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+379	parts	77rframe	as_given	missing1	G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+380	parts	77rframe	as_given	extra2	G5 * G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+381	parts	77rframe	as_given	wild2	G5 * G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+382	parts	77rframe	as_given	missing2	G5 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+383	parts	77rframe	as_given	extra3	G5 G296 * G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+384	parts	77rframe	as_given	wild3	G5 G296 * G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+385	parts	77rframe	as_given	missing3	G5 G296 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+386	parts	77rframe	as_given	extra4	G5 G296 G64 * G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+387	parts	77rframe	as_given	wild4	G5 G296 G64 * G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+388	parts	77rframe	as_given	missing4	G5 G296 G64 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+389	parts	77rframe	as_given	extra5	G5 G296 G64 G75 * G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+390	parts	77rframe	as_given	wild5	G5 G296 G64 G75 * G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+391	parts	77rframe	as_given	missing5	G5 G296 G64 G75 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+392	parts	77rframe	as_given	extra6	G5 G296 G64 G75 G1 * G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+393	parts	77rframe	as_given	wild6	G5 G296 G64 G75 G1 * G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+394	parts	77rframe	as_given	missing6	G5 G296 G64 G75 G1 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+395	parts	77rframe	as_given	extra7	G5 G296 G64 G75 G1 G87 * G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+396	parts	77rframe	as_given	wild7	G5 G296 G64 G75 G1 G87 * G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+397	parts	77rframe	as_given	missing7	G5 G296 G64 G75 G1 G87 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+398	parts	77rframe	as_given	extra8	G5 G296 G64 G75 G1 G87 G3 * G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+399	parts	77rframe	as_given	wild8	G5 G296 G64 G75 G1 G87 G3 * G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+400	parts	77rframe	as_given	missing8	G5 G296 G64 G75 G1 G87 G3 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+401	parts	77rframe	as_given	extra9	G5 G296 G64 G75 G1 G87 G3 G87 * G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+402	parts	77rframe	as_given	wild9	G5 G296 G64 G75 G1 G87 G3 G87 * G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+403	parts	77rframe	as_given	missing9	G5 G296 G64 G75 G1 G87 G3 G87 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+404	parts	77rframe	as_given	extra10	G5 G296 G64 G75 G1 G87 G3 G87 G54 * G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+405	parts	77rframe	as_given	wild10	G5 G296 G64 G75 G1 G87 G3 G87 G54 * G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+406	parts	77rframe	as_given	missing10	G5 G296 G64 G75 G1 G87 G3 G87 G54 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+407	parts	77rframe	as_given	extra11	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 * G296 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+408	parts	77rframe	as_given	wild11	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 * G64 G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+409	parts	77rframe	as_given	missing11	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+410	parts	77rframe	as_given	extra12	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 * G64 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+411	parts	77rframe	as_given	wild12	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 * G75 G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+412	parts	77rframe	as_given	missing12	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+413	parts	77rframe	as_given	extra13	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 * G75 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+414	parts	77rframe	as_given	wild13	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 * G1 G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+415	parts	77rframe	as_given	missing13	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+416	parts	77rframe	as_given	extra14	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 * G1 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+417	parts	77rframe	as_given	wild14	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 * G87 G3 G57 G8 G8 G9	1	0	0	0	0	0
+418	parts	77rframe	as_given	missing14	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+419	parts	77rframe	as_given	extra15	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 * G87 G3 G57 G8 G8 G9	0	0	0	0	0	0
+420	parts	77rframe	as_given	wild15	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 * G3 G57 G8 G8 G9	1	0	0	0	0	0
+421	parts	77rframe	as_given	missing15	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G3 G57 G8 G8 G9	0	0	0	0	0	0
+422	parts	77rframe	as_given	extra16	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 * G3 G57 G8 G8 G9	0	0	0	0	0	0
+423	parts	77rframe	as_given	wild16	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 * G57 G8 G8 G9	1	0	0	0	0	0
+424	parts	77rframe	as_given	missing16	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G57 G8 G8 G9	0	0	0	0	0	0
+425	parts	77rframe	as_given	extra17	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 * G57 G8 G8 G9	0	0	0	0	0	0
+426	parts	77rframe	as_given	wild17	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 * G8 G8 G9	1	0	0	0	0	0
+427	parts	77rframe	as_given	missing17	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G8 G8 G9	0	0	0	0	0	0
+428	parts	77rframe	as_given	extra18	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 * G8 G8 G9	0	0	0	0	0	0
+429	parts	77rframe	as_given	wild18	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 * G8 G9	1	0	0	0	0	0
+430	parts	77rframe	as_given	missing18	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G9	0	0	0	0	0	0
+431	parts	77rframe	as_given	extra19	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 * G8 G9	0	0	0	0	0	0
+432	parts	77rframe	as_given	wild19	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 * G9	1	0	0	0	0	0
+433	parts	77rframe	as_given	missing19	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G9	0	0	0	0	0	0
+434	parts	77rframe	as_given	extra20	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 * G9	0	0	0	0	0	0
+435	parts	77rframe	as_given	wild20	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 *	1	0	0	0	0	0
+436	parts	77rframe	as_given	missing20	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8	1	0	0	0	0	0
+437	parts	77rframe	as_given	extra21	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 *	1	0	0	0	0	0
+438	parts	77rframe	as_given	swap1	G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5	1	0	0	0	0	0
+439	parts	77rframe	as_given	swap2	G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296	1	0	0	0	0	0
+440	parts	77rframe	as_given	swap3	G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64	0	0	0	0	0	0
+441	parts	77rframe	as_given	swap4	G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75	0	0	0	0	0	0
+442	parts	77rframe	as_given	swap5	G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1	0	0	0	0	0	0
+443	parts	77rframe	as_given	swap6	G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87	0	0	0	0	0	0
+444	parts	77rframe	as_given	swap7	G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3	0	0	0	0	0	0
+445	parts	77rframe	as_given	swap8	G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87	0	0	0	0	0	0
+446	parts	77rframe	as_given	swap9	G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54	0	0	0	0	0	0
+447	parts	77rframe	as_given	swap10	G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5	0	0	0	0	0	0
+448	parts	77rframe	as_given	swap11	G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296	0	0	0	0	0	0
+449	parts	77rframe	as_given	swap12	G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64	0	0	0	0	0	0
+450	parts	77rframe	as_given	swap13	G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75	0	0	0	0	0	0
+451	parts	77rframe	as_given	swap14	G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1	0	0	0	0	0	0
+452	parts	77rframe	as_given	swap15	G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87	0	0	0	0	0	0
+453	parts	77rframe	as_given	swap16	G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3	0	0	0	0	0	0
+454	parts	77rframe	as_given	swap17	G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57	0	0	0	0	0	0
+455	parts	77rframe	as_given	swap18	G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8	0	0	0	0	0	0
+456	parts	77rframe	as_given	swap19	G9 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G57 G8 G8	0	0	0	0	0	0
+457	parts	77rreverse	as_given	exact	G5 G296 G64 G75 G1 G87 G3 G57 G8 G8 G9 G5 G296 G64 G75 G1 G87 G3 G87 G54	0	0	0	0	0	0
+458	parts	77rshort	as_given	exact	G5 G296 G64 G75 G1 G87	305	0	0	0	0	0
+459	whole	19	bare	exact	G87 G3 G13.2	748	342	341	0	2	0
+460	whole	19	bare	extra1	* G87 G3 G13.2	726	370	370	0	2	0
+461	whole	19	bare	wild1	* G3 G13.2	1101	507	508	0	2	0
+462	whole	19	bare	missing1	G3 G13.2	1114	110	107	0	2	0
+463	whole	19	bare	extra2	G87 * G3 G13.2	95	35	34	0	0	0
+464	whole	19	bare	wild2	G87 * G13.2	1505	526	526	1	8	4
+465	whole	19	bare	missing2	G87 G13.2	111	34	35	0	2	2
+466	whole	19	bare	extra3	G87 G3 * G13.2	34	15	15	0	0	0
+467	whole	19	bare	wild3	G87 G3 *	10184	814	803	9	68	22
+468	whole	19	bare	missing3	G87 G3	10187	16	12	9	68	22
+469	whole	19	bare	extra4	G87 G3 G13.2 *	693	2	2	0	2	0
+470	whole	19	bare	swap1	G3 G13.2 G87	345	0	0	0	1	0
+471	whole	19	bare	swap2	G13.2 G87 G3	623	0	0	0	6	0
+472	whole	19	triangle	exact	G1 G87 G3 G13.2	342	336	335	0	0	0
+473	whole	19	triangle	extra1	* G1 G87 G3 G13.2	309	2	2	0	0	0
+474	whole	19	triangle	wild1	* G87 G3 G13.2	726	370	370	0	2	0
+475	whole	19	triangle	missing1	G87 G3 G13.2	748	342	341	0	2	0
+476	whole	19	triangle	extra2	G1 * G87 G3 G13.2	1	1	1	0	0	0
+477	whole	19	triangle	wild2	G1 * G3 G13.2	344	338	337	0	0	0
+478	whole	19	triangle	missing2	G1 G3 G13.2	2	2	2	0	0	0
+479	whole	19	triangle	extra3	G1 G87 * G3 G13.2	5	4	4	0	0	0
+480	whole	19	triangle	wild3	G1 G87 * G13.2	401	386	386	0	0	0
+481	whole	19	triangle	missing3	G1 G87 G13.2	23	21	21	0	0	0
+482	whole	19	triangle	extra4	G1 G87 G3 * G13.2	9	5	6	0	0	0
+483	whole	19	triangle	wild4	G1 G87 G3 *	4219	845	842	2	14	13
+484	whole	19	triangle	missing4	G1 G87 G3	4221	10	8	2	14	13
+485	whole	19	triangle	extra5	G1 G87 G3 G13.2 *	325	0	0	0	0	0
+486	whole	19	triangle	swap1	G87 G3 G13.2 G1	52	0	0	0	0	0
+487	whole	19	triangle	swap2	G3 G13.2 G1 G87	77	0	0	0	0	0
+488	whole	19	triangle	swap3	G13.2 G1 G87 G3	190	0	0	0	1	2
+489	whole	70	bare	exact	G87 G3 G75	655	224	221	2	2	1
+490	whole	70	bare	extra1	* G87 G3 G75	624	316	320	2	2	1
+491	whole	70	bare	wild1	* G3 G75	1180	343	339	2	3	3
+492	whole	70	bare	missing1	G3 G75	1184	73	58	2	3	3
+493	whole	70	bare	extra2	G87 * G3 G75	70	24	24	0	0	0
+494	whole	70	bare	wild2	G87 * G75	2585	403	397	4	19	17
+495	whole	70	bare	missing2	G87 G75	177	11	11	0	3	0
+496	whole	70	bare	extra3	G87 G3 * G75	740	244	243	1	3	4
+497	whole	70	bare	wild3	G87 G3 *	10184	814	803	9	68	22
+498	whole	70	bare	missing3	G87 G3	10187	16	12	9	68	22
+499	whole	70	bare	extra4	G87 G3 G75 *	522	6	5	2	2	0
+500	whole	70	bare	swap1	G3 G75 G87	184	0	0	0	1	0
+501	whole	70	bare	swap2	G75 G87 G3	1756	0	0	1	8	6
+502	whole	70	triangle	exact	G1 G87 G3 G75	232	221	222	0	1	0
+503	whole	70	triangle	extra1	* G1 G87 G3 G75	223	1	1	0	1	0
+504	whole	70	triangle	wild1	* G87 G3 G75	624	316	320	2	2	1
+505	whole	70	triangle	missing1	G87 G3 G75	655	224	221	2	2	1
+506	whole	70	triangle	extra2	G1 * G87 G3 G75	0	0	0	0	0	0
+507	whole	70	triangle	wild2	G1 * G3 G75	237	226	227	0	1	0
+508	whole	70	triangle	missing2	G1 G3 G75	0	0	0	0	0	0
+509	whole	70	triangle	extra3	G1 G87 * G3 G75	7	6	7	0	0	0
+510	whole	70	triangle	wild3	G1 G87 * G75	300	276	276	0	1	0
+511	whole	70	triangle	missing3	G1 G87 G75	14	8	9	0	0	0
+512	whole	70	triangle	extra4	G1 G87 G3 * G75	327	298	297	1	0	3
+513	whole	70	triangle	wild4	G1 G87 G3 *	4219	845	842	2	14	13
+514	whole	70	triangle	missing4	G1 G87 G3	4221	10	8	2	14	13
+515	whole	70	triangle	extra5	G1 G87 G3 G75 *	188	3	1	0	1	0
+516	whole	70	triangle	swap1	G87 G3 G75 G1	49	0	0	0	0	0
+517	whole	70	triangle	swap2	G3 G75 G1 G87	109	0	0	0	0	1
+518	whole	70	triangle	swap3	G75 G1 G87 G3	2775	0	0	0	6	4
+519	whole	87	bare	exact	G87 G3 G87 G63	145	45	43	0	4	0
+520	whole	87	bare	extra1	* G87 G3 G87 G63	125	64	65	0	4	0
+521	whole	87	bare	wild1	* G3 G87 G63	238	76	74	0	7	1
+522	whole	87	bare	missing1	G3 G87 G63	264	53	53	0	7	1
+523	whole	87	bare	extra2	G87 * G3 G87 G63	17	1	1	0	2	0
+524	whole	87	bare	wild2	G87 * G87 G63	503	104	101	0	11	4
+525	whole	87	bare	missing2	G87 G87 G63	35	4	4	0	3	1
+526	whole	87	bare	extra3	G87 G3 * G87 G63	228	108	106	0	6	3
+527	whole	87	bare	wild3	G87 G3 * G63	832	351	348	0	5	1
+528	whole	87	bare	missing3	G87 G3 G63	2	1	1	0	0	0
+529	whole	87	bare	extra4	G87 G3 G87 * G63	13	3	3	0	1	0
+530	whole	87	bare	wild4	G87 G3 G87 *	802	219	213	0	11	0
+531	whole	87	bare	missing4	G87 G3 G87	804	23	21	0	11	0
+532	whole	87	bare	extra5	G87 G3 G87 G63 *	139	10	9	0	4	0
+533	whole	87	bare	swap1	G3 G87 G63 G87	64	0	0	0	2	0
+534	whole	87	bare	swap2	G87 G63 G87 G3	198	0	0	0	3	0
+535	whole	87	bare	swap3	G63 G87 G3 G87	64	0	0	0	1	0
+536	whole	87	triangle	exact	G1 G87 G3 G87 G63	62	55	55	0	0	0
+537	whole	87	triangle	extra1	* G1 G87 G3 G87 G63	46	1	1	0	0	0
+538	whole	87	triangle	wild1	* G87 G3 G87 G63	125	64	65	0	4	0
+539	whole	87	triangle	missing1	G87 G3 G87 G63	145	45	43	0	4	0
+540	whole	87	triangle	extra2	G1 * G87 G3 G87 G63	0	0	0	0	0	0
+541	whole	87	triangle	wild2	G1 * G3 G87 G63	65	58	58	0	0	0
+542	whole	87	triangle	missing2	G1 G3 G87 G63	1	0	0	0	0	0
+543	whole	87	triangle	extra3	G1 G87 * G3 G87 G63	0	0	0	0	0	0
+544	whole	87	triangle	wild3	G1 G87 * G87 G63	77	64	64	0	0	0
+545	whole	87	triangle	missing3	G1 G87 G87 G63	12	10	10	0	0	1
+546	whole	87	triangle	extra4	G1 G87 G3 * G87 G63	79	62	62	0	1	3
+547	whole	87	triangle	wild4	G1 G87 G3 * G63	304	268	267	0	0	1
+548	whole	87	triangle	missing4	G1 G87 G3 G63	1	0	0	0	0	0
+549	whole	87	triangle	extra5	G1 G87 G3 G87 * G63	4	2	2	0	0	0
+550	whole	87	triangle	wild5	G1 G87 G3 G87 *	291	203	202	0	3	0
+551	whole	87	triangle	missing5	G1 G87 G3 G87	291	13	10	0	3	0
+552	whole	87	triangle	extra6	G1 G87 G3 G87 G63 *	60	0	0	0	0	0
+553	whole	87	triangle	swap1	G87 G3 G87 G63 G1	3	0	0	0	0	0
+554	whole	87	triangle	swap2	G3 G87 G63 G1 G87	8	0	0	0	0	0
+555	whole	87	triangle	swap3	G87 G63 G1 G87 G3	67	0	0	0	1	1
+556	whole	87	triangle	swap4	G63 G1 G87 G3 G87	15	0	0	0	1	0
+557	whole	133	bare	exact	G87 G7 G2 G87 G63	17	8	7	0	0	0
+558	whole	133	bare	extra1	* G87 G7 G2 G87 G63	15	2	2	0	0	0
+559	whole	133	bare	wild1	* G7 G2 G87 G63	29	12	11	0	0	0
+560	whole	133	bare	missing1	G7 G2 G87 G63	38	13	12	0	0	0
+561	whole	133	bare	extra2	G87 * G7 G2 G87 G63	3	1	1	0	0	0
+562	whole	133	bare	wild2	G87 * G2 G87 G63	205	47	46	0	5	0
+563	whole	133	bare	missing2	G87 G2 G87 G63	22	5	5	0	0	1
+564	whole	133	bare	extra3	G87 G7 * G2 G87 G63	0	0	0	0	0	0
+565	whole	133	bare	wild3	G87 G7 * G87 G63	20	9	8	0	0	0
+566	whole	133	bare	missing3	G87 G7 G87 G63	22	7	7	0	0	0
+567	whole	133	bare	extra4	G87 G7 G2 * G87 G63	6	3	3	0	0	0
+568	whole	133	bare	wild4	G87 G7 G2 * G63	33	14	13	0	0	0
+569	whole	133	bare	missing4	G87 G7 G2 G63	5	2	2	0	0	0
+570	whole	133	bare	extra5	G87 G7 G2 G87 * G63	1	0	0	0	0	0
+571	whole	133	bare	wild5	G87 G7 G2 G87 *	50	19	18	0	0	0
+572	whole	133	bare	missing5	G87 G7 G2 G87	50	0	0	0	0	0
+573	whole	133	bare	extra6	G87 G7 G2 G87 G63 *	16	1	1	0	0	0
+574	whole	133	bare	swap1	G7 G2 G87 G63 G87	12	0	0	0	0	0
+575	whole	133	bare	swap2	G2 G87 G63 G87 G7	5	0	0	0	0	0
+576	whole	133	bare	swap3	G87 G63 G87 G7 G2	9	0	0	0	0	0
+577	whole	133	bare	swap4	G63 G87 G7 G2 G87	5	0	0	0	0	0
+578	whole	133	triangle	exact	G1 G87 G7 G2 G87 G63	3	2	2	0	0	0
+579	whole	133	triangle	extra1	* G1 G87 G7 G2 G87 G63	3	0	0	0	0	0
+580	whole	133	triangle	wild1	* G87 G7 G2 G87 G63	15	2	2	0	0	0
+581	whole	133	triangle	missing1	G87 G7 G2 G87 G63	17	8	7	0	0	0
+582	whole	133	triangle	extra2	G1 * G87 G7 G2 G87 G63	0	0	0	0	0	0
+583	whole	133	triangle	wild2	G1 * G7 G2 G87 G63	3	2	2	0	0	0
+584	whole	133	triangle	missing2	G1 G7 G2 G87 G63	0	0	0	0	0	0
+585	whole	133	triangle	extra3	G1 G87 * G7 G2 G87 G63	0	0	0	0	0	0
+586	whole	133	triangle	wild3	G1 G87 * G2 G87 G63	32	28	28	0	0	0
+587	whole	133	triangle	missing3	G1 G87 G2 G87 G63	0	0	0	0	0	0
+588	whole	133	triangle	extra4	G1 G87 G7 * G2 G87 G63	0	0	0	0	0	0
+589	whole	133	triangle	wild4	G1 G87 G7 * G87 G63	4	2	2	0	0	0
+590	whole	133	triangle	missing4	G1 G87 G7 G87 G63	4	4	4	0	0	0
+591	whole	133	triangle	extra5	G1 G87 G7 G2 * G87 G63	3	3	3	0	0	0
+592	whole	133	triangle	wild5	G1 G87 G7 G2 * G63	10	6	6	0	0	0
+593	whole	133	triangle	missing5	G1 G87 G7 G2 G63	1	0	0	0	0	0
+594	whole	133	triangle	extra6	G1 G87 G7 G2 G87 * G63	1	0	0	0	0	0
+595	whole	133	triangle	wild6	G1 G87 G7 G2 G87 *	13	9	9	0	0	0
+596	whole	133	triangle	missing6	G1 G87 G7 G2 G87	13	1	1	0	0	0
+597	whole	133	triangle	extra7	G1 G87 G7 G2 G87 G63 *	3	0	0	0	0	0
+598	whole	133	triangle	swap1	G87 G7 G2 G87 G63 G1	1	0	0	0	0	0
+599	whole	133	triangle	swap2	G7 G2 G87 G63 G1 G87	4	0	0	0	0	0
+600	whole	133	triangle	swap3	G2 G87 G63 G1 G87 G7	1	0	0	0	0	0
+601	whole	133	triangle	swap4	G87 G63 G1 G87 G7 G2	4	0	0	0	0	0
+602	whole	133	triangle	swap5	G63 G1 G87 G7 G2 G87	3	0	0	0	0	0
+603	whole	177	bare	exact	G87 G3 G87 G54	407	148	144	0	3	0
+604	whole	177	bare	extra1	* G87 G3 G87 G54	364	154	155	0	3	0
+605	whole	177	bare	wild1	* G3 G87 G54	569	195	188	1	5	2
+606	whole	177	bare	missing1	G3 G87 G54	623	80	80	1	5	2
+607	whole	177	bare	extra2	G87 * G3 G87 G54	35	3	3	0	2	0
+608	whole	177	bare	wild2	G87 * G87 G54	957	202	197	0	15	1
+609	whole	177	bare	missing2	G87 G87 G54	50	0	0	0	2	2
+610	whole	177	bare	extra3	G87 G3 * G87 G54	435	151	149	0	17	3
+611	whole	177	bare	wild3	G87 G3 * G54	1286	475	469	1	6	1
+612	whole	177	bare	missing3	G87 G3 G54	25	2	2	0	0	0
+613	whole	177	bare	extra4	G87 G3 G87 * G54	8	0	0	0	0	0
+614	whole	177	bare	wild4	G87 G3 G87 *	802	219	213	0	11	0
+615	whole	177	bare	missing4	G87 G3 G87	804	23	21	0	11	0
+616	whole	177	bare	extra5	G87 G3 G87 G54 *	386	13	12	0	3	0
+617	whole	177	bare	swap1	G3 G87 G54 G87	97	0	0	0	2	0
+618	whole	177	bare	swap2	G87 G54 G87 G3	307	0	0	0	13	1
+619	whole	177	bare	swap3	G54 G87 G3 G87	49	0	0	0	2	0
+620	whole	177	triangle	exact	G1 G87 G3 G87 G54	155	135	135	0	1	0
+621	whole	177	triangle	extra1	* G1 G87 G3 G87 G54	134	0	0	0	1	0
+622	whole	177	triangle	wild1	* G87 G3 G87 G54	364	154	155	0	3	0
+623	whole	177	triangle	missing1	G87 G3 G87 G54	407	148	144	0	3	0
+624	whole	177	triangle	extra2	G1 * G87 G3 G87 G54	0	0	0	0	0	0
+625	whole	177	triangle	wild2	G1 * G3 G87 G54	155	135	135	0	1	0
+626	whole	177	triangle	missing2	G1 G3 G87 G54	4	2	2	0	0	1
+627	whole	177	triangle	extra3	G1 G87 * G3 G87 G54	3	2	2	0	0	0
+628	whole	177	triangle	wild3	G1 G87 * G87 G54	196	160	158	0	2	0
+629	whole	177	triangle	missing3	G1 G87 G87 G54	10	4	4	0	0	1
+630	whole	177	triangle	extra4	G1 G87 G3 * G87 G54	164	92	92	0	5	2
+631	whole	177	triangle	wild4	G1 G87 G3 * G54	490	401	401	0	1	1
+632	whole	177	triangle	missing4	G1 G87 G3 G54	14	12	12	0	0	0
+633	whole	177	triangle	extra5	G1 G87 G3 G87 * G54	4	0	0	0	0	0
+634	whole	177	triangle	wild5	G1 G87 G3 G87 *	291	203	202	0	3	0
+635	whole	177	triangle	missing5	G1 G87 G3 G87	291	13	10	0	3	0
+636	whole	177	triangle	extra6	G1 G87 G3 G87 G54 *	155	4	5	0	1	0
+637	whole	177	triangle	swap1	G87 G3 G87 G54 G1	20	0	0	0	0	0
+638	whole	177	triangle	swap2	G3 G87 G54 G1 G87	25	0	0	0	0	0
+639	whole	177	triangle	swap3	G87 G54 G1 G87 G3	195	0	0	0	4	4
+640	whole	177	triangle	swap4	G54 G1 G87 G3 G87	30	0	0	0	1	0
+641	whole	234	bare	exact	G87 G3 G296 G87 G64 G75	133	78	77	0	1	4
+642	whole	234	bare	extra1	* G87 G3 G296 G87 G64 G75	118	49	49	0	1	4
+643	whole	234	bare	wild1	* G3 G296 G87 G64 G75	208	114	113	0	1	4
+644	whole	234	bare	missing1	G3 G296 G87 G64 G75	209	27	27	0	1	5
+645	whole	234	bare	extra2	G87 * G3 G296 G87 G64 G75	11	4	5	0	0	0
+646	whole	234	bare	wild2	G87 * G296 G87 G64 G75	150	84	83	0	1	5
+647	whole	234	bare	missing2	G87 G296 G87 G64 G75	1	0	0	0	0	0
+648	whole	234	bare	extra3	G87 G3 * G296 G87 G64 G75	63	29	29	0	0	0
+649	whole	234	bare	wild3	G87 G3 * G87 G64 G75	157	88	87	0	1	5
+650	whole	234	bare	missing3	G87 G3 G87 G64 G75	48	26	26	0	0	0
+651	whole	234	bare	extra4	G87 G3 G296 * G87 G64 G75	59	26	26	0	0	0
+652	whole	234	bare	wild4	G87 G3 G296 * G64 G75	773	302	300	0	1	5
+653	whole	234	bare	missing4	G87 G3 G296 G64 G75	649	280	278	0	0	0
+654	whole	234	bare	extra5	G87 G3 G296 G87 * G64 G75	6	4	4	0	1	0
+655	whole	234	bare	wild5	G87 G3 G296 G87 * G75	163	88	88	0	2	4
+656	whole	234	bare	missing5	G87 G3 G296 G87 G75	7	4	4	0	0	0
+657	whole	234	bare	extra6	G87 G3 G296 G87 G64 * G75	6	1	1	0	0	0
+658	whole	234	bare	wild6	G87 G3 G296 G87 G64 *	203	89	88	0	2	4
+659	whole	234	bare	missing6	G87 G3 G296 G87 G64	207	9	9	0	2	4
+660	whole	234	bare	extra7	G87 G3 G296 G87 G64 G75 *	110	1	1	0	1	3
+661	whole	234	bare	swap1	G3 G296 G87 G64 G75 G87	44	0	0	0	0	1
+662	whole	234	bare	swap2	G296 G87 G64 G75 G87 G3	84	0	0	0	0	2
+663	whole	234	bare	swap3	G87 G64 G75 G87 G3 G296	60	0	0	0	0	0
+664	whole	234	bare	swap4	G64 G75 G87 G3 G296 G87	60	0	0	0	0	0
+665	whole	234	bare	swap5	G75 G87 G3 G296 G87 G64	49	0	0	0	0	2
+666	whole	234	triangle	exact	G1 G87 G3 G296 G87 G64 G75	45	45	45	0	1	2
+667	whole	234	triangle	extra1	* G1 G87 G3 G296 G87 G64 G75	43	0	0	0	1	2
+668	whole	234	triangle	wild1	* G87 G3 G296 G87 G64 G75	118	49	49	0	1	4
+669	whole	234	triangle	missing1	G87 G3 G296 G87 G64 G75	133	78	77	0	1	4
+670	whole	234	triangle	extra2	G1 * G87 G3 G296 G87 G64 G75	1	0	0	0	0	0
+671	whole	234	triangle	wild2	G1 * G3 G296 G87 G64 G75	46	46	46	0	1	2
+672	whole	234	triangle	missing2	G1 G3 G296 G87 G64 G75	1	1	1	0	0	0
+673	whole	234	triangle	extra3	G1 G87 * G3 G296 G87 G64 G75	0	0	0	0	0	0
+674	whole	234	triangle	wild3	G1 G87 * G296 G87 G64 G75	50	50	50	0	1	3
+675	whole	234	triangle	missing3	G1 G87 G296 G87 G64 G75	0	0	0	0	0	0
+676	whole	234	triangle	extra4	G1 G87 G3 * G296 G87 G64 G75	22	16	18	0	0	0
+677	whole	234	triangle	wild4	G1 G87 G3 * G87 G64 G75	54	51	51	0	1	2
+678	whole	234	triangle	missing4	G1 G87 G3 G87 G64 G75	14	13	13	0	0	0
+679	whole	234	triangle	extra5	G1 G87 G3 G296 * G87 G64 G75	21	15	17	0	0	0
+680	whole	234	triangle	wild5	G1 G87 G3 G296 * G64 G75	439	434	433	0	1	3
+681	whole	234	triangle	missing5	G1 G87 G3 G296 G64 G75	348	347	347	0	0	0
+682	whole	234	triangle	extra6	G1 G87 G3 G296 G87 * G64 G75	1	0	0	0	0	0
+683	whole	234	triangle	wild6	G1 G87 G3 G296 G87 * G75	51	50	50	0	1	2
+684	whole	234	triangle	missing6	G1 G87 G3 G296 G87 G75	2	2	2	0	0	0
+685	whole	234	triangle	extra7	G1 G87 G3 G296 G87 G64 * G75	1	0	0	0	0	0
+686	whole	234	triangle	wild7	G1 G87 G3 G296 G87 G64 *	58	46	47	0	1	2
+687	whole	234	triangle	missing7	G1 G87 G3 G296 G87 G64	59	9	8	0	1	2
+688	whole	234	triangle	extra8	G1 G87 G3 G296 G87 G64 G75 *	42	0	0	0	1	1
+689	whole	234	triangle	swap1	G87 G3 G296 G87 G64 G75 G1	27	0	0	0	0	0
+690	whole	234	triangle	swap2	G3 G296 G87 G64 G75 G1 G87	41	0	0	0	0	0
+691	whole	234	triangle	swap3	G296 G87 G64 G75 G1 G87 G3	102	0	0	0	0	0
+692	whole	234	triangle	swap4	G87 G64 G75 G1 G87 G3 G296	76	0	0	0	0	0
+693	whole	234	triangle	swap5	G64 G75 G1 G87 G3 G296 G87	47	0	0	0	0	0
+694	whole	234	triangle	swap6	G75 G1 G87 G3 G296 G87 G64	38	0	0	0	1	1
+695	whole	19+1+87	as_given	exact	G87 G3 G13.2 G1 G87 G3 G87 G63	1	0	0	0	0	0
+696	whole	19+1+87	as_given	extra1	* G87 G3 G13.2 G1 G87 G3 G87 G63	1	0	0	0	0	0
+697	whole	19+1+87	as_given	wild1	* G3 G13.2 G1 G87 G3 G87 G63	1	0	0	0	0	0
+698	whole	19+1+87	as_given	missing1	G3 G13.2 G1 G87 G3 G87 G63	1	0	0	0	0	0
+699	whole	19+1+87	as_given	extra2	G87 * G3 G13.2 G1 G87 G3 G87 G63	0	0	0	0	0	0
+700	whole	19+1+87	as_given	wild2	G87 * G13.2 G1 G87 G3 G87 G63	1	0	0	0	0	0
+701	whole	19+1+87	as_given	missing2	G87 G13.2 G1 G87 G3 G87 G63	0	0	0	0	0	0
+702	whole	19+1+87	as_given	extra3	G87 G3 * G13.2 G1 G87 G3 G87 G63	0	0	0	0	0	0
+703	whole	19+1+87	as_given	wild3	G87 G3 * G1 G87 G3 G87 G63	3	0	0	0	0	0
+704	whole	19+1+87	as_given	missing3	G87 G3 G1 G87 G3 G87 G63	0	0	0	0	0	0
+705	whole	19+1+87	as_given	extra4	G87 G3 G13.2 * G1 G87 G3 G87 G63	0	0	0	0	0	0
+706	whole	19+1+87	as_given	wild4	G87 G3 G13.2 * G87 G3 G87 G63	1	0	0	0	0	0
+707	whole	19+1+87	as_given	missing4	G87 G3 G13.2 G87 G3 G87 G63	0	0	0	0	0	0
+708	whole	19+1+87	as_given	extra5	G87 G3 G13.2 G1 * G87 G3 G87 G63	0	0	0	0	0	0
+709	whole	19+1+87	as_given	wild5	G87 G3 G13.2 G1 * G3 G87 G63	1	0	0	0	0	0
+710	whole	19+1+87	as_given	missing5	G87 G3 G13.2 G1 G3 G87 G63	0	0	0	0	0	0
+711	whole	19+1+87	as_given	extra6	G87 G3 G13.2 G1 G87 * G3 G87 G63	0	0	0	0	0	0
+712	whole	19+1+87	as_given	wild6	G87 G3 G13.2 G1 G87 * G87 G63	1	0	0	0	0	0
+713	whole	19+1+87	as_given	missing6	G87 G3 G13.2 G1 G87 G87 G63	0	0	0	0	0	0
+714	whole	19+1+87	as_given	extra7	G87 G3 G13.2 G1 G87 G3 * G87 G63	1	0	0	0	0	0
+715	whole	19+1+87	as_given	wild7	G87 G3 G13.2 G1 G87 G3 * G63	3	0	0	0	0	0
+716	whole	19+1+87	as_given	missing7	G87 G3 G13.2 G1 G87 G3 G63	0	0	0	0	0	0
+717	whole	19+1+87	as_given	extra8	G87 G3 G13.2 G1 G87 G3 G87 * G63	0	0	0	0	0	0
+718	whole	19+1+87	as_given	wild8	G87 G3 G13.2 G1 G87 G3 G87 *	1	0	0	0	0	0
+719	whole	19+1+87	as_given	missing8	G87 G3 G13.2 G1 G87 G3 G87	1	0	0	0	0	0
+720	whole	19+1+87	as_given	extra9	G87 G3 G13.2 G1 G87 G3 G87 G63 *	1	0	0	0	0	0
+721	whole	19+1+87	as_given	swap1	G3 G13.2 G1 G87 G3 G87 G63 G87	0	0	0	0	0	0
+722	whole	19+1+87	as_given	swap2	G13.2 G1 G87 G3 G87 G63 G87 G3	3	0	0	0	0	0
+723	whole	19+1+87	as_given	swap3	G1 G87 G3 G87 G63 G87 G3 G13.2	1	0	0	0	0	0
+724	whole	19+1+87	as_given	swap4	G87 G3 G87 G63 G87 G3 G13.2 G1	0	0	0	0	0	0
+725	whole	19+1+87	as_given	swap5	G3 G87 G63 G87 G3 G13.2 G1 G87	0	0	0	0	0	0
+726	whole	19+1+87	as_given	swap6	G87 G63 G87 G3 G13.2 G1 G87 G3	2	0	0	0	0	0
+727	whole	19+1+87	as_given	swap7	G63 G87 G3 G13.2 G1 G87 G3 G87	0	0	0	0	0	0
+728	whole	87+1+19	as_given	exact	G87 G3 G87 G63 G1 G87 G3 G13.2	0	0	0	0	0	0
+729	whole	19+1+133	as_given	exact	G87 G3 G13.2 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+730	whole	19+1+133	as_given	extra1	* G87 G3 G13.2 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+731	whole	19+1+133	as_given	wild1	* G3 G13.2 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+732	whole	19+1+133	as_given	missing1	G3 G13.2 G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+733	whole	19+1+133	as_given	extra2	G87 * G3 G13.2 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+734	whole	19+1+133	as_given	wild2	G87 * G13.2 G1 G87 G7 G2 G87 G63	2	0	0	0	0	0
+735	whole	19+1+133	as_given	missing2	G87 G13.2 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+736	whole	19+1+133	as_given	extra3	G87 G3 * G13.2 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+737	whole	19+1+133	as_given	wild3	G87 G3 * G1 G87 G7 G2 G87 G63	1	0	0	0	0	0
+738	whole	19+1+133	as_given	missing3	G87 G3 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+739	whole	19+1+133	as_given	extra4	G87 G3 G13.2 * G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+740	whole	19+1+133	as_given	wild4	G87 G3 G13.2 * G87 G7 G2 G87 G63	1	0	0	0	0	0
+741	whole	19+1+133	as_given	missing4	G87 G3 G13.2 G87 G7 G2 G87 G63	0	0	0	0	0	0
+742	whole	19+1+133	as_given	extra5	G87 G3 G13.2 G1 * G87 G7 G2 G87 G63	0	0	0	0	0	0
+743	whole	19+1+133	as_given	wild5	G87 G3 G13.2 G1 * G7 G2 G87 G63	1	0	0	0	0	0
+744	whole	19+1+133	as_given	missing5	G87 G3 G13.2 G1 G7 G2 G87 G63	0	0	0	0	0	0
+745	whole	19+1+133	as_given	extra6	G87 G3 G13.2 G1 G87 * G7 G2 G87 G63	0	0	0	0	0	0
+746	whole	19+1+133	as_given	wild6	G87 G3 G13.2 G1 G87 * G2 G87 G63	1	0	0	0	0	0
+747	whole	19+1+133	as_given	missing6	G87 G3 G13.2 G1 G87 G2 G87 G63	0	0	0	0	0	0
+748	whole	19+1+133	as_given	extra7	G87 G3 G13.2 G1 G87 G7 * G2 G87 G63	0	0	0	0	0	0
+749	whole	19+1+133	as_given	wild7	G87 G3 G13.2 G1 G87 G7 * G87 G63	1	0	0	0	0	0
+750	whole	19+1+133	as_given	missing7	G87 G3 G13.2 G1 G87 G7 G87 G63	0	0	0	0	0	0
+751	whole	19+1+133	as_given	extra8	G87 G3 G13.2 G1 G87 G7 G2 * G87 G63	0	0	0	0	0	0
+752	whole	19+1+133	as_given	wild8	G87 G3 G13.2 G1 G87 G7 G2 * G63	1	0	0	0	0	0
+753	whole	19+1+133	as_given	missing8	G87 G3 G13.2 G1 G87 G7 G2 G63	0	0	0	0	0	0
+754	whole	19+1+133	as_given	extra9	G87 G3 G13.2 G1 G87 G7 G2 G87 * G63	0	0	0	0	0	0
+755	whole	19+1+133	as_given	wild9	G87 G3 G13.2 G1 G87 G7 G2 G87 *	1	0	0	0	0	0
+756	whole	19+1+133	as_given	missing9	G87 G3 G13.2 G1 G87 G7 G2 G87	1	0	0	0	0	0
+757	whole	19+1+133	as_given	extra10	G87 G3 G13.2 G1 G87 G7 G2 G87 G63 *	1	0	0	0	0	0
+758	whole	19+1+133	as_given	swap1	G3 G13.2 G1 G87 G7 G2 G87 G63 G87	1	0	0	0	0	0
+759	whole	19+1+133	as_given	swap2	G13.2 G1 G87 G7 G2 G87 G63 G87 G3	1	0	0	0	0	0
+760	whole	19+1+133	as_given	swap3	G1 G87 G7 G2 G87 G63 G87 G3 G13.2	0	0	0	0	0	0
+761	whole	19+1+133	as_given	swap4	G87 G7 G2 G87 G63 G87 G3 G13.2 G1	0	0	0	0	0	0
+762	whole	19+1+133	as_given	swap5	G7 G2 G87 G63 G87 G3 G13.2 G1 G87	0	0	0	0	0	0
+763	whole	19+1+133	as_given	swap6	G2 G87 G63 G87 G3 G13.2 G1 G87 G7	0	0	0	0	0	0
+764	whole	19+1+133	as_given	swap7	G87 G63 G87 G3 G13.2 G1 G87 G7 G2	0	0	0	0	0	0
+765	whole	19+1+133	as_given	swap8	G63 G87 G3 G13.2 G1 G87 G7 G2 G87	1	0	0	0	0	0
+766	whole	133+1+19	as_given	exact	G87 G7 G2 G87 G63 G1 G87 G3 G13.2	0	0	0	0	0	0
+767	whole	19+1+87ring	as_given	exact	G87 G3 G13.2 G1 G87	52	0	0	0	0	0
+768	whole	13+1+133	as_given	exact	G13.2 G1 G87 G7 G2 G87 G63	2	0	0	0	0	0
+769	whole	13+1+87	as_given	exact	G13.2 G1 G87 G3 G87 G63	6	0	0	0	0	0
+770	whole	1+87+133	as_given	exact	G1 G87 G3 G87 G63 G87 G7 G2 G87 G63	1	0	0	0	0	0
+771	whole	1+133+87	as_given	exact	G1 G87 G7 G2 G87 G63 G87 G3 G87 G63	0	0	0	0	0	0
+772	whole	1+87+133+70	as_given	exact	G1 G87 G3 G87 G63 G87 G7 G2 G87 G63 G87 G3 G75	1	0	0	0	0	0
+773	whole	87+1+133	as_given	exact	G87 G3 G87 G63 G1 G87 G7 G2 G87 G63	0	0	0	0	0	0
+774	whole	133+1+87	as_given	exact	G87 G7 G2 G87 G63 G1 G87 G3 G87 G63	0	0	0	0	0	0
+775	whole	234stem	as_given	exact	G3 G296 G87 G64 G75	209	27	27	0	1	5
+776	whole	133stem	as_given	exact	G7 G2 G87 G63	38	13	12	0	0	0
+777	whole	234tail	bare	exact	G54 G3 G296 G87 G64 G75	12	4	4	0	0	0
+778	whole	234tail	triangle	exact	G1 G54 G3 G296 G87 G64 G75	0	0	0	0	0	0
+779	whole	133cross	bare	exact	G87 G6 G87 G63	5	1	1	0	0	0
+780	whole	133cross	triangle	exact	G1 G87 G6 G87 G63	0	0	0	0	0	0
+781	whole	133marked	bare	exact	G87 G7 G5 G87 G63	0	0	0	0	0	0
+782	whole	133marked	triangle	exact	G1 G87 G7 G5 G87 G63	0	0	0	0	0	0
+783	whole	234collapsed	bare	exact	G87 G3 G87 G64 G75	48	26	26	0	0	0
+784	whole	234collapsed	triangle	exact	G1 G87 G3 G87 G64 G75	14	13	13	0	0	0
+785	whole	234doubled	as_given	exact	G1 G87 G3 G296 G87 G64 G75 G1 G87 G3 G296 G87 G64 G75	1	0	0	0	0	0
+786	whole	77rframe	as_given	exact	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+787	whole	77rframe	as_given	extra1	* G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+788	whole	77rframe	as_given	wild1	* G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+789	whole	77rframe	as_given	missing1	G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+790	whole	77rframe	as_given	extra2	G5 * G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+791	whole	77rframe	as_given	wild2	G5 * G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+792	whole	77rframe	as_given	missing2	G5 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+793	whole	77rframe	as_given	extra3	G5 G296 * G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+794	whole	77rframe	as_given	wild3	G5 G296 * G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+795	whole	77rframe	as_given	missing3	G5 G296 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+796	whole	77rframe	as_given	extra4	G5 G296 G64 * G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+797	whole	77rframe	as_given	wild4	G5 G296 G64 * G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+798	whole	77rframe	as_given	missing4	G5 G296 G64 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+799	whole	77rframe	as_given	extra5	G5 G296 G64 G75 * G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+800	whole	77rframe	as_given	wild5	G5 G296 G64 G75 * G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+801	whole	77rframe	as_given	missing5	G5 G296 G64 G75 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+802	whole	77rframe	as_given	extra6	G5 G296 G64 G75 G1 * G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+803	whole	77rframe	as_given	wild6	G5 G296 G64 G75 G1 * G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+804	whole	77rframe	as_given	missing6	G5 G296 G64 G75 G1 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+805	whole	77rframe	as_given	extra7	G5 G296 G64 G75 G1 G87 * G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+806	whole	77rframe	as_given	wild7	G5 G296 G64 G75 G1 G87 * G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+807	whole	77rframe	as_given	missing7	G5 G296 G64 G75 G1 G87 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+808	whole	77rframe	as_given	extra8	G5 G296 G64 G75 G1 G87 G3 * G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+809	whole	77rframe	as_given	wild8	G5 G296 G64 G75 G1 G87 G3 * G54 G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+810	whole	77rframe	as_given	missing8	G5 G296 G64 G75 G1 G87 G3 G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+811	whole	77rframe	as_given	extra9	G5 G296 G64 G75 G1 G87 G3 G87 * G54 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+812	whole	77rframe	as_given	wild9	G5 G296 G64 G75 G1 G87 G3 G87 * G5 G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+813	whole	77rframe	as_given	missing9	G5 G296 G64 G75 G1 G87 G3 G87 G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+814	whole	77rframe	as_given	extra10	G5 G296 G64 G75 G1 G87 G3 G87 G54 * G5 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+815	whole	77rframe	as_given	wild10	G5 G296 G64 G75 G1 G87 G3 G87 G54 * G296 G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+816	whole	77rframe	as_given	missing10	G5 G296 G64 G75 G1 G87 G3 G87 G54 G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+817	whole	77rframe	as_given	extra11	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 * G296 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+818	whole	77rframe	as_given	wild11	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 * G64 G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+819	whole	77rframe	as_given	missing11	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+820	whole	77rframe	as_given	extra12	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 * G64 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+821	whole	77rframe	as_given	wild12	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 * G75 G1 G87 G3 G13.2	1	0	0	0	0	0
+822	whole	77rframe	as_given	missing12	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+823	whole	77rframe	as_given	extra13	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 * G75 G1 G87 G3 G13.2	0	0	0	0	0	0
+824	whole	77rframe	as_given	wild13	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 * G1 G87 G3 G13.2	1	0	0	0	0	0
+825	whole	77rframe	as_given	missing13	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G1 G87 G3 G13.2	0	0	0	0	0	0
+826	whole	77rframe	as_given	extra14	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 * G1 G87 G3 G13.2	0	0	0	0	0	0
+827	whole	77rframe	as_given	wild14	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 * G87 G3 G13.2	1	0	0	0	0	0
+828	whole	77rframe	as_given	missing14	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G87 G3 G13.2	0	0	0	0	0	0
+829	whole	77rframe	as_given	extra15	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 * G87 G3 G13.2	0	0	0	0	0	0
+830	whole	77rframe	as_given	wild15	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 * G3 G13.2	1	0	0	0	0	0
+831	whole	77rframe	as_given	missing15	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G3 G13.2	0	0	0	0	0	0
+832	whole	77rframe	as_given	extra16	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 * G3 G13.2	0	0	0	0	0	0
+833	whole	77rframe	as_given	wild16	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 * G13.2	1	0	0	0	0	0
+834	whole	77rframe	as_given	missing16	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G13.2	0	0	0	0	0	0
+835	whole	77rframe	as_given	extra17	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 * G13.2	0	0	0	0	0	0
+836	whole	77rframe	as_given	wild17	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 *	1	0	0	0	0	0
+837	whole	77rframe	as_given	missing17	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3	1	0	0	0	0	0
+838	whole	77rframe	as_given	extra18	G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 *	1	0	0	0	0	0
+839	whole	77rframe	as_given	swap1	G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5	1	0	0	0	0	0
+840	whole	77rframe	as_given	swap2	G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296	1	0	0	0	0	0
+841	whole	77rframe	as_given	swap3	G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64	0	0	0	0	0	0
+842	whole	77rframe	as_given	swap4	G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75	0	0	0	0	0	0
+843	whole	77rframe	as_given	swap5	G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1	0	0	0	0	0	0
+844	whole	77rframe	as_given	swap6	G3 G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87	0	0	0	0	0	0
+845	whole	77rframe	as_given	swap7	G87 G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3	0	0	0	0	0	0
+846	whole	77rframe	as_given	swap8	G54 G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87	0	0	0	0	0	0
+847	whole	77rframe	as_given	swap9	G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54	0	0	0	0	0	0
+848	whole	77rframe	as_given	swap10	G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5	0	0	0	0	0	0
+849	whole	77rframe	as_given	swap11	G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296	0	0	0	0	0	0
+850	whole	77rframe	as_given	swap12	G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64	0	0	0	0	0	0
+851	whole	77rframe	as_given	swap13	G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75	0	0	0	0	0	0
+852	whole	77rframe	as_given	swap14	G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1	0	0	0	0	0	0
+853	whole	77rframe	as_given	swap15	G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87	0	0	0	0	0	0
+854	whole	77rframe	as_given	swap16	G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54 G5 G296 G64 G75 G1 G87 G3	0	0	0	0	0	0
+855	whole	77rreverse	as_given	exact	G5 G296 G64 G75 G1 G87 G3 G13.2 G5 G296 G64 G75 G1 G87 G3 G87 G54	0	0	0	0	0	0
+856	whole	77rshort	as_given	exact	G5 G296 G64 G75 G1 G87	305	0	0	0	0	0

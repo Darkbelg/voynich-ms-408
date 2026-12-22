@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visualize Roots · Beinecke MS 408</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="atlas.js"></script>
+<script defer src="rank.js"></script>
+<script defer src="glossary.js"></script>
+<script defer src="top-five.js"></script>
+<script defer src="plant-names.js"></script>
+<script defer src="names.js"></script>
+<script defer src="shortlist.js"></script>
+<script defer src="backup.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+ <a href="#top" class="brand">
+ <svg viewBox="0 0 42 46" width="40" height="44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M21 25Q20 11 33 7M22 18Q25 4 39 4Q38 17 22 18ZM21 24Q17 14 8 11M19 20Q6 21 3 8Q16 7 19 20ZM21 22Q20 31 16 35L14 43M21 24Q24 34 31 35L36 41M20 26L12 31L9 37M14 30L5 31M22 27L30 29L36 26M22 31L23 38L20 42M17 33L11 41M27 34L29 42M20 13L18 4"/>
+ </svg>Visualize Roots</a><span class="ms">MS 408</span>
+ <nav id="nav" aria-label="Workspace"></nav>
+ <button id="method" data-do="method">Method</button>
+</header>
+<div id="workspace">
+<aside id="browser">
+ <div class="filter">
+  <div class="row"><h2>Drawings</h2><span class="counter" id="total"></span><button class="phone icon" data-do="browse" aria-label="Close drawings">×</button></div>
+  <div id="matchFilter" class="seg" role="group" aria-label="Filter drawings by saved match">
+   <button data-do="matchFilter" data-id="todo" aria-pressed="true" class="on">To match</button>
+   <button data-do="matchFilter" data-id="matched" aria-pressed="false">Matched <span id="matchedCount"></span></button>
+   <button data-do="matchFilter" data-id="all" aria-pressed="false">All</button>
+  </div>
+  <div class="search"><input id="query" type="search" aria-label="Search small drawings" placeholder="Feature, folio or #"></div>
+  <div class="row"><select id="folio" aria-label="Filter by folio"></select><button data-do="filters" class="icon" title="Filter drawings" aria-label="Filter drawings" id="filters"></button></div>
+  <label class="drawing-sort">Order
+   <select id="drawingOrder" aria-label="Drawing order">
+    <option value="score">Closest first</option>
+    <option value="folio">Folio order</option>
+   </select>
+  </label>
+  <div id="options" hidden><label><input id="baseOnly" type="checkbox"> Visible base</label><label><input id="pointOnly" type="checkbox"> Numbered details</label><label><input id="testOnly" type="checkbox"> Blind comparisons</label><button data-do="reset" class="text">Reset filters</button></div>
+ </div>
+ <div id="gallery"></div>
+</aside>
+<main id="stage"></main>
+</div>
+<dialog id="modal"><div id="inside"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Enable JavaScript to compare photographs and view the manuscript maps.</noscript>
+</body></html>

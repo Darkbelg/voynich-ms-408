@@ -1,0 +1,152 @@
+scan,reader,line,order,x0,y0,x1,y1,observed,alternatives,status,reader_file_line
+187,01,upper,1,2230,188,2390,289,i!oh,grouping open,visible,48
+187,01,ray1,1,280,219,420,410,ZRw+,grouping open,visible,49
+187,01,spot,1,600,280,660,340,m,grouping open,visible,50
+187,01,dot,1,2440,600,2480,626,.,grouping open,visible,51
+187,01,ray2,1,160,749,300,1009,ZRw,grouping open,visible,96
+187,01,ray3,1,190,1026,320,1215,Zw,grouping open,visible,97
+187,01,tail,1,170,1215,210,1312,w,grouping open,visible,163
+187,01,ray4,1,220,1316,350,1621,ZRw,grouping open,visible,164
+187,01,ray5,1,200,1543,360,1825,Zw,grouping open,visible,233
+187,01,ray6,1,190,1983,340,2199,ZRw,grouping open,visible,283
+187,01,ray7,1,220,2140,350,2350,Zw,grouping open,visible,284
+187,01,ray8,1,230,2291,360,2465,ZRw,grouping open,visible,285
+187,01,ray9,1,250,2508,380,2765,Zw,grouping open,visible,350
+187,01,ray10,1,250,2730,380,2895,ZRw,grouping open,visible,351
+187,01,tail10,1,270,2896,310,2960,w~,grouping open,visible,380
+187,01,foot,1,680,3132,740,3172,r~?,possible other stroke or overlap,uncertain,381
+188,01,ray1,1,250,209,380,416,ZRw,grouping open,visible,452
+188,01,ray2,1,280,372,420,548,Zw,grouping open,visible,453
+188,01,ray3,1,270,614,400,781,ZRw,grouping open,visible,520
+188,01,ray3,2,400,614,440,781,m,grouping open,visible,521
+188,01,ray4,1,260,984,390,1135,Zw,grouping open,visible,522
+188,01,tail4,1,260,1120,340,1214,w,grouping open,visible,585
+188,01,ray5,1,240,1254,400,1421,ZRw,grouping open,visible,586
+188,01,ray6,1,280,1382,410,1555,Zw,grouping open,visible,587
+188,01,dot,1,240,1630,260,1657,.,grouping open,visible,646
+188,01,ray7,1,280,1630,410,1828,ZRw,grouping open,visible,647
+188,01,ray8,1,300,1814,430,1975,Zw,grouping open,visible,648
+188,01,ray9,1,280,2029,420,2263,ZRw,grouping open,visible,709
+188,01,ray10,1,270,2290,410,2476,Zw,grouping open,visible,763
+188,01,smear,1,390,2675,460,2773,m?,possible other stroke or overlap,uncertain,764
+188,01,flecks,1,2320,3026,2370,3090,..?,possible other stroke or overlap,uncertain,782
+188,01,fleck,1,2510,3115,2540,3140,.?,possible other stroke or overlap,uncertain,783
+188,02,M1,1,255,180,366,452,red~,,visual,2
+188,02,M3,1,279,332,408,604,pale~,,visual,24
+188,02,U6,1,377,591,397,641,spot,,visual,65
+188,02,M8,1,269,565,396,837,red~,,visual,73
+188,02,U8,1,376,738,430,788,blot,,visual,74
+188,02,M13,1,260,955,383,1227,pale~,,visual,130
+188,02,M17,1,248,1224,391,1496,red~,,visual,171
+188,02,M19,1,285,1327,406,1599,pale~,,visual,191
+188,02,U20,1,949,1462,956,1512,spot,,visual,201
+188,02,U22,1,247,1619,257,1669,spot,,visual,225
+188,02,M23,1,288,1579,404,1851,red~,,visual,232
+188,02,M25,1,303,1754,431,2026,pale~,,visual,252
+188,02,M28,1,282,1980,413,2252,red~,,visual,286
+188,02,U29,1,252,2191,265,2241,spot,,visual,305
+188,02,M32,1,279,2237,408,2509,pale~,,visual,326
+188,02,U36,1,401,2712,441,2762,spot?,extent unclear,visual,378
+188,02,U38,1,2334,3027,2371,3077,spots?,extent unclear,visual,396
+188,02,U39,1,2521,3101,2534,3151,spot,,visual,397
+187,02,U1,1,2238,188,2265,288,bar*,,visual,398
+187,02,U1,2,2265,188,2318,288,o,,visual,399
+187,02,U1,3,2318,188,2392,288,h,,visual,400
+187,02,M1,1,283,180,413,452,red~,,visual,401
+187,02,U2,1,607,290,653,340,blot,,visual,402
+187,02,U3,1,2025,356,2075,406,spot?,extent unclear,visual,403
+187,02,A1,1,289,360,363,560,bar+4,adjacent contact possible,visual,404
+187,02,A1,2,363,360,422,560,bar+4,adjacent contact possible,visual,405
+187,02,A1,3,422,360,494,560,bar+3,adjacent contact possible,visual,406
+187,02,A1,4,494,360,579,560,stepped,,visual,407
+187,02,M6,1,156,743,295,1015,red~,,visual,462
+187,02,U7,1,2468,930,2482,980,spot,,visual,483
+187,02,U8,1,1623,1027,1641,1077,dash,,visual,494
+187,02,M9,1,164,1019,318,1291,pale~,,visual,495
+187,02,M14,1,225,1306,348,1578,red~,,visual,537
+187,02,M17,1,208,1546,351,1818,pale~,,visual,567
+187,02,M23,1,200,1919,337,2191,red~,,visual,634
+187,02,M25,1,229,2112,349,2384,pale~,,visual,652
+187,02,M27,1,232,2235,354,2507,red~,,visual,670
+187,02,M31,1,254,2496,378,2768,pale~,,visual,709
+187,02,M34,1,251,2677,371,2949,red~,,visual,744
+187,02,U37,1,689,3130,746,3180,curve?,extent unclear,visual,783
+189,03,a,1,208,214,324,406,redrays_longthread,,visible,2
+189,03,f,1,2365,177,2394,260,heavystaff,,visible,3
+189,03,f,2,2394,177,2442,260,darkoval,,visible,4
+189,03,f,3,2442,177,2487,260,longdiagonal_loop,,visible,5
+189,03,b,1,192,400,310,567,palerays_curvedtail,,visible,34
+189,03,c,1,225,592,274,677,smallpointed_outline_thread,,visible,66
+189,03,d,1,183,661,285,816,redrays_wavythread,,visible,74
+189,03,e,1,185,812,286,981,palerays_longthread,,visible,92
+189,03,g,1,224,981,323,1141,redrays_downcurl,,visible,119
+189,03,h,1,229,1129,325,1278,palerays_longcurl,,visible,138
+189,03,i,1,243,1287,340,1463,redrays_longcurl,,visible,165
+189,03,if,1,2352,1326,2364,1342,darkdot,fleck,uncertain,177
+189,03,j,1,236,1522,336,1676,palerays_curvedtail,,visible,202
+189,03,k,1,251,1675,352,1836,redrays_wavytail,,visible,221
+189,03,l,1,236,1861,332,2010,palerays_curl,,visible,242
+189,03,m,1,258,2174,366,2338,redrays_longcurl,,visible,285
+189,03,n,1,264,2360,373,2501,palerays_tail,,visible,303
+189,03,o,1,254,2487,358,2623,redrays_thread,,visible,318
+189,03,p,1,279,2592,375,2756,palerays_longcurl,,visible,332
+189,03,q,1,241,2872,348,3074,redrays_longcurl,,visible,367
+190,03,a,1,366,214,489,405,palerays_longcurl,,visible,420
+190,03,b,1,363,475,471,638,redrays_thread,,visible,458
+190,03,bf,1,393,642,408,661,faintangledfleck,stain,uncertain,490
+190,03,c,1,360,741,480,929,palerays_longthread,,visible,495
+190,03,d,1,381,915,488,1087,redrays_wavytail,,visible,512
+190,03,ef,1,1223,1084,1238,1103,darkdot,,visible,544
+190,03,e,1,398,1098,503,1286,palerays_curvedthread,,visible,552
+190,03,f,1,407,1343,502,1470,redrays_thread,,visible,576
+190,03,g,1,396,1471,514,1643,palerays_longthread,,visible,593
+190,03,h,1,414,1810,514,1984,redrays_longcurl,,visible,644
+190,03,i,1,396,1970,495,2146,palerays_curvedthread,,visible,661
+190,03,j,1,414,2212,524,2382,redrays_longcurl,,visible,695
+190,03,k,1,421,2379,520,2540,palerays_curvedthread,,visible,712
+190,03,sf,1,2278,2348,2286,2363,dot,,visible,721
+190,03,l,1,395,2548,529,2730,wideredcenter_rays_thread,,visible,734
+190,03,m,1,420,2718,540,2911,palerays_longthread,,visible,756
+190,03,n,1,424,2873,532,3045,darkredrays_curl,,visible,775
+190,03,nf,1,551,2938,571,2960,ochredab,fleck,uncertain,776
+190,04,side1,1,360,210,490,408,palePoints.tail,,visible,60
+190,04,side2,1,350,473,480,635,redPoints.tail,,visible,61
+190,04,side3,1,360,740,480,930,palePoints.tail,,visible,125
+190,04,side4,1,380,910,490,1089,redPoints.tail,,visible,126
+190,04,tiny,1,390,645,410,663,faintDash,stain?,uncertain,127
+190,04,side5,1,390,1094,510,1284,palePoints.tail,,visible,180
+190,04,side6,1,400,1340,510,1500,redPoints.tail,,visible,181
+190,04,dot,1,1220,1080,1240,1107,brownSpeck,,visible,182
+190,04,side7,1,390,1473,520,1646,palePoints.tail,,visible,246
+190,04,side8,1,410,1813,520,1983,redPoints.tail,,visible,247
+190,04,side9,1,390,1970,500,2152,palePoints.tail,,visible,303
+190,04,side10,1,410,2216,530,2388,redPoints.tail,,visible,304
+190,04,speck,1,2350,2206,2370,2225,darkSpot,,visible,305
+190,04,side11,1,420,2378,530,2540,palePoints.tail,,visible,355
+190,04,side12,1,390,2540,530,2722,redCentre.paleRays,,visible,356
+190,04,side13,1,420,2718,540,2852,palePoints,,visible,357
+190,04,side14,1,420,2880,540,3040,redPoints.tail,,visible,430
+190,04,spot,1,550,2940,570,2965,ochreSpot,,visible,431
+190,04,fleck,1,370,3090,390,3108,yellowSpot,,visible,432
+189,04,addition,1,2360,172,2490,263,thickUpright.oval.longSlantReturningLoop,,visible,497
+189,04,side1,1,200,215,330,402,redPoints.tail,,visible,498
+189,04,side2,1,190,400,310,566,palePoints.tail,,visible,499
+189,04,side3,1,220,593,280,663,smallPoints.tail,,visible,500
+189,04,side4,1,180,659,290,813,redPoints.tail,,visible,561
+189,04,side5,1,180,811,290,982,palePoints.tail,,visible,562
+189,04,side6,1,220,982,330,1148,redPoints.tail,,visible,563
+189,04,side7,1,230,1124,330,1282,palePoints.tail,,visible,626
+189,04,side8,1,240,1286,340,1464,redPoints.tail,,visible,627
+189,04,speck1,1,2350,1325,2370,1346,darkSpot,,visible,628
+189,04,side9,1,230,1520,340,1675,palePoints.tail,,visible,681
+189,04,side10,1,250,1673,360,1839,redPoints.tail,,visible,682
+189,04,side11,1,230,1861,340,2010,palePoints.tail,,visible,683
+189,04,speck2,1,2400,1758,2420,1777,darkDot,,visible,684
+189,04,speck3,1,190,1888,220,1910,shortDash,,visible,685
+189,04,side12,1,250,2174,370,2338,redPoints.tail,,visible,739
+189,04,side13,1,260,2353,380,2510,palePoints.tail,,visible,790
+189,04,side14,1,250,2493,360,2637,redPoints.tail,,visible,791
+189,04,side15,1,270,2595,380,2758,palePoints.tail,,visible,792
+189,04,spot4,1,2000,2474,2020,2493,darkDot,,visible,793
+189,04,side16,1,240,2873,350,3077,redPoints.tail,,visible,857
+189,04,fleck,1,2250,3236,2260,3250,tinyDot,,visible,858

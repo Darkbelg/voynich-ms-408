@@ -1,0 +1,6 @@
+# Second scoring
+Work in analysis/visualize-roots/parts. Inspect the 3 files second/NN-1.jpg to second/NN-3.jpg for your assigned NN. Use view_image on each. All images are crops from ordinary Yale scans. In each row the small part at left is the reference. Score A,B,C,D,E separately against that reference only. They are in arbitrary order. Never consult another reader's work, past answers, sources of codes, notes, names or writing. No subagents.
+Score outline and proportion 0–4 (0 none, 1 generic type, 2 partial shape, 3 close outline, 4 distinct near match), arrangement 0–3 (count, branching, direction and attachment, 0 different, 1 tendency, 2 similar, 3 matching topology), detail 0–3 (lobes, margins, tip, markings or offshoots, 0 none, 1 isolated detail, 2 several, 3 distinctive repeated detail). Give no credit for colour alone or missing evidence. Use the same criteria for all. Ties are allowed. A score of 321 means 3 for shape, 2 arrangement, 1 detail. 
+Write only ratings/NN.tsv. One row per reference in the given order, no blank rows. Enter a three-digit score per letter including initial zeroes, 5 scores per row. Header EXACTLY as below, separated by tabs. 
+small	part	A	B	C	D	E
+Check the row count (15 except if last row is blank, then 14). Report briefly once finished, flag any obvious part confusion by reference and letter. No other tasks.

@@ -1,0 +1,5 @@
+Original pixel rectangles are half-open. Reduced whole views and native top strips via PIL. Spatial windows may overlap vertically. Gap is estimated clear columns to preceding run from visible edges at native scale, excluding neighboring rows. Unmeasured elsewhere.
+
+192 107v. 192.png (0 0 2689 3697), 192top.png (0 0 2689 550). Dense rows with repeated pointed drawings down left. A (566 103 2436 213), B (565 171 2409 286). Tiny marks either side of first drawing, no clear separate upper inscription. Right edge x2590–2689 shows partial pointed drawings on facing surface, excluded. Remaining rows from y250–550 context only, y550–3697 full width overview only. Several drops align with crests, no inference of continuity.
+
+191 107r. 191.png (0 0 2641 3787), 191top.png (0 0 2641 550). Dense rows with repeated pointed drawings at left. Excluded x0–150 all y. A (292 124 2251 280), B (307 222 2261 357). Heavy upper-right group differs in weight, lowest wedge may instead end B. No further clear upper inscription. Remaining rows y290–550 context only, y550–3787 overview only across eligible width. Point counts approximate where threads emerge.

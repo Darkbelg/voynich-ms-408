@@ -1,0 +1,27 @@
+# Independent visual reading I
+
+Supplied locations. I inspected each continuous 740 × 500 field first, then enlargements. Coordinates are original pixels from top left, [left, top, right, bottom), with approximate gaps measured visually between the main ink edges. Links pair the unmarked context and the original. Left and right describe position only.
+
+| Field | Pointer | Context |
+|---|---|---|
+| [010](010-context.png) [f4v](../../../../images/010_4v_1006083.tif) | 714,700,813,727 | 394,464,1134,964 |
+| [057](057-context.png) [f29r](../../../../images/057_29r_1006130.tif) | 336,707,417,733 | 7,470,747,970 |
+| [073](073-context.png) [f37r](../../../../images/073_37r_1006146.tif) | 666,1072,789,1097 | 358,835,1098,1335 |
+| [077](077-context.png) [f39r](../../../../images/077_39r_1006150.tif) | 1893,1242,1989,1267 | 1571,1005,2311,1505 |
+| [141](141-context.png) [f78r](../../../../images/141_78r_1006214.tif) | 869,2907,959,2935 | 544,2671,1284,3171 |
+| [163](163-context.png) [f89v part](../../../../images/163_89v_part_1006234.tif) | 1328,2487,1392,2551 | 990,2269,1730,2769 |
+
+## Ink
+
+- **010** Wide empty left margin. Hollow pointed triangle with a near-vertical right side continuing faintly down at x734 below the row. Its low bar appears to meet the upper left of a low broad ring, with a possible weak seam. About 12–14 px of light ground to two tall stems. They meet by a high crosspiece with a large pale return above and to the right of the right stem (top around y660). The left tip projects above the crosspiece without a clear loop. Neither the row above nor the small pale raised curve below visibly joins this group. About 7 px beyond the right foot, two low open bends share a top bar, beside a round bend with a descending tail.
+- **057** Clear left margin. Narrow triangle opening, long thin vertical fading below x353, low bar touching an oval. About 14 px to the tall pair, whose feet sit appreciably higher than the oval's base. A pale break midway up the left stem, a narrow high right loop and a small upturn at the right foot. A gap of roughly 10 px to low linked bends and a hanging curve. A thin tail from above approaches those bends. Tall ink below rises under them, away from the triangle.
+- **073** About 45–50 px from a crossed loop to a wide left point. Bar meets a broad oval, faint vertical below x693. About 17 px to two stems with a high right loop. The descending line from a triangle **one row up** appears to meet the top of the left stem at x762. An apparent upward extension could belong to that other row. Below, lower-row loops flank the faint vertical without clear contact. About 9 px to a heavily filled low bend joined across the top to a thinner bend, then a descending curve.
+- **077** About 16 px from a thin upright loop at left. Dark pointed triangle, taper below x1912 nearly meeting a separate loop underneath. The bar slopes upwards to a narrow oval within about 2–3 px of the left tall stem. The high right loop remains separate from the row above. After a small gap, a low open curve against one diagonal and a dark angular mass with a high loop and descending hook close to the blue plant edge. No clear link to the paint.
+- **141** About 20 px beyond a falling curve. Dark triangle with a long vertical below x890 stopping above the row below. Rising bar to small angular ring crowded against the left stem, possible contact at the upper edge with a sliver of light lower down. High right loop clear of the row above. About 9 px beyond the feet, a low bend with one diagonal at its right, two separate short slants, then a further low stroke curving back high towards the left. Green paint well to the right.
+- **163** The pointer cuts a pale ring at left and a low open bend with a horizontal foot crossed by an upright at right. Above the box a long bar passes over the ring towards a high angular return. A double rounded shape lies at left, a gap and faint raised curve at right. The box bottom clips part of a filled projection at left and a separate arch at right from the next row. That row has an isolated round form, a pale and a stronger upright under the projection, a low bend with a diagonal, two short slants and a round return under the arch. No convincing triangle linked to the ring in the pointer. **Separately**, around [1191,2590,1319,2666] lower left, a pale pointed wedge with a faint downward extension appears linked to a ring, then a gap and two uprights with a filled or obscured right return. The opening in the wedge is uncertain.
+
+## Comparison
+
+Zero separate short slants intervene between triangle, ring and stems in 010, 057, 073, 077 or 141. I would keep 057 and 073 closest to 010 across the longer span including the linked low bends at right. 077 and 141 retain the central configuration with much tighter spacing and a different right continuation. The 163 pointer does not establish a sixth occurrence. The nearby lower example is a weaker candidate.
+
+The strongest check against treating the configuration as indivisible is on f29r. Around [560,655,705,764] the linked triangle and ring sit beside two stems with **both** a high left triangle and right loop. Directly below around [614,768,713,806] a similar linked pair sits next to another ring. Conversely, on f37r around [735,952,884,1024] the triangle and ring have a visible gap. I would record these contacts and upper turns separately. This permits testing which portions recur independently in fresh rows. It establishes neither sign boundaries nor a reading.

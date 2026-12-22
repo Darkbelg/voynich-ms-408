@@ -1,0 +1,126 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+159	15900402	159004005	target	?	[G1]	G1	tentative match	-
+159	15900402	159004006	control	G87	G87	G87	firm match	1
+159	15995201	159952001	target	?	?	?	both open	-
+159	15995301	159953001	target	?	?	?	both open	-
+159	15995301	159953002	target	?	?	?	both open	-
+160	16000603	160006012	target	?	G63	[G63]	tentative match	-
+160	16001202	160012007	target	?	[G75]	[G75]	tentative match	-
+160	16010302	160103008	target	?	[G87]	[G87]	tentative match	-
+160	16010302	160103009	control	G63	[G63]	[G63]	tentative match	1
+160	16011402	160114006	target	?	G799	G799	firm match	-
+160	16011503	160115007	target	?	G799	G799	firm match	-
+160	16090101	160901001	target	?	?	?	both open	-
+161	16101407	161014025	target	?	[G3]	[G7]	different	-
+161	16101407	161014028	control	G63	[G63]	[G63]	tentative match	1
+161	16101601	161016003	target	?	[G63]	[G63]	tentative match	-
+161	16110301	161103005	target	?	[G64]	G64	tentative match	-
+161	16110901	161109001	target	?	[G64]	[G64]	tentative match	-
+161	16190301	161903001	target	?	?	?	both open	-
+162	16200503	162005008	control	G87	G87	G87	firm match	1
+162	16200503	162005009	target	?	G63	[G64]	different	-
+162	16201510	162015029	control	G64	G64	G64	firm match	1
+162	16201510	162015033	target	?	[G9]	[G9]	tentative match	-
+162	16201608	162016029	control	G57	G57	[G57]	tentative match	1
+162	16201608	162016032	target	?	[G87]	[G75]	different	-
+162	16202102	162021005	target	?	?	[G296]	different	-
+162	16202109	162021031	control	G57	G8	[G296]	different	0
+162	16202109	162021034	target	?	[G799]	?	different	-
+162	16202707	162027024	target	?	?	?	both open	-
+162	16202810	162028038	target	?	[G799]	[G799]	tentative match	-
+162	16203107	162031020	target	?	[G2]	[G296]	different	-
+162	16203209	162032039	target	?	[G64]	[G57]	different	-
+162	16203209	162032041	target	?	?	?	both open	-
+162	16203703	162037008	target	?	?	[G1]	different	-
+162	16203718	162037066	target	?	[G296]	[G296]	tentative match	-
+162	16203718	162037067	control	G296	[G296]	G296	tentative match	1
+162	16203801	162038001	target	?	[G64]	[G64]	tentative match	-
+162	16203804	162038016	target	?	[G87]	[G87]	tentative match	-
+162	16203906	162039022	target	?	?	?	both open	-
+162	16203910	162039033	target	?	[G7]	[G7]	tentative match	-
+162	16204012	162040037	target	?	?	?	both open	-
+162	16204209	162042039	target	?	?	[G5]	different	-
+162	16204315	162043059	target	?	?	?	both open	-
+162	16204407	162044031	target	?	[G3]	[G3]	tentative match	-
+162	16204411	162044052	target	?	?	[G75]	different	-
+162	16204508	162045032	target	?	[G3]	?	different	-
+162	16204612	162046042	target	?	?	[G799]	different	-
+162	16204703	162047012	target	?	G87	G87	firm match	-
+162	16204715	162047066	target	?	[G75]	[G75]	tentative match	-
+162	16204803	162048004	target	?	?	?	both open	-
+162	16204812	162048028	target	?	?	[G64]	different	-
+162	16204813	162048033	target	?	[G64]	[G64]	tentative match	-
+162	16204818	162048052	target	?	[G64]	[G64]	tentative match	-
+162	16211201	162112001	control	G64	G64	G64	firm match	1
+162	16211201	162112008	target	?	[G63]	[G54]	different	-
+162	16211301	162113008	target	?	[G64]	[G64]	tentative match	-
+162	16230901	162309004	target	?	[G63]	[G63]	tentative match	-
+162	16231601	162316006	target	?	[G64]	[G57]	different	-
+162	16231701	162317001	target	?	[G57]	[G57]	tentative match	-
+162	16231701	162317002	control	G3	[G3]	[G3]	tentative match	1
+162	16231701	162317003	target	?	?	[G87]	different	-
+162	16231701	162317006	target	?	[G799]	[G799]	tentative match	-
+163	16300202	163002005	target	?	?	[G87]	different	-
+163	16300306	163003020	control	G2	[G2]	[G2]	tentative match	1
+163	16300306	163003021	target	?	G87	G87	firm match	-
+163	16300505	163005018	target	?	[G63]	[G63]	tentative match	-
+163	16300708	163007027	target	?	?	[G296]	different	-
+163	16300708	163007030	target	?	?	?	both open	-
+163	16300904	163009013	control	G64	G64	G64	firm match	1
+163	16300904	163009014	target	?	[G7]	[G6]	different	-
+163	16300907	163009023	target	?	?	[G75]	different	-
+163	16301109	163011036	target	?	?	?	both open	-
+163	16310301	163103001	target	?	?	[G64]	different	-
+163	16310301	163103003	control	G63	[G63]	[G63]	tentative match	1
+163	16310301	163103005	control	G296	G296	G296	firm match	1
+163	16310301	163103006	control	G87	G87	G87	firm match	1
+163	16311301	163113003	target	?	[G2]	[G2]	tentative match	-
+163	16311301	163113004	target	?	[G87]	[G87]	tentative match	-
+163	16311401	163114001	target	?	[G63]	[G63]	tentative match	-
+163	16311401	163114002	target	?	?	[G296]	different	-
+163	16311401	163114003	target	?	?	?	both open	-
+163	16311401	163114004	target	?	?	?	both open	-
+163	16311401	163114005	target	?	?	?	both open	-
+163	16311401	163114006	target	?	?	?	both open	-
+163	16311501	163115001	target	?	[G64]	[G64]	tentative match	-
+163	16311501	163115002	target	?	?	[G296]	different	-
+163	16311501	163115003	target	?	[G63]	[G63]	tentative match	-
+163	16311501	163115004	target	?	?	[G296]	different	-
+163	16311501	163115005	target	?	[G3]	[G3]	tentative match	-
+163	16311501	163115006	target	?	[G57]	[G57]	tentative match	-
+163	16311601	163116001	target	?	?	?	both open	-
+163	16311601	163116002	target	?	?	[G296]	different	-
+163	16311601	163116003	target	?	?	[G8]	different	-
+163	16311601	163116004	target	?	[G87]	[G87]	tentative match	-
+164	16400509	164005035	control	G8	G8	G8	firm match	1
+164	16400509	164005036	target	?	[G9]	[G9]	tentative match	-
+164	16400510	164005038	target	?	[G9]	[G9]	tentative match	-
+164	16401503	164015008	target	?	?	?	both open	-
+164	16402701	164027002	target	?	G57	[G57]	tentative match	-
+164	16402903	164029004	target	?	G57	G57	firm match	-
+164	16402908	164029023	target	?	[G57]	[G75]	different	-
+165	16500101	165001001	target	?	[G6]+G2	[G3]+G2+G2	different	-
+165	16500104	165001010	target	?	?	[G7]	different	-
+165	16500106	165001017	target	?	?	[G7]	different	-
+165	16500107	165001024	target	?	?	[G63]	different	-
+165	16500303	165003015	target	?	?	[G9]	different	-
+165	16500701	165007003	target	?	?	?	both open	-
+165	16500803	165008013	control	G57	G57	G57	firm match	1
+165	16500803	165008014	target	?	[G63]	[G63]	tentative match	-
+165	16501004	165010012	control	G1	G1	G1	firm match	1
+165	16501004	165010014	target	?	[G3]	[G7]	different	-
+165	16501303	165013013	target	?	[G799]	[G799]	tentative match	-
+166	16600101	166001005	target	?	[G63]	[G63]	tentative match	-
+166	16600505	166005025	target	?	[G63]	[G63]	tentative match	-
+166	16601001	166010001	target	?	[G63]	[G63]	tentative match	-
+166	16601903	166019007	target	?	?	[G5]	different	-
+166	16601903	166019008	target	?	[G5]	[G5]	tentative match	-
+166	16602101	166021002	target	?	[G63]	[G63]	tentative match	-
+166	16602203	166022012	target	?	?	?	both open	-
+166	16602303	166023011	target	?	?	[G9]	different	-
+166	16602402	166024006	control	G87	[G2]	G87	different	0
+166	16602402	166024007	target	?	G87	G63	different	-
+166	16602705	166027019	control	G87	G87	G87	firm match	1
+166	16602705	166027022	target	?	?	[G57]	different	-
+166	16602901	166029004	target	?	?	[G57]	different	-
+166	16602905	166029018	target	?	[G5]	[G5]	tentative match	-

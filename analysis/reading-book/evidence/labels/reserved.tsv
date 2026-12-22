@@ -1,0 +1,76 @@
+partition	kind	test	n	success	rate	mean_control	matched_scans	ahead_scans	mean_scan_difference
+reserved	line	distinct labels recovered	445	171	0.3843				
+reserved	line	all enclosed	2205	656	0.2975				
+reserved	line	all fixed	2205	248	0.1125				
+reserved	line	all fixed per type	171	17.929	0.1048				
+reserved	line	single run recovered	357	160	0.4482				
+reserved	line	single run fixed	2179	247	0.1134				
+reserved	line	multiple runs recovered	84	8	0.0952				
+reserved	line	multiple runs fixed	21	0	0.0				
+reserved	line	after same 2	1848	796	0.4307	0.4181	26	17	0.0174
+reserved	line	after same 4	1147	517	0.4507	0.4672	26	11	0.0217
+reserved	line	after same 4 variants	1117	495	0.4432	0.4604	26	12	0.0244
+reserved	line	also endpoints	359	77	0.2145	0.1766	21	10	0.1417
+reserved	line	also endpoints fixed 12	359	56	0.156	0.1055	21	7	0.063
+reserved	line	also endpoints fixed 24	359	30	0.0836	0.0551	21	8	0.0387
+reserved	line	before same 2	1912	519	0.2714	0.2383	26	22	0.0384
+reserved	line	before same 4	1112	358	0.3219	0.3224	26	8	0.0199
+reserved	line	before same 4 variants	988	315	0.3188	0.3205	25	8	0.0247
+reserved	line	length+count	2111	620	0.2937	0.0859	26	25	0.1976
+reserved	line	length+count fixed 12	2111	432	0.2046	0.0264	26	25	0.1511
+reserved	line	length+count fixed 24	2111	226	0.1071	0.0111	26	21	0.089
+reserved	line	split recovered whole	51	6	0.1176				
+reserved	line	split both parts recur	51	34	0.6667				
+reserved	line	split vs alternatives recur	45	29	0.6444	0.5074			
+reserved	line	split both parts enclosed	51	18	0.3529				
+reserved	line	split vs alternatives enclosed	45	15	0.3333	0.0852			
+reserved	line	split both parts fixed	51	13	0.2549				
+reserved	line	split vs alternatives fixed	45	11	0.2444	0			
+reserved	line	indexed split widest inside	26	20	0.7692				
+reserved	line	split left fixed	1126	141	0.1252				
+reserved	line	split right fixed	1519	116	0.0764				
+reserved	turned	distinct labels recovered	445	0	0.0				
+reserved	turned	all enclosed	0	0					
+reserved	turned	all fixed	0	0					
+reserved	turned	all fixed per type	0	0					
+reserved	turned	single run recovered	357	0	0.0				
+reserved	turned	single run fixed	0	0					
+reserved	turned	multiple runs recovered	84	0	0.0				
+reserved	turned	multiple runs fixed	0	0					
+reserved	turned	split recovered whole	51	0	0.0				
+reserved	turned	split both parts recur	51	0	0.0				
+reserved	turned	split vs alternatives recur	45	0	0.0	0			
+reserved	turned	split both parts enclosed	51	0	0.0				
+reserved	turned	split vs alternatives enclosed	45	0	0.0	0			
+reserved	turned	split both parts fixed	51	0	0.0				
+reserved	turned	split vs alternatives fixed	45	0	0.0	0			
+reserved	turned	indexed split widest inside	0	0					
+reserved	turned	split left fixed	0	0					
+reserved	turned	split right fixed	0	0					
+reserved	ring	distinct labels recovered	445	22	0.0494				
+reserved	ring	all enclosed	33	2	0.0606				
+reserved	ring	all fixed	33	0	0.0				
+reserved	ring	all fixed per type	22	0	0.0				
+reserved	ring	single run recovered	357	22	0.0616				
+reserved	ring	single run fixed	33	0	0.0				
+reserved	ring	multiple runs recovered	84	0	0.0				
+reserved	ring	multiple runs fixed	0	0					
+reserved	ring	after same 2	23	2	0.087	0.2	2	1	-0.1524
+reserved	ring	after same 4	7	1	0.1429	0.1429	2	0	0.0
+reserved	ring	after same 4 variants	7	1	0.1429	0.1429	2	0	0.0
+reserved	ring	before same 2	25	3	0.12	0.17	2	1	-0.0864
+reserved	ring	before same 4	9	3	0.3333	0.2593	2	1	0.0556
+reserved	ring	before same 4 variants	9	3	0.3333	0.2593	2	1	0.0556
+reserved	ring	length+count	31	2	0.0645	0.0155	2	2	0.0491
+reserved	ring	length+count fixed 12	31	0	0.0	0.0037	2	0	-0.0041
+reserved	ring	length+count fixed 24	31	0	0.0	0.0037	2	0	-0.0041
+reserved	ring	split recovered whole	51	0	0.0				
+reserved	ring	split both parts recur	51	1	0.0196				
+reserved	ring	split vs alternatives recur	45	1	0.0222	0			
+reserved	ring	split both parts enclosed	51	0	0.0				
+reserved	ring	split vs alternatives enclosed	45	0	0.0	0			
+reserved	ring	split both parts fixed	51	0	0.0				
+reserved	ring	split vs alternatives fixed	45	0	0.0	0			
+reserved	ring	indexed split widest inside	0	0					
+reserved	ring	split left fixed	18	0	0.0				
+reserved	ring	split right fixed	34	0	0.0				

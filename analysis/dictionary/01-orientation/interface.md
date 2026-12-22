@@ -1,0 +1,37 @@
+# Orientation interchange v1
+
+Frozen development paths relative to this directory are development/regions.csv and development/scans.csv. After scoring, all/regions.csv and all/scans.csv include reserve. CSV in UTF-8 with headers. Resolve paths from 01-orientation. No release until development-ready.md. 05 can use these same columns and geometry with paths relative to its own root, or deliver raw [reader rows](readers.md) with its own ID mapping for conversion.
+
+regions.csv header
+
+    id,scan,image_id,panel,parent_id,kind,state,x0,y0,x1,y1,ccw,alternative,basis,source,view,width,height,cx,cy,radius,halfheight,overlap,duplicate
+
+Synthetic row
+
+    s999-001,999,9999999,X,s999,box,inspected,0,50,400,200,90,,tall strokes face right,../../../images/example.tif,development/views/s999-001.png,150,400,,,,,, 
+
+* id unique. Parent sNNN = full original scan. panel navigation name from development table or several joined by |. x0,y0,x1,y1 original enclosing bounds, half-open, origin upper left, x right y down. kind box or ring. state inspected, unresolved, obscured or unexamined. Source is the original TIFF. duplicate flags possible repeated exposure, do not count as independent. Regions can overlap and include drawing or blank space. Deduplicate by original ink location.
+* ccw degrees counterclockwise to upright. Empty means unknown, stored view then has zero rotation solely for navigation. alternative free text. No reading order inferred. view lossless PNG, width and height in pixels. Empty view for unexamined. For box use view edge coordinates u,v (pixel centres i+0.5,j+0.5), subtract width/2,height/2 giving a,b. Original x,y = source box centre + (a cos t − b sin t, a sin t + b cos t), t = ccw in radians. White corners beyond the box are padding.
+* ring parameters cx,cy,radius,halfheight in original pixels. Full uninterrupted circle with overlap extra columns EACH side. For ccw 180 replace u,v by width−u,height−v first. Angle q=2π(u−overlap)/(width−2 overlap), distance d=radius+height/2−v. Original x=cx+d sin q,y=cy−d cos q. Upper seam at (cx,cy−radius), also the end. Clockwise traversal from top for outward tops, reversed for inward. Only count the central revolution. Band includes extra radial context, halfheight estimates the ink's radial half extent. Inspect basis for partial arcs, neighbouring ink and drift. No mirror.
+
+scans.csv header
+
+    id,scan,image_id,panel,width,height,source,overlay,method,duplicate
+
+One full frame per scan including unwritten surfaces. method records actual inspection, negative observations and limits. overlay is a reduced full-frame locator. All six geometry fields after height in regions.csv are blank for a box except duplicate.
+
+## Supplemental geometry
+Use [geometry.py](geometry.py) to map scalar coordinates in either direction. For a ring use the enclosing x0,y0,x1,y1 only for navigation. The recorded geometry is an annulus and often only a segment is relevant. development/rings.csv is keyed by region id. start_deg and end_deg are approximate source angles clockwise from north. An end above 360 crosses north. For partial arcs this table's view is an additional continuous lossless strip with 54 pixels of flank on each side. Add u_offset to its u, keep v and call to_source on the parent. For comparisons modulo period, use the central revolution only. Full lines reference the entire parent view. Off-frame samples are white. The extra radial context (up to 75 px each side) can contain different lines.
+
+development/comparison.csv links independent readings by scan, with source coordinates in the same order as [reader entries](readers.md), nearest candidate, proximity heuristic, circular angle difference delta and any separately rendered supplement. A low score or spatial overlap establishes no identity. Some secondary reports are in the page record only. development/repeats.csv records specific linked exposures, partial by default. Also consult duplicate, basis and method. A blank flag cannot guarantee independence. In particular linked groups in split.csv cannot rule out sheets underneath or opposite the main page. For 05 please suppress such edge, fold and hole fragments from independent test counts, or report as uncertain if encountered. No reserve examples requested.
+
+[Spiral](development/spiral.png) and [mapping](development/spiral.csv) provide a second display of the upper-right field in s158-022 and s158-023. Follow the central row only. At column i, pixel row j samples original x + (j + 0.5 − 88) vx, y + (j + 0.5 − 88) vy, rounded down to pixel indices. Vertical offsets meet on the inside of tight curves. This test of one continuous turn inwards leaves the possible interruption at the dark blot open. It adds no occurrences.
+
+## Confidence and coverage
+Primary notes cover the whole frame in overlapping tiles. Checks at native size are selective and named by scan. Additional page entries describe targeted second inspection, sometimes a whole wheel, sometimes individual sites. All readers see the same photography. Inspection in this ledger means a search for passages at documented scales. It does not certify every stroke. Unlocatable ink behind folds, within dark paint and outside the photograph stays unknown. Unboxed surface was surveyed at layout scale only unless the notes say otherwise. Do not assign blank from a missing box. Overlays use teal for located passages, orange for open questions and purple for possible repeats or second proposals. Numbers are local ID suffixes. A ring trace is only a radius guide. A location lacking a recoverable angle has a blank ccw. Minor angle variants are approximate.
+
+The [comparison procedure](compare.py) proposes the closest site of the same geometry using overlap of boxes or the distances of estimated centres and radii. Sites scoring below 0.62, explicit angular differences over 25° and secondary turns where the primary has none get extra views. These thresholds control display only. For 121 and 123–126 the lead's broad circle checks use the first reader's detailed strips, including the eight arms linked by endpoints on 124. Three independent arc estimates on 158 also have their own strips. Cross-references record competing estimates. Agreement is never assumed when no second match is recorded. Supplementary boxes are provisional. Duplicate flags also use English cues in the primary notes and may overflag. The list of explicit links is partial. Use the source and page entries as well.
+
+Regenerate from the project checkout with Python 3, Pillow and NumPy by running `python3 -B build.py` in 01-orientation, then `python3 -B verify.py`. The latter checks source sampling, transforms, references, view integrity, clipping and coverage. It produces development.sha256 covering the development package, scripts and raw reader observations. Keep the frozen development tree unchanged during validation.
+
+development/coverage.csv partitions the development frames into disjoint original-pixel rectangles at **layout level only**. Basis IDs point to the scan's method or unresolved box observations. Inspected means that a reader surveyed visible surface there in overlapping tiles. Faint or lost marks can remain even in inspected patches. Use regions.csv for unresolved rings, with their annular geometry. These are not filled rectangular areas and are kept out of the rectangle subdivision. Do not infer letter-level inspection, uninterrupted visibility, recovered underlying surfaces or empty parchment from these patches.

@@ -1,0 +1,51 @@
+{
+  "tool": "OpenAI built-in imagegen",
+  "date": "2026-12-22",
+  "specimens": [
+    {
+      "file": "f9v-pansy.png",
+      "reference": "analysis/herbal-index/views/H017.jpg",
+      "prompt": "A photorealistic interpretation of pansy."
+    },
+    {
+      "file": "f6v-castor.png",
+      "reference": "analysis/herbal-index/views/H011.jpg",
+      "prompt": "A photorealistic interpretation of castor oil plant."
+    },
+    {
+      "file": "f42v-herb-paris.png",
+      "reference": "analysis/herbal-index/views/H084.jpg",
+      "prompt": "A photorealistic interpretation of herb Paris."
+    },
+    {
+      "file": "f2v-water-lily.png",
+      "reference": "analysis/herbal-index/views/H003.jpg",
+      "prompt": "A photorealistic interpretation of water lily."
+    },
+    {
+      "file": "f44v-poppy.png",
+      "reference": "analysis/herbal-index/views/H089.jpg",
+      "prompt": "A photorealistic interpretation of poppy."
+    },
+    {
+      "file": "f87v-daisy.png",
+      "reference": "analysis/herbal-index/views/H119.jpg",
+      "prompt": "A photorealistic interpretation of daisy."
+    },
+    {
+      "file": "f1v-deadly-nightshade.png",
+      "reference": "analysis/herbal-index/views/H001.jpg",
+      "prompt": "A photorealistic interpretation of deadly nightshade."
+    },
+    {
+      "file": "f3r-vervain.png",
+      "reference": "analysis/herbal-index/views/H004.jpg",
+      "prompt": "A photorealistic interpretation of vervain."
+    },
+    {
+      "file": "f37v-black-henbane.png",
+      "reference": "analysis/herbal-index/views/H072.jpg",
+      "prompt": "A photorealistic interpretation of black henbane."
+    }
+  ]
+}

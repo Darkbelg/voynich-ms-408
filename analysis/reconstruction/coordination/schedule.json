@@ -1,0 +1,12 @@
+{
+  "scheduledTaskId": "scheduled-task:command:mcp:270e84bf-b36b-4717-be73-f8313dd1f916:schedule-task:ms408-reconstruction-followup-20261217",
+  "enabled": false,
+  "schedule": {
+    "type": "interval",
+    "everyMs": 600000
+  },
+  "firstDue": "2026-12-17T14:26:10.313Z",
+  "nextRunAt": null,
+  "pausedOn": "2026-12-17",
+  "reason": "Reconstruction, validation and final synthesis complete"
+}

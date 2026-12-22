@@ -1,0 +1,7 @@
+# Scan 130, right two wheels
+
+Special release for map review only. [Full-height overlay of assigned area](map.jpg) from the current [groups](../../../08-concordance/mapping/groups.csv), with [number key](key) and [raw observations](raw.md). [Yale image](https://collections.library.yale.edu/download/tiff/1006203) and [offline original](../../../../../images/130_71v_and_72r_1006203.tif), 71v and 72r, [index](../../../../../index.csv) 130, SHA-256 c52444f1f8eead5b08080ec442979259542500cbb2ace7e2d75204111a7c360c.
+
+The [proposals](edits.tsv) restore a separate run beside a figure at (4664,1972)–(4800,2070), viewed at 180°, and reunite a high crossed loop with low strokes at (7640,1350)–(7756,1566), viewed at 270°. The latter can now be compared as a whole with the neighbouring label at (7931,1341)–(8052,1719). Both have a high crossed stroke, but its position within the row differs. This permits testing the shape in context and supplies no reading yet.
+
+The attribution is weaker for the pale run near (7700,1060). Repeated low curves follow the same band as the darker strokes above and below, but the fold and a star pass close. At M23 a little loop at a star tip could be an extension of the drawing. Retained provisionally. The opposed strokes in the small outlined square near (6150,1390) could be decoration. Left unmapped. Other near-continuous chains remain split where a better boundary was unclear. All coordinates in unturned TIFF pixels, end exclusive.

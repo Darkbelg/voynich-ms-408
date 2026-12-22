@@ -1,0 +1,32 @@
+# Thistle, October, or a gathering rule?
+
+**None of the three can be read here yet.** The short group on f99r fails at the very position needed to identify it. The stronger proposal of a repeated lunar instruction fails independently.
+
+[Photographs and forms](../index.html#reading/thistle) · [Initial plan](plan.md) · [Timing plan](harvest-plan.md) · [Selection and original Latin passages](../heads/thistle/harvest.md) · [Historical sources, scans and checksums](../heads/thistle/sources.tsv) · [Yale photographs and hashes](photos.tsv)
+
+## The count on f54r needs correction
+
+The [earlier study](../../plant-label-index/README.md) accurately reported five matches in each of two transcriptions, which disagreed about the locations. **Five identical words on the photograph would be an overclaim.** The following comparison keeps the last sign open throughout.
+
+* [f99r, F093](short.png) · [TIFF](../../../images/175_99r_1006246.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006246). Above the roots, 175132001–003, x2302–2405 y1700–1756. Two offset loops meet at a waist. Then a low arch. At 003 the low stroke turns up and an eye rises above it. I cannot follow a continuous return or long descent. [Two earlier readers](../../parallel/review/f99r-100v/compare.tsv) tentatively chose G63. [A new reader](../strap1/README.md) leaned toward G64 and [another](../strap2/README.md) called attention to the low toe and possible separate slant. Both left it open. I would test all three endings, including G799, without promoting any.
+* [f54r, upper text](line3.png) · [TIFF](../../../images/107_54r_1006180.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006180). At 107006006–009, x1703–1796 y631–716, there is a separate short slant before a high eye and long descent. That adds a position. The weaker marks on f99r cannot decide this comparison.
+* [f54r, right of the stem](rowend.png). 107013008–010 and 107015007–009, x1983–2074 y2376–2466 and x1870–1967 y2446–2547. I count the stacked lobes, one low arch and high eye with falling tail in each. The first is separated by a pronounced gap from the preceding crossed return. A close neighbour follows the second.
+* [f54r, lower text](lower.png). 107022020–022, x1383–1486 y2695–2793, is a third indexed match just before the plant. The book’s trial division continues across the obstruction. The very similar 107024025–027 instead belongs to the last three positions of [a compact five](heads.md) beginning at 023. Higher up, the simpler hook at 107016012–014, x877–976 y2460–2513, is a different ending.
+
+Thus **three** complete indexed triples on f54r have the high eye, **two** under the trial divisions. No other large botanical context has three indexed copies. A different triple on f54r also reaches three there alone. Five other contexts equal the trial count. [All same-length comparisons](triples.tsv) · [all locations](ink.tsv). The G64 ending gives no complete match on f54r. It would be circular to choose G799 on f99r because it makes f54r distinctive.
+
+## A plant name has to travel
+
+In the [Marciana comparisons](../heads/thistle/README.md), *cardus* occurs among the names for the thistle and the teasel. The weaker eryngo comparison has *cardo panis*. The rubrics themselves differ. [First groups](openings.tsv) on the three MS 408 pages are different even when considering the first three groups on each. All begin with a form of G7, a weak positional similarity.
+
+The ending with G63 is the only one of the three to give a separate triple on all three pages. It occurs twice on [f16v](overlap.png), 32004018–020 and 32005019–021 ([TIFF](../../../images/032_16v_1006105.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006105)), and once on [f43v](shared.png), 86002017–019, x1391–1488 y432–488 ([TIFF](../../../images/086_43v_1006159.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006159)). The f43v position cannot be assigned uniquely to the right-hand teasel. Some 70 of 129 botanical contexts have this same short group. The open comparisons H021, H094 and H055 give one hook, one high eye and neither, respectively. There is no diagnostic name.
+
+## The lunar test
+
+The [historical study](../heads/thistle/harvest.md) gives the underlying lines, translations and direct image links. On Marciana f. 185v, right column 1–7, gather leaves in May or June and the root in October, both on a waxing Moon. On f. 178v, right 8–12, gather leaves in June and roots in October, both waxing. For the teasel entry f. 180v refers forward to 181v, right 1–12. That gives the October root rule. These are three entries in one tradition. An October reference alone would leave the purpose of the zodiac and the question of reproductive medicine undecided.
+
+If two clauses separately state the same phase, the first two texts should repeat the phase group. Their later clauses should agree with the third on an October group. I allowed the entire f43v leaf to count, a generous test. Only two indexed groups of three positions or longer occur on all three pages. Each occurs **once** on f54r. The two forms that do recur on both f54r and f16v are missing from f43v. Even across spaces no common span reaches six, so there is no longer exact span either. One four-position window passes the repetition screen. It is the beginning of the head candidate. It lacks a distinct shared predecessor within 12 positions and also occurs on the July liquorice panel. None of the ordered pairs survives.
+
+[Common groups and transfers](harvest.tsv) · [counts](harvest-counts.tsv) · [ordered pairs](clauses.tsv) · [script](harvest.py). Windows of four to six positions check the short clause. Any longer identical phrase would contain a six-position window. Neither common whole group occurs on the waxing November or December dropwort H115, at the possible second October thistle H054 or in the F231 polypody caption. The hook occurs on the October elecampane H059 and on July liquorice H123. H119 here includes the yarrow H120 on the same scan. The table keeps H093 exploratory and both drawings of burnet and vervain separate.
+
+An abbreviated entry might state one phase just once, or omit gathering dates entirely. Those possibilities explain failure but supply no translation. A better demonstration would predict the changed month on a fresh page while preserving both the part and phase. A second page with the same month and a different phase would test the reverse.

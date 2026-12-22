@@ -1,0 +1,479 @@
+[
+  {
+    "title": "Double bar over a ring and crossed loop",
+    "type": "Opening",
+    "visible": "The span changes. A tall left stem carries two long bars joined at a loop on the right. Below them come a ring, a crossed loop with a fine leftward tail, a wedge, two short slants and a round return.",
+    "comparison": "Two star openings on one leaf keep the slants even as the bar stretches. Across leaves the same start can lead from the wedge straight into a high hook. The bar does not predict the whole stretch.",
+    "alternative": "The bar could belong to the initial stem alone. A recurrence of the entire lower run after a plain stem would help separate the flourish from the low forms.",
+    "examples": [
+      {
+        "scan": 200,
+        "box": [
+          451,
+          1370,
+          653,
+          1466
+        ],
+        "context": [
+          260,
+          1210,
+          1110,
+          1670
+        ],
+        "turn": 0,
+        "role": "Example",
+        "note": "Beside a red star. The open right loop reaches almost to the rounded return. The crossed loop’s tail nears a tall stroke below. A ring and two uprights follow."
+      },
+      {
+        "scan": 200,
+        "box": [
+          415,
+          721,
+          623,
+          823
+        ],
+        "context": [
+          260,
+          570,
+          1060,
+          955
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "Beside a pale star higher on the sheet. The bar ends in a dark loop above the crossed stroke. The slants continue beyond it before a gap and a ring with paired uprights."
+      },
+      {
+        "scan": 197,
+        "box": [
+          339,
+          2795,
+          535,
+          2901
+        ],
+        "context": [
+          150,
+          2610,
+          920,
+          3070
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "Beside a pale star. The lower bar sags. A faint crossed loop follows the ring, then a wedge and a high hook replace the longer finish. A raised curl sits above the next low pair."
+      },
+      {
+        "scan": 198,
+        "box": [
+          671,
+          1966,
+          826,
+          2056
+        ],
+        "context": [
+          510,
+          1800,
+          1270,
+          2250
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "Beside a pale star. The bars are short and the crossing is dark. A wedge and hook again come before a low pair with a raised curl. The tail from above approaches the hook."
+      },
+      {
+        "scan": 204,
+        "box": [
+          543,
+          1929,
+          721,
+          2013
+        ],
+        "context": [
+          360,
+          1730,
+          1180,
+          2210
+        ],
+        "turn": 0,
+        "role": "Contrast",
+        "note": "At a red star the form after the crossing looks round and closed. A hook follows it before a gap and a marked low pair. The bar alone would hide this change."
+      }
+    ]
+  },
+  {
+    "title": "Low pair and ring below a looped bar",
+    "type": "Opening",
+    "visible": "The bar ranges from very broad to narrow. Below it a joined pair of low curves leads to a small ring, two stacked loops, a wedge, short slants and an upward return.",
+    "comparison": "The broad examples start beside pale stars and the second low pair after the gap changes. A much shorter bar still precedes a similar lower run with an extra curve. In another broad example the ring drops out.",
+    "alternative": "The ring may be the closed end of the low pair. Look for an open curve in its place before the same stacked loops and slants, with the distance to the loops preserved.",
+    "examples": [
+      {
+        "scan": 204,
+        "box": [
+          494,
+          1242,
+          745,
+          1331
+        ],
+        "context": [
+          315,
+          1050,
+          1240,
+          1510
+        ],
+        "turn": 0,
+        "role": "Example",
+        "note": "A pale star precedes the long bar with a dark tip. The ring sits close to the low pair. Two stacked loops and the slants lead to a return before a second low pair, ring and tall strokes."
+      },
+      {
+        "scan": 198,
+        "box": [
+          690,
+          1782,
+          900,
+          1873
+        ],
+        "context": [
+          485,
+          1550,
+          1370,
+          2040
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "Beside a pale star. The lower bar fades in the middle and the tip is open. The ring is more angular. A separate wedge and slants follow, then paired uprights."
+      },
+      {
+        "scan": 203,
+        "box": [
+          265,
+          1266,
+          490,
+          1343
+        ],
+        "context": [
+          105,
+          1080,
+          950,
+          1520
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "Beside a star with a red centre. The bar is narrow and there is a further open curve before the ring. After the rounded finish comes a long downstroke joined to a ring."
+      },
+      {
+        "scan": 204,
+        "box": [
+          532,
+          2048,
+          763,
+          2168
+        ],
+        "context": [
+          350,
+          1850,
+          1210,
+          2360
+        ],
+        "turn": 0,
+        "role": "Contrast",
+        "note": "Another pale star and a longer bar. The low pair goes straight into stacked loops with no clear ring. A short slant and hook finish the run before a ring and tall stem."
+      }
+    ]
+  },
+  {
+    "title": "Doubled long downstroke and stacked loops",
+    "type": "Sequence",
+    "visible": "Each half has a long downstroke joined to a ring, two tall uprights, shallow curves, stacked loops and a descending curl. The shallow curves vary in number and joining.",
+    "comparison": "Both halves retain the stacked loops in the longer pairs. On two leaves both halves can instead go directly from shallow curves to the descending curl. The doubled construction survives this difference.",
+    "alternative": "Each half may recur independently. Compare single halves on these rows and check whether a change in the shallow curves or loss of the stacked loops in one half reliably carries into the next.",
+    "examples": [
+      {
+        "scan": 195,
+        "box": [
+          1451,
+          1076,
+          1802,
+          1171
+        ],
+        "context": [
+          1040,
+          850,
+          2190,
+          1370
+        ],
+        "turn": 0,
+        "role": "Example",
+        "note": "Between a short run ending in a curl and a low pair with a ring and crossed stroke. Each half has two shallow curves. The second downstroke reaches ink in the row below."
+      },
+      {
+        "scan": 203,
+        "box": [
+          517,
+          705,
+          950,
+          811
+        ],
+        "context": [
+          112,
+          530,
+          1370,
+          990
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "After stacked loops and slants. The first half has three shallow curves and the second has two. A third downstroke and ring follow, with tall strokes but a short finish."
+      },
+      {
+        "scan": 203,
+        "box": [
+          1571,
+          795,
+          2079,
+          945
+        ],
+        "context": [
+          1150,
+          600,
+          2300,
+          1110
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "After a wedge and rounded return. Joined curves precede the stacked loops in both halves, with an extra shallow curve in the second. Its tail reaches the next row. A further downstroke follows."
+      },
+      {
+        "scan": 195,
+        "box": [
+          340,
+          1170,
+          655,
+          1257
+        ],
+        "context": [
+          128,
+          969,
+          1210,
+          1450
+        ],
+        "turn": 0,
+        "role": "Contrast",
+        "note": "At the left edge below a red star. Both halves have two shallow curves and a descending curl without the stacked loops. A crossed stroke and low pair follow."
+      },
+      {
+        "scan": 198,
+        "box": [
+          1816,
+          1186,
+          2201,
+          1297
+        ],
+        "context": [
+          1390,
+          970,
+          2500,
+          1470
+        ],
+        "turn": 0,
+        "role": "Contrast",
+        "note": "Between a low run ending in stacked loops and a low pair ending in a crossed stroke. Both curls again follow the shallow curves directly. A downstroke from above falls in the gap."
+      }
+    ]
+  },
+  {
+    "title": "Two wedges around a high hook",
+    "type": "Ending",
+    "visible": "A high curved hook separates two low wedges. At the right a short slant leads into a small upright loop with a tail curving down and left. The tail varies in length and darkness.",
+    "comparison": "The same outline sits at the right edge and between two tall groups. The left gap almost disappears after paired uprights in one example. A crossing with a fine diagonal tail can occupy the same final position.",
+    "alternative": "The first wedge and hook may finish the preceding group. Compare the wedge and descending loop alone after different high strokes, especially when the gap shifts to the right of the hook.",
+    "examples": [
+      {
+        "scan": 200,
+        "box": [
+          2220,
+          2824,
+          2369,
+          2938
+        ],
+        "context": [
+          1660,
+          2630,
+          2530,
+          3090
+        ],
+        "turn": 0,
+        "role": "Example",
+        "note": "After a ring, paired uprights and short slant. There is a gap before the wedge. The final open loop has a long fine tail into the blank space at right."
+      },
+      {
+        "scan": 198,
+        "box": [
+          2266,
+          2462,
+          2391,
+          2542
+        ],
+        "context": [
+          1750,
+          2220,
+          2510,
+          2710
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "At the line end another angular hook comes immediately before the first wedge. The last tail curves toward an upper loop in the row below. Their meeting is unclear."
+      },
+      {
+        "scan": 197,
+        "box": [
+          1208,
+          2257,
+          1349,
+          2350
+        ],
+        "context": [
+          745,
+          2050,
+          1750,
+          2520
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "Inside the line. A tall pair and short raised curve precede the wedges. The dark slant and thin descending tail come before a gap and a downstroke joined to a ring."
+      },
+      {
+        "scan": 203,
+        "box": [
+          2170,
+          1896,
+          2309,
+          1981
+        ],
+        "context": [
+          1610,
+          1680,
+          2450,
+          2150
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "At the right edge. The first wedge almost touches the tall pair on its left. The last loop is pale, with an unobstructed tail into the blank space below."
+      },
+      {
+        "scan": 200,
+        "box": [
+          2239,
+          1965,
+          2421,
+          2044
+        ],
+        "context": [
+          1680,
+          1730,
+          2540,
+          2210
+        ],
+        "turn": 0,
+        "role": "Contrast",
+        "note": "At the right after a ring, paired uprights and slants. Two hooks interrupt the low strokes. The last loop crosses itself and has a hairline diagonal instead of a curved return."
+      }
+    ]
+  },
+  {
+    "title": "Long downstroke and ring to a descending loop",
+    "type": "Ending",
+    "visible": "A long downstroke meets a ring to its right. Two tall uprights are followed by a low wedge and a small upright loop with a long tail. A separate short slant in front of this loop is clearer in some rows than others.",
+    "comparison": "The two right edges on one sheet differ by a short slant. Elsewhere the same tail comes before more ink and can touch the next line. A high hook and a second wedge may intervene.",
+    "alternative": "The low wedge could be attached to the upright pair, with the final loop a separate addition. Compare the same uprights and wedge at a clear gap, then check whether the loop also follows a different low form.",
+    "examples": [
+      {
+        "scan": 198,
+        "box": [
+          2244,
+          1935,
+          2424,
+          2035
+        ],
+        "context": [
+          1750,
+          1710,
+          2530,
+          2190
+        ],
+        "turn": 0,
+        "role": "Example",
+        "note": "After another downstroke and ring with low curves. A distinct short slant stands between the wedge and the foot of the tall narrow loop. Its tail descends at the right margin."
+      },
+      {
+        "scan": 198,
+        "box": [
+          2271,
+          2525,
+          2421,
+          2626
+        ],
+        "context": [
+          1810,
+          2310,
+          2530,
+          2790
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "After paired uprights and stacked loops at the right edge. The short stroke looks joined to the loop here. A tail from above approaches the top of the second upright."
+      },
+      {
+        "scan": 200,
+        "box": [
+          2135,
+          2463,
+          2334,
+          2558
+        ],
+        "context": [
+          1630,
+          2220,
+          2500,
+          2720
+        ],
+        "turn": 0,
+        "role": "Parallel",
+        "note": "After a short joined pair with tall strokes. The dark loop runs down to ink in the row below. A crossed stroke and hook remain to its right. Both tall and low strokes approach adjacent rows."
+      },
+      {
+        "scan": 198,
+        "box": [
+          1974,
+          1310,
+          2159,
+          1411
+        ],
+        "context": [
+          1400,
+          1090,
+          2500,
+          1570
+        ],
+        "turn": 0,
+        "role": "Unclear",
+        "note": "After a similar start ending in stacked loops and a curl. A shallow open curve appears in place of the wedge, then a short slant and a long descending loop. A ring and crossed stroke follow."
+      },
+      {
+        "scan": 203,
+        "box": [
+          2075,
+          1878,
+          2310,
+          1986
+        ],
+        "context": [
+          1610,
+          1680,
+          2450,
+          2150
+        ],
+        "turn": 0,
+        "role": "Contrast",
+        "note": "After low curves, a ring and a crossed stroke. A high hook and another wedge lengthen the run between the paired uprights and the pale final loop at the right edge."
+      }
+    ]
+  }
+]

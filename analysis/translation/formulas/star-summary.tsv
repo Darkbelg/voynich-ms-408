@@ -1,0 +1,5 @@
+rule	pooled	scans	entries	same	random_mean	p	previous	eligible_previous
+group	0	22	261	7	12.068	0.9735	11	232
+group	1	22	261	10	13.381	0.8919	12	232
+trial	0	22	261	12	14.227	0.7949	11	232
+trial	1	22	261	15	15.627	0.6229	12	232

@@ -1,0 +1,13 @@
+unit	strict	bands	points	places	trials	as_high	histogram
+index	1	fixed	5	10	1000	405	4/184 5/719 6/97
+index	1	any	6	10	1000	101	5/474 6/526
+index	0	fixed	5	10	1000	366	4/160 5/739 6/101
+index	0	any	6	10	1000	100	5/453 6/547
+trial	1	fixed	5	10	1000	389	4/195 5/708 6/97
+trial	1	any	6	10	1000	222	5/474 6/526
+trial	0	fixed	5	10	1000	350	4/171 5/728 6/101
+trial	0	any	6	10	1000	221	5/453 6/547
+line	1	fixed	6	13	1000	263	6/1000
+line	1	any	6	9	1000	689	6/1000
+line	0	fixed	6	13	1000	266	6/1000
+line	0	any	6	9	1000	722	6/1000

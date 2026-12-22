@@ -1,0 +1,25 @@
+rule	min_length	scope	families	two_orders_two_scans	three_orders	three_orders_three_scans
+as indexed	0	all	23446	131	17	5
+as indexed	0	wheel	725	5	1	0
+as indexed	10	all	21091	111	17	5
+as indexed	10	wheel	693	5	1	0
+as indexed	12	all	17140	83	11	5
+as indexed	12	wheel	580	3	1	0
+as indexed	14	all	11506	46	4	2
+as indexed	14	wheel	390	1	0	0
+as indexed	15	all	8571	38	4	2
+as indexed	15	wheel	300	1	0	0
+as indexed	16	all	5962	30	2	1
+as indexed	16	wheel	198	1	0	0
+G1	0	all	22902	215	35	21
+G1	0	wheel	725	7	2	1
+G1	10	all	20300	180	32	20
+G1	10	wheel	693	5	2	1
+G1	12	all	15825	117	20	14
+G1	12	wheel	578	3	2	1
+G1	14	all	9687	57	12	9
+G1	14	wheel	386	1	1	1
+G1	15	all	6736	37	9	6
+G1	15	wheel	296	1	1	1
+G1	16	all	4352	19	4	3
+G1	16	wheel	193	1	1	1

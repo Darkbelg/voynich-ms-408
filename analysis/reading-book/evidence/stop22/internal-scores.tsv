@@ -1,0 +1,9 @@
+sample	threshold	leaves	matches	controls	observed	baseline	better	worse
+development	10	30	201	190	0.83637	0.79835	7	7
+development	15	30	201	190	0.73732	0.71752	9	7
+development	20	30	201	190	0.63493	0.60086	10	4
+development	25	30	201	190	0.53959	0.56617	9	8
+reserve	10	7	31	54	0.97959	0.84949	3	0
+reserve	15	7	31	54	0.91156	0.83997	3	1
+reserve	20	7	31	54	0.85374	0.78793	3	1
+reserve	25	7	31	54	0.7619	0.71207	3	1

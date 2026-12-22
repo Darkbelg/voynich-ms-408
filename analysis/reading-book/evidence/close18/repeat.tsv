@@ -1,0 +1,17 @@
+mode	role	fixLength	total	mobile	repeat	expected	low	high	greaterEqual
+book	end	1	340	208	3	2.441	2	4	394
+book	end	0	340	300	3	0.617	0	2	23
+book	wrap	1	1737	1487	88	64.786	51	81	5
+book	wrap	0	1737	1730	88	65.99	44	96	61
+book	simend	1	323	206	1	1.513	0	4	817
+book	simend	0	323	286	1	1.117	0	3	711
+book	simwrap	1	1790	1551	134	88.891	73	107	0
+book	simwrap	0	1790	1783	134	72.771	55	93	0
+px	end	1	261	154	1	0.251	0	1	251
+px	end	0	261	220	1	0.409	0	2	362
+px	wrap	1	1218	919	25	19.679	13	28	100
+px	wrap	0	1218	1207	25	29.344	14	54	639
+px	simend	1	238	136	0	0.589	0	2	1000
+px	simend	0	238	208	0	0.216	0	1	1000
+px	simwrap	1	1409	1136	66	48.044	37	60	2
+px	simwrap	0	1409	1402	66	38.01	25	52	0

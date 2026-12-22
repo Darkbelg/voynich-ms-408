@@ -1,0 +1,14 @@
+first	second	first_class	second_class	both_clear	same_scan	same_details	same_divisions	codes	other_windows
+F004	F102	root	root	0	0	0	1	G87 G3 G87 G3 G75	3
+F017	F219	mixed	leaf	0	0	1	1	G87 G3 G87 G63 G75	9
+F025	F079	mixed	root	0	0	0	1	G87 G3 G87 G54 G64 G75	23
+F025	F095	mixed	root	0	0	0	1	G87 G3 G87 G54 G64 G75	23
+F062	F232	mixed	mixed	1	0	1	0	G87 G3 G87 G4 G75	0
+F068	F076	root	root	1	1	1	1	G87 G3 G57 G63 G75	29
+F070	F084	root	root	1	1	0	1	G87 G3 G75	653
+F079	F095	root	root	0	0	1	1	G87 G3 G87 G54 G64 G75	23
+F175	F177	mixed	leaf	0	1	1	1	G87 G3 G87 G54	404
+F175	F218	mixed	leaf	0	0	1	1	G87 G3 G87 G54	404
+F177	F218	leaf	leaf	0	0	1	1	G87 G3 G87 G54	404
+F187	F229	mixed	mixed	0	0	1	1	G87 G63 G57 G63	111
+F234	F235	unclear	unclear	0	1	1	1	G87 G3 G296 G87 G64 G75	131

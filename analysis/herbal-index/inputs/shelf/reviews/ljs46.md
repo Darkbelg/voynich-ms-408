@@ -1,0 +1,9 @@
+# Penn, LJS 46
+
+I screened all 219 [shelf views](../../../../manuscript-shelf/books/ljs46.html#8) in order on numbered sheets and checked individual page images, headings and sketches. The [Penn description](../../../../manuscript-shelf/originals/ljs46/ia.json) ([source](https://archive.org/details/ljs46)) dates the Italian herbal to about 1520 and places the additions about Morocco less than a century later. Both are later comparators.
+
+The [index](../plates/ljs46.tsv) has 131 entries on 109 views. These count pictures and possible studies, including details of the same subject. View 8 has ten sketch areas, two possibly pen trials. Views 9–114 include unfinished outlines on 44, 50 and 110. I omitted the slips on 58–59 and reversed show-through on 92. The dark leaves beside the drawing on 113 may be an attached specimen. I kept them separate and unnamed. In the later notes I found plant studies on 115, 116, 121, 131 and 137. I excluded the apparatus below the leaf studies on 116, the list on 148 and other text alone.
+
+Names come from the page. I omit punctuation and separate variants with a vertical bar. A question mark flags doubtful letters or completion. Numbers in notes refer to the handwritten sequence. I checked the [earlier selections](../../../../shelf-study/readers/amadio-evidence.tsv) and [collation](../../../../shelf-study/transmission/collation.tsv) against the page images. The [Florence index](../../florence.tsv) helped suggest spellings for faint headings such as 35 and 36. These remain conjectural.
+
+On 55, 56 and 88 the two plants have separate boxes but only a central heading. Repeating it in both rows preserves the page association. It cannot settle which plant a qualifier names. View 137 explicitly describes two stages of one fruit. No modern species or MS 408 word follows from these headings.

@@ -1,0 +1,97 @@
+probe,folio,order,X,Y,kind,question
+A1,f1r,3,1019,867,stroke,Do two distinct parallel uprights descend from the head across the lower bar?
+A2,f1r,3,1138,1102,gap,Is there clear space separating the little closed oval from the next leaning stroke to its right?
+A3,f1r,3,1246,1134,join,Does the top bar of the paired tall strokes visibly bridge both uprights?
+A4,f1r,3,1005,1052,mark,Is there a separate small arched or curled stroke above the writing here?
+A5,f1r,3,633,1086,edge,Can a light channel be followed all the way down between the two rising arms through their foot?
+A6,f1r,3,584,1110,overlap,Does a broad contrasting ground patch extend on both sides of the low left end of the motif?
+A7,f1r,3,696,1010,colour,Is the right arm visibly redder than the nearby thin writing?
+A8,f1r,3,1103,1025,field,Is a broad vertical patch distinct from the surrounding ground behind this writing?
+B1,f8r,17,1074,1250,stroke,Is a long fine horizontal line visible extending left from the upright above the low forms?
+B2,f8r,17,900,1255,gap,Is there a clear interval from the tip of the upper left shape to the small loop below it?
+B3,f8r,17,1241,1301,join,Does the descending upright meet the low horizontal stroke here?
+B4,f8r,17,821,1234,mark,Is a separate peaked stroke visible above the low bar?
+B5,f8r,17,1157,1478,edge,Does a continuous dark U outline enclose the lower end of the pale shaft?
+B6,f8r,17,1157,1506,overlap,Can a shaft edge be traced through the middle of the horizontal filled shape from the U to its lower rim?
+B7,f8r,17,1092,1470,colour,Does the horizontal fill have a green or blue-green appearance?
+B8,f8r,17,1274,1422,field,Is a separate broad upright band of different tone visible across the right half of the horizontal shape and into the background above?
+C1,f17r,33,1173,829,stroke,Between the peaked form and the long returning curve are there two short parallel slants?
+C2,f17r,33,1448,818,gap,Is the last looped writing form separated by light space from the left flower rim?
+C3,f17r,33,1109,919,join,Does the long downstroke cross the lower bar here?
+C4,f17r,33,1206,889,mark,Is there a separate small pointed arch over this low row immediately right of the tall pair?
+C5,f17r,33,1620,686,edge,Is a thin round-topped outline visible above the central narrow dark tongue?
+C6,f17r,33,1646,963,overlap,Does a pale vertical slit interrupt the fill between the central upward projection of the base and the dark mass to its right?
+C7,f17r,33,1631,1009,colour,Is the base visibly greener than the main flower mass?
+C8,f17r,33,1061,938,field,Is a broad area of altered background tone visible behind the lower left writing?
+D1,f26r,51,1382,947,stroke,Are there three short slants after the low peaked form before the upper return?
+D2,f26r,51,1258,929,gap,Is there a clear gap between the rightmost curved writing stroke here and the descending stem edge?
+D3,f26r,51,1308,1142,join,Does the last low pointed writing form touch the left stem outline?
+D4,f26r,51,1536,923,mark,Is a detached peaked or arched mark visible above the horizontal bar?
+D5,f26r,51,1665,1059,edge,Can one follow an unbroken dark outline down into the notch and up around the little lobe?
+D6,f26r,51,1376,1235,overlap,At the X does a line from the upper left continue across the interior strip running from lower left to upper right?
+D7,f26r,51,1596,1141,colour,Is the broad fill green or blue-green?
+D8,f26r,51,1084,1019,field,Is a broad darker wash visible behind these two rows of writing?
+E1,f47r,93,1127,681,stroke,Are two short slants visible between the low peaked form and the returning curve?
+E2,f47r,93,1306,695,gap,Is the last descending writing stroke clearly separated from the oblique leaf edge?
+E3,f47r,93,1546,825,join,Does the high loop touch the lower rim of the leaf?
+E4,f47r,93,1396,820,mark,Is a separate small peaked or arched mark suspended above the low group independent of the long return?
+E5,f47r,93,1461,806,edge,Is a fine line visible outside the filled leaf with pale space between for at least 20 pixels?
+E6,f47r,93,1669,858,overlap,Can the upward returning writing curve be traced at least 10 pixels inside the dark shape?
+E7,f47r,93,1660,726,colour,Is the broad fill green or blue-green?
+E8,f47r,93,1289,1000,field,Is a broad darker patch present in the ground beneath the writing?
+F1,f70v1,127,1940,1770,stroke,Does the short group between figures contain a closed loop at its right end?
+F2,f70v1,127,1953,1742,gap,Is there clear space between the upper figure and the highest point of the writing below?
+F3,f70v1,127,1859,1782,join,Does the leftmost round writing form touch its right neighbour?
+F4,f70v1,127,1888,1627,mark,Is a short projection visible above the back near the head?
+F5,f70v1,127,1834,1689,edge,Can a curved line be traced separating head from body down to the belly?
+F6,f70v1,127,2049,1655,overlap,Does the strongly contrasting patch straddle the upper back outline?
+F7,f70v1,127,2052,1654,colour,Does the patch on the back look blue or blue-green?
+F8,f70v1,127,1999,1569,field,Is a broad vertical stripe of changed background tone visible above the upper figure here?
+G1,f70v1,128,1689,1772,stroke,Is the central high rising stroke above the label looped with a visible light interior?
+G2,f70v1,128,1776,1785,gap,Is the right end of the label clearly separated from the leg?
+G3,f70v1,128,1670,1789,join,Does the leftmost loop of the label join the next stroke at its right?
+G4,f70v1,128,1752,1774,mark,Is a small discrete dot visible above this part of the label?
+G5,f70v1,128,1638,1495,edge,Are two distinct outlined horns visible?
+G6,f70v1,128,1512,1551,overlap,Does the muzzle outline extend into the dark leafy mass beyond its edge?
+G7,f70v1,128,1465,1575,colour,Is the mass left of the face green or blue-green?
+G8,f70v1,128,1550,1872,field,Is a contrasting stripe visible running along the inner lower left arc below the feet?
+H1,f71r,129,1274,1887,stroke,Is there a tapering curved stroke rising above the middle of the lower label?
+H2,f71r,129,1349,1894,gap,Is the high end of the rightmost label stroke separated from the belly by clear space?
+H3,f71r,129,1313,1918,join,Does the last rising stroke on the right join the rest of the label?
+H4,f71r,129,1210,1479,mark,Is a separate small dot visible between the writing at upper left and the top horn?
+H5,f71r,129,1282,1561,edge,Are three distinct stacked curved outlines visible on the horns?
+H6,f71r,129,1114,1641,overlap,Does a stripe of fill from the left stalk run along the lower jaw past the mouth corner?
+H7,f71r,129,1068,1675,colour,Is the narrow diagonal form to the left of the muzzle green or blue-green?
+H8,f71r,129,1466,1646,field,Is a broad darker patch present on the ground above the back here?
+I1,f93r,167,899,918,stroke,Are two short slants visible before the returning curve following the peaked form?
+I2,f93r,167,1125,897,gap,Is the final curved writing stroke separated by clear space from the outline at the left of the large shape?
+I3,f93r,167,1046,989,join,Does the low horizontal line cross both tall uprights?
+I4,f93r,167,1032,757,mark,Is a detached arched stroke visible above the low bar?
+I5,f93r,167,1150,887,edge,Are two separate curving contour lines visible here with light space between?
+I6,f93r,167,930,996,overlap,Can the paired uprights and their crossbar both be traced within the broad darker vertical area?
+I7,f93r,167,1388,868,colour,Is the main fill ochre or yellow-brown?
+I8,f93r,167,898,650,field,Is a broad upright stripe visible continuing through the upper writing?
+J1,f102v1,181,672,1348,stroke,Are two distinct close upright strokes visible here?
+J2,f102v1,181,857,1116,gap,Is the tip of the left descending coloured form separated from the nearest writing by clear space?
+J3,f102v1,181,1299,1003,join,Is the high loop joined to the right of the two uprights?
+J4,f102v1,181,1111,1170,mark,Is there a separate small peaked or curled stroke detached from the low bar?
+J5,f102v1,181,1188,1028,edge,Are two slim outlines visible bracketing the curved descending strip here?
+J6,f102v1,181,1300,989,overlap,Does the loop visibly meet the edge of the large filled shape above?
+J7,f102v1,181,988,938,colour,Is the upper left broad shape greener than the broad shape at upper right?
+J8,f102v1,181,649,1192,field,Is there a long vertical change in background tone continuing through several lines here?
+K1,f102v1,182,843,1367,stroke,Are two short slants visible between the low peaked form and the return curve?
+K2,f102v1,182,1230,1383,gap,Is there clear space between the lower heavy loop and the row above?
+K3,f102v1,182,1017,1361,join,Does the long bar cross both tall uprights?
+K4,f102v1,182,1238,1185,mark,Is there a small discrete dot below this narrow root here?
+K5,f102v1,182,1060,1166,edge,Can two fine outlines be followed along the pale narrow root for at least 20 pixels?
+K6,f102v1,182,1203,1063,overlap,Is a pale strip visible all the way between the two broad roots at this constriction?
+K7,f102v1,182,1091,1086,colour,Is the broad root more orange or red than the writing below?
+K8,f102v1,182,945,1264,field,Is an elongated area of changed tone visible on the ground between roots and writing here?
+L1,f116v,206,743,485,stroke,Is a long upright intersected by a horizontal bar here?
+L2,f116v,206,638,425,gap,Is there clear space between the small cross and the rim of the large oval opening?
+L3,f116v,206,775,566,join,Does a continuous bar link the two small low hooks?
+L4,f116v,206,790,539,mark,Is there a separate arched or looped mark above that low bar?
+L5,f116v,206,599,453,edge,Can one follow almost the entire perimeter of a large oval opening?
+L6,f116v,206,785,489,overlap,Does the oblique patch visibly intersect a writing stroke in this row?
+L7,f116v,206,718,526,colour,Is this patch redder or more orange than the writing?
+L8,f116v,206,285,582,field,Is a long vertical change in background tone visible between the left margin and the animal?

@@ -1,0 +1,897 @@
+strict	expanded	alternative	source	scope	chart	first	step	hits	count	saturn	asphodel
+1	0	0	labels	caption	121	Jupiter	1		0	Saturn	0
+1	0	0	labels	caption	121	Jupiter	-1		0	Saturn	0
+1	0	0	labels	caption	121	Venus	1		0	Venus	0
+1	0	0	labels	caption	121	Venus	-1		0	Sun	0
+1	0	0	labels	caption	121	Mercury	1		0	Jupiter	0
+1	0	0	labels	caption	121	Mercury	-1		0	Moon	0
+1	0	0	labels	caption	121	Sun	1		0	Mercury	0
+1	0	0	labels	caption	121	Sun	-1		0	Mars	0
+1	0	0	labels	caption	121	Moon	1		0	Mars	0
+1	0	0	labels	caption	121	Moon	-1		0	Mercury	0
+1	0	0	labels	caption	121	Mars	1		0	Moon	0
+1	0	0	labels	caption	121	Mars	-1		0	Jupiter	0
+1	0	0	labels	caption	121	Saturn	1		0	Sun	0
+1	0	0	labels	caption	121	Saturn	-1		0	Venus	0
+1	0	0	labels	caption	130	Mars	1		0	Mercury	0
+1	0	0	labels	caption	130	Mars	-1		0	Mars	0
+1	0	0	labels	caption	130	Saturn	1		0	Mars	0
+1	0	0	labels	caption	130	Saturn	-1		0	Mercury	0
+1	0	0	labels	caption	130	Moon	1		0	Moon	0
+1	0	0	labels	caption	130	Moon	-1		0	Jupiter	0
+1	0	0	labels	caption	130	Sun	1		0	Sun	0
+1	0	0	labels	caption	130	Sun	-1		0	Venus	0
+1	0	0	labels	caption	130	Jupiter	1		0	Saturn	1
+1	0	0	labels	caption	130	Jupiter	-1		0	Saturn	1
+1	0	0	labels	caption	130	Venus	1		0	Venus	0
+1	0	0	labels	caption	130	Venus	-1		0	Sun	0
+1	0	0	labels	caption	130	Mercury	1		0	Jupiter	0
+1	0	0	labels	caption	130	Mercury	-1		0	Moon	0
+1	0	0	labels	panel	121	Jupiter	1		0	Saturn	0
+1	0	0	labels	panel	121	Jupiter	-1		0	Saturn	0
+1	0	0	labels	panel	121	Venus	1		0	Venus	0
+1	0	0	labels	panel	121	Venus	-1		0	Sun	0
+1	0	0	labels	panel	121	Mercury	1		0	Jupiter	0
+1	0	0	labels	panel	121	Mercury	-1		0	Moon	0
+1	0	0	labels	panel	121	Sun	1		0	Mercury	0
+1	0	0	labels	panel	121	Sun	-1		0	Mars	0
+1	0	0	labels	panel	121	Moon	1		0	Mars	0
+1	0	0	labels	panel	121	Moon	-1		0	Mercury	0
+1	0	0	labels	panel	121	Mars	1		0	Moon	0
+1	0	0	labels	panel	121	Mars	-1		0	Jupiter	0
+1	0	0	labels	panel	121	Saturn	1		0	Sun	0
+1	0	0	labels	panel	121	Saturn	-1		0	Venus	0
+1	0	0	labels	panel	130	Mars	1		0	Mercury	0
+1	0	0	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+1	0	0	labels	panel	130	Saturn	1		0	Mars	0
+1	0	0	labels	panel	130	Saturn	-1		0	Mercury	0
+1	0	0	labels	panel	130	Moon	1		0	Moon	0
+1	0	0	labels	panel	130	Moon	-1		0	Jupiter	0
+1	0	0	labels	panel	130	Sun	1		0	Sun	0
+1	0	0	labels	panel	130	Sun	-1		0	Venus	0
+1	0	0	labels	panel	130	Jupiter	1		0	Saturn	1
+1	0	0	labels	panel	130	Jupiter	-1		0	Saturn	1
+1	0	0	labels	panel	130	Venus	1		0	Venus	0
+1	0	0	labels	panel	130	Venus	-1		0	Sun	0
+1	0	0	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+1	0	0	labels	panel	130	Mercury	-1		0	Moon	0
+1	0	0	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	0	0	index	caption	121	Jupiter	-1		0	Saturn	0
+1	0	0	index	caption	121	Venus	1		0	Venus	0
+1	0	0	index	caption	121	Venus	-1	Mars	1	Sun	0
+1	0	0	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	0	0	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	0	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	0	0	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	0	0	index	caption	121	Moon	1		0	Mars	0
+1	0	0	index	caption	121	Moon	-1		0	Mercury	0
+1	0	0	index	caption	121	Mars	1		0	Moon	0
+1	0	0	index	caption	121	Mars	-1		0	Jupiter	0
+1	0	0	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	0	0	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	0	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	0	0	index	panel	121	Jupiter	-1		0	Saturn	0
+1	0	0	index	panel	121	Venus	1		0	Venus	0
+1	0	0	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	0	0	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	0	0	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	0	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	0	0	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	0	0	index	panel	121	Moon	1	Mercury	1	Mars	0
+1	0	0	index	panel	121	Moon	-1		0	Mercury	0
+1	0	0	index	panel	121	Mars	1		0	Moon	0
+1	0	0	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	0	0	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	0	0	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	0	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	0	0	trial	caption	121	Jupiter	-1		0	Saturn	0
+1	0	0	trial	caption	121	Venus	1		0	Venus	0
+1	0	0	trial	caption	121	Venus	-1	Mars	1	Sun	0
+1	0	0	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	0	0	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	0	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	0	0	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	0	0	trial	caption	121	Moon	1		0	Mars	0
+1	0	0	trial	caption	121	Moon	-1		0	Mercury	0
+1	0	0	trial	caption	121	Mars	1		0	Moon	0
+1	0	0	trial	caption	121	Mars	-1		0	Jupiter	0
+1	0	0	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	0	0	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	0	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	0	0	trial	panel	121	Jupiter	-1		0	Saturn	0
+1	0	0	trial	panel	121	Venus	1		0	Venus	0
+1	0	0	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	0	0	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	0	0	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	0	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	0	0	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	0	0	trial	panel	121	Moon	1	Mercury	1	Mars	0
+1	0	0	trial	panel	121	Moon	-1		0	Mercury	0
+1	0	0	trial	panel	121	Mars	1		0	Moon	0
+1	0	0	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	0	0	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	0	0	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	1	labels	caption	121	Jupiter	1		0	Saturn	0
+1	0	1	labels	caption	121	Jupiter	-1		0	Saturn	0
+1	0	1	labels	caption	121	Venus	1		0	Venus	0
+1	0	1	labels	caption	121	Venus	-1		0	Sun	0
+1	0	1	labels	caption	121	Mercury	1		0	Jupiter	0
+1	0	1	labels	caption	121	Mercury	-1		0	Moon	0
+1	0	1	labels	caption	121	Sun	1		0	Mercury	0
+1	0	1	labels	caption	121	Sun	-1		0	Mars	0
+1	0	1	labels	caption	121	Moon	1		0	Mars	0
+1	0	1	labels	caption	121	Moon	-1		0	Mercury	0
+1	0	1	labels	caption	121	Mars	1		0	Moon	0
+1	0	1	labels	caption	121	Mars	-1		0	Jupiter	0
+1	0	1	labels	caption	121	Saturn	1		0	Sun	0
+1	0	1	labels	caption	121	Saturn	-1		0	Venus	0
+1	0	1	labels	caption	130	Mars	1		0	Mercury	0
+1	0	1	labels	caption	130	Mars	-1		0	Mars	0
+1	0	1	labels	caption	130	Saturn	1		0	Mars	0
+1	0	1	labels	caption	130	Saturn	-1		0	Mercury	0
+1	0	1	labels	caption	130	Moon	1		0	Moon	0
+1	0	1	labels	caption	130	Moon	-1		0	Jupiter	0
+1	0	1	labels	caption	130	Sun	1		0	Sun	0
+1	0	1	labels	caption	130	Sun	-1		0	Venus	0
+1	0	1	labels	caption	130	Jupiter	1		0	Saturn	1
+1	0	1	labels	caption	130	Jupiter	-1		0	Saturn	1
+1	0	1	labels	caption	130	Venus	1		0	Venus	0
+1	0	1	labels	caption	130	Venus	-1		0	Sun	0
+1	0	1	labels	caption	130	Mercury	1		0	Jupiter	0
+1	0	1	labels	caption	130	Mercury	-1		0	Moon	0
+1	0	1	labels	panel	121	Jupiter	1		0	Saturn	0
+1	0	1	labels	panel	121	Jupiter	-1		0	Saturn	0
+1	0	1	labels	panel	121	Venus	1		0	Venus	0
+1	0	1	labels	panel	121	Venus	-1		0	Sun	0
+1	0	1	labels	panel	121	Mercury	1		0	Jupiter	0
+1	0	1	labels	panel	121	Mercury	-1		0	Moon	0
+1	0	1	labels	panel	121	Sun	1	Mercury	1	Mercury	0
+1	0	1	labels	panel	121	Sun	-1		0	Mars	0
+1	0	1	labels	panel	121	Moon	1		0	Mars	0
+1	0	1	labels	panel	121	Moon	-1	Mercury	1	Mercury	0
+1	0	1	labels	panel	121	Mars	1		0	Moon	0
+1	0	1	labels	panel	121	Mars	-1		0	Jupiter	0
+1	0	1	labels	panel	121	Saturn	1		0	Sun	0
+1	0	1	labels	panel	121	Saturn	-1		0	Venus	0
+1	0	1	labels	panel	130	Mars	1		0	Mercury	0
+1	0	1	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+1	0	1	labels	panel	130	Saturn	1		0	Mars	0
+1	0	1	labels	panel	130	Saturn	-1		0	Mercury	0
+1	0	1	labels	panel	130	Moon	1		0	Moon	0
+1	0	1	labels	panel	130	Moon	-1		0	Jupiter	0
+1	0	1	labels	panel	130	Sun	1		0	Sun	0
+1	0	1	labels	panel	130	Sun	-1		0	Venus	0
+1	0	1	labels	panel	130	Jupiter	1		0	Saturn	1
+1	0	1	labels	panel	130	Jupiter	-1		0	Saturn	1
+1	0	1	labels	panel	130	Venus	1		0	Venus	0
+1	0	1	labels	panel	130	Venus	-1		0	Sun	0
+1	0	1	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+1	0	1	labels	panel	130	Mercury	-1		0	Moon	0
+1	0	1	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	0	1	index	caption	121	Jupiter	-1		0	Saturn	0
+1	0	1	index	caption	121	Venus	1		0	Venus	0
+1	0	1	index	caption	121	Venus	-1	Mars	1	Sun	0
+1	0	1	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	0	1	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	1	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	0	1	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	0	1	index	caption	121	Moon	1		0	Mars	0
+1	0	1	index	caption	121	Moon	-1		0	Mercury	0
+1	0	1	index	caption	121	Mars	1		0	Moon	0
+1	0	1	index	caption	121	Mars	-1		0	Jupiter	0
+1	0	1	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	0	1	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	1	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	0	1	index	panel	121	Jupiter	-1		0	Saturn	0
+1	0	1	index	panel	121	Venus	1		0	Venus	0
+1	0	1	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	0	1	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	0	1	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	1	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	0	1	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	0	1	index	panel	121	Moon	1	Mercury	1	Mars	0
+1	0	1	index	panel	121	Moon	-1		0	Mercury	0
+1	0	1	index	panel	121	Mars	1		0	Moon	0
+1	0	1	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	0	1	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	0	1	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	1	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	0	1	trial	caption	121	Jupiter	-1		0	Saturn	0
+1	0	1	trial	caption	121	Venus	1		0	Venus	0
+1	0	1	trial	caption	121	Venus	-1	Mars	1	Sun	0
+1	0	1	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	0	1	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	1	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	0	1	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	0	1	trial	caption	121	Moon	1		0	Mars	0
+1	0	1	trial	caption	121	Moon	-1		0	Mercury	0
+1	0	1	trial	caption	121	Mars	1		0	Moon	0
+1	0	1	trial	caption	121	Mars	-1		0	Jupiter	0
+1	0	1	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	0	1	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	0	1	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	0	1	trial	panel	121	Jupiter	-1		0	Saturn	0
+1	0	1	trial	panel	121	Venus	1		0	Venus	0
+1	0	1	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	0	1	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	0	1	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	0	1	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	0	1	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	0	1	trial	panel	121	Moon	1	Mercury	1	Mars	0
+1	0	1	trial	panel	121	Moon	-1		0	Mercury	0
+1	0	1	trial	panel	121	Mars	1		0	Moon	0
+1	0	1	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	0	1	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	0	1	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	0	labels	caption	121	Jupiter	1		0	Saturn	0
+1	1	0	labels	caption	121	Jupiter	-1		0	Saturn	0
+1	1	0	labels	caption	121	Venus	1		0	Venus	0
+1	1	0	labels	caption	121	Venus	-1		0	Sun	0
+1	1	0	labels	caption	121	Mercury	1		0	Jupiter	0
+1	1	0	labels	caption	121	Mercury	-1		0	Moon	0
+1	1	0	labels	caption	121	Sun	1		0	Mercury	0
+1	1	0	labels	caption	121	Sun	-1		0	Mars	0
+1	1	0	labels	caption	121	Moon	1		0	Mars	0
+1	1	0	labels	caption	121	Moon	-1		0	Mercury	0
+1	1	0	labels	caption	121	Mars	1		0	Moon	0
+1	1	0	labels	caption	121	Mars	-1		0	Jupiter	0
+1	1	0	labels	caption	121	Saturn	1		0	Sun	0
+1	1	0	labels	caption	121	Saturn	-1		0	Venus	0
+1	1	0	labels	caption	130	Mars	1		0	Mercury	0
+1	1	0	labels	caption	130	Mars	-1		0	Mars	0
+1	1	0	labels	caption	130	Saturn	1		0	Mars	0
+1	1	0	labels	caption	130	Saturn	-1		0	Mercury	0
+1	1	0	labels	caption	130	Moon	1		0	Moon	0
+1	1	0	labels	caption	130	Moon	-1		0	Jupiter	0
+1	1	0	labels	caption	130	Sun	1		0	Sun	0
+1	1	0	labels	caption	130	Sun	-1		0	Venus	0
+1	1	0	labels	caption	130	Jupiter	1		0	Saturn	1
+1	1	0	labels	caption	130	Jupiter	-1		0	Saturn	1
+1	1	0	labels	caption	130	Venus	1		0	Venus	0
+1	1	0	labels	caption	130	Venus	-1		0	Sun	0
+1	1	0	labels	caption	130	Mercury	1		0	Jupiter	0
+1	1	0	labels	caption	130	Mercury	-1		0	Moon	0
+1	1	0	labels	panel	121	Jupiter	1		0	Saturn	0
+1	1	0	labels	panel	121	Jupiter	-1		0	Saturn	0
+1	1	0	labels	panel	121	Venus	1		0	Venus	0
+1	1	0	labels	panel	121	Venus	-1		0	Sun	0
+1	1	0	labels	panel	121	Mercury	1		0	Jupiter	0
+1	1	0	labels	panel	121	Mercury	-1		0	Moon	0
+1	1	0	labels	panel	121	Sun	1		0	Mercury	0
+1	1	0	labels	panel	121	Sun	-1		0	Mars	0
+1	1	0	labels	panel	121	Moon	1		0	Mars	0
+1	1	0	labels	panel	121	Moon	-1		0	Mercury	0
+1	1	0	labels	panel	121	Mars	1		0	Moon	0
+1	1	0	labels	panel	121	Mars	-1		0	Jupiter	0
+1	1	0	labels	panel	121	Saturn	1		0	Sun	0
+1	1	0	labels	panel	121	Saturn	-1		0	Venus	0
+1	1	0	labels	panel	130	Mars	1		0	Mercury	0
+1	1	0	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+1	1	0	labels	panel	130	Saturn	1		0	Mars	0
+1	1	0	labels	panel	130	Saturn	-1		0	Mercury	0
+1	1	0	labels	panel	130	Moon	1		0	Moon	0
+1	1	0	labels	panel	130	Moon	-1		0	Jupiter	0
+1	1	0	labels	panel	130	Sun	1		0	Sun	0
+1	1	0	labels	panel	130	Sun	-1		0	Venus	0
+1	1	0	labels	panel	130	Jupiter	1		0	Saturn	1
+1	1	0	labels	panel	130	Jupiter	-1		0	Saturn	1
+1	1	0	labels	panel	130	Venus	1		0	Venus	0
+1	1	0	labels	panel	130	Venus	-1		0	Sun	0
+1	1	0	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+1	1	0	labels	panel	130	Mercury	-1		0	Moon	0
+1	1	0	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	1	0	index	caption	121	Jupiter	-1		0	Saturn	0
+1	1	0	index	caption	121	Venus	1		0	Venus	0
+1	1	0	index	caption	121	Venus	-1	Mars	1	Sun	0
+1	1	0	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	1	0	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	0	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	1	0	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	1	0	index	caption	121	Moon	1		0	Mars	0
+1	1	0	index	caption	121	Moon	-1		0	Mercury	0
+1	1	0	index	caption	121	Mars	1		0	Moon	0
+1	1	0	index	caption	121	Mars	-1		0	Jupiter	0
+1	1	0	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	1	0	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	0	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	1	0	index	panel	121	Jupiter	-1		0	Saturn	0
+1	1	0	index	panel	121	Venus	1		0	Venus	0
+1	1	0	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	1	0	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	1	0	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	0	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	1	0	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	1	0	index	panel	121	Moon	1	Mercury	1	Mars	0
+1	1	0	index	panel	121	Moon	-1		0	Mercury	0
+1	1	0	index	panel	121	Mars	1		0	Moon	0
+1	1	0	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	1	0	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	1	0	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	0	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	1	0	trial	caption	121	Jupiter	-1		0	Saturn	0
+1	1	0	trial	caption	121	Venus	1		0	Venus	0
+1	1	0	trial	caption	121	Venus	-1	Mars	1	Sun	0
+1	1	0	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	1	0	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	0	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	1	0	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	1	0	trial	caption	121	Moon	1		0	Mars	0
+1	1	0	trial	caption	121	Moon	-1		0	Mercury	0
+1	1	0	trial	caption	121	Mars	1		0	Moon	0
+1	1	0	trial	caption	121	Mars	-1		0	Jupiter	0
+1	1	0	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	1	0	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	0	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	1	0	trial	panel	121	Jupiter	-1		0	Saturn	0
+1	1	0	trial	panel	121	Venus	1		0	Venus	0
+1	1	0	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	1	0	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	1	0	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	0	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	1	0	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	1	0	trial	panel	121	Moon	1	Mercury	1	Mars	0
+1	1	0	trial	panel	121	Moon	-1		0	Mercury	0
+1	1	0	trial	panel	121	Mars	1		0	Moon	0
+1	1	0	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	1	0	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	1	0	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	1	labels	caption	121	Jupiter	1		0	Saturn	0
+1	1	1	labels	caption	121	Jupiter	-1		0	Saturn	0
+1	1	1	labels	caption	121	Venus	1		0	Venus	0
+1	1	1	labels	caption	121	Venus	-1		0	Sun	0
+1	1	1	labels	caption	121	Mercury	1		0	Jupiter	0
+1	1	1	labels	caption	121	Mercury	-1		0	Moon	0
+1	1	1	labels	caption	121	Sun	1		0	Mercury	0
+1	1	1	labels	caption	121	Sun	-1		0	Mars	0
+1	1	1	labels	caption	121	Moon	1		0	Mars	0
+1	1	1	labels	caption	121	Moon	-1		0	Mercury	0
+1	1	1	labels	caption	121	Mars	1		0	Moon	0
+1	1	1	labels	caption	121	Mars	-1		0	Jupiter	0
+1	1	1	labels	caption	121	Saturn	1		0	Sun	0
+1	1	1	labels	caption	121	Saturn	-1		0	Venus	0
+1	1	1	labels	caption	130	Mars	1		0	Mercury	0
+1	1	1	labels	caption	130	Mars	-1		0	Mars	0
+1	1	1	labels	caption	130	Saturn	1		0	Mars	0
+1	1	1	labels	caption	130	Saturn	-1		0	Mercury	0
+1	1	1	labels	caption	130	Moon	1		0	Moon	0
+1	1	1	labels	caption	130	Moon	-1		0	Jupiter	0
+1	1	1	labels	caption	130	Sun	1		0	Sun	0
+1	1	1	labels	caption	130	Sun	-1		0	Venus	0
+1	1	1	labels	caption	130	Jupiter	1		0	Saturn	1
+1	1	1	labels	caption	130	Jupiter	-1		0	Saturn	1
+1	1	1	labels	caption	130	Venus	1		0	Venus	0
+1	1	1	labels	caption	130	Venus	-1		0	Sun	0
+1	1	1	labels	caption	130	Mercury	1		0	Jupiter	0
+1	1	1	labels	caption	130	Mercury	-1		0	Moon	0
+1	1	1	labels	panel	121	Jupiter	1		0	Saturn	0
+1	1	1	labels	panel	121	Jupiter	-1		0	Saturn	0
+1	1	1	labels	panel	121	Venus	1		0	Venus	0
+1	1	1	labels	panel	121	Venus	-1		0	Sun	0
+1	1	1	labels	panel	121	Mercury	1		0	Jupiter	0
+1	1	1	labels	panel	121	Mercury	-1		0	Moon	0
+1	1	1	labels	panel	121	Sun	1	Mercury	1	Mercury	0
+1	1	1	labels	panel	121	Sun	-1		0	Mars	0
+1	1	1	labels	panel	121	Moon	1		0	Mars	0
+1	1	1	labels	panel	121	Moon	-1	Mercury	1	Mercury	0
+1	1	1	labels	panel	121	Mars	1		0	Moon	0
+1	1	1	labels	panel	121	Mars	-1		0	Jupiter	0
+1	1	1	labels	panel	121	Saturn	1		0	Sun	0
+1	1	1	labels	panel	121	Saturn	-1		0	Venus	0
+1	1	1	labels	panel	130	Mars	1		0	Mercury	0
+1	1	1	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+1	1	1	labels	panel	130	Saturn	1		0	Mars	0
+1	1	1	labels	panel	130	Saturn	-1		0	Mercury	0
+1	1	1	labels	panel	130	Moon	1		0	Moon	0
+1	1	1	labels	panel	130	Moon	-1		0	Jupiter	0
+1	1	1	labels	panel	130	Sun	1		0	Sun	0
+1	1	1	labels	panel	130	Sun	-1		0	Venus	0
+1	1	1	labels	panel	130	Jupiter	1		0	Saturn	1
+1	1	1	labels	panel	130	Jupiter	-1		0	Saturn	1
+1	1	1	labels	panel	130	Venus	1		0	Venus	0
+1	1	1	labels	panel	130	Venus	-1		0	Sun	0
+1	1	1	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+1	1	1	labels	panel	130	Mercury	-1		0	Moon	0
+1	1	1	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	1	1	index	caption	121	Jupiter	-1		0	Saturn	0
+1	1	1	index	caption	121	Venus	1		0	Venus	0
+1	1	1	index	caption	121	Venus	-1	Mars	1	Sun	0
+1	1	1	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	1	1	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	1	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	1	1	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	1	1	index	caption	121	Moon	1		0	Mars	0
+1	1	1	index	caption	121	Moon	-1		0	Mercury	0
+1	1	1	index	caption	121	Mars	1		0	Moon	0
+1	1	1	index	caption	121	Mars	-1		0	Jupiter	0
+1	1	1	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	1	1	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	1	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	1	1	index	panel	121	Jupiter	-1		0	Saturn	0
+1	1	1	index	panel	121	Venus	1		0	Venus	0
+1	1	1	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	1	1	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	1	1	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	1	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	1	1	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	1	1	index	panel	121	Moon	1	Mercury	1	Mars	0
+1	1	1	index	panel	121	Moon	-1		0	Mercury	0
+1	1	1	index	panel	121	Mars	1		0	Moon	0
+1	1	1	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	1	1	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	1	1	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	1	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+1	1	1	trial	caption	121	Jupiter	-1		0	Saturn	0
+1	1	1	trial	caption	121	Venus	1		0	Venus	0
+1	1	1	trial	caption	121	Venus	-1	Mars	1	Sun	0
+1	1	1	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+1	1	1	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	1	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+1	1	1	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+1	1	1	trial	caption	121	Moon	1		0	Mars	0
+1	1	1	trial	caption	121	Moon	-1		0	Mercury	0
+1	1	1	trial	caption	121	Mars	1		0	Moon	0
+1	1	1	trial	caption	121	Mars	-1		0	Jupiter	0
+1	1	1	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+1	1	1	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+1	1	1	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+1	1	1	trial	panel	121	Jupiter	-1		0	Saturn	0
+1	1	1	trial	panel	121	Venus	1		0	Venus	0
+1	1	1	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+1	1	1	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+1	1	1	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+1	1	1	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+1	1	1	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+1	1	1	trial	panel	121	Moon	1	Mercury	1	Mars	0
+1	1	1	trial	panel	121	Moon	-1		0	Mercury	0
+1	1	1	trial	panel	121	Mars	1		0	Moon	0
+1	1	1	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+1	1	1	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+1	1	1	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	0	labels	caption	121	Jupiter	1		0	Saturn	0
+0	0	0	labels	caption	121	Jupiter	-1		0	Saturn	0
+0	0	0	labels	caption	121	Venus	1		0	Venus	0
+0	0	0	labels	caption	121	Venus	-1		0	Sun	0
+0	0	0	labels	caption	121	Mercury	1		0	Jupiter	0
+0	0	0	labels	caption	121	Mercury	-1		0	Moon	0
+0	0	0	labels	caption	121	Sun	1		0	Mercury	0
+0	0	0	labels	caption	121	Sun	-1		0	Mars	0
+0	0	0	labels	caption	121	Moon	1		0	Mars	0
+0	0	0	labels	caption	121	Moon	-1		0	Mercury	0
+0	0	0	labels	caption	121	Mars	1		0	Moon	0
+0	0	0	labels	caption	121	Mars	-1		0	Jupiter	0
+0	0	0	labels	caption	121	Saturn	1		0	Sun	0
+0	0	0	labels	caption	121	Saturn	-1		0	Venus	0
+0	0	0	labels	caption	130	Mars	1		0	Mercury	0
+0	0	0	labels	caption	130	Mars	-1		0	Mars	0
+0	0	0	labels	caption	130	Saturn	1		0	Mars	0
+0	0	0	labels	caption	130	Saturn	-1		0	Mercury	0
+0	0	0	labels	caption	130	Moon	1		0	Moon	0
+0	0	0	labels	caption	130	Moon	-1		0	Jupiter	0
+0	0	0	labels	caption	130	Sun	1		0	Sun	0
+0	0	0	labels	caption	130	Sun	-1		0	Venus	0
+0	0	0	labels	caption	130	Jupiter	1		0	Saturn	1
+0	0	0	labels	caption	130	Jupiter	-1		0	Saturn	1
+0	0	0	labels	caption	130	Venus	1		0	Venus	0
+0	0	0	labels	caption	130	Venus	-1		0	Sun	0
+0	0	0	labels	caption	130	Mercury	1		0	Jupiter	0
+0	0	0	labels	caption	130	Mercury	-1		0	Moon	0
+0	0	0	labels	panel	121	Jupiter	1		0	Saturn	0
+0	0	0	labels	panel	121	Jupiter	-1		0	Saturn	0
+0	0	0	labels	panel	121	Venus	1		0	Venus	0
+0	0	0	labels	panel	121	Venus	-1		0	Sun	0
+0	0	0	labels	panel	121	Mercury	1		0	Jupiter	0
+0	0	0	labels	panel	121	Mercury	-1		0	Moon	0
+0	0	0	labels	panel	121	Sun	1		0	Mercury	0
+0	0	0	labels	panel	121	Sun	-1		0	Mars	0
+0	0	0	labels	panel	121	Moon	1		0	Mars	0
+0	0	0	labels	panel	121	Moon	-1		0	Mercury	0
+0	0	0	labels	panel	121	Mars	1		0	Moon	0
+0	0	0	labels	panel	121	Mars	-1		0	Jupiter	0
+0	0	0	labels	panel	121	Saturn	1		0	Sun	0
+0	0	0	labels	panel	121	Saturn	-1		0	Venus	0
+0	0	0	labels	panel	130	Mars	1		0	Mercury	0
+0	0	0	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+0	0	0	labels	panel	130	Saturn	1		0	Mars	0
+0	0	0	labels	panel	130	Saturn	-1		0	Mercury	0
+0	0	0	labels	panel	130	Moon	1		0	Moon	0
+0	0	0	labels	panel	130	Moon	-1		0	Jupiter	0
+0	0	0	labels	panel	130	Sun	1		0	Sun	0
+0	0	0	labels	panel	130	Sun	-1		0	Venus	0
+0	0	0	labels	panel	130	Jupiter	1		0	Saturn	1
+0	0	0	labels	panel	130	Jupiter	-1		0	Saturn	1
+0	0	0	labels	panel	130	Venus	1		0	Venus	0
+0	0	0	labels	panel	130	Venus	-1		0	Sun	0
+0	0	0	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+0	0	0	labels	panel	130	Mercury	-1		0	Moon	0
+0	0	0	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	0	0	index	caption	121	Jupiter	-1		0	Saturn	0
+0	0	0	index	caption	121	Venus	1		0	Venus	0
+0	0	0	index	caption	121	Venus	-1	Mars	1	Sun	0
+0	0	0	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	0	0	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	0	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	0	0	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	0	0	index	caption	121	Moon	1		0	Mars	0
+0	0	0	index	caption	121	Moon	-1		0	Mercury	0
+0	0	0	index	caption	121	Mars	1		0	Moon	0
+0	0	0	index	caption	121	Mars	-1		0	Jupiter	0
+0	0	0	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	0	0	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	0	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	0	0	index	panel	121	Jupiter	-1		0	Saturn	0
+0	0	0	index	panel	121	Venus	1		0	Venus	0
+0	0	0	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	0	0	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	0	0	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	0	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	0	0	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	0	0	index	panel	121	Moon	1	Mercury	1	Mars	0
+0	0	0	index	panel	121	Moon	-1		0	Mercury	0
+0	0	0	index	panel	121	Mars	1		0	Moon	0
+0	0	0	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	0	0	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	0	0	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	0	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	0	0	trial	caption	121	Jupiter	-1		0	Saturn	0
+0	0	0	trial	caption	121	Venus	1		0	Venus	0
+0	0	0	trial	caption	121	Venus	-1	Mars	1	Sun	0
+0	0	0	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	0	0	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	0	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	0	0	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	0	0	trial	caption	121	Moon	1		0	Mars	0
+0	0	0	trial	caption	121	Moon	-1		0	Mercury	0
+0	0	0	trial	caption	121	Mars	1		0	Moon	0
+0	0	0	trial	caption	121	Mars	-1		0	Jupiter	0
+0	0	0	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	0	0	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	0	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	0	0	trial	panel	121	Jupiter	-1		0	Saturn	0
+0	0	0	trial	panel	121	Venus	1		0	Venus	0
+0	0	0	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	0	0	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	0	0	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	0	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	0	0	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	0	0	trial	panel	121	Moon	1	Mercury	1	Mars	0
+0	0	0	trial	panel	121	Moon	-1		0	Mercury	0
+0	0	0	trial	panel	121	Mars	1		0	Moon	0
+0	0	0	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	0	0	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	0	0	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	1	labels	caption	121	Jupiter	1		0	Saturn	0
+0	0	1	labels	caption	121	Jupiter	-1		0	Saturn	0
+0	0	1	labels	caption	121	Venus	1		0	Venus	0
+0	0	1	labels	caption	121	Venus	-1		0	Sun	0
+0	0	1	labels	caption	121	Mercury	1		0	Jupiter	0
+0	0	1	labels	caption	121	Mercury	-1		0	Moon	0
+0	0	1	labels	caption	121	Sun	1		0	Mercury	0
+0	0	1	labels	caption	121	Sun	-1		0	Mars	0
+0	0	1	labels	caption	121	Moon	1		0	Mars	0
+0	0	1	labels	caption	121	Moon	-1		0	Mercury	0
+0	0	1	labels	caption	121	Mars	1		0	Moon	0
+0	0	1	labels	caption	121	Mars	-1		0	Jupiter	0
+0	0	1	labels	caption	121	Saturn	1		0	Sun	0
+0	0	1	labels	caption	121	Saturn	-1		0	Venus	0
+0	0	1	labels	caption	130	Mars	1		0	Mercury	0
+0	0	1	labels	caption	130	Mars	-1		0	Mars	0
+0	0	1	labels	caption	130	Saturn	1		0	Mars	0
+0	0	1	labels	caption	130	Saturn	-1		0	Mercury	0
+0	0	1	labels	caption	130	Moon	1		0	Moon	0
+0	0	1	labels	caption	130	Moon	-1		0	Jupiter	0
+0	0	1	labels	caption	130	Sun	1		0	Sun	0
+0	0	1	labels	caption	130	Sun	-1		0	Venus	0
+0	0	1	labels	caption	130	Jupiter	1		0	Saturn	1
+0	0	1	labels	caption	130	Jupiter	-1		0	Saturn	1
+0	0	1	labels	caption	130	Venus	1		0	Venus	0
+0	0	1	labels	caption	130	Venus	-1		0	Sun	0
+0	0	1	labels	caption	130	Mercury	1		0	Jupiter	0
+0	0	1	labels	caption	130	Mercury	-1		0	Moon	0
+0	0	1	labels	panel	121	Jupiter	1		0	Saturn	0
+0	0	1	labels	panel	121	Jupiter	-1		0	Saturn	0
+0	0	1	labels	panel	121	Venus	1		0	Venus	0
+0	0	1	labels	panel	121	Venus	-1		0	Sun	0
+0	0	1	labels	panel	121	Mercury	1		0	Jupiter	0
+0	0	1	labels	panel	121	Mercury	-1		0	Moon	0
+0	0	1	labels	panel	121	Sun	1	Mercury	1	Mercury	0
+0	0	1	labels	panel	121	Sun	-1		0	Mars	0
+0	0	1	labels	panel	121	Moon	1		0	Mars	0
+0	0	1	labels	panel	121	Moon	-1	Mercury	1	Mercury	0
+0	0	1	labels	panel	121	Mars	1		0	Moon	0
+0	0	1	labels	panel	121	Mars	-1		0	Jupiter	0
+0	0	1	labels	panel	121	Saturn	1		0	Sun	0
+0	0	1	labels	panel	121	Saturn	-1		0	Venus	0
+0	0	1	labels	panel	130	Mars	1		0	Mercury	0
+0	0	1	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+0	0	1	labels	panel	130	Saturn	1		0	Mars	0
+0	0	1	labels	panel	130	Saturn	-1		0	Mercury	0
+0	0	1	labels	panel	130	Moon	1		0	Moon	0
+0	0	1	labels	panel	130	Moon	-1		0	Jupiter	0
+0	0	1	labels	panel	130	Sun	1		0	Sun	0
+0	0	1	labels	panel	130	Sun	-1		0	Venus	0
+0	0	1	labels	panel	130	Jupiter	1		0	Saturn	1
+0	0	1	labels	panel	130	Jupiter	-1		0	Saturn	1
+0	0	1	labels	panel	130	Venus	1		0	Venus	0
+0	0	1	labels	panel	130	Venus	-1		0	Sun	0
+0	0	1	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+0	0	1	labels	panel	130	Mercury	-1		0	Moon	0
+0	0	1	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	0	1	index	caption	121	Jupiter	-1		0	Saturn	0
+0	0	1	index	caption	121	Venus	1		0	Venus	0
+0	0	1	index	caption	121	Venus	-1	Mars	1	Sun	0
+0	0	1	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	0	1	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	1	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	0	1	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	0	1	index	caption	121	Moon	1		0	Mars	0
+0	0	1	index	caption	121	Moon	-1		0	Mercury	0
+0	0	1	index	caption	121	Mars	1		0	Moon	0
+0	0	1	index	caption	121	Mars	-1		0	Jupiter	0
+0	0	1	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	0	1	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	1	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	0	1	index	panel	121	Jupiter	-1		0	Saturn	0
+0	0	1	index	panel	121	Venus	1		0	Venus	0
+0	0	1	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	0	1	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	0	1	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	1	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	0	1	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	0	1	index	panel	121	Moon	1	Mercury	1	Mars	0
+0	0	1	index	panel	121	Moon	-1		0	Mercury	0
+0	0	1	index	panel	121	Mars	1		0	Moon	0
+0	0	1	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	0	1	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	0	1	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	1	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	0	1	trial	caption	121	Jupiter	-1		0	Saturn	0
+0	0	1	trial	caption	121	Venus	1		0	Venus	0
+0	0	1	trial	caption	121	Venus	-1	Mars	1	Sun	0
+0	0	1	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	0	1	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	1	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	0	1	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	0	1	trial	caption	121	Moon	1		0	Mars	0
+0	0	1	trial	caption	121	Moon	-1		0	Mercury	0
+0	0	1	trial	caption	121	Mars	1		0	Moon	0
+0	0	1	trial	caption	121	Mars	-1		0	Jupiter	0
+0	0	1	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	0	1	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	0	1	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	0	1	trial	panel	121	Jupiter	-1		0	Saturn	0
+0	0	1	trial	panel	121	Venus	1		0	Venus	0
+0	0	1	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	0	1	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	0	1	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	0	1	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	0	1	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	0	1	trial	panel	121	Moon	1	Mercury	1	Mars	0
+0	0	1	trial	panel	121	Moon	-1		0	Mercury	0
+0	0	1	trial	panel	121	Mars	1		0	Moon	0
+0	0	1	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	0	1	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	0	1	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	0	labels	caption	121	Jupiter	1		0	Saturn	0
+0	1	0	labels	caption	121	Jupiter	-1		0	Saturn	0
+0	1	0	labels	caption	121	Venus	1		0	Venus	0
+0	1	0	labels	caption	121	Venus	-1		0	Sun	0
+0	1	0	labels	caption	121	Mercury	1		0	Jupiter	0
+0	1	0	labels	caption	121	Mercury	-1		0	Moon	0
+0	1	0	labels	caption	121	Sun	1		0	Mercury	0
+0	1	0	labels	caption	121	Sun	-1		0	Mars	0
+0	1	0	labels	caption	121	Moon	1		0	Mars	0
+0	1	0	labels	caption	121	Moon	-1		0	Mercury	0
+0	1	0	labels	caption	121	Mars	1		0	Moon	0
+0	1	0	labels	caption	121	Mars	-1		0	Jupiter	0
+0	1	0	labels	caption	121	Saturn	1		0	Sun	0
+0	1	0	labels	caption	121	Saturn	-1		0	Venus	0
+0	1	0	labels	caption	130	Mars	1		0	Mercury	0
+0	1	0	labels	caption	130	Mars	-1		0	Mars	0
+0	1	0	labels	caption	130	Saturn	1		0	Mars	0
+0	1	0	labels	caption	130	Saturn	-1		0	Mercury	0
+0	1	0	labels	caption	130	Moon	1		0	Moon	0
+0	1	0	labels	caption	130	Moon	-1		0	Jupiter	0
+0	1	0	labels	caption	130	Sun	1		0	Sun	0
+0	1	0	labels	caption	130	Sun	-1		0	Venus	0
+0	1	0	labels	caption	130	Jupiter	1		0	Saturn	1
+0	1	0	labels	caption	130	Jupiter	-1		0	Saturn	1
+0	1	0	labels	caption	130	Venus	1		0	Venus	0
+0	1	0	labels	caption	130	Venus	-1		0	Sun	0
+0	1	0	labels	caption	130	Mercury	1		0	Jupiter	0
+0	1	0	labels	caption	130	Mercury	-1		0	Moon	0
+0	1	0	labels	panel	121	Jupiter	1		0	Saturn	0
+0	1	0	labels	panel	121	Jupiter	-1		0	Saturn	0
+0	1	0	labels	panel	121	Venus	1		0	Venus	0
+0	1	0	labels	panel	121	Venus	-1		0	Sun	0
+0	1	0	labels	panel	121	Mercury	1		0	Jupiter	0
+0	1	0	labels	panel	121	Mercury	-1		0	Moon	0
+0	1	0	labels	panel	121	Sun	1		0	Mercury	0
+0	1	0	labels	panel	121	Sun	-1		0	Mars	0
+0	1	0	labels	panel	121	Moon	1		0	Mars	0
+0	1	0	labels	panel	121	Moon	-1		0	Mercury	0
+0	1	0	labels	panel	121	Mars	1		0	Moon	0
+0	1	0	labels	panel	121	Mars	-1		0	Jupiter	0
+0	1	0	labels	panel	121	Saturn	1		0	Sun	0
+0	1	0	labels	panel	121	Saturn	-1		0	Venus	0
+0	1	0	labels	panel	130	Mars	1		0	Mercury	0
+0	1	0	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+0	1	0	labels	panel	130	Saturn	1		0	Mars	0
+0	1	0	labels	panel	130	Saturn	-1		0	Mercury	0
+0	1	0	labels	panel	130	Moon	1		0	Moon	0
+0	1	0	labels	panel	130	Moon	-1		0	Jupiter	0
+0	1	0	labels	panel	130	Sun	1		0	Sun	0
+0	1	0	labels	panel	130	Sun	-1		0	Venus	0
+0	1	0	labels	panel	130	Jupiter	1		0	Saturn	1
+0	1	0	labels	panel	130	Jupiter	-1		0	Saturn	1
+0	1	0	labels	panel	130	Venus	1		0	Venus	0
+0	1	0	labels	panel	130	Venus	-1		0	Sun	0
+0	1	0	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+0	1	0	labels	panel	130	Mercury	-1		0	Moon	0
+0	1	0	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	1	0	index	caption	121	Jupiter	-1		0	Saturn	0
+0	1	0	index	caption	121	Venus	1		0	Venus	0
+0	1	0	index	caption	121	Venus	-1	Mars	1	Sun	0
+0	1	0	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	1	0	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	0	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	1	0	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	1	0	index	caption	121	Moon	1		0	Mars	0
+0	1	0	index	caption	121	Moon	-1		0	Mercury	0
+0	1	0	index	caption	121	Mars	1		0	Moon	0
+0	1	0	index	caption	121	Mars	-1		0	Jupiter	0
+0	1	0	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	1	0	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	0	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	1	0	index	panel	121	Jupiter	-1		0	Saturn	0
+0	1	0	index	panel	121	Venus	1		0	Venus	0
+0	1	0	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	1	0	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	1	0	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	0	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	1	0	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	1	0	index	panel	121	Moon	1	Mercury	1	Mars	0
+0	1	0	index	panel	121	Moon	-1		0	Mercury	0
+0	1	0	index	panel	121	Mars	1		0	Moon	0
+0	1	0	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	1	0	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	1	0	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	0	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	1	0	trial	caption	121	Jupiter	-1		0	Saturn	0
+0	1	0	trial	caption	121	Venus	1		0	Venus	0
+0	1	0	trial	caption	121	Venus	-1	Mars	1	Sun	0
+0	1	0	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	1	0	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	0	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	1	0	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	1	0	trial	caption	121	Moon	1		0	Mars	0
+0	1	0	trial	caption	121	Moon	-1		0	Mercury	0
+0	1	0	trial	caption	121	Mars	1		0	Moon	0
+0	1	0	trial	caption	121	Mars	-1		0	Jupiter	0
+0	1	0	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	1	0	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	0	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	1	0	trial	panel	121	Jupiter	-1		0	Saturn	0
+0	1	0	trial	panel	121	Venus	1		0	Venus	0
+0	1	0	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	1	0	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	1	0	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	0	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	1	0	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	1	0	trial	panel	121	Moon	1	Mercury	1	Mars	0
+0	1	0	trial	panel	121	Moon	-1		0	Mercury	0
+0	1	0	trial	panel	121	Mars	1		0	Moon	0
+0	1	0	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	1	0	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	1	0	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	1	labels	caption	121	Jupiter	1		0	Saturn	0
+0	1	1	labels	caption	121	Jupiter	-1		0	Saturn	0
+0	1	1	labels	caption	121	Venus	1		0	Venus	0
+0	1	1	labels	caption	121	Venus	-1		0	Sun	0
+0	1	1	labels	caption	121	Mercury	1		0	Jupiter	0
+0	1	1	labels	caption	121	Mercury	-1		0	Moon	0
+0	1	1	labels	caption	121	Sun	1		0	Mercury	0
+0	1	1	labels	caption	121	Sun	-1		0	Mars	0
+0	1	1	labels	caption	121	Moon	1		0	Mars	0
+0	1	1	labels	caption	121	Moon	-1		0	Mercury	0
+0	1	1	labels	caption	121	Mars	1		0	Moon	0
+0	1	1	labels	caption	121	Mars	-1		0	Jupiter	0
+0	1	1	labels	caption	121	Saturn	1		0	Sun	0
+0	1	1	labels	caption	121	Saturn	-1		0	Venus	0
+0	1	1	labels	caption	130	Mars	1		0	Mercury	0
+0	1	1	labels	caption	130	Mars	-1		0	Mars	0
+0	1	1	labels	caption	130	Saturn	1		0	Mars	0
+0	1	1	labels	caption	130	Saturn	-1		0	Mercury	0
+0	1	1	labels	caption	130	Moon	1		0	Moon	0
+0	1	1	labels	caption	130	Moon	-1		0	Jupiter	0
+0	1	1	labels	caption	130	Sun	1		0	Sun	0
+0	1	1	labels	caption	130	Sun	-1		0	Venus	0
+0	1	1	labels	caption	130	Jupiter	1		0	Saturn	1
+0	1	1	labels	caption	130	Jupiter	-1		0	Saturn	1
+0	1	1	labels	caption	130	Venus	1		0	Venus	0
+0	1	1	labels	caption	130	Venus	-1		0	Sun	0
+0	1	1	labels	caption	130	Mercury	1		0	Jupiter	0
+0	1	1	labels	caption	130	Mercury	-1		0	Moon	0
+0	1	1	labels	panel	121	Jupiter	1		0	Saturn	0
+0	1	1	labels	panel	121	Jupiter	-1		0	Saturn	0
+0	1	1	labels	panel	121	Venus	1		0	Venus	0
+0	1	1	labels	panel	121	Venus	-1		0	Sun	0
+0	1	1	labels	panel	121	Mercury	1		0	Jupiter	0
+0	1	1	labels	panel	121	Mercury	-1		0	Moon	0
+0	1	1	labels	panel	121	Sun	1	Mercury	1	Mercury	0
+0	1	1	labels	panel	121	Sun	-1		0	Mars	0
+0	1	1	labels	panel	121	Moon	1		0	Mars	0
+0	1	1	labels	panel	121	Moon	-1	Mercury	1	Mercury	0
+0	1	1	labels	panel	121	Mars	1		0	Moon	0
+0	1	1	labels	panel	121	Mars	-1		0	Jupiter	0
+0	1	1	labels	panel	121	Saturn	1		0	Sun	0
+0	1	1	labels	panel	121	Saturn	-1		0	Venus	0
+0	1	1	labels	panel	130	Mars	1		0	Mercury	0
+0	1	1	labels	panel	130	Mars	-1	Mercury	1	Mars	0
+0	1	1	labels	panel	130	Saturn	1		0	Mars	0
+0	1	1	labels	panel	130	Saturn	-1		0	Mercury	0
+0	1	1	labels	panel	130	Moon	1		0	Moon	0
+0	1	1	labels	panel	130	Moon	-1		0	Jupiter	0
+0	1	1	labels	panel	130	Sun	1		0	Sun	0
+0	1	1	labels	panel	130	Sun	-1		0	Venus	0
+0	1	1	labels	panel	130	Jupiter	1		0	Saturn	1
+0	1	1	labels	panel	130	Jupiter	-1		0	Saturn	1
+0	1	1	labels	panel	130	Venus	1		0	Venus	0
+0	1	1	labels	panel	130	Venus	-1		0	Sun	0
+0	1	1	labels	panel	130	Mercury	1	Mercury	1	Jupiter	0
+0	1	1	labels	panel	130	Mercury	-1		0	Moon	0
+0	1	1	index	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	1	1	index	caption	121	Jupiter	-1		0	Saturn	0
+0	1	1	index	caption	121	Venus	1		0	Venus	0
+0	1	1	index	caption	121	Venus	-1	Mars	1	Sun	0
+0	1	1	index	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	1	1	index	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	1	index	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	1	1	index	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	1	1	index	caption	121	Moon	1		0	Mars	0
+0	1	1	index	caption	121	Moon	-1		0	Mercury	0
+0	1	1	index	caption	121	Mars	1		0	Moon	0
+0	1	1	index	caption	121	Mars	-1		0	Jupiter	0
+0	1	1	index	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	1	1	index	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	1	index	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	1	1	index	panel	121	Jupiter	-1		0	Saturn	0
+0	1	1	index	panel	121	Venus	1		0	Venus	0
+0	1	1	index	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	1	1	index	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	1	1	index	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	1	index	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	1	1	index	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	1	1	index	panel	121	Moon	1	Mercury	1	Mars	0
+0	1	1	index	panel	121	Moon	-1		0	Mercury	0
+0	1	1	index	panel	121	Mars	1		0	Moon	0
+0	1	1	index	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	1	1	index	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	1	1	index	panel	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	1	trial	caption	121	Jupiter	1	Jupiter	1	Saturn	0
+0	1	1	trial	caption	121	Jupiter	-1		0	Saturn	0
+0	1	1	trial	caption	121	Venus	1		0	Venus	0
+0	1	1	trial	caption	121	Venus	-1	Mars	1	Sun	0
+0	1	1	trial	caption	121	Mercury	1	Mars	1	Jupiter	0
+0	1	1	trial	caption	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	1	trial	caption	121	Sun	1	Jupiter	1	Mercury	0
+0	1	1	trial	caption	121	Sun	-1	Jupiter	1	Mars	0
+0	1	1	trial	caption	121	Moon	1		0	Mars	0
+0	1	1	trial	caption	121	Moon	-1		0	Mercury	0
+0	1	1	trial	caption	121	Mars	1		0	Moon	0
+0	1	1	trial	caption	121	Mars	-1		0	Jupiter	0
+0	1	1	trial	caption	121	Saturn	1	Jupiter	1	Sun	0
+0	1	1	trial	caption	121	Saturn	-1	Jupiter	1	Venus	0
+0	1	1	trial	panel	121	Jupiter	1	Mercury Jupiter	2	Saturn	0
+0	1	1	trial	panel	121	Jupiter	-1		0	Saturn	0
+0	1	1	trial	panel	121	Venus	1		0	Venus	0
+0	1	1	trial	panel	121	Venus	-1	Mercury Mars	2	Sun	0
+0	1	1	trial	panel	121	Mercury	1	Mars	1	Jupiter	0
+0	1	1	trial	panel	121	Mercury	-1	Jupiter	1	Moon	0
+0	1	1	trial	panel	121	Sun	1	Jupiter	1	Mercury	0
+0	1	1	trial	panel	121	Sun	-1	Jupiter	1	Mars	0
+0	1	1	trial	panel	121	Moon	1	Mercury	1	Mars	0
+0	1	1	trial	panel	121	Moon	-1		0	Mercury	0
+0	1	1	trial	panel	121	Mars	1		0	Moon	0
+0	1	1	trial	panel	121	Mars	-1	Mercury	1	Jupiter	0
+0	1	1	trial	panel	121	Saturn	1	Jupiter	1	Sun	0
+0	1	1	trial	panel	121	Saturn	-1	Jupiter	1	Venus	0

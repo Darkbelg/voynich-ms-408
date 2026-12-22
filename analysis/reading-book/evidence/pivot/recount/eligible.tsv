@@ -1,0 +1,17 @@
+mask	sample	condition	edges	starts7	starts3	internal7	internal3	wide7	wide3
+original	dev	ordinary	2270	32	149	110	5867	5	253
+original	dev	opening	388	181	124	389	1282	10	58
+original	reserve	ordinary	438	3	37	18	1222	2	56
+original	reserve	opening	85	50	29	98	375	6	27
+detached	dev	ordinary	2266	31	149	107	5863	5	253
+detached	dev	opening	388	181	124	389	1282	10	58
+detached	reserve	ordinary	436	2	37	16	1218	2	56
+detached	reserve	opening	85	50	29	98	375	6	27
+ambiguous	dev	ordinary	2270	32	149	104	5866	4	253
+ambiguous	dev	opening	388	181	124	389	1282	10	58
+ambiguous	reserve	ordinary	438	3	37	18	1222	2	56
+ambiguous	reserve	opening	85	50	29	98	375	6	27
+both	dev	ordinary	2266	31	149	101	5862	4	253
+both	dev	opening	388	181	124	389	1282	10	58
+both	reserve	ordinary	436	2	37	16	1218	2	56
+both	reserve	opening	85	50	29	98	375	6	27

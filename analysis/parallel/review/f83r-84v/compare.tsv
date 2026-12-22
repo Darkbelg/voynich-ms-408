@@ -1,0 +1,41 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+151	15101003	151010010	control	G2	G2	G2	firm match	1
+151	15101003	151010013	target	?	[G296]	[G296]	tentative match	-
+151	15102005	151020029	target	?	?	?	both open	-
+151	15102506	151025033	target	?	[G64]	[G64]	tentative match	-
+151	15102805	151028018	target	?	[G296]	[G296]	tentative match	-
+151	15102805	151028019	target	?	?	[G64]	different	-
+151	15102805	151028020	control	G75	[G57]	G57	tentative match	0
+151	15102904	151029017	target	?	[G296]	[G296]	tentative match	-
+151	15102904	151029018	target	?	[G63]	[G63]	tentative match	-
+151	15102904	151029019	target	?	[G64]	[G64]	tentative match	-
+151	15103003	151030018	target	?	[G75]	[G75]	tentative match	-
+151	15103003	151030019	target	?	[G75]	[G75]	tentative match	-
+151	15103004	151030020	target	?	[G63]	[G64]	different	-
+151	15103004	151030023	target	?	[G8]+[G9a]	[G8]+[G9a]	tentative match	-
+152	15200602	152006005	control	G1	G1	G1	firm match	1
+152	15200602	152006008	target	?	[G296]	?	different	-
+152	15200602	152006010	target	?	[G64]	[G75]	different	-
+153	15300108	153001037	target	?	?	[G87]	different	-
+153	15301104	153011014	target	?	[G87]	[G87]	tentative match	-
+153	15301104	153011015	target	?	[G87]	[G87]	tentative match	-
+153	15301502	153015006	target	?	[G3]	[G3]	tentative match	-
+153	15301502	153015010	control	G75	G75	[G64]	different	0
+153	15302203	153022009	target	?	[G63]	[G63]	tentative match	-
+153	15302203	153022010	control	G87	[G57]	G87	different	0
+153	15302902	153029011	target	?	?	[G63]	different	-
+153	15303106	153031031	target	?	?	?	both open	-
+153	15303307	153033029	target	?	?	[G64]	different	-
+153	15303307	153033030	target	?	?	[G296]	different	-
+153	15303401	153034002	target	?	?	?	both open	-
+153	15303406	153034020	control	G296	G296	G296	firm match	1
+153	15303406	153034022	target	?	[G8]	[G64]	different	-
+153	15390101	153901001	target	?	?	?	both open	-
+153	15390201	153902001	target	?	?	?	both open	-
+153	15390301	153903001	target	?	?	?	both open	-
+154	15401007	154010041	target	?	[G57]+G799	G799	different	-
+154	15401101	154011001	target	?	[G5]	[G5]	tentative match	-
+154	15401101	154011004	control	G75	G75	G3	different	0
+154	15404102	154041006	target	?	G296	G63	different	-
+154	15490201	154902001	target	?	?	?	both open	-
+154	15490201	154902002	target	?	?	?	both open	-

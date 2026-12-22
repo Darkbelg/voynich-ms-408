@@ -1,0 +1,13 @@
+pool	measure	trials	seed	observed	at_least	counts
+band	maximum	10000	40831	2	4809	"{""1"": 5191, ""2"": 4647, ""3"": 159, ""4"": 3}"
+band	maximum_same_order	10000	40831	2	2986	"{""0"": 1, ""1"": 7013, ""2"": 2943, ""3"": 43}"
+band	both_at_one_location	10000	40831	1	2986	"{""0"": 7014, ""1"": 2986}"
+band	selected_taurus_112r	10000	40831	2	832	"{""0"": 5175, ""1"": 3993, ""2"": 779, ""3"": 52, ""4"": 1}"
+length	maximum	10000	40832	2	3433	"{""1"": 6567, ""2"": 3423, ""3"": 10}"
+length	maximum_same_order	10000	40832	2	1915	"{""1"": 8085, ""2"": 1913, ""3"": 2}"
+length	both_at_one_location	10000	40832	1	1915	"{""0"": 8085, ""1"": 1915}"
+length	selected_taurus_112r	10000	40832	2	399	"{""0"": 5714, ""1"": 3887, ""2"": 399}"
+initial	maximum	10000	40833	2	4339	"{""1"": 5661, ""2"": 4339}"
+initial	maximum_same_order	10000	40833	2	1847	"{""1"": 8153, ""2"": 1847}"
+initial	both_at_one_location	10000	40833	1	1847	"{""0"": 8153, ""1"": 1847}"
+initial	selected_taurus_112r	10000	40833	2	568	"{""0"": 4520, ""1"": 4912, ""2"": 568}"

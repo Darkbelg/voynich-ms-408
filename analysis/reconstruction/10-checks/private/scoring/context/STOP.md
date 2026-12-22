@@ -1,0 +1,5 @@
+# Context stop · 2026-12-17
+
+The lead and independent roles 09 and 10 each found no qualifying coverage. The [coverage audit](../../../coverage-v1/README.md) excludes every reserve face from the surveys. Stage 1 specified short x intervals and approximate y addresses for one row or isolated writing. The larger plate and page were for orientation. Neither a crop boundary nor a padded centre establishes an examined vertical interval. The observed envelopes are reader endpoints and cannot set site limits. No independent continuous survey was authorized. The [coverage register](coverage.csv) records [] for each required lower scan and [exclusions](exclusions.csv) records each reason.
+
+The [handoff](../../../../08-context/predictions.md) requires abstention without independent coverage. Stopped before locate. No TIFF, flank, site, forecast, lock.sha256, reveal or vote for this test. The stop receipt records this disposition only. It cannot serve as a prediction lock. No earlier readings supplied answers.

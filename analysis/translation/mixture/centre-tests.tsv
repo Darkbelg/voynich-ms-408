@@ -1,0 +1,961 @@
+strict	mode	area	query	adjacent	near	same_row	anywhere	contexts
+1	index	selected	house lily poppy	0	0	0	1	H099
+1	index	selected	house poppy lily	0	0	0	1	H082
+1	index	selected	lily house poppy	0	0	0	1	H082
+1	index	selected	lily poppy house	0	0	0	2	H023 H099
+1	index	selected	poppy house lily	0	0	0	3	H020 H082 H099
+1	index	selected	poppy lily house	0	0	1	2	H082 H099
+1	index	selected	house lily	1	1	1	15	H001 H002 H018 H020 H024 H040 H042 H061 H082 H084 H098 H099 H106 H110 H126
+1	index	selected	house lily_t poppy	0	0	0	0	
+1	index	selected	house poppy lily_t	0	0	0	0	
+1	index	selected	lily_t house poppy	0	0	0	0	
+1	index	selected	lily_t poppy house	0	0	0	1	H023
+1	index	selected	poppy house lily_t	0	0	0	0	
+1	index	selected	poppy lily_t house	0	0	0	2	204-18 H030
+1	index	selected	house lily_t	0	1	1	9	192-36 H019 H040 H042 H061 H069 H072 H091 H096
+1	index	selected	poppy house burdock	0	0	0	0	
+1	index	selected	poppy house	1	1	2	8	204-18 H020 H023 H025 H030 H068 H082 H099
+1	index	selected	house poppy	1	1	1	4	H012 H058 H082 H099
+1	index	selected	house burdock	0	0	0	0	
+1	index	selected	sorrel house	0	0	0	0	
+1	index	selected	sorrel_t house	0	0	0	0	
+1	index	selected	prior lily poppy	0	0	0	0	
+1	index	selected	prior poppy lily	0	0	0	0	
+1	index	selected	lily prior poppy	0	0	0	0	
+1	index	selected	lily poppy prior	0	0	0	0	
+1	index	selected	poppy prior lily	0	0	0	0	
+1	index	selected	poppy lily prior	0	0	0	0	
+1	index	selected	prior lily	0	0	0	0	
+1	index	selected	prior lily_t poppy	0	0	0	0	
+1	index	selected	prior poppy lily_t	0	0	0	0	
+1	index	selected	lily_t prior poppy	0	0	0	0	
+1	index	selected	lily_t poppy prior	0	0	0	0	
+1	index	selected	poppy prior lily_t	0	0	0	0	
+1	index	selected	poppy lily_t prior	0	0	0	0	
+1	index	selected	prior lily_t	0	0	0	0	
+1	index	selected	poppy prior burdock	0	0	0	0	
+1	index	selected	poppy prior	0	0	0	0	
+1	index	selected	prior poppy	0	0	0	0	
+1	index	selected	prior burdock	0	0	0	0	
+1	index	selected	sorrel prior	0	0	0	0	
+1	index	selected	sorrel_t prior	0	0	0	0	
+1	index	selected	other lily poppy	0	0	0	0	
+1	index	selected	other poppy lily	0	0	0	1	H082
+1	index	selected	lily other poppy	0	0	0	2	H082 H088
+1	index	selected	lily poppy other	0	0	0	0	
+1	index	selected	poppy other lily	0	0	0	1	H082
+1	index	selected	poppy lily other	0	0	0	2	H020 H082
+1	index	selected	other lily	0	1	2	7	185-12 H001 H082 H102 H110 H125 H126
+1	index	selected	other lily_t poppy	0	0	0	1	H039
+1	index	selected	other poppy lily_t	0	1	0	1	H039
+1	index	selected	lily_t other poppy	0	0	0	1	H101
+1	index	selected	lily_t poppy other	0	0	0	0	
+1	index	selected	poppy other lily_t	0	0	0	0	
+1	index	selected	poppy lily_t other	0	0	0	0	
+1	index	selected	other lily_t	0	1	1	4	H039 H102 H117 H125
+1	index	selected	poppy other burdock	0	0	0	0	
+1	index	selected	poppy other	0	0	0	4	H020 H027 H082 H112
+1	index	selected	other poppy	0	1	1	6	H039 H082 H086 H088 H092 H101
+1	index	selected	other burdock	0	0	0	0	
+1	index	selected	sorrel other	0	0	0	0	
+1	index	selected	sorrel_t other	0	0	0	0	
+1	index	selected	sorrel bowl	0	0	0	0	
+1	index	selected	bowl sorrel	0	0	0	0	
+1	index	selected	sorrel cross	0	0	0	0	
+1	index	selected	cross sorrel	0	0	0	0	
+1	index	selected	sorrel poppy	0	0	0	0	
+1	index	selected	poppy sorrel	0	0	0	0	
+1	index	selected	sorrel lily	0	0	0	0	
+1	index	selected	lily sorrel	0	0	0	0	
+1	index	selected	sorrel lily_t	0	0	0	0	
+1	index	selected	lily_t sorrel	0	0	0	0	
+1	index	selected	sorrel_t bowl	0	0	0	1	202-29
+1	index	selected	bowl sorrel_t	0	0	0	0	
+1	index	selected	sorrel_t cross	0	0	0	0	
+1	index	selected	cross sorrel_t	0	0	0	0	
+1	index	selected	sorrel_t poppy	0	0	0	0	
+1	index	selected	poppy sorrel_t	0	0	0	0	
+1	index	selected	sorrel_t lily	0	0	0	0	
+1	index	selected	lily sorrel_t	0	0	0	0	
+1	index	selected	sorrel_t lily_t	0	0	0	0	
+1	index	selected	lily_t sorrel_t	0	0	0	0	
+1	index	scan	house lily poppy	0	0	0	4	164 202 3 98
+1	index	scan	house poppy lily	0	0	0	3	162 164 83
+1	index	scan	lily house poppy	0	0	0	4	162 187 202 83
+1	index	scan	lily poppy house	0	0	0	5	156 162 202 26 98
+1	index	scan	poppy house lily	0	0	0	7	143 156 162 202 23 83 98
+1	index	scan	poppy lily house	0	0	1	6	156 157 162 202 83 98
+1	index	scan	house lily	1	2	4	30	105 109 116 136 143 144 146 154 155 156 162 163 164 168 185 193 202 21 23 27 3 4 43 45 5 63 83 84 97 98
+1	index	scan	house lily_t poppy	0	0	0	3	164 202 204
+1	index	scan	house poppy lily_t	0	0	0	4	119 162 164 204
+1	index	scan	lily_t house poppy	0	0	0	2	164 202
+1	index	scan	lily_t poppy house	0	0	0	4	143 156 204 26
+1	index	scan	poppy house lily_t	0	0	0	4	119 143 162 202
+1	index	scan	poppy lily_t house	0	0	0	5	156 162 202 204 33
+1	index	scan	house lily_t	0	1	1	22	119 136 143 144 145 146 151 155 162 164 192 193 202 204 22 43 45 63 71 74 90 95
+1	index	scan	poppy house burdock	0	0	0	0	
+1	index	scan	poppy house	1	1	2	14	119 143 156 157 162 202 204 23 26 28 33 70 83 98
+1	index	scan	house poppy	1	1	1	12	119 15 162 164 187 196 202 204 3 60 83 98
+1	index	scan	house burdock	0	0	0	0	
+1	index	scan	sorrel house	0	0	0	1	162
+1	index	scan	sorrel_t house	0	0	0	0	
+1	index	scan	prior lily poppy	0	0	0	0	
+1	index	scan	prior poppy lily	0	0	0	0	
+1	index	scan	lily prior poppy	0	0	0	0	
+1	index	scan	lily poppy prior	0	0	0	0	
+1	index	scan	poppy prior lily	0	0	0	0	
+1	index	scan	poppy lily prior	0	0	0	0	
+1	index	scan	prior lily	0	0	0	0	
+1	index	scan	prior lily_t poppy	0	0	0	0	
+1	index	scan	prior poppy lily_t	0	0	0	0	
+1	index	scan	lily_t prior poppy	0	0	0	0	
+1	index	scan	lily_t poppy prior	0	0	0	0	
+1	index	scan	poppy prior lily_t	0	0	0	0	
+1	index	scan	poppy lily_t prior	0	0	0	0	
+1	index	scan	prior lily_t	0	0	0	0	
+1	index	scan	poppy prior burdock	0	0	0	0	
+1	index	scan	poppy prior	0	0	0	0	
+1	index	scan	prior poppy	0	0	0	0	
+1	index	scan	prior burdock	0	0	0	0	
+1	index	scan	sorrel prior	0	0	0	0	
+1	index	scan	sorrel_t prior	0	0	0	0	
+1	index	scan	other lily poppy	0	0	0	2	156 164
+1	index	scan	other poppy lily	0	0	0	3	156 190 83
+1	index	scan	lily other poppy	0	0	0	3	164 83 87
+1	index	scan	lily poppy other	0	0	0	0	
+1	index	scan	poppy other lily	0	0	0	2	164 83
+1	index	scan	poppy lily other	0	0	0	4	157 164 23 83
+1	index	scan	other lily	0	1	2	13	101 109 156 163 164 167 168 185 190 192 200 4 83
+1	index	scan	other lily_t poppy	0	0	0	4	156 164 190 42
+1	index	scan	other poppy lily_t	0	1	0	3	156 204 42
+1	index	scan	lily_t other poppy	0	0	0	4	100 156 164 204
+1	index	scan	lily_t poppy other	0	0	0	1	164
+1	index	scan	poppy other lily_t	0	0	0	2	119 164
+1	index	scan	poppy lily_t other	0	0	0	2	119 164
+1	index	scan	other lily_t	1	2	2	13	101 119 120 156 161 164 167 190 192 200 203 204 42
+1	index	scan	poppy other burdock	0	0	0	0	
+1	index	scan	poppy other	0	0	0	7	111 119 157 164 23 30 83
+1	index	scan	other poppy	0	1	1	10	100 156 164 190 204 42 83 86 87 91
+1	index	scan	other burdock	0	0	0	0	
+1	index	scan	sorrel other	0	0	0	0	
+1	index	scan	sorrel_t other	0	0	0	0	
+1	index	scan	sorrel bowl	0	0	0	0	
+1	index	scan	bowl sorrel	0	0	0	0	
+1	index	scan	sorrel cross	0	0	0	0	
+1	index	scan	cross sorrel	0	0	0	1	162
+1	index	scan	sorrel poppy	0	0	0	0	
+1	index	scan	poppy sorrel	0	0	0	1	162
+1	index	scan	sorrel lily	0	0	0	0	
+1	index	scan	lily sorrel	0	0	0	1	162
+1	index	scan	sorrel lily_t	0	0	1	1	162
+1	index	scan	lily_t sorrel	0	0	0	1	162
+1	index	scan	sorrel_t bowl	0	0	0	2	199 202
+1	index	scan	bowl sorrel_t	0	0	0	2	199 202
+1	index	scan	sorrel_t cross	0	0	0	1	199
+1	index	scan	cross sorrel_t	0	0	0	2	199 202
+1	index	scan	sorrel_t poppy	0	0	0	1	202
+1	index	scan	poppy sorrel_t	0	0	0	1	202
+1	index	scan	sorrel_t lily	0	0	0	0	
+1	index	scan	lily sorrel_t	0	0	0	1	202
+1	index	scan	sorrel_t lily_t	0	0	0	0	
+1	index	scan	lily_t sorrel_t	0	0	0	1	202
+1	trial	selected	house lily poppy	0	0	0	1	H099
+1	trial	selected	house poppy lily	0	0	0	1	H082
+1	trial	selected	lily house poppy	0	0	0	1	H082
+1	trial	selected	lily poppy house	0	0	0	2	H023 H099
+1	trial	selected	poppy house lily	0	0	0	3	H020 H082 H099
+1	trial	selected	poppy lily house	0	0	1	2	H082 H099
+1	trial	selected	house lily	1	1	1	14	H001 H002 H020 H024 H040 H042 H061 H082 H084 H098 H099 H106 H110 H126
+1	trial	selected	house lily_t poppy	0	0	0	0	
+1	trial	selected	house poppy lily_t	0	0	0	0	
+1	trial	selected	lily_t house poppy	0	0	0	0	
+1	trial	selected	lily_t poppy house	0	0	0	1	H023
+1	trial	selected	poppy house lily_t	0	0	0	0	
+1	trial	selected	poppy lily_t house	0	0	0	2	204-18 H030
+1	trial	selected	house lily_t	0	1	1	9	192-36 H019 H040 H042 H061 H069 H072 H091 H096
+1	trial	selected	poppy house burdock	0	0	0	0	
+1	trial	selected	poppy house	1	1	2	8	204-18 H020 H023 H025 H030 H068 H082 H099
+1	trial	selected	house poppy	1	1	1	4	H012 H058 H082 H099
+1	trial	selected	house burdock	0	0	0	0	
+1	trial	selected	sorrel house	0	0	0	0	
+1	trial	selected	sorrel_t house	0	0	0	0	
+1	trial	selected	prior lily poppy	0	0	0	0	
+1	trial	selected	prior poppy lily	0	0	0	0	
+1	trial	selected	lily prior poppy	0	0	0	0	
+1	trial	selected	lily poppy prior	0	0	0	0	
+1	trial	selected	poppy prior lily	0	0	0	0	
+1	trial	selected	poppy lily prior	0	0	0	0	
+1	trial	selected	prior lily	0	0	0	0	
+1	trial	selected	prior lily_t poppy	0	0	0	0	
+1	trial	selected	prior poppy lily_t	0	0	0	0	
+1	trial	selected	lily_t prior poppy	0	0	0	0	
+1	trial	selected	lily_t poppy prior	0	0	0	0	
+1	trial	selected	poppy prior lily_t	0	0	0	0	
+1	trial	selected	poppy lily_t prior	0	0	0	0	
+1	trial	selected	prior lily_t	0	0	0	0	
+1	trial	selected	poppy prior burdock	0	0	0	0	
+1	trial	selected	poppy prior	0	0	0	0	
+1	trial	selected	prior poppy	0	0	0	0	
+1	trial	selected	prior burdock	0	0	0	0	
+1	trial	selected	sorrel prior	0	0	0	0	
+1	trial	selected	sorrel_t prior	0	0	0	0	
+1	trial	selected	other lily poppy	0	0	0	0	
+1	trial	selected	other poppy lily	0	0	0	1	H082
+1	trial	selected	lily other poppy	0	0	0	2	H082 H088
+1	trial	selected	lily poppy other	0	0	0	0	
+1	trial	selected	poppy other lily	0	0	0	1	H082
+1	trial	selected	poppy lily other	0	0	0	2	H020 H082
+1	trial	selected	other lily	0	1	2	7	185-12 H001 H082 H102 H110 H125 H126
+1	trial	selected	other lily_t poppy	0	0	0	1	H039
+1	trial	selected	other poppy lily_t	0	1	0	1	H039
+1	trial	selected	lily_t other poppy	0	0	0	1	H101
+1	trial	selected	lily_t poppy other	0	0	0	0	
+1	trial	selected	poppy other lily_t	0	0	0	0	
+1	trial	selected	poppy lily_t other	0	0	0	0	
+1	trial	selected	other lily_t	0	1	1	4	H039 H102 H117 H125
+1	trial	selected	poppy other burdock	0	0	0	0	
+1	trial	selected	poppy other	0	0	0	4	H020 H027 H082 H112
+1	trial	selected	other poppy	0	1	1	6	H039 H082 H086 H088 H092 H101
+1	trial	selected	other burdock	0	0	0	0	
+1	trial	selected	sorrel other	0	0	0	0	
+1	trial	selected	sorrel_t other	0	0	0	0	
+1	trial	selected	sorrel bowl	0	0	0	0	
+1	trial	selected	bowl sorrel	0	0	0	0	
+1	trial	selected	sorrel cross	0	0	0	0	
+1	trial	selected	cross sorrel	0	0	0	0	
+1	trial	selected	sorrel poppy	0	0	0	0	
+1	trial	selected	poppy sorrel	0	0	0	0	
+1	trial	selected	sorrel lily	0	0	0	0	
+1	trial	selected	lily sorrel	0	0	0	0	
+1	trial	selected	sorrel lily_t	0	0	0	0	
+1	trial	selected	lily_t sorrel	0	0	0	0	
+1	trial	selected	sorrel_t bowl	0	0	0	1	202-29
+1	trial	selected	bowl sorrel_t	0	0	0	0	
+1	trial	selected	sorrel_t cross	0	0	0	0	
+1	trial	selected	cross sorrel_t	0	0	0	0	
+1	trial	selected	sorrel_t poppy	0	0	0	0	
+1	trial	selected	poppy sorrel_t	0	0	0	0	
+1	trial	selected	sorrel_t lily	0	0	0	0	
+1	trial	selected	lily sorrel_t	0	0	0	0	
+1	trial	selected	sorrel_t lily_t	0	0	0	0	
+1	trial	selected	lily_t sorrel_t	0	0	0	0	
+1	trial	scan	house lily poppy	0	0	0	4	164 202 3 98
+1	trial	scan	house poppy lily	0	0	0	3	162 164 83
+1	trial	scan	lily house poppy	0	0	0	4	162 187 202 83
+1	trial	scan	lily poppy house	0	0	0	5	156 162 202 26 98
+1	trial	scan	poppy house lily	0	0	0	7	143 156 162 202 23 83 98
+1	trial	scan	poppy lily house	0	0	1	6	156 157 162 202 83 98
+1	trial	scan	house lily	1	1	3	29	105 109 116 136 143 144 146 154 155 156 162 163 164 168 185 193 202 23 27 3 4 43 45 5 63 83 84 97 98
+1	trial	scan	house lily_t poppy	0	0	0	3	164 202 204
+1	trial	scan	house poppy lily_t	0	0	0	4	119 162 164 204
+1	trial	scan	lily_t house poppy	0	0	0	2	164 202
+1	trial	scan	lily_t poppy house	0	0	0	4	143 156 204 26
+1	trial	scan	poppy house lily_t	0	0	0	4	119 143 162 202
+1	trial	scan	poppy lily_t house	0	0	0	5	156 162 202 204 33
+1	trial	scan	house lily_t	0	1	1	22	119 136 143 144 145 146 151 155 162 164 192 193 202 204 22 43 45 63 71 74 90 95
+1	trial	scan	poppy house burdock	0	0	0	0	
+1	trial	scan	poppy house	1	1	2	14	119 143 156 157 162 202 204 23 26 28 33 70 83 98
+1	trial	scan	house poppy	1	1	1	12	119 15 162 164 187 196 202 204 3 60 83 98
+1	trial	scan	house burdock	0	0	0	0	
+1	trial	scan	sorrel house	0	0	0	1	162
+1	trial	scan	sorrel_t house	0	0	0	0	
+1	trial	scan	prior lily poppy	0	0	0	0	
+1	trial	scan	prior poppy lily	0	0	0	0	
+1	trial	scan	lily prior poppy	0	0	0	0	
+1	trial	scan	lily poppy prior	0	0	0	0	
+1	trial	scan	poppy prior lily	0	0	0	0	
+1	trial	scan	poppy lily prior	0	0	0	0	
+1	trial	scan	prior lily	0	0	0	0	
+1	trial	scan	prior lily_t poppy	0	0	0	0	
+1	trial	scan	prior poppy lily_t	0	0	0	0	
+1	trial	scan	lily_t prior poppy	0	0	0	0	
+1	trial	scan	lily_t poppy prior	0	0	0	0	
+1	trial	scan	poppy prior lily_t	0	0	0	0	
+1	trial	scan	poppy lily_t prior	0	0	0	0	
+1	trial	scan	prior lily_t	0	0	0	0	
+1	trial	scan	poppy prior burdock	0	0	0	0	
+1	trial	scan	poppy prior	0	0	0	0	
+1	trial	scan	prior poppy	0	0	0	0	
+1	trial	scan	prior burdock	0	0	0	0	
+1	trial	scan	sorrel prior	0	0	0	0	
+1	trial	scan	sorrel_t prior	0	0	0	0	
+1	trial	scan	other lily poppy	0	0	0	2	156 164
+1	trial	scan	other poppy lily	0	0	0	3	156 190 83
+1	trial	scan	lily other poppy	0	0	0	3	164 83 87
+1	trial	scan	lily poppy other	0	0	0	0	
+1	trial	scan	poppy other lily	0	0	0	2	164 83
+1	trial	scan	poppy lily other	0	0	0	4	157 164 23 83
+1	trial	scan	other lily	0	1	2	13	101 109 156 163 164 167 168 185 190 192 200 4 83
+1	trial	scan	other lily_t poppy	0	0	0	4	156 164 190 42
+1	trial	scan	other poppy lily_t	0	1	0	3	156 204 42
+1	trial	scan	lily_t other poppy	0	0	0	4	100 156 164 204
+1	trial	scan	lily_t poppy other	0	0	0	1	164
+1	trial	scan	poppy other lily_t	0	0	0	2	119 164
+1	trial	scan	poppy lily_t other	0	0	0	2	119 164
+1	trial	scan	other lily_t	1	2	2	13	101 119 120 156 161 164 167 190 192 200 203 204 42
+1	trial	scan	poppy other burdock	0	0	0	0	
+1	trial	scan	poppy other	0	0	0	7	111 119 157 164 23 30 83
+1	trial	scan	other poppy	0	1	1	10	100 156 164 190 204 42 83 86 87 91
+1	trial	scan	other burdock	0	0	0	0	
+1	trial	scan	sorrel other	0	0	0	0	
+1	trial	scan	sorrel_t other	0	0	0	0	
+1	trial	scan	sorrel bowl	0	0	0	0	
+1	trial	scan	bowl sorrel	0	0	0	0	
+1	trial	scan	sorrel cross	0	0	0	0	
+1	trial	scan	cross sorrel	0	0	0	1	162
+1	trial	scan	sorrel poppy	0	0	0	0	
+1	trial	scan	poppy sorrel	0	0	0	1	162
+1	trial	scan	sorrel lily	0	0	0	0	
+1	trial	scan	lily sorrel	0	0	0	1	162
+1	trial	scan	sorrel lily_t	0	0	1	1	162
+1	trial	scan	lily_t sorrel	0	0	0	1	162
+1	trial	scan	sorrel_t bowl	0	0	0	2	199 202
+1	trial	scan	bowl sorrel_t	0	0	0	2	199 202
+1	trial	scan	sorrel_t cross	0	0	0	1	199
+1	trial	scan	cross sorrel_t	0	0	0	2	199 202
+1	trial	scan	sorrel_t poppy	0	0	0	1	202
+1	trial	scan	poppy sorrel_t	0	0	0	1	202
+1	trial	scan	sorrel_t lily	0	0	0	0	
+1	trial	scan	lily sorrel_t	0	0	0	1	202
+1	trial	scan	sorrel_t lily_t	0	0	0	0	
+1	trial	scan	lily_t sorrel_t	0	0	0	1	202
+1	window	selected	house lily poppy	0	0	0	7	202-14 H028 H036 H061 H082 H099 H126
+1	window	selected	house poppy lily	0	0	1	3	204-18 H058 H082
+1	window	selected	lily house poppy	0	0	0	4	H036 H061 H082 H101
+1	window	selected	lily poppy house	0	0	0	5	187-30 H023 H082 H099 H101
+1	window	selected	poppy house lily	0	0	0	5	H020 H023 H028 H082 H099
+1	window	selected	poppy lily house	0	0	1	4	204-18 H030 H082 H099
+1	window	selected	house lily	1	1	8	37	192-36 202-14 202-8 203-13 204-18 H001 H002 H014 H018 H019 H020 H023 H024 H028 H036 H040 H042 H058 H061 H069 H072 H078 H082 H084 H085 H091 H094 H096 H098 H099 H106 H108 H110 H119 H125 H126 H129
+1	window	selected	house lily_t poppy	0	0	0	3	202-14 H028 H061
+1	window	selected	house poppy lily_t	0	0	1	1	204-18
+1	window	selected	lily_t house poppy	0	0	0	2	H036 H101
+1	window	selected	lily_t poppy house	0	0	0	3	187-30 H023 H101
+1	window	selected	poppy house lily_t	0	0	0	1	H028
+1	window	selected	poppy lily_t house	0	0	0	2	204-18 H030
+1	window	selected	house lily_t	0	0	4	19	192-36 202-14 202-8 203-13 204-18 H019 H024 H028 H040 H042 H061 H069 H072 H078 H085 H091 H096 H110 H125
+1	window	selected	poppy house burdock	0	0	0	0	
+1	window	selected	poppy house	1	2	2	13	187-30 204-18 H020 H023 H025 H028 H030 H067 H068 H082 H086 H099 H101
+1	window	selected	house poppy	1	1	2	12	202-14 204-18 H012 H025 H028 H036 H058 H061 H082 H099 H101 H126
+1	window	selected	house burdock	0	0	0	0	
+1	window	selected	sorrel house	0	0	0	2	199-34 202-29
+1	window	selected	sorrel_t house	0	0	0	2	199-34 202-29
+1	window	selected	prior lily poppy	0	0	0	0	
+1	window	selected	prior poppy lily	0	0	0	0	
+1	window	selected	lily prior poppy	0	0	0	0	
+1	window	selected	lily poppy prior	0	0	0	0	
+1	window	selected	poppy prior lily	0	0	0	0	
+1	window	selected	poppy lily prior	0	0	0	0	
+1	window	selected	prior lily	0	0	0	0	
+1	window	selected	prior lily_t poppy	0	0	0	0	
+1	window	selected	prior poppy lily_t	0	0	0	0	
+1	window	selected	lily_t prior poppy	0	0	0	0	
+1	window	selected	lily_t poppy prior	0	0	0	0	
+1	window	selected	poppy prior lily_t	0	0	0	0	
+1	window	selected	poppy lily_t prior	0	0	0	0	
+1	window	selected	prior lily_t	0	0	0	0	
+1	window	selected	poppy prior burdock	0	0	0	0	
+1	window	selected	poppy prior	0	0	0	0	
+1	window	selected	prior poppy	0	0	0	0	
+1	window	selected	prior burdock	0	0	0	0	
+1	window	selected	sorrel prior	0	0	0	0	
+1	window	selected	sorrel_t prior	0	0	0	0	
+1	window	selected	other lily poppy	0	0	0	4	H036 H039 H082 H126
+1	window	selected	other poppy lily	0	0	0	4	H020 H039 H082 H112
+1	window	selected	lily other poppy	0	0	0	4	H082 H088 H101 H126
+1	window	selected	lily poppy other	0	0	0	4	H082 H088 H099 H126
+1	window	selected	poppy other lily	0	0	0	2	H082 H112
+1	window	selected	poppy lily other	0	0	0	5	H020 H030 H082 H099 H112
+1	window	selected	other lily	0	0	3	22	185-12 203-13 H001 H011 H014 H016 H020 H036 H039 H054 H078 H082 H102 H103 H106 H108 H110 H112 H117 H119 H125 H126
+1	window	selected	other lily_t poppy	0	0	0	2	H036 H039
+1	window	selected	other poppy lily_t	0	0	0	1	H039
+1	window	selected	lily_t other poppy	0	0	0	1	H101
+1	window	selected	lily_t poppy other	0	0	0	0	
+1	window	selected	poppy other lily_t	0	0	0	0	
+1	window	selected	poppy lily_t other	0	0	0	1	H030
+1	window	selected	other lily_t	0	0	1	11	203-13 H016 H036 H039 H054 H078 H102 H103 H110 H117 H125
+1	window	selected	poppy other burdock	0	0	0	0	
+1	window	selected	poppy other	0	0	0	8	H020 H027 H030 H082 H088 H099 H112 H126
+1	window	selected	other poppy	0	0	1	10	H020 H036 H039 H082 H086 H088 H092 H101 H112 H126
+1	window	selected	other burdock	0	0	0	0	
+1	window	selected	sorrel other	0	0	0	0	
+1	window	selected	sorrel_t other	0	0	0	0	
+1	window	selected	sorrel bowl	0	0	0	1	202-29
+1	window	selected	bowl sorrel	0	0	0	0	
+1	window	selected	sorrel cross	0	0	0	0	
+1	window	selected	cross sorrel	0	0	0	0	
+1	window	selected	sorrel poppy	0	0	0	0	
+1	window	selected	poppy sorrel	0	0	0	0	
+1	window	selected	sorrel lily	0	0	0	0	
+1	window	selected	lily sorrel	0	0	0	0	
+1	window	selected	sorrel lily_t	0	0	0	0	
+1	window	selected	lily_t sorrel	0	0	0	0	
+1	window	selected	sorrel_t bowl	0	0	0	1	202-29
+1	window	selected	bowl sorrel_t	0	0	0	0	
+1	window	selected	sorrel_t cross	0	0	0	0	
+1	window	selected	cross sorrel_t	0	0	0	0	
+1	window	selected	sorrel_t poppy	0	0	0	0	
+1	window	selected	poppy sorrel_t	0	0	0	0	
+1	window	selected	sorrel_t lily	0	0	0	0	
+1	window	selected	lily sorrel_t	0	0	0	0	
+1	window	selected	sorrel_t lily_t	0	0	0	0	
+1	window	selected	lily_t sorrel_t	0	0	0	0	
+1	window	scan	house lily poppy	0	0	0	13	143 164 168 187 190 202 204 3 31 39 63 83 98
+1	window	scan	house poppy lily	0	0	1	9	119 145 162 164 190 202 204 60 83
+1	window	scan	lily house poppy	0	0	0	12	100 143 145 162 164 187 190 202 204 39 63 83
+1	window	scan	lily poppy house	0	0	0	13	100 143 156 157 162 164 187 190 202 204 26 83 98
+1	window	scan	poppy house lily	0	0	0	12	119 143 156 162 164 202 204 23 26 31 83 98
+1	window	scan	poppy lily house	0	0	1	11	143 156 157 162 164 190 202 204 33 83 98
+1	window	scan	house lily	1	1	12	62	105 107 109 116 119 136 140 142 143 144 145 146 151 154 155 156 160 162 163 164 167 168 17 170 177 183 185 186 187 188 190 192 193 198 202 203 204 21 22 23 26 27 3 31 39 4 43 45 5 60 63 71 74 80 83 84 85 90 93 95 97 98
+1	window	scan	house lily_t poppy	0	0	0	8	143 164 187 190 202 204 31 63
+1	window	scan	house poppy lily_t	0	0	1	6	119 145 162 164 202 204
+1	window	scan	lily_t house poppy	0	0	0	7	100 143 164 187 202 204 39
+1	window	scan	lily_t poppy house	0	0	0	9	100 143 156 164 187 190 202 204 26
+1	window	scan	poppy house lily_t	0	0	0	6	119 143 162 164 202 31
+1	window	scan	poppy lily_t house	0	0	0	6	156 162 164 202 204 33
+1	window	scan	house lily_t	0	0	4	34	109 119 136 143 144 145 146 151 155 162 163 164 167 183 186 187 190 192 193 202 203 204 22 27 31 43 45 63 71 74 80 85 90 95
+1	window	scan	poppy house burdock	0	0	0	0	
+1	window	scan	poppy house	1	2	3	21	100 119 143 156 157 162 164 187 190 202 204 23 26 28 31 33 69 70 83 86 98
+1	window	scan	house poppy	1	1	2	21	100 119 143 145 15 162 164 168 187 190 196 202 204 28 3 31 39 60 63 83 98
+1	window	scan	house burdock	0	0	0	0	
+1	window	scan	sorrel house	0	0	0	3	162 199 202
+1	window	scan	sorrel_t house	0	0	0	2	199 202
+1	window	scan	prior lily poppy	0	0	0	0	
+1	window	scan	prior poppy lily	0	0	0	0	
+1	window	scan	lily prior poppy	0	0	0	0	
+1	window	scan	lily poppy prior	0	0	0	0	
+1	window	scan	poppy prior lily	0	0	0	0	
+1	window	scan	poppy lily prior	0	0	0	0	
+1	window	scan	prior lily	0	0	0	0	
+1	window	scan	prior lily_t poppy	0	0	0	0	
+1	window	scan	prior poppy lily_t	0	0	0	0	
+1	window	scan	lily_t prior poppy	0	0	0	0	
+1	window	scan	lily_t poppy prior	0	0	0	0	
+1	window	scan	poppy prior lily_t	0	0	0	0	
+1	window	scan	poppy lily_t prior	0	0	0	0	
+1	window	scan	prior lily_t	0	0	0	0	
+1	window	scan	poppy prior burdock	0	0	0	0	
+1	window	scan	poppy prior	0	0	0	0	
+1	window	scan	prior poppy	0	0	0	0	
+1	window	scan	prior burdock	0	0	0	0	
+1	window	scan	sorrel prior	0	0	0	0	
+1	window	scan	sorrel_t prior	0	0	0	0	
+1	window	scan	other lily poppy	0	0	0	8	156 164 168 190 204 39 42 83
+1	window	scan	other poppy lily	0	0	0	9	111 119 156 164 190 204 23 42 83
+1	window	scan	lily other poppy	0	0	0	9	100 156 164 168 190 202 204 83 87
+1	window	scan	lily poppy other	0	0	0	7	157 164 168 202 83 87 98
+1	window	scan	poppy other lily	0	0	0	4	111 119 164 83
+1	window	scan	poppy lily other	0	0	0	9	111 119 157 164 202 23 33 83 98
+1	window	scan	other lily	0	1	5	33	101 102 105 107 109 111 119 120 14 156 160 161 163 164 167 168 17 177 185 186 19 190 192 200 203 204 23 39 4 42 56 80 83
+1	window	scan	other lily_t poppy	0	0	0	6	156 164 190 204 39 42
+1	window	scan	other poppy lily_t	0	0	0	4	119 156 204 42
+1	window	scan	lily_t other poppy	0	0	0	5	100 156 164 202 204
+1	window	scan	lily_t poppy other	0	0	0	2	164 202
+1	window	scan	poppy other lily_t	0	0	0	2	119 164
+1	window	scan	poppy lily_t other	0	0	0	4	119 164 202 33
+1	window	scan	other lily_t	1	1	3	21	101 102 109 119 120 156 161 163 164 167 186 19 190 192 200 203 204 39 42 56 80
+1	window	scan	poppy other burdock	0	0	0	0	
+1	window	scan	poppy other	0	0	1	13	111 119 157 164 168 182 202 23 30 33 83 87 98
+1	window	scan	other poppy	0	0	1	16	100 111 119 156 164 168 190 202 204 23 39 42 83 86 87 91
+1	window	scan	other burdock	0	0	0	0	
+1	window	scan	sorrel other	0	0	0	0	
+1	window	scan	sorrel_t other	0	0	0	0	
+1	window	scan	sorrel bowl	0	0	0	2	199 202
+1	window	scan	bowl sorrel	0	0	0	2	199 202
+1	window	scan	sorrel cross	0	0	0	2	199 202
+1	window	scan	cross sorrel	0	0	0	3	162 199 202
+1	window	scan	sorrel poppy	0	0	0	1	202
+1	window	scan	poppy sorrel	0	0	0	2	162 202
+1	window	scan	sorrel lily	0	0	1	1	162
+1	window	scan	lily sorrel	0	0	0	2	162 202
+1	window	scan	sorrel lily_t	0	0	1	1	162
+1	window	scan	lily_t sorrel	0	0	0	2	162 202
+1	window	scan	sorrel_t bowl	0	0	0	2	199 202
+1	window	scan	bowl sorrel_t	0	0	0	2	199 202
+1	window	scan	sorrel_t cross	0	0	0	2	199 202
+1	window	scan	cross sorrel_t	0	0	0	2	199 202
+1	window	scan	sorrel_t poppy	0	0	0	1	202
+1	window	scan	poppy sorrel_t	0	0	0	1	202
+1	window	scan	sorrel_t lily	0	0	0	0	
+1	window	scan	lily sorrel_t	0	0	0	1	202
+1	window	scan	sorrel_t lily_t	0	0	0	0	
+1	window	scan	lily_t sorrel_t	0	0	0	1	202
+0	index	selected	house lily poppy	0	0	0	4	H028 H053 H089 H099
+0	index	selected	house poppy lily	0	0	0	4	H020 H028 H082 H099
+0	index	selected	lily house poppy	0	0	0	4	H028 H082 H088 H089
+0	index	selected	lily poppy house	0	0	0	4	H023 H053 H082 H099
+0	index	selected	poppy house lily	0	0	0	4	H020 H028 H082 H099
+0	index	selected	poppy lily house	0	0	1	4	H020 H028 H082 H099
+0	index	selected	house lily	2	7	6	35	185-12 187-17 189-15 193-17 H001 H002 H004 H009 H011 H017 H018 H020 H024 H028 H038 H040 H042 H043 H044 H053 H054 H056 H061 H082 H084 H089 H098 H099 H102 H106 H108 H110 H119 H126 H133
+0	index	selected	house lily_t poppy	0	0	0	2	H028 H039
+0	index	selected	house poppy lily_t	0	0	0	3	H028 H039 H053
+0	index	selected	lily_t house poppy	0	0	0	2	H036 H101
+0	index	selected	lily_t poppy house	0	0	1	3	H023 H036 H039
+0	index	selected	poppy house lily_t	0	1	0	3	H028 H039 H053
+0	index	selected	poppy lily_t house	0	1	1	4	204-18 H030 H039 H053
+0	index	selected	house lily_t	6	12	6	28	192-36 193-17 H004 H016 H019 H028 H033 H035 H038 H039 H040 H041 H042 H043 H053 H061 H069 H072 H078 H081 H085 H091 H095 H096 H102 H103 H107 H117
+0	index	selected	poppy house burdock	0	0	0	0	
+0	index	selected	poppy house	1	5	4	20	204-18 H010 H012 H020 H023 H025 H027 H028 H030 H036 H039 H053 H055 H058 H067 H068 H082 H099 H112 H113
+0	index	selected	house poppy	3	4	4	21	H010 H012 H020 H025 H027 H028 H036 H039 H053 H055 H058 H082 H086 H088 H089 H092 H099 H101 H112 H113 H127
+0	index	selected	house burdock	0	0	0	0	
+0	index	selected	sorrel house	0	0	0	0	
+0	index	selected	sorrel_t house	0	0	0	0	
+0	index	selected	prior lily poppy	0	0	0	0	
+0	index	selected	prior poppy lily	0	0	0	0	
+0	index	selected	lily prior poppy	0	0	0	0	
+0	index	selected	lily poppy prior	0	0	0	0	
+0	index	selected	poppy prior lily	0	0	0	0	
+0	index	selected	poppy lily prior	0	0	0	0	
+0	index	selected	prior lily	0	0	0	0	
+0	index	selected	prior lily_t poppy	0	0	0	0	
+0	index	selected	prior poppy lily_t	0	0	0	0	
+0	index	selected	lily_t prior poppy	0	0	0	0	
+0	index	selected	lily_t poppy prior	0	0	0	0	
+0	index	selected	poppy prior lily_t	0	0	0	0	
+0	index	selected	poppy lily_t prior	0	0	0	0	
+0	index	selected	prior lily_t	0	0	0	0	
+0	index	selected	poppy prior burdock	0	0	0	0	
+0	index	selected	poppy prior	0	0	0	0	
+0	index	selected	prior poppy	0	0	0	0	
+0	index	selected	prior burdock	0	0	0	0	
+0	index	selected	sorrel prior	0	0	0	0	
+0	index	selected	sorrel_t prior	0	0	0	0	
+0	index	selected	other lily poppy	0	0	0	0	
+0	index	selected	other poppy lily	0	0	0	1	H082
+0	index	selected	lily other poppy	0	0	0	2	H082 H088
+0	index	selected	lily poppy other	0	0	0	0	
+0	index	selected	poppy other lily	0	0	0	1	H082
+0	index	selected	poppy lily other	0	0	0	2	H020 H082
+0	index	selected	other lily	0	1	2	8	185-12 H001 H008 H082 H102 H110 H125 H126
+0	index	selected	other lily_t poppy	0	0	0	1	H039
+0	index	selected	other poppy lily_t	0	1	0	1	H039
+0	index	selected	lily_t other poppy	0	0	0	1	H101
+0	index	selected	lily_t poppy other	0	0	0	0	
+0	index	selected	poppy other lily_t	0	0	0	0	
+0	index	selected	poppy lily_t other	0	0	0	0	
+0	index	selected	other lily_t	0	1	1	4	H039 H102 H117 H125
+0	index	selected	poppy other burdock	0	0	0	0	
+0	index	selected	poppy other	0	0	0	4	H020 H027 H082 H112
+0	index	selected	other poppy	0	1	1	6	H039 H082 H086 H088 H092 H101
+0	index	selected	other burdock	0	0	0	0	
+0	index	selected	sorrel other	0	0	0	0	
+0	index	selected	sorrel_t other	0	0	0	0	
+0	index	selected	sorrel bowl	0	0	0	0	
+0	index	selected	bowl sorrel	0	0	0	0	
+0	index	selected	sorrel cross	0	0	0	0	
+0	index	selected	cross sorrel	0	0	0	0	
+0	index	selected	sorrel poppy	0	0	0	0	
+0	index	selected	poppy sorrel	0	0	0	0	
+0	index	selected	sorrel lily	0	0	0	0	
+0	index	selected	lily sorrel	0	0	0	0	
+0	index	selected	sorrel lily_t	0	0	0	0	
+0	index	selected	lily_t sorrel	0	0	0	0	
+0	index	selected	sorrel_t bowl	0	0	0	1	202-29
+0	index	selected	bowl sorrel_t	0	0	0	0	
+0	index	selected	sorrel_t cross	0	0	0	0	
+0	index	selected	cross sorrel_t	0	0	0	0	
+0	index	selected	sorrel_t poppy	0	0	0	0	
+0	index	selected	poppy sorrel_t	0	0	0	0	
+0	index	selected	sorrel_t lily	0	0	0	0	
+0	index	selected	lily sorrel_t	0	0	0	0	
+0	index	selected	sorrel_t lily_t	0	0	0	0	
+0	index	selected	lily_t sorrel_t	0	0	0	0	
+0	index	scan	house lily poppy	0	0	0	11	156 162 164 187 189 202 3 31 55 88 98
+0	index	scan	house poppy lily	0	0	0	9	156 162 164 176 190 23 31 83 98
+0	index	scan	lily house poppy	0	0	0	10	156 162 164 187 202 3 31 83 87 88
+0	index	scan	lily poppy house	0	0	0	10	156 162 164 187 189 202 26 55 83 98
+0	index	scan	poppy house lily	0	0	0	11	143 156 157 162 164 176 202 23 31 83 98
+0	index	scan	poppy lily house	0	0	1	11	143 156 157 162 164 176 202 23 31 83 98
+0	index	scan	house lily	4	12	16	64	101 105 107 109 116 12 125 136 138 14 140 143 144 146 152 154 155 156 157 160 161 162 163 164 168 170 173 175 176 178 180 185 187 188 189 190 192 193 198 20 200 202 21 23 27 3 31 4 41 43 45 46 47 5 55 56 58 63 7 83 84 88 97 98
+0	index	scan	house lily_t poppy	0	0	0	7	156 164 190 202 204 31 42
+0	index	scan	house poppy lily_t	0	0	0	9	119 156 162 164 176 204 31 42 55
+0	index	scan	lily_t house poppy	0	0	0	6	100 156 164 202 204 39
+0	index	scan	lily_t poppy house	0	0	1	8	143 156 164 202 204 26 39 42
+0	index	scan	poppy house lily_t	0	1	0	10	119 143 156 162 164 176 202 31 42 55
+0	index	scan	poppy lily_t house	0	1	1	11	119 143 156 162 164 176 202 204 33 42 55
+0	index	scan	house lily_t	7	15	11	54	101 102 106 119 120 124 136 138 143 144 145 146 151 152 153 155 156 161 162 164 175 176 178 180 19 190 192 193 200 201 202 203 204 22 31 36 38 41 42 43 44 45 46 55 63 7 71 74 80 82 85 90 94 95
+0	index	scan	poppy house burdock	0	0	0	0	
+0	index	scan	poppy house	2	7	6	31	111 112 119 13 143 15 156 157 162 164 176 182 187 189 202 204 23 26 28 30 31 33 39 42 55 57 60 69 70 83 98
+0	index	scan	house poppy	3	6	5	33	100 111 112 119 13 15 156 162 164 169 176 187 189 190 196 202 204 23 28 3 30 31 39 42 55 57 60 83 86 87 88 91 98
+0	index	scan	house burdock	0	0	0	0	
+0	index	scan	sorrel house	0	0	0	1	162
+0	index	scan	sorrel_t house	0	0	0	2	199 202
+0	index	scan	prior lily poppy	0	0	0	0	
+0	index	scan	prior poppy lily	0	0	0	0	
+0	index	scan	lily prior poppy	0	0	0	0	
+0	index	scan	lily poppy prior	0	0	0	0	
+0	index	scan	poppy prior lily	0	0	0	0	
+0	index	scan	poppy lily prior	0	0	0	0	
+0	index	scan	prior lily	0	0	0	0	
+0	index	scan	prior lily_t poppy	0	0	0	0	
+0	index	scan	prior poppy lily_t	0	0	0	0	
+0	index	scan	lily_t prior poppy	0	0	0	0	
+0	index	scan	lily_t poppy prior	0	0	0	0	
+0	index	scan	poppy prior lily_t	0	0	0	0	
+0	index	scan	poppy lily_t prior	0	0	0	0	
+0	index	scan	prior lily_t	0	0	0	0	
+0	index	scan	poppy prior burdock	0	0	0	0	
+0	index	scan	poppy prior	0	0	0	0	
+0	index	scan	prior poppy	0	0	0	0	
+0	index	scan	prior burdock	0	0	0	0	
+0	index	scan	sorrel prior	0	0	0	0	
+0	index	scan	sorrel_t prior	0	0	0	0	
+0	index	scan	other lily poppy	0	0	0	2	156 164
+0	index	scan	other poppy lily	0	0	0	3	156 190 83
+0	index	scan	lily other poppy	0	0	0	4	164 189 83 87
+0	index	scan	lily poppy other	0	0	0	0	
+0	index	scan	poppy other lily	0	0	0	2	164 83
+0	index	scan	poppy lily other	0	0	0	4	157 164 23 83
+0	index	scan	other lily	0	1	2	15	101 109 11 156 163 164 167 168 175 185 190 192 200 4 83
+0	index	scan	other lily_t poppy	0	0	0	4	156 164 190 42
+0	index	scan	other poppy lily_t	0	1	0	3	156 204 42
+0	index	scan	lily_t other poppy	0	0	0	4	100 156 164 204
+0	index	scan	lily_t poppy other	0	0	0	1	164
+0	index	scan	poppy other lily_t	0	0	0	2	119 164
+0	index	scan	poppy lily_t other	0	0	0	2	119 164
+0	index	scan	other lily_t	1	2	2	15	101 119 120 156 161 164 167 175 190 192 200 201 203 204 42
+0	index	scan	poppy other burdock	0	0	0	0	
+0	index	scan	poppy other	0	0	0	7	111 119 157 164 23 30 83
+0	index	scan	other poppy	0	1	1	11	100 156 164 189 190 204 42 83 86 87 91
+0	index	scan	other burdock	0	0	0	0	
+0	index	scan	sorrel other	0	0	0	0	
+0	index	scan	sorrel_t other	0	0	0	0	
+0	index	scan	sorrel bowl	0	0	0	0	
+0	index	scan	bowl sorrel	0	0	0	0	
+0	index	scan	sorrel cross	0	0	0	0	
+0	index	scan	cross sorrel	0	0	0	1	162
+0	index	scan	sorrel poppy	0	0	0	0	
+0	index	scan	poppy sorrel	0	0	0	1	162
+0	index	scan	sorrel lily	0	0	0	0	
+0	index	scan	lily sorrel	0	0	0	1	162
+0	index	scan	sorrel lily_t	0	0	1	1	162
+0	index	scan	lily_t sorrel	0	0	0	1	162
+0	index	scan	sorrel_t bowl	0	0	0	2	199 202
+0	index	scan	bowl sorrel_t	0	0	0	2	199 202
+0	index	scan	sorrel_t cross	0	0	0	1	199
+0	index	scan	cross sorrel_t	0	0	0	2	199 202
+0	index	scan	sorrel_t poppy	0	0	0	1	202
+0	index	scan	poppy sorrel_t	0	0	0	1	202
+0	index	scan	sorrel_t lily	0	0	0	0	
+0	index	scan	lily sorrel_t	0	0	0	1	202
+0	index	scan	sorrel_t lily_t	0	0	0	0	
+0	index	scan	lily_t sorrel_t	0	0	0	1	202
+0	trial	selected	house lily poppy	0	0	0	4	H028 H053 H089 H099
+0	trial	selected	house poppy lily	0	0	0	4	H020 H028 H082 H099
+0	trial	selected	lily house poppy	0	0	0	4	H028 H082 H088 H089
+0	trial	selected	lily poppy house	0	0	0	4	H023 H053 H082 H099
+0	trial	selected	poppy house lily	0	0	0	4	H020 H028 H082 H099
+0	trial	selected	poppy lily house	0	0	1	4	H020 H028 H082 H099
+0	trial	selected	house lily	2	7	6	35	185-12 187-17 189-15 193-17 H001 H002 H004 H009 H011 H017 H018 H020 H024 H028 H038 H040 H042 H043 H044 H053 H054 H056 H061 H082 H084 H089 H098 H099 H102 H106 H108 H110 H119 H126 H133
+0	trial	selected	house lily_t poppy	0	0	0	2	H028 H039
+0	trial	selected	house poppy lily_t	0	0	0	3	H028 H039 H053
+0	trial	selected	lily_t house poppy	0	0	0	2	H036 H101
+0	trial	selected	lily_t poppy house	0	0	1	3	H023 H036 H039
+0	trial	selected	poppy house lily_t	0	1	0	3	H028 H039 H053
+0	trial	selected	poppy lily_t house	0	1	1	4	204-18 H030 H039 H053
+0	trial	selected	house lily_t	6	12	6	28	192-36 193-17 H004 H016 H019 H028 H033 H035 H038 H039 H040 H041 H042 H043 H053 H061 H069 H072 H078 H081 H085 H091 H095 H096 H102 H103 H107 H117
+0	trial	selected	poppy house burdock	0	0	0	0	
+0	trial	selected	poppy house	1	5	4	20	204-18 H010 H012 H020 H023 H025 H027 H028 H030 H036 H039 H053 H055 H058 H067 H068 H082 H099 H112 H113
+0	trial	selected	house poppy	3	4	4	21	H010 H012 H020 H025 H027 H028 H036 H039 H053 H055 H058 H082 H086 H088 H089 H092 H099 H101 H112 H113 H127
+0	trial	selected	house burdock	0	0	0	0	
+0	trial	selected	sorrel house	0	0	0	0	
+0	trial	selected	sorrel_t house	0	0	0	0	
+0	trial	selected	prior lily poppy	0	0	0	0	
+0	trial	selected	prior poppy lily	0	0	0	0	
+0	trial	selected	lily prior poppy	0	0	0	0	
+0	trial	selected	lily poppy prior	0	0	0	0	
+0	trial	selected	poppy prior lily	0	0	0	0	
+0	trial	selected	poppy lily prior	0	0	0	0	
+0	trial	selected	prior lily	0	0	0	0	
+0	trial	selected	prior lily_t poppy	0	0	0	0	
+0	trial	selected	prior poppy lily_t	0	0	0	0	
+0	trial	selected	lily_t prior poppy	0	0	0	0	
+0	trial	selected	lily_t poppy prior	0	0	0	0	
+0	trial	selected	poppy prior lily_t	0	0	0	0	
+0	trial	selected	poppy lily_t prior	0	0	0	0	
+0	trial	selected	prior lily_t	0	0	0	0	
+0	trial	selected	poppy prior burdock	0	0	0	0	
+0	trial	selected	poppy prior	0	0	0	0	
+0	trial	selected	prior poppy	0	0	0	0	
+0	trial	selected	prior burdock	0	0	0	0	
+0	trial	selected	sorrel prior	0	0	0	0	
+0	trial	selected	sorrel_t prior	0	0	0	0	
+0	trial	selected	other lily poppy	0	0	0	0	
+0	trial	selected	other poppy lily	0	0	0	1	H082
+0	trial	selected	lily other poppy	0	0	0	2	H082 H088
+0	trial	selected	lily poppy other	0	0	0	0	
+0	trial	selected	poppy other lily	0	0	0	1	H082
+0	trial	selected	poppy lily other	0	0	0	2	H020 H082
+0	trial	selected	other lily	0	1	2	8	185-12 H001 H008 H082 H102 H110 H125 H126
+0	trial	selected	other lily_t poppy	0	0	0	1	H039
+0	trial	selected	other poppy lily_t	0	1	0	1	H039
+0	trial	selected	lily_t other poppy	0	0	0	1	H101
+0	trial	selected	lily_t poppy other	0	0	0	0	
+0	trial	selected	poppy other lily_t	0	0	0	0	
+0	trial	selected	poppy lily_t other	0	0	0	0	
+0	trial	selected	other lily_t	0	1	1	4	H039 H102 H117 H125
+0	trial	selected	poppy other burdock	0	0	0	0	
+0	trial	selected	poppy other	0	0	0	4	H020 H027 H082 H112
+0	trial	selected	other poppy	0	1	1	6	H039 H082 H086 H088 H092 H101
+0	trial	selected	other burdock	0	0	0	0	
+0	trial	selected	sorrel other	0	0	0	0	
+0	trial	selected	sorrel_t other	0	0	0	0	
+0	trial	selected	sorrel bowl	0	0	0	0	
+0	trial	selected	bowl sorrel	0	0	0	0	
+0	trial	selected	sorrel cross	0	0	0	0	
+0	trial	selected	cross sorrel	0	0	0	0	
+0	trial	selected	sorrel poppy	0	0	0	0	
+0	trial	selected	poppy sorrel	0	0	0	0	
+0	trial	selected	sorrel lily	0	0	0	0	
+0	trial	selected	lily sorrel	0	0	0	0	
+0	trial	selected	sorrel lily_t	0	0	0	0	
+0	trial	selected	lily_t sorrel	0	0	0	0	
+0	trial	selected	sorrel_t bowl	0	0	0	1	202-29
+0	trial	selected	bowl sorrel_t	0	0	0	0	
+0	trial	selected	sorrel_t cross	0	0	0	0	
+0	trial	selected	cross sorrel_t	0	0	0	0	
+0	trial	selected	sorrel_t poppy	0	0	0	0	
+0	trial	selected	poppy sorrel_t	0	0	0	0	
+0	trial	selected	sorrel_t lily	0	0	0	0	
+0	trial	selected	lily sorrel_t	0	0	0	0	
+0	trial	selected	sorrel_t lily_t	0	0	0	0	
+0	trial	selected	lily_t sorrel_t	0	0	0	0	
+0	trial	scan	house lily poppy	0	0	0	11	156 162 164 187 189 202 3 31 55 88 98
+0	trial	scan	house poppy lily	0	0	0	9	156 162 164 176 190 23 31 83 98
+0	trial	scan	lily house poppy	0	0	0	10	156 162 164 187 202 3 31 83 87 88
+0	trial	scan	lily poppy house	0	0	0	9	156 162 164 189 202 26 55 83 98
+0	trial	scan	poppy house lily	0	0	0	11	143 156 157 162 164 176 202 23 31 83 98
+0	trial	scan	poppy lily house	0	0	1	11	143 156 157 162 164 176 202 23 31 83 98
+0	trial	scan	house lily	4	11	15	64	101 105 107 109 116 12 125 136 138 14 140 143 144 146 152 154 155 156 157 160 161 162 163 164 168 170 173 175 176 178 180 185 187 188 189 190 192 193 198 20 200 202 21 23 27 3 31 4 41 43 45 46 47 5 55 56 58 63 7 83 84 88 97 98
+0	trial	scan	house lily_t poppy	0	0	0	7	156 164 190 202 204 31 42
+0	trial	scan	house poppy lily_t	0	0	0	9	119 156 162 164 176 204 31 42 55
+0	trial	scan	lily_t house poppy	0	0	0	6	100 156 164 202 204 39
+0	trial	scan	lily_t poppy house	0	0	1	8	143 156 164 202 204 26 39 42
+0	trial	scan	poppy house lily_t	0	1	0	10	119 143 156 162 164 176 202 31 42 55
+0	trial	scan	poppy lily_t house	0	1	1	11	119 143 156 162 164 176 202 204 33 42 55
+0	trial	scan	house lily_t	7	15	11	54	101 102 106 119 120 124 136 138 143 144 145 146 151 152 153 155 156 161 162 164 175 176 178 180 19 190 192 193 200 201 202 203 204 22 31 36 38 41 42 43 44 45 46 55 63 7 71 74 80 82 85 90 94 95
+0	trial	scan	poppy house burdock	0	0	0	0	
+0	trial	scan	poppy house	2	6	5	31	111 112 115 119 13 143 15 156 157 162 164 176 182 189 202 204 23 26 28 30 31 33 39 42 55 57 60 69 70 83 98
+0	trial	scan	house poppy	3	6	5	33	100 111 112 119 13 15 156 162 164 169 176 187 189 190 196 202 204 23 28 3 30 31 39 42 55 57 60 83 86 87 88 91 98
+0	trial	scan	house burdock	0	0	0	0	
+0	trial	scan	sorrel house	0	0	0	1	162
+0	trial	scan	sorrel_t house	0	0	0	2	199 202
+0	trial	scan	prior lily poppy	0	0	0	0	
+0	trial	scan	prior poppy lily	0	0	0	0	
+0	trial	scan	lily prior poppy	0	0	0	0	
+0	trial	scan	lily poppy prior	0	0	0	0	
+0	trial	scan	poppy prior lily	0	0	0	0	
+0	trial	scan	poppy lily prior	0	0	0	0	
+0	trial	scan	prior lily	0	0	0	0	
+0	trial	scan	prior lily_t poppy	0	0	0	0	
+0	trial	scan	prior poppy lily_t	0	0	0	0	
+0	trial	scan	lily_t prior poppy	0	0	0	0	
+0	trial	scan	lily_t poppy prior	0	0	0	0	
+0	trial	scan	poppy prior lily_t	0	0	0	0	
+0	trial	scan	poppy lily_t prior	0	0	0	0	
+0	trial	scan	prior lily_t	0	0	0	0	
+0	trial	scan	poppy prior burdock	0	0	0	0	
+0	trial	scan	poppy prior	0	0	0	0	
+0	trial	scan	prior poppy	0	0	0	0	
+0	trial	scan	prior burdock	0	0	0	0	
+0	trial	scan	sorrel prior	0	0	0	0	
+0	trial	scan	sorrel_t prior	0	0	0	0	
+0	trial	scan	other lily poppy	0	0	0	2	156 164
+0	trial	scan	other poppy lily	0	0	0	3	156 190 83
+0	trial	scan	lily other poppy	0	0	0	4	164 189 83 87
+0	trial	scan	lily poppy other	0	0	0	0	
+0	trial	scan	poppy other lily	0	0	0	2	164 83
+0	trial	scan	poppy lily other	0	0	0	4	157 164 23 83
+0	trial	scan	other lily	0	1	2	15	101 109 11 156 163 164 167 168 175 185 190 192 200 4 83
+0	trial	scan	other lily_t poppy	0	0	0	4	156 164 190 42
+0	trial	scan	other poppy lily_t	0	1	0	3	156 204 42
+0	trial	scan	lily_t other poppy	0	0	0	4	100 156 164 204
+0	trial	scan	lily_t poppy other	0	0	0	1	164
+0	trial	scan	poppy other lily_t	0	0	0	2	119 164
+0	trial	scan	poppy lily_t other	0	0	0	2	119 164
+0	trial	scan	other lily_t	1	2	2	15	101 119 120 156 161 164 167 175 190 192 200 201 203 204 42
+0	trial	scan	poppy other burdock	0	0	0	0	
+0	trial	scan	poppy other	0	0	0	8	111 115 119 157 164 23 30 83
+0	trial	scan	other poppy	0	1	1	11	100 156 164 189 190 204 42 83 86 87 91
+0	trial	scan	other burdock	0	0	0	0	
+0	trial	scan	sorrel other	0	0	0	0	
+0	trial	scan	sorrel_t other	0	0	0	0	
+0	trial	scan	sorrel bowl	0	0	0	0	
+0	trial	scan	bowl sorrel	0	0	0	0	
+0	trial	scan	sorrel cross	0	0	0	0	
+0	trial	scan	cross sorrel	0	0	0	1	162
+0	trial	scan	sorrel poppy	0	0	0	0	
+0	trial	scan	poppy sorrel	0	0	0	1	162
+0	trial	scan	sorrel lily	0	0	0	0	
+0	trial	scan	lily sorrel	0	0	0	1	162
+0	trial	scan	sorrel lily_t	0	0	1	1	162
+0	trial	scan	lily_t sorrel	0	0	0	1	162
+0	trial	scan	sorrel_t bowl	0	0	0	2	199 202
+0	trial	scan	bowl sorrel_t	0	0	0	2	199 202
+0	trial	scan	sorrel_t cross	0	0	0	1	199
+0	trial	scan	cross sorrel_t	0	0	0	2	199 202
+0	trial	scan	sorrel_t poppy	0	0	0	1	202
+0	trial	scan	poppy sorrel_t	0	0	0	1	202
+0	trial	scan	sorrel_t lily	0	0	0	0	
+0	trial	scan	lily sorrel_t	0	0	0	1	202
+0	trial	scan	sorrel_t lily_t	0	0	0	0	
+0	trial	scan	lily_t sorrel_t	0	0	0	1	202
+0	window	selected	house lily poppy	0	0	0	12	202-14 H028 H036 H039 H053 H061 H082 H089 H099 H121 H126 H127
+0	window	selected	house poppy lily	0	0	1	10	204-18 H020 H028 H039 H053 H058 H082 H099 H112 H121
+0	window	selected	lily house poppy	0	0	0	10	202-14 H028 H036 H061 H082 H088 H089 H099 H101 H127
+0	window	selected	lily poppy house	0	0	1	9	187-30 H023 H036 H039 H053 H082 H099 H101 H126
+0	window	selected	poppy house lily	0	0	0	8	H020 H023 H028 H039 H053 H082 H099 H112
+0	window	selected	poppy lily house	0	0	2	10	204-18 H020 H028 H030 H039 H053 H058 H082 H099 H112
+0	window	selected	house lily	3	10	26	80	185-12 185-30 187-17 189-15 190-20 192-36 192-5 193-17 201-28 202-11 202-14 202-8 203-13 204-18 H001 H002 H004 H007 H009 H011 H014 H016 H017 H018 H019 H020 H023 H024 H028 H031 H033 H035 H036 H038 H039 H040 H041 H042 H043 H044 H045 H048 H053 H054 H056 H058 H061 H069 H072 H076 H077 H078 H081 H082 H084 H085 H089 H091 H094 H095 H096 H098 H099 H102 H103 H106 H107 H108 H110 H111 H112 H117 H119 H121 H124 H125 H126 H127 H129 H133
+0	window	selected	house lily_t poppy	0	0	0	7	202-14 H028 H036 H039 H061 H121 H127
+0	window	selected	house poppy lily_t	0	0	1	4	204-18 H028 H039 H053
+0	window	selected	lily_t house poppy	0	0	0	4	202-14 H036 H101 H127
+0	window	selected	lily_t poppy house	0	0	1	5	187-30 H023 H036 H039 H101
+0	window	selected	poppy house lily_t	0	0	0	3	H028 H039 H053
+0	window	selected	poppy lily_t house	0	0	1	4	204-18 H030 H039 H053
+0	window	selected	house lily_t	6	7	11	42	190-20 192-36 192-5 193-17 202-14 202-8 203-13 204-18 H004 H007 H016 H019 H024 H028 H033 H035 H036 H038 H039 H040 H041 H042 H043 H053 H061 H069 H072 H077 H078 H081 H085 H091 H095 H096 H102 H103 H107 H110 H117 H121 H125 H127
+0	window	selected	poppy house burdock	0	0	0	0	
+0	window	selected	poppy house	2	2	5	25	187-30 204-18 H010 H012 H020 H023 H025 H027 H028 H030 H034 H036 H039 H053 H055 H058 H067 H068 H082 H086 H099 H101 H112 H113 H126
+0	window	selected	house poppy	3	3	8	27	202-14 204-18 H010 H012 H020 H025 H027 H028 H034 H036 H039 H053 H055 H058 H061 H082 H086 H088 H089 H092 H099 H101 H112 H113 H121 H126 H127
+0	window	selected	house burdock	0	0	0	0	
+0	window	selected	sorrel house	0	0	0	2	199-34 202-29
+0	window	selected	sorrel_t house	0	0	0	2	199-34 202-29
+0	window	selected	prior lily poppy	0	0	0	0	
+0	window	selected	prior poppy lily	0	0	0	0	
+0	window	selected	lily prior poppy	0	0	0	0	
+0	window	selected	lily poppy prior	0	0	0	0	
+0	window	selected	poppy prior lily	0	0	0	0	
+0	window	selected	poppy lily prior	0	0	0	0	
+0	window	selected	prior lily	0	0	0	0	
+0	window	selected	prior lily_t poppy	0	0	0	0	
+0	window	selected	prior poppy lily_t	0	0	0	0	
+0	window	selected	lily_t prior poppy	0	0	0	0	
+0	window	selected	lily_t poppy prior	0	0	0	0	
+0	window	selected	poppy prior lily_t	0	0	0	0	
+0	window	selected	poppy lily_t prior	0	0	0	0	
+0	window	selected	prior lily_t	0	0	0	0	
+0	window	selected	poppy prior burdock	0	0	0	0	
+0	window	selected	poppy prior	0	0	0	0	
+0	window	selected	prior poppy	0	0	0	0	
+0	window	selected	prior burdock	0	0	0	0	
+0	window	selected	sorrel prior	0	0	0	0	
+0	window	selected	sorrel_t prior	0	0	0	0	
+0	window	selected	other lily poppy	0	0	0	4	H036 H039 H082 H126
+0	window	selected	other poppy lily	0	0	0	4	H020 H039 H082 H112
+0	window	selected	lily other poppy	0	0	0	4	H082 H088 H101 H126
+0	window	selected	lily poppy other	0	0	0	4	H082 H088 H099 H126
+0	window	selected	poppy other lily	0	0	0	2	H082 H112
+0	window	selected	poppy lily other	0	0	0	5	H020 H030 H082 H099 H112
+0	window	selected	other lily	0	0	3	24	185-12 203-13 H001 H008 H011 H014 H016 H020 H036 H039 H054 H076 H078 H082 H102 H103 H106 H108 H110 H112 H117 H119 H125 H126
+0	window	selected	other lily_t poppy	0	0	0	2	H036 H039
+0	window	selected	other poppy lily_t	0	0	0	1	H039
+0	window	selected	lily_t other poppy	0	0	0	1	H101
+0	window	selected	lily_t poppy other	0	0	0	0	
+0	window	selected	poppy other lily_t	0	0	0	0	
+0	window	selected	poppy lily_t other	0	0	0	1	H030
+0	window	selected	other lily_t	0	0	1	11	203-13 H016 H036 H039 H054 H078 H102 H103 H110 H117 H125
+0	window	selected	poppy other burdock	0	0	0	0	
+0	window	selected	poppy other	0	0	0	8	H020 H027 H030 H082 H088 H099 H112 H126
+0	window	selected	other poppy	0	0	1	10	H020 H036 H039 H082 H086 H088 H092 H101 H112 H126
+0	window	selected	other burdock	0	0	0	0	
+0	window	selected	sorrel other	0	0	0	0	
+0	window	selected	sorrel_t other	0	0	0	0	
+0	window	selected	sorrel bowl	0	0	0	2	199-34 202-29
+0	window	selected	bowl sorrel	0	0	0	0	
+0	window	selected	sorrel cross	0	0	0	0	
+0	window	selected	cross sorrel	0	0	0	0	
+0	window	selected	sorrel poppy	0	0	0	0	
+0	window	selected	poppy sorrel	0	0	0	0	
+0	window	selected	sorrel lily	0	0	0	0	
+0	window	selected	lily sorrel	0	0	0	0	
+0	window	selected	sorrel lily_t	0	0	0	0	
+0	window	selected	lily_t sorrel	0	0	0	0	
+0	window	selected	sorrel_t bowl	0	0	0	2	199-34 202-29
+0	window	selected	bowl sorrel_t	0	0	0	0	
+0	window	selected	sorrel_t cross	0	0	0	0	
+0	window	selected	cross sorrel_t	0	0	0	0	
+0	window	selected	sorrel_t poppy	0	0	0	0	
+0	window	selected	poppy sorrel_t	0	0	0	0	
+0	window	selected	sorrel_t lily	0	0	0	0	
+0	window	selected	lily sorrel_t	0	0	0	0	
+0	window	selected	sorrel_t lily_t	0	0	0	0	
+0	window	selected	lily_t sorrel_t	0	0	0	0	
+0	window	scan	house lily poppy	0	0	0	22	115 143 156 157 162 164 168 169 187 189 190 202 204 3 31 39 42 55 63 83 88 98
+0	window	scan	house poppy lily	0	0	1	18	111 115 119 145 156 162 164 176 190 202 204 23 31 42 55 60 83 98
+0	window	scan	lily house poppy	0	0	0	23	100 115 143 145 156 157 162 164 169 176 187 189 190 202 204 3 31 39 63 83 87 88 98
+0	window	scan	lily poppy house	0	0	1	21	100 115 143 145 156 157 162 164 168 176 187 189 190 202 204 26 39 42 55 83 98
+0	window	scan	poppy house lily	0	0	0	20	111 115 119 143 145 156 157 162 164 176 190 202 204 23 26 31 42 55 83 98
+0	window	scan	poppy lily house	0	0	2	22	111 115 119 123 143 145 156 157 162 164 176 190 202 204 23 31 33 42 55 60 83 98
+0	window	scan	house lily	6	16	41	111	10 101 102 105 106 107 109 110 111 115 116 119 12 120 124 125 136 138 139 14 140 142 143 144 145 146 151 152 153 154 155 156 157 160 161 162 163 164 166 167 168 169 17 170 173 175 176 177 178 180 183 185 186 187 188 189 19 190 192 193 198 20 200 201 202 203 204 21 22 23 26 27 3 31 34 36 38 39 4 41 42 43 44 45 46 47 48 5 51 55 56 58 60 63 7 71 74 78 79 80 82 83 84 85 88 90 93 94 95 97 98
+0	window	scan	house lily_t poppy	0	0	0	14	115 143 156 164 169 187 189 190 202 204 31 39 42 63
+0	window	scan	house poppy lily_t	0	0	1	12	115 119 145 156 162 164 176 202 204 31 42 55
+0	window	scan	lily_t house poppy	0	0	0	12	100 115 143 156 164 169 187 189 190 202 204 39
+0	window	scan	lily_t poppy house	0	0	1	13	100 115 143 156 164 187 189 190 202 204 26 39 42
+0	window	scan	poppy house lily_t	0	0	0	12	115 119 143 145 156 162 164 176 202 31 42 55
+0	window	scan	poppy lily_t house	0	0	1	13	115 119 143 145 156 162 164 176 202 204 33 42 55
+0	window	scan	house lily_t	7	8	19	69	10 101 102 106 109 115 119 120 124 136 138 139 143 144 145 146 151 152 153 155 156 161 162 163 164 167 169 175 176 178 180 183 186 187 188 189 19 190 192 193 200 201 202 203 204 22 27 31 36 38 39 41 42 43 44 45 46 55 63 7 71 74 79 80 82 85 90 94 95
+0	window	scan	poppy house burdock	0	0	0	0	
+0	window	scan	poppy house	3	4	8	39	100 111 112 115 119 123 13 143 145 15 156 157 162 164 168 176 182 187 189 190 202 204 23 26 28 30 31 33 37 39 42 55 57 60 69 70 83 86 98
+0	window	scan	house poppy	3	3	8	40	100 111 112 115 119 13 143 145 15 156 157 162 164 168 169 176 187 189 190 196 202 204 23 28 3 30 31 37 39 42 55 57 60 63 83 86 87 88 91 98
+0	window	scan	house burdock	0	0	0	0	
+0	window	scan	sorrel house	0	0	0	3	162 199 202
+0	window	scan	sorrel_t house	0	0	0	2	199 202
+0	window	scan	prior lily poppy	0	0	0	0	
+0	window	scan	prior poppy lily	0	0	0	0	
+0	window	scan	lily prior poppy	0	0	0	0	
+0	window	scan	lily poppy prior	0	0	0	0	
+0	window	scan	poppy prior lily	0	0	0	0	
+0	window	scan	poppy lily prior	0	0	0	0	
+0	window	scan	prior lily	0	0	0	0	
+0	window	scan	prior lily_t poppy	0	0	0	0	
+0	window	scan	prior poppy lily_t	0	0	0	0	
+0	window	scan	lily_t prior poppy	0	0	0	0	
+0	window	scan	lily_t poppy prior	0	0	0	0	
+0	window	scan	poppy prior lily_t	0	0	0	0	
+0	window	scan	poppy lily_t prior	0	0	0	0	
+0	window	scan	prior lily_t	0	0	0	0	
+0	window	scan	poppy prior burdock	0	0	0	0	
+0	window	scan	poppy prior	0	0	0	0	
+0	window	scan	prior poppy	0	0	0	0	
+0	window	scan	prior burdock	0	0	0	0	
+0	window	scan	sorrel prior	0	0	0	0	
+0	window	scan	sorrel_t prior	0	0	0	0	
+0	window	scan	other lily poppy	0	0	0	8	156 164 168 190 204 39 42 83
+0	window	scan	other poppy lily	0	0	0	9	111 119 156 164 190 204 23 42 83
+0	window	scan	lily other poppy	0	0	0	11	100 115 156 164 168 189 190 202 204 83 87
+0	window	scan	lily poppy other	0	0	0	8	115 157 164 168 202 83 87 98
+0	window	scan	poppy other lily	0	0	0	4	111 119 164 83
+0	window	scan	poppy lily other	0	0	0	10	111 115 119 157 164 202 23 33 83 98
+0	window	scan	other lily	0	1	5	37	101 102 105 107 109 11 111 119 120 14 156 160 161 163 164 167 168 17 175 177 185 186 19 190 192 200 201 203 204 23 39 4 42 56 78 80 83
+0	window	scan	other lily_t poppy	0	0	0	6	156 164 190 204 39 42
+0	window	scan	other poppy lily_t	0	0	0	4	119 156 204 42
+0	window	scan	lily_t other poppy	0	0	0	7	100 115 156 164 189 202 204
+0	window	scan	lily_t poppy other	0	0	0	3	115 164 202
+0	window	scan	poppy other lily_t	0	0	0	2	119 164
+0	window	scan	poppy lily_t other	0	0	0	5	115 119 164 202 33
+0	window	scan	other lily_t	1	1	3	23	101 102 109 119 120 156 161 163 164 167 175 186 19 190 192 200 201 203 204 39 42 56 80
+0	window	scan	poppy other burdock	0	0	0	0	
+0	window	scan	poppy other	0	0	1	14	111 115 119 157 164 168 182 202 23 30 33 83 87 98
+0	window	scan	other poppy	0	0	1	18	100 111 115 119 156 164 168 189 190 202 204 23 39 42 83 86 87 91
+0	window	scan	other burdock	0	0	0	0	
+0	window	scan	sorrel other	0	0	0	0	
+0	window	scan	sorrel_t other	0	0	0	0	
+0	window	scan	sorrel bowl	0	0	0	2	199 202
+0	window	scan	bowl sorrel	0	0	0	3	162 199 202
+0	window	scan	sorrel cross	0	0	0	2	199 202
+0	window	scan	cross sorrel	0	0	0	3	162 199 202
+0	window	scan	sorrel poppy	0	0	0	1	202
+0	window	scan	poppy sorrel	0	0	0	2	162 202
+0	window	scan	sorrel lily	0	0	1	1	162
+0	window	scan	lily sorrel	0	0	0	2	162 202
+0	window	scan	sorrel lily_t	0	0	1	1	162
+0	window	scan	lily_t sorrel	0	0	0	2	162 202
+0	window	scan	sorrel_t bowl	0	0	0	2	199 202
+0	window	scan	bowl sorrel_t	0	0	0	2	199 202
+0	window	scan	sorrel_t cross	0	0	0	2	199 202
+0	window	scan	cross sorrel_t	0	0	0	2	199 202
+0	window	scan	sorrel_t poppy	0	0	0	1	202
+0	window	scan	poppy sorrel_t	0	0	0	1	202
+0	window	scan	sorrel_t lily	0	0	0	0	
+0	window	scan	lily sorrel_t	0	0	0	1	202
+0	window	scan	sorrel_t lily_t	0	0	0	0	
+0	window	scan	lily_t sorrel_t	0	0	0	1	202

@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two parts of the f102v inscription</title><link rel="stylesheet" href="../../font/forms.css">
+<style>
+body{font:16px/1.5 system-ui,sans-serif;background:#f8f6ef;color:#243629;margin:2em auto;padding:0 1em;max-width:980px}
+h1{font:normal clamp(1.7rem,5vw,2.4rem) Georgia}select,input,button{font:inherit;background:white;color:inherit;padding:.35em;border:1px solid #989e95;border-radius:4px}a{color:#175840}
+form{display:flex;gap:.5em;align-items:end;flex-wrap:wrap}select{display:block}input{width:7em}article{padding:1em 0;border-top:1px solid #ccc}
+span{font:48px/1.5 'MS 408 Forms',serif;text-rendering:geometricPrecision;display:block}
+svg{display:block;width:100%;max-width:850px;background:#d3c5a5}small{overflow-wrap:anywhere;display:block}output{padding:0 1em}nav{margin:1em 0}
+</style>
+<h1>Two parts of the f102v inscription</h1>
+<p>Choose a sequence to compare across the manuscript. The frame marks the indexed extent on the ordinary Yale photograph. Turned writing stays in the original orientation. The book’s G numbers identify the working shapes.</p>
+<form onsubmit="return false">
+<label>Sequence<select id="query"><option value="six+four">Six then four</option><option value="four+six">Four then six</option><option value="six">First six</option><option value="four">Last four</option><option value="whole">All whole G13</option></select></label>
+<label>Match<select id="match"><option value="exact">Base shapes</option><option value="strict">Recorded tags</option><option value="change">One substitution</option><option value="omit">One omitted</option><option value="add">One added</option></select></label>
+<label>Extent<select id="extent"><option value="all">Any</option><option value="index">Indexed run</option><option value="trial">Trial word</option><option value="label">Label row</option></select></label>
+<label>Scan or ink<input id="search" type="search"></label></form>
+<p><small>At each end of a division record, | indicates an edge and + indicates continuation or an unresolved edge. Internal numbers give cuts after those positions. Clicking a book link opens the original context.</small></p>
+<nav><button id="prev">Previous</button><output id="summary">Loading local table…</output><button id="next">Next</button></nav>
+<section id="cards"></section>
+<script>
+const el=s=>document.getElementById(s)
+let rows,urls,offset=0
+function redraw(reset){
+ if(reset) offset=0
+ const q=el('query').value,m=el('match').value,e=el('extent').value,s=el('search').value.trim()
+ el('match').disabled=q==='whole'
+ const group=rows.filter(r=>r[0]===q&&(q==='whole'||(m==='strict'?r[17]==='1':r[1].startsWith(m)))&&(e==='all'||(e==='index'&&r[10])||(e==='trial'&&r[11])||(e==='label'&&r[4]==='label'))&&(!s||String(r[2])===s||r[6].includes(s)))
+ el('prev').disabled=offset===0;el('next').disabled=offset+8>=group.length
+ el('summary').textContent=group.length? (offset+1)+'–'+Math.min(offset+8,group.length)+' of '+group.length:'No matches'
+ el('cards').innerHTML=group.slice(offset,offset+8).map(([q,edit,n,d,k,r,ids,box,g,glyph,index,trial,ic,tc,where,obj,tent])=>{
+ const [f,source,yale,pageWidth,pageHeight]=urls[n], [x,y,a,b]=box.split(',').map(Number),w=a-x,h=b-y
+ const plate='../../parallel/plates/'+String(n).padStart(3,'0')+'.jpg'
+ return `<article><b>${f} · scan ${n} · ${k} ${r} ${obj}</b> · ${edit} ${tent?'· tentative':''}
+ <span>${glyph}</span><small>${g} · indexed ${ic} ${index} · trial ${tc} ${trial?'whole':''}</small>
+ <svg role="img" aria-label="Photographic context for ${ids}" viewBox="${x-200} ${y-105} ${w+400} ${h+210}">
+ <image href="${plate}" x="0" y="0" width="${pageWidth}" height="${pageHeight}"/><rect x="${x-4}" y="${y-4}" width="${w+8}" height="${h+8}" fill="none" stroke="#146061" stroke-width="2"/></svg>
+ <small>Ink ${ids} · box ${box}</small><a href="../../reading-book/index.html#${where}">Reading book</a> · <a href="../../parallel/index.html#${n}/0/${where.split('/')[1]}">Visual book</a> · <a href="${source}">Local TIFF</a> · <a href="${yale}">Yale</a></article>`
+ }).join('')
+}
+async function load(){
+ const stream=new Blob([Uint8Array.from(atob('EVIDENCE_GZIP'),s=>s.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))
+ ;[rows,urls]=await new Response(stream).json()
+ document.querySelector('form').oninput=()=>redraw(true)
+ el('prev').onclick=()=>{offset-=8;redraw(false)}
+ el('next').onclick=()=>{offset+=8;redraw(false)}
+ redraw(true)
+}
+load().catch(()=>{el('summary').textContent='Use the TSV files in this folder if local decompression is unavailable.'})
+</script></html>

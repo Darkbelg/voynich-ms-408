@@ -1,0 +1,24 @@
+# What could a band separate?
+
+The strongest wood comparison is the [Krems jar](originals/mak184980-1.jpg), MAK Vienna H 1723-1, turned limewood, 19.2 cm. The [MAK record](https://sammlung.mak.at/en/collect/apothecary-container_184980) ([offline](originals/mak184980.html)) dates it to about 1500. Its [open view](views/mak-open.jpg) shows that the shallow red top comes away and exposes a narrow lip. Compare the [back](originals/mak184980-2.jpg) with the [front](views/mak-front.jpg) and the [whole group](originals/mak184980-4.jpg). The lid projects beyond the body. A shield and painted writing band occupy the front.
+
+On [Yale f99r](https://collections.library.yale.edu/download/tiff/1006246) ([scan 175](../../../images/175_99r_1006246.tif)), no. 19 at (225,225)–(602,876) has a narrower upper section with marks inside the upper oval. A removable cover is plausible. A narrow mouth would also explain that step, especially given the recessed-looking top of [no. 37](https://collections.library.yale.edu/download/tiff/1006251) ([scan 180](../../../images/180_101v_part_and_102r_1006251.tif), f102r1, (2856,1029)–(3154,1705)). The wood comparison leaves both readings open.
+
+## Two checks on stacking
+
+* The [Mary Rose canister 80A1537](https://maryrose.org/artefacts/wooden-canister/) ([record](originals/maryrose.html), [photo](originals/maryrose.jpg)) has a separate lid and paired lines around an apparently continuous body. The [wreck date](https://maryrose.org/discover/history/why-did-the-mary-rose-sink/) ([offline](originals/sinking.html)) gives an upper limit of 19 July 1545. [Yale f100r](https://collections.library.yale.edu/download/tiff/1006248) ([scan 177](../../../images/177_100r_1006248.tif)), no. 28, (261,1617)–(596,2266), has more pronounced steps at both bands. Bands alone give a poor count of compartments.
+* In the [Heidelberg woodcut VII B 536](originals/hortus.jpg), three little boxes sit on wider boxes on the [top shelf](views/hortus.jpg), crop (295,40)–(753,279). The rightmost little box has its own shield. The widest step dwarfs the change of diameter on [Yale f101v2](https://collections.library.yale.edu/download/tiff/1006250) ([scan 179](../../../images/179_101v_part_1006250.tif)), no. 34, (279,760)–(612,1397). The print suggests ordinary stacking can produce the silhouette. It does not show the boxes interlocking. Their material is uncertain. I use the museum’s 1493/1496 caption for the detached leaf, without resolving the edition or dating its colouring.
+
+[Claudia Sachße, Deutsches Apotheken-Museum](https://www.deutsches-apotheken-museum.de/sammlung/museumsobjekte/exponate-im-fokus/gotische-dosen) ([offline](../../voynich-ninja/vessels/originals/heidelberg.html), opening, 14C Datierung, concluding section and figure titles) distinguishes the Krems originals from the museum’s 21 imitations. The [two tested examples](../../voynich-ninja/vessels/originals/heidelberg-4.jpg), II G 657 and II G 295, yielded twentieth-century wood dates. I excluded that series.
+
+## Do the vessels identify theriac?
+
+[Boijmans A 3648 (KN&V)](https://www.boijmans.nl/en/collection/artworks/13175/apothecary-jar) ([catalogue facts](triaca.tsv), [front](originals/triaca.jpg)) bears TRIACA F across the middle. The museum reports 1501 on the back of this Deruta maiolica jar. The front photograph confirms the lettering only. Compare [no. 22 on f99r](../../../images/175_99r_1006246.tif), (205,2365)–(577,3008). The pale writing strip is striking, but the shoulder and opening differ. This is a named jar. Its record leaves ceremonial display and actual contents unverified.
+
+The [Getty pair 90.SC.42](https://www.getty.edu/art/collection/object/103RS3) ([record](originals/getty.json), [fronts](views/getty.jpg), [theriac jar](views/getty-3.jpg)), attributed to Annibale Fontana around 1580, falls later. The museum infers prominent display. The vessels for two different preparations share the same broad body, handles and domed cover with human figures. I found no securely identified theriac display vessel matching the stepped Voynich forms by 1550.
+
+A useful test would be to find a series with independently readable inscriptions and the same stepped profile shown both closed and open. These comparisons alone recover no word or ingredient.
+
+## Files and limits
+
+[Sources](sources.tsv) lists full images and records. The Boijmans HTML downloads returned HTTP 429. I recorded the catalogue fields from the readable web record. Getty view 3 is a complete 1500-pixel-wide IIIF rendition because larger transfers cut out. Other previews show the entire image. The shelf crop is the sole detail. Searches covered turned boxes, bentwood boxes, nested treen, painted pharmacy containers and display vessels in German, Italian, English, Spanish, Catalan and French. The screen favoured specific pre-1550 objects with inspectable photographs. Later spice towers cannot date a similar construction in the manuscript.

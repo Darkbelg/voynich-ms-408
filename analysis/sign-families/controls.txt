@@ -1,0 +1,32 @@
+ink Counter({('whole', '△', '1', 'yes', '1', 'yes'): 10, ('whole', '■', '2', 'yes', '2', 'yes'): 10, ('control', '■', '2', 'yes', '2', 'yes'): 5, ('whole', '△', '1', 'yes', '?', 'yes'): 1, ('whole', '■', '2', '?', '2', 'yes'): 1, ('control', '△', '1', 'yes', '1', 'yes'): 1})
+visual Counter({('whole', None, 'body', 'body'): 98, ('control', None, 'body', 'body'): 66, ('control', None, 'label', 'label'): 2, ('inside', None, 'body', 'body'): 1})
+◇▲■●★✚ {'partition': 'all', 'sequence': '◇▲■●★✚', 'whole': 347, 'firm': 89, 'scans': 64, 'blocks': 37, 'ignoring_gaps': 348}
+◇▲△●★✚ {'partition': 'all', 'sequence': '◇▲△●★✚', 'whole': 0, 'firm': 0, 'scans': 0, 'blocks': 0, 'ignoring_gaps': 0}
+◇▲■◆●★✚ {'partition': 'all', 'sequence': '◇▲■◆●★✚', 'whole': 62, 'firm': 16, 'scans': 25, 'blocks': 19, 'ignoring_gaps': 62}
+◇▲△◆●★✚ {'partition': 'all', 'sequence': '◇▲△◆●★✚', 'whole': 36, 'firm': 16, 'scans': 24, 'blocks': 18, 'ignoring_gaps': 37}
+◇▲■●●★✚ {'partition': 'all', 'sequence': '◇▲■●●★✚', 'whole': 369, 'firm': 99, 'scans': 62, 'blocks': 35, 'ignoring_gaps': 372}
+◇▲△●●★✚ {'partition': 'all', 'sequence': '◇▲△●●★✚', 'whole': 2, 'firm': 1, 'scans': 2, 'blocks': 2, 'ignoring_gaps': 2}
+◇▲■●●●★✚ {'partition': 'all', 'sequence': '◇▲■●●●★✚', 'whole': 11, 'firm': 2, 'scans': 10, 'blocks': 10, 'ignoring_gaps': 12}
+◇▲△●●●★✚ {'partition': 'all', 'sequence': '◇▲△●●●★✚', 'whole': 2, 'firm': 0, 'scans': 2, 'blocks': 2, 'ignoring_gaps': 2}
+◇▲■◉●★✚ {'partition': 'all', 'sequence': '◇▲■◉●★✚', 'whole': 15, 'firm': 4, 'scans': 12, 'blocks': 9, 'ignoring_gaps': 15}
+◇▲△◉●★✚ {'partition': 'all', 'sequence': '◇▲△◉●★✚', 'whole': 4, 'firm': 1, 'scans': 3, 'blocks': 3, 'ignoring_gaps': 4}
+('block', 'mask') Counter({'higher': 24, 'tie': 19})
+('scan', 'mask') Counter({'higher': 26, 'tie': 24})
+('scan', 'row', 'mask') Counter({'tie': 3, 'higher': 3})
+test  [364, 0]
+test ◆ [118, 49]
+test ● [392, 6]
+test ●● [49, 3]
+test ◉ [16, 5]
+development  [288, 3]
+development ◆ [137, 85]
+development ● [511, 6]
+development ●● [66, 12]
+development ◉ [50, 3]
+early 7-symbol runs 447 target 2
+figures 7-symbol runs 596 target 19
+foldout 7-symbol runs 211 target 5
+plants-and-jars 7-symbol runs 227 target 1
+stars 7-symbol runs 1124 target 70
+transition 7-symbol runs 85 target 1
+wheels 7-symbol runs 209 target 0

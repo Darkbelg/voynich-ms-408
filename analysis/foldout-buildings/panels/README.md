@@ -1,0 +1,15 @@
+# Could this be a garden?
+
+I find a garden plan plausible, especially the rows beside the four-part square. The six projections themselves look more like dividers or tubes than trees. I would leave the subject of the two panels open.
+
+[Yale, MS 408, 85v–86r, photograph 1006231](https://collections.library.yale.edu/download/tiff/1006231) ([local TIFF](../../../images/158_85v_and_86r_foldout_1006231.tif), [source record and SHA-256](../sources.csv#L2)). Coordinates refer to the unrotated original. The circle is lower right as scanned, upper right with the castle at upper left. [Whole circle](surrounding.jpg) · [quarter-turn detail](base.png) · [view preparation](views.sh).
+
+![The two fields viewed with the projections above them](garden.jpg)
+
+**The case for beds and a fountain.** With the projections above the panels, the longer rectangle (x5880–6340 y5310–5880) has thirteen parallel runs of scalloped marks, several edged with blue-green. There is a row of larger rounded forms along the border. The neighbouring square has four blue bends around a pale centre with a dot at approximately (6310,6015). A plot of beds and an adjoining ornamental garden would explain the contrast between parallel and radial patterns.
+
+**The main difficulty.** At the [divider](divider.png) the rows end. I cannot follow a blue line across that boundary from the square. In the square, each dark bend frames nested arcs. The shape does not establish four flowing streams. Neither the rows nor the six projections show unambiguous leaves or branches. Near (6710,5895), only one [flared end](joint.png) closely aligns with the spreading fan. The repeated short bars support a relationship, although a gap leaves the join uncertain. Another [fan with short crossbars](similar.png) occurs in the adjacent circle at x5730–6475 y3160–4037 without any rectangular beds. The [five open ends](top-tubes.png) and [central rim](centre-edge.png) show how much clearer an open mouth can be elsewhere on this sheet.
+
+**The orientation matters.** Compare [projections up](level.png) with [projections down](reversed.png). [Reader 1](reader-1.md) favoured the first view for the writing. [Reader 2](reader-2.md) favoured the second. I agree with the second for the [three short rows here](letters.png). For example, at ink 158217003 (x6474–6533 y5432–5475) two long stems meet a high joining stroke above the low neighbours in this view. That agrees with G3 in the [guide](../../dictionary/10-review/visual/reader-guide/key.png) and the [existing sign assignment](../../parallel/data/158.js). The nearby row can have a different orientation from the illustration. Turning the page to make the shafts look like trees or towers already biases that comparison.
+
+The [earlier observation of the tips](../../foldout-castle/readings/F.md) also distinguishes alignment from an open join. The useful consequence for reading is to keep the writing in the gaps distinct from the patterned rows. The marks occupy separate spaces. We cannot yet assign a plant, place, or water-related meaning to any of them.

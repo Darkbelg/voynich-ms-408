@@ -1,0 +1,7 @@
+# Comparison of placement and surrounding writing
+
+Before viewing the reserved counts. Train only on other complete runs, no question marks, length at least four, where hiding a tall sign yields a family containing both forms in development. Drop the motivating family. Keep only horizontal physical rows. Predict △ with a logistic regression. Use a common intercept and a penalty of 2 on each coefficient except intercept (one times its square in the objective). No tuning.
+
+Base variables are family identity, the symbols to the left and right inside it, start versus internal position in the run, and the broad scan section. Add layout (two gap flags, horizontal location on the page, first row, first run of the row and whether the centre falls under, near or beyond the right edge of the preceding physical row). Compare with adding the preceding and following runs' near tall shape, first or last symbol, and entire run. Mask every entire target when using it as a neighbour. Compare average squared probability error on exactly the same samples. Report leaves separately and for the motivating family give the raw outcome counts too. Pages sharing images are one group in block checks. No significance claim for exploratory models.
+
+For a separate simple check count development and reserved runs matching each agent's forecast verbatim. Masking both forms of the target itself is mandatory. Report the f115r anchor and its reverse separately. Full-run counts do not award an exact word match to a longer run or a boundary that crosses an uncertain gap.

@@ -1,0 +1,27 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+158	15817901	158179002	target	?	G3	G3	firm match	-
+158	15818603	158186007	target	?	G10	G10	firm match	-
+158	15818701	158187005	target	?	[G64]	[G63]	different	-
+158	15818801	158188001	target	?	G63	[G63]	tentative match	-
+158	15818802	158188008	target	?	G3	G3	firm match	-
+158	15818803	158188013	target	?	G3	G3	firm match	-
+158	15818901	158189002	target	?	G3	G3	firm match	-
+158	15818903	158189013	target	?	G75	G75	firm match	-
+158	15819203	158192012	target	?	[G63]	[G63]	tentative match	-
+158	15819203	158192013	control	G57	[G57]	G57	tentative match	1
+158	15819302	158193010	target	?	G3	G3	firm match	-
+158	15819302	158193012	control	G64	G64	G64	firm match	1
+158	15819701	158197001	target	?	[G75]	[G75]	tentative match	-
+158	15819801	158198002	target	?	G3	G3	firm match	-
+158	15819801	158198005	target	?	[G64]	[G64]	tentative match	-
+158	15819901	158199002	target	?	G3	G3	firm match	-
+158	15819901	158199004	target	?	G63	G63	firm match	-
+158	15820001	158200002	target	?	G3	G3	firm match	-
+158	15820001	158200006	target	?	G799	G799	firm match	-
+158	15820101	158201001	control	G87	[G87]	[G87]	tentative match	1
+158	15820101	158201002	target	?	G3	G3	firm match	-
+158	15820201	158202007	target	?	[G799]	[G54]	different	-
+158	15820301	158203001	control	G87	[G87]	[G87]	tentative match	1
+158	15820301	158203002	target	?	[G3]	[G3]	tentative match	-
+158	15820301	158203003	target	?	[G296]	[G296]	tentative match	-
+158	15820301	158203004	target	?	[G8]	[G8]	tentative match	-

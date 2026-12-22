@@ -1,0 +1,37 @@
+{
+  "scan":"3",
+  "line":5,
+  "mapRow":"A5",
+  "strip":[455,715,2590,1050],
+  "comparison":{
+    "focus":207,
+    "compare":[205,358,207,210,284],
+    "title":"207 · One upright reaches the lower bar",
+    "note":"In 205 and 358 both stems cross the low bar. In the last three the right side bends back left above that bar. I’ve grouped these together for lookup."
+  },
+  "forms":[
+    [198,1,[580,859,615,923],"Held aside","Low curl below a dark wedge. Too little of the arc survives to trace the connection."],
+    [199,1,[613,853,707,927],"Group 13","Low angular loop, one free slant, then an oblique foot below a very pale return. Contact at the foot is uncertain."],
+    [200,2,[701,899,740,965],"Group 75","Small curl with a thin right edge descending to the left."],
+    [201,3,[774,894,840,926],"Bare","Two low bends under a common bar. The long fine sweep above comes from 172 on line 4."],
+    [202,3,[840,888,873,923],"Held aside","A third pale bend. The low join on its right is unclear."],
+    [203,3,[871,889,908,921],"Group 57","Small angular loop with a short right leg."],
+    [204,3,[899,852,950,927],"Group 63","A high returning arc approaches a dark diagonal foot."],
+    [205,4,[979,821,1084,920],"Group 4","Two tall shafts through the low bar. Both tips project below it. The link fades near the right hook."],
+    [206,4,[1082,847,1214,932],"Group 13","Two slants between the angular loop and the returned foot. A thin point projects below the first slant."],
+    [207,5,[1228,820,1354,913],"Crossed return","The right stem turns left above the low hooks. One shaft reaches the low bar. The link at the right hook fades."],
+    [208,5,[1354,878,1389,911],"Group 57","Pointed arch with a dark short right leg."],
+    [209,5,[1386,846,1437,916],"Group 63","Broad pale curve over a single dark sloping foot."],
+    [210,6,[1463,817,1588,902],"Crossed return","The higher return extends left across one shaft. A separate low bar between hooks crosses the same shaft."],
+    [211,6,[1560,840,1699,906],"Group 13","Two bent slants between the pale low arch and the right foot under a wide arc."],
+    [212,7,[2012,859,2087,946],"Group 75","After a wide interval, rounded top with a long thin taper bending back left."],
+    [213,8,[2091,839,2132,899],"Group 64","Stacked loops with a narrow waist. The upper one is paler."],
+    [214,8,[2131,861,2170,896],"Group 57","Angular low shape with a projecting leg, very faint inside."],
+    [215,8,[2165,848,2209,899],"Group 63","Short dark slant at the lower end of a broad arc."],
+    [216,9,[2206,873,2269,905],"Held aside","Low angular opening and short slant. No clear sweep back over them."],
+    [217,9,[2264,832,2332,907],"Marked","Narrow tilted loop above the bar between low bends. Fine contact is unclear."],
+    [218,9,[2331,871,2369,928],"Group 75","A fine descending trace bends back left under the last loop."]
+  ],
+  "parts":{"199":[[613,892,648,921],[648,898,666,925],[667,853,707,927]],"206":[[1082,878,1122,917],[1121,887,1149,932],[1149,894,1173,924],[1114,847,1214,925]],"211":[[1560,875,1608,906],[1608,876,1633,906],[1633,876,1657,906],[1639,840,1699,906]]},
+  "other":[[[2409,824,2452,965],"Isolated dark traces at the outer edge."]]
+}

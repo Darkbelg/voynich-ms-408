@@ -1,0 +1,31 @@
+test,reference1,reference2,check,mirror,predicted_x,predicted_y,actual_x,actual_y,error_px,error_over_reference_span
+Marsh globe to sky,horn A,horn B,eye,False,315.69,-246.902,257.0,618.0,866.891,4.325
+Marsh globe to sky,horn A,horn B,eye,True,260.221,606.466,257.0,618.0,11.975,0.06
+Marsh globe to sky,horn A,eye,horn B,False,571.984,298.579,199.0,174.0,393.24,0.867
+Marsh globe to sky,horn A,eye,horn B,True,193.569,173.904,199.0,174.0,5.432,0.012
+Marsh globe to sky,horn B,eye,horn A,False,4.984,241.635,399.0,187.0,397.786,0.888
+Marsh globe to sky,horn B,eye,horn A,True,403.879,189.527,399.0,187.0,5.495,0.012
+Marsh sky to Paris,horn A,horn B,eye,False,344.451,770.791,405.0,700.0,93.153,0.668
+Marsh sky to Paris,horn A,horn B,eye,True,541.721,192.132,405.0,700.0,525.949,3.771
+Marsh sky to Paris,horn A,eye,horn B,False,422.971,480.051,386.0,462.0,41.142,0.184
+Marsh sky to Paris,horn A,eye,horn B,True,588.01,576.681,386.0,462.0,232.292,1.039
+Marsh sky to Paris,horn B,eye,horn A,False,492.16,474.278,518.0,507.0,41.695,0.175
+Marsh sky to Paris,horn B,eye,horn A,True,283.133,490.965,518.0,507.0,235.414,0.986
+Teague left to right,inner NE,outer NE,NW,False,5059.544,3071.849,4963.0,1297.0,1777.473,4.835
+Teague left to right,inner NE,outer NE,NW,True,5467.993,3281.695,4963.0,1297.0,2047.933,5.571
+Teague left to right,inner NE,NW,outer NE,False,6429.45,1317.413,6378.0,1008.0,313.662,0.251
+Teague left to right,inner NE,NW,outer NE,True,6427.972,1365.917,6378.0,1008.0,361.388,0.29
+Teague left to right,outer NE,NW,inner NE,False,6170.594,1071.105,6210.0,1335.0,266.821,0.185
+Teague left to right,outer NE,NW,inner NE,True,6162.459,1031.278,6210.0,1335.0,307.42,0.213
+swap upper two,inner NE,outer NE,NW,False,7528.456,-728.849,4963.0,1297.0,3268.888,8.892
+swap upper two,inner NE,outer NE,NW,True,7120.007,-938.695,4963.0,1297.0,3106.607,8.45
+swap upper two,inner NE,NW,outer NE,False,6023.099,1346.87,6378.0,1008.0,490.701,0.393
+swap upper two,inner NE,NW,outer NE,True,6024.169,1311.771,6378.0,1008.0,466.341,0.374
+swap upper two,outer NE,NW,inner NE,False,6620.556,929.793,6210.0,1335.0,576.844,0.399
+swap upper two,outer NE,NW,inner NE,True,6631.797,984.831,6210.0,1335.0,548.207,0.38
+replace eye by centre,inner NE,outer NE,NW,False,5217.58,1839.009,4963.0,1297.0,598.819,1.629
+replace eye by centre,inner NE,outer NE,NW,True,6378.194,2435.288,4963.0,1297.0,1816.17,4.94
+replace eye by centre,inner NE,NW,outer NE,False,6551.056,1103.757,6378.0,1008.0,197.782,0.159
+replace eye by centre,inner NE,NW,outer NE,True,6536.343,1586.58,6378.0,1008.0,599.856,0.481
+replace eye by centre,outer NE,NW,inner NE,False,6087.864,1240.805,6210.0,1335.0,154.24,0.107
+replace eye by centre,outer NE,NW,inner NE,True,6019.812,907.609,6210.0,1335.0,467.797,0.324

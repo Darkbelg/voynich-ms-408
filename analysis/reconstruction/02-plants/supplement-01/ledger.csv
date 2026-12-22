@@ -1,0 +1,11 @@
+reader,agent,role,effort,scan_order,batches,targets,state,gap,method,reports,raw
+01,r01,resumed visual reader,low,61 62 63 64 65 66 67 68,A B,10,returned,following toward increasing x,PIL L cutoff 150,readers/01/report.md,readers/01/A.tsv readers/01/B.tsv
+02,r02,resumed visual reader,low,68 67 66 65 64 63 62 61,A B,10,returned,following toward increasing x,PIL L cutoff 125,readers/02/report.md,readers/02/A.tsv readers/02/B.tsv
+03,r03,resumed visual reader,low,71 72 73 74 75 76 77 78,A B,17,returned,following toward increasing x,visual edge estimate,readers/03/report.md,readers/03/A.tsv readers/03/B.tsv
+04,r04,resumed visual reader,low,78 77 76 75 74 73 72 71,A B,17,returned,following toward increasing x,visual edge estimate,readers/04/report.md,readers/04/A.tsv readers/04/B.tsv
+05,r05,resumed visual reader,low,81 82 83 84 85 86,A B D,13,returned,following toward increasing x,visual edge estimate,readers/05/D.md readers/05/report.md,readers/05/A.tsv readers/05/B.tsv readers/05/D.tsv
+06,r06,resumed visual reader,low,86 85 84 83 82 81,A B D,13,returned,following toward increasing x,visual edge estimate,readers/06/D.md readers/06/report.md,readers/06/A.tsv readers/06/B.tsv readers/06/D.tsv
+07,r07,resumed visual reader,low,89 90 91 92 93 94,A B C,9,returned,following toward increasing x,visual edge estimate,readers/07/report.md,readers/07/A.tsv readers/07/B.tsv readers/07/C.tsv
+08,r08,resumed visual reader,low,94 93 92 91 90 89,A B C,9,returned,following toward increasing x,PIL L cutoff 135,readers/08/report.md,readers/08/A.tsv readers/08/B.tsv readers/08/C.tsv
+09,r09,resumed visual reader,low,95 96 97 98 99 100 101 102 103 104,A B D,34,returned,following toward increasing x,PIL L cutoff 105/119/148 per gap-strips.csv,readers/09/D.md readers/09/report.md,readers/09/A.tsv readers/09/B.tsv readers/09/D.tsv
+10,r10,resumed visual reader,low,104 103 102 101 100 99 98 97 96 95,A B D,34,returned,following toward increasing x,visual edge estimate,readers/10/D.md readers/10/report.md,readers/10/A.tsv readers/10/B.tsv readers/10/D.tsv

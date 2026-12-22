@@ -1,0 +1,242 @@
+scan	panel	reader	line	order	x0	y0	x1	y1	observed	alternatives	gap_px	status
+154	84v	06	E1	1	1587	1896	1669	2010	← down curl, stacked loops, open cup	right tail by edge		estimated
+154	84v	06	E1	2	1530	1896	1582	2010	← open cup, low bridge, open cup	shared top	5	estimated
+154	84v	06	E1	3	1440	1896	1504	2010	← down curl, stacked loops	tip near lower arch	26	estimated
+154	84v	06	E1	4	1364	1896	1442	2010	← open cup, open cup, open cup	flat link		estimated
+154	84v	06	E1	5	1300	1896	1356	2010	← loop on diagonal, angular cup	diagonal faint	8	estimated
+154	84v	06	E1	6	1226	1896	1308	2010	← paired tall posts, ring	cap under upper loop		estimated
+154	84v	06	E1	7	1131	1896	1188	2010	← loop on diagonal, ring	foot long	38	estimated
+154	84v	06	E1	8	1064	1896	1125	2010	← loop on diagonal, ring	foot dark	6	estimated
+154	84v	06	E1	9	914	1896	1021	2010	← high return, short slant, short slant, angular cup	hook meets tail above	43	estimated
+154	84v	06	E1	10	853	1896	935	2010	← paired tall posts, ring	right loop high		estimated
+154	84v	06	E1	11	721	1896	824	2010	← high return, short slant, short slant, angular cup	foot dark	29	estimated
+154	84v	06	E1	12	627	1896	740	2010	← paired tall posts, ring, crossed deep post	shaft meets ring below		estimated
+154	84v	06	E2	1	1488	1964	1586	2080	← down curl, stacked loops, open cup	tip faint		estimated
+154	84v	06	E2	2	1367	1964	1487	2080	← elevated curl, open cup, low bridge, loop on diagonal, ring	upper tail provides arch	1	estimated
+154	84v	06	E2	3	1248	1964	1342	2080	← down curl, stacked loops, open cup	leftward tail	25	estimated
+154	84v	06	E2	4	1172	1964	1260	2080	← paired tall posts, ring	left cap crossed		estimated
+154	84v	06	E2	5	1035	1964	1141	2080	← loop on diagonal, ring, crossed deep post	shaft meets cap below	31	estimated
+154	84v	06	E2	6	935	1964	1020	2080	← down curl, stacked loops, open cup	tip thin	15	estimated
+154	84v	06	E2	7	872	1964	937	2080	← elevated curl, open cup, low bridge, open cup	raised bend touches		estimated
+154	84v	06	E2	8	797	1964	874	2080	← high return, angular cup	upper arc broken		estimated
+154	84v	06	E2	9	698	1964	818	2080	← paired tall posts, ring, crossed deep post	cap tall		estimated
+154	84v	06	E2	10	632	1964	692	2080	← loop on diagonal, ring	left stem from above	6	estimated
+153	84r	06	E1	1	2114	2138	2227	2293	← high return, ring, loop on diagonal	left foot long		estimated
+153	84r	06	E1	2	2055	2138	2108	2293	← down curl, open cup	tip touches cap	6	estimated
+153	84r	06	E1	3	1985	2138	2069	2293	← crossed paired posts, open cup	right cap filled		estimated
+153	84r	06	E1	4	1872	2138	1982	2293	← open cup, low bridge, open cup, loop on diagonal, ring	loop small	3	estimated
+153	84r	06	E1	5	1705	2138	1839	2293	← down curl, stacked loops, open cup, open cup, open cup	upper post meets lobe	33	estimated
+153	84r	06	E1	6	1627	2138	1693	2293	← high return, angular cup	hook wide	12	estimated
+153	84r	06	E1	7	1565	2138	1629	2293	← paired tall posts, ring	left cap crossed		estimated
+153	84r	06	E1	8	1489	2138	1539	2293	← down curl, open cup	tail touches lower bar	26	estimated
+153	84r	06	E1	9	1361	2138	1492	2293	← paired tall posts, open cup, open cup, open cup	right cap high		estimated
+153	84r	06	E1	10	1237	2138	1341	2293	← high return, ring, high return	left tip angular	20	estimated
+153	84r	06	E1	11	1109	2138	1213	2293	← down curl, stacked loops, open cup, open cup	long tail	24	estimated
+153	84r	06	E1	12	1031	2138	1126	2293	← paired tall posts, loop on diagonal, ring	diagonal faint		estimated
+153	84r	06	E1	13	973	2138	1031	2293	← high return, crossed deep post	shaft fades		estimated
+153	84r	06	E1	14	867	2138	958	2293	← down curl, stacked loops, open cup	tip near loop	15	estimated
+153	84r	06	E1	15	778	2138	870	2293	← open cup, loop on diagonal, ring	upper shaft reaches cup		estimated
+153	84r	06	E1	16	667	2138	755	2293	← high return, angular cup, stacked loops	hook near diagonal	23	estimated
+153	84r	06	E1	17	570	2138	634	2293	← down curl, open cup, open cup	tip thin	33	estimated
+153	84r	06	E1	18	507	2138	581	2293	← paired tall posts, ring	cap meets upper loop		estimated
+153	84r	06	E1	19	360	2138	465	2293	← down curl, stacked loops, open cup, open cup	long tail	42	estimated
+153	84r	06	E1	20	269	2138	365	2293	← paired tall posts, ring, crossed deep post	shaft touches lower loop		estimated
+153	84r	06	E1	21	181	2138	249	2293	← down curl, loop on diagonal, angular cup	diagonal thin	20	estimated
+153	84r	06	E1	22	131	2138	196	2293	← paired tall posts, ring	near contour		estimated
+153	84r	06	E2	1	2104	2191	2174	2314	← down curl, angular cup, short slant	upper loop touches		estimated
+153	84r	06	E2	2	2040	2191	2105	2314	← paired tall posts, open cup	upper tail meets cap		estimated
+153	84r	06	E2	3	1986	2191	2045	2314	← open cup, elevated curl, low bridge, open cup	arch thin		estimated
+153	84r	06	E2	4	1870	2191	1958	2314	← down curl, stacked loops, open cup	long tail	28	estimated
+153	84r	06	E2	5	1822	2191	1873	2314	← elevated curl, open cup, low bridge, open cup	curl short		estimated
+153	84r	06	E2	6	1710	2191	1791	2314	← high return, short slant, angular cup	return open	31	estimated
+153	84r	06	E2	7	1668	2191	1710	2314	← high return	foot low loop		estimated
+153	84r	06	E2	8	1566	2191	1656	2314	← down curl, open cup, paired tall posts	caps filled	12	estimated
+153	84r	06	E2	9	1487	2191	1568	2314	← open cup, open cup, open cup	upper tail meets bridge		estimated
+153	84r	06	E2	10	1356	2191	1453	2314	← down curl, stacked loops, open cup, open cup	long tail	34	estimated
+153	84r	06	E2	11	1290	2191	1366	2314	← paired tall posts, down curl	left curl deep		estimated
+153	84r	06	E2	12	1197	2191	1253	2314	← high return, ring	foot dark	37	estimated
+153	84r	06	E2	13	1095	2191	1190	2314	← high return, angular cup, high return	left arc very thin	7	estimated
+153	84r	06	E2	14	949	2191	1062	2314	← down curl, stacked loops, open cup, open cup	waist dark	33	estimated
+153	84r	06	E2	15	894	2191	953	2314	← loop on diagonal, ring	diagonal long		estimated
+153	84r	06	E2	16	809	2191	863	2314	← down curl, open cup	tip touches next cap	31	estimated
+153	84r	06	E2	17	705	2191	816	2314	← crossed paired posts, open cup, open cup, open cup	bar crosses		estimated
+153	84r	06	E2	18	634	2191	692	2314	← loop on diagonal, ring	left tail	13	estimated
+153	84r	06	E2	19	523	2191	601	2314	← down curl, stacked loops, open cup	return pale	33	estimated
+153	84r	06	E2	20	432	2191	535	2314	← paired tall posts, ring, crossed deep post	shaft short		estimated
+153	84r	06	E2	21	356	2191	420	2314	← down curl, stacked loops	near hook below	12	estimated
+153	84r	06	E2	22	283	2191	356	2314	← open cup, low bridge, open cup, stacked loops	upper post meets loop		estimated
+152	83v	06	E1	1	2504	1532	2588	1628	← loop on diagonal, angular cup, loop on diagonal	long feet		estimated
+152	83v	06	E1	2	2424	1532	2488	1628	← loop on diagonal, ring	diagonal faint	16	estimated
+152	83v	06	E1	3	2272	1532	2402	1628	← high return, angular cup, ring, open cup, low bridge	shaft from above	22	estimated
+152	83v	06	E1	4	2173	1532	2249	1628	← down curl, open cup, open cup	return short	23	estimated
+152	83v	06	E1	5	2055	1532	2179	1628	← paired tall posts, open cup, open cup, open cup	tall loop		estimated
+152	83v	06	E1	6	1918	1532	2019	1628	← high return, short slant, short slant, angular cup	slants dark	36	estimated
+152	83v	06	E1	7	1888	1532	1919	1628	← stacked loops	narrow waist		estimated
+152	83v	06	E1	8	1749	1532	1835	1628	← down curl, stacked loops, open cup	tip thin	53	estimated
+152	83v	06	E1	9	1694	1532	1751	1628	← open cup, low bridge, open cup	ink dense		estimated
+152	83v	06	E1	10	1522	1532	1652	1628	← down curl, stacked loops, open cup, open cup, open cup	tail extends	42	estimated
+152	83v	06	E1	11	1439	1532	1495	1628	← loop on diagonal, angular cup	diagonal faint	27	estimated
+152	83v	06	E1	12	1343	1532	1451	1628	← paired tall posts, ring, crossed deep post	post meets lower bar		estimated
+152	83v	06	E1	13	1230	1532	1320	1628	← down curl, paired tall posts, loop on diagonal	upper loop touches	23	estimated
+152	83v	06	E1	14	1160	1532	1229	1628	← ring, crossed deep post	shaft from upper diagonal	1	estimated
+152	83v	06	E1	15	1027	1532	1132	1628	← stacked loops, open cup, open cup, open cup	post crosses bar	28	estimated
+152	83v	06	E1	16	993	1532	1027	1628	← loop on diagonal	foot extends		estimated
+152	83v	06	E1	17	903	1532	969	1628	← ring, crossed deep post	post short	24	estimated
+152	83v	06	E1	18	790	1532	889	1628	← down curl, open cup, open cup, open cup	tip near diagonal	14	estimated
+152	83v	06	E1	19	682	1532	777	1628	← loop on diagonal, ring, crossed deep post	shaft meets hook	13	estimated
+152	83v	06	E2	1	2472	1579	2579	1692	← down curl, stacked loops, loop on diagonal, ring	tail short		estimated
+152	83v	06	E2	2	2416	1579	2473	1692	← elevated curl, open cup, low bridge, open cup	curl pale		estimated
+152	83v	06	E2	3	2296	1579	2383	1692	← high return, angular cup, open cup	upper arc faint	33	estimated
+152	83v	06	E2	4	2194	1579	2306	1692	← paired tall posts, ring, crossed deep post	shaft fades		estimated
+152	83v	06	E2	5	2063	1579	2185	1692	← loop on diagonal, ring, open cup, open cup, open cup	foot short	9	estimated
+152	83v	06	E2	6	1964	1579	2030	1692	← down curl, stacked loops	touches lower cap	33	estimated
+152	83v	06	E2	7	1859	1579	1966	1692	← open cup, open cup, open cup, high return	left bend tall		estimated
+152	83v	06	E2	8	1729	1579	1826	1692	← loop on diagonal, ring, crossed deep post	shaft long	33	estimated
+152	83v	06	E2	9	1587	1579	1698	1692	← down curl, stacked loops, open cup	weak return	31	estimated
+152	83v	06	E2	10	1500	1579	1589	1692	← loop on diagonal, ring, crossed deep post	post meets next bridge		estimated
+152	83v	06	E2	11	1378	1579	1458	1692	← down curl, stacked loops, open cup	upper lobe open	42	estimated
+152	83v	06	E2	12	1322	1579	1384	1692	← open cup, open cup	shaft crosses		estimated
+152	83v	06	E2	13	1232	1579	1323	1692	← loop on diagonal, ring, crossed deep post	foot extends		estimated
+152	83v	06	E2	14	1137	1579	1202	1692	← down curl, stacked loops	upper post meets tail	30	estimated
+152	83v	06	E2	15	1057	1579	1136	1692	← open cup, open cup, low bridge, elevated curl	arch touches	1	estimated
+152	83v	06	E2	16	939	1579	1039	1692	← loop on diagonal, ring, crossed deep post	long foot	18	estimated
+152	83v	06	E2	17	847	1579	908	1692	← stacked loops, loop on diagonal	loop angular	31	estimated
+152	83v	06	E2	18	729	1579	839	1692	← open cup, low bridge, loop on diagonal, angular cup	diagonal meets cap	8	estimated
+152	83v	06	E2	19	655	1579	720	1692	← high return	upper post meets arc	9	estimated
+151	83r	06	E1	1	2223	1845	2281	2000	← loop on diagonal, angular cup	diagonal filled		estimated
+151	83r	06	E1	2	2165	1845	2239	2000	← paired tall posts, ring	filled ring		estimated
+151	83r	06	E1	3	2036	1845	2130	2000	← down curl, stacked loops, open cup	long tail	35	estimated
+151	83r	06	E1	4	1988	1845	2036	2000	← open cup, low bridge, open cup	ink dense		estimated
+151	83r	06	E1	5	1881	1845	1954	2000	← down curl, stacked loops, open cup	waist pale	34	estimated
+151	83r	06	E1	6	1782	1845	1898	2000	← paired tall posts, ring, crossed deep post	post deep		estimated
+151	83r	06	E1	7	1680	1845	1763	2000	← down curl, open cup, open cup	return weak	19	estimated
+151	83r	06	E1	8	1580	1845	1704	2000	← paired tall posts, ring, crossed deep post	filled ring		estimated
+151	83r	06	E1	9	1463	1845	1559	2000	← down curl, open cup, open cup, open cup	tail fades	21	estimated
+151	83r	06	E1	10	1370	1845	1465	2000	← loop on diagonal, ring, crossed deep post	shaft meets next bar		estimated
+151	83r	06	E1	11	1240	1845	1340	2000	← down curl, stacked loops, open cup, open cup	long return	30	estimated
+151	83r	06	E1	12	1140	1845	1251	2000	← paired tall posts, ring, crossed deep post	post long		estimated
+151	83r	06	E2	1	2142	1919	2200	2036	← down curl, stacked loops	left lobe dark		estimated
+151	83r	06	E2	2	2085	1919	2146	2036	← stacked loops, loop on diagonal	diagonal faint		estimated
+151	83r	06	E2	3	2020	1919	2084	2036	← down curl, paired tall posts	loop open	1	estimated
+151	83r	06	E2	4	1958	1919	2021	2036	← ring, crossed deep post	post fades		estimated
+151	83r	06	E2	5	1852	1919	1938	2036	← down curl, stacked loops, open cup	upper dark	20	estimated
+151	83r	06	E2	6	1796	1919	1854	2036	← open cup, elevated curl, low bridge, open cup	arch tall		estimated
+151	83r	06	E2	7	1720	1919	1779	2036	← loop on diagonal, ring	long left foot	17	estimated
+151	83r	06	E2	8	1676	1919	1729	2036	← paired tall posts	filled right cap		estimated
+151	83r	06	E2	9	1595	1919	1665	2036	← down curl, paired tall posts	upper post meets stem	11	estimated
+151	83r	06	E2	10	1524	1919	1598	2036	← ring, crossed deep post	post long		estimated
+151	83r	06	E2	11	1434	1919	1505	2036	← down curl, open cup, open cup	long tail	19	estimated
+151	83r	06	E2	12	1342	1919	1451	2036	← paired tall posts, ring, crossed deep post	post meets lower bridge		estimated
+151	83r	06	E2	13	1235	1919	1326	2036	← down curl, open cup, open cup, open cup	tip short	16	estimated
+151	83r	06	E2	14	1181	1919	1243	2036	← paired tall posts, ring	left cap crossed		estimated
+151	83r	06	E3	1	2140	1988	2235	2101	← down curl, stacked loops, open cup	ink dark		estimated
+151	83r	06	E3	2	2058	1988	2135	2101	← crossed paired posts, open cup	upper cap filled	5	estimated
+151	83r	06	E3	3	2004	1988	2061	2101	← elevated curl, open cup, low bridge, open cup	raised bend thin		estimated
+151	83r	06	E3	4	1889	1988	1976	2101	← down curl, stacked loops, open cup	long return	28	estimated
+151	83r	06	E3	5	1811	1988	1896	2101	← open cup, paired tall posts, ring	left ring dark		estimated
+151	83r	06	E3	6	1744	1988	1806	2101	← high return, dark wedge	heavy low patch	5	estimated
+151	83r	06	E3	7	1611	1988	1709	2101	← down curl, stacked loops, open cup, open cup	long tail	35	estimated
+151	83r	06	E3	8	1501	1988	1620	2101	← paired tall posts, ring, crossed deep post	foot extends		estimated
+151	83r	06	E3	9	1399	1988	1478	2101	← down curl, stacked loops, open cup	meets next cap	23	estimated
+151	83r	06	E3	10	1336	1988	1398	2101	← open cup, low bridge, open cup	upper post touches	1	estimated
+151	83r	06	E3	11	1223	1988	1308	2101	← high return, short slant, angular cup	slant short	28	estimated
+151	83r	06	E3	12	1190	1988	1221	2101	← stacked loops	waist narrow	2	estimated
+150	82v	06	E1	1	2386	1940	2479	2071	← down curl, stacked loops, open cup	return pale		estimated
+150	82v	06	E1	2	2337	1940	2386	2071	← elevated curl, open cup, low bridge, open cup	raised fleck		estimated
+150	82v	06	E1	3	2267	1940	2354	2071	← paired tall posts, ring	left cap angular		estimated
+150	82v	06	E1	4	2144	1940	2230	2071	← high return, short slant, angular cup	hook touched by tail	37	estimated
+150	82v	06	E1	5	2045	1940	2154	2071	← paired tall posts, ring, crossed deep post	shaft fades		estimated
+150	82v	06	E1	6	1890	1940	2010	2071	← down curl, open cup, open cup, low bridge, elevated curl	raised loop detached	35	estimated
+150	82v	06	E1	7	1800	1940	1873	2071	← high return, angular cup	broad arc	17	estimated
+150	82v	06	E1	8	1714	1940	1828	2071	← paired tall posts, ring, crossed deep post	shaft deep		estimated
+150	82v	06	E1	9	1582	1940	1681	2071	← down curl, open cup, open cup, open cup	post meets bar	33	estimated
+150	82v	06	E1	10	1477	1940	1577	2071	← loop on diagonal, ring, crossed deep post	shaft long	5	estimated
+150	82v	06	E1	11	1375	1940	1441	2071	← down curl, paired tall posts	right cap dark	36	estimated
+150	82v	06	E1	12	1269	1940	1373	2071	← open cup, open cup, low bridge, elevated curl, open cup	raised loop tall	2	estimated
+150	82v	06	E1	13	1159	1940	1246	2071	← high return, short slant, angular cup	foot filled	23	estimated
+150	82v	06	E1	14	1062	1940	1175	2071	← paired tall posts, loop on diagonal, ring	diagonal faint		estimated
+150	82v	06	E1	15	896	1940	1019	2071	← faint bend, angular cup, open cup, low bridge, open cup	upper post meets faint base	43	estimated
+150	82v	06	E1	16	837	1940	918	2071	← paired tall posts	long high crossbar		estimated
+150	82v	06	E2	1	2388	2029	2455	2139	← high return, angular cup	arc faint		estimated
+150	82v	06	E2	2	2281	2029	2400	2139	← paired tall posts, ring, crossed deep post	shaft extends		estimated
+150	82v	06	E2	3	2201	2029	2267	2139	← down curl, stacked loops	upper open	14	estimated
+150	82v	06	E2	4	2109	2029	2205	2139	← open cup, open cup, open cup, open cup	shared bridge		estimated
+150	82v	06	E2	5	2009	2029	2120	2139	← paired tall posts, ring, crossed deep post	post reaches next dark patch		estimated
+150	82v	06	E2	6	1874	2029	1984	2139	← down curl, stacked loops, open cup, open cup	long tail	25	estimated
+150	82v	06	E2	7	1767	2029	1886	2139	← paired tall posts, loop on diagonal, ring	long diagonal		estimated
+150	82v	06	E2	8	1614	2029	1725	2139	← high return, short slant, angular cup	upper bend angular	42	estimated
+150	82v	06	E2	9	1508	2029	1630	2139	← paired tall posts, ring, crossed deep post	shaft pale		estimated
+150	82v	06	E2	10	1384	2029	1475	2139	← down curl, stacked loops, open cup	long return	33	estimated
+150	82v	06	E2	11	1329	2029	1387	2139	← detached arch, open cup, low bridge, open cup	arch detached		estimated
+150	82v	06	E2	12	1209	2029	1288	2139	← down curl, open cup, paired tall posts	caps uneven	41	estimated
+150	82v	06	E2	13	1140	2029	1210	2139	← ring, crossed deep post	post short		estimated
+150	82v	06	E2	14	1004	2029	1118	2139	← down curl, open cup, open cup, open cup	upper tops join	22	estimated
+150	82v	06	E2	15	883	2029	978	2139	← high return, short slant, short slant, angular cup	foot upturned	26	estimated
+150	82v	06	E2	16	851	2029	884	2139	← stacked loops	touches next cross		estimated
+150	82v	06	E3	1	2169	1905	2252	2013	← down curl, stacked loops, open cup	tip near lower hook		estimated
+150	82v	06	E3	2	2113	1905	2170	2013	← elevated curl, open cup, low bridge, open cup	raised loop open		estimated
+150	82v	06	E3	3	1962	1905	2067	2013	← high return, short slant, short slant, angular cup	hook foot thick	46	estimated
+150	82v	06	E3	4	1862	1905	1974	2013	← paired tall posts, loop on diagonal, ring	cap meets post above		estimated
+150	82v	06	E3	5	1699	1905	1804	2013	← high return, short slant, short slant, angular cup	upper arc long	58	estimated
+150	82v	06	E3	6	1589	1905	1709	2013	← paired tall posts, ring, crossed deep post	post meets lower bar		estimated
+150	82v	06	E3	7	1473	1905	1562	2013	← down curl, stacked loops, open cup	blue fleck near tail	27	estimated
+150	82v	06	E3	8	1426	1905	1480	2013	← open cup, low bridge, open cup	shared top		estimated
+150	82v	06	E3	9	1316	1905	1424	2013	← loop on diagonal, ring, crossed deep post	foot pale	2	estimated
+150	82v	06	E3	10	1225	1905	1307	2013	← loop on diagonal, ring, open cup	diagonal long	9	estimated
+150	82v	06	E3	11	1167	1905	1225	2013	← elevated curl, open cup, low bridge, open cup	upper tail meets curl		estimated
+150	82v	06	E3	12	1045	1905	1126	2013	← high return, short slant, angular cup	return open	41	estimated
+150	82v	06	E3	13	944	1905	1057	2013	← paired tall posts, ring, crossed deep post	shaft extends to faint ink		estimated
+149	82r	06	E1	1	1925	759	1989	912	← loop on diagonal, ring	diagonal crosses figure outline		estimated
+149	82r	06	E1	2	1803	759	1923	912	← stacked loops, open cup, open cup, open cup	low joins	2	estimated
+149	82r	06	E1	3	1660	759	1781	912	← high return, short slant, short slant, angular cup	return broad	22	estimated
+149	82r	06	E1	4	1545	759	1679	912	← paired tall posts, ring, crossed deep post	post deep		estimated
+149	82r	06	E1	5	1270	759	1363	912	← down curl, stacked loops, open cup	upper lobe open	182	estimated
+149	82r	06	E1	6	1219	759	1279	912	← open cup, elevated curl, low bridge	raised stroke upright		estimated
+149	82r	06	E1	7	1133	759	1221	912	← loop on diagonal, ring, high return	foot long		estimated
+149	82r	06	E1	8	994	759	1094	912	← down curl, stacked loops, open cup	long tail	39	estimated
+149	82r	06	E1	9	932	759	995	912	← elevated curl, open cup, low bridge, open cup	raised bend detached		estimated
+149	82r	06	E1	10	854	759	920	912	← high return, angular cup	foot angular	12	estimated
+149	82r	06	E1	11	747	759	875	912	← paired tall posts, ring, crossed deep post	shaft meets next cap		estimated
+149	82r	06	E1	12	587	759	713	912	← high return, short slant, short slant, angular cup	return round	34	estimated
+149	82r	06	E1	13	479	759	616	912	← paired tall posts, ring, high return	upper post touches loop		estimated
+149	82r	06	E1	14	371	759	458	912	← down curl, stacked loops, open cup	long tail	21	estimated
+149	82r	06	E1	15	297	759	372	912	← open cup, elevated curl, low bridge, stacked loops	raised bend open		estimated
+149	82r	06	E2	1	1847	814	1990	960	← down curl, open cup, open cup, open cup	return pale		estimated
+149	82r	06	E2	2	1762	814	1839	960	← high return, loop on diagonal	diagonal long	8	estimated
+149	82r	06	E2	3	1611	814	1738	960	← down curl, paired tall posts, ring, crossed deep post	shaft thin	24	estimated
+149	82r	06	E2	4	1500	814	1579	960	← down curl, open cup, open cup	upper post near tail	32	estimated
+149	82r	06	E2	5	1398	814	1525	960	← paired tall posts, ring, crossed deep post	shaft long		estimated
+149	82r	06	E2	6	1235	814	1403	960	← down curl, open cup, paired tall posts, ring, crossed deep post	caps filled		estimated
+149	82r	06	E2	7	1076	814	1200	960	← down curl, open cup, open cup, open cup	return short	35	estimated
+149	82r	06	E2	8	987	814	1071	960	← high return, ring	upper arc wide	5	estimated
+149	82r	06	E2	9	901	814	992	960	← open cup, open cup, low bridge, loop on diagonal	diagonal long		estimated
+149	82r	06	E2	10	789	814	883	960	← down curl, stacked loops, open cup	tip thin	18	estimated
+149	82r	06	E2	11	689	814	809	960	← paired tall posts, ring, crossed deep post	cap touches above		estimated
+149	82r	06	E2	12	548	814	661	960	← down curl, stacked loops, open cup, open cup	long return	28	estimated
+149	82r	06	E2	13	492	814	550	960	← elevated curl, open cup, low bridge, open cup	raised arch detached		estimated
+149	82r	06	E2	14	385	814	459	960	← down curl, open cup, open cup	foot pale	33	estimated
+149	82r	06	E2	15	288	814	408	960	← paired tall posts, open cup, crossed deep post	post faint		estimated
+149	82r	06	E3	1	1637	874	1748	1070	← high return, short slant, short slant, angular cup	return rises		estimated
+149	82r	06	E3	2	1526	874	1655	1070	← paired tall posts, ring, crossed deep post	shaft extends to horizontal stream		estimated
+149	82r	06	E3	3	1391	874	1503	1070	← down curl, open cup, open cup, open cup	long tail	23	estimated
+149	82r	06	E3	4	1277	874	1388	1070	← high return, short slant, angular cup, stacked loops	foot dark	3	estimated
+149	82r	06	E3	5	1131	874	1235	1010	← down curl, open cup, open cup, open cup	tip short	42	estimated
+149	82r	06	E3	6	1085	874	1129	1010	← high return	foot thick	2	estimated
+149	82r	06	E3	7	984	874	1066	1010	← down curl, stacked loops, open cup	tip approaches star	19	estimated
+149	82r	06	E3	8	900	874	997	1010	← paired tall posts, open cup, open cup	cap filled		estimated
+149	82r	06	E3	9	765	874	864	1010	← high return, short slant, short slant, angular cup	hook open	36	estimated
+149	82r	06	E3	10	665	874	777	1010	← paired tall posts, ring, crossed deep post	post long		estimated
+149	82r	06	E3	11	579	874	635	1010	← down curl, open cup	tip fades	30	estimated
+149	82r	06	E3	12	455	874	609	1010	← crossed paired posts, open cup, open cup, low bridge, elevated curl	raised arch on left		estimated
+149	82r	06	E3	13	388	874	447	1010	← loop on diagonal, ring	foot long	8	estimated
+149	82r	06	E3	14	329	874	388	1010	← elevated curl, open cup, low bridge, open cup	raised mark detached		estimated
+149	82r	06	E3	15	261	874	328	1010	← high return	arc pale	1	estimated
+149	82r	06	E4	1	1436	735	1508	845	← down curl, paired tall posts	right cap filled		estimated
+149	82r	06	E4	2	1354	735	1441	845	← open cup, open cup, low bridge, detached arch	raised arch		estimated
+149	82r	06	E4	3	1195	735	1326	845	← loop on diagonal, angular cup, paired tall posts, ring	loop dark	28	estimated
+149	82r	06	E5	1	1943	900	2037	1005	← high return, ring, open cup	upper arc open		estimated
+149	82r	06	E5	2	1821	900	1949	1005	← paired tall posts, ring, crossed deep post	post long		estimated
+149	82r	06	E5	3	1703	900	1799	1005	← down curl, stacked loops, open cup	long leftward return	22	estimated
+149	82r	06	E5	4	1646	900	1706	1005	← open cup, low bridge, open cup	flat join		estimated
+149	82r	06	E5	5	1563	900	1624	1005	← loop on diagonal, angular cup	diagonal reaches lower post	22	estimated
+149	82r	06	E5	6	1445	900	1585	1005	← paired tall posts, ring, crossed deep post	cap meets tail above		estimated

@@ -1,0 +1,5 @@
+# Scan 131, left wheel
+
+Reviewed the full assigned width x < 3530 against the [Yale image](../../../../../images/131_72v_part_1006204.tif) ([original](https://collections.library.yale.edu/download/tiff/1006204), [index](../../../../../index.csv), SHA-256 f813f489b230cfc90517c718925a9f58cefd8043900f3603c6d31f28fa440d3e). Used the [current map](../../../08-concordance/mapping/groups.csv), [overlay](overlay.jpg) and unmarked enlargements. See [separate observations](observations.md) and [proposals](edits.tsv).
+
+Under the bottom star, inspect (2436,3017)–(2643,3110) turned 180°. The old G1.22 centred on rays and clipped the tall pair. At the top right G7.2 repeats part of G8.1. Correcting these allows a comparison of the actual high loop and paired strokes without omitting one or counting another twice. A comparable pair by the fold at (1399,1696)–(1490,1908), turned 90°, is much less secure because the crease crosses it. Changes to cuts are for finding ink. There is no new sound value, reading direction or decipherment.

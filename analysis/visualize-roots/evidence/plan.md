@@ -1,0 +1,7 @@
+# Which writing would we predict from a drawing?
+
+Exploratory extension of the earlier eleven-pair, two-pair and f102r1 comparisons. Fix all 28 saved comparisons in the [export](../last-pairs/originals/comparisons.tsv). Retain weak ones.
+
+1. For a fixed name predict a complete projected caption in the writing on its large plant panel. Count all whole runs, then keep firm boundaries only. Distinguish single placements from ambiguous neighbours and the split on #240. Preserve incomplete readings. As a sensitivity check, count occurrences inside longer runs. For repeated targets compare common starts and longest contiguous pieces against same-part drawings on different scans.
+2. Use prose below the band or the immediately adjoining shared block. #203–204 and #212–213 have text above. For #151–160 use the first six lines together. Test a neighbouring block separately. Count distinct complete runs with at least three outlines in common with each botanical panel, weighted by log(number of panels / number of panels containing this form). Test firm boundaries first. Test looser boundaries separately. Hold the blocks fixed and shuffle target panels among drawings within the same part, retaining repeated targets. Report the rank of the chosen panel among all panels and the original five. For rows with two selections check whether the earliest distinct hits specific to each page predict left-to-right order.
+3. Recheck G87 on root and leaf captions. A sign frequent in both provides no useful prediction. Keep image agreement independent of the lettering.

@@ -1,0 +1,79 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+135	13500801	135008003	target	?	G63	G63	firm match	-
+135	13501405	135014015	target	?	[G75]	[G75]	tentative match	-
+135	13501604	135016017	target	?	G2	G2	firm match	-
+135	13503908	135039026	control	G296	G296	[G296]	tentative match	1
+135	13503908	135039027	target	?	[G64]	[G64]	tentative match	-
+135	13505301	135053005	target	?	G64	G64	firm match	-
+135	13505501	135055001	target	?	[G64]	[G64]	tentative match	-
+135	13505704	135057012	target	?	[G63]	[G63]	tentative match	-
+135	13506401	135064001	target	?	G64	G64	firm match	-
+135	13506401	135064005	target	?	G64	G64	firm match	-
+135	13506605	135066015	target	?	[G63]	[G63]	tentative match	-
+135	13506605	135066017	target	?	G54	G54	firm match	-
+135	13506706	135067025	target	?	G63	G63	firm match	-
+135	13506908	135069024	target	?	[G64]	[G64]	tentative match	-
+135	13507011	135070052	target	?	[G799]	[G3]	different	-
+135	13507206	135072021	target	?	[G63]	G63	tentative match	-
+135	13507402	135074006	target	?	[G64]	[G64]	tentative match	-
+135	13507402	135074007	control	G75	G75	G75	firm match	1
+135	13507604	135076018	target	?	G87+G75	G87+G75	firm match	-
+135	13507706	135077033	target	?	[G75]	[G75]	tentative match	-
+135	13507804	135078021	target	?	[G1]	G1	tentative match	-
+135	13507804	135078024	control	G296	G296	G296	firm match	1
+135	13508402	135084006	target	?	[G63]	G63	tentative match	-
+135	13508410	135084041	target	?	G2	G2	firm match	-
+135	13508411	135084042	target	?	[G3]	[G3]	tentative match	-
+135	13508607	135086031	control	G87	[G87]	[G87]	tentative match	1
+135	13508607	135086032	target	?	[G3]	[G3]	tentative match	-
+135	13508607	135086034	control	G54	G54	G54	firm match	1
+136	13600602	136006007	target	?	[G63]	[G63]	tentative match	-
+136	13601602	136016006	target	?	G64	G64	firm match	-
+136	13601602	136016008	target	?	G63	G63	firm match	-
+136	13604506	136045019	target	?	[G54]	G54	tentative match	-
+136	13604707	136047022	target	?	G8	G8	firm match	-
+136	13604707	136047023	control	G63	G63	G63	firm match	1
+136	13606201	136062005	target	?	[G75]	G75	tentative match	-
+136	13606202	136062007	target	?	G296	G296	firm match	-
+136	13606203	136062014	target	?	G63	G63	firm match	-
+136	13606301	136063001	target	?	[G63]	[G63]	tentative match	-
+136	13606603	136066013	control	G2	G2	[G2]	tentative match	1
+136	13606603	136066015	target	?	G64	G64	firm match	-
+136	13607004	136070010	target	?	[G9a]	[G87]	different	-
+136	13607004	136070011	control	G1	G1	G1	firm match	1
+136	13607004	136070013	target	?	G3	G3	firm match	-
+136	13607305	136073018	target	?	G64	G64	firm match	-
+137	13700312	137003052	control	G296	G296	G296	firm match	1
+137	13700312	137003053	target	?	G64	G64	firm match	-
+137	13702813	137028049	target	?	?	?	both open	-
+137	13704705	137047017	target	?	[G87]	G87	tentative match	-
+138	13800902	138009005	target	?	[G296]+[G75]	[G57]	different	-
+138	13800902	138009006	control	G3	G3	G3	firm match	1
+138	13802601	138026002	target	?	[G9a]	[G87]	different	-
+138	13802601	138026003	target	?	[G54]	[G54]	tentative match	-
+138	13803611	138036041	target	?	[G64]	G64	tentative match	-
+139	13901309	139013041	target	?	[G57]	G57	tentative match	-
+139	13901309	139013042	control	G799	G799	G799	firm match	1
+139	13902404	139024015	control	G63	G63	G63	firm match	1
+139	13902404	139024016	target	?	[G9a]	[G87]	different	-
+139	13902605	139026016	target	?	[G87]	[G87]	tentative match	-
+139	13903709	139037033	target	?	[G63]	[G63]	tentative match	-
+139	13904307	139043026	target	?	[G5]	[G5]	tentative match	-
+139	13904307	139043028	target	?	[G64]	[G64]	tentative match	-
+139	13904409	139044025	target	?	[G63]	[G63]	tentative match	-
+139	13904910	139049035	target	?	[G64]	[G64]	tentative match	-
+139	13905004	139050014	target	?	G8+[G54]	G54	different	-
+139	13905109	139051026	target	?	[G64]	[G64]	tentative match	-
+140	14003206	140032028	target	?	[G296]+[G75]	[G75]	different	-
+140	14003406	140034026	target	?	[G296]	[G64]	different	-
+140	14010401	140104001	target	?	[G9a]	[G87]	different	-
+140	14010401	140104002	control	G3	G3	G3	firm match	1
+140	14010701	140107002	target	?	[G87]	[G87]	tentative match	-
+141	14101904	141019015	target	?	[G87]	[G87]	tentative match	-
+141	14102102	141021004	target	?	[G64]	G64	tentative match	-
+141	14102304	141023020	target	?	[G54]	[G54]	tentative match	-
+141	14103103	141031010	target	?	G8	[G8]	tentative match	-
+141	14103410	141034033	target	?	[G2]	[G2]	tentative match	-
+141	14104404	141044015	control	G3	G3	G3	firm match	1
+141	14104404	141044019	target	?	[G63]	[G54]	different	-
+141	14104505	141045017	target	?	[G63]	[G63]	tentative match	-

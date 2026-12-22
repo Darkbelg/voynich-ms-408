@@ -1,0 +1,9 @@
+# Comparing boxes offline
+
+Run `python3 -B retrieval/build.py` from 09-structures after assembling [the maps](../maps.json). Load `retrieval/data.js` as a classic script. `near(scan, id)` returns up to ten [scan, id, score] triples, highest first. Each comes from a different scan and excludes the query scan. Missing IDs and crops without measurable dark contrast return an empty list.
+
+The [builder](build.py) uses the [atlas](../../08-concordance/atlas.js) to locate a straightened view and crop its `uv` rectangle, including for rings. For boxes without that rectangle it crops the [Yale original](https://collections.library.yale.edu/catalog/2002046) at `b` and turns clockwise as recorded. The [local index](../../../../index.csv) lists scan numbers, originals, source URLs and checksums. No transcription, training or presumed reading direction enters the comparison.
+
+We measure darkness relative to nearby paper using box blurs of radius 12 and 1 and subtracting eight gray levels. For comparison only, trim each axis to the central 98% of that contrast plus one pixel each side. Compare normalized contrast on a 24 × 12 grid (60%), unsigned edge directions pooled over 12 × 6 cells (25%), aspect ratio (10%) and width (5%). Size comparisons use smooth profiles in log₂ units. Rank by cosine similarity rounded to four places. Ties follow scan number then map order.
+
+A suggestion only locates ink to compare. Cropping, stretching and pooling can hide detached marks and differences in gaps or stroke count. A neighbouring line, drawing, dark border or repeated exposure can win. Separate scans need not be independent witnesses. Even weak matches can fill all ten slots. The [earlier whole-area test](../../04-families/all-ready.md) verified no main-script recurrence. These rankings have no independent reading test. Inspect both contexts before inferring any shared form, boundary or meaning.

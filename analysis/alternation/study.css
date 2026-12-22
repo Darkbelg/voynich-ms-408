@@ -1,0 +1,32 @@
+body{max-width:1220px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.links h2{font-size:21px}
+.symbols{margin-top:5px}
+.symbols a{min-width:32px}
+.symbols a small{font:12px/1.5 system-ui,sans-serif;display:block}
+.symbols .double{background:#c9e6db;color:#154438}
+.symbols .low{background:#f3ecdc}
+.symbols a:hover,.symbols a:focus-visible{background:#154438;color:white}
+.take{margin:14px 0;padding:14px 18px;border-left:3px solid #507261;background:#faf9f0}
+.take h2{margin:0 0 6px}
+.ink{margin:10px auto 0}
+.note{display:flex;align-items:center;gap:12px;margin:12px 0;min-height:44px}
+.note svg{width:37%;max-width:146px;flex-shrink:0}
+.note span{line-height:1.35}
+.number{color:#536b5f;font-size:13px;font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-weight:600;padding:8px 0}
+details{margin-top:8px}
+details p{font-size:14px}
+.shortcuts{display:flex;flex-wrap:wrap;gap:10px 19px;font-size:14px}
+.select select{max-width:calc(100% - 100px)}
+#paired .ink,#known .ink,#extra .ink{max-width:475px}
+#section-test{max-width:970px}
+:is(#section-test,#section-heading) table{width:63%}
+#section-test .results p{font-size:14px}
+.highlight{box-shadow:0 0 0 2px #ad3911;background:#ffd27733}
+#more{margin-bottom:12px}
+#more .grid{margin-top:8px}
+@media(max-width:900px){.three{grid-template-columns:1fr}.three article{width:100%;max-width:540px;margin:auto}:is(#section-test,#section-heading) table{width:100%}.results{display:block}}
+@media(max-width:560px){th,td{font-size:12px;padding:4px}:is(#section-test,#section-heading) table{table-layout:fixed}header{gap:9px}.note{min-height:0}nav a{padding:5px 7px}}
+
+#examples{margin-top:12px}

@@ -1,0 +1,6 @@
+# Separate edge context
+Inspected 87 [0,110) × [510,1240) then 88 [2710,2882) × [360,1440) at native scale. Enlarged 87 [0,44) × [860,1060) and 88 [2790,2882) × [550,910) for contacts. These views fall within the earlier margin checks. No J record belongs to the main field. No source attribution or continuation across seams assumed.
+
+87 has eight apparent heights. The fine descent in J87e reaches J87f at roughly (19,945). Their windows overlap y940–951 and may show a single connected trace. The wide unmarked interval after J87c and the strip below J87h show no further clear level. The dark near-vertical boundary at x90–108 curves toward smaller x below.
+
+88 has eleven apparent heights. The narrow boundary around x2778 separates the open margin and curved pale streaks on its left from the clipped levels on its right. The J88a tail approaches J88b at y602–612. The J88d tail and J88e high curve approach at y818–835. J88e/f share y890–904 around the descending crossing. J88g/h share y1038–1048 and J88i/j/k overlap at the high loop and upright tips around y1198–1209 and 1266–1275. These are inspection overlaps. No new clear level below J88k. Small marks at the cut could shift to adjacent levels. No gaps measured.

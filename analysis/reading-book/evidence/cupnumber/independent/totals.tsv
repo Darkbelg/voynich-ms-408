@@ -1,0 +1,7 @@
+mode	sample	hits	k0	k1	k2	k3	k4	pairs	k1_to_1	k1_to_2	k2_to_1	k2_to_2	k3_to_1	k3_to_2	same	always1	always2
+strict	all	713	4	339	360	10	0	85	18	22	19	24	1	1	42	38	47
+strict	development	652	4	308	332	8	0	82	17	21	19	24	0	1	41	36	46
+strict	reserve	61	0	31	28	2	0	3	1	1	0	0	1	0	1	2	1
+pooled	all	1171	7	604	540	20	0	188	59	43	36	46	2	2	105	97	91
+pooled	development	1068	7	551	493	17	0	180	58	41	34	44	1	2	102	93	87
+pooled	reserve	103	0	53	47	3	0	8	1	2	2	2	1	0	3	4	4

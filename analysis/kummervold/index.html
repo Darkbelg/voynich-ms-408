@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the ink stops · MS 408</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f9f8f3;color:#202b2a;font:17px/1.53 system-ui,sans-serif;margin:0}
+main,header,footer{max-width:1100px;margin:auto;padding:0 24px}
+header{padding-top:32px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(38px,5vw,62px);margin:18px 0 12px}
+h2{font-size:clamp(28px,3vw,40px);margin:.7em 0 .4em}
+h3{font-size:18px;margin:0}
+a{color:#145c58;text-decoration-thickness:1px;text-underline-offset:3px}
+nav,.controls,footer{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;font-size:15px}
+nav,footer{border-bottom:1px solid #b5c5bd;padding-bottom:15px}
+nav b{margin-right:auto;letter-spacing:.13em;color:#6b4832;font-size:13px}
+p{max-width:77ch;margin:10px 0 17px}
+.intro{font-size:19px;max-width:76ch}
+.controls{margin:24px 0 14px;justify-content:space-between}
+input{accent-color:#145c58;width:17px;height:17px;vertical-align:-3px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}
+figure{margin:0;min-width:0}
+.photo{margin:7px 0 8px;position:relative}
+img{display:block;width:100%;height:auto}
+.photo span{position:absolute;left:27%;top:29%;width:26%;height:37%;outline:2px solid #0b5b59;box-shadow:0 0 0 3px #ffffffb3,inset 0 0 0 1px #fffd;pointer-events:none}
+.photo .long{width:26%;top:30%;height:36%}
+.photo .extra{left:53.4%;width:8%;height:26%;top:36%;outline-color:#a6320a}
+.off .photo span{display:none}
+figcaption,small{font-size:15px;color:#425150}
+small{display:block;margin:.45em 0}
+details{margin-top:7px;font-size:15px}
+summary{cursor:pointer;color:#145c58;font-weight:600}
+details img{margin:8px 0}
+section{margin-top:32px;border-top:1px solid #b5c5bd;padding-top:5px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:17px 0 20px;font-size:16px}
+td,th{padding:10px;border-bottom:1px solid #bec9c1;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead{background:#e5ebe4}
+footer{margin-top:36px;border-top:1px solid #b5c5bd;border-bottom:none;padding:22px 24px 42px}
+@media(max-width:740px){header,main,footer{padding-left:16px;padding-right:16px}.grid{grid-template-columns:1fr}td,th{font-size:14px;padding:6px 3px}nav b{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<nav><b>BEINECKE MS 408</b><a href="#pairs">Pair counts</a><a href="#gaps">Drawings</a><a href="README.md">Study notes</a><a href="originals/2612.17262.pdf#page=10">Paper · Fig. 5</a></nav>
+<h1>Where the ink stops</h1>
+<p class="intro">Did a drawing force the writer to leave off an ending? On f75v the same four shapes occur beside a painted band and in open space. Look for two tall shafts, two small cups, then two stacked loops. A long descending curl often follows.</p>
+</header>
+<main>
+<div class="controls"><label><input id="marks" type="checkbox" checked> Mark the four shapes in teal and the extra curl in rust</label><a href="../dictionary/10-review/visual/reader-guide/index.html">Illustrated key</a></div>
+<div class="grid" id="photos">
+<figure>
+<h3>f75v · Beside the band</h3>
+<div class="photo"><img src="plates/band-detail.png" alt="Two open cups and stacked loops to the left of the painted band." width="460" height="210"><span></span></div>
+<figcaption>A stroke from the row above touches the upper loop. About 30 pixels remain to the band. There is no separate trailing curl.
+<small><a href="../parallel/index.html?lines#136/0/136006022/1">136006022–025</a> · x1408–1511, y694–756</small></figcaption>
+<details><summary>Wider view · f75v.12</summary><a href="plates/band.png"><img src="plates/band.png" alt="Three rows on both sides of the band."></a><a href="../../images/136_75v_1006209.tif">Full scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></details>
+</figure>
+<figure>
+<h3>f75v · Mid-line on the same page</h3>
+<div class="photo"><img src="plates/interior-detail.png" alt="The same sequence with a triangle and ring before it, followed by open space and another written group." width="460" height="210"><span></span></div>
+<figcaption>The two loops close cleanly. The next group starts about 43 pixels later. A triangle and ring precede the sequence here, so the complete groups differ.
+<small><a href="../parallel/index.html?lines#136/0/136050031/1">136050031–034</a> · x1592–1706, y2360–2428</small></figcaption>
+<details><summary>Wider view · f75v.45</summary><a href="plates/interior.png"><img src="plates/interior.png" alt="Adjacent runs distinguish two lobes from a descending curl."></a><a href="../../images/136_75v_1006209.tif">Full scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></details>
+</figure>
+<figure>
+<h3>f75r · With the extra curl</h3>
+<div class="photo"><img src="plates/repeat-detail.png" alt="A separate long curl follows both small cups and the double loop." width="460" height="210"><span class="long" style="top:20%;height:34%"></span><span class="extra"></span></div>
+<figcaption>The right edge of a separate pocket turns down and left. The wider view shows the four similar groups that follow across the illustration.
+<small><a href="../parallel/index.html?lines#135/0/135013006/1">135013006–009</a> · x604–752, y1026–1109</small></figcaption>
+<details><summary>Wider view · f75r.13</summary><a href="plates/repeat.png"><img src="plates/repeat.png" alt="Four similar groups across the green drawing."></a><a href="../../images/135_75r_1006208.tif">Full scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006208">Yale</a></details>
+</figure>
+<figure>
+<h3>f84v · A doubtful match</h3>
+<div class="photo"><img src="plates/pool-detail.png" alt="A pale last shape meets a descending stroke from above." width="460" height="210"><span style="width:28%;top:24%;height:41%"></span></div>
+<figcaption>Spacing resembles the first example. A drop from above meets the final shape. The lower pocket is pale and the upper loop is uncertain.
+<small><a href="../parallel/index.html?lines#154/0/154030008/1">154030008–011</a> · x873–989, y2235–2306</small></figcaption>
+<details><summary>Wider view · f84v.30</summary><a href="plates/pool.png"><img src="plates/pool.png" alt="The group inside continuous writing before the pool at right."></a><a href="../../images/154_84v_1006227.tif">Full scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006227">Yale</a></details>
+</figure>
+</div>
+<p>In the <a href="results/four-shapes.tsv">visual index</a> for scans 135–154, the curl follows 341 of 359 occurrences of this sequence. Many occur inside longer groups. Require at least 20 pixels before the sequence or a row start and only six qualify. Three have the curl. A restoration here would be a guess.</p>
+<section id="pairs">
+<h2>What does 95% measure?</h2>
+<p>Kummervold grouped signs into eleven classes. On the five validation pages he names, a list of common pairs learned from the fourteen named discovery pages covered about as many changes of class as the diagram did. Both tests use his classes and count each pair in either direction.</p>
+<table><thead><tr><th>Rule</th><th>Changes covered</th><th>Share</th></tr></thead>
+<tbody><tr><td>19 shared borders</td><td>1,186 / 1,306</td><td>90.8%</td></tr>
+<tr><td>19 borders and 5 shortcuts</td><td>1,243 / 1,306</td><td>95.2%</td></tr>
+<tr><td>24 most frequent pairs</td><td>1,248 / 1,306</td><td>95.6%</td></tr></tbody></table>
+<p>Omit steps out of class L, a possible place to divide groups, when building and checking the list. The top 24 pairs then match the diagram exactly. Both cover 1,222 of 1,249 changes. This test assumes the class grouping. It cannot say whether a scribe used a diagram.</p>
+<p><a href="results/pairs.tsv">Every pair</a> · <a href="results/controls.tsv">Alternative rules</a> · <a href="originals/HZRWXJ4XUAEtQ_l.jpg">Author’s diagram</a> · <a href="https://x.com/peregil/status/2131424446883758414">Original post</a></p>
+</section>
+<section id="gaps">
+<h2>Three lines between stems</h2>
+<p>On f26r, read down the fork. The first interval has two short slants before a returning bowl. The second has a pair of tall shafts. In the third a descending pocket touches the stem, and a similar pair of shapes appears beyond it. Writing fitted into narrow spaces can support more than one division.</p>
+<a href="plates/stems.png"><img src="plates/stems.png" alt="Three rows of writing in a narrowing fork between plant stems on f26r."></a>
+<small><a href="../parallel/index.html?lines#51/0/51018001/1">f26r.7–9</a> · x880–1920, y748–1278 · <a href="../../images/051_26r_1006124.tif">Full scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006124">Yale</a> · <a href="originals/2612.17262.pdf#page=34">Supplementary Table 5</a></small>
+</section>
+</main>
+<footer><a href="README.md">Findings and methods</a><a href="sources.tsv">Source ledger</a><a href="originals/2612.17262.pdf">Offline preprint</a><a href="https://arxiv.org/abs/2612.17262">arXiv</a><a href="originals/2131424437769781710.json">Offline post</a><a href="https://x.com/peregil/status/2131424437769781710">X</a></footer>
+<script>
+document.getElementById('marks').onchange=function(){document.getElementById('photos').classList.toggle('off',!this.checked)}
+</script>
+</body>
+</html>

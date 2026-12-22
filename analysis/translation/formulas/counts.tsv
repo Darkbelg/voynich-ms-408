@@ -1,0 +1,127 @@
+pattern	mode	rule	hits	scans	f3r	f22r	other_plant_scans	other_plant_total	f43r	except_19_scans	other_19_has_different_before	herbal	water	stars	ingredient	zodiac	wheels	other
+A	strict	continuous	5658	199	30	27	120	124	17	5475	1368	1612	1364	1166	697	170	456	193
+A	strict	group	654	124	2	4	54	124	0	609	547	114	279	124	69	5	51	12
+A	strict	trial	647	123	2	4	53	124	0	602	539	111	278	123	68	5	50	12
+A	G3 pooled	continuous	5658	199	30	27	120	124	17	5475	1368	1612	1364	1166	697	170	456	193
+A	G3 pooled	group	654	124	2	4	54	124	0	609	547	114	279	124	69	5	51	12
+A	G3 pooled	trial	647	123	2	4	53	124	0	602	539	111	278	123	68	5	50	12
+B	strict	continuous	650	78	0	0	23	124	3	605	381	51	367	180	1	7	30	14
+B	strict	group	434	71	0	0	18	124	2	406	378	34	251	117	1	6	17	8
+B	strict	trial	433	71	0	0	18	124	2	405	377	34	252	115	1	6	17	8
+B	G3 pooled	continuous	650	78	0	0	23	124	3	605	381	51	367	180	1	7	30	14
+B	G3 pooled	group	434	71	0	0	18	124	2	406	378	34	251	117	1	6	17	8
+B	G3 pooled	trial	433	71	0	0	18	124	2	405	377	34	252	115	1	6	17	8
+C	strict	continuous	69	27	0	0	3	124	0	62	57	4	47	18	0	0	0	0
+C	strict	group	69	27	0	0	3	124	0	62	57	4	47	18	0	0	0	0
+C	strict	trial	69	27	0	0	3	124	0	62	57	4	47	18	0	0	0	0
+C	G3 pooled	continuous	348	65	0	0	19	124	5	312	279	41	207	85	1	0	12	2
+C	G3 pooled	group	347	64	0	0	18	124	5	311	278	40	207	85	1	0	12	2
+C	G3 pooled	trial	347	64	0	0	18	124	5	311	278	40	207	85	1	0	12	2
+D	strict	continuous	62	25	0	0	2	124	0	56	48	3	39	20	0	0	0	0
+D	strict	group	62	25	0	0	2	124	0	56	48	3	39	20	0	0	0	0
+D	strict	trial	62	25	0	0	2	124	0	56	48	3	39	20	0	0	0	0
+D	G3 pooled	continuous	385	60	0	0	13	124	1	368	322	17	193	167	0	1	6	1
+D	G3 pooled	group	382	60	0	0	13	124	1	365	319	17	191	166	0	1	6	1
+D	G3 pooled	trial	381	60	0	0	13	124	1	364	318	17	190	166	0	1	6	1
+X	strict	continuous	210	93	4	0	42	124	0	209	119	69	8	55	47	7	16	8
+X	strict	group	117	61	2	0	28	124	0	116	106	43	7	19	31	6	6	5
+X	strict	trial	118	60	2	0	27	124	0	117	105	42	7	21	31	6	6	5
+X	G3 pooled	continuous	210	93	4	0	42	124	0	209	119	69	8	55	47	7	16	8
+X	G3 pooled	group	117	61	2	0	28	124	0	116	106	43	7	19	31	6	6	5
+X	G3 pooled	trial	118	60	2	0	27	124	0	117	105	42	7	21	31	6	6	5
+Y	strict	continuous	791	166	10	8	102	124	1	788	453	451	26	133	77	20	51	33
+Y	strict	group	403	132	6	0	81	124	0	402	357	227	17	69	48	4	20	18
+Y	strict	trial	400	133	6	0	82	124	0	399	351	224	17	70	47	4	20	18
+Y	G3 pooled	continuous	791	166	10	8	102	124	1	788	453	451	26	133	77	20	51	33
+Y	G3 pooled	group	403	132	6	0	81	124	0	402	357	227	17	69	48	4	20	18
+Y	G3 pooled	trial	400	133	6	0	82	124	0	399	351	224	17	70	47	4	20	18
+XY	strict	continuous	8	6	2	0	3	124	0	8	4	5	0	2	1	0	0	0
+XY	strict	group	4	4	1	0	2	124	0	4	4	3	0	0	1	0	0	0
+XY	strict	trial	4	4	1	0	2	124	0	4	4	3	0	0	1	0	0	0
+XY	G3 pooled	continuous	8	6	2	0	3	124	0	8	4	5	0	2	1	0	0	0
+XY	G3 pooled	group	4	4	1	0	2	124	0	4	4	3	0	0	1	0	0	0
+XY	G3 pooled	trial	4	4	1	0	2	124	0	4	4	3	0	0	1	0	0	0
+YX	strict	continuous	1	1	0	0	0	124	0	1	1	0	0	0	1	0	0	0
+YX	strict	group	1	1	0	0	0	124	0	1	1	0	0	0	1	0	0	0
+YX	strict	trial	1	1	0	0	0	124	0	1	1	0	0	0	1	0	0	0
+YX	G3 pooled	continuous	1	1	0	0	0	124	0	1	1	0	0	0	1	0	0	0
+YX	G3 pooled	group	1	1	0	0	0	124	0	1	1	0	0	0	1	0	0	0
+YX	G3 pooled	trial	1	1	0	0	0	124	0	1	1	0	0	0	1	0	0	0
+AB	strict	continuous	101	39	0	0	4	124	1	91	29	4	72	20	0	0	5	0
+AB	strict	group	21	15	0	0	0	124	0	17	15	0	17	4	0	0	0	0
+AB	strict	trial	19	13	0	0	0	124	0	15	13	0	16	3	0	0	0	0
+AB	G3 pooled	continuous	101	39	0	0	4	124	1	91	29	4	72	20	0	0	5	0
+AB	G3 pooled	group	21	15	0	0	0	124	0	17	15	0	17	4	0	0	0	0
+AB	G3 pooled	trial	19	13	0	0	0	124	0	15	13	0	16	3	0	0	0	0
+CD	strict	continuous	13	10	0	0	2	124	0	10	9	2	8	3	0	0	0	0
+CD	strict	group	13	10	0	0	2	124	0	10	9	2	8	3	0	0	0	0
+CD	strict	trial	13	10	0	0	2	124	0	10	9	2	8	3	0	0	0	0
+CD	G3 pooled	continuous	25	19	0	0	3	124	1	20	19	3	15	7	0	0	0	0
+CD	G3 pooled	group	25	19	0	0	3	124	1	20	19	3	15	7	0	0	0	0
+CD	G3 pooled	trial	25	19	0	0	3	124	1	20	19	3	15	7	0	0	0	0
+DC	strict	continuous	8	8	0	0	1	124	0	7	6	1	4	3	0	0	0	0
+DC	strict	group	8	8	0	0	1	124	0	7	6	1	4	3	0	0	0	0
+DC	strict	trial	8	8	0	0	1	124	0	7	6	1	4	3	0	0	0	0
+DC	G3 pooled	continuous	19	14	0	0	1	124	0	18	16	2	12	5	0	0	0	0
+DC	G3 pooled	group	19	14	0	0	1	124	0	18	16	2	12	5	0	0	0	0
+DC	G3 pooled	trial	19	14	0	0	1	124	0	18	16	2	12	5	0	0	0	0
+DD	strict	continuous	4	4	0	0	0	124	0	3	2	0	2	2	0	0	0	0
+DD	strict	group	4	4	0	0	0	124	0	3	2	0	2	2	0	0	0	0
+DD	strict	trial	4	4	0	0	0	124	0	3	2	0	2	2	0	0	0	0
+DD	G3 pooled	continuous	24	12	0	0	0	124	0	23	18	0	12	12	0	0	0	0
+DD	G3 pooled	group	24	12	0	0	0	124	0	23	18	0	12	12	0	0	0	0
+DD	G3 pooled	trial	24	12	0	0	0	124	0	23	18	0	12	12	0	0	0	0
+CC	strict	continuous	3	2	0	0	0	124	0	3	3	0	1	2	0	0	0	0
+CC	strict	group	3	2	0	0	0	124	0	3	3	0	1	2	0	0	0	0
+CC	strict	trial	3	2	0	0	0	124	0	3	3	0	1	2	0	0	0	0
+CC	G3 pooled	continuous	19	11	0	0	1	124	0	17	16	1	15	2	0	0	1	0
+CC	G3 pooled	group	19	11	0	0	1	124	0	17	16	1	15	2	0	0	1	0
+CC	G3 pooled	trial	19	11	0	0	1	124	0	17	16	1	15	2	0	0	1	0
+BC	strict	continuous	7	6	0	0	0	124	0	4	1	0	7	0	0	0	0	0
+BC	strict	group	4	3	0	0	0	124	0	1	1	0	4	0	0	0	0	0
+BC	strict	trial	4	3	0	0	0	124	0	1	1	0	4	0	0	0	0	0
+BC	G3 pooled	continuous	36	20	0	0	3	124	2	28	13	4	29	3	0	0	0	0
+BC	G3 pooled	group	24	16	0	0	3	124	1	18	13	3	18	3	0	0	0	0
+BC	G3 pooled	trial	23	15	0	0	3	124	1	17	13	3	18	2	0	0	0	0
+BD	strict	continuous	7	6	0	0	0	124	0	7	5	0	7	0	0	0	0	0
+BD	strict	group	5	4	0	0	0	124	0	5	5	0	5	0	0	0	0	0
+BD	strict	trial	5	4	0	0	0	124	0	5	5	0	5	0	0	0	0	0
+BD	G3 pooled	continuous	34	22	0	0	1	124	0	32	19	1	26	6	0	0	1	0
+BD	G3 pooled	group	21	17	0	0	1	124	0	19	19	1	16	4	0	0	0	0
+BD	G3 pooled	trial	21	17	0	0	1	124	0	19	19	1	16	4	0	0	0	0
+BCD	strict	continuous	4	3	0	0	0	124	0	1	0	0	4	0	0	0	0	0
+BCD	strict	group	3	2	0	0	0	124	0	0	0	0	3	0	0	0	0	0
+BCD	strict	trial	3	2	0	0	0	124	0	0	0	0	3	0	0	0	0	0
+BCD	G3 pooled	continuous	5	4	0	0	1	124	1	1	0	1	4	0	0	0	0	0
+BCD	G3 pooled	group	4	3	0	0	1	124	1	0	0	1	3	0	0	0	0	0
+BCD	G3 pooled	trial	4	3	0	0	1	124	1	0	0	1	3	0	0	0	0	0
+BDC	strict	continuous	2	2	0	0	0	124	0	2	2	0	2	0	0	0	0	0
+BDC	strict	group	2	2	0	0	0	124	0	2	2	0	2	0	0	0	0	0
+BDC	strict	trial	2	2	0	0	0	124	0	2	2	0	2	0	0	0	0	0
+BDC	G3 pooled	continuous	4	2	0	0	0	124	0	4	4	0	4	0	0	0	0	0
+BDC	G3 pooled	group	4	2	0	0	0	124	0	4	4	0	4	0	0	0	0	0
+BDC	G3 pooled	trial	4	2	0	0	0	124	0	4	4	0	4	0	0	0	0	0
+BCC	strict	continuous	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BCC	strict	group	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BCC	strict	trial	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BCC	G3 pooled	continuous	2	2	0	0	0	124	0	2	0	0	2	0	0	0	0	0
+BCC	G3 pooled	group	1	1	0	0	0	124	0	1	0	0	1	0	0	0	0	0
+BCC	G3 pooled	trial	1	1	0	0	0	124	0	1	0	0	1	0	0	0	0	0
+BDD	strict	continuous	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BDD	strict	group	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BDD	strict	trial	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BDD	G3 pooled	continuous	2	2	0	0	0	124	0	2	0	0	2	0	0	0	0	0
+BDD	G3 pooled	group	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+BDD	G3 pooled	trial	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+ABCD	strict	continuous	2	2	0	0	0	124	0	0	0	0	2	0	0	0	0	0
+ABCD	strict	group	2	2	0	0	0	124	0	0	0	0	2	0	0	0	0	0
+ABCD	strict	trial	2	2	0	0	0	124	0	0	0	0	2	0	0	0	0	0
+ABCD	G3 pooled	continuous	3	3	0	0	1	124	1	0	0	1	2	0	0	0	0	0
+ABCD	G3 pooled	group	2	2	0	0	0	124	0	0	0	0	2	0	0	0	0	0
+ABCD	G3 pooled	trial	2	2	0	0	0	124	0	0	0	0	2	0	0	0	0	0
+ABDC	strict	continuous	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+ABDC	strict	group	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+ABDC	strict	trial	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+ABDC	G3 pooled	continuous	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+ABDC	G3 pooled	group	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0
+ABDC	G3 pooled	trial	0	0	0	0	0	124	0	0	0	0	0	0	0	0	0	0

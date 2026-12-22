@@ -1,0 +1,211 @@
+strict	focus	a	b	total_a	total_b	overlaps	close
+1	0	Saturn121	Jupiter121	0	25		0
+1	0	Saturn121	Venus121	0	0		0
+1	0	Saturn121	Mercury121	0	0		0
+1	0	Saturn121	Sun121	0	0		0
+1	0	Saturn121	Moon121	0	1		0
+1	0	Saturn121	Mars121	0	1		0
+1	0	Saturn121	Saturn130	0	1		0
+1	0	Saturn121	Jupiter130	0	85		0
+1	0	Saturn121	Venus130	0	0		0
+1	0	Saturn121	Mercury130	0	1		0
+1	0	Saturn121	Sun130	0	64		0
+1	0	Saturn121	Moon130	0	0		0
+1	0	Saturn121	Mars130	0	1		0
+1	0	Saturn121	paragraph	0	2		0
+1	0	Jupiter121	Venus121	25	0		0
+1	0	Jupiter121	Mercury121	25	0		0
+1	0	Jupiter121	Sun121	25	0		0
+1	0	Jupiter121	Moon121	25	1		0
+1	0	Jupiter121	Mars121	25	1		0
+1	0	Jupiter121	Saturn130	25	1		0
+1	0	Jupiter121	Jupiter130	25	85	109 119 126 127 145 156 157 158 182 192	4
+1	0	Jupiter121	Venus130	25	0		0
+1	0	Jupiter121	Mercury130	25	1		0
+1	0	Jupiter121	Sun130	25	64	156	2
+1	0	Jupiter121	Moon130	25	0		0
+1	0	Jupiter121	Mars130	25	1	182	0
+1	0	Jupiter121	paragraph	25	2	158	0
+1	0	Venus121	Mercury121	0	0		0
+1	0	Venus121	Sun121	0	0		0
+1	0	Venus121	Moon121	0	1		0
+1	0	Venus121	Mars121	0	1		0
+1	0	Venus121	Saturn130	0	1		0
+1	0	Venus121	Jupiter130	0	85		0
+1	0	Venus121	Venus130	0	0		0
+1	1	Venus121	Mercury130	0	1		0
+1	0	Venus121	Sun130	0	64		0
+1	0	Venus121	Moon130	0	0		0
+1	0	Venus121	Mars130	0	1		0
+1	1	Venus121	paragraph	0	2		0
+1	0	Mercury121	Sun121	0	0		0
+1	0	Mercury121	Moon121	0	1		0
+1	0	Mercury121	Mars121	0	1		0
+1	0	Mercury121	Saturn130	0	1		0
+1	0	Mercury121	Jupiter130	0	85		0
+1	0	Mercury121	Venus130	0	0		0
+1	0	Mercury121	Mercury130	0	1		0
+1	0	Mercury121	Sun130	0	64		0
+1	0	Mercury121	Moon130	0	0		0
+1	0	Mercury121	Mars130	0	1		0
+1	0	Mercury121	paragraph	0	2		0
+1	0	Sun121	Moon121	0	1		0
+1	0	Sun121	Mars121	0	1		0
+1	0	Sun121	Saturn130	0	1		0
+1	0	Sun121	Jupiter130	0	85		0
+1	0	Sun121	Venus130	0	0		0
+1	0	Sun121	Mercury130	0	1		0
+1	0	Sun121	Sun130	0	64		0
+1	0	Sun121	Moon130	0	0		0
+1	0	Sun121	Mars130	0	1		0
+1	0	Sun121	paragraph	0	2		0
+1	0	Moon121	Mars121	1	1		0
+1	0	Moon121	Saturn130	1	1		0
+1	0	Moon121	Jupiter130	1	85		0
+1	0	Moon121	Venus130	1	0		0
+1	0	Moon121	Mercury130	1	1		0
+1	0	Moon121	Sun130	1	64		0
+1	0	Moon121	Moon130	1	0		0
+1	0	Moon121	Mars130	1	1		0
+1	0	Moon121	paragraph	1	2		0
+1	0	Mars121	Saturn130	1	1		0
+1	0	Mars121	Jupiter130	1	85		0
+1	0	Mars121	Venus130	1	0		0
+1	0	Mars121	Mercury130	1	1		0
+1	0	Mars121	Sun130	1	64		0
+1	0	Mars121	Moon130	1	0		0
+1	0	Mars121	Mars130	1	1		0
+1	0	Mars121	paragraph	1	2		0
+1	0	Saturn130	Jupiter130	1	85	190	0
+1	0	Saturn130	Venus130	1	0		0
+1	0	Saturn130	Mercury130	1	1		0
+1	0	Saturn130	Sun130	1	64		0
+1	0	Saturn130	Moon130	1	0		0
+1	0	Saturn130	Mars130	1	1		0
+1	0	Saturn130	paragraph	1	2		0
+1	0	Jupiter130	Venus130	85	0		0
+1	0	Jupiter130	Mercury130	85	1	193	1
+1	0	Jupiter130	Sun130	85	64	13 99 115 156 160 161 163 164 178 189 200	4
+1	0	Jupiter130	Moon130	85	0		0
+1	0	Jupiter130	Mars130	85	1	182	1
+1	0	Jupiter130	paragraph	85	2	124 158	2
+1	0	Venus130	Mercury130	0	1		0
+1	0	Venus130	Sun130	0	64		0
+1	0	Venus130	Moon130	0	0		0
+1	0	Venus130	Mars130	0	1		0
+1	0	Venus130	paragraph	0	2		0
+1	0	Mercury130	Sun130	1	64		0
+1	0	Mercury130	Moon130	1	0		0
+1	0	Mercury130	Mars130	1	1		0
+1	1	Mercury130	paragraph	1	2		0
+1	0	Sun130	Moon130	64	0		0
+1	0	Sun130	Mars130	64	1		0
+1	0	Sun130	paragraph	64	2		0
+1	0	Moon130	Mars130	0	1		0
+1	0	Moon130	paragraph	0	2		0
+1	0	Mars130	paragraph	1	2		0
+0	0	Saturn121	Jupiter121	0	28		0
+0	0	Saturn121	Venus121	0	2		0
+0	0	Saturn121	Mercury121	0	0		0
+0	0	Saturn121	Sun121	0	0		0
+0	0	Saturn121	Moon121	0	1		0
+0	0	Saturn121	Mars121	0	5		0
+0	0	Saturn121	Saturn130	0	4		0
+0	0	Saturn121	Jupiter130	0	85		0
+0	0	Saturn121	Venus130	0	0		0
+0	0	Saturn121	Mercury130	0	2		0
+0	0	Saturn121	Sun130	0	64		0
+0	0	Saturn121	Moon130	0	0		0
+0	0	Saturn121	Mars130	0	1		0
+0	0	Saturn121	paragraph	0	2		0
+0	0	Jupiter121	Venus121	28	2	156	0
+0	0	Jupiter121	Mercury121	28	0		0
+0	0	Jupiter121	Sun121	28	0		0
+0	0	Jupiter121	Moon121	28	1		0
+0	0	Jupiter121	Mars121	28	5		0
+0	0	Jupiter121	Saturn130	28	4	122	0
+0	0	Jupiter121	Jupiter130	28	85	109 119 126 127 145 156 157 158 182 192 201	4
+0	0	Jupiter121	Venus130	28	0		0
+0	0	Jupiter121	Mercury130	28	2		0
+0	0	Jupiter121	Sun130	28	64	156	2
+0	0	Jupiter121	Moon130	28	0		0
+0	0	Jupiter121	Mars130	28	1	182	0
+0	0	Jupiter121	paragraph	28	2	158	0
+0	0	Venus121	Mercury121	2	0		0
+0	0	Venus121	Sun121	2	0		0
+0	0	Venus121	Moon121	2	1		0
+0	0	Venus121	Mars121	2	5	191	1
+0	0	Venus121	Saturn130	2	4		0
+0	0	Venus121	Jupiter130	2	85	156 191	1
+0	0	Venus121	Venus130	2	0		0
+0	1	Venus121	Mercury130	2	2		0
+0	0	Venus121	Sun130	2	64	156	0
+0	0	Venus121	Moon130	2	0		0
+0	0	Venus121	Mars130	2	1		0
+0	1	Venus121	paragraph	2	2		0
+0	0	Mercury121	Sun121	0	0		0
+0	0	Mercury121	Moon121	0	1		0
+0	0	Mercury121	Mars121	0	5		0
+0	0	Mercury121	Saturn130	0	4		0
+0	0	Mercury121	Jupiter130	0	85		0
+0	0	Mercury121	Venus130	0	0		0
+0	0	Mercury121	Mercury130	0	2		0
+0	0	Mercury121	Sun130	0	64		0
+0	0	Mercury121	Moon130	0	0		0
+0	0	Mercury121	Mars130	0	1		0
+0	0	Mercury121	paragraph	0	2		0
+0	0	Sun121	Moon121	0	1		0
+0	0	Sun121	Mars121	0	5		0
+0	0	Sun121	Saturn130	0	4		0
+0	0	Sun121	Jupiter130	0	85		0
+0	0	Sun121	Venus130	0	0		0
+0	0	Sun121	Mercury130	0	2		0
+0	0	Sun121	Sun130	0	64		0
+0	0	Sun121	Moon130	0	0		0
+0	0	Sun121	Mars130	0	1		0
+0	0	Sun121	paragraph	0	2		0
+0	0	Moon121	Mars121	1	5		0
+0	0	Moon121	Saturn130	1	4		0
+0	0	Moon121	Jupiter130	1	85		0
+0	0	Moon121	Venus130	1	0		0
+0	0	Moon121	Mercury130	1	2		0
+0	0	Moon121	Sun130	1	64		0
+0	0	Moon121	Moon130	1	0		0
+0	0	Moon121	Mars130	1	1		0
+0	0	Moon121	paragraph	1	2		0
+0	0	Mars121	Saturn130	5	4		0
+0	0	Mars121	Jupiter130	5	85	134 188 191	1
+0	0	Mars121	Venus130	5	0		0
+0	0	Mars121	Mercury130	5	2		0
+0	0	Mars121	Sun130	5	64		0
+0	0	Mars121	Moon130	5	0		0
+0	0	Mars121	Mars130	5	1		0
+0	0	Mars121	paragraph	5	2		0
+0	0	Saturn130	Jupiter130	4	85	190	0
+0	0	Saturn130	Venus130	4	0		0
+0	0	Saturn130	Mercury130	4	2		0
+0	0	Saturn130	Sun130	4	64		0
+0	0	Saturn130	Moon130	4	0		0
+0	0	Saturn130	Mars130	4	1		0
+0	0	Saturn130	paragraph	4	2		0
+0	0	Jupiter130	Venus130	85	0		0
+0	0	Jupiter130	Mercury130	85	2	131 193	1
+0	0	Jupiter130	Sun130	85	64	13 99 115 156 160 161 163 164 178 189 200	4
+0	0	Jupiter130	Moon130	85	0		0
+0	0	Jupiter130	Mars130	85	1	182	1
+0	0	Jupiter130	paragraph	85	2	124 158	2
+0	0	Venus130	Mercury130	0	2		0
+0	0	Venus130	Sun130	0	64		0
+0	0	Venus130	Moon130	0	0		0
+0	0	Venus130	Mars130	0	1		0
+0	0	Venus130	paragraph	0	2		0
+0	0	Mercury130	Sun130	2	64		0
+0	0	Mercury130	Moon130	2	0		0
+0	0	Mercury130	Mars130	2	1		0
+0	1	Mercury130	paragraph	2	2		0
+0	0	Sun130	Moon130	64	0		0
+0	0	Sun130	Mars130	64	1		0
+0	0	Sun130	paragraph	64	2		0
+0	0	Moon130	Mars130	0	1		0
+0	0	Moon130	paragraph	0	2		0
+0	0	Mars130	paragraph	1	2		0

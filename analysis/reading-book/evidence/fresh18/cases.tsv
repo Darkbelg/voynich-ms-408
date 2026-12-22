@@ -1,0 +1,19 @@
+mode	scan	row	first	last	level	bucket	role_A	role_B	role_AB	role_cut	flank_A	flank_B	flank_AB	flank_cut	freq_A	freq_B	freq_AB	freq_cut	gap	size	possible
+book	5	2	5005001	5005005	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	1.0	1
+book	29	1	29016001	29016007	0	all row unmasked row_unmasked extended	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	1.0	0.0	0
+book	123	10	123048001	123048008	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+book	29	3	29018001	29018005	0	all row unmasked row_unmasked extended both	1.0	0.0	0.0	1.0	1.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+book	29	14	29031001	29031007	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	1.0	1
+book	84	12	84026001	84026007	0	all row unmasked row_unmasked extended	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+book	21	7	21009001	21009006	0	all row unmasked row_unmasked extended	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+book	69	11	69012001	69012008	0	all row unmasked row_unmasked	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	1.0	1
+book	21	6	21007001	21007004	0	all row unmasked row_unmasked extended	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	1.0	1
+book	58	7	58018001	58018004	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	1.0	1
+book	58	8	58021001	58021006	0	all row unmasked row_unmasked	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+book	58	10	58025001	58025010	2	all row	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+px	5	2	5005001	5005005	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+px	123	10	123048001	123048008	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+px	29	3	29018001	29018005	0	all row unmasked row_unmasked extended both	1.0	0.0	0.0	1.0	1.0	0.0	0.0	1.0	1.0	0.0	0.0	1.0	1.0	1.0	1
+px	29	14	29031001	29031007	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1
+px	58	7	58018001	58018004	0	all row unmasked row_unmasked extended both	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	1.0	1
+px	58	8	58021001	58021006	0	all row unmasked row_unmasked	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	0.0	0.0	0.0	1.0	1.0	0.0	1

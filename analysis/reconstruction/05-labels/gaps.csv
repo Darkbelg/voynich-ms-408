@@ -1,0 +1,12 @@
+reader,side,traversal,exceptions,measured,method
+r01,following,increasing x,160 b3-V increasing y unmeasured,7,visual ±4 px
+r02,following,increasing x,160 b3-E1 to E4 increasing y unmeasured,5,visual ±4 px
+r03,following,increasing x,strip fragments unmeasured,21,visual ±4 px or wider on fading
+r04,preceding,increasing x,170 S increasing y unmeasured,33,visual ±4 px on first pass and up to ±6 on later faint tips
+r05,following,increasing x,171 b3-S strip pieces increasing y unmeasured,8,visual ±4 px
+r06,following,increasing x,M strips increasing y then x unmeasured,9,visual ±4 px on passes 1 and 2 and ±5 on pass 3
+r07,following,increasing x,none reported for measured rows,18,visual ±3 px
+r08,preceding,increasing x,none reported for measured rows,6,visual ±4 px
+r09,following,increasing x,no new measurements in pass 3,12,visual ±5 px generally low band
+r10,following,increasing x,none reported for measured rows,14,visual ±5 px
+lead,following,increasing x,only specified low strips,9,luminance sensitivity range in lead/measurements.txt

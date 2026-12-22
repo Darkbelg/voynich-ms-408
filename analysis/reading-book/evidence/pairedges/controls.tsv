@@ -1,0 +1,7 @@
+sample	match	classes	target_n	other_n	target_pct	other_pct	difference_pp	scans	positive	negative
+development	next	673	4135	3853	71.85	72.36	-0.51	140	53	51
+development	both	612	3121	1786	71.68	73.2	-1.52	107	36	40
+reserve	next	118	640	750	78.35	77.46	0.89	23	10	10
+reserve	both	119	484	340	81.26	81.95	-0.7	22	5	9
+restricted	next	41	184	225	77.02	77.54	-0.52	10	4	5
+restricted	both	41	146	104	77.64	80.39	-2.75	9	1	3

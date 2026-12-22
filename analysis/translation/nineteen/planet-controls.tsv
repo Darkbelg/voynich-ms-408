@@ -1,0 +1,673 @@
+mode	style	minimum	a	b	bulls	score	hits
+index	strict	3	Pisces	Gemini	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	strict	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	strict	3	Pisces	Libra	13	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	strict	3	Pisces	Virgo	13	2	G87 G3 G13.2 | G87 G3 G296 G296 G75
+index	strict	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+index	strict	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	strict	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+index	strict	3	Gemini	Cancer	13	4	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	strict	3	Gemini	Libra	13	2	G87 G3 G57 G54 | G87 G3 G57 G63
+index	strict	3	Gemini	Virgo	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+index	strict	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+index	strict	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	strict	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+index	strict	3	Cancer	Libra	13	3	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	strict	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+index	strict	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	strict	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	strict	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+index	strict	3	Libra	Virgo	13	1	G87 G3 G57 G54
+index	strict	3	Libra	Leo	13	0	
+index	strict	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+index	strict	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+index	strict	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	strict	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	strict	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+index	strict	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	strict	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+index	strict	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+index	strict	5	Pisces	Gemini	5	1	G87 G3 G296 G296 G75
+index	strict	5	Pisces	Cancer	5	2	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63
+index	strict	5	Pisces	Libra	5	1	G87 G3 G296 G296 G87 G63
+index	strict	5	Pisces	Virgo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Pisces	Leo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Pisces	Scorpio	5	1	G87 G3 G296 G296 G75
+index	strict	5	Pisces	Sagittarius	5	0	
+index	strict	5	Gemini	Cancer	5	1	G87 G3 G296 G296 G75
+index	strict	5	Gemini	Libra	5	0	
+index	strict	5	Gemini	Virgo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Gemini	Leo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Gemini	Scorpio	5	1	G87 G3 G296 G296 G75
+index	strict	5	Gemini	Sagittarius	5	0	
+index	strict	5	Cancer	Libra	5	1	G87 G3 G296 G296 G87 G63
+index	strict	5	Cancer	Virgo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Cancer	Leo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Cancer	Scorpio	5	1	G87 G3 G296 G296 G75
+index	strict	5	Cancer	Sagittarius	5	0	
+index	strict	5	Libra	Virgo	5	0	
+index	strict	5	Libra	Leo	5	0	
+index	strict	5	Libra	Scorpio	5	0	
+index	strict	5	Libra	Sagittarius	5	0	
+index	strict	5	Virgo	Leo	5	1	G87 G3 G296 G296 G75
+index	strict	5	Virgo	Scorpio	5	1	G87 G3 G296 G296 G75
+index	strict	5	Virgo	Sagittarius	5	0	
+index	strict	5	Leo	Scorpio	5	1	G87 G3 G296 G296 G75
+index	strict	5	Leo	Sagittarius	5	0	
+index	strict	5	Scorpio	Sagittarius	5	0	
+index	strict	6	Pisces	Gemini	3	0	
+index	strict	6	Pisces	Cancer	3	1	G87 G3 G296 G296 G87 G63
+index	strict	6	Pisces	Libra	3	1	G87 G3 G296 G296 G87 G63
+index	strict	6	Pisces	Virgo	3	0	
+index	strict	6	Pisces	Leo	3	0	
+index	strict	6	Pisces	Scorpio	3	0	
+index	strict	6	Pisces	Sagittarius	3	0	
+index	strict	6	Gemini	Cancer	3	0	
+index	strict	6	Gemini	Libra	3	0	
+index	strict	6	Gemini	Virgo	3	0	
+index	strict	6	Gemini	Leo	3	0	
+index	strict	6	Gemini	Scorpio	3	0	
+index	strict	6	Gemini	Sagittarius	3	0	
+index	strict	6	Cancer	Libra	3	1	G87 G3 G296 G296 G87 G63
+index	strict	6	Cancer	Virgo	3	0	
+index	strict	6	Cancer	Leo	3	0	
+index	strict	6	Cancer	Scorpio	3	0	
+index	strict	6	Cancer	Sagittarius	3	0	
+index	strict	6	Libra	Virgo	3	0	
+index	strict	6	Libra	Leo	3	0	
+index	strict	6	Libra	Scorpio	3	0	
+index	strict	6	Libra	Sagittarius	3	0	
+index	strict	6	Virgo	Leo	3	0	
+index	strict	6	Virgo	Scorpio	3	0	
+index	strict	6	Virgo	Sagittarius	3	0	
+index	strict	6	Leo	Scorpio	3	0	
+index	strict	6	Leo	Sagittarius	3	0	
+index	strict	6	Scorpio	Sagittarius	3	0	
+index	tips	3	Pisces	Gemini	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	tips	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	tips	3	Pisces	Libra	13	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	tips	3	Pisces	Virgo	13	2	G87 G3 G13.2 | G87 G3 G296 G296 G75
+index	tips	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+index	tips	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	tips	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+index	tips	3	Gemini	Cancer	13	4	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	tips	3	Gemini	Libra	13	2	G87 G3 G57 G54 | G87 G3 G57 G63
+index	tips	3	Gemini	Virgo	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+index	tips	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+index	tips	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	tips	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+index	tips	3	Cancer	Libra	13	3	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	tips	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+index	tips	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	tips	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	tips	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+index	tips	3	Libra	Virgo	13	1	G87 G3 G57 G54
+index	tips	3	Libra	Leo	13	0	
+index	tips	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+index	tips	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+index	tips	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	tips	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	tips	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+index	tips	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	tips	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+index	tips	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+index	tips	5	Pisces	Gemini	5	1	G87 G3 G296 G296 G75
+index	tips	5	Pisces	Cancer	5	2	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63
+index	tips	5	Pisces	Libra	5	1	G87 G3 G296 G296 G87 G63
+index	tips	5	Pisces	Virgo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Pisces	Leo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Pisces	Scorpio	5	1	G87 G3 G296 G296 G75
+index	tips	5	Pisces	Sagittarius	5	0	
+index	tips	5	Gemini	Cancer	5	1	G87 G3 G296 G296 G75
+index	tips	5	Gemini	Libra	5	0	
+index	tips	5	Gemini	Virgo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Gemini	Leo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Gemini	Scorpio	5	1	G87 G3 G296 G296 G75
+index	tips	5	Gemini	Sagittarius	5	0	
+index	tips	5	Cancer	Libra	5	1	G87 G3 G296 G296 G87 G63
+index	tips	5	Cancer	Virgo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Cancer	Leo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Cancer	Scorpio	5	1	G87 G3 G296 G296 G75
+index	tips	5	Cancer	Sagittarius	5	0	
+index	tips	5	Libra	Virgo	5	0	
+index	tips	5	Libra	Leo	5	0	
+index	tips	5	Libra	Scorpio	5	0	
+index	tips	5	Libra	Sagittarius	5	0	
+index	tips	5	Virgo	Leo	5	1	G87 G3 G296 G296 G75
+index	tips	5	Virgo	Scorpio	5	1	G87 G3 G296 G296 G75
+index	tips	5	Virgo	Sagittarius	5	0	
+index	tips	5	Leo	Scorpio	5	1	G87 G3 G296 G296 G75
+index	tips	5	Leo	Sagittarius	5	0	
+index	tips	5	Scorpio	Sagittarius	5	0	
+index	tips	6	Pisces	Gemini	3	0	
+index	tips	6	Pisces	Cancer	3	1	G87 G3 G296 G296 G87 G63
+index	tips	6	Pisces	Libra	3	1	G87 G3 G296 G296 G87 G63
+index	tips	6	Pisces	Virgo	3	0	
+index	tips	6	Pisces	Leo	3	0	
+index	tips	6	Pisces	Scorpio	3	0	
+index	tips	6	Pisces	Sagittarius	3	0	
+index	tips	6	Gemini	Cancer	3	0	
+index	tips	6	Gemini	Libra	3	0	
+index	tips	6	Gemini	Virgo	3	0	
+index	tips	6	Gemini	Leo	3	0	
+index	tips	6	Gemini	Scorpio	3	0	
+index	tips	6	Gemini	Sagittarius	3	0	
+index	tips	6	Cancer	Libra	3	1	G87 G3 G296 G296 G87 G63
+index	tips	6	Cancer	Virgo	3	0	
+index	tips	6	Cancer	Leo	3	0	
+index	tips	6	Cancer	Scorpio	3	0	
+index	tips	6	Cancer	Sagittarius	3	0	
+index	tips	6	Libra	Virgo	3	0	
+index	tips	6	Libra	Leo	3	0	
+index	tips	6	Libra	Scorpio	3	0	
+index	tips	6	Libra	Sagittarius	3	0	
+index	tips	6	Virgo	Leo	3	0	
+index	tips	6	Virgo	Scorpio	3	0	
+index	tips	6	Virgo	Sagittarius	3	0	
+index	tips	6	Leo	Scorpio	3	0	
+index	tips	6	Leo	Sagittarius	3	0	
+index	tips	6	Scorpio	Sagittarius	3	0	
+index	pooled	3	Pisces	Gemini	13	3	G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	pooled	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	pooled	3	Pisces	Libra	13	3	G87 G3 G13 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	pooled	3	Pisces	Virgo	13	2	G87 G3 G13 | G87 G3 G296 G296 G75
+index	pooled	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+index	pooled	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	pooled	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+index	pooled	3	Gemini	Cancer	13	4	G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	pooled	3	Gemini	Libra	13	3	G87 G3 G13 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	pooled	3	Gemini	Virgo	13	3	G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+index	pooled	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+index	pooled	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	pooled	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+index	pooled	3	Cancer	Libra	13	4	G87 G3 G13 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	pooled	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+index	pooled	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	pooled	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	pooled	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+index	pooled	3	Libra	Virgo	13	2	G87 G3 G13 | G87 G3 G57 G54
+index	pooled	3	Libra	Leo	13	0	
+index	pooled	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+index	pooled	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+index	pooled	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	pooled	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	pooled	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+index	pooled	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	pooled	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+index	pooled	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+index	pooled	5	Pisces	Gemini	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Pisces	Cancer	5	2	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63
+index	pooled	5	Pisces	Libra	5	1	G87 G3 G296 G296 G87 G63
+index	pooled	5	Pisces	Virgo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Pisces	Leo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Pisces	Scorpio	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Pisces	Sagittarius	5	0	
+index	pooled	5	Gemini	Cancer	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Gemini	Libra	5	0	
+index	pooled	5	Gemini	Virgo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Gemini	Leo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Gemini	Scorpio	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Gemini	Sagittarius	5	0	
+index	pooled	5	Cancer	Libra	5	1	G87 G3 G296 G296 G87 G63
+index	pooled	5	Cancer	Virgo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Cancer	Leo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Cancer	Scorpio	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Cancer	Sagittarius	5	0	
+index	pooled	5	Libra	Virgo	5	0	
+index	pooled	5	Libra	Leo	5	0	
+index	pooled	5	Libra	Scorpio	5	0	
+index	pooled	5	Libra	Sagittarius	5	0	
+index	pooled	5	Virgo	Leo	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Virgo	Scorpio	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Virgo	Sagittarius	5	0	
+index	pooled	5	Leo	Scorpio	5	1	G87 G3 G296 G296 G75
+index	pooled	5	Leo	Sagittarius	5	0	
+index	pooled	5	Scorpio	Sagittarius	5	0	
+index	pooled	6	Pisces	Gemini	3	0	
+index	pooled	6	Pisces	Cancer	3	1	G87 G3 G296 G296 G87 G63
+index	pooled	6	Pisces	Libra	3	1	G87 G3 G296 G296 G87 G63
+index	pooled	6	Pisces	Virgo	3	0	
+index	pooled	6	Pisces	Leo	3	0	
+index	pooled	6	Pisces	Scorpio	3	0	
+index	pooled	6	Pisces	Sagittarius	3	0	
+index	pooled	6	Gemini	Cancer	3	0	
+index	pooled	6	Gemini	Libra	3	0	
+index	pooled	6	Gemini	Virgo	3	0	
+index	pooled	6	Gemini	Leo	3	0	
+index	pooled	6	Gemini	Scorpio	3	0	
+index	pooled	6	Gemini	Sagittarius	3	0	
+index	pooled	6	Cancer	Libra	3	1	G87 G3 G296 G296 G87 G63
+index	pooled	6	Cancer	Virgo	3	0	
+index	pooled	6	Cancer	Leo	3	0	
+index	pooled	6	Cancer	Scorpio	3	0	
+index	pooled	6	Cancer	Sagittarius	3	0	
+index	pooled	6	Libra	Virgo	3	0	
+index	pooled	6	Libra	Leo	3	0	
+index	pooled	6	Libra	Scorpio	3	0	
+index	pooled	6	Libra	Sagittarius	3	0	
+index	pooled	6	Virgo	Leo	3	0	
+index	pooled	6	Virgo	Scorpio	3	0	
+index	pooled	6	Virgo	Sagittarius	3	0	
+index	pooled	6	Leo	Scorpio	3	0	
+index	pooled	6	Leo	Sagittarius	3	0	
+index	pooled	6	Scorpio	Sagittarius	3	0	
+index	expanded	3	Pisces	Gemini	13	3	G87 G3 G296 G296 G75 | G87 G3 G57 G63 | G87 G3 G57 G8 G8 G9
+index	expanded	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63 | G87 G3 G57 G8 G8 G9
+index	expanded	3	Pisces	Libra	13	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+index	expanded	3	Pisces	Virgo	13	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+index	expanded	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+index	expanded	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	expanded	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+index	expanded	3	Gemini	Cancer	13	4	G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63 | G87 G3 G57 G8 G8 G9
+index	expanded	3	Gemini	Libra	13	2	G87 G3 G57 G54 | G87 G3 G57 G63
+index	expanded	3	Gemini	Virgo	13	3	G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G8 G8 G9
+index	expanded	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+index	expanded	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	expanded	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+index	expanded	3	Cancer	Libra	13	3	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+index	expanded	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G8 G8 G9
+index	expanded	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	expanded	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+index	expanded	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+index	expanded	3	Libra	Virgo	13	1	G87 G3 G57 G54
+index	expanded	3	Libra	Leo	13	0	
+index	expanded	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+index	expanded	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+index	expanded	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+index	expanded	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	expanded	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+index	expanded	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+index	expanded	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+index	expanded	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+index	expanded	5	Pisces	Gemini	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+index	expanded	5	Pisces	Cancer	6	3	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G8 G8 G9
+index	expanded	5	Pisces	Libra	6	1	G87 G3 G296 G296 G87 G63
+index	expanded	5	Pisces	Virgo	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+index	expanded	5	Pisces	Leo	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Pisces	Scorpio	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Pisces	Sagittarius	6	0	
+index	expanded	5	Gemini	Cancer	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+index	expanded	5	Gemini	Libra	6	0	
+index	expanded	5	Gemini	Virgo	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+index	expanded	5	Gemini	Leo	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Gemini	Scorpio	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Gemini	Sagittarius	6	0	
+index	expanded	5	Cancer	Libra	6	1	G87 G3 G296 G296 G87 G63
+index	expanded	5	Cancer	Virgo	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+index	expanded	5	Cancer	Leo	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Cancer	Scorpio	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Cancer	Sagittarius	6	0	
+index	expanded	5	Libra	Virgo	6	0	
+index	expanded	5	Libra	Leo	6	0	
+index	expanded	5	Libra	Scorpio	6	0	
+index	expanded	5	Libra	Sagittarius	6	0	
+index	expanded	5	Virgo	Leo	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Virgo	Scorpio	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Virgo	Sagittarius	6	0	
+index	expanded	5	Leo	Scorpio	6	1	G87 G3 G296 G296 G75
+index	expanded	5	Leo	Sagittarius	6	0	
+index	expanded	5	Scorpio	Sagittarius	6	0	
+index	expanded	6	Pisces	Gemini	4	1	G87 G3 G57 G8 G8 G9
+index	expanded	6	Pisces	Cancer	4	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G8 G8 G9
+index	expanded	6	Pisces	Libra	4	1	G87 G3 G296 G296 G87 G63
+index	expanded	6	Pisces	Virgo	4	1	G87 G3 G57 G8 G8 G9
+index	expanded	6	Pisces	Leo	4	0	
+index	expanded	6	Pisces	Scorpio	4	0	
+index	expanded	6	Pisces	Sagittarius	4	0	
+index	expanded	6	Gemini	Cancer	4	1	G87 G3 G57 G8 G8 G9
+index	expanded	6	Gemini	Libra	4	0	
+index	expanded	6	Gemini	Virgo	4	1	G87 G3 G57 G8 G8 G9
+index	expanded	6	Gemini	Leo	4	0	
+index	expanded	6	Gemini	Scorpio	4	0	
+index	expanded	6	Gemini	Sagittarius	4	0	
+index	expanded	6	Cancer	Libra	4	1	G87 G3 G296 G296 G87 G63
+index	expanded	6	Cancer	Virgo	4	1	G87 G3 G57 G8 G8 G9
+index	expanded	6	Cancer	Leo	4	0	
+index	expanded	6	Cancer	Scorpio	4	0	
+index	expanded	6	Cancer	Sagittarius	4	0	
+index	expanded	6	Libra	Virgo	4	0	
+index	expanded	6	Libra	Leo	4	0	
+index	expanded	6	Libra	Scorpio	4	0	
+index	expanded	6	Libra	Sagittarius	4	0	
+index	expanded	6	Virgo	Leo	4	0	
+index	expanded	6	Virgo	Scorpio	4	0	
+index	expanded	6	Virgo	Sagittarius	4	0	
+index	expanded	6	Leo	Scorpio	4	0	
+index	expanded	6	Leo	Sagittarius	4	0	
+index	expanded	6	Scorpio	Sagittarius	4	0	
+trial	strict	3	Pisces	Gemini	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	strict	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	strict	3	Pisces	Libra	13	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	strict	3	Pisces	Virgo	13	2	G87 G3 G13.2 | G87 G3 G296 G296 G75
+trial	strict	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+trial	strict	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	strict	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+trial	strict	3	Gemini	Cancer	13	4	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	strict	3	Gemini	Libra	13	2	G87 G3 G57 G54 | G87 G3 G57 G63
+trial	strict	3	Gemini	Virgo	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+trial	strict	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+trial	strict	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	strict	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+trial	strict	3	Cancer	Libra	13	3	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	strict	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+trial	strict	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	strict	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	strict	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+trial	strict	3	Libra	Virgo	13	1	G87 G3 G57 G54
+trial	strict	3	Libra	Leo	13	0	
+trial	strict	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+trial	strict	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+trial	strict	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	strict	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	strict	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+trial	strict	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	strict	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+trial	strict	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+trial	strict	5	Pisces	Gemini	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Pisces	Cancer	5	2	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63
+trial	strict	5	Pisces	Libra	5	1	G87 G3 G296 G296 G87 G63
+trial	strict	5	Pisces	Virgo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Pisces	Leo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Pisces	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Pisces	Sagittarius	5	0	
+trial	strict	5	Gemini	Cancer	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Gemini	Libra	5	0	
+trial	strict	5	Gemini	Virgo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Gemini	Leo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Gemini	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Gemini	Sagittarius	5	0	
+trial	strict	5	Cancer	Libra	5	1	G87 G3 G296 G296 G87 G63
+trial	strict	5	Cancer	Virgo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Cancer	Leo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Cancer	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Cancer	Sagittarius	5	0	
+trial	strict	5	Libra	Virgo	5	0	
+trial	strict	5	Libra	Leo	5	0	
+trial	strict	5	Libra	Scorpio	5	0	
+trial	strict	5	Libra	Sagittarius	5	0	
+trial	strict	5	Virgo	Leo	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Virgo	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Virgo	Sagittarius	5	0	
+trial	strict	5	Leo	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	strict	5	Leo	Sagittarius	5	0	
+trial	strict	5	Scorpio	Sagittarius	5	0	
+trial	strict	6	Pisces	Gemini	3	0	
+trial	strict	6	Pisces	Cancer	3	1	G87 G3 G296 G296 G87 G63
+trial	strict	6	Pisces	Libra	3	1	G87 G3 G296 G296 G87 G63
+trial	strict	6	Pisces	Virgo	3	0	
+trial	strict	6	Pisces	Leo	3	0	
+trial	strict	6	Pisces	Scorpio	3	0	
+trial	strict	6	Pisces	Sagittarius	3	0	
+trial	strict	6	Gemini	Cancer	3	0	
+trial	strict	6	Gemini	Libra	3	0	
+trial	strict	6	Gemini	Virgo	3	0	
+trial	strict	6	Gemini	Leo	3	0	
+trial	strict	6	Gemini	Scorpio	3	0	
+trial	strict	6	Gemini	Sagittarius	3	0	
+trial	strict	6	Cancer	Libra	3	1	G87 G3 G296 G296 G87 G63
+trial	strict	6	Cancer	Virgo	3	0	
+trial	strict	6	Cancer	Leo	3	0	
+trial	strict	6	Cancer	Scorpio	3	0	
+trial	strict	6	Cancer	Sagittarius	3	0	
+trial	strict	6	Libra	Virgo	3	0	
+trial	strict	6	Libra	Leo	3	0	
+trial	strict	6	Libra	Scorpio	3	0	
+trial	strict	6	Libra	Sagittarius	3	0	
+trial	strict	6	Virgo	Leo	3	0	
+trial	strict	6	Virgo	Scorpio	3	0	
+trial	strict	6	Virgo	Sagittarius	3	0	
+trial	strict	6	Leo	Scorpio	3	0	
+trial	strict	6	Leo	Sagittarius	3	0	
+trial	strict	6	Scorpio	Sagittarius	3	0	
+trial	tips	3	Pisces	Gemini	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	tips	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	tips	3	Pisces	Libra	13	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	tips	3	Pisces	Virgo	13	2	G87 G3 G13.2 | G87 G3 G296 G296 G75
+trial	tips	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+trial	tips	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	tips	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+trial	tips	3	Gemini	Cancer	13	4	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	tips	3	Gemini	Libra	13	2	G87 G3 G57 G54 | G87 G3 G57 G63
+trial	tips	3	Gemini	Virgo	13	3	G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+trial	tips	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+trial	tips	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	tips	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+trial	tips	3	Cancer	Libra	13	3	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	tips	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G13.2 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+trial	tips	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	tips	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	tips	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+trial	tips	3	Libra	Virgo	13	1	G87 G3 G57 G54
+trial	tips	3	Libra	Leo	13	0	
+trial	tips	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+trial	tips	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+trial	tips	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	tips	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	tips	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+trial	tips	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	tips	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+trial	tips	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+trial	tips	5	Pisces	Gemini	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Pisces	Cancer	5	2	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63
+trial	tips	5	Pisces	Libra	5	1	G87 G3 G296 G296 G87 G63
+trial	tips	5	Pisces	Virgo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Pisces	Leo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Pisces	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Pisces	Sagittarius	5	0	
+trial	tips	5	Gemini	Cancer	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Gemini	Libra	5	0	
+trial	tips	5	Gemini	Virgo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Gemini	Leo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Gemini	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Gemini	Sagittarius	5	0	
+trial	tips	5	Cancer	Libra	5	1	G87 G3 G296 G296 G87 G63
+trial	tips	5	Cancer	Virgo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Cancer	Leo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Cancer	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Cancer	Sagittarius	5	0	
+trial	tips	5	Libra	Virgo	5	0	
+trial	tips	5	Libra	Leo	5	0	
+trial	tips	5	Libra	Scorpio	5	0	
+trial	tips	5	Libra	Sagittarius	5	0	
+trial	tips	5	Virgo	Leo	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Virgo	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Virgo	Sagittarius	5	0	
+trial	tips	5	Leo	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	tips	5	Leo	Sagittarius	5	0	
+trial	tips	5	Scorpio	Sagittarius	5	0	
+trial	tips	6	Pisces	Gemini	3	0	
+trial	tips	6	Pisces	Cancer	3	1	G87 G3 G296 G296 G87 G63
+trial	tips	6	Pisces	Libra	3	1	G87 G3 G296 G296 G87 G63
+trial	tips	6	Pisces	Virgo	3	0	
+trial	tips	6	Pisces	Leo	3	0	
+trial	tips	6	Pisces	Scorpio	3	0	
+trial	tips	6	Pisces	Sagittarius	3	0	
+trial	tips	6	Gemini	Cancer	3	0	
+trial	tips	6	Gemini	Libra	3	0	
+trial	tips	6	Gemini	Virgo	3	0	
+trial	tips	6	Gemini	Leo	3	0	
+trial	tips	6	Gemini	Scorpio	3	0	
+trial	tips	6	Gemini	Sagittarius	3	0	
+trial	tips	6	Cancer	Libra	3	1	G87 G3 G296 G296 G87 G63
+trial	tips	6	Cancer	Virgo	3	0	
+trial	tips	6	Cancer	Leo	3	0	
+trial	tips	6	Cancer	Scorpio	3	0	
+trial	tips	6	Cancer	Sagittarius	3	0	
+trial	tips	6	Libra	Virgo	3	0	
+trial	tips	6	Libra	Leo	3	0	
+trial	tips	6	Libra	Scorpio	3	0	
+trial	tips	6	Libra	Sagittarius	3	0	
+trial	tips	6	Virgo	Leo	3	0	
+trial	tips	6	Virgo	Scorpio	3	0	
+trial	tips	6	Virgo	Sagittarius	3	0	
+trial	tips	6	Leo	Scorpio	3	0	
+trial	tips	6	Leo	Sagittarius	3	0	
+trial	tips	6	Scorpio	Sagittarius	3	0	
+trial	pooled	3	Pisces	Gemini	13	3	G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	pooled	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	pooled	3	Pisces	Libra	13	3	G87 G3 G13 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	pooled	3	Pisces	Virgo	13	2	G87 G3 G13 | G87 G3 G296 G296 G75
+trial	pooled	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+trial	pooled	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	pooled	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+trial	pooled	3	Gemini	Cancer	13	4	G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	pooled	3	Gemini	Libra	13	3	G87 G3 G13 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	pooled	3	Gemini	Virgo	13	3	G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+trial	pooled	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+trial	pooled	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	pooled	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+trial	pooled	3	Cancer	Libra	13	4	G87 G3 G13 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	pooled	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G13 | G87 G3 G296 G296 G75 | G87 G3 G57 G54
+trial	pooled	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	pooled	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	pooled	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+trial	pooled	3	Libra	Virgo	13	2	G87 G3 G13 | G87 G3 G57 G54
+trial	pooled	3	Libra	Leo	13	0	
+trial	pooled	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+trial	pooled	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+trial	pooled	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	pooled	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	pooled	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+trial	pooled	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	pooled	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+trial	pooled	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+trial	pooled	5	Pisces	Gemini	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Pisces	Cancer	5	2	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63
+trial	pooled	5	Pisces	Libra	5	1	G87 G3 G296 G296 G87 G63
+trial	pooled	5	Pisces	Virgo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Pisces	Leo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Pisces	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Pisces	Sagittarius	5	0	
+trial	pooled	5	Gemini	Cancer	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Gemini	Libra	5	0	
+trial	pooled	5	Gemini	Virgo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Gemini	Leo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Gemini	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Gemini	Sagittarius	5	0	
+trial	pooled	5	Cancer	Libra	5	1	G87 G3 G296 G296 G87 G63
+trial	pooled	5	Cancer	Virgo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Cancer	Leo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Cancer	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Cancer	Sagittarius	5	0	
+trial	pooled	5	Libra	Virgo	5	0	
+trial	pooled	5	Libra	Leo	5	0	
+trial	pooled	5	Libra	Scorpio	5	0	
+trial	pooled	5	Libra	Sagittarius	5	0	
+trial	pooled	5	Virgo	Leo	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Virgo	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Virgo	Sagittarius	5	0	
+trial	pooled	5	Leo	Scorpio	5	1	G87 G3 G296 G296 G75
+trial	pooled	5	Leo	Sagittarius	5	0	
+trial	pooled	5	Scorpio	Sagittarius	5	0	
+trial	pooled	6	Pisces	Gemini	3	0	
+trial	pooled	6	Pisces	Cancer	3	1	G87 G3 G296 G296 G87 G63
+trial	pooled	6	Pisces	Libra	3	1	G87 G3 G296 G296 G87 G63
+trial	pooled	6	Pisces	Virgo	3	0	
+trial	pooled	6	Pisces	Leo	3	0	
+trial	pooled	6	Pisces	Scorpio	3	0	
+trial	pooled	6	Pisces	Sagittarius	3	0	
+trial	pooled	6	Gemini	Cancer	3	0	
+trial	pooled	6	Gemini	Libra	3	0	
+trial	pooled	6	Gemini	Virgo	3	0	
+trial	pooled	6	Gemini	Leo	3	0	
+trial	pooled	6	Gemini	Scorpio	3	0	
+trial	pooled	6	Gemini	Sagittarius	3	0	
+trial	pooled	6	Cancer	Libra	3	1	G87 G3 G296 G296 G87 G63
+trial	pooled	6	Cancer	Virgo	3	0	
+trial	pooled	6	Cancer	Leo	3	0	
+trial	pooled	6	Cancer	Scorpio	3	0	
+trial	pooled	6	Cancer	Sagittarius	3	0	
+trial	pooled	6	Libra	Virgo	3	0	
+trial	pooled	6	Libra	Leo	3	0	
+trial	pooled	6	Libra	Scorpio	3	0	
+trial	pooled	6	Libra	Sagittarius	3	0	
+trial	pooled	6	Virgo	Leo	3	0	
+trial	pooled	6	Virgo	Scorpio	3	0	
+trial	pooled	6	Virgo	Sagittarius	3	0	
+trial	pooled	6	Leo	Scorpio	3	0	
+trial	pooled	6	Leo	Sagittarius	3	0	
+trial	pooled	6	Scorpio	Sagittarius	3	0	
+trial	expanded	3	Pisces	Gemini	13	3	G87 G3 G296 G296 G75 | G87 G3 G57 G63 | G87 G3 G57 G8 G8 G9
+trial	expanded	3	Pisces	Cancer	13	5	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63 | G87 G3 G57 G8 G8 G9
+trial	expanded	3	Pisces	Libra	13	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G63
+trial	expanded	3	Pisces	Virgo	13	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+trial	expanded	3	Pisces	Leo	13	1	G87 G3 G296 G296 G75
+trial	expanded	3	Pisces	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	expanded	3	Pisces	Sagittarius	13	1	G87 G3 G57 G63
+trial	expanded	3	Gemini	Cancer	13	4	G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G63 | G87 G3 G57 G8 G8 G9
+trial	expanded	3	Gemini	Libra	13	2	G87 G3 G57 G54 | G87 G3 G57 G63
+trial	expanded	3	Gemini	Virgo	13	3	G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G8 G8 G9
+trial	expanded	3	Gemini	Leo	13	1	G87 G3 G296 G296 G75
+trial	expanded	3	Gemini	Scorpio	13	3	G64 G57 G54 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	expanded	3	Gemini	Sagittarius	13	1	G87 G3 G57 G63
+trial	expanded	3	Cancer	Libra	13	3	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G54 | G87 G3 G57 G63
+trial	expanded	3	Cancer	Virgo	13	4	G2 G296 G87 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G54 | G87 G3 G57 G8 G8 G9
+trial	expanded	3	Cancer	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	expanded	3	Cancer	Scorpio	13	3	G64 G57 G63 | G87 G3 G296 G296 G75 | G87 G3 G57 G63
+trial	expanded	3	Cancer	Sagittarius	13	2	G2 G296 G87 G63 | G87 G3 G57 G63
+trial	expanded	3	Libra	Virgo	13	1	G87 G3 G57 G54
+trial	expanded	3	Libra	Leo	13	0	
+trial	expanded	3	Libra	Scorpio	13	1	G87 G3 G57 G63
+trial	expanded	3	Libra	Sagittarius	13	1	G87 G3 G57 G63
+trial	expanded	3	Virgo	Leo	13	2	G2 G296 G87 G63 | G87 G3 G296 G296 G75
+trial	expanded	3	Virgo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	expanded	3	Virgo	Sagittarius	13	1	G2 G296 G87 G63
+trial	expanded	3	Leo	Scorpio	13	1	G87 G3 G296 G296 G75
+trial	expanded	3	Leo	Sagittarius	13	1	G2 G296 G87 G63
+trial	expanded	3	Scorpio	Sagittarius	13	1	G87 G3 G57 G63
+trial	expanded	5	Pisces	Gemini	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+trial	expanded	5	Pisces	Cancer	6	3	G87 G3 G296 G296 G75 | G87 G3 G296 G296 G87 G63 | G87 G3 G57 G8 G8 G9
+trial	expanded	5	Pisces	Libra	6	1	G87 G3 G296 G296 G87 G63
+trial	expanded	5	Pisces	Virgo	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+trial	expanded	5	Pisces	Leo	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Pisces	Scorpio	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Pisces	Sagittarius	6	0	
+trial	expanded	5	Gemini	Cancer	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+trial	expanded	5	Gemini	Libra	6	0	
+trial	expanded	5	Gemini	Virgo	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+trial	expanded	5	Gemini	Leo	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Gemini	Scorpio	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Gemini	Sagittarius	6	0	
+trial	expanded	5	Cancer	Libra	6	1	G87 G3 G296 G296 G87 G63
+trial	expanded	5	Cancer	Virgo	6	2	G87 G3 G296 G296 G75 | G87 G3 G57 G8 G8 G9
+trial	expanded	5	Cancer	Leo	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Cancer	Scorpio	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Cancer	Sagittarius	6	0	
+trial	expanded	5	Libra	Virgo	6	0	
+trial	expanded	5	Libra	Leo	6	0	
+trial	expanded	5	Libra	Scorpio	6	0	
+trial	expanded	5	Libra	Sagittarius	6	0	
+trial	expanded	5	Virgo	Leo	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Virgo	Scorpio	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Virgo	Sagittarius	6	0	
+trial	expanded	5	Leo	Scorpio	6	1	G87 G3 G296 G296 G75
+trial	expanded	5	Leo	Sagittarius	6	0	
+trial	expanded	5	Scorpio	Sagittarius	6	0	
+trial	expanded	6	Pisces	Gemini	4	1	G87 G3 G57 G8 G8 G9
+trial	expanded	6	Pisces	Cancer	4	2	G87 G3 G296 G296 G87 G63 | G87 G3 G57 G8 G8 G9
+trial	expanded	6	Pisces	Libra	4	1	G87 G3 G296 G296 G87 G63
+trial	expanded	6	Pisces	Virgo	4	1	G87 G3 G57 G8 G8 G9
+trial	expanded	6	Pisces	Leo	4	0	
+trial	expanded	6	Pisces	Scorpio	4	0	
+trial	expanded	6	Pisces	Sagittarius	4	0	
+trial	expanded	6	Gemini	Cancer	4	1	G87 G3 G57 G8 G8 G9
+trial	expanded	6	Gemini	Libra	4	0	
+trial	expanded	6	Gemini	Virgo	4	1	G87 G3 G57 G8 G8 G9
+trial	expanded	6	Gemini	Leo	4	0	
+trial	expanded	6	Gemini	Scorpio	4	0	
+trial	expanded	6	Gemini	Sagittarius	4	0	
+trial	expanded	6	Cancer	Libra	4	1	G87 G3 G296 G296 G87 G63
+trial	expanded	6	Cancer	Virgo	4	1	G87 G3 G57 G8 G8 G9
+trial	expanded	6	Cancer	Leo	4	0	
+trial	expanded	6	Cancer	Scorpio	4	0	
+trial	expanded	6	Cancer	Sagittarius	4	0	
+trial	expanded	6	Libra	Virgo	4	0	
+trial	expanded	6	Libra	Leo	4	0	
+trial	expanded	6	Libra	Scorpio	4	0	
+trial	expanded	6	Libra	Sagittarius	4	0	
+trial	expanded	6	Virgo	Leo	4	0	
+trial	expanded	6	Virgo	Scorpio	4	0	
+trial	expanded	6	Virgo	Sagittarius	4	0	
+trial	expanded	6	Leo	Scorpio	4	0	
+trial	expanded	6	Leo	Sagittarius	4	0	
+trial	expanded	6	Scorpio	Sagittarius	4	0	

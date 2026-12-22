@@ -1,0 +1,12 @@
+./analysis/reconstruction/10-checks/private/scoring/10/development.py:125: RuntimeWarning: divide by zero encountered in matmul
+  eta = X@B
+./analysis/reconstruction/10-checks/private/scoring/10/development.py:125: RuntimeWarning: overflow encountered in matmul
+  eta = X@B
+./analysis/reconstruction/10-checks/private/scoring/10/development.py:125: RuntimeWarning: invalid value encountered in matmul
+  eta = X@B
+Context coverage: 14 groups with both views excluded from the survey. No eligible passages.
+08-context 23 indexed development TIFFs verified and all local source links resolve
+09-pictures 11 indexed development TIFFs verified and all local source links resolve
+Picture geometry: T candidate counts {1: 16, 2: 46, 3: 5} zero reciprocal singletons, no eligible prediction.
+Context: 368 sites across 23 development groups, all held-out probabilities and full fit matched.
+All site, group and summary rows matched. Maximum absolute differences: {'fit': 3.837996587208181e-11, 'probability': 2.72094569098158e-11, 'loss': 3.412958804460686e-11, 'group loss': 1.6036227901139455e-11, 'group delta': 1.6036283412290686e-11, 'summary sites': 0.0, 'summary groups': 0.0, 'summary wins': 0.0, 'summary ties': 0.0, 'summary losses': 0.0, 'summary p': 0.0, 'summary delta': 1.3130533986493997e-12, 'summary loss': 1.313033015648557e-12}

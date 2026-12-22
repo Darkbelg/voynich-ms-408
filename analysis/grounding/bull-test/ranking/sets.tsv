@@ -1,0 +1,1024 @@
+size	terms	orders	as_compound_missing	as_compound_errors	alternative_senses_missing	alternative_senses_errors	direct_orders	skipped_terms	other_orders
+1	May	1		0		0			1
+1	neck	1		0		0	neck (H7, H9, S1)		0
+1	throat	1		0		0	throat (H7, S1)		0
+1	planting	1		0		0	planting (H54b)		0
+1	Moon	1	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon (H4c, H53d, H54b, H67, H6b, H75b)		0
+1	favourable	1	Pisces Aries Cancer Virgo Sagittarius	5	Pisces Aries Cancer Virgo Sagittarius	5	favourable (H53d, H54b, H57)		0
+1	Venus	1	Libra	1	Libra	1	Venus (H4b, H53d, H57, H67, H6a, H75, H75b)		0
+1	cold	1	Pisces Cancer Virgo Scorpio	4	Pisces Cancer Virgo Scorpio	4	cold (G1, H4a, H4b, H4c, H5)		0
+1	dry	1	Aries Leo Virgo Sagittarius	4	Aries Leo Virgo Sagittarius	4	dry (G1, H4a, H5)		0
+1	Taurus	1		0		0	Taurus (G1, H5, H54b, H6a, H6b, H7, H75, H9, S1)		0
+2	May + neck	2		0		0			2
+2	May + throat	2		0		0			2
+2	May + planting	2		0		0			2
+2	May + Moon	2		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			2
+2	May + favourable	2		0	Pisces Aries Cancer Virgo Sagittarius	5			2
+2	May + Venus	2		0	Libra	1			2
+2	May + cold	2		0	Pisces Cancer Virgo Scorpio	4			2
+2	May + dry	2		0	Aries Leo Virgo Sagittarius	4			2
+2	May + Taurus	2		0		0			2
+2	neck + throat	2		0		0	neck throat (S1) | throat neck (H7)		0
+2	neck + planting	2		0		0			2
+2	neck + Moon	2		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			2
+2	neck + favourable	2		0	Pisces Aries Cancer Virgo Sagittarius	5			2
+2	neck + Venus	2		0	Libra	1			2
+2	neck + cold	2		0	Pisces Cancer Virgo Scorpio	4			2
+2	neck + dry	2		0	Aries Leo Virgo Sagittarius	4			2
+2	neck + Taurus	2		0		0	Taurus neck (H9, S1)		1
+2	throat + planting	2		0		0			2
+2	throat + Moon	2		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			2
+2	throat + favourable	2		0	Pisces Aries Cancer Virgo Sagittarius	5			2
+2	throat + Venus	2		0	Libra	1			2
+2	throat + cold	2		0	Pisces Cancer Virgo Scorpio	4			2
+2	throat + dry	2		0	Aries Leo Virgo Sagittarius	4			2
+2	throat + Taurus	2		0		0	Taurus throat (H7)		1
+2	planting + Moon	2		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9		Moon planting (H54b)	1
+2	planting + favourable	2		0	Pisces Aries Cancer Virgo Sagittarius	5	favourable planting (H54b)		1
+2	planting + Venus	2		0	Libra	1			2
+2	planting + cold	2		0	Pisces Cancer Virgo Scorpio	4			2
+2	planting + dry	2		0	Aries Leo Virgo Sagittarius	4			2
+2	planting + Taurus	2		0		0		Taurus planting (H54b)	1
+2	Moon + favourable	2	Pisces Aries Cancer Virgo Sagittarius	5	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9		Moon favourable (H53d, H54b)	1
+2	Moon + Venus	2	Libra	1	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon Venus (H53d, H67) | Venus Moon (H75b)		0
+2	Moon + cold	2	Pisces Cancer Virgo Scorpio	4	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon cold (H4c)		1
+2	Moon + dry	2	Aries Leo Virgo Sagittarius	4	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			2
+2	Moon + Taurus	2		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon Taurus (H54b, H6b)		1
+2	favourable + Venus	2		0	Pisces Aries Cancer Virgo Libra Sagittarius	6	Venus favourable (H53d, H57)		1
+2	favourable + cold	2	Pisces Cancer Virgo	3	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			2
+2	favourable + dry	2	Aries Virgo Sagittarius	3	Pisces Aries Cancer Leo Virgo Sagittarius	6			2
+2	favourable + Taurus	2		0	Pisces Aries Cancer Virgo Sagittarius	5	Taurus favourable (H54b)		1
+2	Venus + cold	2		0	Pisces Cancer Virgo Libra Scorpio	5	Venus cold (H4b)		1
+2	Venus + dry	2		0	Aries Leo Virgo Libra Sagittarius	5			2
+2	Venus + Taurus	2		0	Libra	1	Venus Taurus (H6a) | Taurus Venus (H75)		0
+2	cold + dry	2	Virgo	1	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7	cold dry (H4a, H5) | dry cold (G1)		0
+2	cold + Taurus	2		0	Pisces Cancer Virgo Scorpio	4		cold Taurus (H5) | Taurus cold (G1)	0
+2	dry + Taurus	2		0	Aries Leo Virgo Sagittarius	4	dry Taurus (H5) | Taurus dry (G1)		0
+3	May + neck + throat	6		0		0			6
+3	May + neck + planting	6		0		0			6
+3	May + neck + Moon	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + neck + favourable	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	May + neck + Venus	6		0	Libra	1			6
+3	May + neck + cold	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	May + neck + dry	6		0	Aries Leo Virgo Sagittarius	4			6
+3	May + neck + Taurus	6		0		0			6
+3	May + throat + planting	6		0		0			6
+3	May + throat + Moon	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + throat + favourable	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	May + throat + Venus	6		0	Libra	1			6
+3	May + throat + cold	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	May + throat + dry	6		0	Aries Leo Virgo Sagittarius	4			6
+3	May + throat + Taurus	6		0		0			6
+3	May + planting + Moon	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + planting + favourable	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	May + planting + Venus	6		0	Libra	1			6
+3	May + planting + cold	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	May + planting + dry	6		0	Aries Leo Virgo Sagittarius	4			6
+3	May + planting + Taurus	6		0		0			6
+3	May + Moon + favourable	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + Moon + Venus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + Moon + cold	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + Moon + dry	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + Moon + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	May + favourable + Venus	6		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			6
+3	May + favourable + cold	6		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			6
+3	May + favourable + dry	6		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			6
+3	May + favourable + Taurus	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	May + Venus + cold	6		0	Pisces Cancer Virgo Libra Scorpio	5			6
+3	May + Venus + dry	6		0	Aries Leo Virgo Libra Sagittarius	5			6
+3	May + Venus + Taurus	6		0	Libra	1			6
+3	May + cold + dry	6		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			6
+3	May + cold + Taurus	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	May + dry + Taurus	6		0	Aries Leo Virgo Sagittarius	4			6
+3	neck + throat + planting	6		0		0			6
+3	neck + throat + Moon	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + throat + favourable	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	neck + throat + Venus	6		0	Libra	1			6
+3	neck + throat + cold	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	neck + throat + dry	6		0	Aries Leo Virgo Sagittarius	4			6
+3	neck + throat + Taurus	6		0		0	Taurus neck throat (S1) | Taurus throat neck (H7)		4
+3	neck + planting + Moon	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + planting + favourable	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	neck + planting + Venus	6		0	Libra	1			6
+3	neck + planting + cold	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	neck + planting + dry	6		0	Aries Leo Virgo Sagittarius	4			6
+3	neck + planting + Taurus	6		0		0			6
+3	neck + Moon + favourable	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + Moon + Venus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + Moon + cold	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + Moon + dry	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + Moon + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	neck + favourable + Venus	6		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			6
+3	neck + favourable + cold	6		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			6
+3	neck + favourable + dry	6		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			6
+3	neck + favourable + Taurus	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	neck + Venus + cold	6		0	Pisces Cancer Virgo Libra Scorpio	5			6
+3	neck + Venus + dry	6		0	Aries Leo Virgo Libra Sagittarius	5			6
+3	neck + Venus + Taurus	6		0	Libra	1			6
+3	neck + cold + dry	6		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			6
+3	neck + cold + Taurus	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	neck + dry + Taurus	6		0	Aries Leo Virgo Sagittarius	4			6
+3	throat + planting + Moon	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	throat + planting + favourable	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	throat + planting + Venus	6		0	Libra	1			6
+3	throat + planting + cold	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	throat + planting + dry	6		0	Aries Leo Virgo Sagittarius	4			6
+3	throat + planting + Taurus	6		0		0			6
+3	throat + Moon + favourable	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	throat + Moon + Venus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	throat + Moon + cold	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	throat + Moon + dry	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	throat + Moon + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	throat + favourable + Venus	6		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			6
+3	throat + favourable + cold	6		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			6
+3	throat + favourable + dry	6		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			6
+3	throat + favourable + Taurus	6		0	Pisces Aries Cancer Virgo Sagittarius	5			6
+3	throat + Venus + cold	6		0	Pisces Cancer Virgo Libra Scorpio	5			6
+3	throat + Venus + dry	6		0	Aries Leo Virgo Libra Sagittarius	5			6
+3	throat + Venus + Taurus	6		0	Libra	1			6
+3	throat + cold + dry	6		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			6
+3	throat + cold + Taurus	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	throat + dry + Taurus	6		0	Aries Leo Virgo Sagittarius	4			6
+3	planting + Moon + favourable	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9		Moon favourable planting (H54b)	5
+3	planting + Moon + Venus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	planting + Moon + cold	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	planting + Moon + dry	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	planting + Moon + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9		Moon Taurus planting (H54b)	5
+3	planting + favourable + Venus	6		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			6
+3	planting + favourable + cold	6		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			6
+3	planting + favourable + dry	6		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			6
+3	planting + favourable + Taurus	6		0	Pisces Aries Cancer Virgo Sagittarius	5	Taurus favourable planting (H54b)		5
+3	planting + Venus + cold	6		0	Pisces Cancer Virgo Libra Scorpio	5			6
+3	planting + Venus + dry	6		0	Aries Leo Virgo Libra Sagittarius	5			6
+3	planting + Venus + Taurus	6		0	Libra	1			6
+3	planting + cold + dry	6		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			6
+3	planting + cold + Taurus	6		0	Pisces Cancer Virgo Scorpio	4			6
+3	planting + dry + Taurus	6		0	Aries Leo Virgo Sagittarius	4			6
+3	Moon + favourable + Venus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon Venus favourable (H53d)		5
+3	Moon + favourable + cold	6	Pisces Cancer Virgo	3	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + favourable + dry	6	Aries Virgo Sagittarius	3	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + favourable + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon Taurus favourable (H54b)		5
+3	Moon + Venus + cold	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + Venus + dry	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + Venus + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + cold + dry	6	Virgo	1	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + cold + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	Moon + dry + Taurus	6		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			6
+3	favourable + Venus + cold	6		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			6
+3	favourable + Venus + dry	6		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			6
+3	favourable + Venus + Taurus	6		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			6
+3	favourable + cold + dry	6	Virgo	1	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			6
+3	favourable + cold + Taurus	6		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			6
+3	favourable + dry + Taurus	6		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			6
+3	Venus + cold + dry	6		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			6
+3	Venus + cold + Taurus	6		0	Pisces Cancer Virgo Libra Scorpio	5			6
+3	Venus + dry + Taurus	6		0	Aries Leo Virgo Libra Sagittarius	5			6
+3	cold + dry + Taurus	6		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7	cold dry Taurus (H5) | Taurus dry cold (G1)		4
+4	May + neck + throat + planting	24		0		0			24
+4	May + neck + throat + Moon	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + throat + favourable	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	May + neck + throat + Venus	24		0	Libra	1			24
+4	May + neck + throat + cold	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	May + neck + throat + dry	24		0	Aries Leo Virgo Sagittarius	4			24
+4	May + neck + throat + Taurus	24		0		0			24
+4	May + neck + planting + Moon	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + planting + favourable	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	May + neck + planting + Venus	24		0	Libra	1			24
+4	May + neck + planting + cold	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	May + neck + planting + dry	24		0	Aries Leo Virgo Sagittarius	4			24
+4	May + neck + planting + Taurus	24		0		0			24
+4	May + neck + Moon + favourable	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + Moon + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + Moon + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + Moon + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + Moon + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + neck + favourable + Venus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	May + neck + favourable + cold	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	May + neck + favourable + dry	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	May + neck + favourable + Taurus	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	May + neck + Venus + cold	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	May + neck + Venus + dry	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	May + neck + Venus + Taurus	24		0	Libra	1			24
+4	May + neck + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	May + neck + cold + Taurus	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	May + neck + dry + Taurus	24		0	Aries Leo Virgo Sagittarius	4			24
+4	May + throat + planting + Moon	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + throat + planting + favourable	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	May + throat + planting + Venus	24		0	Libra	1			24
+4	May + throat + planting + cold	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	May + throat + planting + dry	24		0	Aries Leo Virgo Sagittarius	4			24
+4	May + throat + planting + Taurus	24		0		0			24
+4	May + throat + Moon + favourable	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + throat + Moon + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + throat + Moon + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + throat + Moon + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + throat + Moon + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + throat + favourable + Venus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	May + throat + favourable + cold	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	May + throat + favourable + dry	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	May + throat + favourable + Taurus	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	May + throat + Venus + cold	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	May + throat + Venus + dry	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	May + throat + Venus + Taurus	24		0	Libra	1			24
+4	May + throat + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	May + throat + cold + Taurus	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	May + throat + dry + Taurus	24		0	Aries Leo Virgo Sagittarius	4			24
+4	May + planting + Moon + favourable	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + planting + Moon + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + planting + Moon + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + planting + Moon + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + planting + Moon + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + planting + favourable + Venus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	May + planting + favourable + cold	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	May + planting + favourable + dry	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	May + planting + favourable + Taurus	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	May + planting + Venus + cold	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	May + planting + Venus + dry	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	May + planting + Venus + Taurus	24		0	Libra	1			24
+4	May + planting + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	May + planting + cold + Taurus	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	May + planting + dry + Taurus	24		0	Aries Leo Virgo Sagittarius	4			24
+4	May + Moon + favourable + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + favourable + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + favourable + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + favourable + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + Venus + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + Venus + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + Venus + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + cold + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + cold + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + Moon + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	May + favourable + Venus + cold	24		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			24
+4	May + favourable + Venus + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			24
+4	May + favourable + Venus + Taurus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	May + favourable + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	May + favourable + cold + Taurus	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	May + favourable + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	May + Venus + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			24
+4	May + Venus + cold + Taurus	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	May + Venus + dry + Taurus	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	May + cold + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	neck + throat + planting + Moon	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + throat + planting + favourable	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	neck + throat + planting + Venus	24		0	Libra	1			24
+4	neck + throat + planting + cold	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	neck + throat + planting + dry	24		0	Aries Leo Virgo Sagittarius	4			24
+4	neck + throat + planting + Taurus	24		0		0			24
+4	neck + throat + Moon + favourable	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + throat + Moon + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + throat + Moon + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + throat + Moon + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + throat + Moon + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + throat + favourable + Venus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	neck + throat + favourable + cold	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	neck + throat + favourable + dry	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	neck + throat + favourable + Taurus	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	neck + throat + Venus + cold	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	neck + throat + Venus + dry	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	neck + throat + Venus + Taurus	24		0	Libra	1			24
+4	neck + throat + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	neck + throat + cold + Taurus	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	neck + throat + dry + Taurus	24		0	Aries Leo Virgo Sagittarius	4			24
+4	neck + planting + Moon + favourable	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + planting + Moon + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + planting + Moon + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + planting + Moon + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + planting + Moon + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + planting + favourable + Venus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	neck + planting + favourable + cold	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	neck + planting + favourable + dry	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	neck + planting + favourable + Taurus	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	neck + planting + Venus + cold	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	neck + planting + Venus + dry	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	neck + planting + Venus + Taurus	24		0	Libra	1			24
+4	neck + planting + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	neck + planting + cold + Taurus	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	neck + planting + dry + Taurus	24		0	Aries Leo Virgo Sagittarius	4			24
+4	neck + Moon + favourable + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + favourable + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + favourable + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + favourable + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + Venus + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + Venus + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + Venus + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + cold + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + cold + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + Moon + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	neck + favourable + Venus + cold	24		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			24
+4	neck + favourable + Venus + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			24
+4	neck + favourable + Venus + Taurus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	neck + favourable + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	neck + favourable + cold + Taurus	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	neck + favourable + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	neck + Venus + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			24
+4	neck + Venus + cold + Taurus	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	neck + Venus + dry + Taurus	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	neck + cold + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	throat + planting + Moon + favourable	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + planting + Moon + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + planting + Moon + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + planting + Moon + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + planting + Moon + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + planting + favourable + Venus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	throat + planting + favourable + cold	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	throat + planting + favourable + dry	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	throat + planting + favourable + Taurus	24		0	Pisces Aries Cancer Virgo Sagittarius	5			24
+4	throat + planting + Venus + cold	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	throat + planting + Venus + dry	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	throat + planting + Venus + Taurus	24		0	Libra	1			24
+4	throat + planting + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	throat + planting + cold + Taurus	24		0	Pisces Cancer Virgo Scorpio	4			24
+4	throat + planting + dry + Taurus	24		0	Aries Leo Virgo Sagittarius	4			24
+4	throat + Moon + favourable + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + favourable + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + favourable + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + favourable + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + Venus + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + Venus + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + Venus + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + cold + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + cold + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + Moon + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	throat + favourable + Venus + cold	24		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			24
+4	throat + favourable + Venus + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			24
+4	throat + favourable + Venus + Taurus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	throat + favourable + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	throat + favourable + cold + Taurus	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	throat + favourable + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	throat + Venus + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			24
+4	throat + Venus + cold + Taurus	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	throat + Venus + dry + Taurus	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	throat + cold + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	planting + Moon + favourable + Venus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + favourable + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + favourable + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + favourable + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9	Moon Taurus favourable planting (H54b)		23
+4	planting + Moon + Venus + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + Venus + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + Venus + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + cold + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + cold + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + Moon + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	planting + favourable + Venus + cold	24		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			24
+4	planting + favourable + Venus + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			24
+4	planting + favourable + Venus + Taurus	24		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			24
+4	planting + favourable + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	planting + favourable + cold + Taurus	24		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			24
+4	planting + favourable + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			24
+4	planting + Venus + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			24
+4	planting + Venus + cold + Taurus	24		0	Pisces Cancer Virgo Libra Scorpio	5			24
+4	planting + Venus + dry + Taurus	24		0	Aries Leo Virgo Libra Sagittarius	5			24
+4	planting + cold + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	Moon + favourable + Venus + cold	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + favourable + Venus + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + favourable + Venus + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + favourable + cold + dry	24	Virgo	1	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + favourable + cold + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + favourable + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + Venus + cold + dry	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + Venus + cold + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + Venus + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	Moon + cold + dry + Taurus	24		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			24
+4	favourable + Venus + cold + dry	24		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			24
+4	favourable + Venus + cold + Taurus	24		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			24
+4	favourable + Venus + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			24
+4	favourable + cold + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			24
+4	Venus + cold + dry + Taurus	24		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			24
+5	May + neck + throat + planting + Moon	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + throat + planting + favourable	120		0	Pisces Aries Cancer Virgo Sagittarius	5			120
+5	May + neck + throat + planting + Venus	120		0	Libra	1			120
+5	May + neck + throat + planting + cold	120		0	Pisces Cancer Virgo Scorpio	4			120
+5	May + neck + throat + planting + dry	120		0	Aries Leo Virgo Sagittarius	4			120
+5	May + neck + throat + planting + Taurus	120		0		0			120
+5	May + neck + throat + Moon + favourable	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + throat + Moon + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + throat + Moon + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + throat + Moon + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + throat + Moon + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + throat + favourable + Venus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	May + neck + throat + favourable + cold	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	May + neck + throat + favourable + dry	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	May + neck + throat + favourable + Taurus	120		0	Pisces Aries Cancer Virgo Sagittarius	5			120
+5	May + neck + throat + Venus + cold	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	May + neck + throat + Venus + dry	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	May + neck + throat + Venus + Taurus	120		0	Libra	1			120
+5	May + neck + throat + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + neck + throat + cold + Taurus	120		0	Pisces Cancer Virgo Scorpio	4			120
+5	May + neck + throat + dry + Taurus	120		0	Aries Leo Virgo Sagittarius	4			120
+5	May + neck + planting + Moon + favourable	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + planting + Moon + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + planting + Moon + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + planting + Moon + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + planting + Moon + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + planting + favourable + Venus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	May + neck + planting + favourable + cold	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	May + neck + planting + favourable + dry	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	May + neck + planting + favourable + Taurus	120		0	Pisces Aries Cancer Virgo Sagittarius	5			120
+5	May + neck + planting + Venus + cold	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	May + neck + planting + Venus + dry	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	May + neck + planting + Venus + Taurus	120		0	Libra	1			120
+5	May + neck + planting + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + neck + planting + cold + Taurus	120		0	Pisces Cancer Virgo Scorpio	4			120
+5	May + neck + planting + dry + Taurus	120		0	Aries Leo Virgo Sagittarius	4			120
+5	May + neck + Moon + favourable + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + favourable + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + favourable + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + favourable + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + Moon + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + neck + favourable + Venus + cold	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	May + neck + favourable + Venus + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	May + neck + favourable + Venus + Taurus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	May + neck + favourable + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + neck + favourable + cold + Taurus	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	May + neck + favourable + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	May + neck + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	May + neck + Venus + cold + Taurus	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	May + neck + Venus + dry + Taurus	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	May + neck + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + throat + planting + Moon + favourable	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + planting + Moon + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + planting + Moon + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + planting + Moon + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + planting + Moon + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + planting + favourable + Venus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	May + throat + planting + favourable + cold	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	May + throat + planting + favourable + dry	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	May + throat + planting + favourable + Taurus	120		0	Pisces Aries Cancer Virgo Sagittarius	5			120
+5	May + throat + planting + Venus + cold	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	May + throat + planting + Venus + dry	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	May + throat + planting + Venus + Taurus	120		0	Libra	1			120
+5	May + throat + planting + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + throat + planting + cold + Taurus	120		0	Pisces Cancer Virgo Scorpio	4			120
+5	May + throat + planting + dry + Taurus	120		0	Aries Leo Virgo Sagittarius	4			120
+5	May + throat + Moon + favourable + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + favourable + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + favourable + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + favourable + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + Moon + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + throat + favourable + Venus + cold	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	May + throat + favourable + Venus + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	May + throat + favourable + Venus + Taurus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	May + throat + favourable + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + throat + favourable + cold + Taurus	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	May + throat + favourable + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	May + throat + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	May + throat + Venus + cold + Taurus	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	May + throat + Venus + dry + Taurus	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	May + throat + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + planting + Moon + favourable + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + favourable + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + favourable + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + favourable + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + Moon + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + planting + favourable + Venus + cold	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	May + planting + favourable + Venus + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	May + planting + favourable + Venus + Taurus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	May + planting + favourable + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + planting + favourable + cold + Taurus	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	May + planting + favourable + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	May + planting + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	May + planting + Venus + cold + Taurus	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	May + planting + Venus + dry + Taurus	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	May + planting + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + Moon + favourable + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + favourable + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + favourable + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + favourable + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + favourable + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + favourable + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + Venus + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + Venus + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + Venus + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + Moon + cold + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	May + favourable + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	May + favourable + Venus + cold + Taurus	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	May + favourable + Venus + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	May + favourable + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	May + Venus + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	neck + throat + planting + Moon + favourable	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + planting + Moon + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + planting + Moon + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + planting + Moon + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + planting + Moon + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + planting + favourable + Venus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	neck + throat + planting + favourable + cold	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	neck + throat + planting + favourable + dry	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	neck + throat + planting + favourable + Taurus	120		0	Pisces Aries Cancer Virgo Sagittarius	5			120
+5	neck + throat + planting + Venus + cold	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	neck + throat + planting + Venus + dry	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	neck + throat + planting + Venus + Taurus	120		0	Libra	1			120
+5	neck + throat + planting + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	neck + throat + planting + cold + Taurus	120		0	Pisces Cancer Virgo Scorpio	4			120
+5	neck + throat + planting + dry + Taurus	120		0	Aries Leo Virgo Sagittarius	4			120
+5	neck + throat + Moon + favourable + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + favourable + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + favourable + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + favourable + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + Moon + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + throat + favourable + Venus + cold	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	neck + throat + favourable + Venus + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	neck + throat + favourable + Venus + Taurus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	neck + throat + favourable + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	neck + throat + favourable + cold + Taurus	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	neck + throat + favourable + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	neck + throat + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	neck + throat + Venus + cold + Taurus	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	neck + throat + Venus + dry + Taurus	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	neck + throat + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	neck + planting + Moon + favourable + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + favourable + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + favourable + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + favourable + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + Moon + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + planting + favourable + Venus + cold	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	neck + planting + favourable + Venus + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	neck + planting + favourable + Venus + Taurus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	neck + planting + favourable + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	neck + planting + favourable + cold + Taurus	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	neck + planting + favourable + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	neck + planting + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	neck + planting + Venus + cold + Taurus	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	neck + planting + Venus + dry + Taurus	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	neck + planting + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	neck + Moon + favourable + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + favourable + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + favourable + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + favourable + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + favourable + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + favourable + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + Venus + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + Venus + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + Venus + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + Moon + cold + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	neck + favourable + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	neck + favourable + Venus + cold + Taurus	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	neck + favourable + Venus + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	neck + favourable + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	neck + Venus + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	throat + planting + Moon + favourable + Venus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + favourable + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + favourable + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + favourable + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + Moon + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + planting + favourable + Venus + cold	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	throat + planting + favourable + Venus + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	throat + planting + favourable + Venus + Taurus	120		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			120
+5	throat + planting + favourable + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	throat + planting + favourable + cold + Taurus	120		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			120
+5	throat + planting + favourable + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			120
+5	throat + planting + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	throat + planting + Venus + cold + Taurus	120		0	Pisces Cancer Virgo Libra Scorpio	5			120
+5	throat + planting + Venus + dry + Taurus	120		0	Aries Leo Virgo Libra Sagittarius	5			120
+5	throat + planting + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	throat + Moon + favourable + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + favourable + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + favourable + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + favourable + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + favourable + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + favourable + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + Venus + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + Venus + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + Venus + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + Moon + cold + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	throat + favourable + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	throat + favourable + Venus + cold + Taurus	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	throat + favourable + Venus + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	throat + favourable + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	throat + Venus + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	planting + Moon + favourable + Venus + cold	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + favourable + Venus + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + favourable + Venus + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + favourable + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + favourable + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + favourable + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + Venus + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + Venus + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + Venus + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + Moon + cold + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	planting + favourable + Venus + cold + dry	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	planting + favourable + Venus + cold + Taurus	120		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			120
+5	planting + favourable + Venus + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			120
+5	planting + favourable + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			120
+5	planting + Venus + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+5	Moon + favourable + Venus + cold + dry	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	Moon + favourable + Venus + cold + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	Moon + favourable + Venus + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	Moon + favourable + cold + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	Moon + Venus + cold + dry + Taurus	120		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			120
+5	favourable + Venus + cold + dry + Taurus	120		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			120
+6	May + neck + throat + planting + Moon + favourable	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + planting + Moon + Venus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + planting + Moon + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + planting + Moon + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + planting + Moon + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + planting + favourable + Venus	720		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			720
+6	May + neck + throat + planting + favourable + cold	720		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			720
+6	May + neck + throat + planting + favourable + dry	720		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			720
+6	May + neck + throat + planting + favourable + Taurus	720		0	Pisces Aries Cancer Virgo Sagittarius	5			720
+6	May + neck + throat + planting + Venus + cold	720		0	Pisces Cancer Virgo Libra Scorpio	5			720
+6	May + neck + throat + planting + Venus + dry	720		0	Aries Leo Virgo Libra Sagittarius	5			720
+6	May + neck + throat + planting + Venus + Taurus	720		0	Libra	1			720
+6	May + neck + throat + planting + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + neck + throat + planting + cold + Taurus	720		0	Pisces Cancer Virgo Scorpio	4			720
+6	May + neck + throat + planting + dry + Taurus	720		0	Aries Leo Virgo Sagittarius	4			720
+6	May + neck + throat + Moon + favourable + Venus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + favourable + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + favourable + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + favourable + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + Moon + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + throat + favourable + Venus + cold	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	May + neck + throat + favourable + Venus + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	May + neck + throat + favourable + Venus + Taurus	720		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			720
+6	May + neck + throat + favourable + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + neck + throat + favourable + cold + Taurus	720		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			720
+6	May + neck + throat + favourable + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			720
+6	May + neck + throat + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + neck + throat + Venus + cold + Taurus	720		0	Pisces Cancer Virgo Libra Scorpio	5			720
+6	May + neck + throat + Venus + dry + Taurus	720		0	Aries Leo Virgo Libra Sagittarius	5			720
+6	May + neck + throat + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + neck + planting + Moon + favourable + Venus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + favourable + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + favourable + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + favourable + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + Moon + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + planting + favourable + Venus + cold	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	May + neck + planting + favourable + Venus + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	May + neck + planting + favourable + Venus + Taurus	720		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			720
+6	May + neck + planting + favourable + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + neck + planting + favourable + cold + Taurus	720		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			720
+6	May + neck + planting + favourable + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			720
+6	May + neck + planting + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + neck + planting + Venus + cold + Taurus	720		0	Pisces Cancer Virgo Libra Scorpio	5			720
+6	May + neck + planting + Venus + dry + Taurus	720		0	Aries Leo Virgo Libra Sagittarius	5			720
+6	May + neck + planting + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + neck + Moon + favourable + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + favourable + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + favourable + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + favourable + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + favourable + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + favourable + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + Moon + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + neck + favourable + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + neck + favourable + Venus + cold + Taurus	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	May + neck + favourable + Venus + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	May + neck + favourable + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + neck + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + throat + planting + Moon + favourable + Venus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + favourable + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + favourable + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + favourable + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + Moon + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + planting + favourable + Venus + cold	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	May + throat + planting + favourable + Venus + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	May + throat + planting + favourable + Venus + Taurus	720		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			720
+6	May + throat + planting + favourable + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + throat + planting + favourable + cold + Taurus	720		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			720
+6	May + throat + planting + favourable + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			720
+6	May + throat + planting + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + throat + planting + Venus + cold + Taurus	720		0	Pisces Cancer Virgo Libra Scorpio	5			720
+6	May + throat + planting + Venus + dry + Taurus	720		0	Aries Leo Virgo Libra Sagittarius	5			720
+6	May + throat + planting + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + throat + Moon + favourable + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + favourable + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + favourable + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + favourable + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + favourable + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + favourable + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + Moon + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + throat + favourable + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + throat + favourable + Venus + cold + Taurus	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	May + throat + favourable + Venus + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	May + throat + favourable + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + throat + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + planting + Moon + favourable + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + favourable + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + favourable + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + favourable + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + favourable + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + favourable + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + Moon + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + planting + favourable + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + planting + favourable + Venus + cold + Taurus	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	May + planting + favourable + Venus + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	May + planting + favourable + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	May + planting + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	May + Moon + favourable + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + Moon + favourable + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + Moon + favourable + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + Moon + favourable + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + Moon + Venus + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	May + favourable + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	neck + throat + planting + Moon + favourable + Venus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + favourable + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + favourable + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + favourable + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + Moon + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + planting + favourable + Venus + cold	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	neck + throat + planting + favourable + Venus + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	neck + throat + planting + favourable + Venus + Taurus	720		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			720
+6	neck + throat + planting + favourable + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	neck + throat + planting + favourable + cold + Taurus	720		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			720
+6	neck + throat + planting + favourable + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			720
+6	neck + throat + planting + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	neck + throat + planting + Venus + cold + Taurus	720		0	Pisces Cancer Virgo Libra Scorpio	5			720
+6	neck + throat + planting + Venus + dry + Taurus	720		0	Aries Leo Virgo Libra Sagittarius	5			720
+6	neck + throat + planting + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	neck + throat + Moon + favourable + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + favourable + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + favourable + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + favourable + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + favourable + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + favourable + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + Moon + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + throat + favourable + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	neck + throat + favourable + Venus + cold + Taurus	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	neck + throat + favourable + Venus + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	neck + throat + favourable + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	neck + throat + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	neck + planting + Moon + favourable + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + favourable + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + favourable + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + favourable + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + favourable + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + favourable + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + Moon + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + planting + favourable + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	neck + planting + favourable + Venus + cold + Taurus	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	neck + planting + favourable + Venus + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	neck + planting + favourable + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	neck + planting + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	neck + Moon + favourable + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + Moon + favourable + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + Moon + favourable + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + Moon + favourable + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + Moon + Venus + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	neck + favourable + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	throat + planting + Moon + favourable + Venus + cold	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + favourable + Venus + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + favourable + Venus + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + favourable + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + favourable + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + favourable + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + Moon + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + planting + favourable + Venus + cold + dry	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	throat + planting + favourable + Venus + cold + Taurus	720		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			720
+6	throat + planting + favourable + Venus + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			720
+6	throat + planting + favourable + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			720
+6	throat + planting + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	throat + Moon + favourable + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + Moon + favourable + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + Moon + favourable + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + Moon + favourable + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + Moon + Venus + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	throat + favourable + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	planting + Moon + favourable + Venus + cold + dry	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	planting + Moon + favourable + Venus + cold + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	planting + Moon + favourable + Venus + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	planting + Moon + favourable + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	planting + Moon + Venus + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+6	planting + favourable + Venus + cold + dry + Taurus	720		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			720
+6	Moon + favourable + Venus + cold + dry + Taurus	720		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			720
+7	May + neck + throat + planting + Moon + favourable + Venus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + favourable + cold	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + favourable + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + favourable + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + Venus + cold	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + Venus + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + Venus + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + Moon + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + planting + favourable + Venus + cold	5040		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			5040
+7	May + neck + throat + planting + favourable + Venus + dry	5040		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			5040
+7	May + neck + throat + planting + favourable + Venus + Taurus	5040		0	Pisces Aries Cancer Virgo Libra Sagittarius	6			5040
+7	May + neck + throat + planting + favourable + cold + dry	5040		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			5040
+7	May + neck + throat + planting + favourable + cold + Taurus	5040		0	Pisces Aries Cancer Virgo Scorpio Sagittarius	6			5040
+7	May + neck + throat + planting + favourable + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Sagittarius	6			5040
+7	May + neck + throat + planting + Venus + cold + dry	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + neck + throat + planting + Venus + cold + Taurus	5040		0	Pisces Cancer Virgo Libra Scorpio	5			5040
+7	May + neck + throat + planting + Venus + dry + Taurus	5040		0	Aries Leo Virgo Libra Sagittarius	5			5040
+7	May + neck + throat + planting + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			5040
+7	May + neck + throat + Moon + favourable + Venus + cold	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + favourable + Venus + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + favourable + Venus + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + favourable + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + favourable + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + favourable + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + Moon + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + throat + favourable + Venus + cold + dry	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + neck + throat + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			5040
+7	May + neck + throat + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			5040
+7	May + neck + throat + favourable + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			5040
+7	May + neck + throat + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + neck + planting + Moon + favourable + Venus + cold	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + favourable + Venus + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + favourable + Venus + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + favourable + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + favourable + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + favourable + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + Moon + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + planting + favourable + Venus + cold + dry	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + neck + planting + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			5040
+7	May + neck + planting + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			5040
+7	May + neck + planting + favourable + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			5040
+7	May + neck + planting + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + neck + Moon + favourable + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + Moon + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + Moon + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + Moon + favourable + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + Moon + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + neck + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + throat + planting + Moon + favourable + Venus + cold	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + favourable + Venus + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + favourable + Venus + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + favourable + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + favourable + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + favourable + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + Moon + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + planting + favourable + Venus + cold + dry	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + throat + planting + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			5040
+7	May + throat + planting + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			5040
+7	May + throat + planting + favourable + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			5040
+7	May + throat + planting + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + throat + Moon + favourable + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + Moon + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + Moon + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + Moon + favourable + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + Moon + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + throat + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + planting + Moon + favourable + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + planting + Moon + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + planting + Moon + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + planting + Moon + favourable + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + planting + Moon + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	May + planting + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	May + Moon + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + favourable + Venus + cold	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + favourable + Venus + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + favourable + Venus + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + favourable + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + favourable + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + favourable + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + Moon + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + planting + favourable + Venus + cold + dry	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	neck + throat + planting + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			5040
+7	neck + throat + planting + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			5040
+7	neck + throat + planting + favourable + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			5040
+7	neck + throat + planting + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	neck + throat + Moon + favourable + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + Moon + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + Moon + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + Moon + favourable + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + Moon + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + throat + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	neck + planting + Moon + favourable + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + planting + Moon + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + planting + Moon + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + planting + Moon + favourable + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + planting + Moon + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	neck + planting + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	neck + Moon + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	throat + planting + Moon + favourable + Venus + cold + dry	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	throat + planting + Moon + favourable + Venus + cold + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	throat + planting + Moon + favourable + Venus + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	throat + planting + Moon + favourable + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	throat + planting + Moon + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	throat + planting + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			5040
+7	throat + Moon + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+7	planting + Moon + favourable + Venus + cold + dry + Taurus	5040		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			5040
+8	May + neck + throat + planting + Moon + favourable + Venus + cold	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + favourable + Venus + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + favourable + Venus + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + favourable + cold + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + favourable + cold + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + favourable + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + Venus + cold + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + Venus + cold + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + Venus + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + Moon + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + planting + favourable + Venus + cold + dry	40320		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			40320
+8	May + neck + throat + planting + favourable + Venus + cold + Taurus	40320		0	Pisces Aries Cancer Virgo Libra Scorpio Sagittarius	7			40320
+8	May + neck + throat + planting + favourable + Venus + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Libra Sagittarius	7			40320
+8	May + neck + throat + planting + favourable + cold + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Scorpio Sagittarius	7			40320
+8	May + neck + throat + planting + Venus + cold + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			40320
+8	May + neck + throat + Moon + favourable + Venus + cold + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + Moon + favourable + Venus + cold + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + Moon + favourable + Venus + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + Moon + favourable + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + Moon + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + throat + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			40320
+8	May + neck + planting + Moon + favourable + Venus + cold + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + planting + Moon + favourable + Venus + cold + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + planting + Moon + favourable + Venus + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + planting + Moon + favourable + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + planting + Moon + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + neck + planting + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			40320
+8	May + neck + Moon + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + throat + planting + Moon + favourable + Venus + cold + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + throat + planting + Moon + favourable + Venus + cold + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + throat + planting + Moon + favourable + Venus + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + throat + planting + Moon + favourable + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + throat + planting + Moon + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + throat + planting + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			40320
+8	May + throat + Moon + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	May + planting + Moon + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + throat + planting + Moon + favourable + Venus + cold + dry	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + throat + planting + Moon + favourable + Venus + cold + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + throat + planting + Moon + favourable + Venus + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + throat + planting + Moon + favourable + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + throat + planting + Moon + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + throat + planting + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			40320
+8	neck + throat + Moon + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	neck + planting + Moon + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+8	throat + planting + Moon + favourable + Venus + cold + dry + Taurus	40320		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			40320
+9	May + neck + throat + planting + Moon + favourable + Venus + cold + dry	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + neck + throat + planting + Moon + favourable + Venus + cold + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + neck + throat + planting + Moon + favourable + Venus + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + neck + throat + planting + Moon + favourable + cold + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + neck + throat + planting + Moon + Venus + cold + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + neck + throat + planting + favourable + Venus + cold + dry + Taurus	362880		0	Pisces Aries Cancer Leo Virgo Libra Scorpio Sagittarius	8			362880
+9	May + neck + throat + Moon + favourable + Venus + cold + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + neck + planting + Moon + favourable + Venus + cold + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	May + throat + planting + Moon + favourable + Venus + cold + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+9	neck + throat + planting + Moon + favourable + Venus + cold + dry + Taurus	362880		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			362880
+10	May + neck + throat + planting + Moon + favourable + Venus + cold + dry + Taurus	3628800		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	9			3628800

@@ -1,0 +1,13 @@
+mapping	compound	doubtful	starP	scope	candidates	kept	exits	self	changes	walls	top19	directed_glides_plus_walls	all24	top24
+union	CK	omit	1	five named validation	476	448	413	15	1306	1186	1182	1237	1243	1248
+union	CK	omit	1	fourteen discovery leave-one-page-out	5344	4997	4578	156	16376	14447	15223	15402	15518	15829
+table	CK	omit	1	five named validation	476	347	318	13	975	878	887	924	929	940
+table	CK	omit	1	fourteen discovery leave-one-page-out	5344	4408	4020	146	14099	12360	13076	13241	13349	13627
+union	C	omit	1	five named validation	476	448	413	15	1282	1160	1158	1221	1227	1236
+union	C	omit	1	fourteen discovery leave-one-page-out	5344	4997	4578	156	16154	14094	14937	15196	15312	15632
+union	CK	split	1	five named validation	483	460	423	15	1329	1206	1201	1259	1265	1270
+union	CK	split	1	fourteen discovery leave-one-page-out	5452	5194	4732	158	16726	14749	15541	15733	15849	16165
+union	CK	join	1	five named validation	476	453	418	15	1334	1210	1205	1263	1269	1284
+union	CK	join	1	fourteen discovery leave-one-page-out	5344	5087	4662	163	16800	14785	15616	15769	15887	16211
+union	CK	omit	0	five named validation	476	448	413	15	1306	1186	1182	1237	1243	1248
+union	CK	omit	0	fourteen discovery leave-one-page-out	5275	4936	4525	153	16192	14277	15053	15230	15346	15639

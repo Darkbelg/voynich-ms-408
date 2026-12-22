@@ -1,0 +1,7 @@
+# Does the following shape still matter within a row?
+
+I picked two common environments from the earlier reader packet after looking at the frequencies there. In uninterrupted ▲ _ ◆ the middle was △ in 211 of 906 cases with either △ or ■. In ▲ _ ● it was △ in 24 of 2,626. Test the direction in the 66 other scans. These scans are already familiar from tests of passage openings, including ▲ _ ◆. This contrast is exploratory.
+
+For each physical body row, look for both environments inside the same indexed segment. Skip locations where there is a gap on either side of the middle, any of the three signs is doubtful or the ink numbers overlap within a triple. Use the book's row map. Keep both sites in the same class relative to the preceding row, using the earlier 60-pixel margin. Treat a first row separately, exclude borderline positions, and do not count a pair if the two triples share ink. Take the nearest eligible pair per row by horizontal distance without using which middle is which. Count △ before ◆ paired with ■ before ● against the reverse. Include ties in reporting. Check whether △ is always the one farther right. Also report raw counts and check the same comparison with any identical left neighbour. Compare a scan of a pair and an exception if possible.
+
+The purpose is to test a simple location-only explanation. A preference tied to the next shape can reflect different signs, different forms of one sign chosen for ease of joining, or editorial divisions of the same low strokes. No sounds are being proposed.

@@ -1,0 +1,337 @@
+unit	strict	system	layout	planet	query	expected	matches
+index	1	xii	123	Venus	vervain	Taurus1 Gemini2 Virgo3 Libra1	
+index	1	xii	123	Venus	shared	Taurus1 Gemini2 Virgo3 Libra1	
+index	1	xii	123	Mercury	vervain	Taurus2 Gemini1 Virgo1 Libra3	
+index	1	xii	123	Mercury	shared	Taurus2 Gemini1 Virgo1 Libra3	Virgo1
+index	1	xi	123	Venus	vervain	Aries3 Cancer1 Virgo2 Scorpio3	
+index	1	xi	123	Venus	shared	Aries3 Cancer1 Virgo2 Scorpio3	
+index	1	xi	123	Mercury	vervain	Taurus1 Cancer2 Virgo3 Sagittarius1	
+index	1	xi	123	Mercury	shared	Taurus1 Cancer2 Virgo3 Sagittarius1	
+index	1	xii	132	Venus	vervain	Taurus1 Gemini3 Virgo2 Libra1	
+index	1	xii	132	Venus	shared	Taurus1 Gemini3 Virgo2 Libra1	
+index	1	xii	132	Mercury	vervain	Taurus3 Gemini1 Virgo1 Libra2	
+index	1	xii	132	Mercury	shared	Taurus3 Gemini1 Virgo1 Libra2	Virgo1
+index	1	xi	132	Venus	vervain	Aries2 Cancer1 Virgo3 Scorpio2	
+index	1	xi	132	Venus	shared	Aries2 Cancer1 Virgo3 Scorpio2	
+index	1	xi	132	Mercury	vervain	Taurus1 Cancer3 Virgo2 Sagittarius1	Cancer3
+index	1	xi	132	Mercury	shared	Taurus1 Cancer3 Virgo2 Sagittarius1	
+index	1	xii	213	Venus	vervain	Taurus2 Gemini1 Virgo3 Libra2	
+index	1	xii	213	Venus	shared	Taurus2 Gemini1 Virgo3 Libra2	
+index	1	xii	213	Mercury	vervain	Taurus1 Gemini2 Virgo2 Libra3	
+index	1	xii	213	Mercury	shared	Taurus1 Gemini2 Virgo2 Libra3	
+index	1	xi	213	Venus	vervain	Aries3 Cancer2 Virgo1 Scorpio3	
+index	1	xi	213	Venus	shared	Aries3 Cancer2 Virgo1 Scorpio3	Virgo1
+index	1	xi	213	Mercury	vervain	Taurus2 Cancer1 Virgo3 Sagittarius2	
+index	1	xi	213	Mercury	shared	Taurus2 Cancer1 Virgo3 Sagittarius2	
+index	1	xii	231	Venus	vervain	Taurus2 Gemini3 Virgo1 Libra2	
+index	1	xii	231	Venus	shared	Taurus2 Gemini3 Virgo1 Libra2	Virgo1
+index	1	xii	231	Mercury	vervain	Taurus3 Gemini2 Virgo2 Libra1	
+index	1	xii	231	Mercury	shared	Taurus3 Gemini2 Virgo2 Libra1	
+index	1	xi	231	Venus	vervain	Aries1 Cancer2 Virgo3 Scorpio1	
+index	1	xi	231	Venus	shared	Aries1 Cancer2 Virgo3 Scorpio1	
+index	1	xi	231	Mercury	vervain	Taurus2 Cancer3 Virgo1 Sagittarius2	Cancer3
+index	1	xi	231	Mercury	shared	Taurus2 Cancer3 Virgo1 Sagittarius2	Virgo1
+index	1	xii	312	Venus	vervain	Taurus3 Gemini1 Virgo2 Libra3	
+index	1	xii	312	Venus	shared	Taurus3 Gemini1 Virgo2 Libra3	
+index	1	xii	312	Mercury	vervain	Taurus1 Gemini3 Virgo3 Libra2	
+index	1	xii	312	Mercury	shared	Taurus1 Gemini3 Virgo3 Libra2	
+index	1	xi	312	Venus	vervain	Aries2 Cancer3 Virgo1 Scorpio2	Cancer3
+index	1	xi	312	Venus	shared	Aries2 Cancer3 Virgo1 Scorpio2	Virgo1
+index	1	xi	312	Mercury	vervain	Taurus3 Cancer1 Virgo2 Sagittarius3	
+index	1	xi	312	Mercury	shared	Taurus3 Cancer1 Virgo2 Sagittarius3	
+index	1	xii	321	Venus	vervain	Taurus3 Gemini2 Virgo1 Libra3	
+index	1	xii	321	Venus	shared	Taurus3 Gemini2 Virgo1 Libra3	Virgo1
+index	1	xii	321	Mercury	vervain	Taurus2 Gemini3 Virgo3 Libra1	
+index	1	xii	321	Mercury	shared	Taurus2 Gemini3 Virgo3 Libra1	
+index	1	xi	321	Venus	vervain	Aries1 Cancer3 Virgo2 Scorpio1	Cancer3
+index	1	xi	321	Venus	shared	Aries1 Cancer3 Virgo2 Scorpio1	
+index	1	xi	321	Mercury	vervain	Taurus3 Cancer2 Virgo1 Sagittarius3	
+index	1	xi	321	Mercury	shared	Taurus3 Cancer2 Virgo1 Sagittarius3	Virgo1
+index	1	xii	000	Venus	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+index	1	xii	000	Venus	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+index	1	xii	000	Mercury	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+index	1	xii	000	Mercury	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+index	1	xi	000	Venus	vervain	Aries0 Cancer0 Virgo0 Scorpio0	Cancer0
+index	1	xi	000	Venus	shared	Aries0 Cancer0 Virgo0 Scorpio0	Virgo0
+index	1	xi	000	Mercury	vervain	Taurus0 Cancer0 Virgo0 Sagittarius0	Cancer0
+index	1	xi	000	Mercury	shared	Taurus0 Cancer0 Virgo0 Sagittarius0	Virgo0
+index	0	xii	123	Venus	vervain	Taurus1 Gemini2 Virgo3 Libra1	
+index	0	xii	123	Venus	shared	Taurus1 Gemini2 Virgo3 Libra1	
+index	0	xii	123	Mercury	vervain	Taurus2 Gemini1 Virgo1 Libra3	
+index	0	xii	123	Mercury	shared	Taurus2 Gemini1 Virgo1 Libra3	Virgo1
+index	0	xi	123	Venus	vervain	Aries3 Cancer1 Virgo2 Scorpio3	
+index	0	xi	123	Venus	shared	Aries3 Cancer1 Virgo2 Scorpio3	
+index	0	xi	123	Mercury	vervain	Taurus1 Cancer2 Virgo3 Sagittarius1	
+index	0	xi	123	Mercury	shared	Taurus1 Cancer2 Virgo3 Sagittarius1	
+index	0	xii	132	Venus	vervain	Taurus1 Gemini3 Virgo2 Libra1	
+index	0	xii	132	Venus	shared	Taurus1 Gemini3 Virgo2 Libra1	
+index	0	xii	132	Mercury	vervain	Taurus3 Gemini1 Virgo1 Libra2	
+index	0	xii	132	Mercury	shared	Taurus3 Gemini1 Virgo1 Libra2	Virgo1
+index	0	xi	132	Venus	vervain	Aries2 Cancer1 Virgo3 Scorpio2	
+index	0	xi	132	Venus	shared	Aries2 Cancer1 Virgo3 Scorpio2	
+index	0	xi	132	Mercury	vervain	Taurus1 Cancer3 Virgo2 Sagittarius1	Cancer3
+index	0	xi	132	Mercury	shared	Taurus1 Cancer3 Virgo2 Sagittarius1	
+index	0	xii	213	Venus	vervain	Taurus2 Gemini1 Virgo3 Libra2	
+index	0	xii	213	Venus	shared	Taurus2 Gemini1 Virgo3 Libra2	
+index	0	xii	213	Mercury	vervain	Taurus1 Gemini2 Virgo2 Libra3	
+index	0	xii	213	Mercury	shared	Taurus1 Gemini2 Virgo2 Libra3	
+index	0	xi	213	Venus	vervain	Aries3 Cancer2 Virgo1 Scorpio3	
+index	0	xi	213	Venus	shared	Aries3 Cancer2 Virgo1 Scorpio3	Virgo1
+index	0	xi	213	Mercury	vervain	Taurus2 Cancer1 Virgo3 Sagittarius2	
+index	0	xi	213	Mercury	shared	Taurus2 Cancer1 Virgo3 Sagittarius2	
+index	0	xii	231	Venus	vervain	Taurus2 Gemini3 Virgo1 Libra2	
+index	0	xii	231	Venus	shared	Taurus2 Gemini3 Virgo1 Libra2	Virgo1
+index	0	xii	231	Mercury	vervain	Taurus3 Gemini2 Virgo2 Libra1	
+index	0	xii	231	Mercury	shared	Taurus3 Gemini2 Virgo2 Libra1	
+index	0	xi	231	Venus	vervain	Aries1 Cancer2 Virgo3 Scorpio1	
+index	0	xi	231	Venus	shared	Aries1 Cancer2 Virgo3 Scorpio1	
+index	0	xi	231	Mercury	vervain	Taurus2 Cancer3 Virgo1 Sagittarius2	Cancer3
+index	0	xi	231	Mercury	shared	Taurus2 Cancer3 Virgo1 Sagittarius2	Virgo1
+index	0	xii	312	Venus	vervain	Taurus3 Gemini1 Virgo2 Libra3	
+index	0	xii	312	Venus	shared	Taurus3 Gemini1 Virgo2 Libra3	
+index	0	xii	312	Mercury	vervain	Taurus1 Gemini3 Virgo3 Libra2	
+index	0	xii	312	Mercury	shared	Taurus1 Gemini3 Virgo3 Libra2	
+index	0	xi	312	Venus	vervain	Aries2 Cancer3 Virgo1 Scorpio2	Cancer3
+index	0	xi	312	Venus	shared	Aries2 Cancer3 Virgo1 Scorpio2	Virgo1
+index	0	xi	312	Mercury	vervain	Taurus3 Cancer1 Virgo2 Sagittarius3	
+index	0	xi	312	Mercury	shared	Taurus3 Cancer1 Virgo2 Sagittarius3	
+index	0	xii	321	Venus	vervain	Taurus3 Gemini2 Virgo1 Libra3	
+index	0	xii	321	Venus	shared	Taurus3 Gemini2 Virgo1 Libra3	Virgo1
+index	0	xii	321	Mercury	vervain	Taurus2 Gemini3 Virgo3 Libra1	
+index	0	xii	321	Mercury	shared	Taurus2 Gemini3 Virgo3 Libra1	
+index	0	xi	321	Venus	vervain	Aries1 Cancer3 Virgo2 Scorpio1	Cancer3
+index	0	xi	321	Venus	shared	Aries1 Cancer3 Virgo2 Scorpio1	
+index	0	xi	321	Mercury	vervain	Taurus3 Cancer2 Virgo1 Sagittarius3	
+index	0	xi	321	Mercury	shared	Taurus3 Cancer2 Virgo1 Sagittarius3	Virgo1
+index	0	xii	000	Venus	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+index	0	xii	000	Venus	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+index	0	xii	000	Mercury	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+index	0	xii	000	Mercury	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+index	0	xi	000	Venus	vervain	Aries0 Cancer0 Virgo0 Scorpio0	Cancer0
+index	0	xi	000	Venus	shared	Aries0 Cancer0 Virgo0 Scorpio0	Virgo0
+index	0	xi	000	Mercury	vervain	Taurus0 Cancer0 Virgo0 Sagittarius0	Cancer0
+index	0	xi	000	Mercury	shared	Taurus0 Cancer0 Virgo0 Sagittarius0	Virgo0
+trial	1	xii	123	Venus	vervain	Taurus1 Gemini2 Virgo3 Libra1	
+trial	1	xii	123	Venus	shared	Taurus1 Gemini2 Virgo3 Libra1	
+trial	1	xii	123	Mercury	vervain	Taurus2 Gemini1 Virgo1 Libra3	
+trial	1	xii	123	Mercury	shared	Taurus2 Gemini1 Virgo1 Libra3	Virgo1
+trial	1	xi	123	Venus	vervain	Aries3 Cancer1 Virgo2 Scorpio3	
+trial	1	xi	123	Venus	shared	Aries3 Cancer1 Virgo2 Scorpio3	
+trial	1	xi	123	Mercury	vervain	Taurus1 Cancer2 Virgo3 Sagittarius1	
+trial	1	xi	123	Mercury	shared	Taurus1 Cancer2 Virgo3 Sagittarius1	
+trial	1	xii	132	Venus	vervain	Taurus1 Gemini3 Virgo2 Libra1	
+trial	1	xii	132	Venus	shared	Taurus1 Gemini3 Virgo2 Libra1	
+trial	1	xii	132	Mercury	vervain	Taurus3 Gemini1 Virgo1 Libra2	
+trial	1	xii	132	Mercury	shared	Taurus3 Gemini1 Virgo1 Libra2	Virgo1
+trial	1	xi	132	Venus	vervain	Aries2 Cancer1 Virgo3 Scorpio2	
+trial	1	xi	132	Venus	shared	Aries2 Cancer1 Virgo3 Scorpio2	
+trial	1	xi	132	Mercury	vervain	Taurus1 Cancer3 Virgo2 Sagittarius1	Cancer3
+trial	1	xi	132	Mercury	shared	Taurus1 Cancer3 Virgo2 Sagittarius1	
+trial	1	xii	213	Venus	vervain	Taurus2 Gemini1 Virgo3 Libra2	
+trial	1	xii	213	Venus	shared	Taurus2 Gemini1 Virgo3 Libra2	
+trial	1	xii	213	Mercury	vervain	Taurus1 Gemini2 Virgo2 Libra3	
+trial	1	xii	213	Mercury	shared	Taurus1 Gemini2 Virgo2 Libra3	
+trial	1	xi	213	Venus	vervain	Aries3 Cancer2 Virgo1 Scorpio3	
+trial	1	xi	213	Venus	shared	Aries3 Cancer2 Virgo1 Scorpio3	Virgo1
+trial	1	xi	213	Mercury	vervain	Taurus2 Cancer1 Virgo3 Sagittarius2	
+trial	1	xi	213	Mercury	shared	Taurus2 Cancer1 Virgo3 Sagittarius2	
+trial	1	xii	231	Venus	vervain	Taurus2 Gemini3 Virgo1 Libra2	
+trial	1	xii	231	Venus	shared	Taurus2 Gemini3 Virgo1 Libra2	Virgo1
+trial	1	xii	231	Mercury	vervain	Taurus3 Gemini2 Virgo2 Libra1	
+trial	1	xii	231	Mercury	shared	Taurus3 Gemini2 Virgo2 Libra1	
+trial	1	xi	231	Venus	vervain	Aries1 Cancer2 Virgo3 Scorpio1	
+trial	1	xi	231	Venus	shared	Aries1 Cancer2 Virgo3 Scorpio1	
+trial	1	xi	231	Mercury	vervain	Taurus2 Cancer3 Virgo1 Sagittarius2	Cancer3
+trial	1	xi	231	Mercury	shared	Taurus2 Cancer3 Virgo1 Sagittarius2	Virgo1
+trial	1	xii	312	Venus	vervain	Taurus3 Gemini1 Virgo2 Libra3	
+trial	1	xii	312	Venus	shared	Taurus3 Gemini1 Virgo2 Libra3	
+trial	1	xii	312	Mercury	vervain	Taurus1 Gemini3 Virgo3 Libra2	
+trial	1	xii	312	Mercury	shared	Taurus1 Gemini3 Virgo3 Libra2	
+trial	1	xi	312	Venus	vervain	Aries2 Cancer3 Virgo1 Scorpio2	Cancer3
+trial	1	xi	312	Venus	shared	Aries2 Cancer3 Virgo1 Scorpio2	Virgo1
+trial	1	xi	312	Mercury	vervain	Taurus3 Cancer1 Virgo2 Sagittarius3	
+trial	1	xi	312	Mercury	shared	Taurus3 Cancer1 Virgo2 Sagittarius3	
+trial	1	xii	321	Venus	vervain	Taurus3 Gemini2 Virgo1 Libra3	
+trial	1	xii	321	Venus	shared	Taurus3 Gemini2 Virgo1 Libra3	Virgo1
+trial	1	xii	321	Mercury	vervain	Taurus2 Gemini3 Virgo3 Libra1	
+trial	1	xii	321	Mercury	shared	Taurus2 Gemini3 Virgo3 Libra1	
+trial	1	xi	321	Venus	vervain	Aries1 Cancer3 Virgo2 Scorpio1	Cancer3
+trial	1	xi	321	Venus	shared	Aries1 Cancer3 Virgo2 Scorpio1	
+trial	1	xi	321	Mercury	vervain	Taurus3 Cancer2 Virgo1 Sagittarius3	
+trial	1	xi	321	Mercury	shared	Taurus3 Cancer2 Virgo1 Sagittarius3	Virgo1
+trial	1	xii	000	Venus	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+trial	1	xii	000	Venus	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+trial	1	xii	000	Mercury	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+trial	1	xii	000	Mercury	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+trial	1	xi	000	Venus	vervain	Aries0 Cancer0 Virgo0 Scorpio0	Cancer0
+trial	1	xi	000	Venus	shared	Aries0 Cancer0 Virgo0 Scorpio0	Virgo0
+trial	1	xi	000	Mercury	vervain	Taurus0 Cancer0 Virgo0 Sagittarius0	Cancer0
+trial	1	xi	000	Mercury	shared	Taurus0 Cancer0 Virgo0 Sagittarius0	Virgo0
+trial	0	xii	123	Venus	vervain	Taurus1 Gemini2 Virgo3 Libra1	
+trial	0	xii	123	Venus	shared	Taurus1 Gemini2 Virgo3 Libra1	
+trial	0	xii	123	Mercury	vervain	Taurus2 Gemini1 Virgo1 Libra3	
+trial	0	xii	123	Mercury	shared	Taurus2 Gemini1 Virgo1 Libra3	Virgo1
+trial	0	xi	123	Venus	vervain	Aries3 Cancer1 Virgo2 Scorpio3	
+trial	0	xi	123	Venus	shared	Aries3 Cancer1 Virgo2 Scorpio3	
+trial	0	xi	123	Mercury	vervain	Taurus1 Cancer2 Virgo3 Sagittarius1	
+trial	0	xi	123	Mercury	shared	Taurus1 Cancer2 Virgo3 Sagittarius1	
+trial	0	xii	132	Venus	vervain	Taurus1 Gemini3 Virgo2 Libra1	
+trial	0	xii	132	Venus	shared	Taurus1 Gemini3 Virgo2 Libra1	
+trial	0	xii	132	Mercury	vervain	Taurus3 Gemini1 Virgo1 Libra2	
+trial	0	xii	132	Mercury	shared	Taurus3 Gemini1 Virgo1 Libra2	Virgo1
+trial	0	xi	132	Venus	vervain	Aries2 Cancer1 Virgo3 Scorpio2	
+trial	0	xi	132	Venus	shared	Aries2 Cancer1 Virgo3 Scorpio2	
+trial	0	xi	132	Mercury	vervain	Taurus1 Cancer3 Virgo2 Sagittarius1	Cancer3
+trial	0	xi	132	Mercury	shared	Taurus1 Cancer3 Virgo2 Sagittarius1	
+trial	0	xii	213	Venus	vervain	Taurus2 Gemini1 Virgo3 Libra2	
+trial	0	xii	213	Venus	shared	Taurus2 Gemini1 Virgo3 Libra2	
+trial	0	xii	213	Mercury	vervain	Taurus1 Gemini2 Virgo2 Libra3	
+trial	0	xii	213	Mercury	shared	Taurus1 Gemini2 Virgo2 Libra3	
+trial	0	xi	213	Venus	vervain	Aries3 Cancer2 Virgo1 Scorpio3	
+trial	0	xi	213	Venus	shared	Aries3 Cancer2 Virgo1 Scorpio3	Virgo1
+trial	0	xi	213	Mercury	vervain	Taurus2 Cancer1 Virgo3 Sagittarius2	
+trial	0	xi	213	Mercury	shared	Taurus2 Cancer1 Virgo3 Sagittarius2	
+trial	0	xii	231	Venus	vervain	Taurus2 Gemini3 Virgo1 Libra2	
+trial	0	xii	231	Venus	shared	Taurus2 Gemini3 Virgo1 Libra2	Virgo1
+trial	0	xii	231	Mercury	vervain	Taurus3 Gemini2 Virgo2 Libra1	
+trial	0	xii	231	Mercury	shared	Taurus3 Gemini2 Virgo2 Libra1	
+trial	0	xi	231	Venus	vervain	Aries1 Cancer2 Virgo3 Scorpio1	
+trial	0	xi	231	Venus	shared	Aries1 Cancer2 Virgo3 Scorpio1	
+trial	0	xi	231	Mercury	vervain	Taurus2 Cancer3 Virgo1 Sagittarius2	Cancer3
+trial	0	xi	231	Mercury	shared	Taurus2 Cancer3 Virgo1 Sagittarius2	Virgo1
+trial	0	xii	312	Venus	vervain	Taurus3 Gemini1 Virgo2 Libra3	
+trial	0	xii	312	Venus	shared	Taurus3 Gemini1 Virgo2 Libra3	
+trial	0	xii	312	Mercury	vervain	Taurus1 Gemini3 Virgo3 Libra2	
+trial	0	xii	312	Mercury	shared	Taurus1 Gemini3 Virgo3 Libra2	
+trial	0	xi	312	Venus	vervain	Aries2 Cancer3 Virgo1 Scorpio2	Cancer3
+trial	0	xi	312	Venus	shared	Aries2 Cancer3 Virgo1 Scorpio2	Virgo1
+trial	0	xi	312	Mercury	vervain	Taurus3 Cancer1 Virgo2 Sagittarius3	
+trial	0	xi	312	Mercury	shared	Taurus3 Cancer1 Virgo2 Sagittarius3	
+trial	0	xii	321	Venus	vervain	Taurus3 Gemini2 Virgo1 Libra3	
+trial	0	xii	321	Venus	shared	Taurus3 Gemini2 Virgo1 Libra3	Virgo1
+trial	0	xii	321	Mercury	vervain	Taurus2 Gemini3 Virgo3 Libra1	
+trial	0	xii	321	Mercury	shared	Taurus2 Gemini3 Virgo3 Libra1	
+trial	0	xi	321	Venus	vervain	Aries1 Cancer3 Virgo2 Scorpio1	Cancer3
+trial	0	xi	321	Venus	shared	Aries1 Cancer3 Virgo2 Scorpio1	
+trial	0	xi	321	Mercury	vervain	Taurus3 Cancer2 Virgo1 Sagittarius3	
+trial	0	xi	321	Mercury	shared	Taurus3 Cancer2 Virgo1 Sagittarius3	Virgo1
+trial	0	xii	000	Venus	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+trial	0	xii	000	Venus	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+trial	0	xii	000	Mercury	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+trial	0	xii	000	Mercury	shared	Taurus0 Gemini0 Virgo0 Libra0	Virgo0
+trial	0	xi	000	Venus	vervain	Aries0 Cancer0 Virgo0 Scorpio0	Cancer0
+trial	0	xi	000	Venus	shared	Aries0 Cancer0 Virgo0 Scorpio0	Virgo0
+trial	0	xi	000	Mercury	vervain	Taurus0 Cancer0 Virgo0 Sagittarius0	Cancer0
+trial	0	xi	000	Mercury	shared	Taurus0 Cancer0 Virgo0 Sagittarius0	Virgo0
+line	1	xii	123	Venus	vervain	Taurus1 Gemini2 Virgo3 Libra1	
+line	1	xii	123	Venus	shared	Taurus1 Gemini2 Virgo3 Libra1	
+line	1	xii	123	Mercury	vervain	Taurus2 Gemini1 Virgo1 Libra3	
+line	1	xii	123	Mercury	shared	Taurus2 Gemini1 Virgo1 Libra3	Virgo1
+line	1	xi	123	Venus	vervain	Aries3 Cancer1 Virgo2 Scorpio3	
+line	1	xi	123	Venus	shared	Aries3 Cancer1 Virgo2 Scorpio3	
+line	1	xi	123	Mercury	vervain	Taurus1 Cancer2 Virgo3 Sagittarius1	
+line	1	xi	123	Mercury	shared	Taurus1 Cancer2 Virgo3 Sagittarius1	
+line	1	xii	132	Venus	vervain	Taurus1 Gemini3 Virgo2 Libra1	
+line	1	xii	132	Venus	shared	Taurus1 Gemini3 Virgo2 Libra1	
+line	1	xii	132	Mercury	vervain	Taurus3 Gemini1 Virgo1 Libra2	
+line	1	xii	132	Mercury	shared	Taurus3 Gemini1 Virgo1 Libra2	Taurus3 Virgo1
+line	1	xi	132	Venus	vervain	Aries2 Cancer1 Virgo3 Scorpio2	
+line	1	xi	132	Venus	shared	Aries2 Cancer1 Virgo3 Scorpio2	
+line	1	xi	132	Mercury	vervain	Taurus1 Cancer3 Virgo2 Sagittarius1	Cancer3
+line	1	xi	132	Mercury	shared	Taurus1 Cancer3 Virgo2 Sagittarius1	
+line	1	xii	213	Venus	vervain	Taurus2 Gemini1 Virgo3 Libra2	
+line	1	xii	213	Venus	shared	Taurus2 Gemini1 Virgo3 Libra2	
+line	1	xii	213	Mercury	vervain	Taurus1 Gemini2 Virgo2 Libra3	
+line	1	xii	213	Mercury	shared	Taurus1 Gemini2 Virgo2 Libra3	
+line	1	xi	213	Venus	vervain	Aries3 Cancer2 Virgo1 Scorpio3	
+line	1	xi	213	Venus	shared	Aries3 Cancer2 Virgo1 Scorpio3	Virgo1
+line	1	xi	213	Mercury	vervain	Taurus2 Cancer1 Virgo3 Sagittarius2	
+line	1	xi	213	Mercury	shared	Taurus2 Cancer1 Virgo3 Sagittarius2	
+line	1	xii	231	Venus	vervain	Taurus2 Gemini3 Virgo1 Libra2	
+line	1	xii	231	Venus	shared	Taurus2 Gemini3 Virgo1 Libra2	Virgo1
+line	1	xii	231	Mercury	vervain	Taurus3 Gemini2 Virgo2 Libra1	
+line	1	xii	231	Mercury	shared	Taurus3 Gemini2 Virgo2 Libra1	Taurus3
+line	1	xi	231	Venus	vervain	Aries1 Cancer2 Virgo3 Scorpio1	
+line	1	xi	231	Venus	shared	Aries1 Cancer2 Virgo3 Scorpio1	
+line	1	xi	231	Mercury	vervain	Taurus2 Cancer3 Virgo1 Sagittarius2	Cancer3
+line	1	xi	231	Mercury	shared	Taurus2 Cancer3 Virgo1 Sagittarius2	Virgo1
+line	1	xii	312	Venus	vervain	Taurus3 Gemini1 Virgo2 Libra3	
+line	1	xii	312	Venus	shared	Taurus3 Gemini1 Virgo2 Libra3	Taurus3
+line	1	xii	312	Mercury	vervain	Taurus1 Gemini3 Virgo3 Libra2	
+line	1	xii	312	Mercury	shared	Taurus1 Gemini3 Virgo3 Libra2	
+line	1	xi	312	Venus	vervain	Aries2 Cancer3 Virgo1 Scorpio2	Cancer3
+line	1	xi	312	Venus	shared	Aries2 Cancer3 Virgo1 Scorpio2	Virgo1
+line	1	xi	312	Mercury	vervain	Taurus3 Cancer1 Virgo2 Sagittarius3	
+line	1	xi	312	Mercury	shared	Taurus3 Cancer1 Virgo2 Sagittarius3	Taurus3
+line	1	xii	321	Venus	vervain	Taurus3 Gemini2 Virgo1 Libra3	
+line	1	xii	321	Venus	shared	Taurus3 Gemini2 Virgo1 Libra3	Taurus3 Virgo1
+line	1	xii	321	Mercury	vervain	Taurus2 Gemini3 Virgo3 Libra1	
+line	1	xii	321	Mercury	shared	Taurus2 Gemini3 Virgo3 Libra1	
+line	1	xi	321	Venus	vervain	Aries1 Cancer3 Virgo2 Scorpio1	Cancer3
+line	1	xi	321	Venus	shared	Aries1 Cancer3 Virgo2 Scorpio1	
+line	1	xi	321	Mercury	vervain	Taurus3 Cancer2 Virgo1 Sagittarius3	
+line	1	xi	321	Mercury	shared	Taurus3 Cancer2 Virgo1 Sagittarius3	Taurus3 Virgo1
+line	1	xii	000	Venus	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+line	1	xii	000	Venus	shared	Taurus0 Gemini0 Virgo0 Libra0	Taurus0 Virgo0
+line	1	xii	000	Mercury	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+line	1	xii	000	Mercury	shared	Taurus0 Gemini0 Virgo0 Libra0	Taurus0 Virgo0
+line	1	xi	000	Venus	vervain	Aries0 Cancer0 Virgo0 Scorpio0	Cancer0
+line	1	xi	000	Venus	shared	Aries0 Cancer0 Virgo0 Scorpio0	Virgo0
+line	1	xi	000	Mercury	vervain	Taurus0 Cancer0 Virgo0 Sagittarius0	Cancer0
+line	1	xi	000	Mercury	shared	Taurus0 Cancer0 Virgo0 Sagittarius0	Taurus0 Virgo0
+line	0	xii	123	Venus	vervain	Taurus1 Gemini2 Virgo3 Libra1	
+line	0	xii	123	Venus	shared	Taurus1 Gemini2 Virgo3 Libra1	
+line	0	xii	123	Mercury	vervain	Taurus2 Gemini1 Virgo1 Libra3	
+line	0	xii	123	Mercury	shared	Taurus2 Gemini1 Virgo1 Libra3	Virgo1
+line	0	xi	123	Venus	vervain	Aries3 Cancer1 Virgo2 Scorpio3	
+line	0	xi	123	Venus	shared	Aries3 Cancer1 Virgo2 Scorpio3	
+line	0	xi	123	Mercury	vervain	Taurus1 Cancer2 Virgo3 Sagittarius1	
+line	0	xi	123	Mercury	shared	Taurus1 Cancer2 Virgo3 Sagittarius1	
+line	0	xii	132	Venus	vervain	Taurus1 Gemini3 Virgo2 Libra1	
+line	0	xii	132	Venus	shared	Taurus1 Gemini3 Virgo2 Libra1	
+line	0	xii	132	Mercury	vervain	Taurus3 Gemini1 Virgo1 Libra2	
+line	0	xii	132	Mercury	shared	Taurus3 Gemini1 Virgo1 Libra2	Taurus3 Virgo1
+line	0	xi	132	Venus	vervain	Aries2 Cancer1 Virgo3 Scorpio2	
+line	0	xi	132	Venus	shared	Aries2 Cancer1 Virgo3 Scorpio2	
+line	0	xi	132	Mercury	vervain	Taurus1 Cancer3 Virgo2 Sagittarius1	Cancer3
+line	0	xi	132	Mercury	shared	Taurus1 Cancer3 Virgo2 Sagittarius1	
+line	0	xii	213	Venus	vervain	Taurus2 Gemini1 Virgo3 Libra2	
+line	0	xii	213	Venus	shared	Taurus2 Gemini1 Virgo3 Libra2	
+line	0	xii	213	Mercury	vervain	Taurus1 Gemini2 Virgo2 Libra3	
+line	0	xii	213	Mercury	shared	Taurus1 Gemini2 Virgo2 Libra3	
+line	0	xi	213	Venus	vervain	Aries3 Cancer2 Virgo1 Scorpio3	
+line	0	xi	213	Venus	shared	Aries3 Cancer2 Virgo1 Scorpio3	Virgo1
+line	0	xi	213	Mercury	vervain	Taurus2 Cancer1 Virgo3 Sagittarius2	
+line	0	xi	213	Mercury	shared	Taurus2 Cancer1 Virgo3 Sagittarius2	
+line	0	xii	231	Venus	vervain	Taurus2 Gemini3 Virgo1 Libra2	
+line	0	xii	231	Venus	shared	Taurus2 Gemini3 Virgo1 Libra2	Virgo1
+line	0	xii	231	Mercury	vervain	Taurus3 Gemini2 Virgo2 Libra1	
+line	0	xii	231	Mercury	shared	Taurus3 Gemini2 Virgo2 Libra1	Taurus3
+line	0	xi	231	Venus	vervain	Aries1 Cancer2 Virgo3 Scorpio1	
+line	0	xi	231	Venus	shared	Aries1 Cancer2 Virgo3 Scorpio1	
+line	0	xi	231	Mercury	vervain	Taurus2 Cancer3 Virgo1 Sagittarius2	Cancer3
+line	0	xi	231	Mercury	shared	Taurus2 Cancer3 Virgo1 Sagittarius2	Virgo1
+line	0	xii	312	Venus	vervain	Taurus3 Gemini1 Virgo2 Libra3	
+line	0	xii	312	Venus	shared	Taurus3 Gemini1 Virgo2 Libra3	Taurus3
+line	0	xii	312	Mercury	vervain	Taurus1 Gemini3 Virgo3 Libra2	
+line	0	xii	312	Mercury	shared	Taurus1 Gemini3 Virgo3 Libra2	
+line	0	xi	312	Venus	vervain	Aries2 Cancer3 Virgo1 Scorpio2	Cancer3
+line	0	xi	312	Venus	shared	Aries2 Cancer3 Virgo1 Scorpio2	Virgo1
+line	0	xi	312	Mercury	vervain	Taurus3 Cancer1 Virgo2 Sagittarius3	
+line	0	xi	312	Mercury	shared	Taurus3 Cancer1 Virgo2 Sagittarius3	Taurus3
+line	0	xii	321	Venus	vervain	Taurus3 Gemini2 Virgo1 Libra3	
+line	0	xii	321	Venus	shared	Taurus3 Gemini2 Virgo1 Libra3	Taurus3 Virgo1
+line	0	xii	321	Mercury	vervain	Taurus2 Gemini3 Virgo3 Libra1	
+line	0	xii	321	Mercury	shared	Taurus2 Gemini3 Virgo3 Libra1	
+line	0	xi	321	Venus	vervain	Aries1 Cancer3 Virgo2 Scorpio1	Cancer3
+line	0	xi	321	Venus	shared	Aries1 Cancer3 Virgo2 Scorpio1	
+line	0	xi	321	Mercury	vervain	Taurus3 Cancer2 Virgo1 Sagittarius3	
+line	0	xi	321	Mercury	shared	Taurus3 Cancer2 Virgo1 Sagittarius3	Taurus3 Virgo1
+line	0	xii	000	Venus	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+line	0	xii	000	Venus	shared	Taurus0 Gemini0 Virgo0 Libra0	Taurus0 Virgo0
+line	0	xii	000	Mercury	vervain	Taurus0 Gemini0 Virgo0 Libra0	
+line	0	xii	000	Mercury	shared	Taurus0 Gemini0 Virgo0 Libra0	Taurus0 Virgo0
+line	0	xi	000	Venus	vervain	Aries0 Cancer0 Virgo0 Scorpio0	Cancer0
+line	0	xi	000	Venus	shared	Aries0 Cancer0 Virgo0 Scorpio0	Virgo0
+line	0	xi	000	Mercury	vervain	Taurus0 Cancer0 Virgo0 Sagittarius0	Cancer0
+line	0	xi	000	Mercury	shared	Taurus0 Cancer0 Virgo0 Sagittarius0	Taurus0 Virgo0

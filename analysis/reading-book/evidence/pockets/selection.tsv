@@ -1,0 +1,52 @@
+batch	kind	scan	row	target	control	start	end	reserve	local	yale
+first	test	10	11	10016011		10016009	10016013	0	./images/010_4v_1006083.tif	https://collections.library.yale.edu/download/tiff/1006083
+first	test	31	4	31006005		31006003	31006007	0	./images/031_16r_1006104.tif	https://collections.library.yale.edu/download/tiff/1006104
+first	test	57	9	57014019		57014017	57014021	0	./images/057_29r_1006130.tif	https://collections.library.yale.edu/download/tiff/1006130
+first	test	90	3	90003030		90003028	90003032	0	./images/090_45v_1006163.tif	https://collections.library.yale.edu/download/tiff/1006163
+first	test	90	6	90006015		90006013	90006017	0	./images/090_45v_1006163.tif	https://collections.library.yale.edu/download/tiff/1006163
+plant	test	91	5	91005032		91005030	91005034	0	./images/091_46r_1006164.tif	https://collections.library.yale.edu/download/tiff/1006164
+plant	test	92	1	92001010		92001008	92001012	0	./images/092_46v_1006165.tif	https://collections.library.yale.edu/download/tiff/1006165
+plant	test	102	3	102003015		102003013	102003017	1	./images/102_51v_1006175.tif	https://collections.library.yale.edu/download/tiff/1006175
+plant	test	102	7	102007024		102007022	102007026	1	./images/102_51v_1006175.tif	https://collections.library.yale.edu/download/tiff/1006175
+plant	test	109	4	109004020		109004018	109004022	0	./images/109_55r_1006182.tif	https://collections.library.yale.edu/download/tiff/1006182
+root	test	110	2	110002006		110002004	110002008	0	./images/110_55v_1006183.tif	https://collections.library.yale.edu/download/tiff/1006183
+root	test	118	4	118008016		118008014	118008018	0	./images/118_65v_1006191.tif	https://collections.library.yale.edu/download/tiff/1006191
+root	test	119	15	119015028		119015026	119015030	1	./images/119_66r_1006192.tif	https://collections.library.yale.edu/download/tiff/1006192
+root	test	120	1	120001012		120001010	120001014	1	./images/120_66v_1006193.tif	https://collections.library.yale.edu/download/tiff/1006193
+bath	test	138	5	138009023		138009021	138009025	0	./images/138_76v_1006211.tif	https://collections.library.yale.edu/download/tiff/1006211
+bath	test	139	15	139017036		139017034	139017038	0	./images/139_77r_1006212.tif	https://collections.library.yale.edu/download/tiff/1006212
+bath	test	143	8	143008019		143008017	143008021	0	./images/143_79r_1006216.tif	https://collections.library.yale.edu/download/tiff/1006216
+bath	test	148	13	148013010		148013008	148013012	1	./images/148_81v_1006221.tif	https://collections.library.yale.edu/download/tiff/1006221
+bath	test	153	1	153001041		153001039	153001043	0	./images/153_84r_1006226.tif	https://collections.library.yale.edu/download/tiff/1006226
+end	test	162	4	162004011		162004009	162004013	0	./images/162_88v_and_89r_1006233.tif	https://collections.library.yale.edu/download/tiff/1006233
+end	test	186	33	186033012		186033010	186033014	0	./images/186_104v_1006257.tif	https://collections.library.yale.edu/download/tiff/1006257
+end	test	197	25	197025016		197025014	197025018	0	./images/197_112r_1006268.tif	https://collections.library.yale.edu/download/tiff/1006268
+end	test	203	31	203031004		203031002	203031006	0	./images/203_115r_1006274.tif	https://collections.library.yale.edu/download/tiff/1006274
+first	control	10	13	10018015	10016011	10018013	10018017	0	./images/010_4v_1006083.tif	https://collections.library.yale.edu/download/tiff/1006083
+first	control	31	12	31014002	31006005	31014001	31014004	0	./images/031_16r_1006104.tif	https://collections.library.yale.edu/download/tiff/1006104
+plant	control	91	6	91006049	91005032	91006047	91006051	0	./images/091_46r_1006164.tif	https://collections.library.yale.edu/download/tiff/1006164
+plant	control	102	2	102002016	102003015	102002014	102002018	1	./images/102_51v_1006175.tif	https://collections.library.yale.edu/download/tiff/1006175
+plant	control	102	3	102003005	102007024	102003003	102003007	1	./images/102_51v_1006175.tif	https://collections.library.yale.edu/download/tiff/1006175
+plant	control	109	7	109007018	109004020	109007016	109007020	0	./images/109_55r_1006182.tif	https://collections.library.yale.edu/download/tiff/1006182
+root	control	110	11	110011006	110002006	110011004	110011008	0	./images/110_55v_1006183.tif	https://collections.library.yale.edu/download/tiff/1006183
+root	control	119	30	119030025	119015028	119030023	119030027	1	./images/119_66r_1006192.tif	https://collections.library.yale.edu/download/tiff/1006192
+root	control	120	3	120003036	120001012	120003034	120003038	1	./images/120_66v_1006193.tif	https://collections.library.yale.edu/download/tiff/1006193
+bath	control	138	10	138016025	138009023	138016023	138016027	0	./images/138_76v_1006211.tif	https://collections.library.yale.edu/download/tiff/1006211
+bath	control	139	19	139021007	139017036	139021005	139021009	0	./images/139_77r_1006212.tif	https://collections.library.yale.edu/download/tiff/1006212
+bath	control	143	11	143011008	143008019	143011006	143011010	0	./images/143_79r_1006216.tif	https://collections.library.yale.edu/download/tiff/1006216
+bath	control	148	27	148027017	148013010	148027015	148027019	1	./images/148_81v_1006221.tif	https://collections.library.yale.edu/download/tiff/1006221
+bath	control	153	4	153004007	153001041	153004005	153004009	0	./images/153_84r_1006226.tif	https://collections.library.yale.edu/download/tiff/1006226
+end	control	162	9	162009030	162004011	162009028	162009032	0	./images/162_88v_and_89r_1006233.tif	https://collections.library.yale.edu/download/tiff/1006233
+end	control	186	32	186032005	186033012	186032003	186032007	0	./images/186_104v_1006257.tif	https://collections.library.yale.edu/download/tiff/1006257
+end	control	197	24	197024021	197025016	197024019	197024023	0	./images/197_112r_1006268.tif	https://collections.library.yale.edu/download/tiff/1006268
+end	control	203	10	203010005	203031004	203010003	203010007	0	./images/203_115r_1006274.tif	https://collections.library.yale.edu/download/tiff/1006274
+short	different	136	30	136050029		136050028	136050037	0	./images/136_75v_1006209.tif	https://collections.library.yale.edu/download/tiff/1006209
+short	different	137	3	137003016		137003015	137003024	0	./images/137_76r_1006210.tif	https://collections.library.yale.edu/download/tiff/1006210
+short	different	137	13	137013024		137013023	137013032	0	./images/137_76r_1006210.tif	https://collections.library.yale.edu/download/tiff/1006210
+long	different	201	8	201008015		201008014	201008023	0	./images/201_114r_1006272.tif	https://collections.library.yale.edu/download/tiff/1006272
+long	different	201	17	201017001		201017001	201017009	0	./images/201_114r_1006272.tif	https://collections.library.yale.edu/download/tiff/1006272
+long	different	201	25	201025009		201025008	201025017	0	./images/201_114r_1006272.tif	https://collections.library.yale.edu/download/tiff/1006272
+long	different	203	12	203012005		203012004	203012013	0	./images/203_115r_1006274.tif	https://collections.library.yale.edu/download/tiff/1006274
+ring	different	189	8	189008031		189008030	189008039	0	./images/189_106r_1006260.tif	https://collections.library.yale.edu/download/tiff/1006260
+ring	different	189	2	189002028		189002027	189002036	0	./images/189_106r_1006260.tif	https://collections.library.yale.edu/download/tiff/1006260
+ring	different	190	38	190038025		190038024	190038033	0	./images/190_106v_1006261.tif	https://collections.library.yale.edu/download/tiff/1006261

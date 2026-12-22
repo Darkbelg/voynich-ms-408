@@ -1,0 +1,30 @@
+# What held up on eight withheld pages
+
+17 December 2026 · Independent validation · Beinecke MS 408
+
+**Carry forward the shape of the descending wedge and its immediate neighbour, the slants and their returning curve, and measurements of spacing with the ink below both sides.** Keep contact, number of strokes and nearby rows separately visible. The test did not establish where a character or word ends. A free bend alone was a poor guide to the shape underneath it.
+
+All four frozen studies were evaluated on the fixed windows. Two predictions concern the same ink. They count as one line of evidence. No book-wide rollout was made. [Yale collection](https://collections.library.yale.edu/catalog/2002046) · [eight originals, URLs, crops and paired readings](sources.md) · [windows](windows.csv) · [full comparisons and reproduction](scoring.md).
+
+| Frozen test | Result on held-out ink | Main limitation |
+|---|---|---|
+| [Forms, descending wedge](../forms/predictions.md) | A small ring followed all 18 decidable wedges on four pages. Three cases remained open. Only 1 of 9 readable comparisons after paired stems had a ring. | Most rings are joined by a line. One larger conventional figure explains this too. |
+| [Joins](../joins/predictions.md) | On eight matched rows the wedge alone predicted a ring five times. Both predicted it three times. Three pages favored the wedge and one tied. | The same 18 successes as above. No securely separated wedge tests whether contact is dispensable. |
+| [Forms, two short slants](../forms/predictions.md) | A high return followed 7 of 8 readable pairs, versus 0 of 15 roofed comparisons. Two pairs unresolved. | A return also followed 3 of 4 readable isolated singles. The exact count remains open. |
+| [Raised bends](../marks/predictions.md) | Only 3 of 8 readable targets had the predicted linked curves. The shifted comparison won twice, the target once. | Just five readable nonblank pairs. All three differences come from one page. Stricter exclusions leave too few to decide. |
+| [Spacing](../spacing/predictions.md) | In 24 comparisons the wider gap had stronger leftward imbalance below its edges, 7 favored the narrower gap and 50 tied. All six contributing scans had more wins than losses. | A low hook can need room. Lower rows can interfere. The two curved passages do not test this rule. |
+
+## Inspect the decisive cases
+
+* **One form or several pieces?** At 115r (465,246)–(533,302) the low point and falling shaft lead across a thin line into a ring. Compare the open turn beside the tall pair at (972,215)–(1042,283). [Yale](https://collections.library.yale.edu/download/tiff/1006274) · [TIFF](../../../images/203_115r_1006274.tif) · [detail](inputs/R4.png). At 82v (1262,777)–(1324,842) the ring is clearer than its possible connection. [Yale](https://collections.library.yale.edu/download/tiff/1006223) · [TIFF](../../../images/150_82v_1006223.tif) · [detail](inputs/R2.png). Repeated clear gaps with the same neighbour would weaken the continuous-figure account. A clear intervening body would defeat an absolute rule.
+* **Count or contour?** At 107v (785,265)–(893,309) one reader saw three slants and the other saw two with a possible spur. I see a third low leg before the return, a miss under the frozen rule. In the same row at (598,251)–(663,298) one leg suffices. Preserve the alternatives. [Yale](https://collections.library.yale.edu/download/tiff/1006263) · [TIFF](../../../images/192_107v_1006263.tif) · [detail](inputs/R8.png).
+* **A mark over what?** On 87r compare the free bend at (755,447)–(772,477) over a linked pair with the much smaller bends at (815,458)–(825,475) and (1129,445)–(1141,462) over ovals. The shifted positions of both small bends land on linked pairs crossed by shafts. Do not silently drop the smaller examples. [Yale](https://collections.library.yale.edu/download/tiff/1006232) · [TIFF](../../../images/159_87r_1006232.tif) · [detail](inputs/R6.png).
+* **Why the space?** At 29r (840,631)–(882,657) a falling stroke is visible to the left of the opening. At (781,564)–(825,590) a similar score can come from the heads of the next row. Both remain in the test. [Yale](https://collections.library.yale.edu/download/tiff/1006130) · [TIFF](../../../images/057_29r_1006130.tif) · [detail](inputs/R1.png) · [audit, pairs 8 and 2](spacing/maps/R1audit.jpg). Testing similar gaps while matching the adjacent descending stroke would help distinguish clearance from a more general spacing preference.
+
+## What was independent
+
+The reserve was withheld from pilot selection, not from every past survey. Windows were chosen on overviews by layout before reading discovery outputs. Ten fresh-context readers were launched at Low effort, two per two-page set and two on the historical controls. Orders were reversed within pairs. Some recognized layout or style. None reported using a passage identification. These are related models. Agreement cannot establish a reading. The lead checked the original pixels after the rules became available, retaining the blind descriptions and disagreements. No transcription was used for the MS 408 comparisons.
+
+The [historical check](controls.md) repeats the same Riva and St Gallen specimens as the earlier exercise with new readers. Both readers recovered repeated configurations but could group several written parts together or split a single one. The editions cannot settle every high mark or divider. No expanded letters were credited. Those observations support keeping shape and segmentation separate.
+
+[Selection and scoring lock](protocol.md) · [launch record](blind.md) · [coverage](coverage.md) · [uncertain cases](exclusions.md) · [form sites](forms.tsv) · [join sites](joins.tsv) · [marks](marks.tsv) · [spacing pairs](spacing/audit.csv) · [prediction hashes](predictions.sha256) · [blind input hashes](selection.sha256) · [reader hashes](readers.sha256) · [control hashes](controls.sha256). The sample is deliberately varied and small. Unreadable ink, clipped bands, missing comparisons and unexamined parts of the book remain open.

@@ -1,0 +1,134 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+81	8101403	81014012	target	?	[G75]	[G75]	tentative match	-
+81	8101403	81014013	control	G3	G3	G3	firm match	1
+81	8101403	81014014	control	G296	[G296]	[G296]	tentative match	1
+81	8101403	81014015	target	?	G296	G296	firm match	-
+81	8101403	81014016	target	?	[G64]	[G64]	tentative match	-
+81	8101403	81014017	target	?	[G75]	[G75]	tentative match	-
+81	8101404	81014018	target	?	G1	G1	firm match	-
+81	8101404	81014021	control	G57	G3	[G87]	different	0
+81	8101405	81014023	target	?	G64	G64	firm match	-
+81	8101405	81014024	target	?	[G75]	[G75]	tentative match	-
+81	8101501	81015001	control	G87	[G87]	[G87]	tentative match	1
+81	8101501	81015003	control	G296	G296	G296	firm match	1
+81	8101501	81015005	target	?	[G75]	[G75]	tentative match	-
+81	8101502	81015006	control	G296	[G2]	[G2]	tentative match	0
+81	8101502	81015007	target	?	[G296]	[G296]	tentative match	-
+81	8101504	81015018	target	?	[G2]	[G2]	tentative match	-
+81	8101504	81015019	target	?	[G296]	[G296]	tentative match	-
+81	8101504	81015021	target	?	[G75]	[G75]	tentative match	-
+81	8101505	81015022	target	?	?	?	both open	-
+81	8101505	81015024	target	?	[G3]	[G3]	tentative match	-
+81	8101505	81015025	target	?	G296	G296	firm match	-
+81	8101505	81015026	target	?	[G64]	[G64]	tentative match	-
+81	8101505	81015027	target	?	?	?	both open	-
+81	8101505	81015028	target	?	?	?	both open	-
+81	8101601	81016002	target	?	[G57]	[G57]	tentative match	-
+81	8101601	81016003	target	?	[G8]	[G8]	tentative match	-
+81	8101602	81016005	control	G2	G2	G2	firm match	1
+81	8101602	81016008	target	?	[G75]	[G75]	tentative match	-
+81	8101604	81016012	control	G1	[G1]	[G57]	different	0
+81	8101604	81016016	target	?	[G75]	[G75]	tentative match	-
+81	8101605	81016017	target	?	[G54]	[G54]	tentative match	-
+81	8101605	81016019	control	G296	G296	[G296]	tentative match	1
+81	8101605	81016020	target	?	G64	G64	firm match	-
+81	8101605	81016021	target	?	[G296]	[G57]	different	-
+81	8101701	81017001	control	G1	G1	G1	firm match	1
+81	8101701	81017005	target	?	[G64]	[G64]	tentative match	-
+81	8101701	81017006	target	?	[G75]	[G75]	tentative match	-
+81	8101702	81017007	target	?	G1	G1	firm match	-
+81	8101702	81017008	target	?	[G87]	[G87]	tentative match	-
+81	8101702	81017010	control	G57	[G57]	[G87]	different	0
+81	8101703	81017012	target	?	?	[G2]	different	-
+81	8101703	81017018	target	?	[G75]	[G75]	tentative match	-
+81	8101704	81017019	target	?	[G1]+G296	?	different	-
+81	8101704	81017020	target	?	G64	G64	firm match	-
+81	8101704	81017021	target	?	[G296]	[G296]	tentative match	-
+81	8101704	81017023	target	?	[G75]	[G57]	different	-
+81	8101704	81017024	target	?	?	[G64]	different	-
+81	8101801	81018001	target	?	[G1]	[G1]	tentative match	-
+81	8101801	81018007	target	?	[G75]	[G75]	tentative match	-
+81	8101802	81018008	target	?	[G87]	[G87]	tentative match	-
+81	8101802	81018009	control	G3	G3	G3	firm match	1
+81	8101802	81018012	target	?	[G75]	[G75]	tentative match	-
+81	8101803	81018013	target	?	?	G3	different	-
+81	8101803	81018015	target	?	[G296]	[G296]	tentative match	-
+81	8101803	81018020	control	G75	[G75]	[G75]	tentative match	1
+81	8101901	81019001	target	?	[G2]	[G2]	tentative match	-
+81	8101901	81019002	target	?	[G296]	[G296]	tentative match	-
+81	8101901	81019003	control	G3	[G3]	[G3]	tentative match	1
+81	8101901	81019008	target	?	[G75]	[G57]	different	-
+81	8101902	81019009	target	?	G2	G2	firm match	-
+81	8101902	81019010	target	?	[G296]	[G296]	tentative match	-
+81	8101902	81019012	target	?	[G296]	[G87]	different	-
+81	8101902	81019013	target	?	?	?	both open	-
+81	8101903	81019015	target	?	[G57]	[G57]	tentative match	-
+81	8101903	81019016	target	?	[G8]	?	different	-
+81	8101903	81019017	target	?	[G8]	[G8]+[G8]	different	-
+81	8101903	81019018	control	G63	[G9a]	[G9]	different	0
+81	8101904	81019019	target	?	G2	G2	firm match	-
+81	8101904	81019021	target	?	[G296]	[G57]	different	-
+81	8101904	81019022	target	?	?	?	both open	-
+81	8101905	81019023	target	?	?	?	both open	-
+81	8101905	81019024	target	?	[G3]	[G3]	tentative match	-
+81	8101905	81019025	target	?	G296	G296	firm match	-
+81	8101905	81019026	target	?	G64	G64	firm match	-
+81	8101905	81019027	target	?	[G296]	[G296]	tentative match	-
+81	8102001	81020001	target	?	?	[G63]	different	-
+81	8102001	81020002	target	?	[G63]	[G63]+G296	different	-
+81	8102001	81020003	target	?	G87	G87	firm match	-
+81	8102001	81020004	target	?	[G3]	[G3]	tentative match	-
+81	8102001	81020005	control	G5	G5	G5	firm match	1
+81	8102001	81020006	control	G296	[G296]	[G296]	tentative match	1
+81	8102001	81020007	target	?	G64	G64	firm match	-
+81	8102001	81020008	target	?	[G75]	[G75]	tentative match	-
+81	8102002	81020012	control	G296	[G2]	[G2]	tentative match	0
+81	8102002	81020015	target	?	[G75]	[G75]	tentative match	-
+81	8102003	81020020	target	?	G57	G57	firm match	-
+81	8102003	81020021	target	?	[G8]	?	different	-
+81	8102003	81020022	target	?	G64	[G64]	tentative match	-
+81	8102003	81020023	target	?	[G75]	[G75]	tentative match	-
+81	8102101	81021001	target	?	[G75]	[G54]	different	-
+81	8102101	81021004	control	G64	G64	G64	firm match	1
+81	8102101	81021005	target	?	[G75]	[G75]	tentative match	-
+81	8102102	81021006	control	G1	G1	G1	firm match	1
+81	8102102	81021007	target	?	G87	G87	firm match	-
+81	8102102	81021011	target	?	G64	G64	firm match	-
+81	8102102	81021012	target	?	[G75]	[G75]	tentative match	-
+81	8102103	81021013	target	?	[G75]	[G75]	tentative match	-
+81	8102103	81021014	target	?	[G296]	G296	tentative match	-
+81	8102103	81021015	target	?	[G3]	[G3]	tentative match	-
+81	8102103	81021016	target	?	[G296]	G296	tentative match	-
+81	8102103	81021017	target	?	G64	G64	firm match	-
+81	8102103	81021018	target	?	[G296]	[G296]	tentative match	-
+81	8102104	81021019	target	?	[G2]	[G57]+G296	different	-
+81	8102104	81021020	target	?	[G3]	[G3]	tentative match	-
+81	8102104	81021021	target	?	[G296]	[G296]	tentative match	-
+81	8102104	81021022	target	?	[G64]	G64	tentative match	-
+81	8102201	81022004	target	?	[G87]	[G87]	tentative match	-
+81	8102202	81022006	target	?	[G75]	[G75]	tentative match	-
+81	8102202	81022008	control	G296	G296	G296	firm match	1
+81	8102202	81022010	control	G64	G64	G64	firm match	1
+81	8102203	81022012	target	?	[G2]+G296	[G2]+G296	tentative match	-
+81	8102203	81022016	target	?	[G3]	[G3]	tentative match	-
+81	8102204	81022018	target	?	[G2]+G296	[G2]+G296	tentative match	-
+81	8102204	81022020	target	?	G296	G296	firm match	-
+81	8102204	81022021	target	?	[G64]	[G87]	different	-
+81	8190201	81902001	target	?	?	?	both open	-
+81	8190201	81902002	target	?	?	?	both open	-
+81	8190201	81902003	target	?	?	?	both open	-
+81	8190201	81902004	target	?	?	?	both open	-
+81	8190201	81902005	target	?	?	?	both open	-
+81	8190301	81903001	target	?	?	?	both open	-
+81	8190301	81903002	target	?	?	?	both open	-
+81	8190301	81903003	target	?	?	?	both open	-
+81	8190301	81903004	target	?	?	?	both open	-
+81	8190301	81903005	target	?	?	?	both open	-
+81	8190301	81903006	target	?	?	?	both open	-
+81	8190401	81904001	target	?	?	?	both open	-
+81	8190401	81904002	target	?	?	?	both open	-
+81	8190401	81904003	target	?	?	?	both open	-
+81	8190401	81904004	target	?	?	?	both open	-
+81	8190401	81904005	target	?	?	?	both open	-
+81	8190401	81904006	target	?	?	?	both open	-
+81	8190401	81904007	target	?	?	?	both open	-

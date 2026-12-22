@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One loop or two? · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#242f32;background:#faf9f5;font:16px/1.48 "MS 408 Forms",system-ui,sans-serif}
+main{width:min(980px,100%);margin:auto;padding:28px 24px 58px}
+h1,h2{font:normal clamp(31px,5.5vw,51px)/1.07 Georgia,serif;margin:13px 0}
+h2{font-size:clamp(26px,4vw,36px)} p{max-width:76ch;margin:.7em 0}
+a{color:#095e62;text-underline-offset:3px} a:hover{color:#943d12}
+small,.small{font-size:13px;color:#526063}
+nav,.line{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+nav{font-size:14px;justify-content:space-between}
+.kicker{text-transform:uppercase;letter-spacing:1.55px;font-size:12px;color:#475f61;font-weight:650}
+.hero{margin:22px 0;display:grid;grid-template-columns:1fr minmax(205px,27%);gap:22px;align-items:center}
+img{display:block;width:100%;border-radius:4px}
+figure{margin:0}figcaption{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;margin:6px 0;text-align:center}
+.inkN{color:#096060}.inkR{color:#963e1a}
+.symbol{font-family:"MS 408 Forms","DejaVu Sans",sans-serif;font-size:29px;white-space:nowrap}
+section{padding:10px 0;margin-top:24px;border-top:1px solid #c8d0cf}
+select,button{background:white;border:1px solid #adbdbb;padding:7px 10px;color:inherit;border-radius:5px;font:inherit;max-width:100%;cursor:pointer;min-height:40px}
+button:disabled{opacity:.42;cursor:default}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;max-width:100%;font-weight:550}
+.check{flex-direction:row;align-items:center;font-size:14px;min-height:34px}
+input{width:17px;height:17px;accent-color:#095e62}
+.controls{display:flex;align-items:end;gap:10px 18px;flex-wrap:wrap;margin:18px 0 10px}
+#counts{background:#eeeee7;padding:15px;display:grid;gap:16px;grid-template-columns:1fr 1fr;border-radius:5px}
+.bar{margin:9px 0 6px;background:#d3d9d7;height:10px;display:flex}
+.bar b{background:#ae5327}.bar i{background:#177678}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 18px}
+.item{border:1px solid #d5dad6;background:white;padding:12px;border-radius:6px;min-width:0}
+.item .line{justify-content:space-between;gap:6px}
+.item img{margin:9px 0}
+.item .symbol{font-size:24px;white-space:normal;overflow-wrap:anywhere}
+details{margin-top:8px;font-size:14px}summary{cursor:pointer;color:#095e62}details p{margin:6px 0}
+#pairbox{margin:12px auto;width:min(100%,770px)}
+#pairbox img{margin-bottom:10px}
+@media(max-width:680px){main{padding:18px 14px}.hero,#cards,#counts{grid-template-columns:1fr}.hero{gap:4px}figcaption{font-size:12px}.symbol{font-size:25px}select{font-size:16px}label{width:100%}.controls{gap:7px}.line{gap:7px 12px}}
+</style>
+<main>
+<nav><span class="kicker">Beinecke MS 408 · Ordinary colour</span><div class="line"><a href="#browse">Browse the ink</a><a href="#repeats">Repeated groups</a><a href="README.md">Study notes</a></div></nav>
+<h1>One loop or two?</h1>
+<p>Look at the top of the left upright in each group. The two forms share a right loop. The original visual index recorded both as ■.</p>
+<div class="hero">
+<figure><a href="pairs/10.png"><img src="f107r.png" alt="Folio 107r. The left group has a plain left tip, the right group a triangular loop."></a>
+<figcaption><div class="inkN"><span class="symbol">▲■₁✦▼▼▷</span><br>Bare left tip</div><div class="inkR"><span class="symbol">▲■₂✦▼▼▷</span><br>Returning left loop</div></figcaption></figure>
+<div><div class="kicker">f107r · segment 34</div><p>Both groups begin with a small oval. After the tall pair comes a pocket, two short slants and a curved return.</p><div class="line small"><a href="pairs/10.png">Full passage</a><a href="../../../images/191_107r_1006262.tif">Local scan</a><a href="https://collections.library.yale.edu/download/tiff/1006262">Yale</a></div></div></div>
+<section id="browse">
+<h2>Does the preceding mark matter?</h2>
+<p>Compare the opening oval alone with the oval after a dropping stroke. Each proportion uses only cases where two readers agreed on the left tip. Restricting the right side gives a closer comparison to the bull photographs.</p>
+<div class="controls">
+<label>Passages<select id="sample"><option value="main">15 selected scans</option><option value="A">First bull ending · all non-zodiac</option><option value="B">Second bull ending · all non-zodiac</option><option value="extraA">First ending · outside the 15 scans</option><option value="extraB">Second ending · outside the 15 scans</option><option value="all">All 1,708 photographs</option></select></label>
+<label>Next outline<select id="after"><option value="">All</option></select></label>
+<label>Folio<select id="folio"><option value="">All</option></select></label>
+</div>
+<div class="line"><label class="check"><input type="checkbox" id="right" checked>Clear right return</label><label class="check"><input type="checkbox" id="firm">Firmer gaps</label></div>
+<div id="counts" aria-live="polite"></div>
+<p class="small" id="basis"></p>
+<div class="controls">
+<label>Show photographs<select id="prefix"><option value="two">Both openings</option><option value="▲">▲ · oval</option><option value="◇▲">◇▲ · drop and oval</option><option value="other">Other openings</option><option value="all">Every opening</option></select></label>
+<label>Left tip<select id="tip"><option value="">Any judgement</option><option value="R">Returning loop</option><option value="N">Bare</option><option value="other">Other or unclear</option><option value="-">Readers disagree</option></select></label>
+<button id="reset">Reset</button></div>
+<p class="small">The tall form sits at the centre of each picture. The labels describe the left side. Select a photograph to see it at full size. The group underneath retains the original broad ■.</p>
+<div class="line"><button id="prev">Previous</button><button id="next">Next</button><span id="status" aria-live="polite"></span></div>
+<div id="cards"></div>
+</section>
+<section id="repeats">
+<h2>Fifteen apparent repetitions</h2>
+<p>In six adjacent pairs of the first bull group, the left loop differs in the upper details. Compare the readings with the full passages below.</p>
+<div class="line"><select id="jump" aria-label="Select an adjacent pair"></select><button id="again">Next pair</button></div>
+<div id="pairbox"></div>
+</section>
+<section><h2>Readings and records</h2>
+<p class="small">Every detail uses a Yale colour scan. A returning arc may have a small break. A filled projection or an unclear side stays separate. Earlier studies and transcriptions supplied leads. None of the proposed shapes proves a letter or a translation.</p>
+<div class="line small"><a href="plan.md">Plan</a><a href="followup.md">Extra cases</a><a href="sites.tsv">All readings</a><a href="comparisons.tsv">Comparisons</a><a href="register.tsv">Source records</a><a href="contexts/a.md">Line reader A</a><a href="contexts/b.md">Line reader B</a><a href="pairs/a.md">Repeat reader A</a><a href="pairs/b.md">Repeat reader B</a><a href="prior.md">Earlier work</a></div>
+</section>
+</main><script src="gallery.js"></script><script src="viewer.js"></script></html>

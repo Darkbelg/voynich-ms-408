@@ -1,0 +1,15 @@
+# Which drawing goes with the four forms?
+
+[Scan 161, f88r](../../../images/161_88r_1037112.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1037112)) has **two closely related groups on opposite sides of the dark forked root’s stem**. The first, B, is also under the narrow leaves of the paler plant. The second, C, is close to the stalk rising from a brown collar and fine hanging roots. The evidence slightly favours associating each with the plant to its right. The long group A stops just short of the first stalk and D reaches the next plant’s rootlets. But A might label the vessel, shifting the associations one place. At the far right, writing flanks both sides of what may be one plant. No pointer secures a particular name.
+
+| Group | Ink | What can be compared |
+|---|---|---|
+| A | [161101001–008](../../reading-book/index.html#161/161101001/0) | Eight positions. Both tall pairs appear looped on the left. The book leaves these tips untyped. |
+| B | [161102001–004](../../reading-book/index.html#161/161102001/0) | Four. Small opening at the top of the first body. G87 preferred, G296 possible. |
+| C | [161103001–005](../../reading-book/index.html#161/161103001/0) | Five. The first oval is clearly closed. A fifth G64 touches the base of the fourth, G54, which has its own diagonal. No visible break between them. |
+| D | [161104001–005](../../reading-book/index.html#161/161104001/0) | Five. The third upper lobe is filled. A root tip just beyond the fifth is separate from the writing. |
+| Wheel | [130222001–004](../../reading-book/index.html#130/130222001/0) | Four. The raised hook is attached to one projecting foot. The final eye has a diagonal. No attached fifth form. |
+
+On [scan 130, f71v and f72r, panel 4](../../../images/130_71v_and_72r_1006203.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006203)), rotate clockwise a quarter-turn. I favour the star and figure to the left of the group because the next figure also has a group on her raised-arm side. The bent elbow to the right is close. No connecting line specifies which object the group describes. **I had read the same four positions and seen their book assignments previously.** This is a second inspection of 130, not a second independent vote.
+
+The [saved first observations](first.md) precede this comparison with the book. All 26 preferred base groups agree with the [inventory](../../parallel/inventory.cjs). B and the wheel have the same four assignments, C begins with those four. Their recurrence alone cannot establish a shared referent or the function of the additional eye. The [mapping](mapping.tsv) covers the four complete isolated groups within the plant window and the wheel group. Each occupies one [indexed run](../../dictionary/10-review/visual/symbols/current/words.tsv). No G13 occurs. [Source metadata and checksums](sources.tsv) follow the [project register](../../dictionary/10-review/corpus/sources.csv). Run `python3 analysis/translation/seven-e/check.py` from the repository root to verify the photographs, first-reading hash and alignment.

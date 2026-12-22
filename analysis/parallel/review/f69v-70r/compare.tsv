@@ -1,0 +1,139 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+126	12600204	126002008	target	?	[G296]+[G296]	[G2]+[G296]	different	-
+126	12600204	126002012	control	G75	G75	G75	firm match	1
+126	12600206	126002018	target	?	[G799]	[G799]	tentative match	-
+126	12600408	126004027	target	?	[G75]	[G75]	tentative match	-
+126	12600508	126005032	target	?	[G64]	[G9b]	different	-
+126	12600603	126006007	target	?	?	?	both open	-
+126	12601201	126012001	target	?	?	?	both open	-
+126	12601201	126012004	control	G57	[G57]	[G57]	tentative match	1
+126	12601403	126014008	target	?	[G63]	[G63]	tentative match	-
+126	12602002	126020006	target	?	[G87]	[G87]	tentative match	-
+126	12602601	126026003	target	?	[G63]	[G63]	tentative match	-
+126	12603501	126035002	target	?	[G3]	[G3]	tentative match	-
+126	12603704	126037010	control	G296	[G296]	[G296]	tentative match	1
+126	12603704	126037011	target	?	?	?	both open	-
+126	12603902	126039010	target	?	[G75]	[G75]	tentative match	-
+126	12604003	126040011	target	?	G75	G75	firm match	-
+126	12604302	126043007	target	?	[G2]	[G2]	tentative match	-
+126	12604602	126046010	target	?	?	?	both open	-
+126	12604701	126047001	target	?	[G87]	[G296]	different	-
+126	12604702	126047009	target	?	[G3]	[G3]	tentative match	-
+126	12604703	126047010	target	?	?	?	both open	-
+126	12604703	126047011	target	?	[G63]	[G63]	tentative match	-
+126	12604703	126047012	target	?	?	[G296]+[G296]	different	-
+126	12604703	126047013	target	?	G63	[G63]	tentative match	-
+126	12604902	126049004	target	?	[G57]	[G87]	different	-
+126	12604902	126049005	control	G3	G3	G3	firm match	1
+126	12604902	126049007	control	G296	[G296]	[G296]	tentative match	1
+126	12604902	126049008	target	?	[G87]	[G75]	different	-
+126	12605901	126059003	control	G296	[G296]	[G296]	tentative match	1
+126	12605901	126059004	control	G75	[G75]	[G75]	tentative match	1
+126	12605901	126059006	target	?	?	?	both open	-
+126	12607301	126073003	target	?	[G63]	[G63]	tentative match	-
+126	12607302	126073005	control	G64	[G54]	[G54]	tentative match	0
+126	12607302	126073007	target	?	G296	G296	firm match	-
+126	12608203	126082013	target	?	G3	G3	firm match	-
+126	12608203	126082014	control	G296	G296	G296	firm match	1
+126	12608203	126082015	control	G63	G63	G63	firm match	1
+126	12608302	126083006	target	?	?	?	both open	-
+126	12608401	126084004	target	?	G63	G63	firm match	-
+126	12608401	126084006	control	G64	G64	G64	firm match	1
+126	12609001	126090004	target	?	[G8]	[G87]	different	-
+126	12609001	126090005	target	?	[G8]	[G8]	tentative match	-
+126	12609001	126090006	target	?	[G8]	?	different	-
+126	12609001	126090007	target	?	[G8]	[G8]	tentative match	-
+126	12609002	126090010	control	G87	G87	G87	firm match	1
+126	12609002	126090012	target	?	[G57]	[G57]	tentative match	-
+126	12609002	126090013	target	?	[G57]	[G57]	tentative match	-
+126	12609002	126090014	target	?	G63	G63	firm match	-
+126	12609502	126095009	target	?	[G54]	[G54]	tentative match	-
+126	12609601	126096001	target	?	[G87]+[G87]	[G1]+G87	different	-
+126	12609601	126096003	control	G57	G57	G57	firm match	1
+126	12609601	126096004	target	?	G54	G54	firm match	-
+126	12609803	126098013	target	?	[G87]	[G87]	tentative match	-
+126	12609901	126099003	target	?	[G296]+[G296]+?	[G296]+[G296]+[G87]	different	-
+126	12610001	126100008	target	?	[G9]	[G63]	different	-
+126	12610301	126103001	target	?	[G87]	[G87]	tentative match	-
+126	12610401	126104003	target	?	?	?	both open	-
+126	12610401	126104004	target	?	?	?	both open	-
+126	12610401	126104005	target	?	?	[G296]	different	-
+126	12610401	126104006	target	?	?	?	both open	-
+126	12610401	126104007	target	?	?	?	both open	-
+126	12610501	126105001	target	?	[G63]	[G63]	tentative match	-
+126	12610501	126105002	target	?	?	?	both open	-
+126	12610501	126105003	target	?	?	?	both open	-
+126	12610501	126105004	target	?	?	?	both open	-
+126	12610501	126105005	target	?	[G9]	?	different	-
+126	12610501	126105006	target	?	[G296]	[G296]	tentative match	-
+126	12610501	126105007	target	?	?	?	both open	-
+126	12611101	126111003	target	?	[G57]	[G57]	tentative match	-
+126	12611101	126111004	target	?	[G57]	[G57]	tentative match	-
+126	12611201	126112001	control	G87	G87	[G87]	tentative match	1
+126	12611201	126112006	target	?	[G8]	[G57]	different	-
+126	12611201	126112007	target	?	[G2]	[G2]	tentative match	-
+126	12611201	126112008	control	G75	[G57]	[G75]	different	0
+126	12611803	126118007	control	G64	G64	G64	firm match	1
+126	12611803	126118009	target	?	G799	G799	firm match	-
+126	12611902	126119005	target	?	G63	G63	firm match	-
+126	12612001	126120001	target	?	G64	[G64]	tentative match	-
+126	12612001	126120003	control	G57	[G57]	[G57]	tentative match	1
+126	12612002	126120008	target	?	[G799]	[G799]	tentative match	-
+126	12612102	126121009	target	?	G799	G799	firm match	-
+126	12612901	126129001	target	?	G87	[G87]	tentative match	-
+126	12612901	126129006	target	?	[G64]	[G64]	tentative match	-
+126	12613202	126132007	target	?	[G54]	[G54]	tentative match	-
+126	12613204	126132010	control	G87	G87	G87	firm match	1
+126	12613204	126132012	control	G296	G296	G296	firm match	1
+126	12613204	126132015	target	?	[G54]	[G54]	tentative match	-
+126	12613301	126133002	target	?	G3	[G3]	tentative match	-
+126	12613302	126133008	target	?	?	?	both open	-
+126	12613402	126134006	target	?	[G9]	?	different	-
+126	12613403	126134007	target	?	[G87]	[G87]	tentative match	-
+126	12613403	126134008	target	?	[G2]	[G2]	tentative match	-
+126	12613403	126134011	target	?	?	?	both open	-
+126	12613502	126135009	target	?	[G8]	[G296]	different	-
+126	12613502	126135010	target	?	G8	[G8]	tentative match	-
+126	12613502	126135011	target	?	[G63]	[G63]	tentative match	-
+126	12613502	126135012	target	?	G3	G3	firm match	-
+126	12613502	126135014	target	?	[G799]	[G799]	tentative match	-
+126	12613601	126136006	target	?	[G64]	[G64]	tentative match	-
+126	12613601	126136010	target	?	G63	[G63]	tentative match	-
+126	12613801	126138002	target	?	[G3]	[G3]	tentative match	-
+126	12613801	126138004	target	?	G8	[G75]	different	-
+126	12613802	126138005	target	?	[G64]	[G64]	tentative match	-
+126	12613802	126138007	target	?	[G3]	[G3]	tentative match	-
+126	12613802	126138009	target	?	[G75]	[G75]	tentative match	-
+126	12613901	126139005	target	?	[G63]	[G63]	tentative match	-
+126	12613902	126139006	target	?	[G87]	[G87]	tentative match	-
+126	12613902	126139007	target	?	[G3]	[G3]	tentative match	-
+126	12613903	126139015	target	?	G3	[G3]	tentative match	-
+126	12613903	126139017	target	?	[G63]	[G63]	tentative match	-
+126	12614103	126141010	target	?	G63	G63	firm match	-
+126	12614201	126142002	target	?	G799	G799	firm match	-
+126	12614202	126142004	control	G296	G296	G296	firm match	1
+126	12614202	126142005	target	?	[G296]+[G7]	[G296]+[G7]	tentative match	-
+126	12614301	126143001	control	G57	[G57]	G57	tentative match	1
+126	12614301	126143002	target	?	G54	G54	firm match	-
+126	12614401	126144005	target	?	[G54]	[G54]	tentative match	-
+126	12614501	126145009	target	?	[G9]	[G63]	different	-
+126	12614601	126146001	target	?	[G87]	[G87]	tentative match	-
+126	12614601	126146002	target	?	[G63]	[G63]	tentative match	-
+126	12614703	126147011	target	?	[G9]	[G63]	different	-
+126	12615302	126153011	target	?	[G57]	[G2]	different	-
+126	12615702	126157008	target	?	[G799]	[G799]	tentative match	-
+126	12616101	126161001	control	G2	G2	G2	firm match	1
+126	12616101	126161004	target	?	G799	[G799]	tentative match	-
+126	12616201	126162002	target	?	?	[G87]	different	-
+126	12616301	126163002	target	?	[G3]	[G3]	tentative match	-
+126	12616602	126166009	target	?	G7	G7	firm match	-
+126	12616702	126167005	target	?	G5	G5	firm match	-
+126	12617501	126175004	target	?	[G54]	[G54]	tentative match	-
+126	12617802	126178007	target	?	?	[G296]	different	-
+126	12617802	126178008	target	?	G296	G296	firm match	-
+126	12617802	126178009	target	?	G63	G63	firm match	-
+126	12618101	126181002	target	?	[G3]	[G3]	tentative match	-
+126	12618101	126181003	control	G296	G296	[G296]	tentative match	1
+126	12618101	126181004	target	?	[G87]	[G87]	tentative match	-
+126	12618202	126182003	target	?	[G7]	[G7]	tentative match	-
+126	12618401	126184005	target	?	[G5]	[G5]	tentative match	-

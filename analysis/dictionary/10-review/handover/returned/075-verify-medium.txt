@@ -1,0 +1,62 @@
+FIRST LOOK
+- One page, folio number "38" at about 1886–2020, 172–294. The large plant fills about x 400–1430, y 150–3650. All the text sits in two blocks below the leaf. The left block runs about x 295–800, between the left margin and the stem. The right block runs about x 895–1830. There are 6 lines in each block, at y about 2250–2830. The draft numbers them as rows 1–12, with odd rows on the left and even rows on the right.
+- Word counts by eye. Left block: 2, 2, 2, 3, 3, 3. Right block: 5, 4, 3, 5, 4, 4.
+- Line 1 on the left ends against the green at about 720–760, 2360–2420. On lines 2–4 the left block ends hard against the stem at about 765–795. No line reaches across the stem gap.
+- Not text: the next leaf shows through at x 2120–2330, y 380–946. On it I can see "39", fragments of writing and a blue drawing at about 2170–2240, 1040–1300. Translucent tape covers about x 2290–2400 (top) and 2410–2520 (bottom). Holes and damage in the leaf at about 790–900, 1690–1990. The previous leaf's green shows at x < 100.
+- Doubtful or unexplained ink:
+  - Dark blue-grey specks left of the leaf at about 365–420, 515–640, and a small dark speck at about 605–625, 365–405. They look like pigment or offset, not script, but they are not recorded anywhere.
+  - A dark, heavy upper stroke at about 760–785, 2545–2600, above the end of the left word on line 4.
+  - A raised mark above the last sign of 4.4 at about 1795–1825, 2378–2395.
+  - A dark fleck above the oval in 11.2 (already recorded in the draft as ! 584,2713).
+
+REVIEW
+- 7.1: join error. By eye the line reads as three separate words: 9croll / ccig / crdh, with a clear space after the tall pair. The draft gives only two (7.1, 7.2). Split 7.1 into:
+  - 7.1 = 75 Bare 87 ?3, rectangle 295,2527,495,2633
+  - new word = ?296 ?296 ?296 ?75, rectangle 506,2574,631,2642
+  
+  In the new word, the third sign (573–600, 2582–2607) is lower and smaller than the two before it. It may be a single minim (36005026) rather than 296, so keep both options.
+- 3.2 + 3.3: doubtful split. On the page, view3 and view5, the second left word of line 2 reads as one continuous word (cro + 8ae), and the draft's own gap there is only 20. Propose joining them as Bare 87 ?64 57 ?63, rectangle 547,2405,765,2466. Keep "?64" as 64 or 8-form. The dark detached head over the last sign is ink that belongs to the word.
+- 8.2 / 8.3: doubtful boundary. Views 3 and 5 show the space after the oval of "cilfo". That would put the 63 (1199,2533,1237,2605) at the start of 8.3, not the end of 8.2.
+  - Proposed 8.2: ?296 ?296 ?3 ?87, rectangle 1030,2530,1177,2619
+  - Proposed 8.3: 63 87 64 57 36005026 36005026 63, rectangle 1199,2533,1465,2606
+  
+  The gaps are close (22 vs 16), so leave this for a second look.
+- 10.3: the arch-to-bowl group looks narrower here than in 8.4, 12.1 and 12.4. I see one separate slant before the rounded bowl, which would make it +13(3). The alternative is the draft's +13(4). The second sub-box (1402–1425) may be the left edge of the bowl rather than a slant.
+- Inconsistent coding of the same visible ending (arch, two slants, final bowl):
+  - Coded +13(4) at 4.2, 5.2, 6.1 and 10.3.
+  - Coded 57 36005026 36005026 ?63 at 4.3, 8.3, 8.4, 12.1, 12.4 (and 9.3, which has only one 36005026).
+  
+  4.2 and 4.3 look the same on the page, and both final bowls look rounded rather than pointed. Propose +13(4) for 4.3, with 57+ii+63 as the alternative. Recheck the others for rounded vs pointed returns.
+- 4.2, 4.3, 5.2, 6.1 (the same word four times): the gallows is coded 7 at 4.2, 4.3 and 6.1 but ?3 at 5.2. At this resolution the visible "l" before the loop may be a second shaft, which would make it 3 throughout. These need to be made consistent after a close look at whether the shafts reach the base.
+- 1.2 and 2.2: the opening "cr" is coded 296 296. The same-looking "cr" opening is coded Bare (bar-joined) at 6.3, 7.1, 7.2, 12.3 and 11.1 (Marked). In views 3 and 5, 1.2 and 2.2 look the same as those. Propose Bare for the first two signs of both, with 296 296 as the alternative. 8.1 and 10.1 may need the same check.
+- 1.1: first sign coded 7 (box 306–363, which is wide). It may show two shafts, which would make it 3. This is doubtful, so keep 7 with 3 as the alternative.
+- 9.1: there may be a small gap after the opening oval (87 ends at 342, 3 starts at 360). It could be a separate one-sign word. Low confidence, so keep it as one word.
+- 4.4: the raised mark above the final ?63 (about 1795–1825, 2378–2395) is not covered by any sign box. It could be a mark belonging to the last sign. Extend the ?63 box upward to y 2378, or record it as !.
+- Unrecorded ink: the dark specks at 365–420, 515–640 and 605–625, 365–405 should be logged with ! (probably not text).
+- 901 / 951–957: these are correctly held as a late numeral and neighbouring-leaf fragments, and they are not word candidates. No change.
+
+LINKS
+LINK 2400601 2.1 2.5
+LINK 1501403 2.2
+LINK 3600505 6.2
+LINK 3600605 8.1
+LINK =4.2 4.3 5.2 6.1
+LINK =8.4 12.1 12.4
+
+LIMITS
+- Read: VERIFY.md, source.txt, page.png, view1–6, signs.png, words1–9 and proof1.png (the only proof sheet listed), plus draft.txt.
+- Draft rows covered: 1–12 (every word, 1.1–12.4) and 901, 951–957.
+- Everything was judged from whole images at their supplied size. I could not zoom, so shaft counts, slant counts and pointed vs rounded returns are judged at low magnification. Treat those items as queries.
+- Links left out on purpose because more than one reference image fits equally well:
+  - ollaud: Word 3000305 / 14501504 / 64
+  - 8aud: 60 / Word 503504 / 19402204
+  - 4olla2 (5.1): Word 14500308 / 19400508
+  - Hlaud (9.3): Word 3000603 / 13905108
+- Other possible links left out as not clear enough: 2.4 vs Word 13501103, 9.2 vs 42, 10.1 vs 41/22.
+- Not checked for script:
+  - anything under the tape
+  - the next leaf beyond x 2120 (apart from the held fragments)
+  - the gutter and previous leaf at x < 140
+  - the root and flower drawing area (y 2850–3650), where I saw no text
+
+No files were changed.

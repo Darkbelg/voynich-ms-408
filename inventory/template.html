@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Written forms · MS 408</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 4vw 72px;max-width:1640px;background:#f6f3eb;color:#232c29;font:17px/1.48 Georgia,serif}
+h1,h2,h3,p{margin:0 0 .6em}h1,h2{font-weight:400;line-height:1.04;letter-spacing:-.03em}h1{font-size:clamp(38px,5vw,70px)}h2{font-size:32px}h3{font-size:21px}
+a{color:#145852;text-underline-offset:3px}p{max-width:80ch}nav,button,select,input,summary,.meta,footer,figcaption,small{font:14px/1.5 system-ui,sans-serif}
+small{display:block;color:#894320;letter-spacing:.1em;margin-bottom:12px}
+button,input,select{padding:9px 14px;border:1px solid #b5b5a7;border-radius:4px;background:#fffef9;color:#164b46;max-width:100%}button,select,summary{cursor:pointer}button.active,button:hover{background:#154c47;color:white}
+nav,.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:15px 0}
+nav{border-bottom:1px solid #ccc9bb;padding-bottom:15px}nav a{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px}
+article{background:#fffef9;border:1px solid #d6d1c2;padding:16px;border-radius:5px;overflow-wrap:anywhere}
+article img{max-width:100%;max-height:300px;display:block;margin:10px auto}
+#overview{position:relative;line-height:0}#pageImage{display:block;width:100%}#box{border:2px solid #bf401a;box-shadow:0 0 0 1px #fff;position:absolute;pointer-events:none}
+.meta,figcaption{color:#57594e}summary{font-weight:600;color:#145852}details{margin-top:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fffef9;padding:16px;font:14px/1.6 monospace}
+.page{display:grid;grid-template-columns:1.05fr 1fr;gap:24px}.left{align-self:start;position:sticky;top:10px}.right{display:grid;gap:12px;min-width:0}
+#pageImage{max-height:79vh;object-fit:fill}#overview{width:100%}
+#cards article{display:flex;flex-direction:column}#cards span{margin-bottom:8px}#cards button{margin-top:auto}
+#focus{margin:25px 0}#focus img{width:100%;height:auto;max-height:430px;object-fit:contain}
+#focus article:only-child{max-width:810px}.selected{outline:2px solid #9a543b}
+footer{padding-top:18px;border-top:1px solid #ccc9bb;margin-top:24px}
+@media(max-width:850px){.page{display:block}.left{position:static}.right{margin-top:16px}body{padding:16px}nav a{margin-left:0}}
+[hidden]{display:none!important}
+</style></head>
+<body>
+<small>BEINECKE MS 408 &nbsp; / &nbsp; YALE UNIVERSITY LIBRARY</small>
+<h1>Written forms</h1>
+<p>Trace a shape from a small detail to its surroundings. A single form can be made of several strokes. A single stroke can span several forms.</p>
+<nav><button id="catalogue">Form inventory</button><button id="browse">All scans</button><button id="search">Find observations</button><a href="report.md">Research notes ↗</a></nav>
+<section id="formView">
+<div class="tools"><select id="family" aria-label="Form family"></select><span id="summary" class="meta"></span></div>
+<div id="focus"></div><div class="grid" id="cards"></div>
+</section>
+<section id="scanView" hidden>
+<div class="tools"><button id="prev">←</button><select id="scan" aria-label="Select scan"></select><button id="next">→</button><label><input id="blind" type="checkbox" checked> Ink only</label><span id="position" class="meta"></span></div>
+<div class="page"><div class="left"><div id="overview"><img id="pageImage" alt="Full Yale scan at reduced scale"><div id="box" hidden></div></div>
+<p class="meta" id="panel"></p><div id="links" class="tools"></div></div>
+<div><div id="blindText">Read the full page before revealing the records. Uncheck <b>Ink only</b> to see the observations and original-resolution details.</div>
+<div class="right" id="observations"></div><div id="edition"></div></div></div></section>
+<section id="searchView" hidden><div class="tools"><input type="search" placeholder="Find a shape or folio" aria-label="Search notes" id="term"><select id="kind" aria-label="Writing region"></select><select id="layer" aria-label="Record layer"></select><span id="hits" class="meta"></span></div>
+<div id="results" class="grid"></div><button id="more">Show more</button></section>
+<footer>Regional survey · Original coordinates in pixels from the upper left · <a href="inventory.csv">Form records</a> · <a href="coverage.csv">Scan coverage</a> · <a href="regions.csv">Reader notes</a> · <a href="outside_details.csv">Outside cited examples</a> · <a href="separate.csv">Separate review</a></footer>
+<script>
+const data=DATA_HERE;
+const $=id=>document.getElementById(id);
+function add(host,tag,text='',cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=text;host.appendChild(e);return e}
+function link(host,label,path){const a=add(host,'a',label);a.href=path;a.target='_blank';return a}
+function picture(host,src,desc){const a=link(host,'',src);const im=add(a,'img');im.loading='lazy';im.alt=desc;im.src=src}
+function show(mode){
+ for(const [k,v] of [['catalogue','formView'],['browse','scanView'],['search','searchView']]){$(v).hidden=mode!==k;$(k).className=mode===k?'active':''}
+ window.scrollTo(0,0)
+}
+const allForms=data.forms.filter((f,i)=>!i||f.id!==data.forms[i-1].id);
+function options(id,values,title){$(id).add(new Option(title,''));for(const v of new Set(values))$(id).add(new Option(v,v))}
+options('family',allForms.map(f=>f.family),'All families');
+options('kind',data.regions.map(r=>r.region),'All writing regions');
+options('layer',data.regions.map(r=>r.layer),'All layers');
+function details(id){
+ const h=$('focus');h.textContent='';const group=data.forms.filter(f=>f.id===id);if(!group.length)return;
+ const f=group[0];add(h,'small',id+'  /  '+f.family.toUpperCase());add(h,'h2',f.form);add(h,'p',f.uncertainty);
+ const row=add(h,'div','','grid');
+ for(const v of group){
+ const c=add(row,'article');picture(c,v.picture,v.form);
+ add(c,'p',v.panel+' · '+v.box+(+v.rotation_ccw?' · '+v.rotation_ccw+'° counterclockwise':''),'meta');
+ add(c,'p',v.selection,'meta');add(c,'button','Open scan '+v.scan).onclick=()=>openScan(v.scan,v.box)
+ }
+}
+function catalogue(){
+ const list=allForms.filter(f=>!$('family').value||$('family').value===f.family);
+ $('summary').textContent=list.length+' entries · provisional comparisons, including possible additions and controls';
+ const h=$('cards');h.textContent='';
+ for(const f of list){
+ const c=add(h,'article');add(c,'small',f.id+'  /  '+f.family.toUpperCase());add(c,'h3',f.form);picture(c,f.picture,f.form);
+ add(c,'button','Compare examples').onclick=()=>{details(f.id);window.scrollTo(0,0)}
+ }
+ details($('family').value?list[0].id:'F25')
+}
+function highlight(box){
+ const s=data.scans[+$('scan').value-1],e=$('box');e.hidden=!box;if(!box)return;
+ let [l,t,r,b]=box.split(',').map(Number);
+ Object.assign(e.style,{left:100*l/s.width+'%',top:100*t/s.height+'%',width:100*(r-l)/s.width+'%',height:100*(b-t)/s.height+'%'})
+}
+function record(h,r,search){
+ const e=add(h,'article');add(e,'small',r.id+' · '+r.panel_overlap+' / '+r.region);if(r.picture)picture(e,r.picture,r.observation);
+ add(e,'p',r.observation);for(const q of [r.alternatives,r.limits])if(q!=='-')add(e,'p',q,'meta');
+ add(e,'p','Reader '+r.id.split('-')[0]+' · '+r.scale+' · '+r.reader_panel+' · '+r.layer,'meta');
+ if(search)add(e,'button','Scan '+r.scan).onclick=()=>openScan(r.scan,r.example==='-'?r.area:r.example,r.id);
+ else{
+ add(e,'button','Region '+r.area).onclick=()=>highlight(r.area);
+ if(r.picture)add(e,'button','Detail '+r.example).onclick=()=>highlight(r.example)
+ }
+}
+function openScan(n,box,id){
+ $('scan').value=n;$('blind').checked=!box;show('browse');draw(box,id)
+}
+function draw(box,id){
+ const n=+$('scan').value,s=data.scans[n-1],tag=String(n).padStart(3,'0'),blind=$('blind').checked;
+ $('pageImage').src='views/'+tag+'.jpg';$('overview').style.maxWidth=(79*s.width/s.height)+'vh';
+ $('position').textContent=n+' / '+data.scans.length+' · '+s.width+' × '+s.height+' px';
+ $('panel').textContent=s.panels+(blind?'':' · '+s.region_records+' observations. '+s.view_note);
+ const l=$('links');l.textContent='';link(l,'Full TIFF','../'+s.file);link(l,'Yale source',s.yale_original_url);link(l,'Automatic traces','traces/'+tag+'.csv');
+ const h=$('observations'),d=$('edition');h.textContent='';d.textContent='';$('blindText').hidden=!blind;highlight(blind?'':box);
+ if(blind)return;
+ const rr=data.regions.filter(r=>r.scan===n);if(id)rr.sort((a,b)=>(b.id===id)-(a.id===id));
+ for(const r of rr)record(h,r,false);
+ for(const key of data.keys[n-1]){
+ const el=add(d,'details');add(el,'summary','Transcriptions · '+key+' · whole edition block');
+ for(const [ed,doc] of Object.entries(data.editions)){link(el,ed,'../handoff/sources/'+ed+'.txt');add(el,'pre',doc[key]||'No matching page heading in this edition.')}
+ }
+}
+let limit=24;
+function find(reset=true){
+ if(reset)limit=24;const h=$('results');h.textContent='';
+ const text=$('term').value.toLowerCase(),k=$('kind').value,a=$('layer').value;
+ const list=data.regions.filter(r=>(!k||r.region===k)&&(!a||r.layer===a)&&Object.values(r).join(' ').toLowerCase().includes(text));
+ for(const r of list.slice(0,limit))record(h,r,true);
+ $('hits').textContent=list.length+' observations';$('more').hidden=list.length<=limit
+}
+for(const s of data.scans)$('scan').add(new Option(s.scan+' · '+s.yale_label+'  /  '+s.panels,s.scan));
+$('prev').onclick=()=>openScan(Math.max(1,+$('scan').value-1));
+$('next').onclick=()=>openScan(Math.min(data.scans.length,+$('scan').value+1));
+$('scan').onchange=()=>draw();$('blind').onchange=()=>draw();
+$('catalogue').onclick=()=>show('catalogue');$('browse').onclick=()=>{show('browse');draw()};$('search').onclick=()=>{show('search');find()};
+$('family').onchange=catalogue;$('term').oninput=()=>find();$('kind').onchange=()=>find();$('layer').onchange=()=>find();$('more').onclick=()=>{limit+=24;find(false)};
+catalogue();show('catalogue')
+</script></body></html>

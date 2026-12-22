@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G7 · The right arm | MS 408</title>
+<link rel="stylesheet" href="../../../../font/forms.css">
+<link rel="stylesheet" href="forms.css">
+<script defer src="catalogue.js"></script><script defer src="forms.js"></script>
+<div id="workspace">
+<main>
+<header><div class="mast"><div class="over">MS 408 &nbsp; / &nbsp; Visual dictionary &nbsp; / &nbsp; Group 7</div>
+<button id="reviewMode" class="primary">Review unclear &amp; challenged</button></div>
+<div id="intro">
+<h1>The right arm of G7</h1>
+<p>Find the long upright. Follow the top stroke to the right, then trace the turn back across the upright. A long curl to the left can make a compact sign look wide.</p>
+<div id="examples" class="grid"></div>
+</div>
+</header>
+<section>
+<h2 id="heading">Compare the ink</h2>
+<p id="guide">Each numbered location has two independent readings. Open a photograph to see both notes and any further review. The pointer marks the centre of the original guide. Magnification varies.</p>
+<p id="reviewGuide" hidden>Select photos that belong together. Choose <b>Inspect</b> for the larger view and reader notes. Copy the selection to chat or assign one reading to the whole selection.</p>
+<nav id="tabs" aria-label="Form"></nav>
+<div class="tools">
+<label>Find <input type="search" id="query" placeholder="Ink, run or folio" autocomplete="off"></label>
+<label>Scan <select id="scan"><option value="">All scans</option></select></label>
+<label>Record <select id="source"><option value="">All records</option><option value="dictionary">Original dictionary</option><option value="book">Visual book</option><option value="added">Book additions</option><option value="only">Dictionary only</option><option value="dispute">Readers differed</option><option value="review">Rechecked</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div id="bulk" hidden>
+  <div class="actions">
+    <strong id="picked" aria-live="polite"></strong>
+    <button class="openGuide" popovertarget="dictionary">Dictionary</button>
+    <button id="selectAll">Select shown</button><button id="clearPicks">Clear selection</button>
+    <button id="copyChoices">Copy saved readings</button><button id="undoBatch">Undo save</button>
+  </div>
+  <div class="actions">
+    <span id="chosen" hidden></span>
+    <select id="reading" aria-label="Assign a reading">
+      <option value="">Choose a reading…</option>
+      <option value="G7a">G7a · Compact</option>
+      <option value="G7b">G7b · Extended</option>
+      <option value="G7m">G7m · Intermediate</option>
+      <option value="G3a">G3a · Without left loop</option>
+      <option value="G3b">G3b · With left loop</option>
+      <option value="G3u">G3u · Left loop unclear</option>
+      <option value="G3">G3 · Group only</option>
+      <option value="G6">G6 · Crossed return</option>
+      <option value="G4">G4 · Two crossed shafts</option>
+      <option value="G7u">G7u · Unclear</option>
+      <option value="G7x">G7x · Challenged</option>
+      <option value="held">Held aside</option>
+      <option value="other">Other group…</option>
+    </select>
+    <input id="custom" aria-label="Other group" placeholder="Group name or code" maxlength="60" hidden>
+    <button id="copyPicks">Copy for chat</button><button id="saveBatch" class="primary">Save reading</button>
+  </div>
+  <div id="feedback" role="status"></div>
+  <textarea id="copyFallback" aria-label="Copy this text" readonly hidden></textarea>
+</div>
+<div class="status"><strong id="count" aria-live="polite"></strong><button id="back">← Previous</button><button id="next">Next →</button></div>
+<div class="grid" id="cards"></div>
+</section>
+<footer>Counts refer to ink numbers. Overlapping views can show the same writing twice. These are outline variants. Their meaning remains open.
+<p><a href="catalogue.tsv">Full catalogue</a> · <a href="runs.tsv">Dictionary runs</a> · <a href="sources.tsv">Yale sources</a> · <a href="../reader-guide/index.html#G7">Illustrated guide</a></p></footer>
+</main>
+<aside id="dictionary" aria-label="Illustrated sign dictionary">
+  <div class="guideHead">
+    <div class="mast"><h2>Sign dictionary</h2>
+      <button class="openGuide" popovertarget="dictionary" popovertargetaction="hide">Close ×</button>
+      <a href="../reader-guide/index.html" target="_blank" rel="noopener">Full guide ↗</a>
+    </div>
+    <input type="search" id="guideSearch" placeholder="Find a shape, code or symbol" aria-label="Find a shape, code or symbol">
+    <div id="guideHint">Choose a reading here, then save or copy in the review.</div>
+  </div>
+  <div id="guideList" tabindex="0" aria-label="Sign examples"></div>
+  <p id="guideEmpty" hidden>No matches. Try “loop” or “G7”.</p>
+</aside>
+</div>
+<dialog id="detail" aria-label="Ink and reader notes">
+<div id="inspection">
+<div class="status"><button id="earlier" aria-label="Previous detail">←</button><button id="later" aria-label="Next detail">→</button><button id="pickDetail" hidden>Select</button><button class="openGuide" popovertarget="dictionary">Dictionary</button><button id="close">Close ×</button></div>
+<div id="record"></div>
+</div>
+</dialog></html>

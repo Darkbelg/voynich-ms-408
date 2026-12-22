@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · Pictures in parallel</title>
+<style>
+:root{--ink:#1a332e;--accent:#8d3b23;--line:#c8c8b7;--paper:#fbf9f2;--muted:#50635c}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:17px/1.53 system-ui,sans-serif;margin:0}
+main,body>header,nav div,footer{max-width:1260px;margin:auto;padding:0 40px}
+body>header{padding-top:2.6rem;padding-bottom:1.55rem}
+header span,aside,small,.fine{font:500 13px/1.48 system-ui,sans-serif;color:var(--muted)}
+header span,.over{font-size:12px;letter-spacing:.115em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+h1,h2,h3{font:normal clamp(31px,3vw,46px)/1.08 Georgia,serif;margin:12px 0 22px;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,71px);margin-bottom:14px}h3{font-size:27px}
+header p{font:normal 21px/1.4 Georgia,serif;max-width:930px;margin:.6rem 0}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:#8e9b90}a:hover{color:var(--accent)}
+nav{position:sticky;top:0;background:#173d35;z-index:5}
+nav div{display:flex;align-items:center;gap:26px;overflow:auto;scrollbar-width:thin}
+nav a{font-size:14px;letter-spacing:.025em;font-weight:560;text-decoration:none;padding:14px 0 12px;color:#fff8e9;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover,nav a.active{border-bottom-color:#e8bc78;color:#ffdda0}
+nav a:last-child{margin-left:auto}
+article,footer{scroll-margin-top:54px;padding-top:32px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+article header{display:flex;justify-content:space-between;align-items:center}article header a{color:var(--muted);font:22px Georgia;text-decoration:none}
+article p,footer p{max-width:925px;line-height:1.6;margin:22px 0 14px}
+.spread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure{margin:0;min-width:0}
+button{color:inherit;font:inherit;cursor:pointer}
+.open{display:block;width:100%;height:clamp(300px,38vw,490px);background:#eeeadd;cursor:zoom-in;border:none;padding:0}
+.n4 .open{height:clamp(265px,29vw,420px)}
+#four-starts .open,#vervain-compare .open{height:clamp(90px,12vw,165px)}
+#vervain-repeat .open,#vervain-formulas .open{height:clamp(120px,19vw,240px)}
+#vervain-eight .open{height:clamp(115px,18vw,265px)}
+#vervain-roots .spread{grid-template-columns:repeat(2,minmax(0,1fr))}
+#vervain-roots figure:first-child{grid-column:1/-1}
+#vervain-roots .open{height:clamp(100px,17vw,208px)}
+#bands-roots .open{height:clamp(110px,29vw,385px)}
+#order .open{height:clamp(135px,28vw,360px)}
+@media(max-width:620px){#order .spread{gap:16px 5px}#order figcaption,#order small{font-size:11px}#order .box{overflow-wrap:anywhere;font-size:9px}}
+.open:hover{outline:2px solid #8d3b23;outline-offset:2px}
+.open img{width:100%;height:100%;object-fit:contain;display:block}
+figcaption{font-size:14px;font-weight:660;line-height:1.4;margin-top:10px}small{display:block;margin-top:4px}
+.box{font:11.5px/1.3 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+aside{margin-top:8px}aside a{margin:0 3px}
+#join .open,#ink .open{height:clamp(165px,17vw,250px)}
+#arches .open{height:clamp(210px,25vw,365px)}
+footer{padding-bottom:80px}footer ul{padding-left:22px;max-width:990px}footer li{margin-bottom:8px}
+.sources,footer ul{font-size:15px}.sources{line-height:1.8}
+summary{cursor:pointer;font-weight:650;margin-top:14px}
+dialog{width:min(97vw,1580px);height:94dvh;border:0;background:#112622;color:var(--paper);padding:0}
+dialog::backdrop{background:#051b16d9}
+dialog[open]{display:flex;flex-direction:column}
+dialog header{padding:10px 12px 10px 20px;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:14px}
+dialog b{margin-right:auto}dialog button{background:transparent;border:1px solid #95ab98;border-radius:4px;padding:5px 12px}
+#frame{overflow:auto;flex:1;min-height:0;display:grid;place-items:center}
+#frame img{display:block;width:100%;height:100%;object-fit:contain;min-height:0;min-width:0;cursor:zoom-in}
+#frame.zoom{display:block}#frame.zoom img{width:max(155%,1000px);height:auto;cursor:zoom-out}
+@media(max-width:850px){main,body>header,footer,nav div{padding-left:18px;padding-right:18px}nav div{gap:20px}.n4{grid-template-columns:repeat(2,minmax(0,1fr))}.spread{gap:16px 10px}.open,.n4 .open{height:39vw}#ink .open{height:26vw}header p{font-size:19px}}
+@media(max-width:580px){.n3{grid-template-columns:repeat(2,minmax(0,1fr))}.n3 figure:first-child{grid-column:span 2}.open,.n4 .open{height:56vw}.n3 figure:first-child .open{height:70vw}figcaption{font-size:13px}small{font-size:12px}.box{font-size:10px}#join .open,#ink .open{height:31vw}#join figure:first-child .open{height:38vw}dialog b{width:100%}dialog header{padding:9px}dialog button{font-size:13px;padding:5px 8px}body>header{padding-top:22px}}
+@media(max-width:680px){
+nav div{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0 6px}
+nav a,nav a:last-child{text-align:center;font-size:13px;margin:0;padding:6px 0 4px;letter-spacing:0}
+article,footer{scroll-margin-top:70px}
+}
+@media print{body{background:white;color:black;font-size:12pt}nav,aside,dialog,article header a{display:none}article{break-inside:avoid;break-before:page}.open,.n4 .open{height:310px}main{padding:0}h2{font-size:24pt}}
+</style>
+<body id="top">
+<header><span>Beinecke MS 408 &nbsp; / &nbsp; Comparative plates &nbsp; / &nbsp; 21 December 2026</span>
+<h1>Pictures in parallel</h1>
+<p>Two herbals point to the same candidate for <a href="#spines">f. 6v</a>. A Vatican book comes closest to the <a href="#scales">zodiac wheels</a>. <a href="#f3r">Vervain on f. 3r</a> gives us a test for the writing. The <a href="#shelves">canisters</a> have convincing relatives, but their arrangement beside rows of roots remains distinctive.</p>
+<div class="fine">@count comparisons &nbsp; · &nbsp; Select a picture to enlarge it or see its full saved view. Coordinates are in the original image.</div></header>
+<nav aria-label="Sections"><div>@nav<a href="#method">Evidence</a><a href="#top">Top ↑</a></div></nav>
+<main>@cards</main>
+<footer id="method"><span class="over">Evidence &amp; limits</span><h2>How to check these comparisons</h2>
+<p>Twenty agents contributed separate notes. Nineteen surveyed different sets. A twentieth compared two shortlisted pictures against a limited range of Yale pages and checked for alternatives. The ranges were supplied to that reader. I compared the pictures again, checked the named entries and chose these examples. The Venice and Rome readers converged on f. 6v before seeing each other’s findings.</p>
+<p>The survey began with consecutive pages on contact sheets and returned to individual scans for details. The readers used the illustrated guide and ordinary Yale colour photographs. The older sets include reproductions cropped to one plant. Some books survive in this workspace as plates or excerpts. Fine marginal details could be missed. The sample does not support a frequency estimate or a claim that no other book has the arrangement.</p>
+<h3>Vervain on f. 3r</h3>
+<p>Compare <a href="#vervain">the complete drawings</a> and <a href="#vervain-name">the names</a>. Cotton uses a very similar root fringe on the plants just <a href="../reproductive-tests/05-recipes/originals/vit/053.jpg">before</a> and <a href="../reproductive-tests/05-recipes/originals/vit/055.jpg">after</a> the vervain picture. We now hold the identification fixed to test <a href="#f3r">the four passages</a>, <a href="#vervain-formulas">the formulas</a> and <a href="#vervain-jars">the smaller plants</a>. See the <a href="f3r/README.md">evidence</a> and <a href="f3r/descriptions.html">two medieval descriptions</a>. No written name is secure.</p>
+<ul><li>@cockayne</li><li>@green</li><li>@rue</li><li>@berbena</li></ul>
+<h3>What changed for f. 6v</h3>
+<p>Our earlier <a href="../visualize-roots/plant-names.tsv">plant register</a> gave castor and globe thistle equal visual scores. I now favour castor as the first historical picture to test. Two pictures picked by appearance share the name <i>Catapucia maior</i>. Wagner identifies the related spelling <i>Cataputia maior</i> in a different manuscript as <i>Ricinus communis</i>. The Morgan catalogue supplies a comparison under another name. A modern identification is one more inference. None tells us which term a Voynich writer would have used.</p>
+<p>Compare the <a href="#order">neighbouring pictures</a>, too. The plants before and after the Venice illustration do not match <a href="#poppy">f. 6r</a> and f. 7r. There is no matching sequence on the adjoining Rome pages either. Bouchard previously tested whether botanical matches predict adjacent images and compared the order of zodiac subjects. The plates here illustrate selected resemblances. They are not a new independent sequence test. The small-picture catalogues partly overlap his.</p>
+<ul><li>@garden attributes the castor proposal to J. K. Petersen.</li><li>@wagner</li><li>@castor</li><li>@waterlily</li><li>@shop</li><li>@bouchard</li><li>@astro</li></ul>
+<h3>How to read the plates</h3>
+<p>Each panel is independently sized. No image has been reflected or recoloured. The coordinates give left, top, right and bottom from the upper left. For PDFs they refer to the embedded photograph, with PDF pages counted from one. The full view shows the saved image, which can itself be a crop. The source register gives the file, URL, institution, retrieval information, version and verified SHA-256. The original Yale retrieval date is unknown.</p>
+<div class="sources"><a href="collections.html">Browse four partial sets</a> · <a href="sources.tsv">Source register</a> · <a href="README.md">Findings and coverage</a> · <a href="../../index.csv">Yale index</a> · <a href="../dictionary/10-review/visual/reader-guide/index.html">Illustrated guide</a></div>
+<details open><summary>Twenty reader records</summary><ul>@notes</ul></details></footer>
+<dialog id="viewer"><header><b></b><button id="prev" aria-label="Previous picture">←</button><button id="next" aria-label="Next picture">→</button><button id="full">Full view</button><button id="zoom">Zoom in</button><button id="close">Close</button></header><div id="frame"><img alt=""></div></dialog>
+<script>
+const $=s=>document.querySelector(s), viewer=$('#viewer'), frame=$('#frame'), picture=$('#frame img');
+const all=[...document.querySelectorAll('.open')];
+let index=0, full=false;
+function zoom(on){frame.classList.toggle('zoom',on);$('#zoom').textContent=on?'Fit':'Zoom in';frame.scrollTo(0,0)}
+function show(n,whole=false){
+  index=(n+all.length)%all.length; full=whole;
+  const b=all[index], url=b.querySelector('img').getAttribute('src');
+  picture.src=whole?b.dataset.full:url;picture.alt=b.dataset.title;
+  $('#viewer b').textContent=b.dataset.title;$('#full').hidden=b.dataset.full===url;$('#full').textContent=whole?'Detail':'Full view';
+  zoom(false);if(!viewer.open)viewer.showModal()
+}
+all.forEach((b,n)=>b.onclick=()=>show(n));
+$('#prev').onclick=()=>show(index-1);$('#next').onclick=()=>show(index+1);
+$('#close').onclick=()=>viewer.close();$('#full').onclick=()=>show(index,!full);
+picture.onclick=$('#zoom').onclick=()=>zoom(!frame.classList.contains('zoom'));
+viewer.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)};
+const sections=[...document.querySelectorAll('nav a')].slice(0,-1);
+function indicate(){let y=window.scrollY+135;let act=sections.filter(x=>$(x.hash).offsetTop<y).pop();sections.forEach(x=>x.classList.toggle('active',x===act))}
+addEventListener('scroll',indicate,{passive:true});indicate()
+</script></body></html>

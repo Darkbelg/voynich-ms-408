@@ -1,0 +1,52 @@
+# Does the label beside the coil say “poppy”?
+
+I would keep **poppy** as a weak candidate with a specific failed prediction. The four positions on the three proposed poppies also occur in a detached inscription on [f99r](../../../images/175_99r_1006246.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006246)). The coil does not give independent visual support for a poppy. Two other labels in the same row can be found on [f44v](../../../images/088_44v_1006161.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006161)) under a looser rule. The best check was a different passage that could list the same ingredients together. It failed.
+
+[Compare the readings and photographs](../index.html#reading/tier) · [Plan before testing the starred passage](../capsule-plan.md) · [Locations and checksums](../plates.tsv)
+
+## The shelf and the page
+
+![The three inscriptions above the fork, the coil and the fan](../plates/175-735-1000.png)
+
+![The comparison on f44v, with the rim of the striped capsule](../plates/88-1210-680.png)
+
+| Beside V20 on f99r | Within f44v | What is visible |
+|---|---|---|
+| F081, 175117001–005, x790–927 y1109–1168 | 88007016–020, x1724–1883 y875–947, at right on the fourth row of the detail | A low body and descending crossed loop twice, then a short pocket with a right descent. The first low body is open above on f99r. The previous run on f44v also ends in a ring and crossed loop. |
+| F083, 175119001–004, x1239–1370 y1114–1199 | 88012011–014, x1363–1518 y1173–1272 | Two cups with a common low bar, an oval, a high pair with a free left tip and a small final descent. The last two are more crowded by the coil. On f44v the lower end of the left shaft almost meets the oval. I would compare them. |
+| F084, 175120001–003, x1437–1523 y1115–1194 | 88006018–020, x1774–1875 y784–873, immediately above the F081 comparison | The initial cups are absent. An upper-left loop seems possible on f44v. A descent from the writing above reaches the left tip on f99r. It remains unresolved. |
+
+I agree with [earlier reader A, rows 117–120](../../vessel-comparison/identification/row-ink-a.md#L14) that proximity alone does not determine ownership here. The spiral lies below the 119 label and also to its left. Either the writing outside the curved neck or that before the next upright might belong with it. F083 shows three slanting orange bands with short upright strokes between them, a projecting curved neck and a long taper at the opposite end. I cannot identify a circular cap and radiating disc like those above the striped capsules on f44v. Even the description of surface scoring in [Dioscorides IV, Berendes translation, lines 23430–23439](../../claim-review/sources/names-a02/despedaniosdios00pedagoog_djvu.txt#L23430) ([original OCR](https://archive.org/download/despedaniosdios00pedagoog/despedaniosdios00pedagoog_djvu.txt), [source record](../../claim-review/sources/SOURCES-a-02.tsv)) distinguishes a star and the sides of a head. It does not explain the two projections or justify identifying a substance from a hatched coil.
+
+**Order matters.** The short F084 counterpart precedes F081, which precedes F083. Only F081 matches strictly by the existing codes. The F083 comparison needs the reader's judgement on an unreviewed tip. An unresolved G3u at F084 cannot confirm a matching tip. The register assigns F081, F083 and F084 to different drawings. There is no reason yet to read an adjective shared by two varieties.
+
+## How uncommon is the grouping?
+
+I tested distinct clear labels of at least three positions, retaining both drawing IDs when one label occurs twice. I counted different complete indexed runs on each large-plant context. Of 101 eligible inscriptions in 33 vessel groups, four pooled group and page combinations have at least three matches. V19 and f33v give four. The [photographs and endpoint check](../endings/README.md) show how a single final descent separates two of those labels. No combination yielded three when the recorded variants were kept. The stricter sample of 96 labels of at least four positions leaves two pooled matches at V20 and f44v. These exploratory conditions were chosen after finding the label.
+
+Reassigning whole captions among eligible positions on the **same scan** produced at least four triple matches in 3,994 of 9,999 trials. In 3,709 trials F083 remained in V20. In 615 of these the row still supplied at least three matches on f44v. This conditions on some of the initial selection. It does not account for every choice in this investigation. [Observed pages, first occurrences in book order and all ink](../shelves.tsv) · [Shuffles](../shelf-tests.tsv) · [Program](../shelves.py)
+
+## An independent companion and a possible plant family
+
+The one complete free-tip counterpart on the starred pages is [189035008–011, f106r](../plates/189-275-2250.png), x633–782 y2409–2502 ([TIFF](../../../images/189_106r_1006260.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006260)). The opening bar is low. The high left stem appears free at its top, though close to faint ink above. The descent of the last pocket runs close to the next line. The four positions belong to [entry 34–35](../formulas/stars.tsv). Neither the V20 inscription allowing its open position, a second caption nor a different form sharing the ending occurs there. The same failure of a second clear caption or a changed qualifier holds across all four starred entries containing the pooled form. This challenges an ingredient list interpretation. A recipe could still use a single ingredient from the row.
+
+I also tested whether a broader name could explain the two-run opening proposed for poppy. The [Morgan M.652 image, f.102r top](../../medieval-plant-calibration-independent/originals/m652_102r1.jpg) ([Purdue](https://tulip.hort.purdue.edu/herbalimages/data/images/m652_102r1.jpg)) is catalogued as *mekon aphrodes* and associated with bladder campion. [Berendes, IV.67, lines 23562–23575](../../claim-review/sources/names-a02/despedaniosdios00pedagoog_djvu.txt#L23562) ([OCR](https://archive.org/download/despedaniosdios00pedagoog/despedaniosdios00pedagoog_djvu.txt)) gives a different use for the fruit. The botanical equivalence is editorial. The [open candidates](../../../PLANTS.md) on f24r and f33r already had the six positions in sequence. Only f33r had the exact two-run division.
+
+On the other campion leads H015, H026, H045 and H110 the two components occur separately on two pages, compared with eleven of twenty matched comparisons. No full F083 occurs on those four. Five similar comparison pages per lead were selected by length and sign frequencies. Comparisons can share controls. This does not support a common name or a word for a capsule.
+
+[All tests](../capsule-tests.tsv) · [Hits and locations](../capsules.tsv) · [Program](../capsule.py). The V20 search by page includes ordinary writing elsewhere on f99r. For the narrower assigned passage use [segments 5–8](../paired_labels/mapping.tsv). The other studies keep the mixed f101r passage separate from dedicated labels.
+## Two possible neighbours appear in reverse order
+
+On [f44v](../../../images/088_44v_1006161.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006161)), the four positions proposed for poppy sit immediately before the other [initial nomination](../nominations.tsv). See [88012011–017](../plates/88-1210-680.png) at x1363–1718 y1173–1272. The second group begins at a small oval followed by a tall pair, an arch, two short free slants and a bowl curling back above them. The book counts the arch through the bowl as one G13. About 28 pixels separate the two groups' bounding boxes. Those boxes include the descending stroke.
+
+On [f114v](../../../images/202_114v_1006273.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006273)), [202039026–032](../plates/202-1485-2610.png) at x1692–2036 y2775–2867, the group ending in the returning bowl comes first. The cups begin about 22 pixels to its right. This time the left stem above the cups and oval at 202039031 has what looks like a small loop to the left of the crossbar. Compare the free tip at 88012013. Both are plain G3 in the book. I would keep the reversal as a comparison with pooled tips. It does not establish an exact phrase with interchangeable parts.
+
+![The group ending with the returning bowl, followed by the group ending with a descent, in the middle line of f114v](../plates/202-1485-2610.png)
+
+Three other comparisons have two intervening groups. On [f111v](../../../images/196_111v_1006267.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006267)), see [196051010–021](../plates/196-838-2910.png) at x1067–1650 y3059–3171. Again a left eye is possible on the second tall pair of interest at 196051020. This last row is outside the [261 selected multi-line entries](../formulas/stars.tsv). The other two cases are [f50v, 100007010–022](../plates/100-1230-620.png) ([TIFF](../../../images/100_50v_1006173.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006173)) and [f56r, 111011011–023](../plates/111-640-1050.png) ([TIFF](../../../images/111_56r_1006184.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006184)). The former has the f114v order, the latter the f44v order.
+
+I tested proximity after seeing f44v and f111v. There are 59 complete copies of the pooled four on ordinary lines. I kept the free tip and both slants for the shorter group and compared its positions with reassignment among clear three-position groups on the same scan. Two were adjacent against 0.61 expected (one-sided p = 0.117). Five lay within three intervening groups against 1.72 expected (p = 0.020, or 0.320 after allowing for 16 tests). Excluding the three large poppy scans and f111v leaves three against 1.46 (p = 0.167). Pooling the shorter group too gives seven against 4.73 on all scans. This test does not control every preference for position in the line.
+
+A name and a part might exchange order in different constructions. Two common terms can also come together by chance. We have no second named ingredient with a predictable change in that position. The shorter group also turns up in the [menstruation comparison](../timing.md). The same evidence cannot independently validate two glosses.
+
+[Compare both orders](../index.html#reading/neighbours) · [Ink and coordinates](../poppy-near.tsv) · [All comparisons](../poppy-near-tests.tsv) · [Program](../poppy_near.py)

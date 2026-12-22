@@ -1,0 +1,35 @@
+reader,agent,effort,fork,model,ordered_scans,batch,brief,status,report,records,spans
+01,r01,low,none,inherited,105 106 107 108,1,instructions.md,returned,01/notes.md,01/spans.tsv,42
+01,r01,low,none,inherited,105 106 107 108,2,batch2.md,returned,01/notes2.md,01/spans2.tsv,50
+01,r01,low,none,inherited,105 106 107 108,3,batch3.md,returned,01/notes3.md,01/spans3.tsv,63
+02,r02,low,none,inherited,108 107 106 105,1,instructions.md,returned,02/notes.md,02/spans.tsv,43
+02,r02,low,none,inherited,108 107 106 105,2,batch2.md,returned,02/notes2.md,02/spans2.tsv,64
+02,r02,low,none,inherited,108 107 106 105,3,batch3.md,returned,02/notes3.md,02/spans3.tsv,81
+03,r03,low,none,inherited,113 114 115 116,1,instructions.md,returned,03/notes.md,03/spans.tsv,53
+03,r03,low,none,inherited,113 114 115 116,2,batch2.md,returned,03/notes2.md,03/spans2.tsv,50
+03,r03,low,none,inherited,113 114 115 116,3,batch3.md,returned,03/notes3.md,03/spans3.tsv,85
+04,r04,low,none,inherited,116 115 114 113,1,instructions.md,returned,04/notes.md,04/spans.tsv,75
+04,r04,low,none,inherited,116 115 114 113,2,batch2.md,returned,04/notes2.md,04/spans2.tsv,58
+04,r04,low,none,inherited,116 115 114 113,3,batch3.md,returned,04/notes3.md,04/spans3.tsv,110
+05,r05,low,none,inherited,117 118 119 120 121 122,1,instructions.md,returned,05/notes.md,05/spans.tsv,78
+05,r05,low,none,inherited,117 118 119 120 121 122,2,batch2.md,returned,05/notes2.md,05/spans2.tsv,110
+05,r05,low,none,inherited,117 118 119 120 121 122,3,batch3.md,returned,05/notes3.md,05/spans3.tsv,95
+05,r05,low,none,inherited,121,4,batch4.md,returned,05/notes4.md,05/spans4.tsv,35
+06,r06,low,none,inherited,122 121 120 119 118 117,1,instructions.md,returned,06/notes.md,06/spans.tsv,79
+06,r06,low,none,inherited,122 121 120 119 118 117,2,batch2.md,returned,06/notes2.md,06/spans2.tsv,85
+06,r06,low,none,inherited,122 121 120 119 118 117,3,batch3.md,returned,06/notes3.md,06/spans3.tsv,75
+06,r06,low,none,inherited,121,4,batch4.md,returned,06/notes4.md,06/spans4.tsv,44
+07,r07,low,none,inherited,123 124 125 126,1,instructions.md,returned,07/notes.md,07/spans.tsv,107
+07,r07,low,none,inherited,123 124 125 126,2,batch2.md,returned,07/notes2.md,07/spans2.tsv,84
+07,r07,low,none,inherited,123 124 125 126,3,batch3.md,returned,07/notes3.md,07/spans3.tsv,96
+08,r08,low,none,inherited,126 125 124 123,1,instructions.md,returned,08/notes.md,08/spans.tsv,144
+08,r08,low,none,inherited,126 125 124 123,2,batch2.md,returned,08/notes2.md,08/spans2.tsv,98
+08,r08,low,none,inherited,126 125 124 123,3,batch3.md,returned,08/notes3.md,08/spans3.tsv,101
+09,r09,low,none,inherited,127 128 129 130 131 132 133 134,1,instructions.md,returned,09/notes.md,09/spans.tsv,109
+09,r09,low,none,inherited,127 128 129 130 131 132 133 134,2,batch2.md,returned,09/notes2.md,09/spans2.tsv,144
+09,r09,low,none,inherited,127 128 129 130 131 132 133 134,3,batch3.md,returned,09/notes3.md,09/spans3.tsv,134
+09,r09,low,none,inherited,128 130 131 132,4,batch4.md,returned,09/notes4.md,09/spans4.tsv,46
+10,r10,low,none,inherited,134 133 132 131 130 129 128 127,1,instructions.md,returned,10/notes.md,10/spans.tsv,122
+10,r10,low,none,inherited,134 133 132 131 130 129 128 127,2,batch2.md,returned,10/notes2.md,10/spans2.tsv,120
+10,r10,low,none,inherited,134 133 132 131 130 129 128 127,3,batch3.md,returned,10/notes3.md,10/spans3.tsv,152
+10,r10,low,none,inherited,132 131 130 128,4,batch4.md,returned,10/notes4.md,10/spans4.tsv,60

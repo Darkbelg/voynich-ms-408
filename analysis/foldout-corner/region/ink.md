@@ -1,0 +1,16 @@
+# Lower-left corner toward the neighbouring large circle
+
+Independent visual pass on [Yale 1006231](https://collections.library.yale.edu/download/tiff/1006231), [ordinary colour TIFF](../../../images/158_85v_and_86r_foldout_1006231.tif), 85v and 86r foldout, [index row 158](../../../index.csv#L159). Coordinates in the original 7925 × 7268 frame, x rightward and y downward. I looked at the lower-left portion in context and enlarged the area from the corner through the centre of the adjacent circle.
+
+## What I see
+
+- At x 1100–1321, y 6334–6563, two uneven brown outlines enclose a narrow circular band. Eight separated groups of short cross-strokes bridge the band. Three strokes are particularly clear at the bottom. Some at left are much fainter. Short groups of small marks follow the outside curve. Two lines of marks extend obliquely away from it, lower left and upper right.
+- Inside, a bent, almost square angle lies left of and a little below the middle. At about (1173,6467) there is a small dark cup. A dark stem above it inclines slightly right to a pointed curl about (1191,6414). A much fainter broken line extends right and a little downward to a loop about (1226,6475). A pale interruption separates the bottom of the dark stem from the cup. I cannot follow continuous ink through all three ends. None touches the circular band.
+- Toward the upper right, two long nearly parallel stems with loops at their upper ends sit among the other small marks at x 1283–1336, y 6299–6367. The last curved mark occupies roughly x 1388–1416, y 6280–6330. At x 1385–1476, y 6189–6273, roughly four parallel sloping lines span the large circle's faint outer band. There are small dark marks between the lines. A narrow light interval remains between that group and the end of the oblique row. I see no continuous line running from the small circle through this group.
+- Farther in, another oblique row runs from around (1412,6015) to (1597,5872). The area between this and the parallel bars is largely bare. A second row runs nearly vertically at x 1570–1647, y 5618–5802. Near its lower end, at (1603,5768), a curled upright meets a horizontal stroke, with a separate little oval below right. Farther left, near (1426,5526), there is a crossing with a small loop at left and another separate oval below right.
+- To the right of that sector, several little brown ovals lie between the blue-edged curves, e.g. (2368,6051) and (2456,6132). I do not see lines joining these ovals.
+- Enlarging the parallel bars, I see three small spots in the middle strip around (1407,6252), (1436,6228) and (1457,6214). They lie nearly in a straight line. They appear separate.
+
+## Comparison
+
+The closest small angular form I found is at (1603,5768), embedded in a row of marks. Its upright curls past the junction and the oval beside it is clear of the horizontal stroke. The bars on the rim have three spots, but no visible bend joining them. I found no second isolated drawing of the three curled ends in an angle, or of that angle inside a marked ring, along this sector. The row between the circles aligns with the bars in the larger rim. Alignment is the visible connection I can support. The pale ink leaves literal contact uncertain.

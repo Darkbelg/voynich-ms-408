@@ -1,0 +1,1810 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Test plan · MS 408 claim review (illustrations and readable sources) · final</title><style>:root{--b:#f7f5f0;--i:#22201c;--l:#ddd7ca;--a:#2f5d62;--c:#fff}@media(prefers-color-scheme:dark){:root{--b:#1b1a18;--i:#ece7dc;--l:#3c3933;--a:#8fc1c6;--c:#262421}}body{margin:0 auto;max-width:900px;padding:24px;background:var(--b);color:var(--i);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:var(--a)}table{border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}td,th{border:1px solid var(--l);padding:5px 9px;text-align:left;vertical-align:top;overflow-wrap:normal}img{max-width:100%;height:auto;background:var(--c);border-radius:4px}blockquote{border-left:3px solid var(--l);margin-left:0;padding-left:16px}code{font-size:.88em}h1{line-height:1.2}</style><body><h1 id="test-plan-ms-408-claim-review-illustrations-and-readable-sources-final">Test plan · MS 408 claim review (illustrations and readable sources) · final</h1>
+<p>Revised 21 December 2026 by the planner after four refutation reviews; it replaces <code>design/PLAN-draft.md</code>. No MS 408 photograph, crop or packet view was opened. I read text records that describe the drawings (register rows, corrections, recorded counts), so the diagram predictions are not naive; only the readers' observations are fresh.</p>
+<p>Review root: <code>./analysis/claim-review/</code>. New files go under <code>design/</code>, <code>packets/</code>, <code>readers/</code>, <code>results/</code>, <code>gallery/</code> and <code>tools/</code> of that root. No existing file is edited, new scripts get new names, and nothing is written under <code>/tmp</code>.</p>
+<p><strong>What the review can change for reading.</strong>
+- Only <em>Supported</em> plant names, same-plant pairs and placements may be used as anchors for text tests.
+- The control rates of section 3 say how much weight an anchor carries. Each Supported name is printed with the expected number of false Supported names in its group.
+- Most plant names will probably end as <em>Still plausible</em>, which leaves us no closer to reading. The report says so row by row.
+- Most use claims for diagrams and baths will end as "two uses predict the same picture" or "needs the text". These also leave us no closer; they mark what only the text can settle.</p>
+<h2 id="coverage-of-the-goal-file">Coverage of the goal file</h2>
+<table>
+<thead>
+<tr>
+<th>Goal section</th>
+<th>Status here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Existing research</td>
+<td>Covered by the merged register (1,442 rows) and the corrections file</td>
+</tr>
+<tr>
+<td>2 Plants as anchors</td>
+<td>Drawing side covered (sections 1–4). Source record per surviving name in section 15. Cross-reference to the writing deferred</td>
+</tr>
+<tr>
+<td>3 Repeated identifications</td>
+<td>Picture side covered (section 5). Text comparison deferred</td>
+</tr>
+<tr>
+<td>4 Historical vocabulary</td>
+<td>Partly: name rows (section 10) and the source sheets (section 15). Full vocabulary deferred</td>
+</tr>
+<tr>
+<td>5 Expected content of a page</td>
+<td>Partly: topic order and stated properties per surviving name (section 15). Predictions about MS 408 text are written from those sheets in the text stage</td>
+</tr>
+<tr>
+<td>6 Property matrix</td>
+<td>Source side only, with yes / explicit opposite / not stated (section 15). Search in the writing deferred</td>
+</tr>
+<tr>
+<td>7 Plant parts and labels</td>
+<td>Covered: classes of the 238 small drawings (section 6) and physical belonging of ink runs (section 8). Reading of labels deferred</td>
+</tr>
+<tr>
+<td>8 Vessels</td>
+<td>Covered for construction, function and position (section 7). Inscriptions deferred</td>
+</tr>
+<tr>
+<td>9 Recipes and formulas</td>
+<td>Source side only: recipe-list tests (section 10). Formulas deferred</td>
+</tr>
+<tr>
+<td>10 Numbers</td>
+<td>Only the diagram counts (section 9). Rest deferred</td>
+</tr>
+<tr>
+<td>11 Reproductive medicine, baths, astrology</td>
+<td>Picture side covered (section 9). Vocabulary deferred</td>
+</tr>
+<tr>
+<td>12–15, 17, 20</td>
+<td>Out of scope: they need the writing, which stays uninterpreted</td>
+</tr>
+<tr>
+<td>16 Independent agents</td>
+<td>The method of this review</td>
+</tr>
+<tr>
+<td>18 Evidence register</td>
+<td>Partly: a scripted register page in <code>gallery/</code> (section 16)</td>
+</tr>
+<tr>
+<td>19 Reporting</td>
+<td>Section 16</td>
+</tr>
+</tbody>
+</table>
+<h2 id="0-common-rules">0. Common rules</h2>
+<p><strong>Roles.</strong> Each is a separate agent with a fresh context, and no agent holds two roles.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Sees</th>
+<th>Never sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clerk</td>
+<td>Project text records</td>
+<td>Any image</td>
+</tr>
+<tr>
+<td>Profile writer, use writer</td>
+<td>Plant names or use names, text sources, the examples released to writers</td>
+<td>MS 408, the withheld control examples, which name is claimed</td>
+</tr>
+<tr>
+<td>Decoy maker, pair-decoy maker</td>
+<td>Control pictures and the catalogue</td>
+<td>MS 408</td>
+</tr>
+<tr>
+<td>Masker, cropper of medieval pictures, design judge, guess checker</td>
+<td>Medieval pictures</td>
+<td>MS 408, the purpose</td>
+</tr>
+<tr>
+<td>Label reader, pool approver</td>
+<td>Medieval page images, written catalogue fields</td>
+<td>MS 408</td>
+</tr>
+<tr>
+<td>Recall prober</td>
+<td>A list of folio numbers, no image</td>
+<td>Everything else</td>
+</tr>
+<tr>
+<td>Describer, object reader, census reader, placement reader, counter, line-up reader, matcher, tile reader, blind cropper</td>
+<td>Only the packet handed over</td>
+<td>Names, claims, PLANTS.md, the register, other readers</td>
+</tr>
+<tr>
+<td>Challenger</td>
+<td>Everything</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Coordinator</td>
+<td>Everything, after the lock</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Scope.</strong>
+- Tier A rows get every test of their type.
+- Tier B rows get only what the same answers yield at no extra reader cost, plus the items named below.
+- Tier C rows are listed as <em>Not tested</em>.
+- H011 and H003 occur in both P1 and P4 and are merged, giving 87 tier A drawing claims.
+- <strong>Not tested is a sixth status and is not a verdict.</strong> A row with no question, sample item and verdict cell gets <em>Not tested</em> with its reason. It never defaults to <em>Still plausible</em>.
+- <code>tools/coverage.py</code> (new) reads <code>design/coverage.tsv</code> and refuses the lock unless every tier A id maps to a named question, a sample item and a verdict cell, or to a Not tested reason.</p>
+<p><strong>Reader rules, all image stages.</strong>
+- A reader opens only files in its packet directory. <code>tools/look.py pic</code> and the catalogue are off limits to readers.
+- Every packet has a manifest with sha256 sums.
+- A script audits each transcript for files opened. Any outside file voids that reader's answers, and a reserve reader replaces it.
+- Readers 1 and 2 get differently composed batches (two seeds).
+- Writing in MS 408 is treated as ink marks with a position and never read. The sign dictionary of AGENTS.md is deliberately not handed out.
+- Each item ends with a sealed field: "Did a plant name, a manuscript or a published identification come to mind? Write it here."</p>
+<p><strong>Answer conventions.</strong> Every closed question also offers <code>part not drawn</code>, <code>cut off or hidden (edge, fold, paint, stain, hole)</code> and <code>drawn but unclear</code>. Each answer carries a flag, <code>clear</code> or <code>doubtful</code>. A both-reader result needs two <code>clear</code> answers.</p>
+<p><strong>Lock.</strong> Fixed and checksummed in <code>design/LOCK.sha256</code> before any MS 408 view is handed to a reader:
+- the register with its merged rows, the row types of sections 5 and 10, and <code>design/coverage.tsv</code>;
+- questionnaires, glossary, equivalence table, profiles with their final N and T status, the question order, decoy claims;
+- approved picture pools, line-up compositions and seeds, the list of recall-flagged rows;
+- control lists with the writer/withheld split, look-alike rules, the order rule, the rule for MS 408 decoys, and the verdict rules of this plan.</p>
+<p>Anything decided later is <strong>exploratory</strong>. A test whose outcome is already in <code>history/recorded-counts.tsv</code> or another project record is exploratory however it is run.</p>
+<p><strong>Departures from PROTOCOL.md.</strong>
+1. Line-up readers are fresh agents, not the describers. Each answers a fixed short form, the same for every item, and <code>tools/gate.py</code> (new) hashes it before the line-up path is revealed.
+2. Fillers are two random names, one nearest the claimed name and one nearest the rival, not four random.
+3. Each option shows two pictures from two book families (one picture in the one-picture stratum).
+4. Predictions are written per name as a profile, and a script picks the per-drawing prediction.
+5. Supported, Weakened and Ruled out for plants need the control licences of section 3. "Necessary" needs confirmation on labelled medieval pictures.
+6. No third reader. Disagreement about what is there gives <em>Insufficient evidence</em>.
+7. Rival names outside the 71 working names get a picture pool by the same written-field rule (<code>tools/pool_rivals.py</code>, new).
+8. Controls carry decoy claims, and MS 408 drawings carry script-made decoy claims.
+9. The status <em>Not tested</em> is added.</p>
+<p><strong>Defects in the existing material, settled before the lock.</strong>
+- <code>design/controls.tsv</code>: C11 is keyed Teasel but labelled CALAMENTA NIGRA. C19 and C36 carry the same label, Camedreos, keyed to Germander and to Speedwell. C12, C17, C24 and C27 rest on labels the N register calls shared or uncertain. C20 was an error case in the earlier calibration. 25 of the 36 have an empty taxon field.
+- <code>packets/controls/masked/</code> lacks C09, C11, C15, C29 and C32.
+- <code>tools/pool.py</code> admits pictures by genus or by label pattern alone. Run today, it gives 11 fresh "Pansy" pictures of which only cotton-132-02 (Viola lutea) is a pansy. All three "Wood anemone" pictures are A. coronaria or A. hortensis. The "Speedwell" pool is mostly Camedreos with Teucrium taxa. The orchid pool holds m873-147-03, catalogued as castor.
+- <code>history/pool.txt</code> and <code>history/fresh-pictures.txt</code> disagree for daisy, self-heal, butterbur and bittercress.
+- The label pattern <code>radix|root|semen|seed|folia|cortex|lignum|gumm</code> matches six catalogue labels, none of them a usable part control.
+- <code>tools/order_power.py</code> fixes 60 names and p ≤ .01. After the family exclusion of section 11, 37–44 of the assigned large drawings remain by my count (a reviewer counted 33–39).
+- <code>design/strict-pool.tsv</code> is a reviewer's unverified list. It may be used only as the starting list for pool approval.</p>
+<h2 id="1-generic-questionnaire-for-a-plant-drawing-gq">1. Generic questionnaire for a plant drawing (GQ)</h2>
+<p><strong>Who.</strong> Two describers per item.</p>
+<p><strong>Sample for stage A (after the lock).</strong>
+- All 134 large and 238 small MS 408 drawings.
+- The 48 masked plant controls of section 3.
+- 30 part controls: a cropper who sees no MS 408 cuts roots, single leaves, bulbs or flower heads with a clean margin from labelled medieval pictures not used elsewhere, chosen by seed 20261221.
+- Any prepared-material controls (cut, tied or bundled drugs) that label readers find in the Tacuinum and shop scenes on disk.</p>
+<p>Large drawings and controls are mixed 10 to a batch (about 23 batches). Small drawings go 15 to a batch (16 batches).</p>
+<p><strong>They see.</strong> <code>packets/drawings/&lt;id&gt;.jpg</code>, for small drawings also <code>packets/context/&lt;id&gt;.jpg</code>, and the masked control crops under neutral numbers. Names, claims, folio labels beyond the ID, and which items have claims are kept from them.</p>
+<p><strong>Glossary, given to readers and profile writers alike.</strong> The questions describe what the eye sees.
+- A <em>terminal body</em> is each separate body at the end of a stalk. A composite head counts as one body.
+- A <em>blade</em> is each separate flat green unit, whether a botanist would call it a leaf or a leaflet.
+- A <em>ring of blades</em> is three or more blades from one level of an axis.</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Question</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>Parts drawn (one answer per part: root or underground part, stem, leaves, flowers, fruits or seed heads)</td>
+<td>present / absent / cut off or hidden</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>What the drawing shows</td>
+<td>whole plant, underground and above-ground parts joined / above-ground parts only / underground part only / one detached organ / several separate pieces / not a plant</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>Underground part</td>
+<td>one tapering main root / several equal thick roots from one point / tuft of fine roots only / horizontal body with roots below / one rounded body / several rounded or finger-like swellings / body forked into 2–5 limbs</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>Stems rising from the crown</td>
+<td>1 / 2 / 3–5 / more than 5 / leaves only, no stem</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>Junction of root and stem</td>
+<td>continuous, no mark / drawn line, ring or collar / abrupt shoulder or platform / flat cut surface from which shoots rise / scales or leaf bases</td>
+</tr>
+<tr>
+<td>G6</td>
+<td>Runners</td>
+<td>none / runner ending in a second plantlet / horizontal extension without plantlet</td>
+</tr>
+<tr>
+<td>G7</td>
+<td>Main stem</td>
+<td>unbranched to the top / branches only in the upper third / branches from the lower half / forks once into 2–3 equal arms / no stem, all leaves basal / winding or trailing</td>
+</tr>
+<tr>
+<td>G8</td>
+<td>Branch arrangement</td>
+<td>opposite pairs / single, alternating sides / several from one level / repeated equal forking / irregular / no branches</td>
+</tr>
+<tr>
+<td>G9</td>
+<td>Stem surface</td>
+<td>plain / hairs or bristles / thorns / rings or swollen joints</td>
+</tr>
+<tr>
+<td>G10</td>
+<td>Where leaves sit</td>
+<td>only at the base / only along the stem / base and stem / only at the top under the flowers</td>
+</tr>
+<tr>
+<td>G11</td>
+<td>Blade insertion on the axis</td>
+<td>opposite pairs / single, alternating / rings of 3 or more / pairs below and single above / attachment unclear / no stem leaves</td>
+</tr>
+<tr>
+<td>G12</td>
+<td>Leaf attachment</td>
+<td>distinct stalk / stalkless, narrowed base / stalkless, blade clasps or surrounds the stem / stalk meets the middle of the blade / mixed</td>
+</tr>
+<tr>
+<td>G13</td>
+<td>Blade division</td>
+<td>undivided / lobed less than halfway / cut more than halfway, parts joined / separate blades from one point (3, 4, 5, 6–7, more) / separate blades in two rows on an unbranched side axis (1–3, 4–7, 8+ pairs; end blade yes or no) / repeatedly divided into fine segments / two forms on one plant</td>
+</tr>
+<tr>
+<td>G13a</td>
+<td>Where blades form a ring: does the axis continue beyond the ring?</td>
+<td>yes, with further rings or flowers / no, the ring ends the axis / no ring</td>
+</tr>
+<tr>
+<td>G14</td>
+<td>Outline of a blade</td>
+<td>thread-like / long and narrow (over 4 to 1) / oval or lance / round or kidney / heart with a notch at the stalk / arrow or spear with backward basal lobes / wedge or fan</td>
+</tr>
+<tr>
+<td>G15</td>
+<td>Margin</td>
+<td>smooth / fine regular teeth / coarse teeth / scalloped / spines at the tips</td>
+</tr>
+<tr>
+<td>G16</td>
+<td>Veins drawn</td>
+<td>none / midline only / parallel lengthwise lines / side veins from a midline / radiating from the stalk point</td>
+</tr>
+<tr>
+<td>G17</td>
+<td>Leaves up the stem</td>
+<td>same shape and size / same shape, smaller upward / different shapes below and above</td>
+</tr>
+<tr>
+<td>G18</td>
+<td>Position of terminal bodies</td>
+<td>one at the stem top / several, each ending its own branch / dense cluster at the top / along an upright axis above the leaves / in leaf angles along the stem / on leafless stalks from the base / hanging on one side of a curved axis / none drawn</td>
+</tr>
+<tr>
+<td>G19</td>
+<td>Number of terminal bodies</td>
+<td>1 / 2–3 / 4–7 / 8–20 / more than 20</td>
+</tr>
+<tr>
+<td>G20</td>
+<td>Form of a terminal body, first kind</td>
+<td>ring of separate rays or petals round a centre (3, 4, 5, 6, 7–12, more) / tube, bell or trumpet / closed ball or bud / brush or tuft of threads / irregular or two-lipped / dots or beads / cup with something projecting</td>
+</tr>
+<tr>
+<td>G21</td>
+<td>Under the terminal body</td>
+<td>nothing / cup with pointed teeth / scaled or tiled cup / collar of leaf-like parts / swollen ball</td>
+</tr>
+<tr>
+<td>G22</td>
+<td>Form of a second kind of terminal body, if any</td>
+<td>none / round and smooth / round with a crown, disc or teeth on top / long pod or horn / spiny or bristly ball / ribbed or segmented / bunch of small round bodies</td>
+</tr>
+<tr>
+<td>G23</td>
+<td>Two kinds of terminal body on the same plant</td>
+<td>both / one kind only / cannot be told apart</td>
+</tr>
+<tr>
+<td>G24</td>
+<td>Climbing organs</td>
+<td>none / thin coiled tendrils / the stem itself winds / hooks or clinging rootlets</td>
+</tr>
+<tr>
+<td>G25</td>
+<td>Marks on blades</td>
+<td>none / one dark mark per blade / several dots / coloured band or tip</td>
+</tr>
+<tr>
+<td>G26</td>
+<td>Colours of root, leaf, flower and fruit; does paint overrun the outline?</td>
+<td>colour words; yes / no</td>
+</tr>
+<tr>
+<td>G27</td>
+<td>Non-plant attachments</td>
+<td>none / animal / face or limbs / vessel-like object</td>
+</tr>
+<tr>
+<td>G28</td>
+<td>Condition of each part</td>
+<td>fully visible / cut by the edge / in a fold / under paint, stain or hole / faint</td>
+</tr>
+<tr>
+<td>G29</td>
+<td>Note, at most 40 words, no plant names</td>
+<td>free text</td>
+</tr>
+</tbody>
+</table>
+<p>G26 is recorded but used in no prediction.</p>
+<p><strong>Scoring conventions fixed now.</strong>
+- G20 and G22 are pooled as "terminal-body form". A profile entry for flower form or for fruit form is met if any described kind of terminal body fits it.
+- Equivalences: "separate blades in two rows" (G13) equals "opposite pairs on an unbranched side axis" (G11). "Separate blades from one point" (G13) equals "a ring of blades that ends its axis" (G11 with G13a). A profile entry may not discriminate across equivalent options.</p>
+<p><strong>Extra questions for small drawings.</strong>
+- <strong>S1 class:</strong> complete plant / abbreviated plant (root and shoot joined, few leaves, no flower) / plant part (root, leaf, leafy shoot, flower or fruit, stem piece) / prepared material / uncertain object / vessel-like object.
+- <strong>S2 what the class rests on</strong> (tick all): rootlets or root hairs / cut face showing rings, pith or a hollow / venation / attachment scar / binding / outline only / colour only.
+- <strong>S3 relation to the neighbour:</strong> separate / touches / overlaps / joined by a continuous line.
+- A flat cut face counts toward "prepared material" only where no shoot rises from it, or where a tie, a peel or a second cut face is also present.</p>
+<p><strong>Special-feature block.</strong> After a describer's GQ answers for an item are hashed by <code>gate.py</code>, six closed special-feature questions open for that item (section 2). Every item gets six, so the block does not show which items carry claims.</p>
+<p><strong>Rule.</strong> For each question the script records agree-clear, agree-doubtful, disagree or unseen. From agree-clear answers it computes the base rate of every option among large drawings, small drawings and controls.</p>
+<p><strong>Pilot before the lock.</strong> Four agents answer GQ on 12 extra labelled pictures (seed + 1, not among the controls). Any question with raw agreement under 70 % is reworded once or dropped. This is the only time question wording may change.</p>
+<p><strong>Stage M before the lock.</strong> Two describers answer the final GQ on the masked medieval picture deck: every approved pool picture that can enter a line-up or confirm a profile, about 360 pictures, 12 per agent. No MS 408 image is involved. Stage M supplies the pictorial profiles, the question order and the status checks of section 2.</p>
+<p><strong>Saved.</strong> <code>readers/A/…</code>, <code>readers/M/…</code>, batch manifests, <code>results/gq.tsv</code>, <code>results/gq-medieval.tsv</code>, <code>results/base-rates.tsv</code>.</p>
+<h2 id="2-plant-specific-predictions">2. Plant-specific predictions</h2>
+<p><strong>Profile writers.</strong> Two per tier A name and one per tier B name, about 135 and 80 names. They get shuffled lists of 12 names with the taxonomic level of each, the glossary and the equivalence table. They may use botanical knowledge and local text sources. They see no image, folio, register, PLANTS.md or <code>voynich.tsv</code>, and are not told whether a name is claimed, rival, decoy or filler.</p>
+<p><strong>The profile sheet.</strong> For each GQ question the writer gives the options the plant allows and a status:
+- <strong>N, necessary.</strong> True of every member of the named group at every stage at which the part exists.
+- <strong>T, typical.</strong> True of most members or stages.
+- <strong>–.</strong> No prediction.</p>
+<p>Opposite against alternate insertion (G11), stem number (G4) and symmetrical branching (G8) may be at most T at this step. Each N or T entry carries a one-line basis. A writer may add at most two <strong>special features</strong> that GQ does not capture, each as a neutral closed question in plain shape words with the options <code>yes, clearly</code> / <code>something like it</code> / <code>nothing of the kind</code> / <code>part not drawn</code>.</p>
+<p><strong>Pictorial check of every profile (from stage M).</strong>
+- An entry keeps status <strong>N</strong> only if both writers gave N and no approved picture of that name clearly shows another option, with agree-clear answers from at least three independent families. Otherwise it becomes T. The same test may raise G4, G8 or G11 from T to N.
+- <strong>Historical names with no agreed modern plant</strong> (lunaria, bistorta, dragontea) get a pictorial profile only, built from the approved labelled pictures not cited in PLANTS.md. An option found in every family may be T, or N with three families. The verdict is worded "fits the pictures labelled bistorta". Where the labelled pictures disagree among themselves, the row is <em>Insufficient evidence</em> for that reason.
+- <strong>Question reliability.</strong> For each question, reliability = (share of same-name picture pairs from different families giving the same option) − (the same share for different-name pairs). Questions are ordered by reliability, highest first. A question with reliability of 0.10 or less cannot be a primary prediction and cannot rule out.</p>
+<p><strong>What counts as new.</strong> A clerk codes every project statement about a drawing to GQ questions or special features, from the register (<code>evidence_used</code>, <code>conflicts</code>, <code>rivals</code>), the PLANTS.md entry, the <code>features</code>, <code>detail</code> and <code>caution</code> columns of <code>voynich.tsv</code>, both atlas tables and the notes in <code>refs</code>. A question is <strong>used</strong> for that drawing if any record states or implies its value. Everything else is <strong>new</strong>. A second clerk recodes 20 %; under 85 % agreement the whole set is recoded by two clerks.</p>
+<p><strong>From profile to locked prediction.</strong> <code>tools/predict.py</code> (new) runs after stage A.
+1. It reads only G1, G2 and G28 of the target drawing, to learn which parts both describers marked present and visible. It reads no other answer of the target.
+2. A question <strong>discriminates</strong> claim X from rival R if:
+   - both writers give X the same status and their option sets overlap;
+   - R's allowed set, the union of both writers, shares no option with that overlap, also after applying the equivalence table;
+   - in stage M most pictures of X fall inside X's set and most pictures of R fall outside it. If R has fewer than two approved pictures the row is flagged "rival not pictured".
+3. The <strong>primary prediction</strong> is the first discriminating new question, N before T, in reliability order, that concerns a part marked present. One reserve question is fixed for each presence pattern.
+4. X's set must have a base rate of 50 % or less among MS 408 drawings of that size. If not, the script takes the next question.
+5. If none exists, the row is exploratory for this test.</p>
+<p><strong>Dry run before the lock.</strong> <code>predict.py</code> runs on the profiles alone for every presence pattern and reports how many tier A rows have a usable question. If over half have none, the report states at the gate that <em>Supported</em> is out of reach for those rows.</p>
+<p><strong>Special features.</strong> Each MS 408 drawing with a claim gets the special features of its claimed and rival names, filled to six with seeded features of other names. Unclaimed drawings get six seeded ones. Every special feature is thus also asked on at least eight drawings where it is a decoy, which gives its false-yes rate.</p>
+<p><strong>Outcomes per claim.</strong>
+- <strong>P1, primary prediction:</strong> both describers inside X's set, clear (<em>succeeded</em>); both outside (<em>failed</em>); otherwise <em>mixed</em>, <em>unseen</em> or <em>none available</em>.
+- <strong>P2, replication of cited features:</strong> share of the cited features that both describers confirm. Two thirds or more is <em>replicated</em>; one third or less is <em>not replicated</em>.
+- <strong>P3, necessary feature:</strong> any question where X has confirmed status N and both describers clearly answer outside X's set.
+- <strong>Transplant test:</strong> each claim's primary prediction is also scored on a seed-chosen other drawing of the same size.</p>
+<p><strong>Saved.</strong> <code>design/profiles/&lt;writer&gt;/&lt;name&gt;.json</code>, <code>design/profiles-final.tsv</code>, <code>design/question-order.tsv</code>, <code>design/used.tsv</code>, <code>results/predictions.tsv</code>, <code>results/transplant.tsv</code>.</p>
+<h2 id="3-controls-true-claims-decoy-claims-and-what-a-pass-is-worth">3. Controls: true claims, decoy claims and what a pass is worth</h2>
+<p><strong>Control sets.</strong>
+- <strong>C01–C36, two-picture controls.</strong> The existing list after the key audit.
+- <strong>C37–C48, one-picture controls.</strong> Twelve more labelled drawings by <code>controls.py</code> logic with seed 20261222, allowing a second control for a name from another family. Their line-ups show one picture per option, as the line-ups of one-family names must.
+- <strong>O01–O12, organ controls.</strong> Twelve of the 30 part crops, chosen by seed among those whose name has fresh pictures in two other families. Their options are cropped to the same organ by the medieval cropper.</p>
+<p><strong>Key audit (label readers).</strong> Two label readers read each control's caption on the unmasked page. A control stays only if both read a label whose name row (section 10) is Supported for the keyed plant at the stated rank. Dropped controls are replaced with the next seed. Minimum 30 two-picture and 10 one-picture controls. With fewer than 24 two-picture controls the control stage has failed. The five missing masks are made.</p>
+<p><strong>Independence of the control's own pictures.</strong> A true control must not win because its option picture descends from the same model.
+- The options exclude the control's own family and every book that <code>history/order-control.txt</code> links to the control's book at p ≤ .01 (today marciana with well626 and rome, m873 with jac and rome).
+- Two design judges see each control beside each picture of its true name and answer: same design / possibly / independent. A picture either judge calls "same design" is replaced by seed from another family. If none is left, the control is excluded from the rates.</p>
+<p><strong>Decoy makers.</strong> Each control gets two decoy claims from two different makers; each maker takes three controls. A maker sees the masked control, the true name and the 71 working names, and may open at most two catalogue pictures per candidate name. These are logged and become "cited" for that control. The task mirrors what the project did:
+1. Find the best-looking <em>wrong</em> working name, excluding the true genus and any name that shares the label.
+2. Write a PLANTS.md-style entry for it with cited features, and name the second-best wrong name as its rival.
+3. Maker 1 also writes the same kind of entry for the true name, with the decoy as rival.</p>
+<p>If both makers pick the same name, maker 2's second choice becomes the second decoy. Organ controls get one decoy.</p>
+<p><strong>Used features on controls.</strong> A clerk codes the entries to GQ. A script then marks further questions as used, in reliability order, until the control's count of used questions equals the median count among tier A MS 408 drawings of that size.</p>
+<p><strong>Claims per control.</strong> True claim against decoy 1; decoy 1 against its rival; decoy 2 against its rival. The true plant is absent from both decoy line-ups. Three reader pairs rotate so that no reader sees a control twice. Control items are mixed with MS 408 items.</p>
+<p><strong>Licences.</strong> The unit is the control drawing. <em>Pass</em> means meeting the mechanical Supported criteria of section 12; <em>fail</em> means meeting a Weakened criterion. L(k, n) and U(k, n) are the one-sided 90 % Clopper–Pearson lower and upper limits.
+- T = controls whose true claim passes. D = controls where <strong>either</strong> decoy passes.
+- <strong>Supported is licensed</strong> if T ≥ 8 and L(T, n) / U(D, n) ≥ 2.
+- If only the smoothed point ratio (T + 0.5) / (D + 0.5) is 2 or more, a pass is <em>Still plausible (passed; weak evidence)</em>, with the numbers stated.
+- Otherwise the method cannot tell a true name from a well-chosen wrong one. No plant row is <em>Supported</em>, and the report says so in its first paragraph.
+- <strong>Weakened is licensed</strong> if L(fails of decoy 1, n) / U(fails of true claims, n) ≥ 2. Otherwise a fail is <em>Still plausible (failed; true names fail about as often)</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Controls in the stratum</th>
+<th>True passes needed with 0, 1, 2, 3 controls showing a decoy pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>36</td>
+<td>8, 12, 15, 17</td>
+</tr>
+<tr>
+<td>30</td>
+<td>8, 11, 14, 17</td>
+</tr>
+<tr>
+<td>12 (one-picture or organ stratum)</td>
+<td>8, 10, 12, not possible</td>
+</tr>
+</tbody>
+</table>
+<p>Each stratum licenses only its own rows: two-picture line-ups, one-picture line-ups, organ claims.</p>
+<p><strong>Ruling out on a drawn feature.</strong> A question may rule a name out only if at least five true controls carried a confirmed N entry on it with clear answers and none was contradicted. Otherwise a P3 on that question stops at <em>Weakened</em>.</p>
+<p><strong>MS 408 decoy claims (after stage A).</strong> Controls differ in style from MS 408, so the error rate is also measured on MS 408 itself.
+- A script draws 40 drawings by seed from those with a real line-up.
+- For each it picks the working name, of another genus than the claim and its recorded rivals, whose profile agrees with the stage A answers on the most <strong>used</strong> questions of that drawing. This mirrors a name chosen for its look.
+- The decoy's rival is its nearest-profile working name. It gets P1 on a new question, P3 and its own line-up with other readers; the project's name and rivals are absent.
+- With R passes among N real claims and M among the 40 decoys, Supported stays licensed only if (R + 0.5) / (N + 1) is at least twice (M + 0.5) / 41. A point ratio is used because real claims are a mixture of right and wrong names.
+- If transplanted primary predictions pass more than half as often as real ones, P1 counts for no row.</p>
+<p><strong>Printed with every Supported name:</strong> the stratum's T, D and n, U(D, n) × the number of MS 408 claims tested in that stratum (the expected number of false Supported names), and the MS 408 decoy count.</p>
+<p><strong>Saved.</strong> <code>design/decoys.tsv</code>, makers' entries and picture logs, <code>design/design-judgments.tsv</code>, <code>results/control-rates.tsv</code>, <code>results/ms408-decoys.tsv</code>.</p>
+<h2 id="4-picture-line-ups">4. Picture line-ups</h2>
+<p><strong>Pools.</strong> Each working name and rival gets a pool defined at the rank and form the claim states (pansy type, ribwort type, wood-anemone type, tuberous orchid). <code>tools/pools2.py</code> (new) proposes entries from written fields. Two pool approvers accept or reject each entry from label, common name, taxon and register note:
+- An entry whose taxon or common name states a plant outside the claimed rank is rejected (sweet violet for pansy, Teucrium for speedwell, castor for orchid, Poterium spinosum and Pimpinella for burnet, scammony for bindweed, fleawort and P. coronopus for ribwort).
+- A bare label with no taxon is admitted only if its name row is Supported for that plant. A label ruled collective supplies no picture.
+- One picture never serves two options. The approved pools and their counts are published in <code>design/pools.tsv</code>.
+- m873-178-04 (UIRGA PASTORIS I(D EST) BITBAT) is withheld from the teasel pool unless both label readers and both approvers accept it.</p>
+<p><strong>Sample.</strong> The 87 tier A drawings, three claims for each of the 48 plant controls, two for each organ control, and the 40 MS 408 decoys. Tier B plant rows get no line-up.</p>
+<p><strong>Options.</strong> Six plants, lettered in a per-reader random order:
+- the claimed name and its register rival;
+- two fillers drawn at random from the other working names;
+- one filler whose profile is nearest the claimed name's and one nearest the rival's (fewest differing GQ entries, other genus).</p>
+<p>For F237 round birthwort takes one random-filler slot as a reviewer-proposed rival, flagged, if its pool holds a picture.</p>
+<p><strong>Pictures.</strong> Two per option from two independent families, chosen by script with seed 20261221. Excluded: every picture cited in PLANTS.md or logged by a decoy maker for that item; for a control, its own family and linked books; for an MS 408 drawing, any book named in an S or K claim about it. Vienna, Naples and M.652 count as one family; so do the Old English and Pseudo-Apuleius books, and Florence, Pavia and Bologna. All six options show the same number of pictures.</p>
+<p><strong>When pictures are short.</strong>
+- Claimed name with approved pictures in one family only: a one-picture line-up, licensed only by the one-picture stratum.
+- Claimed name with no approved picture: no line-up, and the row cannot rise above <em>Still plausible</em>. Today this applies to masterwort, bogbean, twinflower, baneberry, columbine, moss, artichoke, cypress, daisy, self-heal, butterbur and bittercress. Pool approval will probably add pansy, wood anemone or speedwell to one of these two groups.
+- Rival with no picture: a third random filler takes its place and the row is flagged.
+- Organ claims (F071 bulb, F213 rootstock, F220 leaf, and any other the clerk flags from the claim wording) use options cropped to the same organ and the organ stratum.</p>
+<p><strong>Captions are masked.</strong> Maskers propose boxes over all writing on the deck pictures, a script fills them as <code>tools/mask_controls.py</code> does, and two QC agents check for legible names. Where a mask would hide part of the plant the writing stays, and the item is flagged <code>caption-visible</code> and analysed separately.</p>
+<p><strong>Drawing-free check before the lock.</strong> Guess checkers see only the six option sheets of each composed line-up and name the option they think is under test. If the claimed name is picked in more than 25 % of line-ups (chance is 17 %), the random fillers are redrawn once with seed + 1. If the rate stays above 25 %, the two near fillers are replaced by random ones, as the protocol had it. The final rate is reported beside the control rates. MS 408 decoy line-ups get the same check when they are composed.</p>
+<p><strong>Recall probe before the lock.</strong> Three recall probers, with no image, are asked for each folio of a claimed large drawing: "Which plants have been proposed for this drawing? Up to three, or none recalled." A row is <strong>recall-flagged</strong> if any prober names the claimed plant or its rival at genus level, or if a reader later writes that name in a sealed field.</p>
+<p><strong>Sequence per item.</strong>
+1. View the drawing and answer the short form LF: G1, G2, G7, G11, G13, G18 and terminal-body form, plus the sealed field.
+2. Run <code>gate.py</code>.
+3. View six option sheets.</p>
+<p><strong>Questions.</strong>
+- <strong>LQ1.</strong> "Rank the six lettered plants from the one this drawing most probably shows (1) to the least (6). No ties."
+- <strong>LQ2.</strong> Grade each option: 3 fits in several separate parts / 2 fits and nothing contradicts / 1 only general habit / 0 a clearly drawn part contradicts.
+- <strong>LQ3.</strong> "None of the six is acceptable": yes / no.
+- <strong>LQ4.</strong> For ranks 1 and 2, which parts decided: habit / leaf insertion / leaf shape / flower or fruit / root / other.</p>
+<p><strong>Scoring (P4).</strong>
+- <em>Claimed first:</em> rank 1, grade 2 or more and LQ3 = no, from both readers.
+- <em>Rival above:</em> both readers rank the rival above the claimed name.
+- <em>Mixed:</em> anything else.</p>
+<p>Also reported: first-place rates of random and near fillers, and the share of LQ3 = yes.</p>
+<p><strong>Recall-flagged rows.</strong> A flagged row that otherwise meets Supported gets a part-crop repeat. A blind cropper cuts two views by a fixed rule: the terminal bodies with a 10 % margin; a stretch of stem with at least two leaves, without flowers or root. Two fresh readers rank the same six options from the crops. The row is Supported only if the claimed name is again first for both and no sealed field names it. Otherwise it is <em>Still plausible (possible recall)</em>. A recall-flagged rival cannot weaken a row through "rival above" alone. Pass rates are printed separately for flagged and unflagged rows.</p>
+<p><strong>Saved.</strong> <code>design/pools.tsv</code>, <code>design/lineups.tsv</code>, <code>design/guess-check.tsv</code>, <code>design/recall.tsv</code>, <code>packets/lineups/&lt;item&gt;/</code>, <code>readers/B/…</code>.</p>
+<h2 id="5-repeats-counterparts-and-shared-models">5. Repeats, counterparts and shared models</h2>
+<p><strong>Relation claimed.</strong> Before the lock a clerk records for each R and K pair the relation the register states: same organ, same species or plant, same genus, or same family or group. Genus and group rows include the five poppies, H002 with H037, H043 with H112 and F198 with F205.</p>
+<p><strong>Who.</strong> Two matchers, eight trials per agent, all views in greyscale from <code>packets/grey/</code>. No matcher sees the same target twice.</p>
+<p><strong>Sample (about 255 trials).</strong>
+- About 45 tier A pairs from R1, with sets split into pairs.
+- Six further K pairs inside MS 408 (K009, K014, K015, K019, K022, K039).
+- About 13 tier A links to an outside picture (S and K rows), 8 vessel-parallel trials and the castle trial of section 9.
+- 20 foils: targets with no recorded counterpart and six look-alikes.
+- Runner-up trials: for up to 20 targets the highest-graded recorded partner that the project did not adopt is offered among look-alikes, with the adopted partner absent. A clerk extracts these from the register and its sources by that fixed rule.
+- Control trials, below.</p>
+<p><strong>A trial.</strong> One target and six lettered options plus "none": the claimed counterpart, the recorded rival counterpart where one is named, and look-alikes.</p>
+<p><strong>Look-alikes.</strong> A clerk lists the features that led to each grouping. A script picks the drawings of the same size class that agree with the target on the most of those features in stage A and have no recorded link to it. For outside pictures the look-alikes come from the same book by seed.</p>
+<p><strong>Controls, all from labelled books.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Number</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model pairs: the same entry in Florence and Pavia, Vienna and Naples, or M.873 and Wellcome 626</td>
+<td>30</td>
+<td>Hit rate for a shared model; sets T</td>
+</tr>
+<tr>
+<td>Same plant, unrelated book, partner present</td>
+<td>30</td>
+<td>Hit rate hR; false rate for T</td>
+</tr>
+<tr>
+<td>Different plants by the same hand: neighbouring entries of one readable book, by script</td>
+<td>30</td>
+<td>False rate for T on pairs inside one book</td>
+</tr>
+<tr>
+<td>Same genus, different species, in unrelated books</td>
+<td>12</td>
+<td>Hit rate for genus and group rows</td>
+</tr>
+<tr>
+<td>Partner absent ("none" is correct)</td>
+<td>20</td>
+<td>False-match rate</td>
+</tr>
+<tr>
+<td>Searched decoy pairs: a pair-decoy maker finds, for a labelled target, the best-looking drawing of a <em>different</em> labelled plant, following the project's search instructions</td>
+<td>24</td>
+<td>False-match rate for a partner that was picked for its look</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Questions.</strong>
+- <strong>MQ1.</strong> "Which lettered drawing, if any, goes with the target?" For the chosen one: same plant or plant part / close relative, clearly not the same plant / alike only in habit. Or: none of these / target too incomplete to judge.
+- <strong>MQ2.</strong> "List up to four shared interior details: line junctions, counts of parts, internal marks, order of parts along an axis. Not colour and not the overall outline." Each with its place.
+- <strong>MQ3.</strong> One detail that differs.
+- <strong>MQ4.</strong> "Do the two agree in arbitrary particulars that a second drawing from nature would not repeat?" yes / no / cannot tell. List them.</p>
+<p><strong>The feature not used for the grouping (no reader cost).</strong> From stage A, take the GQ questions outside the grouping list that both describers answered clearly on the first drawing and whose answer has a base rate of 25 % or less in the second drawing's size class. The second drawing must give the same answers more often than each of the five look-alikes, with at least two matches. With fewer than two usable questions the test is exploratory. Searched decoy pairs get the same test.</p>
+<p><strong>Rules.</strong>
+- <strong>Hit</strong> for a same-plant or same-organ row: both matchers choose the counterpart as "same plant or plant part", with two interior details each. For a genus or group row "close relative" also counts, and neither drawing's own P row for that group may be Weakened or Ruled out.
+- <strong>False-match rate f</strong> is the larger of two rates: accepted searched decoy pairs, and matches made on foils and partner-absent trials. The runner-up rate is reported beside it. If runner-up pairs are accepted at half the rate of adopted pairs or more, no R row is Supported.
+- <strong>Licence for R rows:</strong> at least 8 hits among the same-plant controls and L(hR) / U(f) ≥ 2, with the limits of section 3. Genus rows use the same-genus controls for the hit rate.
+- <strong>Threshold T for shared-model claims (K and S).</strong> T is the smallest number of MQ4 particulars reached by 80 % of the first 15 model pairs. It stands only if at least 11 of the other 15 model pairs reach it, at most 1 of the 30 same-plant pairs does, and, for pairs inside one book or inside MS 408, at most 1 of the 30 same-hand pairs does.
+- If no such T exists, a shared model cannot be told from the same plant or from one draughtsman's habits. Every model claim is then <em>Insufficient evidence (no threshold)</em>.
+- <strong>Convention check.</strong> For a K row that reaches T, each listed particular is put as a closed question to two readers on 20 seed-chosen drawings of the same size with no recorded link. A particular found on more than two of them is struck. The row keeps its result only if T is still reached.
+- Ruled out applies only at the claimed rank. A species difference does not refute a genus or group row.</p>
+<p><strong>Saved.</strong> <code>design/pairs.tsv</code> with relation and grouping features, <code>design/lookalikes.tsv</code>, <code>readers/Q/…</code>, <code>results/pairs.tsv</code>.</p>
+<h2 id="6-the-238-small-drawings">6. The 238 small drawings</h2>
+<p><strong>Classes.</strong> As in S1: complete plant, abbreviated plant, plant part, prepared material, uncertain object, vessel-like object.</p>
+<p><strong>Three passes by three pairs of readers.</strong>
+- <strong>C1.</strong> Colour, whole drawing: the two describers of stage A.
+- <strong>C2.</strong> Greyscale, whole drawing: two fresh readers answer S1 and S2.
+- <strong>C3.</strong> Greyscale tiles: two other fresh readers. <code>tools/tiles.py</code> (new) cuts the drawing's box into nine tiles, shows them shuffled with gaps and keeps each tile's row for the script. Question: "Which structures occur in these fragments?" Tick: fine strands tapering to points / parallel veins / branching veins from a midline / radial units round a centre / stem with attached blades / flat face with rings, pith or a hollow / hatching or stippling only / binding or tie / none recognisable.</p>
+<p><strong>Rule.</strong> A class is <em>stable</em> if both C1 readers and both C2 readers give it, S2 is not "outline only" or "colour only" for both C2 readers, and the tile condition holds for both C3 readers:</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Tile condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Complete plant</td>
+<td>Strands in a bottom-row tile, and veins, radial units or stem with blades in a tile of another row</td>
+</tr>
+<tr>
+<td>Abbreviated plant</td>
+<td>Strands in a bottom-row tile and stem with blades above, no radial units</td>
+</tr>
+<tr>
+<td>Root</td>
+<td>Strands</td>
+</tr>
+<tr>
+<td>Leaf, leafy shoot</td>
+<td>Veins or stem with blades, no strands</td>
+</tr>
+<tr>
+<td>Flower or fruit</td>
+<td>Radial units</td>
+</tr>
+<tr>
+<td>Prepared material</td>
+<td>Cut face without a shoot, or binding</td>
+</tr>
+<tr>
+<td>Stem piece, uncertain object, vessel-like object</td>
+<td>Tiles not applicable; C1 and C2 decide</td>
+</tr>
+</tbody>
+</table>
+<p>If the readers agree but the tile condition fails, the class is <em>outline-dependent</em>. Otherwise it is <em>unstable</em>.</p>
+<p><strong>Control pass, fixed now.</strong> The 48 plant controls, the 30 part crops and the prepared-material controls go through all three passes. The rule carries verdicts only if it calls at least 80 % of whole-plant controls complete or abbreviated, at least 80 % of part crops a part, and at most 10 % of whole plants with a flat crown prepared. If fewer than five prepared-material controls exist, that class is reported without a verdict.</p>
+<p><strong>Saved.</strong> <code>packets/tiles/</code>, <code>readers/C/…</code>, <code>results/small-classes.tsv</code>.</p>
+<h2 id="7-vessels-look-alikes-and-built-structures">7. Vessels, look-alikes and built structures</h2>
+<p><strong>Who.</strong> Two object readers, 12 objects per agent. Two census readers.</p>
+<p><strong>Sample, under neutral numbers.</strong>
+- The 45 V objects and the 22 X look-alikes.
+- The six central objects of the foldout (V135) and about 15 bath and foldout structures (V244–V253, V257).
+- Historical controls of known kind, from local files only (next table).
+- 10 plant roots or bulbs cut from control drawings, as non-containers.</p>
+<p>Every proposed function and the V and X numbering are kept from the readers.</p>
+<p><strong>Census.</strong> Two census readers get the twelve whole vessel panels with no numbering and mark every freestanding made object with coordinates. A script compares the lists with V01–V45 and the X rows, and the coordinator checks every difference.</p>
+<p><strong>Control classes.</strong> A clerk lists the examples on disk in <code>design/object-controls.tsv</code> and splits each class by seed into examples released to the function writers and examples withheld as controls.</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Examples on disk named in the project's notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Albarello</td>
+<td>Paterna (Cleveland 1945.28), Manises c. 1400–1420 (Cleveland 1953.287), Tuscan c. 1450 (Cleveland 1954.258), Deruta 1501, the Syrian jar of 1400–1425</td>
+</tr>
+<tr>
+<td>Turned wooden box</td>
+<td>Krems limewood jar (MAK H 1723-1), Mary Rose canister 80A1537, boxes in shop pictures</td>
+</tr>
+<tr>
+<td>Covered cup</td>
+<td>Met crystal cup, the two Witz panels</td>
+</tr>
+<tr>
+<td>Church vessel</td>
+<td>Turku and Tuulos ciboria. Herrieden is not used; its use is undocumented</td>
+</tr>
+<tr>
+<td>Distillation and furnace gear</td>
+<td>Brunschwig, Science History Institute MS 2 f. 41r, Morgan M.873 f. 90r</td>
+</tr>
+<tr>
+<td>Shop jars in pictures</td>
+<td>Sloane 1977 f. 49v, the Hortus sanitatis woodcut, Cgm 243, Salzburg M II 180, Casanatense 459 oil vessels</td>
+</tr>
+<tr>
+<td>Solid turned or decorative objects</td>
+<td>The Mamluk and the 15th-century German candlestick (Met), balusters, finials, column drums, table feet and border ornaments found by label readers. At least 12 are needed</td>
+</tr>
+<tr>
+<td>Bath structures</td>
+<td>Morgan G.74 ff. 3r, 10r, 11r, Valencia ff. 26r, 32r, Fontana f. 23r, LJS 463 view 121</td>
+</tr>
+</tbody>
+</table>
+<p>A class with fewer than three withheld examples cannot give <em>Supported</em> or <em>Weakened</em>, and the gap is recorded.</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Question</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VQ1</td>
+<td>Relation to plants</td>
+<td>stands free / joined to a plant by a continuous line / overlapped without joining</td>
+</tr>
+<tr>
+<td>VQ2</td>
+<td>Top</td>
+<td>open mouth with inner wall or far rim visible / lid drawn lifted or tilted / closed top continuous with the body / separate lid with seam or overhang / ends in knob, finial or spike only</td>
+</tr>
+<tr>
+<td>VQ3</td>
+<td>Emerging from the top</td>
+<td>nothing / plant stalks or leaves / flame or smoke strokes / other</td>
+</tr>
+<tr>
+<td>VQ4</td>
+<td>Body</td>
+<td>one cylinder / stacked tiers narrowing upward (count) / one swelling on a stem / several swellings on one axis (count) / irregular organic outline / box with corners</td>
+</tr>
+<tr>
+<td>VQ5</td>
+<td>Base</td>
+<td>flat on a line / low base ring / separate feet (3, 4, other) / stem with spreading foot / root-like strands / none</td>
+</tr>
+<tr>
+<td>VQ6</td>
+<td>Horizontal bands</td>
+<td>0 / 1–2 / 3–5 / more; plain lines / decorated / hoops over vertical staves</td>
+</tr>
+<tr>
+<td>VQ7</td>
+<td>Appendages</td>
+<td>none / handles (1, 2) / spout or beak / pierced openings / cords or straps</td>
+</tr>
+<tr>
+<td>VQ8</td>
+<td>Connection to another object</td>
+<td>none / tube / shared support / touches a plant</td>
+</tr>
+<tr>
+<td>VQ9</td>
+<td>Interior</td>
+<td>not shown / inner wall / surface or level of contents / things inside</td>
+</tr>
+<tr>
+<td>VQ10</td>
+<td>Ink marks like writing inside the outline</td>
+<td>none / on the body / on the top surface / on more than one part (number of separate lines)</td>
+</tr>
+<tr>
+<td>VQ11</td>
+<td>Symmetry</td>
+<td>symmetric as if turned / asymmetric</td>
+</tr>
+<tr>
+<td>VQ12</td>
+<td>Evidence of being a plant part (tick)</td>
+<td>outline continues into a plant / rootlets on the object / cut face / none</td>
+</tr>
+<tr>
+<td>VQ13</td>
+<td>Wall of the main body</td>
+<td>straight / pinched at the middle / bulging</td>
+</tr>
+<tr>
+<td>VQ14</td>
+<td>Neck and shoulder below the rim</td>
+<td>none / neck only / neck and angular shoulder</td>
+</tr>
+<tr>
+<td>VQ15</td>
+<td>Foot against body width</td>
+<td>narrower, set inside / equal / wider than the body / no foot</td>
+</tr>
+<tr>
+<td>VQ16</td>
+<td>Lid</td>
+<td>none / sits inside the rim / overhangs the body / tied cover (cloth or skin)</td>
+</tr>
+<tr>
+<td>VQ17</td>
+<td>Finial</td>
+<td>none / plain knob / cross / figure / flag or spike</td>
+</tr>
+<tr>
+<td>VQ18</td>
+<td>Hinge, clasp or lock</td>
+<td>present / absent</td>
+</tr>
+<tr>
+<td>VQ19</td>
+<td>For structures: what fills the area between two edges</td>
+<td>wavy lines or blue wash, as liquid / plain / solid hatching / cannot tell. Also: feet or capitals on arches, staves or hoops, a rim with an opening, rays or shafts (tick)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Container evidence.</strong> An object counts as showing container evidence only through an open mouth with far rim or inner wall, a lifted lid, or VQ9 other than "not shown". A lid seam alone does not count.</p>
+<p><strong>Predictions per function.</strong> One writer and one checker, who see the released examples but no MS 408 and no withheld control, give each function a profile over VQ. The entries below are the required minimum. Material cannot be read from a drawing, so every verdict concerns the drawn profile only.</p>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Must show (N)</th>
+<th>Rival it must exclude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Container, not solid ornament or row marker (V01–V45)</td>
+<td>Container evidence; VQ1 free</td>
+<td>Solid: no mouth, lifted lid or interior</td>
+</tr>
+<tr>
+<td>Plant part, not vessel (X rows except X19)</td>
+<td>VQ1 joined, VQ12 positive, no container evidence</td>
+<td>Vessel: free-standing with container evidence</td>
+</tr>
+<tr>
+<td>X19 is a container (V065)</td>
+<td>Container evidence or a lid seam with overhang on a free object</td>
+<td>Solid block: plain faces, VQ12 cut face</td>
+</tr>
+<tr>
+<td>Albarello profile (V070)</td>
+<td>Pinched or straight wall, neck with shoulder, foot set inside or equal, no overhanging lid</td>
+<td>Turned box: overhanging lid, foot equal or wider, knob</td>
+</tr>
+<tr>
+<td>Turned wooden box (V072)</td>
+<td>The reverse</td>
+<td>Albarello profile</td>
+</tr>
+<tr>
+<td>Stacked separate boxes (V074)</td>
+<td>A full seam and overhang at each tier</td>
+<td>One vessel: continuous outline across tiers</td>
+</tr>
+<tr>
+<td>Covered cup (V094)</td>
+<td>Stem with spreading foot and separate lid</td>
+<td>Jar: no stem</td>
+</tr>
+<tr>
+<td>Church vessel (V093)</td>
+<td>Covered-cup profile with a cross finial, hinge or clasp</td>
+<td>Secular cup. Without a cross, hinge or clasp the two predict the same picture</td>
+</tr>
+<tr>
+<td>Distillation or furnace gear (V095, that part only)</td>
+<td>Spout or beak, or a tube to a second vessel</td>
+<td>Covered cup: no VQ7 or VQ8 feature</td>
+</tr>
+<tr>
+<td>Candlestick (V078)</td>
+<td>No container evidence; socket or spike at the top</td>
+<td>Container</td>
+</tr>
+<tr>
+<td>Glass, transparent (V09 row)</td>
+<td>VQ9 things inside seen through the wall</td>
+<td>Two objects, one behind the other</td>
+</tr>
+<tr>
+<td>Lower drum a second receptacle (V129)</td>
+<td>Container evidence on the lower drum itself</td>
+<td>Pedestal: none</td>
+</tr>
+<tr>
+<td>Foldout centre objects are containers (V135)</td>
+<td>Container evidence</td>
+<td>Towers or columns: none</td>
+</tr>
+<tr>
+<td>Bath structures (V244, V245, V248, V249, V251–V253)</td>
+<td>The feature the claim names, asked through VQ19 and VQ2–VQ8</td>
+<td>The rival's feature, from the bath control pictures</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rules.</strong>
+- <strong>Container verdicts</strong> carry weight only if at least 80 % of withheld container controls and at most 15 % of solid controls show container evidence to both readers. With fewer than 12 solid controls on disk, V01–V45 are capped at <em>Still plausible</em>.
+- A <strong>function profile</strong> may carry a verdict only if it assigns the right class to at least 70 % of that class's withheld controls and to at most 15 % of the others.
+- <strong>X19.</strong> If both readers find container evidence, V065 is Supported and the count row is affected as below.
+- <strong>Count "exactly 45" (V001).</strong> Supported only if the census lists agree with V01–V45, no V row is Weakened, Ruled out or Insufficient, and X19 is not Supported. It is Ruled out if both census readers and the coordinator find a freestanding container outside V01–V45, or a V row is Ruled out. X19 Supported alone gives Weakened.
+- <strong>Dating check, a record check.</strong> Two label readers check two dated sources for the earliest example of microscopes (V075), tower-shaped spice boxes (V081) and theriac display jars (V071). Where the earliest example is later than the parchment date, the row is <em>Weakened (anachronism, conditional on the drawings being as old as the parchment)</em>. It is not Ruled out, because this review does not test the date of the drawings.
+- Fermentation and grinding (the rest of V095), V246, V247, V250 and V257 are tested only if the clerk finds withheld examples of both the claimed reading and its rival. Otherwise they are <em>Not tested (no readable example on disk)</em>.
+- Claims about contents, effect, or "one vessel, one recipe" (V109, V110, V113, V114, V117, V119, V120, V121, V123, V192) are <em>Insufficient evidence (needs the text)</em>.
+- V111, "a vessel stands where an entry begins", is tested as layout in section 8. V124 and V125 are decided by VQ2 and VQ9. V218 and V219 are passage checks (section 10).</p>
+<p><strong>Historical parallels.</strong> The eight "V.. matches object .." rows get one matching trial each in the format of section 5. They say little about function and are the first thing to cut.</p>
+<p><strong>Saved.</strong> <code>packets/objects/</code>, <code>design/functions.json</code>, <code>design/object-controls.tsv</code>, <code>readers/V/…</code>, <code>results/objects.tsv</code>, <code>results/census.tsv</code>.</p>
+<h2 id="8-placement-claims-f203-and-f204-first">8. Placement claims, F203 and F204 first</h2>
+<p><strong>Who.</strong> Two placement readers per block, with the coordinator reading every row of block 1 personally.</p>
+<p><strong>Blocks.</strong>
+- <strong>Block 1:</strong> the eleven tier A rows on f102r1 (scan 180).
+- <strong>Blocks 2–8:</strong> writing inside the other vessels; edge strips repeated on a second scan (V31, V36, V44, F114, H129); pages with two plants (f27r, f40v, f42r, f43v, f87v, f52r); drawings continuing across a fold (f101v, F185); F036, F227, F229 and F230, F205 and F206; zodiac captions and stars; bath connections (f78v to f81r, f76v to f83r, f84r, f75v).
+- <strong>Block 9, short runs beside drawings.</strong> <code>tools/layout.py</code> (new) applies the three layout rules below to every short run on the vessel pages, using only the box columns of <code>analysis/shelf-study/results/placements.tsv</code>, <code>analysis/shelf-study/vessels.tsv</code> and <code>analysis/vessel-comparison/canisters.tsv</code>. Readers answer PQ1 for every run where the rules disagree and for all runs beside the 26 assigned small drawings. The result per run is published, so that no later label test uses a neighbour's or a vessel's caption.
+- <strong>Block 10, margin stars (D137).</strong> On up to 12 starred faces by seed, readers mark each margin star and answer: level with the first line of a block of writing / level with a later line / between blocks. A block's first line is the line after a short last line or a vertical gap. A clerk checks whether this alignment is already recorded; if it is, the test is exploratory.</p>
+<p><strong>They see.</strong> A panel view and enlargements. Objects carry letters and ink runs carry numbers on an overlay built by script from coordinates already in the project's tables. Nobody places a box by eye. Readers get no names, no proposed owner and none of the tables' transcription columns.</p>
+<p><strong>Questions.</strong>
+- <strong>PQ1, for each numbered ink run.</strong> wholly inside the closed outline of object __ / crosses the outline of __ / outside every outline, nearest object __ / on another surface (beyond a sheet edge or through a hole) / cannot tell.
+- <strong>PQ2, for each marked part.</strong> "Follow this line from the marked point. Which lettered stem or root does it join?" letter / ends free / hidden.
+- <strong>PQ3.</strong> "Do drawings A and B share any continuous drawn line?" yes, at __ / no / they overlap without joining / cannot tell.
+- <strong>PQ4.</strong> "Is there a sheet edge, fold or hole between mark m and drawing D?" edge / fold / hole / none / cannot tell.
+- <strong>PQ5, second view from the neighbouring scan.</strong> "Which of these five crops shows the same ink as crop m?" 1–5 / none. One crop is the claimed source and four come from the same scan by seed.
+- <strong>PQ6.</strong> Which vessel's vertical extent the drawing overlaps; same panel as the vessel or across the fold; distance order of the vessels.</p>
+<p><strong>Catch items.</strong> Each block holds four runs whose answer is fixed by construction: mid-paragraph lines, and the same region cut twice from one scan for PQ5. A reader under 3 of 4 is replaced.</p>
+<p><strong>F203 and F204 specifically.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Decided by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The trace below F204 lies on f103r</td>
+<td>PQ4 and PQ5 against the f103r scan</td>
+</tr>
+<tr>
+<td>The run once given to F203 lies on V38</td>
+<td>PQ1</td>
+</tr>
+<tr>
+<td>One line of writing inside V38</td>
+<td>PQ1, with the count of separate lines</td>
+</tr>
+<tr>
+<td>Hanging blades belong to F204, dark discs to F203</td>
+<td>PQ2</td>
+</tr>
+<tr>
+<td>The two drawings share no stem or root</td>
+<td>PQ3</td>
+</tr>
+<tr>
+<td>F203 and F204 belong to V38, not V41</td>
+<td>PQ6 only</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Belonging by layout.</strong> Three written rules: the nearest vessel; the same horizontal band, down to the next vessel; the same panel.
+- If all three agree, the row is <em>Still plausible (all layout rules agree)</em>.
+- It becomes <em>Supported</em> only with a physical link (PQ2 or PQ3) or enclosure (PQ1).
+- If the rules disagree, the row stays <em>Still plausible</em> with the disagreement stated.
+- Only the physical claims can be <em>Ruled out</em>.</p>
+<p><strong>Saved.</strong> <code>packets/place/&lt;block&gt;/</code> with overlay coordinates and their source rows, <code>results/layout-rules.tsv</code>, <code>readers/L/…</code>, <code>results/placement.tsv</code>.</p>
+<h2 id="9-diagrams-and-baths">9. Diagrams and baths</h2>
+<p><strong>Who.</strong> Two counters per diagram, three or four diagrams per agent.</p>
+<p><strong>Sample.</strong> The 12 zodiac wheels; f57v, f67r1, f67r2, f67v, f68r1–3, f68v1–3, f69r, f69v, f70r; the foldout in four regions, f85r2, f86v3 and f66r; the 19 bathing faces; and the withheld control diagrams. Every proposed use and every recorded count is kept from the counters.</p>
+<p><strong>Count form DQ.</strong>
+- <strong>Wheels.</strong> Rings; sectors; figures per ring; stars; figures with no star; separate short ink runs per ring and per figure place (0, 1, 2, more; counted, not read); what stands at the centre (animal or figure / writing only / nothing); start marks or radial rules; colour sequence from a stated start.
+- <strong>Per figure.</strong> Clothed or nude; container (tub or none); facing; sex marks (breasts, beard, none drawn). Abdomen grade only if the calibration below passes.
+- <strong>Bath pages.</strong> Pools; figures per pool; inlets and outlets per pool; descents and the heads under each; any seat or bench with an opening; any heat or smoke strokes under a seat; any wrapping cloth or funnel; any cut, lancet or stream at an ankle.
+- <strong>Per bathing figure.</strong> Waterline (ankle, knee, hip, waist, chest, not in water); posture; hand action (none, into liquid, on a tube mouth, holding an object, and where the object points).</p>
+<p><strong>Counts are position lists.</strong> For every count the reader lists each item with its ring and clock position to the half hour, or its sector and order. The script totals the lists and compares places, so two readers who both recall "30" do not thereby agree. Every total is a low–high range that includes hidden or damaged positions.</p>
+<p><strong>Count rows</strong> (D005–D008, D064, D065, D076, D081, D202 and the tier B counts) are decided by the two ranges and a coordinator recount. A count row may be Supported or Ruled out even though the number was recorded before; the report marks it as a re-observation.</p>
+<p><strong>Use rows: what was known beforehand.</strong> A clerk marks every use prediction "recorded before" or "new" against <code>history/recorded-counts.tsv</code>, the register's <code>conflicts</code> column and the reports cited there. The figure totals of all twelve wheels, the star totals of f67r1, f68r1–3 and f68v2, and the heads and descents of f75v, f78v and f84r are recorded.
+- A recorded outcome cannot make a use <em>Supported</em>.
+- A use that itself requires a number or an arrangement can still be <em>Weakened</em> by the fresh recount.
+- A use may be Supported only on an attribute with no recorded value, and only with the controls below.</p>
+<p><strong>Use controls.</strong> A clerk lists every readable example on disk by use in <code>design/use-controls.tsv</code> and splits each use by seed into examples released to the use writers and examples withheld. A use profile carries a verdict only if it accepts at least two withheld examples of that use and rejects the withheld examples of its registered rival. A use without such examples is capped at <em>Still plausible</em> and reported as counts only.</p>
+<p><strong>Abdomen calibration before the lock.</strong> Two blind readers grade the abdomen of figures of known state from local files: Wellcome MS 49, Valencia ff. 4r and 6r, Pal. lat. 1726, the Reg. lat. 1283 figures. If the grade does not separate pregnant from other women there, D016, D167 and D168 are <em>Insufficient evidence (a rounded belly does not mark pregnancy in the readable pictures)</em> and no MS 408 abdomen is graded.</p>
+<p><strong>Use rows fixed now.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Rows</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D009 thirty degrees, D010 thirty schematic days</td>
+<td>The same picture. Both <em>Insufficient evidence (two uses predict the same picture)</em>. The thirty itself is the count rows</td>
+</tr>
+<tr>
+<td>D011 days of the actual calendar month</td>
+<td>Requires 31, 30, 31, 30, 31, 31, 30, 31, 30, 31 from March. The fresh recount decides; a re-observation</td>
+</tr>
+<tr>
+<td>D014 gestation table column</td>
+<td>From Ghent MS 5 ff. 214v–215r and Díaz-Fajardo: two entries or two parallel series per place, and headings by position above or below the horizon, not a sign emblem. One run per place fails the layout: <em>Weakened</em>, the excuse being an abridged column. Positive control the Ghent gestation table, negative control the ascension table on ff. 142v–143r of the same book</td>
+</tr>
+<tr>
+<td>D015, D160, D161, D017, D018</td>
+<td><em>Insufficient evidence (needs the text)</em>. A verdict per sign is a written word in LJS 449 and predicts no picture. Clothing and tub patterns are reported under the tier B rows only</td>
+</tr>
+<tr>
+<td>D016, D167, D168</td>
+<td>Only if the calibration passes: grade rising round the ring from the start mark, formed on scan 130 and tested on 131–134; grade ordered along a row, formed on f75v and tested on f78v, f81v, f84r</td>
+</tr>
+<tr>
+<td>D066 lunar days, D067 star list, D077, D078</td>
+<td>Counts are re-observations. The use writers look in withheld lunaries and star lists for a visible feature that separates the two. If none, <em>Insufficient evidence (same picture)</em>. No transfer to other star panels</td>
+</tr>
+<tr>
+<td>D094 28 mansions</td>
+<td>The count of 28 is the count row. Against "another list of 28" the same search for a separating feature; f68r3 is not required to show 28 divisions</td>
+</tr>
+<tr>
+<td>S070 f68r3 copies a 28-mansion diagram</td>
+<td>The claim itself requires 28 stations on f68r3. Recount, a re-observation, plus one model trial (section 5)</td>
+</tr>
+<tr>
+<td>D047, D048 signs or months</td>
+<td>The same picture: <em>Insufficient evidence</em></td>
+</tr>
+<tr>
+<td>D001 zodiac order, D002 Scorpio</td>
+<td>Readers describe each central picture by closed questions (animal kind, legs, claws, tail, held object). A script compares the sequence with the zodiac and with a labours-of-the-months cycle from withheld examples</td>
+</tr>
+<tr>
+<td>D069, D082, D099, D102, D107, D115, D119, D131, D133, D136</td>
+<td>Each gets one or two closed questions written from released examples of the claimed reading and of its rival. With no withheld examples of both, <em>Not tested (no readable example on disk)</em></td>
+</tr>
+<tr>
+<td>D116, D165 nine circles</td>
+<td>Exploratory. The star-field arrangement is already recorded as not matching the proposed openings</td>
+</tr>
+<tr>
+<td>D121, D122, D148, D159, D178, D147, D189, D190</td>
+<td><em>Insufficient evidence (needs the text)</em>, or <em>Not tested</em> where no visible feature separates the readings</td>
+</tr>
+<tr>
+<td>D145 henbane and nightshade pair</td>
+<td>No higher than the weaker of the P rows for F203 and F204 and the placement rows. "One recipe" needs the text</td>
+</tr>
+<tr>
+<td>D154 bathing or handling liquid, against "not water"</td>
+<td>The only bath use with a picture verdict: VQ19 and waterlines, with the bath control pictures against withheld diagrams of connected vessels</td>
+</tr>
+<tr>
+<td>D152 ordinary bathing, D157 medicinal baths, D153, D156, D158</td>
+<td>Shared medicinal bathing at a named bath (De balneis: Valencia f. 4r, f. 32r, Morgan G.74) looks like ordinary shared bathing. <em>Insufficient evidence (same picture)</em> unless the use writers find a feature that separates the withheld De balneis scenes from withheld ordinary bath pictures</td>
+</tr>
+<tr>
+<td>D155 action on the liquid</td>
+<td>Hand action from DQ, both readers</td>
+</tr>
+<tr>
+<td>D162 bath, then bleeding at the ankle</td>
+<td>Requires a bleeding at the inner ankle after a bath scene. Its absence is recorded, so the test is exploratory. Absent for both counters and the coordinator: <em>Weakened</em></td>
+</tr>
+<tr>
+<td>D163 sitting bath and fumigation</td>
+<td>Requires a seat or bench with an opening, a heat or smoke source below it, and wrapping or a funnel, each a closed question. Waist-deep water counts for neither side</td>
+</tr>
+<tr>
+<td>D164 objects held toward the genitals</td>
+<td>The observation is counted from DQ. The inference about subject matter needs the text</td>
+</tr>
+<tr>
+<td>D173, D174 body diagram</td>
+<td>Profile from Montpellier H 277, Wellcome MS 49 and labelled anatomical figures, split into released and withheld: an outline or torso, or organs in anatomical order. Figures inside an enclosure are allowed</td>
+</tr>
+<tr>
+<td>S083–S085 castle</td>
+<td>One matching trial: the castle crop against six views of fortified places, among them the Riva and Sirmione views in <code>analysis/foldout-castle/originals/</code>. There is no control class, so the rows are capped at <em>Still plausible</em></td>
+</tr>
+<tr>
+<td>S065 crossbow archer</td>
+<td>Label readers tally Sagittarius figures in the zodiac cycles on disk by origin. Capped at <em>Still plausible</em></td>
+</tr>
+<tr>
+<td>S026, S034</td>
+<td>The order test (section 11)</td>
+</tr>
+<tr>
+<td>S037, S041, S042, S044, S054, S061, S064</td>
+<td>Tradition-level: <em>Insufficient evidence</em>, or <em>Not tested</em> with the reason. Their single pictures go through the model trials</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Saved.</strong> <code>design/uses.json</code>, <code>design/use-controls.tsv</code>, <code>design/recorded-before.tsv</code>, <code>readers/D/…</code>, <code>results/diagrams.tsv</code> with both position lists per count.</p>
+<h2 id="10-historical-passages-and-names">10. Historical passages and names</h2>
+<p><strong>Which rows are rechecked on the page image.</strong>
+1. Every tier A row of N1.
+2. Every passage that a tier A row names as its distinguishing observation: the V38 pair (Trotula 65–66, Populeon, On Wounds 4), Trotula 142 and 157, cpp 10a 135, Ghent MS 5 ff. 214v–215r and 142v–143r, Reg. lat. 1283, and the two menses-direction rows.
+3. Every label that keys a control or supplies a line-up picture and that the catalogue marks with "?" or the records call disputed.
+4. All control captions, and the dated sources of section 7.</p>
+<p>Other tier B passages are taken from the record and marked "not rechecked".</p>
+<p><strong>How.</strong> Two label readers work independently. Each sees the page image with the heading, the entry before and the lines after, and transcribes without the catalogue reading. A reading counts when the two agree on the name word. Printed editions are checked on the edition page, with the manuscript page added where it is on disk. Local path, URL, date and sha256 are recorded for each page.</p>
+<p><strong>Name rows are finished before the lock</strong>, because they need no MS 408 image and they decide the pools.</p>
+<p><strong>Each N row gets a type and a rank before any witness is read.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Examples</th>
+<th>Supported</th>
+<th>Counts against</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One name, one plant at the stated rank (species, genus or named group)</td>
+<td>verbena, filipendula, asarum</td>
+<td>At least three independent witnesses give that plant at that rank and none differs</td>
+<td>Two independent confirmed witnesses differ at that rank: <em>Ruled out</em> for "points to one plant"</td>
+</tr>
+<tr>
+<td>Species within one genus</td>
+<td>pentafilon as P. reptans against P. erecta; pinpinella as one burnet; persicaria</td>
+<td>Three witnesses whose source states the species</td>
+<td>Witnesses that state only the genus count for neither side</td>
+</tr>
+<tr>
+<td>Collective name, or a name that covers several plants</td>
+<td>nenufar, orchis, iusquiamus, palma christi; tier B trifolium, lingua canis</td>
+<td>Two independent confirmed witnesses give different plants within the claimed set</td>
+<td>Three witnesses give one plant and none differs: <em>Weakened</em></td>
+</tr>
+<tr>
+<td>What one label or picture shows</td>
+<td>Auslasser ff. 124r, 130r, 170r, 197r, 200r, 202r, 275r; Cotton ff. 23r and 41v; M.652 f. 31r; Marciana cardo ortulano; the Carrara vines</td>
+<td>Caption agreed by both label readers, and the stage M answers on the masked picture fit the claimed plant's profile and not the rival's</td>
+<td>The reverse: <em>Weakened</em>. A row that rests on one modern catalogue is capped at <em>Still plausible</em></td>
+</tr>
+<tr>
+<td>"No source held"</td>
+<td>lunaria tercia; tier B Cynara, Astrantia</td>
+<td>A catalogue search by the clerk and a check of candidate labels by both label readers find none</td>
+<td>A confirmed label is found: <em>Ruled out</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Witnesses.</strong>
+- A witness is an identification by a named modern editor or a period description. A genus filled in from <code>names/keys.tsv</code> is never a witness.
+- Witnesses count once per book family and once per modern identifier. Editors who repeat one another count once.
+- Ranks are compared through one accepted-name table, written by the clerk before the lock, so that Tamus and Dioscorea, Polygonum, Persicaria and Bistorta, Orchis, Anacamptis and Dactylorhiza, Poterium and Sanguisorba, and Tormentilla and Potentilla do not count as differences.
+- The label clerk searches each tier A name for a second sense in the synonym lists on disk. A second sense that is found becomes a recorded rival. Knotgrass for virga pastoris and round birthwort for malum terre were proposed by a reviewer from general knowledge; they are entered as flagged rivals, with the note "source not on disk" unless the clerk finds one.</p>
+<p><strong>Commonness of a use or property.</strong>
+- The property list comes from the tier A rows: brings on menses; stops menses; aids conception; prevents conception; expels a fetus or eases birth; cools pain or swelling; sleep; eyes; wounds; womb.
+- Sources must have one entry per plant and full text: the Old English Herbarium in Cockayne (<code>analysis/reproductive-tests/05-recipes/originals/leechdomswortcun01cock_djvu.txt</code>), one complete Macer edition and one printed Circa instans. The last two are downloaded before the lock with path, URL, author, date and checksum.
+- Image-only manuscripts (cpp 10a 159, Casanatense 459, Wellcome 626) add a seeded sample of 60 entries each. Books of one family count once.
+- For each source, each entry is recorded as stating the property, stating its opposite, or not stating it.
+- The rate is reported with its 90 % interval. A property is <strong>specific</strong> if the upper end is 10 % or less in two sources, <strong>common</strong> if the lower end is 20 % or more in two. Anything between is no evidence either way. An unstated property is never "no".
+- LJS 236 (arranged by complaint) and Green's Trotula (<code>derived/green.txt</code>) serve the opposite question: of the plants listed under one complaint, how many are working names, against other complaint chapters of the same length.</p>
+<p><strong>Recipe-list claims</strong> (Trotula 142 for S057 and D212; the V38 pair).
+- The claimed recipe is compared with 10,000 random recipes of the same length, whose ingredients are drawn from the same book in proportion to how often each occurs there.
+- The statistic is the number of ingredients among working names whose P verdict is not Weakened or Ruled out. The claim counts only at one-sided p ≤ .05.
+- For the pair, the count of recipes in the full-text sources that contain both plants is reported by purpose.</p>
+<p><strong>Saved.</strong> <code>design/n-types.tsv</code>, <code>design/accepted-names.tsv</code>, <code>results/labels.tsv</code>, <code>results/names.tsv</code>, <code>results/passages.tsv</code>, <code>results/commonness/&lt;source&gt;.tsv</code>.</p>
+<h2 id="11-shared-sources-and-picture-order">11. Shared sources and picture order</h2>
+<p><strong>Rule, fixed now.</strong>
+- <strong>Statistic.</strong> That of <code>tools/order_control.py</code>: neighbour pairs at distance 1.
+- <strong>Sequences for MS 408.</strong> Two: the 134 large drawings in present folio order, and the two leaves of each bifolium as neighbours.
+- <strong>Books.</strong> One representative per family: the book with the most mapped entries, written to <code>design/order-books.tsv</code> before the lock.
+- <strong>Names.</strong> The primary set is the names not Weakened or Ruled out. A name whose cited comparison comes from the tested family is excluded. The secondary set is all 71 names.</p>
+<p><strong>Calibration on labelled books, 20,000 shuffles, before MS 408.</strong>
+- Known relatives: m873 with well626, nap with m652, jac with m652, jac with nap, florence with pavia. Pairs inside one family are not counted either way. Every other pair is presumed unrelated.
+- The threshold is one-sided p ≤ .0025. If a presumed-unrelated pair reaches it, the threshold becomes half the smallest p among those pairs. Marciana with Wellcome 626 lies near .002–.003 and may trigger this. No pair is reclassified after its p is seen.
+- All five known relatives must pass the final threshold. If one does not, the order test has failed its controls and every order row is <em>Insufficient evidence</em>.
+- A detection must also survive removal of the single longest matching run.</p>
+<p><strong>Power, per family, in <code>tools/order_power2.py</code> (new).</strong>
+- It uses the actual number of names left for that family after the exclusion, the share of them whose genus occurs in the representative book, the final threshold and both sequences.
+- The share of wrong names is not taken from verdict counts. With r the pass rate of real MS 408 claims and tT and tD the control rates of section 3, the share of right names is at least (L(r) − U(tD)) / (U(tT) − U(tD)), floored at 0. Power is computed at one minus that.
+- If the share cannot be estimated, or power is under 80 %, a non-detection is <em>Insufficient evidence</em>. Given the earlier runs this is the expected outcome for most families.</p>
+<p><strong>Reading the result.</strong>
+- <strong>Detection:</strong> <em>Supported</em> for "shares entry order with family F". It does not show that pictures were copied; that is the model test of section 5.
+- <strong>No detection with power of 80 % or more:</strong> <em>Weakened</em>.
+- <strong>Never <em>Ruled out</em>:</strong> a lost or rearranged source cannot be excluded.</p>
+<p><strong>Single drawings.</strong> Links to a named source picture go through the model trials and threshold T of section 5. Where a claim cites several related books, the family supplies one picture by seed and counts as one witness. The provenance rows (parchment date, ownership) are record checks and are <em>Not tested</em> here.</p>
+<p><strong>Saved.</strong> <code>tools/order_ms408.py</code>, <code>tools/order_power2.py</code>, <code>design/order-books.tsv</code>, <code>results/order.tsv</code> with every p value, <code>results/order-power.txt</code>.</p>
+<h2 id="12-verdict-rules">12. Verdict rules</h2>
+<p><strong>Step 1, blocking conditions, checked before anything else.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Outcome for the test or row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No test assigned</td>
+<td><em>Not tested</em>, with the reason</td>
+</tr>
+<tr>
+<td>The needed part is missing or hidden, or readers disagree on an observation</td>
+<td><em>Insufficient evidence</em> for that test; other tests on the row still count</td>
+</tr>
+<tr>
+<td>The claim and its rival predict the same picture</td>
+<td><em>Insufficient evidence (same picture)</em> for both rows</td>
+</tr>
+<tr>
+<td>The claim needs the text</td>
+<td><em>Insufficient evidence (needs the text)</em></td>
+</tr>
+<tr>
+<td>No threshold T</td>
+<td>Shared-model claims: <em>Insufficient evidence (no threshold)</em></td>
+</tr>
+<tr>
+<td>No control class, a failed control class, or a licence not reached</td>
+<td>That test can give neither Supported nor Weakened; the row is capped at <em>Still plausible</em>, with the reason</td>
+</tr>
+<tr>
+<td>The test is exploratory</td>
+<td>It cannot give Supported</td>
+</tr>
+<tr>
+<td>Recall flag without a passed part-crop repeat</td>
+<td>Capped at <em>Still plausible (possible recall)</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Step 2, in this order:</strong> Ruled out, Weakened, Supported, then Still plausible for everything left.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Supported</th>
+<th>Weakened</th>
+<th>Ruled out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P</strong> plant name</td>
+<td>P1 succeeded; claimed first of six for both readers; no P3; P2 not "not replicated"; licence of its stratum; MS 408 decoy and transplant limits met; survives the challenger</td>
+<td>P1 failed for both, or the rival is above for both, or P2 not replicated, or a P3 with an excuse left; and the Weakened licence</td>
+<td>P3 on a question allowed to rule out, seen by both describers and the coordinator; paint, cropping, damage, growth stage and rough drawing each rejected in writing</td>
+</tr>
+<tr>
+<td><strong>R</strong> same plant or group</td>
+<td>Hit at the claimed rank; the non-grouping feature passes; R licence; runner-up limit met</td>
+<td>Both pick "none", another option or the recorded rival while judging the target complete</td>
+<td>Both and the coordinator see a clearly drawn difference that cannot occur within the claimed rank, with excuses rejected</td>
+</tr>
+<tr>
+<td><strong>K</strong>, <strong>S</strong> shared model</td>
+<td>R criteria; both list at least T particulars; the convention check passes</td>
+<td>Not matched</td>
+<td>Never</td>
+</tr>
+<tr>
+<td><strong>S</strong> entry order</td>
+<td>Detection under section 11</td>
+<td>No detection with power ≥ 80 %</td>
+<td>Never</td>
+</tr>
+<tr>
+<td><strong>V</strong> container or plant part</td>
+<td>Both give the positive evidence of section 7; control rule met</td>
+<td>Both give the rival's evidence</td>
+<td>Both and the coordinator trace the outline into a plant (or, for X rows other than X19, find a free object with container evidence)</td>
+</tr>
+<tr>
+<td><strong>V</strong> function</td>
+<td>All N entries met for both; one entry excludes the rival; the profile passes its withheld controls</td>
+<td>An N entry fails with an excuse left; the rival's profile fits better for both; or an anachronism</td>
+<td>An N entry is contradicted on every member of the claimed group, for both and the coordinator</td>
+</tr>
+<tr>
+<td><strong>V</strong> count of 45</td>
+<td>Section 7</td>
+<td>Section 7</td>
+<td>Section 7</td>
+</tr>
+<tr>
+<td><strong>L</strong> physical placement</td>
+<td>Both and the coordinator agree on PQ1–PQ5; catch items passed</td>
+<td>Both give the rival's answer but something is hidden</td>
+<td>Both and the coordinator see the contrary (another sheet, outside the outline, joined to the other stem)</td>
+</tr>
+<tr>
+<td><strong>L</strong> belonging by layout</td>
+<td>Physical link or enclosure</td>
+<td>—</td>
+<td>Never</td>
+</tr>
+<tr>
+<td><strong>D</strong> count</td>
+<td>Both ranges contain the claimed value and exclude the rival's</td>
+<td>Ranges contain both</td>
+<td>Both ranges and the coordinator's recount exclude the claimed value</td>
+</tr>
+<tr>
+<td><strong>D</strong> use</td>
+<td>A new attribute present on the forming diagrams; the held-out prediction passes; the profile passes its withheld controls</td>
+<td>The held-out prediction fails for both, or a number or arrangement the use requires is absent</td>
+<td>Only where the use requires a count or a named order that both and the coordinator find absent, and the requirement comes from the claim itself</td>
+</tr>
+<tr>
+<td><strong>N</strong> name</td>
+<td>By type, section 10</td>
+<td>By type</td>
+<td>By type</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When readers disagree.</strong>
+- On an <em>observation</em>: <em>Insufficient evidence</em> for the test that needed it.
+- On a <em>judgment</em> (ranking or match choice): "mixed", which gives <em>Still plausible</em>.
+- No third reader is added. The coordinator's own look may be reported but cannot turn a disagreement into Supported or Ruled out.</p>
+<p><strong>Other fixed points.</strong>
+- <strong>Tier B plant rows</strong> use P1–P3 only and cannot be Supported.
+- <strong>"A dark globe in a pointed cup is sufficient for deadly nightshade."</strong> That special feature is asked in stage M on the approved pictures labelled solatrum, strignum, morella and uva lupina, on herb Paris, on Physalis and alkekengi, and on a seeded sample of 20 other deck pictures whose stage M answers give round fruits or dark heads, mixed with the Atropa pictures. The yes-rate is reported per group. One "yes, clearly" from both readers on a securely labelled other plant rules sufficiency out. Without one, the rate is reported and the sign is not called sufficient.
+- <strong>"A medieval author gave both drawings the same name"</strong> stays untestable and is never inferred from P or R.
+- The five-poppy set row takes the lowest verdict among its pair rows.</p>
+<h2 id="13-adversarial-check-and-what-the-coordinator-must-see">13. Adversarial check and what the coordinator must see</h2>
+<p><strong>Challengers.</strong>
+- P, R, K, S and D-use rows: one challenger per provisional Supported or Ruled out row.
+- Container, placement and count rows: one challenger per scan, covering every Supported and Ruled out row on it.
+- Every Ruled out row gets a second, independent challenger.</p>
+<p>A challenger sees the row, all answers, the packets, the transcripts' file audit and the project records.</p>
+<p><strong>Against Supported, the challenger checks:</strong>
+- whether a reader could have known the name (sealed fields, files opened, the recall list);
+- whether the "new" feature was in fact recorded anywhere in the project, by full-text search;
+- the base rate, the false-yes rate, the transplant result and the MS 408 decoy result;
+- whether a plant outside the line-up meets the same prediction. It may propose up to two; a script builds one further line-up with them and one reserve reader ranks it.</p>
+<p><strong>Against Ruled out, the challenger checks:</strong>
+- each excuse in turn (paint over the outline, cropping, damage, show-through, growth stage, rough drawing, the wrong part taken for the right one) on the full page view and the neighbouring pages;
+- whether "necessary" holds for the whole claimed group and in the labelled pictures.</p>
+<p><strong>Rule.</strong> An objection that the coordinator cannot answer from saved evidence moves the verdict one step (Supported to Still plausible, Ruled out to Weakened). Objection and answer are saved in <code>results/challenges/&lt;row&gt;.md</code>.</p>
+<p><strong>The coordinator personally</strong>, for every Supported and Ruled out row, working scan by scan from a prepared list of closed questions:
+- opens the drawing at original pixels around the deciding part;
+- answers the same closed question and records it before opening the readers' answers;
+- views the six option sheets, or the matching sheet, or the overlay;
+- reads the file audit and the challenger's report.</p>
+<p>For all rows on F203, F204 and V38 the coordinator does this whatever the verdict.</p>
+<h2 id="14-order-of-work-agents-and-what-to-cut">14. Order of work, agents, and what to cut</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Work</th>
+<th>Agents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>New scripts, tested on medieval pictures only</td>
+<td>4</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Clerks: used features, grouping features, relation ranks, N types, accepted names, overlay coordinates, coverage table, recorded-before marks, control inventories and splits, runner-ups</td>
+<td>20</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Label readers and pool approvers: key audit, name rows, passages, pools, dated sources</td>
+<td>30</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GQ pilot</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Maskers, medieval croppers and QC: picture deck, missing masks, part and organ crops, object controls</td>
+<td>20</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Stage M: GQ on the medieval deck</td>
+<td>60</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Profile writers</td>
+<td>31</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Decoy makers: plant controls (32), organ controls (4), searched decoy pairs (6)</td>
+<td>42</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Function and use writers and checkers</td>
+<td>8</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Design judges (8), guess checkers (18), recall probers (3), abdomen calibration (4)</td>
+<td>33</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Lock.</strong> <code>coverage.py</code> and the dry run of <code>predict.py</code> must pass. Nothing above opens MS 408.</td>
+<td>—</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Stage A descriptions with special-feature blocks</td>
+<td>78</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Objects (24) and census (6)</td>
+<td>30</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Placement, block 1 first</td>
+<td>30</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Diagram and bath counts, with control diagrams</td>
+<td>40</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Scripts: base rates, primary predictions, look-alikes, transplant, MS 408 decoys</td>
+<td>—</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Small drawings: grey wholes (27) and tiles (21)</td>
+<td>48</td>
+</tr>
+<tr>
+<td>15a</td>
+<td>Line-ups wave 1: all control line-ups and about 31 MS 408 drawings</td>
+<td>80</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Matching trials</td>
+<td>64</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Gate:</strong> control rates and licences computed</td>
+<td>—</td>
+</tr>
+<tr>
+<td>15b</td>
+<td>Line-ups wave 2: the remaining MS 408 drawings and the 40 MS 408 decoys, with their guess check</td>
+<td>38</td>
+</tr>
+<tr>
+<td>15c</td>
+<td>Part-crop repeats for recall-flagged rows</td>
+<td>8</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Order test (2) and commonness tables (10)</td>
+<td>12</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Source sheets (section 15)</td>
+<td>12</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Challengers (90), convention checks (6), file audit (3), report and register page (4)</td>
+<td>103</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Total</strong></td>
+<td><strong>795</strong></td>
+</tr>
+<tr>
+<td></td>
+<td>Reserve for voided readers</td>
+<td>65</td>
+</tr>
+</tbody>
+</table>
+<p>At most 14 agents run at once; the limit per run is 1,000. Steps 1–4 and 6 run together. Step 5 follows 3 and 4. Steps 7–9 follow 2, 5 and 6. Steps 10–13 run together after the lock. Steps 14, 15a and 16 run together.</p>
+<p>The wave 1 drawings are the repeated identifications listed in the goal file, knapweed and the borage pair, plus pansy, castor, herb Paris and water lily.</p>
+<p><strong>If a stage fails.</strong>
+- <strong>Pilot:</strong> a question under 70 % agreement is dropped, not repaired a second time.
+- <strong>Fewer than 24 usable two-picture controls:</strong> line-ups run for the record, but no plant row is Supported or Weakened by them.
+- <strong>No Supported licence, not even the weak one, at the gate:</strong> wave 2 and the MS 408 decoys are not run. Plant verdicts rest on P1–P3, capped at <em>Still plausible</em>, and the report opens with that failure.
+- <strong>No threshold T:</strong> model claims are <em>Insufficient evidence</em>; nothing is rerun.
+- <strong>Order calibration fails:</strong> every order row is <em>Insufficient evidence</em>.
+- <strong>A reader's audit fails:</strong> replace it from the reserve. If the reserve is spent, the item is <em>Insufficient evidence</em>.</p>
+<p><strong>Cut first, in this order, when agents run short:</strong>
+1. The eight vessel-parallel trials and the castle trial.
+2. Tier B profiles.
+3. Organ controls and organ line-ups. The organ claims are then capped at <em>Still plausible</em>.
+4. Tiles for small drawings that have no claim.
+5. Block 10 (margin stars) and the closed questions for single emblems in section 9. Those rows become <em>Not tested</em>.
+6. Commonness tables for properties tied to no tier A row.
+7. Source sheets for names that are only <em>Still plausible</em>.</p>
+<p><strong>Never cut:</strong> the controls and decoys, stage M, the MS 408 decoys, the lock and its coverage check, the file audit, block 1 of placement, the challengers and the coordinator's personal viewing.</p>
+<h2 id="15-source-sheets-for-the-surviving-names">15. Source sheets for the surviving names</h2>
+<p>This step needs only readable sources. It records, before anyone looks at the writing, what a page about each surviving plant could be expected to say.</p>
+<ul>
+<li><strong>Names covered.</strong> Every working name not Weakened or Ruled out, Supported names first.</li>
+<li><strong>Sources.</strong> The full-text sources of section 10, the passages already transcribed in the project, and <code>analysis/qualities/evidence.csv</code> as the starting table for hot, cold, dry and moist.</li>
+<li><strong>Per name and source entry, with a page reference:</strong> names and spelling variants; kinds distinguished (greater and lesser, male and female, colours); parts used; preparations; the complaints and qualities of the goal's lists as stated / explicit opposite / not stated; dangers; the order of topics in the entry.</li>
+<li><strong>Rule.</strong> A cell is filled only from a passage on disk. Related books count once.</li>
+<li><strong>Agents.</strong> Twelve, two of whom recheck a 15 % sample.</li>
+</ul>
+<p><strong>Saved.</strong> <code>results/source-sheets/&lt;name&gt;.tsv</code>. No prediction about MS 408 text is written here.</p>
+<h2 id="16-report-and-register-page">16. Report and register page</h2>
+<ul>
+<li>The report opens with the control result: the licences, the MS 408 decoy count, the guess-check rate and any stage that failed.</li>
+<li>Every row is listed with its verdict or <em>Not tested</em>, the test that decided it, and what the result changes for reading. Rows that leave us no closer are said to do so.</li>
+<li>Every Supported plant name carries its stratum's numbers and the expected number of false Supported names.</li>
+<li>Pass rates are printed separately for recall-flagged and unflagged rows, for one-picture and two-picture line-ups, and for caption-visible items.</li>
+<li>A script builds <code>gallery/index.html</code>: one entry per row, linking its packet views (ordinary Yale colour scans only), both readers' answers, the control and challenger files and the local source page with its original URL. It shows no sign runs, so the MS 408 Forms font is not involved.</li>
+<li>Earlier overclaims in the register are corrected explicitly, row by row, and disagreements between readers are kept.</li>
+</ul>
+<h2 id="objections-and-decisions">Objections and decisions</h2>
+<p>I1–I18 are the inference review, B1–B13 botany, H1–H14 history and C1–C10 coverage, in the order given.</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Objection</th>
+<th>Decision</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I1</td>
+<td>The order test's rule for Weakened is circular</td>
+<td>Accepted</td>
+<td>The primary set is by definition 100 % unweakened. The wrong-name share now comes from the control mixture, and power uses the real number of names (section 11)</td>
+</tr>
+<tr>
+<td>I2</td>
+<td>The special-feature form before the line-up points at the claim</td>
+<td>Accepted</td>
+<td>Special features moved to stage A as a six-question block on every item. Line-up readers answer one fixed form</td>
+</tr>
+<tr>
+<td>I3</td>
+<td>Near fillers put the claimed plant at the centre of the set</td>
+<td>Accepted</td>
+<td>One near filler each for claim and rival, and a drawing-free guess check with a fallback to random fillers</td>
+</tr>
+<tr>
+<td>I4</td>
+<td>Supported could be licensed on 2 true passes against 0</td>
+<td>Accepted</td>
+<td>Licence needs 8 true passes and a ratio of 90 % limits of 2. Two decoys per control; expected false Supported printed. I count by drawing, a control failing if either decoy passes</td>
+</tr>
+<tr>
+<td>I5</td>
+<td>True controls can win through copied pictures</td>
+<td>Accepted, modified</td>
+<td><code>order-control.txt</code> confirms the links. I exclude linked books and add design judges. Merging whole families would join tractatus, Dioscorides and Marciana and leave too few options</td>
+</tr>
+<tr>
+<td>I6</td>
+<td>Controls have more pictures and fewer used features than MS 408 rows</td>
+<td>Accepted</td>
+<td><code>pool.txt</code> confirms nine one-family names. Twelve one-picture controls form their own stratum; used features are padded to the MS 408 median; the dry run reports rows without P1</td>
+</tr>
+<tr>
+<td>I7</td>
+<td>No negative control on MS 408 has a decision role</td>
+<td>Accepted</td>
+<td>Forty script-made MS 408 decoys, chosen on used questions so that P1 stays a fresh test, and a limit on the transplant rate</td>
+</tr>
+<tr>
+<td>I8</td>
+<td>Readers may recall published identifications</td>
+<td>Accepted</td>
+<td>Text-only recall probe, part-crop repeat, a cap, and separate pass rates</td>
+</tr>
+<tr>
+<td>I9</td>
+<td>"Necessary" is botanical and unchecked against medieval drawing</td>
+<td>Accepted</td>
+<td>Stage M: N needs three families of labelled pictures without a contrary case. A question may rule out only after five uncontradicted true controls</td>
+</tr>
+<tr>
+<td>I10</td>
+<td>Foils never contain a partner chosen for its look</td>
+<td>Accepted, modified</td>
+<td>24 searched decoy pairs on labelled books. Runner-up trials as far as the records supply them, up to 20, since the register names fewer than 20</td>
+</tr>
+<tr>
+<td>I11</td>
+<td>T and hR / f rest on eight pairs each</td>
+<td>Accepted</td>
+<td>30 pairs per class, "none" trials separate, T set on half the model pairs and verified, limits in place of raw ratios</td>
+</tr>
+<tr>
+<td>I12</td>
+<td>Container verdicts are never tested against solid objects</td>
+<td>Accepted</td>
+<td>Twelve or more solid controls, an 80 % and 15 % rule, a lid seam alone no longer counts, and a cap if solids are not on disk. Two candlesticks are on disk</td>
+</tr>
+<tr>
+<td>I13</td>
+<td>The count of 45 passes by default; X19 is wired backwards</td>
+<td>Accepted</td>
+<td>The register confirms V065 claims a container. X19 has its own rule, and two census readers mark all made objects on unnumbered panels</td>
+</tr>
+<tr>
+<td>I14</td>
+<td>Function and use profiles describe their own controls</td>
+<td>Accepted</td>
+<td>Examples are split into released and withheld before the profiles are written; two withheld examples per use and the rival's rejected</td>
+</tr>
+<tr>
+<td>I15</td>
+<td>The held-out diagrams are already recorded</td>
+<td>Accepted, modified</td>
+<td><code>recorded-counts.tsv</code> confirms it. Recorded outcomes cannot support a use. Counts are position lists by ring and clock position; pixel points are not reliable from agents</td>
+</tr>
+<tr>
+<td>I16</td>
+<td>No complete plant can be stable; C2 readers see tiles first</td>
+<td>Accepted</td>
+<td>Tile conditions per class, tiles and grey wholes read by different readers, pass thresholds fixed now, 30 part crops</td>
+</tr>
+<tr>
+<td>I17</td>
+<td>One N rule for claims of different kinds; key-filled genera as witnesses</td>
+<td>Accepted</td>
+<td>Five N types, and witnesses limited to named editors and period descriptions. 25 of 36 controls do have an empty taxon</td>
+</tr>
+<tr>
+<td>I18</td>
+<td>The recipe test favours long recipes; the cut-offs are arbitrary</td>
+<td>Accepted</td>
+<td>Length- and frequency-matched permutation test; rates with intervals and a no-evidence middle</td>
+</tr>
+<tr>
+<td>B1</td>
+<td>Necessary and discriminating features are not checked against labelled pictures</td>
+<td>Accepted</td>
+<td>As I9. A feature discriminates only if the labelled pictures of claim and rival also differ</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>The N rule fails for species, collective and renamed plants</td>
+<td>Accepted</td>
+<td>As I17, with a rank per row, reversed scoring for collective names and one accepted-name table</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>The primary prediction ignores which parts are drawn</td>
+<td>Accepted</td>
+<td>The script reads G1, G2 and G28 only and picks a question about a part that is present, with a pre-lock dry run</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>Habit and leaf pairing are the features most bent by convention</td>
+<td>Accepted</td>
+<td>Question order comes from measured reliability in stage M. G4, G8 and G11 start at T</td>
+</tr>
+<tr>
+<td>B5</td>
+<td>The questionnaire forces botanical decisions on rough drawings</td>
+<td>Accepted, modified</td>
+<td>Glossary, equivalence table and G13a added. G20 and G22 are pooled in scoring but kept apart as observations</td>
+</tr>
+<tr>
+<td>B6</td>
+<td>Pools are too broad or wrong</td>
+<td>Accepted, modified</td>
+<td>Running <code>pool.py</code> confirms pansy, wood anemone, speedwell and the orchid pool. Pools are set at the claimed rank and approved entry by entry. One-family names get a one-picture line-up under its own stratum, as I6 asks, in place of an outright cap</td>
+</tr>
+<tr>
+<td>B7</td>
+<td>Controls are standard copied plants and whole plants only</td>
+<td>Accepted, modified</td>
+<td>Independence is judged per picture pair. Classing whole books as drawn from observation rests on no file. Twelve organ controls with cropped options are added</td>
+</tr>
+<tr>
+<td>B8</td>
+<td>R rows are tested as "same plant" although many claim a genus or group</td>
+<td>Accepted</td>
+<td>Relation recorded per pair, MQ1 graded, same-genus controls, and Ruled out only at the claimed rank</td>
+</tr>
+<tr>
+<td>B9</td>
+<td>T ignores one draughtsman's habits</td>
+<td>Accepted</td>
+<td>Thirty same-hand, different-plant control pairs, and a convention check on 20 unlinked drawings</td>
+</tr>
+<tr>
+<td>B10</td>
+<td>The small-drawing rule lacks classes and miscounts flat crowns</td>
+<td>Accepted</td>
+<td>"Abbreviated plant" added; a cut face needs no shoot or a second sign; false "prepared" rate measured</td>
+</tr>
+<tr>
+<td>B11</td>
+<td>Lunaria, bistorta and dragontea were left without a test</td>
+<td>Accepted</td>
+<td>Pictorial profiles from the labelled pictures, with the verdict worded as a fit to those pictures</td>
+</tr>
+<tr>
+<td>B12</td>
+<td>The nightshade sign was tested only against husked fruits</td>
+<td>Accepted</td>
+<td>The feature is asked on nightshade-name pictures, herb Paris, Physalis and a seeded sample, with rates per group</td>
+</tr>
+<tr>
+<td>B13</td>
+<td>Knotgrass for virga pastoris; round birthwort for malum terre</td>
+<td>Accepted in part</td>
+<td>The second-sense search and the hold on m873-178-04 are adopted. The two plants enter as flagged rivals, because the reviewer cites no source on disk</td>
+</tr>
+<tr>
+<td>H1</td>
+<td>Shared medicinal bathing is the standard picture and was given to the rival</td>
+<td>Accepted</td>
+<td>The project's Valencia notes confirm it. D152 against D157 is "same picture" unless a separating feature is found. Only D154 has a picture verdict</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>The cpp 10a 135 prediction does not follow from the source</td>
+<td>Accepted</td>
+<td>D162 and D163 are split, with necessary items taken from the procedure. Waist-deep water counts for neither</td>
+</tr>
+<tr>
+<td>H3</td>
+<td>The gestation marks fit any 30-place wheel</td>
+<td>Accepted</td>
+<td>The Ghent notes do record paired columns and the ascension table. Necessary features now come from the tables; D015 needs the text</td>
+</tr>
+<tr>
+<td>H4</td>
+<td>The zodiac and star tests are not held out, and two transfers do not follow</td>
+<td>Accepted</td>
+<td>Recounts decide count rows only. Both transfers are dropped. D066 and D094 face their registered rivals</td>
+</tr>
+<tr>
+<td>H5</td>
+<td>No source shows a bloodletting verdict as clothing or tubs</td>
+<td>Accepted</td>
+<td>D017, D018 and D161 need the text</td>
+</tr>
+<tr>
+<td>H6</td>
+<td>Period womb pictures contain figures; the nine-circle result is recorded</td>
+<td>Accepted</td>
+<td>Body-diagram profile from H 277 and Wellcome 49 with figures allowed. The nine-circle test is exploratory</td>
+</tr>
+<tr>
+<td>H7</td>
+<td>Belly grade means nothing without known cases</td>
+<td>Accepted</td>
+<td>Pre-lock calibration on figures of known state. If it fails, three rows are Insufficient and no abdomen is graded</td>
+</tr>
+<tr>
+<td>H8</td>
+<td>The use gate was pooled over six to eight controls</td>
+<td>Accepted</td>
+<td>A rule per use, as I14</td>
+</tr>
+<tr>
+<td>H9</td>
+<td>The albarello profile and its controls were mixed with turned boxes</td>
+<td>Accepted</td>
+<td>The wood notes confirm the Krems jar is turned limewood. VQ13–VQ16 added and two classes formed from examples on disk</td>
+</tr>
+<tr>
+<td>H10</td>
+<td>Covered cup and church vessel are registered rivals</td>
+<td>Accepted</td>
+<td>VQ17 and VQ18 added and the class split. Without a cross, hinge or clasp it is "same picture". Tuulos replaces Herrieden</td>
+</tr>
+<tr>
+<td>H11</td>
+<td>Three functions are settled by date</td>
+<td>Accepted in part</td>
+<td>A dating check is added, but it gives Weakened, not Ruled out. This review does not test when the drawings were made, and the parchment date is an untested tier B row</td>
+</tr>
+<tr>
+<td>H12</td>
+<td>About 30 tier A rows had no test</td>
+<td>Accepted</td>
+<td>The register confirms the rows. Bath-structure packet, D137 block, fixed treatments per row, and <em>Not tested</em> for the rest</td>
+</tr>
+<tr>
+<td>H13</td>
+<td>LJS 236 is not organised by plant</td>
+<td>Accepted</td>
+<td>Its headings in <code>shelf-study/evidence.tsv</code> run by complaint. It now serves only the complaint-chapter question</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>Untested tier A rows would default to Still plausible</td>
+<td>Accepted</td>
+<td><em>Not tested</em> status and a coverage script that blocks the lock</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>Held-out diagram counts are in the records</td>
+<td>Accepted</td>
+<td>As I15 and H4, with a clerk's recorded-before table</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>The precedence order and the "no T" outcome contradicted themselves</td>
+<td>Accepted</td>
+<td>Blocking conditions are checked first. "No T" is Insufficient evidence everywhere</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Power would be computed for a different test</td>
+<td>Accepted</td>
+<td>My recount leaves 37–44 names per family, the reviewer's 33–39. Either way it is far below 60. Power is per family, a representative book is fixed, and there is a rule for an unrelated pair near the threshold</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>The commonness sources cannot be tabulated</td>
+<td>Accepted</td>
+<td>Cockayne's text and Green's Trotula are on disk. Two printed editions are downloaded before the lock; manuscripts are sampled with intervals</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>The plan did not state its coverage of the goal or produce anything for the text stage</td>
+<td>Accepted</td>
+<td>Coverage table at the top, source sheets in section 15, a register page in section 16. The sheets record sources only; predictions about the writing stay in the text stage</td>
+</tr>
+<tr>
+<td>C7</td>
+<td>Caption rows of small drawings were in no block</td>
+<td>Accepted</td>
+<td>Block 9 applies the layout rules to every short run and asks PQ1 where they disagree and beside all 26 assigned small drawings</td>
+</tr>
+<tr>
+<td>C8</td>
+<td>Fifty challengers cannot cover the Supported rows; the total was wrong</td>
+<td>Accepted</td>
+<td>Challenges are batched by scan for observation rows, with 90 challengers. The total is 795 agents plus a reserve of 65</td>
+</tr>
+<tr>
+<td>C9</td>
+<td>The twelve part controls do not exist</td>
+<td>Accepted</td>
+<td>The pattern matches six labels, none usable. Part controls are now 30 crops made by a cropper who sees no MS 408</td>
+</tr>
+<tr>
+<td>C10</td>
+<td>The N rule fits only "one name, one plant"</td>
+<td>Accepted</td>
+<td>As I17 and B2. Single-label rows are tested on the caption and the masked picture</td>
+</tr>
+</tbody>
+</table></body></html>

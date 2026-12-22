@@ -1,0 +1,78 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+97	9700104	97001013	target	?	[G54]	[G54]	tentative match	-
+97	9700405	97004017	target	?	[G63]	[G63]	tentative match	-
+97	9700703	97007006	target	?	[G296]+[G296]	[G5]	different	-
+97	9700703	97007008	target	?	G296	[G296]	tentative match	-
+97	9701101	97011001	target	?	[G5]	[G5]	tentative match	-
+97	9701202	97012009	control	G2	G2	G2	firm match	1
+97	9701202	97012011	target	?	[G54]	[G54]	tentative match	-
+97	9701401	97014001	target	?	[G296]+G87	[G2]	different	-
+97	9701403	97014010	target	?	[G296]	[G296]	tentative match	-
+97	9701403	97014012	control	G54	G54	G54	firm match	1
+97	9701405	97014015	target	?	[G4]	[G4]	tentative match	-
+97	9701405	97014016	control	G3	[G4]	[G4]	tentative match	0
+97	9701405	97014018	control	G87	[G87]	[G87]	tentative match	1
+97	9701504	97015014	target	?	[G296]	[G63]	different	-
+97	9701506	97015019	target	?	G64	G64	firm match	-
+97	9701506	97015020	target	?	[G57]+[G8]+G8+[G9a]	[G57]+G8+G8+[G9a]	tentative match	-
+97	9701702	97017007	target	?	[G296]	[G296]	tentative match	-
+97	9701801	97018002	target	?	[G54]	[G54]	tentative match	-
+97	9701803	97018008	target	?	[G296]	[G296]	tentative match	-
+97	9702004	97020011	target	?	[G296]	[G296]	tentative match	-
+97	9702105	97021016	target	?	G2	G2	firm match	-
+97	9702105	97021017	target	?	[G63]	[G63]	tentative match	-
+97	9702201	97022002	target	?	[G64]	[G64]	tentative match	-
+98	9800901	98009002	target	?	[G2]	[G2]	tentative match	-
+98	9801202	98012009	target	?	[G296]	[G296]	tentative match	-
+98	9801205	98012018	target	?	[G57]	[G57]	tentative match	-
+98	9801205	98012019	target	?	[G799]	[G799]	tentative match	-
+98	9801205	98012020	target	?	[G799]	[G799]	tentative match	-
+98	9801303	98013016	target	?	G3	G3	firm match	-
+98	9801303	98013018	target	?	[G54]	G54	tentative match	-
+98	9801306	98013027	target	?	[G57]	[G57]	tentative match	-
+98	9801306	98013030	target	?	[G9a]	[G9a]	tentative match	-
+98	9801501	98015003	target	?	G3	G3	firm match	-
+98	9801501	98015005	control	G75	[G75]	[G75]	tentative match	1
+98	9802003	98020009	target	?	[G296]	[G87]	different	-
+98	9802004	98020012	target	?	G3	G3	firm match	-
+98	9802103	98021010	target	?	[G2]	[G2]	tentative match	-
+98	9802103	98021012	control	G87	G87	G87	firm match	1
+98	9802103	98021014	control	G63	[G63]	[G63]	tentative match	1
+98	9802201	98022003	target	?	G3	G3	firm match	-
+98	9802201	98022006	control	G87	[G296]	G87	different	0
+98	9802702	98027007	target	?	[G296]	[G296]	tentative match	-
+98	9803001	98030001	control	G2	[G2]	G2	tentative match	1
+98	9803001	98030003	target	?	G3	G3	firm match	-
+98	9803107	98031021	target	?	[G54]	[G54]	tentative match	-
+98	9803201	98032004	target	?	[G63]	[G63]	tentative match	-
+98	9803301	98033001	target	?	[G1]	[G1]	tentative match	-
+98	9803301	98033005	control	G296	[G296]	[G296]	tentative match	1
+98	9803301	98033007	control	G54	G54	G54	firm match	1
+98	9803306	98033025	target	?	[G54]	?	different	-
+98	9803401	98034001	target	?	?	?	both open	-
+98	9803503	98035009	target	?	[G63]	[G63]	tentative match	-
+98	9803504	98035013	target	?	G54	G54	firm match	-
+98	9891501	98915001	target	?	[G296]	?	different	-
+98	9891601	98916001	target	?	?	?	both open	-
+98	9891801	98918001	target	?	[G63]	[G63]	tentative match	-
+98	9891901	98919001	target	?	G7	[G7]	tentative match	-
+98	9892401	98924001	target	?	?	?	both open	-
+98	9892501	98925001	target	?	[G63]	[G63]	tentative match	-
+98	9892601	98926001	target	?	G7	G7	firm match	-
+98	9892801	98928001	target	?	[G9a]	[G63]	different	-
+98	9892901	98929001	target	?	[G75]	G75	tentative match	-
+98	9893101	98931001	target	?	[G87]	[G87]	tentative match	-
+99	9900405	99004020	target	?	G3+[G1]	G3+[G1]	tentative match	-
+99	9900602	99006005	target	?	[G5]	[G5]	tentative match	-
+99	9900606	99006029	target	?	[G63]	G63	tentative match	-
+99	9900701	99007007	control	G8	G8	G8	firm match	1
+99	9900701	99007008	target	?	G9a	[G9a]	tentative match	-
+99	9900808	99008038	target	?	[G63]	[G63]	tentative match	-
+99	9901001	99010001	target	?	[G63]	?	different	-
+99	9901001	99010002	control	G87	G87	G87	firm match	1
+99	9901003	99010011	target	?	[G87]	[G87]	tentative match	-
+99	9901101	99011001	target	?	?	[G3]	different	-
+99	9901101	99011002	target	?	[G2]	[G2]	tentative match	-
+99	9901101	99011003	target	?	[G2]	[G2]	tentative match	-
+99	9901201	99012001	target	?	?	[G296]	different	-
+99	9901201	99012002	target	?	G64	G64	firm match	-

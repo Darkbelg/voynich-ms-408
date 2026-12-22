@@ -1,0 +1,49 @@
+train 3952 222
+fit B 246 sweeps 231 change 4.9e-05
+fit BL 261 sweeps 588 change 5e-05
+fit BN 2559 sweeps 130 change 4.9e-05
+fit BLN 2574 sweeps 625 change 5e-05
+target False
+n 2930 Counter({'■': 2698, '△': 232}) by zone Counter({('under', '■'): 2479, ('clear', '■'): 110, ('under', '△'): 105, ('clear', '△'): 71, ('top', '■'): 63, ('top', '△'): 51, ('edge', '■'): 46, ('edge', '△'): 5})
+B 0.064 [2639, 32]
+BL 0.0511 [2643, 92]
+BN 0.0585 [2649, 58]
+BLN 0.0503 [2632, 98]
+block comparisons Counter({'layout': 26, 'neighbours': 20})
+firm
+n 946 Counter({'■': 871, '△': 75}) by zone Counter({('under', '■'): 791, ('clear', '■'): 41, ('under', '△'): 32, ('clear', '△'): 27, ('top', '■'): 23, ('top', '△'): 16, ('edge', '■'): 16})
+B 0.0662 [848, 12]
+BL 0.0545 [849, 32]
+BN 0.0588 [852, 23]
+BLN 0.0524 [847, 34]
+block comparisons Counter({'neighbours': 25, 'layout': 18})
+without adjacent target
+n 2909 Counter({'■': 2679, '△': 230}) by zone Counter({('under', '■'): 2463, ('clear', '■'): 108, ('under', '△'): 104, ('clear', '△'): 70, ('top', '■'): 63, ('top', '△'): 51, ('edge', '■'): 45, ('edge', '△'): 5})
+B 0.064 [2621, 32]
+BL 0.051 [2625, 91]
+BN 0.0584 [2632, 57]
+BLN 0.0502 [2615, 96]
+block comparisons Counter({'layout': 26, 'neighbours': 20})
+per family direction △ rate open/top versus under [('higher', 59), ('lower', 7), ('tie', 28)]
+target True
+n 42 Counter({'■': 24, '△': 18}) by zone Counter({('under', '■'): 19, ('under', '△'): 7, ('top', '△'): 5, ('clear', '■'): 4, ('clear', '△'): 4, ('edge', '△'): 2, ('edge', '■'): 1})
+B 0.286 [24, 0]
+BL 0.2219 [19, 9]
+BN 0.2919 [24, 1]
+BLN 0.225 [23, 6]
+block comparisons Counter({'layout': 6, 'neighbours': 4})
+firm
+n 15 Counter({'■': 8, '△': 7}) by zone Counter({('under', '■'): 5, ('top', '△'): 4, ('clear', '■'): 2, ('clear', '△'): 2, ('edge', '■'): 1, ('under', '△'): 1})
+B 0.2948 [8, 0]
+BL 0.1701 [5, 6]
+BN 0.3077 [8, 0]
+BLN 0.1605 [7, 3]
+block comparisons Counter({'layout': 4, 'neighbours': 2})
+without adjacent target
+n 42 Counter({'■': 24, '△': 18}) by zone Counter({('under', '■'): 19, ('under', '△'): 7, ('top', '△'): 5, ('clear', '■'): 4, ('clear', '△'): 4, ('edge', '△'): 2, ('edge', '■'): 1})
+B 0.286 [24, 0]
+BL 0.2219 [19, 9]
+BN 0.2919 [24, 1]
+BLN 0.225 [23, 6]
+block comparisons Counter({'layout': 6, 'neighbours': 4})
+per family direction △ rate open/top versus under [('higher', 1)]

@@ -1,0 +1,9 @@
+# Is there a word for “or” in the three groups?
+
+The [saved search](../tally/choices.tsv) identified the same six positions at 148004019–024 and 154011024–029. I know their recorded surroundings and the other one-to-two triples. The [earlier order test](../venus/order-plan.md) concerned a different partner. [The previous dose test](../tally/plan.md) used G63, whereas these groups start with G64.
+
+**Claim to test.** G64 G75 stands for a reusable alternative marker, comparable to “or”. The strongest rival is three related expressions, all starting with G64. With scans 135–154 excluded, seek this separator between two groups with a different shared base and unequal G13 counts (including three). Seek different neighbours identical to complete mapped ingredient captions of at least three positions, separately allowing one initial G1 on each. A caption need not name its drawing. The [historical alternatives](../tally-history/README.md) of three herbs suggest five groups with the same separator twice, surrounding three different items. Require certain readings. Compare other whole two-position groups of similar frequency. Check firm gaps, detached labels and passage endings.
+
+Look for one-two-three or three-two-one sets, same outer base and same intervening group each time. Check both divisions and continuous rows. Also check repetitions of the two outer groups either side of other middles including equal counts and reversals. The earlier cohort search already reveals another such middle on 154. Revisit the [two-drinks prediction](../tally/bath.md), testing every admissible introduction. The [old implementation](../tally/bath.py) retains just the longest. Complete the dose series check separately.
+
+Use the current visual book through [corpus.py](../corpus.py), counting G13 whole and storing its free slants, retaining actual tip assignments and pooling only G3 tips for matching.

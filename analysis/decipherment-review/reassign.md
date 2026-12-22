@@ -1,0 +1,18 @@
+# Could we rescue the plant-name test just by changing the picture pairings?
+
+**Only one complete spelling in this sample can be matched anywhere among the 17 candidate herbal pages.** Two different label locations have that spelling. Even with hindsight an assignment using each candidate page at most once could produce at most one hit. This is a property of the two edited texts under fixed search rules. It says nothing decisive about how a medieval reader would divide the ink.
+
+## What I counted
+
+The [earlier list](../plant-precedents/jon/record/tools/s128_p72_label_partner.py) ([published lines 106–125](https://github.com/thisisntjon/voynich/blob/50bf29c733a31eb5b6d17c064131e3479c9060ed/record/tools/s128_p72_label_partner.py#L106-L125)) specifies 18 comparisons. Two source labels have two proposed targets each, and f96v is the target of two different inscriptions. That leaves 16 distinct source locations and 17 target page or panel identifiers. They are selected examples. They do not constitute 18 independent experiments.
+
+I used [the plant team's extracted occurrences](03-plants/recurrence.csv) and [their search definition](03-plants/recurrence.py) after seeing the results. My [script](reassign.py) collapses duplicate source locations and permits every one of the 16 inscriptions to look anywhere within the set of 17 proposed targets, even on an unrelated drawing. The comparison is deliberately too permissive to identify a plant. It sets an upper bound on the benefits of reassigning these labels. [All alternatives](reassign.csv).
+
+- In both editions the only possible match among these pages is the transcription `otoldy` on f48v.9. Its two label locations are f89r1.4 and f99v.2, originally assigned to f57r and f44r. Their common spelling cannot select between them. The 17 target identifiers are all in each 128-page search pool.
+- The result is unchanged if periods and commas are removed from both labels and lines, allowing a label inside a longer group. This variant does not cross lines, uncertainty barriers or interruptions. The strict comparison treats periods and commas alike as boundaries and permits either at a label's internal split.
+- Over all 128 herbal pages, four of 16 source locations in ZL and five in IT have any strict occurrence. Removing gaps gives five and six respectively. Most results could not be rescued even by switching to a completely different herbal page under these rules. Changing the attachment to a different inscription, rewriting an ending, or changing the transcription would be a different test.
+- Two apparent matches on reverse sides were already known. The reverse column groups panels by side of the numbered leaf only. The [earlier attempt](../bouchard-overlap/originals/research/2026-11-17-verso-premiere-ligne/RAPPORT.md) ([original](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-17-verso-premiere-ligne/RAPPORT.md#L1-L9)) failed on ten further comparisons.
+
+## Check the records
+
+Compare [Zandbergen–Landini 3b](../../handoff/sources/ZL3b-n.txt) ([original](https://www.voynich.nu/data/ZL3b-n.txt)), lines 2087, 5786 and 6311, with [Takahashi 2a](../../handoff/sources/IT2a-n.txt) ([original](https://www.voynich.nu/data/IT2a-n.txt)), lines 1280, 3757 and 4102. The two editions inherit related editorial conventions. This is a check of published transcription strings. I did not establish identity of signs, pronunciation or meaning. Independent examination of the photographed marks must be kept separate. The [source register](sources.csv) covers these inputs.

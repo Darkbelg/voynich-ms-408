@@ -1,0 +1,9 @@
+# Additional checks on competing divisions
+
+These are exploratory checks after seeing [the split and exchange design](../../../../analysis/reading-book/evidence/transfer.md), [its scores](../../../../analysis/reading-book/evidence/split.tsv) and [the spacing scores](../../../../analysis/reading-book/evidence/reserve.tsv).
+
+1. Parse [the reading book](../../../../analysis/reading-book/readings.js) independently. Count complete test spans with three successive wide gaps. Measure the effect of knowing the answer is in the dictionary by comparing the published filter with requiring only two known alternatives, with the answer allowed to be unseen. Score the same frequency product and pair rule with all candidate positions available. Count disagreements and overlap.
+2. Remove test anchors. At each position with six readable locations on either side in one straight fragment, look up all three to six location strings ending just before and starting just after it. Use the product of (one plus summed frequencies) for left and right. Compare training frequencies of whole groups between successive wide gaps with frequencies anywhere, and the ratio of these scores. No spacing on the test scan enters the scores. Compare only sites with the same scan and adjacent physical forms, then match the outer pair as well. Test wide vs close, then 13–19 vs 7–12 px inside the doubtful range and inside recorded possible spaces. Count ties half, average comparisons per stratum, then strata per scan. These tests are about spacing.
+3. Check exchanges using integer arithmetic, with explicit controls for same endings and matched tips. Check how the shifted control handles open sites.
+
+Use the same held scans and view exclusions as the final split test. Keep expanded G13 and multiple parts at one location. Pool variants unless specified.

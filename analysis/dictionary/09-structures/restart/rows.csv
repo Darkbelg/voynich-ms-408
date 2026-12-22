@@ -1,0 +1,157 @@
+scan,row,x,y,star,close,prior,same,following,prev_x,prev_y,tall,elaborate,note
+190,4,514,478,538,False,36,613,0,2425,372,N,N,Short loop with downward tail then open curves
+190,5,505,559,538,True,613,0,48,1848,433,Y,N,Joined uprights with single high bar and two lobes
+190,6,528,620,0,False,0,48,23,2461,511,N,N,Dark paired lobes then short slants
+190,7,470,685,0,False,48,23,6,2413,582,N,N,Fine leftward sweep to bent stroke
+190,8,525,751,806,False,23,6,600,2438,670,N,N,Small circle then bent stroke above lower pair
+190,9,518,818,806,True,6,600,35,2455,775,Y,N,Two uprights and high looped bar close under previous line
+190,10,541,875,0,False,600,35,33,1861,848,N,N,Loop with tail and short raised hook
+190,11,526,957,974,True,35,33,28,2426,911,Y,N,Paired stems with upper loops near preceding tail
+190,12,542,1010,974,False,33,28,766,2428,965,N,N,Descending loop followed by shallow joined curves
+190,13,550,1068,0,False,28,766,34,2433,1028,Y,N,Circle and dark bent form before high right loop on paired stems
+190,14,517,1134,1157,True,766,34,15,1695,1107,N,N,Fine sweep with hooked end over lower upright
+190,15,561,1203,1157,False,34,15,942,2427,1177,Y,N,Two stems share one bar with small right loop
+190,16,518,1262,0,False,15,942,,2446,1239,N,N,Long low sweep to bent tip then small loop
+191,4,307,432,400,True,669,29,63,1633,323,Y,N,Two uprights and a high bar with loops
+191,5,326,485,0,False,29,63,34,2273,347,Y,N,Circle and narrow bent stroke then uprights with high right loop
+191,6,327,543,0,False,63,34,689,2239,417,Y,N,Circle then two uprights with upper right loop
+191,7,343,597,646,False,34,689,49,2268,472,Y,N,Downward curl beside high bar joining stems
+191,8,323,659,646,True,689,49,150,1613,574,Y,N,Paired stems with one looped bar under curl
+191,9,342,713,0,False,49,150,49,2253,621,Y,N,Circle then upright pair with short high return
+191,10,339,765,0,False,150,49,38,2152,658,Y,N,Low curl beside paired stems sharing a high bar
+191,11,352,813,0,False,49,38,53,2253,695,N,N,Shallow joined curves then open curves
+191,12,356,857,907,False,38,53,102,2264,768,N,N,Small descending loop close to following line's high bar
+191,13,333,931,907,True,53,102,85,2249,898,Y,Y,Long high parallel bars across same upright
+191,14,361,995,0,False,102,85,50,2200,960,Y,Y,Paired stems crossed high and again at body top
+191,15,378,1037,1098,False,85,50,10,2217,1033,N,N,Short loop with tail over following line's bar
+191,16,353,1103,1098,True,50,10,,2252,1121,Y,N,Two stems and looped bar below tail
+192,4,570,342,397,False,0,629,22,2472,291,N,N,Stacked lobes above next line's bar
+192,5,562,395,397,True,629,22,34,1843,336,Y,N,Paired stems with one looped bar
+192,6,550,469,0,False,22,34,74,2450,375,Y,Y,Tall upright with two short stacked crossing bars
+192,7,553,520,586,False,34,74,60,2438,438,Y,N,Paired stems with single bar and dark right lobe touching next tall form
+192,8,544,596,586,True,74,60,641,2398,544,Y,Y,Long doubled bar on upright just below preceding stems
+192,9,543,644,586,False,60,641,65,2412,640,N,N,Curved lead to bent stroke then short slants
+192,10,559,704,763,False,641,65,49,1831,704,N,N,Short raised hook above joined curves
+192,11,548,762,763,True,65,49,37,2407,767,Y,N,Uprights with short bar and dark right loop
+192,12,558,812,763,False,49,37,49,2423,839,Y,N,Descending stroke then paired stems with high right loop
+192,13,568,863,0,False,37,49,196,2435,918,N,N,Loop with fine falling tail under previous descender
+192,14,571,921,0,False,49,196,52,2423,980,N,N,Paired lobes then small slants
+192,15,537,982,1035,False,196,52,79,2276,1049,N,N,Fine sweep to bent stroke then circle
+192,16,541,1053,1035,True,52,79,,2420,1170,Y,Y,Upright with two bars joining at right loop
+193,4,375,418,446,True,42,890,20,2273,384,N,N,Loop with fine leftward tail just above following pair
+193,5,385,477,446,True,890,20,45,1425,443,Y,N,Two stems with one bar below descending tail
+193,6,393,527,0,False,20,45,261,2295,520,N,N,Small circle then bent stroke
+193,7,394,582,611,True,45,261,70,2270,580,Y,N,Circle then paired stems with right loop
+193,8,369,652,611,False,261,70,92,2054,652,Y,Y,Upright with two long bars joined at right
+193,9,383,703,0,False,70,92,36,2245,713,Y,Y,Short paired stems crossed twice above next loop
+193,10,376,761,788,True,92,36,41,2223,779,Y,N,Paired stems with right loop close to preceding bars
+193,11,367,815,788,True,36,41,3,2279,848,Y,U,Wide single bar with end lobes near width threshold including loops
+193,12,373,874,0,False,41,3,0,2274,899,Y,N,Paired stems with short looped bar
+193,13,389,924,971,False,3,0,43,2312,967,Y,N,Downward curl then paired uprights with high loop
+193,14,355,996,971,True,0,43,65,2315,1075,Y,Y,Long doubled bar under preceding curl
+193,15,377,1046,0,False,43,65,100,2272,1132,N,N,Circle then bent form and short slants
+193,16,347,1109,1155,False,65,100,,2250,1221,N,N,Fine sweep and bent stroke with first stem beyond window
+195,4,315,383,0,False,32,29,827,2198,276,N,N,Broad bent lead followed by short slants
+195,5,311,432,482,False,29,827,16,2201,324,N,N,Fine curved lead with bent end
+195,6,337,479,482,True,827,16,5,1403,432,N,N,Paired lobes then low slants
+195,7,321,537,590,False,16,5,0,2214,434,N,N,Bent stroke then shallow joined curves
+195,8,338,591,590,True,5,0,13,2225,505,N,N,Paired lobes then low slants
+195,9,335,646,692,False,0,13,27,2230,571,N,N,Loop with falling tail followed by shallow joined curves
+195,10,348,704,692,True,13,27,5,2217,628,Y,N,Downward curl then paired stems with right loop
+195,11,351,759,0,False,27,5,59,2203,681,N,N,Paired lobes and raised small hook on curves
+195,12,350,814,873,False,5,59,16,2225,735,N,N,Paired lobes then small hook above shallow curves
+195,13,342,858,873,True,59,16,27,2171,782,N,N,Bar on downward stem at ordinary writing height
+195,14,350,914,873,False,16,27,7,2214,824,N,N,Paired lobes close below preceding descender
+195,15,359,966,0,False,27,7,27,2203,863,N,N,Short raised hook above joined curves
+195,16,356,1014,1047,False,7,27,,2223,936,N,N,Paired lobes above following bar then shallow curves
+196,4,621,373,368,True,52,76,66,2449,297,N,N,Stacked lobes with small slants
+196,5,611,421,463,False,76,66,55,2425,357,Y,N,Descending stem then circle and paired uprights with high right loop
+196,6,633,480,463,True,66,55,44,2435,418,Y,N,Circle then paired stems with short upper bar
+196,7,609,528,584,False,55,44,47,2446,468,Y,N,Descender then circle and paired stems with high right loop
+196,8,609,592,584,True,44,47,45,2457,531,N,N,Small raised hook on joined curves then circle before later pair
+196,9,602,647,584,False,47,45,14,2454,586,N,N,Dark bent form beside small raised hook and shallow curves
+196,10,595,708,725,True,45,14,0,2456,637,N,N,Bent stroke with broad upper curve then slants
+196,11,606,761,725,False,14,0,14,2487,679,N,N,Low descending loop then narrow bent stroke and curves
+196,12,604,817,861,False,0,14,36,2501,737,N,N,Bar on descender at small writing height
+196,13,613,868,861,True,14,36,41,2487,826,N,N,Small hook over joined curves below preceding descender
+196,14,608,914,861,False,36,41,17,2465,900,N,N,Small bar with long downward stem beside circle
+196,15,606,975,993,True,41,17,6,2460,959,N,N,Bent stroke beneath descender then low loop
+196,16,612,1020,993,True,17,6,,2484,1004,Y,N,Descender then circle and short paired stems with high right loop
+197,4,294,425,0,False,358,425,365,1681,350,Y,N,"Descending stem first, then two uprights linked below dark cap"
+197,5,317,512,512,True,425,365,337,1614,425,Y,N,Small oval and two high loops joined at one level
+197,6,317,570,512,False,365,337,288,1674,480,N,N,Low joins and small high curl
+197,7,301,631,0,False,337,288,233,1702,534,Y,N,Twin looped poles joined across upper portion
+197,8,293,694,0,False,288,233,266,1751,600,N,N,Sloping lead into reversed bend
+197,9,268,761,0,False,233,266,738,1806,664,N,N,Long thin lead and low return
+197,10,322,818,865,False,266,738,222,1773,730,N,N,Short loop over crossing slant then low strokes
+197,11,306,890,865,True,738,222,203,1301,800,Y,N,Two high poles with left wedge and right loop
+197,12,317,951,0,False,222,203,194,1817,840,N,N,Small stacked curves and low joins
+197,13,293,1016,0,False,203,194,691,1836,910,N,N,Thin lead and raised rounded bend
+197,14,278,1079,0,False,194,691,184,1845,968,N,N,Fine arcing lead with low curl
+197,15,299,1149,1145,True,691,184,125,1348,1037,Y,Y,Lower hook crosses stem below long upper bar to dark end
+197,16,286,1213,0,False,184,125,,1855,1080,N,N,Fine lead and crooked return followed by oval
+198,4,1021,437,0,False,0,25,21,2454,391,N,N,Slant above low link appears detached
+198,5,980,494,534,False,25,21,642,2429,452,N,N,Thin lead to low curl and slants
+198,6,1001,550,534,True,21,642,56,2433,516,N,N,Curved lead drops to low bend
+198,7,995,622,0,False,642,56,28,1812,598,Y,Y,Lower hooked bar crosses shaft below linked upper loops
+198,8,992,670,0,False,56,28,50,2398,684,N,N,Small oval and low links
+198,9,953,729,0,False,28,50,850,2426,745,N,N,Thin arch then low bend and oval
+198,10,983,790,837,False,50,850,59,2404,805,N,N,"Dark compact loop over short curve, no upright"
+198,11,840,850,837,True,850,59,63,1604,827,Y,N,Paired poles with one link between raised loops
+198,12,843,905,0,False,59,63,68,2395,935,N,N,Faint small curl and low short strokes
+198,13,834,967,0,False,63,68,386,2391,998,N,N,"Small stacked curves, high poles beyond cutoff"
+198,14,794,1028,1072,False,68,386,54,2386,1078,N,N,Faint arc to low bend just above following tall form
+198,15,797,1091,1072,True,386,54,73,2068,1122,Y,Y,"Hook crosses below upper bar, cap close to previous line"
+198,16,799,1144,0,False,54,73,,2400,1181,N,N,Bent lead and short low slants
+199,4,222,435,409,True,0,17,5,2273,423,Y,N,Two shafts connected near dark cap
+199,5,226,487,0,False,17,5,828,2256,473,N,N,"Small oval trailing below, low strokes"
+199,6,205,539,0,False,5,828,10,2268,523,N,N,Thin lead to curled bend and small oval
+199,7,237,587,623,False,828,10,373,1445,570,N,N,"Low link, oval and curved descending end"
+199,8,224,648,623,True,10,373,29,2263,626,Y,Y,"Two long crossings, right loop near tail above"
+199,9,242,695,0,False,373,29,27,1900,696,N,N,Short doubled curve and low links
+199,10,215,758,767,True,29,27,588,2244,749,Y,Y,Lower hooked crossing under bar joining loops
+199,11,250,803,767,False,27,588,50,2246,814,N,N,Small stacked curves then low slants
+199,12,225,847,0,False,588,50,60,1685,872,N,N,Loop with fine leftward tail near next shaft
+199,13,238,908,906,True,50,60,982,2223,961,Y,Y,"Two crossings, upper right partially obscured by black spot"
+199,14,212,962,906,False,60,982,76,2213,1025,N,N,Long low tail from small loop
+199,15,258,1015,0,False,982,76,65,1291,1050,N,N,Low linked shapes then oval
+199,16,239,1096,1098,True,76,65,,2197,1142,Y,Y,Two horizontal levels with lower hook and twin loops
+200,4,408,462,452,True,964,0,29,1502,361,Y,Y,Hook crosses below higher bar to dark loop
+200,5,431,512,452,False,0,29,1118,2466,366,N,N,Short doubled curve and low links
+200,6,424,552,596,False,29,1118,41,2437,428,U,N,"Two short shafts near upper line, rise about one small body, first extends below"
+200,7,413,613,596,True,1118,41,52,1348,528,Y,Y,Hook crosses under short upper link with open loop
+200,8,420,659,596,False,41,52,1001,2425,491,N,N,Oval with fine tail left and low links
+200,9,443,718,0,False,52,1001,46,2414,578,N,N,Dark compact double curl followed by slants
+200,10,420,792,805,True,1001,46,75,1465,683,Y,Y,Two long crossings to dark high end
+200,11,451,846,805,False,46,75,1128,2420,695,N,N,Small oval followed by curved strokes
+200,12,443,895,0,False,75,1128,52,2391,752,N,N,Curving lead and low oval at edge of star range
+200,13,435,956,961,True,1128,52,88,1338,844,Y,Y,Two close crossings to dark high end
+200,14,464,1007,961,False,52,88,118,2414,880,N,N,Short doubled curve and low oval
+200,15,450,1069,0,False,88,118,82,2378,934,N,N,"Curving stacked shape, no pole"
+200,16,462,1122,0,False,118,82,,2348,1007,N,N,Short doubled shape then low slants
+201,4,197,466,474,True,985,985,9,1299,326,Y,Y,Hook crosses tall shaft below high loop and bar
+201,5,233,517,474,False,985,9,51,1299,390,N,N,Bent low strokes with short slants
+201,6,219,571,0,False,9,51,40,2275,444,N,N,"Stem descends to following line, then oval and low links"
+201,7,232,616,677,False,51,40,585,2233,510,N,N,Low join under descending stem above
+201,8,210,682,677,True,40,585,5,2244,562,Y,Y,Lower hook crosses shaft below upper link to small loop
+201,9,228,737,677,False,585,5,0,1699,620,N,N,Small stacked curves and low links
+201,10,219,792,0,False,5,0,934,2279,673,Y,N,Descending shaft then paired poles whose loop meets upper writing
+201,11,231,870,880,True,0,934,9,2284,727,N,N,Compact stacked curves and low slant before black hole
+201,12,224,925,880,False,934,9,51,1350,794,Y,N,Leftward tail and two poles with tops partly lost at hole
+201,13,228,989,0,False,9,51,985,2275,839,Y,N,Descending stem then tall pair with single high link
+201,14,233,1071,1111,False,51,985,42,2233,892,Y,Y,"Thin curved lead, then upright near right edge with two crossings"
+201,15,234,1125,1111,True,985,42,106,1299,967,N,N,"Stem descends to line below, oval and small curls"
+201,16,247,1181,0,False,42,106,,2242,1028,N,N,Low joins touch descending stem from above
+202,4,525,499,0,False,57,30,1023,2446,365,Y,N,Descending stem then tall pair with single link above oval
+202,5,539,554,590,False,30,1023,48,2473,423,N,N,Low links touch descending stem above
+202,6,530,618,590,True,1023,48,37,1480,528,Y,N,Twin poles with single link and curved tops
+202,7,551,671,0,False,48,37,3,2455,532,Y,N,Low curl then two shafts with single high link
+202,8,524,747,747,True,37,3,22,2466,578,Y,Y,Fine lower stroke crosses shaft below upper link
+202,9,558,809,747,False,3,22,341,2500,656,N,N,"Sloping lead into bent return, small oval"
+202,10,576,865,930,False,22,341,13,2481,712,Y,N,Two small shapes then paired poles with high loop
+202,11,569,935,930,True,341,13,0,2162,785,Y,N,Paired long shafts linked once near top
+202,12,586,991,930,False,13,0,1165,2490,848,N,N,Small oval and low links
+202,13,591,1053,0,False,0,1165,5,2503,935,N,N,"Raised curved mark over low links, near star range limit"
+202,14,563,1147,1119,True,1165,5,10,1338,1009,Y,N,Long twin poles linked once near rounded tops
+202,15,576,1200,0,False,5,10,18,2498,1080,N,N,Small oval and low joins
+202,16,580,1255,0,False,10,18,,2493,1142,Y,N,Low curl then two shafts joined near top

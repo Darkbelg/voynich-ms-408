@@ -1,0 +1,28 @@
+# Restricted findings · 17 December 2026
+
+**Both shape predictions meet the registered primary rule and both reverse under the registered adverse rule.** Treat them as fragile observations within the nominated top strips. They do not establish a stable inventory, the number of written units or a reading. The context test has development results only. The picture study stopped without a test. Keep this report and all linked answers out of discovery.
+
+[Procedure and exposure](methods.md) · [Decision table](09/results/decisions.csv) · [Complete audit including exclusions](09/results/audit.csv) · [Independent reproduction](10/independent-score.json) · [Reconciliation](comparison.txt)
+
+## Two tests on overlapping ink
+
+Both faces of all 14 groups are in [the source register](shape/scans.csv). The masked selector classified 1,481 proposals, rejecting 1,109, referring 242 clear and 130 doubtful. The separate judge excluded 240 of 372, including 144 initially clear on small cards. That leaves 105 confirmed and 27 uncertain at the context stage. Failure of the row/support conditions can exclude an otherwise plausible small-card shape. See [reasons](shape/selector/notes.md), [individual context decisions](shape/judge/rims.tsv) and [codes](shape/judge/notes.md). The selector's judgments are screening decisions. They do not compete as votes with the context judge.
+
+|Question|Scored units after union|Primary leaves + / − / 0|Adverse leaves + / − / 0|
+|---|---|---|---|
+|[R · rim on just one side](09/results/R-leaves.csv)|68 right only, 0 left only, 15 both, 3 neither, 45 unclear|9 / 0 / 5 · supports|5 / 6 / 3 · contradicts|
+|[T · two linked uprights after right rim](09/results/T-leaves.csv)|56 success, 22 failure, 41 unclear|8 / 1 / 5 · supports|5 / 7 / 2 · contradicts|
+
+[Signed R units](09/results/R-units.csv) · [Signed T units](09/results/T-units.csv). The primary sign comes from summing +1 or −1 per clear contrast in a leaf, then comparing positive with negative leaves. Both and neither contribute zero to R. Unclear contributes zero in the primary and −1 per eligible unresolved unit in the adverse check. At least four nonzero leaves are required. The adverse check is a bound, not a claim that every ambiguity is a negative observation. Zero can mean no eligible observation, all unresolved or a tie. Neither criterion is a significance test.
+
+The right-side record was locked before the [second task](shape/judge/second.md). Of 132 retained or uncertain contexts, 120 have a clear right rim, including 22 with an unclear left. The other 12 are ineligible for T. [Measurements](shape/judge/uprights.tsv) and [limitations](shape/judge/upright-notes.md) retain ambiguous heights and disputed contacts. T tests a conditional frequency, without a baseline for right rims lacking a wedge.
+
+**Physical grouping matters.** At f105r ([TIFF](../../../../../images/187_105r_1006258.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006258)), the judge marked (1554,940) and (1575,1017) as possibly sharing contested ink for R. Two right-only calls became one unclear unit. For T the uncertain pair is (1351,884) and (1281,947). Opposite outcomes became one unclear. The [two different link decisions](09/results/differences.csv) reflect the different extents judged. [All directed links](09/results/links.csv) include confirmed exclusions, which cannot become trials or join two retained observations. The adjudication rule preserves uncertainty without merging every overlapping crop.
+
+**A counterexample near a success.** At f10r ([TIFF](../../../../../images/021_10r_1006094.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006094)), the judge recorded both rims at [1239,682](shape/judge/03-026.png) and two linked uprights beyond the right rim. At [1237,929](shape/judge/03-048.png) a low open bend at x1296–1315 precedes the taller strokes. The judge recorded a right-only rim but a T failure. The first example permits a cut at either rim or one continuous arrangement. The second shows why looking past intervening ink would answer a different question.
+
+The strongest rival is selection and layout. The [detector](../../../07-combinations/nominate.py) requires ink extending left and constrains two unequal regions below the junction. The masked card extends 25 pixels left and only nine right of the anchor. Even blinded selection may preferentially retain certain neighborhoods. High crowns are excluded, many eligible observations come from few leaves, and a single judge estimates positions close to hard thresholds. The signed majority weights leaves equally but does not eliminate dependency through shared hands or imagery. An independently drawn sample with symmetric clearance controls, a rim-only comparator and a result surviving unresolved cases would strengthen this interpretation. No such adjustment was made.
+
+## Other outcomes
+
+[Independent context calculation](10/README.md) recovered all 48 development summaries. On 222 concordant upper sites in 23 groups, increasing-x squared errors were nearest .23988, layout .24699, distant .24789, copy .25143 and shuffle .25528. Distant did not improve on layout or nearest. The shifted reverse comparison against shuffle alone cannot establish the registered claim. The [frozen development results](../../../08-context/summary.csv) and [recomputed table](10/context-recomputed.csv) are development cross-validation only. [No independent passage limits](context/STOP.md) means no out-of-sample evidence for this test. The [picture decision](09/eligibility.md) has no leaf-level outcome. Ineligibility in either study is not evidence against the underlying possibility.

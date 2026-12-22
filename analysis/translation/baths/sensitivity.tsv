@@ -1,0 +1,7 @@
+criterion	targets	controls	gap_per_thousand	tail	all
+whole	2	0	3.311	32	128
+whole_without_faint_f57r	1	0	1.299	64	128
+trial_bounded	2	0	3.311	32	128
+trial_bounded_strong	0	0	0.0	128	128
+any	12	1	15.173	8	128
+any_except_wormwood_pair	5	1	7.731	8	64

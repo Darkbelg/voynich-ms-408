@@ -1,0 +1,8 @@
+model	n	stars	bits	all_wins	all_ties	all_pairs	controlled_wins	controlled_ties	controlled_pairs
+baseline	171	48	0.413903	1395	0	1477	6	0	11
+closing	171	48	0.403285	1398	0	1477	7	0	11
+opening	171	48	0.407975	1391	0	1477	6	0	11
+both	171	48	0.397504	1396	0	1477	7	0	11
+shorter	171	48	0.389624	1396	0	1477	6	0	11
+longer	171	48	0.40391	1396	0	1477	6	0	11
+positions	171	48	0.411928	1377	0	1477	6	0	11

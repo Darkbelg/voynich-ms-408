@@ -1,0 +1,14 @@
+# Eight small drawings, before searching the large drawings
+
+I used only the requested IDs and the [positions](../../../herbal-index/voynich.tsv) on the ordinary Yale photographs. I checked continuities outside the boxes. The two dictionary sheets, definitions and alternate late key were available from the beginning. I ignored the writing and made no readings. This record precedes the comparison. The assignment's directory name mentioned heads and another filename visible in the directory mentioned a folio. I did not consult those files.
+
+- **F003**. Two bare branched stalks arise from a short red-brown crosspiece. Several irregular curved strands fan to either side beneath it. The pale green haze is also seen beyond other stalks. I see no defined leaf contour around it.
+- **F024**. A stem with curved blunt green blades, three on the left and one down the right. A left spiky tuft traces to its neighbour. I cannot securely follow the right tuft to this stem. Two long curved roots almost enclose a short central stump ending in tiny fingers.
+- **F030**. Bare cut-looking forks and a single rightward green spray with repeated pointed units, narrow at their bases, widened then pointed. Below, two main groups of interleaving swollen sections taper into long thin tails.
+- **F088**. Short bare neck on a compact rounded dark red swelling with five parallel thin extensions. No leaves visible.
+- **F093**. One tall stalk turning into a long bent green blade. Below, two comparatively broad outer parts with fine oblique strokes, and long thin inner strands, one curving back on itself. The right part looks feathered.
+- **F113**. A pale blue fork above a wide low finely hatched arch. Two extensions below with brown patches and pale blue centres cross once and curl apart. I would compare entire connections, since reading the arch alone as a cap could be misleading.
+- **F178**. Three distinct broad, short, toothed blades on diverging stalks, on a short ochre horizontal base with a row of dark fine hanging roots. The red object touching the upper leaf descends from the plant above.
+- **F179**. One large toothed blade with an incision extending far up from the base. One upright stalk into the notch, with a red-brown sideways base bearing teeth or short roots along the underside. Two orange points above descend from another drawing.
+
+**Initial grouping.** F178 and F179 are the closest pair in both presentation and details of the root and leaf margins. Different blade count, depth of notch and rootlet thickness prevent confidently equating them. F003 and F088 both emphasize a reddish root crown with multiple strands and little above. Their crowns, stalks and root spread differ considerably. F024, F030 and F093 all preserve some foliage as well as a conspicuous root. The foliage differs in each. F113 is exceptional. No pair convinces me of identity at species level, and none obviously supplies two separate parts of one plant.

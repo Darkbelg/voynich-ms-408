@@ -1,0 +1,81 @@
+query	mode	tip	large	anchors	sectors	sample	documented	hits	shared	plants	p	adjusted
+G75 G3 G87	index	G3	3		Venus 10	44	1	1	0		1	
+G75 G3 G87	index	G3a	0			44	1	0	0		1	
+G75 G3 G87	index	G3b	0			44	1	0	0		1	
+G75 G3 G87	index	G3u	0			44	1	0	0		1	
+G75 G3 G87	trial	G3	2		Venus 10	44	1	0	0		1	
+G75 G3 G87	trial	G3a	0			44	1	0	0		1	
+G75 G3 G87	trial	G3b	0			44	1	0	0		1	
+G75 G3 G87	trial	G3u	0			44	1	0	0		1	
+G75 G3 G87	opening	G3	41	H040	Venus Mercury Moon 10	44	1	14	1	28	0.45454545454545453	
+G75 G3 G87	opening	G3a	1			44	1	0	0		1	
+G75 G3 G87	opening	G3b	2			44	1	0	0		1	
+G75 G3 G87	opening	G3u	0			44	1	0	0		1	
+G75 G3 G87	window	G3	74	H040 F150	Venus Mercury Moon 10	44	1	26	1	28	0.6363636363636364	
+G75 G3 G87	window	G3a	2			44	1	0	0		1	
+G75 G3 G87	window	G3b	3			44	1	0	0		1	
+G75 G3 G87	window	G3u	0			44	1	0	0		1	
+G75 G3	index	G3	2			44	1	0	0		1	
+G75 G3	index	G3a	0			44	1	0	0		1	
+G75 G3	index	G3b	0			44	1	0	0		1	
+G75 G3	index	G3u	0			44	1	0	0		1	
+G75 G3	trial	G3	0			44	1	0	0		1	
+G75 G3	trial	G3a	0			44	1	0	0		1	
+G75 G3	trial	G3b	0			44	1	0	0		1	
+G75 G3	trial	G3u	0			44	1	0	0		1	
+G75 G3	opening	G3	110	H004 H040 F150 F173	4 Venus Mercury Moon 9 10	44	1	36	1	28	0.9090909090909091	
+G75 G3	opening	G3a	4			44	1	0	0		1	
+G75 G3	opening	G3b	4			44	1	1	0		1	
+G75 G3	opening	G3u	2			44	1	0	0		1	
+G75 G3	window	G3	121	H004 H040 F150 F173	4 Venus Mercury Moon 9 10	44	1	41	1	28	0.9090909090909091	
+G75 G3	window	G3a	8			44	1	1	0		1	
+G75 G3	window	G3b	5			44	1	1	0		1	
+G75 G3	window	G3u	2			44	1	0	0		1	
+G3 G87	index	G3	2	F173		44	1	0	0		1	
+G3 G87	index	G3a	0			44	1	0	0		1	
+G3 G87	index	G3b	0			44	1	0	0		1	
+G3 G87	index	G3u	0			44	1	0	0		1	
+G3 G87	trial	G3	2	F173		44	1	0	0		1	
+G3 G87	trial	G3a	0			44	1	0	0		1	
+G3 G87	trial	G3b	0			44	1	0	0		1	
+G3 G87	trial	G3u	0			44	1	0	0		1	
+G3 G87	opening	G3	87	F150 F173	Venus	44	1	29	0		1	
+G3 G87	opening	G3a	4			44	1	0	0		1	
+G3 G87	opening	G3b	4			44	1	0	0		1	
+G3 G87	opening	G3u	0			44	1	0	0		1	
+G3 G87	window	G3	113	H004 H040 F150 F173	Saturn Venus Mercury Moon 9 10 Mars 12	44	1	40	1	28	0.8181818181818182	
+G3 G87	window	G3a	8			44	1	0	0		1	
+G3 G87	window	G3b	8			44	1	0	0		1	
+G3 G87	window	G3u	0			44	1	0	0		1	
+G75 G3 G87 G13	index	G3	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	index	G3a	0			44	1	0	0		1	
+G75 G3 G87 G13	index	G3b	0			44	1	0	0		1	
+G75 G3 G87 G13	index	G3u	0			44	1	0	0		1	
+G75 G3 G87 G13	trial	G3	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	trial	G3a	0			44	1	0	0		1	
+G75 G3 G87 G13	trial	G3b	0			44	1	0	0		1	
+G75 G3 G87 G13	trial	G3u	0			44	1	0	0		1	
+G75 G3 G87 G13	opening	G3	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	opening	G3a	0			44	1	0	0		1	
+G75 G3 G87 G13	opening	G3b	0			44	1	0	0		1	
+G75 G3 G87 G13	opening	G3u	0			44	1	0	0		1	
+G75 G3 G87 G13	window	G3	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	window	G3a	0			44	1	0	0		1	
+G75 G3 G87 G13	window	G3b	0			44	1	0	0		1	
+G75 G3 G87 G13	window	G3u	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	index	G3	4		Mercury	44	1	3	0		1	
+G75 G3 G87 G64 G75	index	G3a	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	index	G3b	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	index	G3u	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	trial	G3	4		Mercury	44	1	3	0		1	
+G75 G3 G87 G64 G75	trial	G3a	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	trial	G3b	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	trial	G3u	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	opening	G3	4		Mercury	44	1	3	0		1	
+G75 G3 G87 G64 G75	opening	G3a	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	opening	G3b	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	opening	G3u	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	window	G3	12		Mercury	44	1	6	0		1	
+G75 G3 G87 G64 G75	window	G3a	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	window	G3b	0			44	1	0	0		1	
+G75 G3 G87 G64 G75	window	G3u	0			44	1	0	0		1	

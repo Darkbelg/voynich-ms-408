@@ -1,0 +1,41 @@
+mode	scope	start	tip	n	scans	plus	same	minus	other	plus_scans
+index	adjacent	all	free	14	13	2	7	3	2	2
+index	adjacent	all	loop	12	11	3	6	3	0	2
+index	adjacent	all	unspecified	0	0	0	0	0	0	0
+index	adjacent	all	unclear	3	3	1	1	1	0	1
+index	adjacent	all	others on free scans	424	13	107	186	99	32	13
+index	adjacent	same	free	7	7	0	4	3	0	0
+index	adjacent	same	loop	4	4	2	1	1	0	2
+index	adjacent	same	unspecified	0	0	0	0	0	0	0
+index	adjacent	same	unclear	1	1	0	1	0	0	0
+index	adjacent	same	others on free scans	53	6	11	28	11	3	5
+index	nearest	all	free	49	32	11	26	9	3	9
+index	nearest	all	loop	40	25	6	21	11	2	4
+index	nearest	all	unspecified	0	0	0	0	0	0	0
+index	nearest	all	unclear	6	6	3	2	1	0	3
+index	nearest	all	others on free scans	4304	32	904	1992	1087	321	32
+index	nearest	same	free	22	18	7	9	5	1	5
+index	nearest	same	loop	13	11	4	5	4	0	3
+index	nearest	same	unspecified	0	0	0	0	0	0	0
+index	nearest	same	unclear	1	1	0	1	0	0	0
+index	nearest	same	others on free scans	665	17	173	292	151	49	17
+trial	adjacent	all	free	14	13	2	7	3	2	2
+trial	adjacent	all	loop	12	11	3	6	3	0	2
+trial	adjacent	all	unspecified	0	0	0	0	0	0	0
+trial	adjacent	all	unclear	3	3	1	1	1	0	1
+trial	adjacent	all	others on free scans	423	13	107	186	98	32	13
+trial	adjacent	same	free	7	7	0	4	3	0	0
+trial	adjacent	same	loop	4	4	2	1	1	0	2
+trial	adjacent	same	unspecified	0	0	0	0	0	0	0
+trial	adjacent	same	unclear	1	1	0	1	0	0	0
+trial	adjacent	same	others on free scans	54	6	10	29	11	4	5
+trial	nearest	all	free	49	32	11	26	9	3	9
+trial	nearest	all	loop	40	25	6	21	11	2	4
+trial	nearest	all	unspecified	0	0	0	0	0	0	0
+trial	nearest	all	unclear	6	6	3	2	1	0	3
+trial	nearest	all	others on free scans	4300	32	902	1993	1084	321	32
+trial	nearest	same	free	22	18	7	9	5	1	5
+trial	nearest	same	loop	14	11	4	5	4	1	3
+trial	nearest	same	unspecified	0	0	0	0	0	0	0
+trial	nearest	same	unclear	1	1	0	1	0	0	0
+trial	nearest	same	others on free scans	683	17	171	302	157	53	17

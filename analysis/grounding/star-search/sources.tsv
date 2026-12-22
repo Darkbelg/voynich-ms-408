@@ -1,0 +1,515 @@
+site	kind	status	runs	signs	codes	internal	panel	subject
+S6	field	single	12300601	▲■▲★✦□✚	G87 G3 G87 G64 G57 G54 G75		f68r1	
+S10	field	single	12301001	▲★◆●◣✚	G87 G64 G2 G296 G4 G75		f68r1	
+S11	field	single	12301101	▲■◆●★✚	G87 G3 G2 G296 G64 G75		f68r1	
+S12	field	single	12301201	▲△▲✦□✚	G87 G7 G87 G57 G54 G75		f68r1	
+S13	field	single	12301301	◆▲◤✚	G2 G87 G6 G75		f68r1	
+S14	field	single	12301401	▲◣●●✚	G87 G4 G296 G296 G75		f68r1	
+S15	field	single	12301501	✚■◆●▲★✚	G75 G3 G2 G296 G87 G64 G75		f68r1	
+S16	field	single	12301601	▲■◉✚	G87 G3 G5 G75		f68r1	
+S17	field	single	12301701	▲■✚★✚	G87 G3 G75 G64 G75		f68r1	
+S18	field	single	12301801	▲■●▲◈	G87 G3 G296 G87 G63		f68r1	
+S19	field	single	12301901	◤▲◣✚	G6 G87 G4 G75		f68r1	
+S20	field	single	12302001	▲■✚■◆◈	G87 G3 G75 G3 G2 G63		f68r1	
+S21	field	single	12302101	▲■◆★▲	G87 G3 G2 G64 G87		f68r1	
+S22	field	single	12302201	▲■▲□	G87 G3 G87 G54		f68r1	
+S23	field	single	12302301	▲■✚◈	G87 G3 G75 G63		f68r1	
+S24	field	single	12302401	▲□✦◈	G87 G54 G57 G63		f68r1	
+S25	field	single	12302501	▲◣✚	G87 G4 G75		f68r1	
+S26	field	single	12302601	▲△◆●▲◈	G87 G7 G2 G296 G87 G63		f68r1	
+S27	field	single	12302701	▲■▲□	G87 G3 G87 G54		f68r1	
+S28	field	single	12302801	✚■◆★✚	G75 G3 G2 G64 G75		f68r1	
+S29	field	unresolved	12302901	?▲●●▲★◆✚	? G87 G296 G296 G87 G64 G2 G75		f68r1	
+S30	field	single	12303001	✦▼▼▷✦◈	G57 G8 G8 G9 G57 G63		f68r1	
+S31	field	unresolved	12303101	▲?▲□★✚	G87 ? G87 G54 G64 G75		f68r1	
+S32	field	single	12303201	▲◤✚	G87 G6 G75		f68r1	
+S33	field	single	12303301	▲■◉▲◈	G87 G3 G5 G87 G63		f68r1	
+S34	field	divided	12303401 12303402	▲◈ ★✦▼▼▷	G87 G63 G64 G57 G8 G8 G9	possible	f68r1	
+S34.1	field	single	12303401	▲◈	G87 G63		f68r1	
+S34.2	field	single	12303402	★✦▼▼▷	G64 G57 G8 G8 G9		f68r1	
+S35	field	single	12303501	▲■▲◆●★✚	G87 G3 G87 G2 G296 G64 G75		f68r1	
+S36	field	single	12303601	▲■●▲★✚□	G87 G3 G296 G87 G64 G75 G54		f68r1	
+S37	field	divided	12303701 12303702	★▲□ ◆●★✚	G64 G87 G54 G2 G296 G64 G75	possible	f68r1	
+S37.1	field	single	12303701	★▲□	G64 G87 G54		f68r1	
+S37.2	field	single	12303702	◆●★✚	G2 G296 G64 G75		f68r1	
+S55	field	unresolved	12305501	▲??□◤✚	G87 ? ? G54 G6 G75		f68r2	
+S56	field	single	12305601	▲◆▲◈✦	G87 G2 G87 G63 G57		f68r2	
+S57	field	divided	12305701 12305702	◆●▲ ◈▲□	G2 G296 G87 G63 G87 G54	possible	f68r2	
+S57.1	field	single	12305701	◆●▲	G2 G296 G87		f68r2	
+S57.2	field	single	12305702	◈▲□	G63 G87 G54		f68r2	
+S58	field	single	12305801	▲★✦▼▼▷	G87 G64 G57 G8 G8 G9		f68r2	
+S59	field	divided	12305901 12305902	▲□ ◆●●◈●✚	G87 G54 G2 G296 G296 G63 G296 G75	possible	f68r2	
+S59.1	field	single	12305901	▲□	G87 G54		f68r2	
+S59.2	field	single	12305902	◆●●◈●✚	G2 G296 G296 G63 G296 G75		f68r2	
+S60	field	single	12306001	◉★✦◈	G5 G64 G57 G63		f68r2	
+S61	field	single	12306101	★◆▲□	G64 G2 G87 G54		f68r2	
+S62	field	divided	12306201 12306202	■▲★✦◈ ✦▼▼▷✚	G3 G87 G64 G57 G63 G57 G8 G8 G9 G75	possible	f68r2	
+S62.1	field	single	12306201	■▲★✦◈	G3 G87 G64 G57 G63		f68r2	
+S62.2	field	single	12306202	✦▼▼▷✚	G57 G8 G8 G9 G75		f68r2	
+S63	field	single	12306301	▲■◆●▲◈	G87 G3 G2 G296 G87 G63		f68r2	
+S64	field	single	12306401	▲■●▲▲□	G87 G3 G296 G87 G87 G54		f68r2	
+S65	field	single	12306501	▲✚★◆✚	G87 G75 G64 G2 G75		f68r2	
+S66	field	single	12306601	▲■●●●▲★✚	G87 G3 G296 G296 G296 G87 G64 G75		f68r2	
+S67	field	single	12306701	▲■●●●✦□	G87 G3 G296 G296 G296 G57 G54		f68r2	
+S68	field	single	12306801	◆▲★✦◈	G2 G87 G64 G57 G63		f68r2	
+S69	field	divided	12306901 12306902	★◆●▲ ●★✚	G64 G2 G296 G87 G296 G64 G75	possible	f68r2	
+S69.1	field	single	12306901	★◆●▲	G64 G2 G296 G87		f68r2	
+S69.2	field	single	12306902	●★✚	G296 G64 G75		f68r2	
+S70	field	single	12307001	▲■◆●▲★✦◈	G87 G3 G2 G296 G87 G64 G57 G63		f68r2	
+S71	field	divided	12307101 12307102	▲★▼✦◈ ◆●▲□	G87 G64 G8 G57 G63 G2 G296 G87 G54	possible	f68r2	
+S71.1	field	single	12307101	▲★▼✦◈	G87 G64 G8 G57 G63		f68r2	
+S71.2	field	single	12307102	◆●▲□	G2 G296 G87 G54		f68r2	
+S72	field	single	12307201	▲■▲●●▲	G87 G3 G87 G296 G296 G87		f68r2	
+S73	field	single	12307301	▲△◆●▲★✚	G87 G7 G2 G296 G87 G64 G75		f68r2	
+S74	field	single	12307401	◆●▲★✦◈	G2 G296 G87 G64 G57 G63		f68r2	
+S75	field	single	12307501	◉◆✚	G5 G2 G75		f68r2	
+S76	field	single	12307601	▲■▲◉▲□	G87 G3 G87 G5 G87 G54		f68r2	
+S77	field	single	12307701	▲△▲◤▲◈	G87 G7 G87 G6 G87 G63		f68r2	
+S78	field	single	12307801	▲■●●●●▲◈	G87 G3 G296 G296 G296 G296 G87 G63		f68r2	
+R107	wheel	unresolved	12310701	▲■▲??	G87 G3 G87 ? ?		f68r3	
+R108	wheel	single	12310801	▲■▲◈	G87 G3 G87 G63		f68r3	
+R111	wheel	divided	12311101 12311102	◆△✚ ▲■✚	G2 G7 G75 G87 G3 G75	possible	f68r3	
+R111.1	wheel	single	12311101	◆△✚	G2 G7 G75		f68r3	
+R111.2	wheel	single	12311102	▲■✚	G87 G3 G75		f68r3	
+R112	wheel	single	12311201	◆●●◤✚	G2 G296 G296 G6 G75		f68r3	
+R113	wheel	single	12311301	▲■▲□◆✚	G87 G3 G87 G54 G2 G75		f68r3	
+R116	wheel	single	12311601	▲◣◆✦★	G87 G4 G2 G57 G64		f68r3	
+R117	wheel	single	12311701	★▲✦□✦□	G64 G87 G57 G54 G57 G54		f68r3	
+R118	wheel	divided	12311801 12311802	▲■✚ ★▽	G87 G3 G75 G64 G799	possible	f68r3	
+R118.1	wheel	single	12311801	▲■✚	G87 G3 G75		f68r3	
+R118.2	wheel	single	12311802	★▽	G64 G799		f68r3	
+R119	wheel	single	12311901	▲■◆▲★✚	G87 G3 G2 G87 G64 G75		f68r3	
+R122	wheel	single	12312201	★◆▲□★✦✚	G64 G2 G87 G54 G64 G57 G75		f68r3	
+R123	cluster	single	12312301	★▲✦◈▲	G64 G87 G57 G63 G87		f68r3	
+R124	cluster	single	12312401	▲✦□◆●▲□	G87 G57 G54 G2 G296 G87 G54		f68r3	
+V32	paired	divided	12403201 12403301	▲■▲◈●✚ ◈✦◈✚	G87 G3 G87 G63 G296 G75 G63 G57 G63 G75	separate	f68v2	
+V32.1	paired	single	12403201	▲■▲◈●✚	G87 G3 G87 G63 G296 G75		f68v2	
+V32.2	paired	single	12403301	◈✦◈✚	G63 G57 G63 G75		f68v2	
+V36	paired	divided	12403601 12403701	▲■●▲✚◈ ▲◈✦◈✚□✚	G87 G3 G296 G87 G75 G63 G87 G63 G57 G63 G75 G54 G75	separate	f68v2	
+V36.1	paired	single	12403601	▲■●▲✚◈	G87 G3 G296 G87 G75 G63		f68v2	
+V36.2	paired	single	12403701	▲◈✦◈✚□✚	G87 G63 G57 G63 G75 G54 G75		f68v2	
+V40	paired	divided	12404001 12404101	▲■●●★✚ ◆●■✦□	G87 G3 G296 G296 G64 G75 G2 G296 G3 G57 G54	separate	f68v2	
+V40.1	paired	single	12404001	▲■●●★✚	G87 G3 G296 G296 G64 G75		f68v2	
+V40.2	paired	single	12404101	◆●■✦□	G2 G296 G3 G57 G54		f68v2	
+V44	paired	divided	12404401 12404501	✚■●●●◇▲□ ✚◇▲●✚	G75 G3 G296 G296 G296 G1 G87 G54 G75 G1 G87 G296 G75	separate	f68v2	
+V44.1	paired	single	12404401	✚■●●●◇▲□	G75 G3 G296 G296 G296 G1 G87 G54		f68v2	
+V44.2	paired	single	12404501	✚◇▲●✚	G75 G1 G87 G296 G75		f68v2	
+F31	fish	unresolved	12703101	▲■✚?✦□	G87 G3 G75 ? G57 G54		f70v2	
+Z1	zodiac	single	12703301	▲■✚	G87 G3 G75		f70v2	Pisces
+Z2	zodiac	divided	12703401 12703501	▲■✚ ▲★✚	G87 G3 G75 G87 G64 G75	separate	f70v2	Pisces
+Z2.1	zodiac	single	12703401	▲■✚	G87 G3 G75		f70v2	Pisces
+Z2.2	zodiac	single	12703501	▲★✚	G87 G64 G75		f70v2	Pisces
+Z3	zodiac	divided	12703601 12703701	▲■✚ ▲◈	G87 G3 G75 G87 G63	separate	f70v2	Pisces
+Z3.1	zodiac	single	12703601	▲■✚	G87 G3 G75		f70v2	Pisces
+Z3.2	zodiac	single	12703701	▲◈	G87 G63		f70v2	Pisces
+Z4	zodiac	unresolved	12703801	▲■??✚	G87 G3 ? ? G75		f70v2	Pisces
+Z5	zodiac	single	12703901	▲■▲★✚	G87 G3 G87 G64 G75		f70v2	Pisces
+Z6	zodiac	single	12704001	▲■✦□★	G87 G3 G57 G54 G64		f70v2	Pisces
+Z7	zodiac	single	12704101	▲■✦□★✦◈	G87 G3 G57 G54 G64 G57 G63		f70v2	Pisces
+Z8	zodiac	single	12704201	▲■▲★✚	G87 G3 G87 G64 G75		f70v2	Pisces
+Z9	zodiac	divided	12704301 12704302	▲△✚◈ ✦▽	G87 G7 G75 G63 G57 G799	possible	f70v2	Pisces
+Z9.1	zodiac	single	12704301	▲△✚◈	G87 G7 G75 G63		f70v2	Pisces
+Z9.2	zodiac	single	12704302	✦▽	G57 G799		f70v2	Pisces
+Z10	zodiac	single	12704401	◆●■●▲✚	G2 G296 G3 G296 G87 G75		f70v2	Pisces
+Z11	zodiac	single	12704501	▲■✦□✚	G87 G3 G57 G54 G75		f70v2	Pisces
+Z12	zodiac	unresolved	12704601 12704602	▲■✦□ ?◈✦◈	G87 G3 G57 G54 ? G63 G57 G63	possible	f70v2	Pisces
+Z12.1	zodiac	single	12704601	▲■✦□	G87 G3 G57 G54		f70v2	Pisces
+Z12.2	zodiac	unresolved	12704602	?◈✦◈	? G63 G57 G63		f70v2	Pisces
+Z13	zodiac	single	12704701	▲■✦□★✚	G87 G3 G57 G54 G64 G75		f70v2	Pisces
+Z14	zodiac	single	12704801	▲■●▲□✚	G87 G3 G296 G87 G54 G75		f70v2	Pisces
+Z15	zodiac	single	12704901	▲■✚★✚	G87 G3 G75 G64 G75		f70v2	Pisces
+Z16	zodiac	single	12705001	▲■●●◈	G87 G3 G296 G296 G63		f70v2	Pisces
+Z17	zodiac	single	12705101	▲■✦□✦★✚	G87 G3 G57 G54 G57 G64 G75		f70v2	Pisces
+Z18	zodiac	single	12705201	▲■✦★✚	G87 G3 G57 G64 G75		f70v2	Pisces
+Z19	zodiac	single	12705301	▲■●●◈	G87 G3 G296 G296 G63		f70v2	Pisces
+Z20	zodiac	single	12705401	▲■✦★✦□	G87 G3 G57 G64 G57 G54		f70v2	Pisces
+Z21	zodiac	single	12705501	▲■✦□✦◈	G87 G3 G57 G54 G57 G63		f70v2	Pisces
+Z22	zodiac	single	12705601	▲■✦□✦▽	G87 G3 G57 G54 G57 G799		f70v2	Pisces
+Z23	zodiac	single	12705701	★▲□✦◈✦▽	G64 G87 G54 G57 G63 G57 G799		f70v2	Pisces
+Z24	zodiac	single	12705801	▲■✦◈✦▽	G87 G3 G57 G63 G57 G799		f70v2	Pisces
+Z25	zodiac	single	12705901	▲■●▲◈✦□	G87 G3 G296 G87 G63 G57 G54		f70v2	Pisces
+Z26	zodiac	single	12706001	◈✦□▲□◈	G63 G57 G54 G87 G54 G63		f70v2	Pisces
+Z27	zodiac	single	12706101	▲■✦□★✦□	G87 G3 G57 G54 G64 G57 G54		f70v2	Pisces
+Z28	zodiac	single	12706201	✚■▲□✦▼▼▷	G75 G3 G87 G54 G57 G8 G8 G9		f70v2	Pisces
+Z29	zodiac	unresolved	12706301 12706302	??◈ ✦▽	? ? G63 G57 G799	possible	f70v2	Pisces
+Z29.1	zodiac	unresolved	12706301	??◈	? ? G63		f70v2	Pisces
+Z29.2	zodiac	single	12706302	✦▽	G57 G799		f70v2	Pisces
+Z30	zodiac	single	12801901	▲■▲□✚	G87 G3 G87 G54 G75		f70v1	Aries
+Z31	zodiac	divided	12802001 12802002	▲■✦□ ✦▼▼▷	G87 G3 G57 G54 G57 G8 G8 G9	possible	f70v1	Aries
+Z31.1	zodiac	single	12802001	▲■✦□	G87 G3 G57 G54		f70v1	Aries
+Z31.2	zodiac	single	12802002	✦▼▼▷	G57 G8 G8 G9		f70v1	Aries
+Z32	zodiac	divided	12802101 12802102 12802103	▲■●▲ ✦□▲□◈ ✦◈✦□✚	G87 G3 G296 G87 G57 G54 G87 G54 G63 G57 G63 G57 G54 G75	possible | possible	f70v1	Aries
+Z32.1	zodiac	single	12802101	▲■●▲	G87 G3 G296 G87		f70v1	Aries
+Z32.2	zodiac	single	12802102	✦□▲□◈	G57 G54 G87 G54 G63		f70v1	Aries
+Z32.3	zodiac	single	12802103	✦◈✦□✚	G57 G63 G57 G54 G75		f70v1	Aries
+Z33	zodiac	divided	12802201 12802202 12802203 12802204	▲■●▲●●✚ ▲■✦□ ▲■●✚□ ✦◈	G87 G3 G296 G87 G296 G296 G75 G87 G3 G57 G54 G87 G3 G296 G75 G54 G57 G63	clear | possible | possible	f70v1	Aries
+Z33.1	zodiac	single	12802201	▲■●▲●●✚	G87 G3 G296 G87 G296 G296 G75		f70v1	Aries
+Z33.2	zodiac	single	12802202	▲■✦□	G87 G3 G57 G54		f70v1	Aries
+Z33.3	zodiac	single	12802203	▲■●✚□	G87 G3 G296 G75 G54		f70v1	Aries
+Z33.4	zodiac	single	12802204	✦◈	G57 G63		f70v1	Aries
+Z34	zodiac	divided	12802301 12802302	▲■●✦◈ ✦◈✦✚★✚	G87 G3 G296 G57 G63 G57 G63 G57 G75 G64 G75	clear	f70v1	Aries
+Z34.1	zodiac	single	12802301	▲■●✦◈	G87 G3 G296 G57 G63		f70v1	Aries
+Z34.2	zodiac	single	12802302	✦◈✦✚★✚	G57 G63 G57 G75 G64 G75		f70v1	Aries
+Z35	zodiac	divided	12802501 12802502	▲△◆●✚ ◈✦□	G87 G7 G2 G296 G75 G63 G57 G54	clear	f70v1	Aries
+Z35.1	zodiac	single	12802501	▲△◆●✚	G87 G7 G2 G296 G75		f70v1	Aries
+Z35.2	zodiac	single	12802502	◈✦□	G63 G57 G54		f70v1	Aries
+Z36	zodiac	unresolved	12802601 12802602	▲■✦ ■✦▼▼?✦▷	G87 G3 G57 G3 G57 G8 G8 ? G57 G9	possible	f70v1	Aries
+Z36.1	zodiac	single	12802601	▲■✦	G87 G3 G57		f70v1	Aries
+Z36.2	zodiac	unresolved	12802602	■✦▼▼?✦▷	G3 G57 G8 G8 ? G57 G9		f70v1	Aries
+Z37	zodiac	single	12802701	▲■✦□✦□	G87 G3 G57 G54 G57 G54		f70v1	Aries
+Z38	zodiac	single	12802801	▲■✦□✚	G87 G3 G57 G54 G75		f70v1	Aries
+Z39	zodiac	unresolved	12802901	▲✦□◆?▽	G87 G57 G54 G2 ? G799		f70v1	Aries
+Z40	zodiac	single	12803001	▲■●●▲★✦□◈	G87 G3 G296 G296 G87 G64 G57 G54 G63		f70v1	Aries
+Z41	zodiac	single	12803101	▲■▲□◉✚	G87 G3 G87 G54 G5 G75		f70v1	Aries
+Z42	zodiac	single	12803201	▲■◉◉★✚	G87 G3 G5 G5 G64 G75		f70v1	Aries
+Z43	zodiac	divided	12803301 12803302	▲■✦□ ✚△◉✦◈✦□	G87 G3 G57 G54 G75 G7 G5 G57 G63 G57 G54	clear	f70v1	Aries
+Z43.1	zodiac	single	12803301	▲■✦□	G87 G3 G57 G54		f70v1	Aries
+Z43.2	zodiac	single	12803302	✚△◉✦◈✦□	G75 G7 G5 G57 G63 G57 G54		f70v1	Aries
+Z44	zodiac	divided	12803401 12803402 12803403 12803404	▲■✦□◆✚ ■✦◈ ✦▽ ★✚	G87 G3 G57 G54 G2 G75 G3 G57 G63 G57 G799 G64 G75	clear | possible | possible	f70v1	Aries
+Z44.1	zodiac	single	12803401	▲■✦□◆✚	G87 G3 G57 G54 G2 G75		f70v1	Aries
+Z44.2	zodiac	single	12803402	■✦◈	G3 G57 G63		f70v1	Aries
+Z44.3	zodiac	single	12803403	✦▽	G57 G799		f70v1	Aries
+Z44.4	zodiac	single	12803404	★✚	G64 G75		f70v1	Aries
+Z45	zodiac	divided	12902801 12902802	▲■▲□ ◆★✚	G87 G3 G87 G54 G2 G64 G75	possible	f71r	Aries
+Z45.1	zodiac	single	12902801	▲■▲□	G87 G3 G87 G54		f71r	Aries
+Z45.2	zodiac	single	12902802	◆★✚	G2 G64 G75		f71r	Aries
+Z46	zodiac	single	12902901	▲■▲□▲●▼◈✦▽	G87 G3 G87 G54 G87 G296 G8 G63 G57 G799		f71r	Aries
+Z47	zodiac	single	12903001	▲■●●▲□	G87 G3 G296 G296 G87 G54		f71r	Aries
+Z48	zodiac	single	12903101	▲■✦□◆★	G87 G3 G57 G54 G2 G64		f71r	Aries
+Z49	zodiac	divided	12903201 12903202	▲■✦□ ★✦◈	G87 G3 G57 G54 G64 G57 G63	possible	f71r	Aries
+Z49.1	zodiac	single	12903201	▲■✦□	G87 G3 G57 G54		f71r	Aries
+Z49.2	zodiac	single	12903202	★✦◈	G64 G57 G63		f71r	Aries
+Z50	zodiac	single	12903301	▲■●▲✦□★✚	G87 G3 G296 G87 G57 G54 G64 G75		f71r	Aries
+Z51	zodiac	single	12903401	▲■●▲□✦◈	G87 G3 G296 G87 G54 G57 G63		f71r	Aries
+Z52	zodiac	single	12903501	▲■●▲✦□✚	G87 G3 G296 G87 G57 G54 G75		f71r	Aries
+Z53	zodiac	single	12903601	▲■✦□●■✚	G87 G3 G57 G54 G296 G3 G75		f71r	Aries
+Z54	zodiac	single	12903701	▲△✦□◈✦◈	G87 G7 G57 G54 G63 G57 G63		f71r	Aries
+Z55	zodiac	single	12903801	◆●●▼◈✚	G2 G296 G296 G8 G63 G75		f71r	Aries
+Z56	zodiac	divided	12903901 12903902	▲■●▲■●✚ ◈✦◈✚	G87 G3 G296 G87 G3 G296 G75 G63 G57 G63 G75	clear	f71r	Aries
+Z56.1	zodiac	single	12903901	▲■●▲■●✚	G87 G3 G296 G87 G3 G296 G75		f71r	Aries
+Z56.2	zodiac	single	12903902	◈✦◈✚	G63 G57 G63 G75		f71r	Aries
+Z57	zodiac	single	12904001	▲■✦□✦□✚	G87 G3 G57 G54 G57 G54 G75		f71r	Aries
+Z58	zodiac	divided	12904101 12904102	▲■●▲◈ ✦◈✦◈	G87 G3 G296 G87 G63 G57 G63 G57 G63	clear	f71r	Aries
+Z58.1	zodiac	single	12904101	▲■●▲◈	G87 G3 G296 G87 G63		f71r	Aries
+Z58.2	zodiac	single	12904102	✦◈✦◈	G57 G63 G57 G63		f71r	Aries
+Z59	zodiac	single	12904201	▲■□★✦▽	G87 G3 G54 G64 G57 G799		f71r	Aries
+Z60	zodiac	single	13002701	▲■✦□▲★✚	G87 G3 G57 G54 G87 G64 G75		f71v	Taurus
+Z61	zodiac	single	13002801	▲■✦□✦▼▼▷	G87 G3 G57 G54 G57 G8 G8 G9		f71v	Taurus
+Z62	zodiac	divided	13002901 13002902	▲■✦◈ ◉✦◈	G87 G3 G57 G63 G5 G57 G63	possible	f71v	Taurus
+Z62.1	zodiac	single	13002901	▲■✦◈	G87 G3 G57 G63		f71v	Taurus
+Z62.2	zodiac	single	13002902	◉✦◈	G5 G57 G63		f71v	Taurus
+Z63	zodiac	single	13003001	◉▲□◉★✚	G5 G87 G54 G5 G64 G75		f71v	Taurus
+Z64	zodiac	single	13003101	▲△✦◤▲▽	G87 G7 G57 G6 G87 G799		f71v	Taurus
+Z65	zodiac	single	13001001	▲■▲□✦◈	G87 G3 G87 G54 G57 G63		f71v	Taurus
+Z66	zodiac	single	13001101	▲■●●▲★✚	G87 G3 G296 G296 G87 G64 G75		f71v	Taurus
+Z67	zodiac	single	13001201	▲□◤✚	G87 G54 G6 G75		f71v	Taurus
+Z68	zodiac	single	13001301	▲■✦▼▼▷	G87 G3 G57 G8 G8 G9		f71v	Taurus
+Z69	zodiac	single	13001401	▲■✦◈✦▼▼▷	G87 G3 G57 G63 G57 G8 G8 G9		f71v	Taurus
+Z70	zodiac	unresolved	13001501 13001502	?■✦◈ ▲◈✦□✚	? G3 G57 G63 G87 G63 G57 G54 G75	possible	f71v	Taurus
+Z70.1	zodiac	unresolved	13001501	?■✦◈	? G3 G57 G63		f71v	Taurus
+Z70.2	zodiac	single	13001502	▲◈✦□✚	G87 G63 G57 G54 G75		f71v	Taurus
+Z71	zodiac	divided	13001601 13001602	▲△✦□✦◈ ✦▽★✦▷	G87 G7 G57 G54 G57 G63 G57 G799 G64 G57 G9	possible	f71v	Taurus
+Z71.1	zodiac	single	13001601	▲△✦□✦◈	G87 G7 G57 G54 G57 G63		f71v	Taurus
+Z71.2	zodiac	single	13001602	✦▽★✦▷	G57 G799 G64 G57 G9		f71v	Taurus
+Z72	zodiac	divided	13001701 13001702	▲△✦□▲◈ ✦◈	G87 G7 G57 G54 G87 G63 G57 G63	possible	f71v	Taurus
+Z72.1	zodiac	single	13001701	▲△✦□▲◈	G87 G7 G57 G54 G87 G63		f71v	Taurus
+Z72.2	zodiac	single	13001702	✦◈	G57 G63		f71v	Taurus
+Z73	zodiac	divided	13001801 13001802	◆✦◈ ▲◈▲▽	G2 G57 G63 G87 G63 G87 G799	possible	f71v	Taurus
+Z73.1	zodiac	single	13001801	◆✦◈	G2 G57 G63		f71v	Taurus
+Z73.2	zodiac	single	13001802	▲◈▲▽	G87 G63 G87 G799		f71v	Taurus
+Z74	zodiac	single	13001901	◆△✦□✚	G2 G7 G57 G54 G75		f71v	Taurus
+Z75	zodiac	single	13006801	▲■◆▲◉✚	G87 G3 G2 G87 G5 G75		f72r1	Taurus
+Z76	zodiac	single	13006901	▲■◆★✦□	G87 G3 G2 G64 G57 G54		f72r1	Taurus
+Z77	zodiac	divided	13007001 13007002	▲■●●✚ ✦◈✚	G87 G3 G296 G296 G75 G57 G63 G75	possible	f72r1	Taurus
+Z77.1	zodiac	single	13007001	▲■●●✚	G87 G3 G296 G296 G75		f72r1	Taurus
+Z77.2	zodiac	single	13007002	✦◈✚	G57 G63 G75		f72r1	Taurus
+Z78	zodiac	single	13007101	▲■✦▼▷✚	G87 G3 G57 G8 G9 G75		f72r1	Taurus
+Z79	zodiac	single	13007201	▲△✦◈✦□✦◈	G87 G7 G57 G63 G57 G54 G57 G63		f72r1	Taurus
+Z80	zodiac	divided	13004701 13004702	▲✦▼▼▷ ✦◈✦◈✚	G87 G57 G8 G8 G9 G57 G63 G57 G63 G75	possible	f72r1	Taurus
+Z80.1	zodiac	single	13004701	▲✦▼▼▷	G87 G57 G8 G8 G9		f72r1	Taurus
+Z80.2	zodiac	single	13004702	✦◈✦◈✚	G57 G63 G57 G63 G75		f72r1	Taurus
+Z81	zodiac	single	13004801	▲■✦□✦▽	G87 G3 G57 G54 G57 G799		f72r1	Taurus
+Z82	zodiac	single	13004901	✚■✦□◉★✚	G75 G3 G57 G54 G5 G64 G75		f72r1	Taurus
+Z83	zodiac	divided	13005001 13005002	◆✦◈ ✦□▼△	G2 G57 G63 G57 G54 G8 G7	possible	f72r1	Taurus
+Z83.1	zodiac	single	13005001	◆✦◈	G2 G57 G63		f72r1	Taurus
+Z83.2	zodiac	single	13005002	✦□▼△	G57 G54 G8 G7		f72r1	Taurus
+Z84	zodiac	single	13005101	▲■✦◈✦□★✚	G87 G3 G57 G63 G57 G54 G64 G75		f72r1	Taurus
+Z85	zodiac	divided	13005201 13005301	▲■✦▼▼▷ ▲■✦▼▷	G87 G3 G57 G8 G8 G9 G87 G3 G57 G8 G9	separate	f72r1	Taurus
+Z85.1	zodiac	single	13005201	▲■✦▼▼▷	G87 G3 G57 G8 G8 G9		f72r1	Taurus
+Z85.2	zodiac	single	13005301	▲■✦▼▷	G87 G3 G57 G8 G9		f72r1	Taurus
+Z86	zodiac	divided	13005401 13005402	▲■✦□▲△✦◈ ✦▼▼▷✦▽	G87 G3 G57 G54 G87 G7 G57 G63 G57 G8 G8 G9 G57 G799	possible	f72r1	Taurus
+Z86.1	zodiac	single	13005401	▲■✦□▲△✦◈	G87 G3 G57 G54 G87 G7 G57 G63		f72r1	Taurus
+Z86.2	zodiac	single	13005402	✦▼▼▷✦▽	G57 G8 G8 G9 G57 G799		f72r1	Taurus
+Z87	zodiac	divided	13005501 13005502	▲◆▲□ ◉✦◈✦▽	G87 G2 G87 G54 G5 G57 G63 G57 G799	possible	f72r1	Taurus
+Z87.1	zodiac	single	13005501	▲◆▲□	G87 G2 G87 G54		f72r1	Taurus
+Z87.2	zodiac	single	13005502	◉✦◈✦▽	G5 G57 G63 G57 G799		f72r1	Taurus
+Z88	zodiac	single	13005601	▲◉▲★▲★✚	G87 G5 G87 G64 G87 G64 G75		f72r1	Taurus
+Z89	zodiac	divided	13005701 13005702	◆★✦▼▼◈ ★✦▼▷✚	G2 G64 G57 G8 G8 G63 G64 G57 G8 G9 G75	possible	f72r1	Taurus
+Z89.1	zodiac	single	13005701	◆★✦▼▼◈	G2 G64 G57 G8 G8 G63		f72r1	Taurus
+Z89.2	zodiac	single	13005702	★✦▼▷✚	G64 G57 G8 G9 G75		f72r1	Taurus
+Z90	zodiac	single	13012501	◈✦□✦□	G63 G57 G54 G57 G54		f72r2	Gemini
+Z91	zodiac	single	13012601	▲■✦▼□	G87 G3 G57 G8 G54		f72r2	Gemini
+Z92	zodiac	single	13012701	▲■✦□◉✚	G87 G3 G57 G54 G5 G75		f72r2	Gemini
+Z93	zodiac	single	13012801	▲■✦□★✚	G87 G3 G57 G54 G64 G75		f72r2	Gemini
+Z94	zodiac	unresolved	13012901	◆?◈✦◈	G2 ? G63 G57 G63		f72r2	Gemini
+Z95	zodiac	single	13013001	▲■✦▼□	G87 G3 G57 G8 G54		f72r2	Gemini
+Z96	zodiac	single	13013101	✦▼▷✦□✦	G57 G8 G9 G57 G54 G57		f72r2	Gemini
+Z97	zodiac	single	13013201	▲■✦◈◆✦▽	G87 G3 G57 G63 G2 G57 G799		f72r2	Gemini
+Z98	zodiac	single	13013301	▲■✦□	G87 G3 G57 G54		f72r2	Gemini
+Z99	zodiac	single	13009601	▲■✦□	G87 G3 G57 G54		f72r2	Gemini
+Z100	zodiac	single	13009701	▲■✦□✚	G87 G3 G57 G54 G75		f72r2	Gemini
+Z101	zodiac	single	13009801	▲■✦□	G87 G3 G57 G54		f72r2	Gemini
+Z102	zodiac	divided	13009901 13009902	▲■●●✚ ✦◈✚	G87 G3 G296 G296 G75 G57 G63 G75	clear	f72r2	Gemini
+Z102.1	zodiac	single	13009901	▲■●●✚	G87 G3 G296 G296 G75		f72r2	Gemini
+Z102.2	zodiac	single	13009902	✦◈✚	G57 G63 G75		f72r2	Gemini
+Z103	zodiac	single	13010001	▲■●●✦◈✚	G87 G3 G296 G296 G57 G63 G75		f72r2	Gemini
+Z104	zodiac	divided	13010101 13010102	▲■✦▼▷ ★✚	G87 G3 G57 G8 G9 G64 G75	possible	f72r2	Gemini
+Z104.1	zodiac	single	13010101	▲■✦▼▷	G87 G3 G57 G8 G9		f72r2	Gemini
+Z104.2	zodiac	single	13010102	★✚	G64 G75		f72r2	Gemini
+Z105	zodiac	single	13010201	▲■✦▼▷◆✦▽	G87 G3 G57 G8 G9 G2 G57 G799		f72r2	Gemini
+Z106	zodiac	single	13010301	▲■●✦□	G87 G3 G296 G57 G54		f72r2	Gemini
+Z107	zodiac	unresolved	13010401	▲■✦◈?	G87 G3 G57 G63 ?		f72r2	Gemini
+Z108	zodiac	unresolved	13010501	▲■▼?✚	G87 G3 G8 ? G75		f72r2	Gemini
+Z109	zodiac	single	13010601	▲◈✦◈✚	G87 G63 G57 G63 G75		f72r2	Gemini
+Z110	zodiac	no writing indexed					f72r2	Gemini
+Z111	zodiac	single	13010701	▲■✚★	G87 G3 G75 G64		f72r2	Gemini
+Z112	zodiac	single	13010801	▲■✦□✦▽	G87 G3 G57 G54 G57 G799		f72r2	Gemini
+Z113	zodiac	single	13010901	▲■✦◈✦□★✚	G87 G3 G57 G63 G57 G54 G64 G75		f72r2	Gemini
+Z114	zodiac	single	13011001	▲■✦□✦◈	G87 G3 G57 G54 G57 G63		f72r2	Gemini
+Z115	zodiac	single	13008001	▲△◆★▲★✚	G87 G7 G2 G64 G87 G64 G75		f72r2	Gemini
+Z116	zodiac	single	13008101	▲■□✦▼◈★✚	G87 G3 G54 G57 G8 G63 G64 G75		f72r2	Gemini
+Z117	zodiac	single	13008201	▲■✦◈✦▽	G87 G3 G57 G63 G57 G799		f72r2	Gemini
+Z118	zodiac	single	13008301	▲■✦▼◈✚	G87 G3 G57 G8 G63 G75		f72r2	Gemini
+Z119	zodiac	single	13008401	▲■●▲□✦◈	G87 G3 G296 G87 G54 G57 G63		f72r2	Gemini
+Z120	zodiac	single	13021801	✚△✦◈✚	G75 G7 G57 G63 G75		f72r3	Cancer
+Z121	zodiac	divided	13021901 13021902	▲◈✦▼▼▷ ✦□	G87 G63 G57 G8 G8 G9 G57 G54	possible	f72r3	Cancer
+Z121.1	zodiac	single	13021901	▲◈✦▼▼▷	G87 G63 G57 G8 G8 G9		f72r3	Cancer
+Z121.2	zodiac	single	13021902	✦□	G57 G54		f72r3	Cancer
+Z122	zodiac	divided	13022001 13022002	✚■▲✦◈ ◉✦▼◈	G75 G3 G87 G57 G63 G5 G57 G8 G63	possible	f72r3	Cancer
+Z122.1	zodiac	single	13022001	✚■▲✦◈	G75 G3 G87 G57 G63		f72r3	Cancer
+Z122.2	zodiac	single	13022002	◉✦▼◈	G5 G57 G8 G63		f72r3	Cancer
+Z123	zodiac	single	13022101	▲◣▲	G87 G4 G87		f72r3	Cancer
+Z124	zodiac	single	13022201	▲◈✦□	G87 G63 G57 G54		f72r3	Cancer
+Z125	zodiac	single	13022301	▲□●■✦□	G87 G54 G296 G3 G57 G54		f72r3	Cancer
+Z126	zodiac	single	13022401	▲△✦□✦□	G87 G7 G57 G54 G57 G54		f72r3	Cancer
+Z127	zodiac	single	13019201	✚■✦▼▷✦□	G75 G3 G57 G8 G9 G57 G54		f72r3	Cancer
+Z128	zodiac	divided	13019301 13019302	▲●●●◈ ✦▼▼▷	G87 G296 G296 G296 G63 G57 G8 G8 G9	possible	f72r3	Cancer
+Z128.1	zodiac	single	13019301	▲●●●◈	G87 G296 G296 G296 G63		f72r3	Cancer
+Z128.2	zodiac	single	13019302	✦▼▼▷	G57 G8 G8 G9		f72r3	Cancer
+Z129	zodiac	unresolved	13019401	▲?✚	G87 ? G75		f72r3	Cancer
+Z130	zodiac	unresolved	13019501 13019502	▲?●✚ △✦★✚	G87 ? G296 G75 G7 G57 G64 G75	possible^	f72r3	Cancer
+Z130.1	zodiac	unresolved	13019501	▲?●✚	G87 ? G296 G75		f72r3	Cancer
+Z130.2	zodiac	single	13019502	△✦★✚	G7 G57 G64 G75		f72r3	Cancer
+Z131	zodiac	unresolved	13019601 13019701 13019702	▲△?? ▲ ●●●◈✦□✚	G87 G7 ? ? G87 G296 G296 G296 G63 G57 G54 G75	separate | possible	f72r3	Cancer
+Z131.1	zodiac	unresolved	13019601	▲△??	G87 G7 ? ?		f72r3	Cancer
+Z131.2	zodiac	single	13019701	▲	G87		f72r3	Cancer
+Z131.3	zodiac	single	13019702	●●●◈✦□✚	G296 G296 G296 G63 G57 G54 G75		f72r3	Cancer
+Z132	zodiac	unresolved	13019801 13019802 13019901	✚■✦▼▷ ✦▼▼▷ ?▼◈✦□	G75 G3 G57 G8 G9 G57 G8 G8 G9 ? G8 G63 G57 G54	possible | separate	f72r3	Cancer
+Z132.1	zodiac	single	13019801	✚■✦▼▷	G75 G3 G57 G8 G9		f72r3	Cancer
+Z132.2	zodiac	single	13019802	✦▼▼▷	G57 G8 G8 G9		f72r3	Cancer
+Z132.3	zodiac	unresolved	13019901	?▼◈✦□	? G8 G63 G57 G54		f72r3	Cancer
+Z133	zodiac	unresolved	13020001	▲■✦□✦▼?	G87 G3 G57 G54 G57 G8 ?		f72r3	Cancer
+Z134	zodiac	unresolved	13020101	▲◈✦◈?	G87 G63 G57 G63 ?		f72r3	Cancer
+Z135	zodiac	unresolved	13020201 13020202	▲□✦▼▼▷ ▲□✦▼◣?	G87 G54 G57 G8 G8 G9 G87 G54 G57 G8 G4 ?	clear	f72r3	Cancer
+Z135.1	zodiac	single	13020201	▲□✦▼▼▷	G87 G54 G57 G8 G8 G9		f72r3	Cancer
+Z135.2	zodiac	unresolved	13020202	▲□✦▼◣?	G87 G54 G57 G8 G4 ?		f72r3	Cancer
+Z136	zodiac	divided	13020301 13020302	▲□△◉●▲◈ ✦□	G87 G54 G7 G5 G296 G87 G63 G57 G54	possible	f72r3	Cancer
+Z136.1	zodiac	single	13020301	▲□△◉●▲◈	G87 G54 G7 G5 G296 G87 G63		f72r3	Cancer
+Z136.2	zodiac	single	13020302	✦□	G57 G54		f72r3	Cancer
+Z137	zodiac	divided	13020401 13020402	▲◈✦□ ■✦▽	G87 G63 G57 G54 G3 G57 G799	possible	f72r3	Cancer
+Z137.1	zodiac	single	13020401	▲◈✦□	G87 G63 G57 G54		f72r3	Cancer
+Z137.2	zodiac	single	13020402	■✦▽	G3 G57 G799		f72r3	Cancer
+Z138	zodiac	divided	13015901 13015902	▲◈✦▼▼▷ ✦▽	G87 G63 G57 G8 G8 G9 G57 G799	possible	f72r3	Cancer
+Z138.1	zodiac	single	13015901	▲◈✦▼▼▷	G87 G63 G57 G8 G8 G9		f72r3	Cancer
+Z138.2	zodiac	single	13015902	✦▽	G57 G799		f72r3	Cancer
+Z139	zodiac	unresolved	13016001	▲◈✦◈◉●?	G87 G63 G57 G63 G5 G296 ?		f72r3	Cancer
+Z140	zodiac	single	13016101	▲■▲◈✦▼▼▼▷	G87 G3 G87 G63 G57 G8 G8 G8 G9		f72r3	Cancer
+Z141	zodiac	unresolved	13016201 13016202 13016203 13016204	▲△✦▼▼▼▷ ✦▼▷ ✦□ ?●●◈	G87 G7 G57 G8 G8 G8 G9 G57 G8 G9 G57 G54 ? G296 G296 G63	possible | possible | possible	f72r3	Cancer
+Z141.1	zodiac	single	13016201	▲△✦▼▼▼▷	G87 G7 G57 G8 G8 G8 G9		f72r3	Cancer
+Z141.2	zodiac	single	13016202	✦▼▷	G57 G8 G9		f72r3	Cancer
+Z141.3	zodiac	single	13016203	✦□	G57 G54		f72r3	Cancer
+Z141.4	zodiac	unresolved	13016204	?●●◈	? G296 G296 G63		f72r3	Cancer
+Z142	zodiac	divided	13016301 13016302 13016303	✚△✦▼▼▷ ✦□ ✦□✚	G75 G7 G57 G8 G8 G9 G57 G54 G57 G54 G75	clear | possible	f72r3	Cancer
+Z142.1	zodiac	single	13016301	✚△✦▼▼▷	G75 G7 G57 G8 G8 G9		f72r3	Cancer
+Z142.2	zodiac	single	13016302	✦□	G57 G54		f72r3	Cancer
+Z142.3	zodiac	single	13016303	✦□✚	G57 G54 G75		f72r3	Cancer
+Z143	zodiac	divided	13016401 13016402	▲■●●✚ ★✦▼▼▷	G87 G3 G296 G296 G75 G64 G57 G8 G8 G9	possible	f72r3	Cancer
+Z143.1	zodiac	single	13016401	▲■●●✚	G87 G3 G296 G296 G75		f72r3	Cancer
+Z143.2	zodiac	single	13016402	★✦▼▼▷	G64 G57 G8 G8 G9		f72r3	Cancer
+Z144	zodiac	single	13016501	▲●●▲★✦▼▼▷	G87 G296 G296 G87 G64 G57 G8 G8 G9		f72r3	Cancer
+Z145	zodiac	single	13016601	▲△◉▲□★✚	G87 G7 G5 G87 G54 G64 G75		f72r3	Cancer
+Z146	zodiac	divided	13016701 13016801	▲△▲●✚ ▲■✦▼▼▷	G87 G7 G87 G296 G75 G87 G3 G57 G8 G8 G9	separate	f72r3	Cancer
+Z146.1	zodiac	single	13016701	▲△▲●✚	G87 G7 G87 G296 G75		f72r3	Cancer
+Z146.2	zodiac	single	13016801	▲■✦▼▼▷	G87 G3 G57 G8 G8 G9		f72r3	Cancer
+Z147	zodiac	single	13016901	✚■✦□✦▼▷▲□	G75 G3 G57 G54 G57 G8 G9 G87 G54		f72r3	Cancer
+Z148	zodiac	divided	13017001 13017002	▲□■✦□ ✦▼▼▷	G87 G54 G3 G57 G54 G57 G8 G8 G9	possible	f72r3	Cancer
+Z148.1	zodiac	single	13017001	▲□■✦□	G87 G54 G3 G57 G54		f72r3	Cancer
+Z148.2	zodiac	single	13017002	✦▼▼▷	G57 G8 G8 G9		f72r3	Cancer
+Z149	zodiac	single	13015801	▲□✦□◈✚	G87 G54 G57 G54 G63 G75		f72r3	Cancer
+Z150	zodiac	single	13102401	▲■●✚	G87 G3 G296 G75		f72v3	Leo
+Z151	zodiac	single	13102501	▲■◆●▲★✚	G87 G3 G2 G296 G87 G64 G75		f72v3	Leo
+Z152	zodiac	unresolved	13102601 13102602	▲■✚ ●●??	G87 G3 G75 G296 G296 ? ?	possible	f72v3	Leo
+Z152.1	zodiac	single	13102601	▲■✚	G87 G3 G75		f72v3	Leo
+Z152.2	zodiac	unresolved	13102602	●●??	G296 G296 ? ?		f72v3	Leo
+Z153	zodiac	unresolved	13102701	◉▲?✦▼▼▷	G5 G87 ? G57 G8 G8 G9		f72v3	Leo
+Z154	zodiac	single	13102801	▲■✦□✚	G87 G3 G57 G54 G75		f72v3	Leo
+Z155	zodiac	unresolved	13102901	▲■●✦□?	G87 G3 G296 G57 G54 ?		f72v3	Leo
+Z156	zodiac	unresolved	13103001	▲△✦□✦□?	G87 G7 G57 G54 G57 G54 ?		f72v3	Leo
+Z157	zodiac	unresolved	13103101	✦◈?▼▼□	G57 G63 ? G8 G8 G54		f72v3	Leo
+Z158	zodiac	single	13103201	▲●△◆✚	G87 G296 G7 G2 G75		f72v3	Leo
+Z159	zodiac	unresolved	13103301 13103302	★✦▼▼▷ ◆?△	G64 G57 G8 G8 G9 G2 ? G7	possible	f72v3	Leo
+Z159.1	zodiac	single	13103301	★✦▼▼▷	G64 G57 G8 G8 G9		f72v3	Leo
+Z159.2	zodiac	unresolved	13103302	◆?△	G2 ? G7		f72v3	Leo
+Z160	zodiac	unresolved	13103401 13103402	▲■●●✚ ★???	G87 G3 G296 G296 G75 G64 ? ? ?	clear	f72v3	Leo
+Z160.1	zodiac	single	13103401	▲■●●✚	G87 G3 G296 G296 G75		f72v3	Leo
+Z160.2	zodiac	unresolved	13103402	★???	G64 ? ? ?		f72v3	Leo
+Z161	zodiac	unresolved	13103501	?????	? ? ? ? ?		f72v3	Leo
+Z162	zodiac	unresolved	13103601	▲■●?▲?	G87 G3 G296 ? G87 ?		f72v3	Leo
+Z163	zodiac	unresolved	13103701	▲■✦?✚	G87 G3 G57 ? G75		f72v3	Leo
+Z164	zodiac	single	13103801	▲■✦□★✚	G87 G3 G57 G54 G64 G75		f72v3	Leo
+Z165	zodiac	unresolved	13103901	▲?●▲□?	G87 ? G296 G87 G54 ?		f72v3	Leo
+Z166	zodiac	unresolved	13104001	▲????	G87 ? ? ? ?		f72v3	Leo
+Z167	zodiac	single	13104101	▲◈◆✚	G87 G63 G2 G75		f72v3	Leo
+Z168	zodiac	unresolved	13104201	?■✦▼?	? G3 G57 G8 ?		f72v3	Leo
+Z169	zodiac	single	13106001	▲■✚	G87 G3 G75		f72v3	Leo
+Z170	zodiac	single	13106101	◆●◣●✚	G2 G296 G4 G296 G75		f72v3	Leo
+Z171	zodiac	unresolved	13106201	?▲□✚	? G87 G54 G75		f72v3	Leo
+Z172	zodiac	single	13106301	▲●●●★✚	G87 G296 G296 G296 G64 G75		f72v3	Leo
+Z173	zodiac	divided	13106401 13106402	▲★✦▼▼▷ ✦◈	G87 G64 G57 G8 G8 G9 G57 G63	possible	f72v3	Leo
+Z173.1	zodiac	single	13106401	▲★✦▼▼▷	G87 G64 G57 G8 G8 G9		f72v3	Leo
+Z173.2	zodiac	single	13106402	✦◈	G57 G63		f72v3	Leo
+Z174	zodiac	unresolved	13106501	??✦□✚	? ? G57 G54 G75		f72v3	Leo
+Z175	zodiac	unresolved	13106601 13106602	▲?? ??▷	G87 ? ? ? ? G9	possible	f72v3	Leo
+Z175.1	zodiac	unresolved	13106601	▲??	G87 ? ?		f72v3	Leo
+Z175.2	zodiac	unresolved	13106602	??▷	? ? G9		f72v3	Leo
+Z176	zodiac	unresolved	13106701	▲■●●★?	G87 G3 G296 G296 G64 ?		f72v3	Leo
+Z177	zodiac	unresolved	13106801	?????	? ? ? ? ?		f72v3	Leo
+Z178	zodiac	unresolved	13106901	?????	? ? ? ? ?		f72v3	Leo
+Z179	zodiac	unresolved	13107001 13107002	▲■✦□✚ ?	G87 G3 G57 G54 G75 ?	possible	f72v3	Leo
+Z179.1	zodiac	single	13107001	▲■✦□✚	G87 G3 G57 G54 G75		f72v3	Leo
+Z179.2	zodiac	unresolved	13107002	?	?		f72v3	Leo
+Z180	zodiac	single	13107101	◆●□●●✚	G2 G296 G54 G296 G296 G75		f72v3	Leo
+Z181	zodiac	single	13110401	▲■◆▲◈▽	G87 G3 G2 G87 G63 G799		f72v2	Virgo
+Z182	zodiac	single	13110501	✦▼□▲▼▽	G57 G8 G54 G87 G8 G799		f72v2	Virgo
+Z183	zodiac	single	13110601	▲◆□✚	G87 G2 G54 G75		f72v2	Virgo
+Z184	zodiac	single	13110701	▲■●●▲□✚	G87 G3 G296 G296 G87 G54 G75		f72v2	Virgo
+Z185	zodiac	unresolved	13110801	◆▲???	G2 G87 ? ? ?		f72v2	Virgo
+Z186	zodiac	unresolved	13110901	?????	? ? ? ? ?		f72v2	Virgo
+Z187	zodiac	single	13111001	▲◉▲●■✚	G87 G5 G87 G296 G3 G75		f72v2	Virgo
+Z188	zodiac	single	13111101	▲■◆▲□✚	G87 G3 G2 G87 G54 G75		f72v2	Virgo
+Z189	zodiac	single	13111201	▲△◆□✚●★	G87 G7 G2 G54 G75 G296 G64		f72v2	Virgo
+Z190	zodiac	single	13111301	▲■◆●✦★	G87 G3 G2 G296 G57 G64		f72v2	Virgo
+Z191	zodiac	single	13111401	✚■◆▲★✚	G75 G3 G2 G87 G64 G75		f72v2	Virgo
+Z192	zodiac	single	13111501	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f72v2	Virgo
+Z193	zodiac	single	13111601	▲■●▲□★✚	G87 G3 G296 G87 G54 G64 G75		f72v2	Virgo
+Z194	zodiac	single	13111701	▲■◆▲□	G87 G3 G2 G87 G54		f72v2	Virgo
+Z195	zodiac	unresolved	13111801	▲△◆?▲▽	G87 G7 G2 ? G87 G799		f72v2	Virgo
+Z196	zodiac	single	13111901	◆▲□▲✚	G2 G87 G54 G87 G75		f72v2	Virgo
+Z197	zodiac	single	13112001	▲◆★●✚	G87 G2 G64 G296 G75		f72v2	Virgo
+Z198	zodiac	single	13112101	●●●▲★✦▼▼▷	G296 G296 G296 G87 G64 G57 G8 G8 G9		f72v2	Virgo
+Z199	zodiac	single	13113601	▲●△●▲□	G87 G296 G7 G296 G87 G54		f72v2	Virgo
+Z200	zodiac	single	13113701	▲●●★✚	G87 G296 G296 G64 G75		f72v2	Virgo
+Z201	zodiac	single	13113801	▲△✦□★✚	G87 G7 G57 G54 G64 G75		f72v2	Virgo
+Z202	zodiac	single	13113901	▲■●●▲▽	G87 G3 G296 G296 G87 G799		f72v2	Virgo
+Z203	zodiac	single	13114001	▲●■✦□	G87 G296 G3 G57 G54		f72v2	Virgo
+Z204	zodiac	single	13114101	▲●●□✦□✚	G87 G296 G296 G54 G57 G54 G75		f72v2	Virgo
+Z205	zodiac	unresolved	13114201	◆●▲?	G2 G296 G87 ?		f72v2	Virgo
+Z206	zodiac	single	13114301	▲△◆●✚	G87 G7 G2 G296 G75		f72v2	Virgo
+Z207	zodiac	single	13114401	✚■◆★✚	G75 G3 G2 G64 G75		f72v2	Virgo
+Z208	zodiac	unresolved	13114501	▲?✦▼▼▷??	G87 ? G57 G8 G8 G9 ? ?		f72v2	Virgo
+Z209	zodiac	unresolved	13114601	▲■✦□??	G87 G3 G57 G54 ? ?		f72v2	Virgo
+Z210	zodiac	unresolved	13114701	▲△✦▼??	G87 G7 G57 G8 ? ?		f72v2	Virgo
+Z211	zodiac	single	13203301	▲■●●✦	G87 G3 G296 G296 G57		f72v1	Libra
+Z212	zodiac	single	13203401	▲▼▼▷✚	G87 G8 G8 G9 G75		f72v1	Libra
+Z213	zodiac	single	13203501	▲●●✚	G87 G296 G296 G75		f72v1	Libra
+Z214	zodiac	single	13203601	▲■●●□✚	G87 G3 G296 G296 G54 G75		f72v1	Libra
+Z215	zodiac	unresolved	13203701	✚△✦?	G75 G7 G57 ?		f72v1	Libra
+Z216	zodiac	single	13203801	▲■✦□✦▼	G87 G3 G57 G54 G57 G8		f72v1	Libra
+Z217	zodiac	single	13203901	▲●●▲★✚	G87 G296 G296 G87 G64 G75		f72v1	Libra
+Z218	zodiac	unresolved	13204001	▲■●▲?	G87 G3 G296 G87 ?		f72v1	Libra
+Z219	zodiac	unresolved	13204101	▲●●▲?	G87 G296 G296 G87 ?		f72v1	Libra
+Z220	zodiac	single	13204201	▲■✦★✚	G87 G3 G57 G64 G75		f72v1	Libra
+Z221	zodiac	single	13204301	▲●●●◈	G87 G296 G296 G296 G63		f72v1	Libra
+Z222	zodiac	unresolved	13204401	▲◤◉?	G87 G6 G5 ?		f72v1	Libra
+Z223	zodiac	single	13204501	▲●●◈	G87 G296 G296 G63		f72v1	Libra
+Z224	zodiac	unresolved	13204601	▲■●●▲□?	G87 G3 G296 G296 G87 G54 ?		f72v1	Libra
+Z225	zodiac	unresolved	13204701	▲??□	G87 ? ? G54		f72v1	Libra
+Z226	zodiac	single	13204801	✦▼▼▷▲★	G57 G8 G8 G9 G87 G64		f72v1	Libra
+Z227	zodiac	single	13204901	▲★✦★✚	G87 G64 G57 G64 G75		f72v1	Libra
+Z228	zodiac	single	13205001	▲■●▲★	G87 G3 G296 G87 G64		f72v1	Libra
+Z229	zodiac	unresolved	13205101	▲■●▲?	G87 G3 G296 G87 ?		f72v1	Libra
+Z230	zodiac	single	13205201	▲■●●▲★✚	G87 G3 G296 G296 G87 G64 G75		f72v1	Libra
+Z231	zodiac	single	13205301	▲■✦□	G87 G3 G57 G54		f72v1	Libra
+Z232	zodiac	single	13205401	▲■✦□✚	G87 G3 G57 G54 G75		f72v1	Libra
+Z233	zodiac	single	13205501	▲●●●▲◈	G87 G296 G296 G296 G87 G63		f72v1	Libra
+Z234	zodiac	divided	13205601 13215601	▲■●▲▼✚ △	G87 G3 G296 G87 G8 G75 G7	separate	f72v1	Libra
+Z234.1	zodiac	single	13205601	▲■●▲▼✚	G87 G3 G296 G87 G8 G75		f72v1	Libra
+Z234.2	zodiac	single	13215601	△	G7		f72v1	Libra
+Z235	zodiac	unresolved	13205701	??▲●△✚	? ? G87 G296 G7 G75		f72v1	Libra
+Z236	zodiac	single	13205801	✚■●★✚	G75 G3 G296 G64 G75		f72v1	Libra
+Z237	zodiac	single	13205901	▲●●▲■✚	G87 G296 G296 G87 G3 G75		f72v1	Libra
+Z238	zodiac	unresolved	13206001	▲◣?	G87 G4 ?		f72v1	Libra
+Z239	zodiac	single	13206101	▲■●▲□✚	G87 G3 G296 G87 G54 G75		f72v1	Libra
+Z240	zodiac	single	13206201	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f72v1	Libra
+Z241	zodiac	single	13302601	▲■✦□✚	G87 G3 G57 G54 G75		f73r	Scorpio
+Z242	zodiac	single	13302701	◆▲◣✚	G2 G87 G4 G75		f73r	Scorpio
+Z243	zodiac	single	13302801	▲■●★✚	G87 G3 G296 G64 G75		f73r	Scorpio
+Z244	zodiac	single	13302901	✚■●●▲★✚	G75 G3 G296 G296 G87 G64 G75		f73r	Scorpio
+Z245	zodiac	single	13303001	▲■✦◈✚	G87 G3 G57 G63 G75		f73r	Scorpio
+Z246	zodiac	unresolved	13303101	▲■●▲?	G87 G3 G296 G87 ?		f73r	Scorpio
+Z247	zodiac	single	13303201	▲✚■●●★✚	G87 G75 G3 G296 G296 G64 G75		f73r	Scorpio
+Z248	zodiac	single	13303301	▲■✚	G87 G3 G75		f73r	Scorpio
+Z249	zodiac	single	13303401	◆●△✚	G2 G296 G7 G75		f73r	Scorpio
+Z250	zodiac	unresolved	13303501	▲■✚?	G87 G3 G75 ?		f73r	Scorpio
+Z251	zodiac	unresolved	13303601	?●■	? G296 G3		f73r	Scorpio
+Z252	zodiac	single	13303701	✦◈	G57 G63		f73r	Scorpio
+Z253	zodiac	unresolved	13303801	■✦?	G3 G57 ?		f73r	Scorpio
+Z254	zodiac	single	13303901	▲■●▲◈	G87 G3 G296 G87 G63		f73r	Scorpio
+Z255	zodiac	single	13304001	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f73r	Scorpio
+Z256	zodiac	unresolved	13304101	▲■●●★✚?	G87 G3 G296 G296 G64 G75 ?		f73r	Scorpio
+Z257	zodiac	unresolved	13304201	●■▲?★✚	G296 G3 G87 ? G64 G75		f73r	Scorpio
+Z258	zodiac	single	13304301	▲■●●✚	G87 G3 G296 G296 G75		f73r	Scorpio
+Z259	zodiac	single	13304401	▲■●●★✚	G87 G3 G296 G296 G64 G75		f73r	Scorpio
+Z260	zodiac	single	13304501	✚■●●▲◈✚	G75 G3 G296 G296 G87 G63 G75		f73r	Scorpio
+Z261	zodiac	single	13304601	▲■●●▲●✚	G87 G3 G296 G296 G87 G296 G75		f73r	Scorpio
+Z262	zodiac	single	13304701	◉●■✦□	G5 G296 G3 G57 G54		f73r	Scorpio
+Z263	zodiac	single	13304801	▲■●●★✚▽	G87 G3 G296 G296 G64 G75 G799		f73r	Scorpio
+Z264	zodiac	single	13304901	▲■●★✦□	G87 G3 G296 G64 G57 G54		f73r	Scorpio
+Z265	zodiac	single	13305001	◆★✚	G2 G64 G75		f73r	Scorpio
+Z266	zodiac	single	13305101	★✦□◉●✚	G64 G57 G54 G5 G296 G75		f73r	Scorpio
+Z267	zodiac	single	13305201	▲△✦▼▼▷	G87 G7 G57 G8 G8 G9		f73r	Scorpio
+Z268	zodiac	single	13305301	▲■●▲●◈	G87 G3 G296 G87 G296 G63		f73r	Scorpio
+Z269	zodiac	single	13305401	▲■●✚	G87 G3 G296 G75		f73r	Scorpio
+Z270	zodiac	single	13305501	▲■✦□✚	G87 G3 G57 G54 G75		f73r	Scorpio
+Z271	zodiac	unresolved	13402601	??✦?	? ? G57 ?		f73v	Sagittarius
+Z272	zodiac	single	13402701	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f73v	Sagittarius
+Z273	zodiac	single	13402801	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f73v	Sagittarius
+Z274	zodiac	single	13402901	●●●▲★✚	G296 G296 G296 G87 G64 G75		f73v	Sagittarius
+Z275	zodiac	single	13403001	◆●★	G2 G296 G64		f73v	Sagittarius
+Z276	zodiac	single	13403101	▲■✚	G87 G3 G75		f73v	Sagittarius
+Z277	zodiac	unresolved	13403201	✦▼??	G57 G8 ? ?		f73v	Sagittarius
+Z278	zodiac	single	13403301	▲■●□	G87 G3 G296 G54		f73v	Sagittarius
+Z279	zodiac	single	13403401	✚■●✚	G75 G3 G296 G75		f73v	Sagittarius
+Z280	zodiac	single	13403501	✚■●●●	G75 G3 G296 G296 G296		f73v	Sagittarius
+Z281	zodiac	single	13403601	▲■●▲□	G87 G3 G296 G87 G54		f73v	Sagittarius
+Z282	zodiac	single	13403701	✚■●✦	G75 G3 G296 G57		f73v	Sagittarius
+Z283	zodiac	single	13403801	▲△●□	G87 G7 G296 G54		f73v	Sagittarius
+Z284	zodiac	single	13403901	▲■●★✚	G87 G3 G296 G64 G75		f73v	Sagittarius
+Z285	zodiac	single	13404001	▲★●●◈	G87 G64 G296 G296 G63		f73v	Sagittarius
+Z286	zodiac	unresolved	13404101	●?✚	G296 ? G75		f73v	Sagittarius
+Z287	zodiac	single	13404201	✚■●▲◈	G75 G3 G296 G87 G63		f73v	Sagittarius
+Z288	zodiac	unresolved	13404301	▲?✦□◈	G87 ? G57 G54 G63		f73v	Sagittarius
+Z289	zodiac	single	13404401	✚■●▲★✚	G75 G3 G296 G87 G64 G75		f73v	Sagittarius
+Z290	zodiac	single	13404501	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f73v	Sagittarius
+Z291	zodiac	unresolved	13404601	✚?✦▼▼▷	G75 ? G57 G8 G8 G9		f73v	Sagittarius
+Z292	zodiac	unresolved	13404701 13404702	✚△✦▼▼▷ ?	G75 G7 G57 G8 G8 G9 ?	possible	f73v	Sagittarius
+Z292.1	zodiac	single	13404701	✚△✦▼▼▷	G75 G7 G57 G8 G8 G9		f73v	Sagittarius
+Z292.2	zodiac	unresolved	13404702	?	?		f73v	Sagittarius
+Z293	zodiac	unresolved	13404801	▲△●?●●✚	G87 G7 G296 ? G296 G296 G75		f73v	Sagittarius
+Z294	zodiac	unresolved	13404901	▲?✦▼▼?✚	G87 ? G57 G8 G8 ? G75		f73v	Sagittarius
+Z295	zodiac	unresolved	13405001	?■✦●▲★✚	? G3 G57 G296 G87 G64 G75		f73v	Sagittarius
+Z296	zodiac	single	13405101	▲■●▲◈	G87 G3 G296 G87 G63		f73v	Sagittarius
+Z297	zodiac	single	13405201	✚■●●✦▼	G75 G3 G296 G296 G57 G8		f73v	Sagittarius
+Z298	zodiac	single	13405301	✦▲■●▲□✚	G57 G87 G3 G296 G87 G54 G75		f73v	Sagittarius
+Z299	zodiac	single	13405401	▲■●▲★✚	G87 G3 G296 G87 G64 G75		f73v	Sagittarius
+Z300	zodiac	single	13405501	●●●▲□	G296 G296 G296 G87 G54		f73v	Sagittarius

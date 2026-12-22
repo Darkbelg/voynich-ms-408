@@ -1,0 +1,44 @@
+initial	scan	folio	segment	word	ink	aliases	part	code	variant	slants	return_variant	contact	tentative	box	panels	note	status	before_run	after_run	run_status
+G87 probable	10	f4v	6	1000601	10006001			G87					0	2187 627 2216 653	0		form	start	possible	comparable
+G57	10	f4v	6	1000602	10006002			G57					0	2234 629 2271 653	0		form	possible	possible	comparable
+G63	10	f4v	6	1000602	10006003			G63					0	2270 607 2312 655	0		form	possible	possible	comparable
+G57 probable	10	f4v	6	1000603	10006004			G87					0	2312 635 2350 669	0		form	possible	end	comparable
+G799	10	f4v	6	1000603	10006005			G799					0	2353 621 2391 700	0		form	possible	end	comparable
+G64	89	f45r	2	8900210	89002028			G64					0	1741 609 1766 648	0		form	possible	possible	comparable
+G57	89	f45r	2	8900210	89002029			G57					0	1773 626 1802 649	0		form	possible	possible	comparable
+G63	89	f45r	2	8900210	89002030			G63					0	1803 603 1836 654	0		form	possible	possible	comparable
+G87	89	f45r	2	8900211	89002031			G87					0	1855 626 1884 648	0		form	possible	end	comparable
+G799	89	f45r	2	8900211	89002032			G799					0	1892 602 1925 677	0		form	possible	end	comparable
+G57	179	f101v (part)	105	17910501	179105001			G57					0	1270 793 1305 835	0		form	start	end	comparable
+G63	179	f101v (part)	105	17910501	179105002			G63					0	1299 764 1332 835	0		form	start	end	comparable
+G87 probable	179	f101v (part)	105	17910501	179105003			G87					0	1335 793 1365 835	0		form	start	end	comparable
+G799 probable	179	f101v (part)	105	17910501	179105004			G799					0	1365 764 1402 848	0		form	start	end	comparable
+neighbour	10	f4v	4	1000401	10004001			G2					0	2208 565 2265 594	0		form	start	end	comparable
+neighbour	10	f4v	4	1000401	10004002			G87					0	2266 567 2296 598	0		form	start	end	comparable
+neighbour	10	f4v	4	1000401	10004003			G54					0	2298 564 2327 607	0		form	start	end	comparable
+neighbour	10	f4v	4	1000401	10004004			G64					0	2329 556 2364 606	0		form	start	end	comparable
+neighbour	10	f4v	4	1000401	10004005			G75					0	2360 577 2388 625	0		form	start	end	comparable
+neighbour	10	f4v	8	1000801	10008001			G2					0	2168 700 2236 728	0		form	start	possible	comparable
+neighbour	10	f4v	8	1000801	10008002			G87					0	2236 700 2265 730	0		form	start	possible	comparable
+neighbour	10	f4v	8	1000802	10008003			G13		2			0	2277 693 2396 736	0		form	possible	end	comparable
+neighbour	89	f45r	2	8900209	89002025			G75					0	1530 621 1559 671	0		form	clear	possible	comparable
+neighbour	89	f45r	2	8900209	89002026			G3					0	1569 591 1610 646	0		form	clear	possible	comparable
+neighbour	89	f45r	2	8900209	89002027			G13		2			0	1604 604 1712 648	0		form	clear	possible	comparable
+neighbour	89	f45r	1	8900110	89001034			G87					0	1768 558 1794 584	0		form	possible	end	comparable
+neighbour	89	f45r	1	8900110	89001035			G7	G7a				0	1801 500 1846 584	0		form	possible	end	comparable
+neighbour	89	f45r	1	8900110	89001036			G2					0	1819 565 1868 587	0		form	possible	end	comparable
+neighbour	89	f45r	1	8900110	89001037			G57					0	1874 564 1906 589	0		form	possible	end	comparable
+neighbour	89	f45r	1	8900110	89001038			G63					0	1912 537 1948 589	0		form	possible	end	comparable
+neighbour	89	f45r	3	8900309	89003024			G4					0	1751 658 1842 717	0		form	clear	end	comparable
+neighbour	89	f45r	3	8900309	89003025			G87					0	1842 691 1869 711	0		form	clear	end	comparable
+neighbour	89	f45r	3	8900309	89003026			G799					0	1876 673 1915 745	0		form	clear	end	comparable
+neighbour	179	f101v (part)	104	17910401	179104001			G87					0	866 893 890 931	0		form	start	end	comparable
+neighbour	179	f101v (part)	104	17910401	179104002			G3					0	896 846 936 931	0		form	start	end	comparable
+neighbour	179	f101v (part)	104	17910401	179104003			G87					0	926 893 950 931	0		form	start	end	comparable
+neighbour	179	f101v (part)	104	17910401	179104004			G54					0	915 879 977 971	0		form	start	end	comparable
+neighbour	179	f101v (part)	106	17910601	179106001			G87					0	1668 757 1692 795	0		form	start	end	comparable
+neighbour	179	f101v (part)	106	17910601	179106002			G63					0	1693 720 1718 795	0		form	start	end	comparable
+neighbour	179	f101v (part)	106	17910601	179106003			G57					0	1721 757 1756 795	0		form	start	end	comparable
+neighbour	179	f101v (part)	106	17910601	179106004			G63					0	1756 728 1782 795	0		form	start	end	comparable
+neighbour	179	f101v (part)	106	17910601	179106005			G57					0	1792 757 1825 795	0		form	start	end	comparable
+neighbour	179	f101v (part)	106	17910601	179106006			G799					0	1818 731 1858 820	0		form	start	end	comparable

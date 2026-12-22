@@ -1,0 +1,121 @@
+mode	style	minimum	test	n	ge	trials	maximum	passed
+index	strict	3	one	0	120	120	0	
+index	strict	3	both	0	120	120	0	
+index	strict	3	all_plants	3	60	120	3	Jupiter Moon Sun
+index	strict	3	any_plant	4	60	120	4	Venus Jupiter Moon Sun
+index	strict	3	both_sources	0	120	120	0	
+index	strict	5	one	0	120	120	0	
+index	strict	5	both	0	120	120	0	
+index	strict	5	all_plants	1	88	120	3	Sun
+index	strict	5	any_plant	2	72	120	4	Venus Sun
+index	strict	5	both_sources	0	120	120	0	
+index	strict	6	one	0	120	120	0	
+index	strict	6	both	0	120	120	0	
+index	strict	6	all_plants	0	120	120	1	
+index	strict	6	any_plant	1	60	120	2	Venus
+index	strict	6	both_sources	0	120	120	0	
+index	tips	3	one	0	120	120	0	
+index	tips	3	both	0	120	120	0	
+index	tips	3	all_plants	4	20	120	4	Mercury Jupiter Moon Sun
+index	tips	3	any_plant	5	20	120	5	Venus Mercury Jupiter Moon Sun
+index	tips	3	both_sources	0	120	120	0	
+index	tips	5	one	0	120	120	0	
+index	tips	5	both	0	120	120	0	
+index	tips	5	all_plants	1	88	120	3	Sun
+index	tips	5	any_plant	2	72	120	4	Venus Sun
+index	tips	5	both_sources	0	120	120	0	
+index	tips	6	one	0	120	120	0	
+index	tips	6	both	0	120	120	0	
+index	tips	6	all_plants	0	120	120	1	
+index	tips	6	any_plant	1	60	120	2	Venus
+index	tips	6	both_sources	0	120	120	0	
+index	pooled	3	one	1	72	120	1	Venus
+index	pooled	3	both	0	120	120	0	
+index	pooled	3	all_plants	4	42	120	4	Mercury Jupiter Moon Sun
+index	pooled	3	any_plant	5	42	120	5	Venus Mercury Jupiter Moon Sun
+index	pooled	3	both_sources	1	72	120	1	Venus
+index	pooled	5	one	0	120	120	0	
+index	pooled	5	both	0	120	120	0	
+index	pooled	5	all_plants	1	88	120	3	Sun
+index	pooled	5	any_plant	2	72	120	4	Venus Sun
+index	pooled	5	both_sources	0	120	120	0	
+index	pooled	6	one	0	120	120	0	
+index	pooled	6	both	0	120	120	0	
+index	pooled	6	all_plants	0	120	120	1	
+index	pooled	6	any_plant	1	60	120	2	Venus
+index	pooled	6	both_sources	0	120	120	0	
+index	expanded	3	one	0	120	120	0	
+index	expanded	3	both	0	120	120	0	
+index	expanded	3	all_plants	3	60	120	3	Jupiter Moon Sun
+index	expanded	3	any_plant	4	60	120	4	Venus Jupiter Moon Sun
+index	expanded	3	both_sources	0	120	120	0	
+index	expanded	5	one	0	120	120	0	
+index	expanded	5	both	0	120	120	0	
+index	expanded	5	all_plants	1	88	120	3	Sun
+index	expanded	5	any_plant	2	72	120	4	Venus Sun
+index	expanded	5	both_sources	0	120	120	0	
+index	expanded	6	one	0	120	120	0	
+index	expanded	6	both	0	120	120	0	
+index	expanded	6	all_plants	0	120	120	1	
+index	expanded	6	any_plant	1	60	120	2	Venus
+index	expanded	6	both_sources	0	120	120	0	
+trial	strict	3	one	0	120	120	0	
+trial	strict	3	both	0	120	120	0	
+trial	strict	3	all_plants	3	60	120	3	Jupiter Moon Sun
+trial	strict	3	any_plant	4	60	120	4	Venus Jupiter Moon Sun
+trial	strict	3	both_sources	0	120	120	0	
+trial	strict	5	one	0	120	120	0	
+trial	strict	5	both	0	120	120	0	
+trial	strict	5	all_plants	1	88	120	3	Sun
+trial	strict	5	any_plant	2	72	120	4	Venus Sun
+trial	strict	5	both_sources	0	120	120	0	
+trial	strict	6	one	0	120	120	0	
+trial	strict	6	both	0	120	120	0	
+trial	strict	6	all_plants	0	120	120	1	
+trial	strict	6	any_plant	1	60	120	2	Venus
+trial	strict	6	both_sources	0	120	120	0	
+trial	tips	3	one	0	120	120	0	
+trial	tips	3	both	0	120	120	0	
+trial	tips	3	all_plants	4	20	120	4	Mercury Jupiter Moon Sun
+trial	tips	3	any_plant	5	20	120	5	Venus Mercury Jupiter Moon Sun
+trial	tips	3	both_sources	0	120	120	0	
+trial	tips	5	one	0	120	120	0	
+trial	tips	5	both	0	120	120	0	
+trial	tips	5	all_plants	1	88	120	3	Sun
+trial	tips	5	any_plant	2	72	120	4	Venus Sun
+trial	tips	5	both_sources	0	120	120	0	
+trial	tips	6	one	0	120	120	0	
+trial	tips	6	both	0	120	120	0	
+trial	tips	6	all_plants	0	120	120	1	
+trial	tips	6	any_plant	1	60	120	2	Venus
+trial	tips	6	both_sources	0	120	120	0	
+trial	pooled	3	one	1	72	120	1	Venus
+trial	pooled	3	both	0	120	120	0	
+trial	pooled	3	all_plants	4	42	120	4	Mercury Jupiter Moon Sun
+trial	pooled	3	any_plant	5	42	120	5	Venus Mercury Jupiter Moon Sun
+trial	pooled	3	both_sources	1	72	120	1	Venus
+trial	pooled	5	one	0	120	120	0	
+trial	pooled	5	both	0	120	120	0	
+trial	pooled	5	all_plants	1	88	120	3	Sun
+trial	pooled	5	any_plant	2	72	120	4	Venus Sun
+trial	pooled	5	both_sources	0	120	120	0	
+trial	pooled	6	one	0	120	120	0	
+trial	pooled	6	both	0	120	120	0	
+trial	pooled	6	all_plants	0	120	120	1	
+trial	pooled	6	any_plant	1	60	120	2	Venus
+trial	pooled	6	both_sources	0	120	120	0	
+trial	expanded	3	one	0	120	120	0	
+trial	expanded	3	both	0	120	120	0	
+trial	expanded	3	all_plants	3	60	120	3	Jupiter Moon Sun
+trial	expanded	3	any_plant	4	60	120	4	Venus Jupiter Moon Sun
+trial	expanded	3	both_sources	0	120	120	0	
+trial	expanded	5	one	0	120	120	0	
+trial	expanded	5	both	0	120	120	0	
+trial	expanded	5	all_plants	1	88	120	3	Sun
+trial	expanded	5	any_plant	2	72	120	4	Venus Sun
+trial	expanded	5	both_sources	0	120	120	0	
+trial	expanded	6	one	0	120	120	0	
+trial	expanded	6	both	0	120	120	0	
+trial	expanded	6	all_plants	0	120	120	1	
+trial	expanded	6	any_plant	1	60	120	2	Venus
+trial	expanded	6	both_sources	0	120	120	0	

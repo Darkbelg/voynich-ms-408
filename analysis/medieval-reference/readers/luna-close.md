@@ -1,0 +1,46 @@
+# Ghent image 217, right page, last six lines under the table
+
+Independent first reading. Sole source [217.jpg](../cases/ghent/originals/217.jpg), 6646 × 4580 pixels, SHA-256 `38c065d95f122702ed4bf93850e23683a555f27b245aac8d2d40424cc043fb3d`. I used the [right page](luna-close/right.png) for the numerical forms and the [whole passage under the table](luna-close/close.png) (3700,3200 to 6040,4110). Coordinates start at upper left. The following lines are my C1–C6, approximately x3765–5990, y3720–4065. [Left](luna-close/low-left.png), [centre](luna-close/low-center.png) and [right](luna-close/low-right.png) are overlapping enlargements of the same pixels. No recourse to a catalogue, other pages or a transcription. No new external sources.
+
+## Ink and first transcription
+
+Dark short strokes, many thin horizontal bars (often with a thicker diamond in the middle), and very small raised letters. Stops amid figures are mostly distinct little diamonds. They separate quantities and abbreviations and need not end clauses. Red touches inside dark initials and a separate red point before *Tempus*. The large loop after *fuit* is open below, returns at the lower right into a short raised curl and has red at the upper left inside. Immediately **before** it there is a separate dark pair like a curled 2 and a c/t with a bar above and a fine descender. See [detail](luna-close/detail-check.png), x5025–5145, y3790–3850. I provisionally read the pair as *etc.* and the large loop as a paragraph sign or Q-like initial. The syntax works if the next clause begins *si*. I see no secure standalone planetary glyph there. A red touch also picks out the E of *Equatio*. *Solis* and *scorpionis* are written in letters.
+
+Approximate diplomatic notation. A macron represents a bar over or around the adjacent letters, ⁹ a hooked ending, ꝑ a crossed p, ꝝ a terminal r-like contraction, ^ raised letters. Brackets signal doubtful readings or a described mark. I use ordinary s for both forms, do not distinguish every r form, separate words editorially and represent the angular digits by modern Arabic figures. Exact bar extent and the smallest raised letters are less certain than the words.
+
+```
+C1 minutis que multipli^ca. ꝑ 6[0?]. faciūt 180. 2̄. que diuisa ꝑ 15. reddunt 12. 2̄. hōꝝ qd [ꝫ] precisum et eq̄tū tps quesite conceptōis
+C2 scꝫ. hō. 24. mi^to. 12. 2^o. post meridiē 8. diei martii anno 1471^o. concepta fuit [ꝫc̄] [red-touched loop] si uelis hūc processū uerificare iūge ascensi^es.
+C3 hō eq̄ predctāꝝ quat[or?] ascēsiōib⁹ mot⁹ solis ad idē tps in circulo rc̄o cum quib⁹ ascēsiōib⁹ simul iūctis int̄ tabulā ċuli
+C4 obliqui et inuenies precise [thin stroke] ḡ. scorpion̄is cum .11. mi^is. ascendē tpe conceptōis [red point] Temp⁹ uero dieb⁹ n̄ equatis hēt^r. subtr̄hendo
+C5 eq̄ōm dieꝝ cu[m] noctib⁹ a [te?] eq̄to. Equatio dieꝝ cū noctib⁹ predc̄o die conceptōis fuit 7. m^or. 36. 2^or. que subtr̄cta a .9. horis
+C6 24 [i?]^is. 12. 2^is. remanet tps d[i]b⁹ ineq̄tis scꝫ 8. die martii hō. 9. 17. m^o. et 16. 2^o.
+```
+
+- **C1** (y3725–3790). The multiplier has a looped 6 and a sliver on its right where a vertical line passes, [x4180–4230](luna-close/detail-ambig.png). A full 0 is difficult to see. I take 60 as the intended multiplier on analogy with the more legible *ꝑ 60* above in the same prose. The point above the numeral-like 2 or the line over it can mark *secunda*. [The following figures](luna-close/detail-l1.png) appear to be 180, 15, 12. The angular red [series 31 to 39](luna-close/detail-digits.png) higher on this page establishes the open 4, bent 5 and Λ-shaped 7 independently of the numerical result.
+- **C2** (y3785–3855). [At the start](luna-close/detail-hour.png) the compact group before *hō* resembles that before 8 in C6. I take it as *scilicet*. A distinct 9 is hard to find here. The nine hours are explicit a few lines above ([x4580–4660](luna-close/detail-prev.png)) and at the end of C5. The 8 after *meridiē* resembles a looped figure with an open lower portion, compare the [last line](luna-close/detail-end.png). In *1471* the second digit is looped with a fine lower-left tail and the third is shaped like Λ.
+- **C3** (y3840–3910). [x3775–4160](luna-close/detail-asc.png) is difficult. *hō eq̄ predctāꝝ* looks like a group ending in the feminine genitive plural. After it I see *quat-* followed by a compressed loop and an r-like return. *quator* or *quater* both look possible. I would leave the word unresolved. Taking it as ‘four’ creates an obvious difficulty with the hours just given. The reading of the solar motion, right circle and command to enter the table is firmer.
+- **C4** (y3890–3960). [At x4200–4255](luna-close/detail-scorpio.png) the mark before barred g is weak, on a vertical rule or crease, with a thin oblique extension down to the left. It might be 1, but it does not have the full dark stem of either of the two ones following *cum*. I would not silently print a definite 1 or 0. The barred g looks like the degree abbreviation above. The next quantity is clearly *cum .11. mi…*. The [barred n before equatis](luna-close/detail-negation.png) is separate.
+- **C5–6** (y3950–4065). The word after *a* before *eq̄to* is very short, perhaps *te* for *tempore*, with a possible overlying stroke confused by the C4 mark. [At the turn](luna-close/detail-arith.png) *a .9. horis* continues with [24 and a short vertical and raised ending](luna-close/detail-result.png), then *12. 2^is*. I supply ‘minutes’ from the repeated sequence. *ineq̄tis* in the [last line](luna-close/detail-time.png) can look like *meq̄tis*, but the separated *n̄ equatis* in C4 favours *inequatis*. [Last result](luna-close/detail-end.png) reads 9, 17, 16, retaining the 16 as written. I have not tested the arithmetic.
+
+## Proposed expansion
+
+Modern punctuation and u/v distinction supplied. Square brackets here mark supplies or unresolved text. I retain medieval spellings and use Latin names for the units to indicate my interpretation of the abbreviations.
+
+> … minutis, que multiplica per 6[0]. Faciunt 180 secunda, que divisa per 15 reddunt 12 secunda horarum, quod est precisum et equatum tempus quesite conceptionis. Scilicet hora [9], 24 minutis, 12 secundis post meridiem 8 diei martii anno 1471º concepta fuit etc.
+>
+> Si velis hunc processum verificare, iunge ascensiones horarum eq[ualium?] predictarum [quat…] ascensionibus motus solis ad idem tempus in circulo recto. Cum quibus ascensionibus simul iunctis intra tabulam circuli obliqui et invenies precise [1?] gradum Scorpionis cum 11 minutis ascendere tempore conceptionis.
+>
+> Tempus vero diebus non equatis habetur subtrahendo equationem dierum cum noctibus a [tempore] equato. Equatio dierum cum noctibus predicto die conceptionis fuit 7 minutorum, 36 secundorum. Que subtracta a 9 horis, 24 [minutis], 12 secundis, remanet tempus diebus inequatis, scilicet 8 die martii, hora 9, 17 minuto et 16 secundo.
+
+## English and sense
+
+> … minutes. Multiply these by 6[0]. They make 180 seconds, which, divided by 15, give 12 seconds of time. This is the exact, equated time of the conception sought. That is, [she] was conceived [9] hours, 24 minutes and 12 seconds after noon on the eighth day of March in the year 1471, etc.
+>
+> If you wish to check this procedure, add the ascensions of the aforesaid [equal?] hours [one word uncertain] to the ascensions of the Sun’s motion for the same time in the right circle. With these ascensions combined, enter the table of the oblique circle. You will find that precisely [one?] degree of Scorpio with eleven minutes was rising at the time of conception.
+>
+> The time in unequated days is obtained by subtracting the equation of the days with their nights from the equated time. On the aforesaid day of conception the equation of the days with their nights was seven minutes and thirty-six seconds. This being subtracted from nine hours, twenty-four minutes and twelve seconds, there remains the time in unequated days, namely on the eighth day of March at the ninth hour, seventeenth minute and sixteenth second.
+
+*Quod* takes up the result. *Quesite conceptionis* depends on *tempus*. *Concepta fuit* is feminine singular passive. A feminine subject is implied but unnamed in these lines. Neither *tempus* (neuter) nor *diei* (genitive) supplies that subject. *Si velis* introduces optional verification by the reader. *Iunge* governs the ascensions being added and the dative *ascensionibus*, *intra* is an imperative, and *invenies … ascendere* states what the reader will find rising. *Tempore conceptionis* specifies when. *Subtrahendo* expresses the means and *que subtracta* takes up *equatio* in an ablative construction. ‘Equated’ preserves the writer's distinction and avoids imposing a modern time standard or a calendar conversion.
+
+These are a worked numerical result, an instruction to check the procedure against a rising zodiacal position, and a time conversion. The passage **claims** a conception time. It does not report an independent observation confirming that time, give a name here, or make the rising object the Moon. The degree and a short phrase in the check remain unsafe for exact reconstruction. Nothing in these six lines alone identifies any sign or word in another manuscript.

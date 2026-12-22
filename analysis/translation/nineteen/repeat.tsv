@@ -1,0 +1,289 @@
+unit	style	mode	area	orientation	first	second	plant	planet	n	ge	paragraphs	pge	trials	sky	prose	also
+caption	strict	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	index	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	strict	index	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	strict	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	strict	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	strict	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	index	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	strict	index	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	strict	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	strict	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	strict	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	strict	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	strict	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	strict	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	strict	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	strict	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	strict	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	strict	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	strict	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	strict	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	strict	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	window	ring	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	strict	window	ring	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	strict	window	ring	Capricorn+	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	strict	window	ring	Aquarius-	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	strict	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	strict	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	strict	window	sheet	Capricorn+	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+caption	strict	window	sheet	Aquarius-	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+caption	strict	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	strict	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	window	ring	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	strict	window	ring	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	strict	window	ring	Capricorn+	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	strict	window	ring	Aquarius-	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	strict	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	strict	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	strict	window	sheet	Capricorn+	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+panel	strict	window	sheet	Aquarius-	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+panel	strict	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	strict	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	index	ring	Capricorn+	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+caption	tips	index	ring	Aquarius-	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+caption	tips	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+caption	tips	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+caption	tips	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	index	ring	Capricorn+	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+panel	tips	index	ring	Aquarius-	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+panel	tips	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+panel	tips	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+panel	tips	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+caption	tips	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+caption	tips	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	tips	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+caption	tips	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+caption	tips	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+panel	tips	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	33	0	45	45	G87 G3 G57 G63		
+panel	tips	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	tips	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+panel	tips	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	34	0	45	45	G87 G3 G57 G63		
+panel	tips	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	window	ring	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	tips	window	ring	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	tips	window	ring	Capricorn+	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	tips	window	ring	Aquarius-	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	tips	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	tips	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	tips	window	sheet	Capricorn+	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+caption	tips	window	sheet	Aquarius-	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+caption	tips	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	tips	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	window	ring	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	tips	window	ring	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	tips	window	ring	Capricorn+	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	tips	window	ring	Aquarius-	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	tips	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	tips	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	tips	window	sheet	Capricorn+	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+panel	tips	window	sheet	Aquarius-	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+panel	tips	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	tips	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	index	ring	Capricorn+	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+caption	pooled	index	ring	Aquarius-	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+caption	pooled	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+caption	pooled	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+caption	pooled	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	index	ring	Capricorn+	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+panel	pooled	index	ring	Aquarius-	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+panel	pooled	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+panel	pooled	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+panel	pooled	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+caption	pooled	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+caption	pooled	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	pooled	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+caption	pooled	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+caption	pooled	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+panel	pooled	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	35	0	45	45	G87 G3 G57 G63		
+panel	pooled	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	pooled	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+panel	pooled	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	36	0	45	45	G87 G3 G57 G63		
+panel	pooled	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	window	ring	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	pooled	window	ring	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	pooled	window	ring	Capricorn+	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	pooled	window	ring	Aquarius-	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	pooled	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	pooled	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+caption	pooled	window	sheet	Capricorn+	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+caption	pooled	window	sheet	Aquarius-	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+caption	pooled	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	pooled	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	window	ring	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	pooled	window	ring	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	pooled	window	ring	Capricorn+	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	pooled	window	ring	Aquarius-	Cancer	Sagittarius	48		14	33	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	pooled	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	pooled	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	4	21	0	45	45	G2 G87 G54 G87|G75 G87 G3 G87|G87 G54 G87 G3|G87 G54 G87 G54		
+panel	pooled	window	sheet	Capricorn+	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+panel	pooled	window	sheet	Aquarius-	Cancer	Sagittarius	48		17	33	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G75 G2		
+panel	pooled	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	pooled	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	index	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	expanded	index	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	expanded	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	expanded	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	expanded	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	index	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	index	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	index	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	expanded	index	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	expanded	index	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	index	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	index	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	index	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	index	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	expanded	index	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	expanded	index	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	index	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	expanded	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+caption	expanded	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+caption	expanded	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	expanded	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+caption	expanded	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	trial	ring	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	trial	ring	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	trial	ring	Capricorn+	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	expanded	trial	ring	Aquarius-	Cancer	Sagittarius	48		1	30	0	45	45	G87 G3 G57 G63		
+panel	expanded	trial	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	trial	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	trial	sheet	Capricorn+	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	trial	sheet	Aquarius-	Taurus	Gemini	2	Venus	0	45	0	45	45			
+panel	expanded	trial	sheet	Capricorn+	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	expanded	trial	sheet	Aquarius-	Cancer	Sagittarius	48		1	32	0	45	45	G87 G3 G57 G63		
+panel	expanded	trial	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	trial	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	window	ring	Capricorn+	Taurus	Gemini	2	Venus	20	12	3	16	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+caption	expanded	window	ring	Aquarius-	Taurus	Gemini	2	Venus	20	12	1	28	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+caption	expanded	window	ring	Capricorn+	Cancer	Sagittarius	48		27	31	3	16	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2	G57 G8 G8 G9|G64 G57 G8 G8|G64 G57 G8 G8 G9	
+caption	expanded	window	ring	Aquarius-	Cancer	Sagittarius	48		27	31	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+caption	expanded	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	20	14	3	16	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+caption	expanded	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	20	14	1	28	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+caption	expanded	window	sheet	Capricorn+	Cancer	Sagittarius	48		34	28	3	16	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G75 G3 G57 G8|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G57 G8|G87 G64 G57 G8 G8|G87 G64 G57 G8 G8 G9|G87 G64 G75 G2	G57 G8 G8 G9|G64 G57 G8 G8|G64 G57 G8 G8 G9	
+caption	expanded	window	sheet	Aquarius-	Cancer	Sagittarius	48		34	28	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G75 G3 G57 G8|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G57 G8|G87 G64 G57 G8 G8|G87 G64 G57 G8 G8 G9|G87 G64 G75 G2		
+caption	expanded	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+caption	expanded	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	window	ring	Capricorn+	Taurus	Gemini	2	Venus	20	12	3	16	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+panel	expanded	window	ring	Aquarius-	Taurus	Gemini	2	Venus	20	12	1	28	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+panel	expanded	window	ring	Capricorn+	Cancer	Sagittarius	48		27	31	3	16	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2	G57 G8 G8 G9|G64 G57 G8 G8|G64 G57 G8 G8 G9	
+panel	expanded	window	ring	Aquarius-	Cancer	Sagittarius	48		27	31	0	45	45	G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G64 G75 G2		
+panel	expanded	window	ring	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	window	ring	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	window	sheet	Capricorn+	Taurus	Gemini	2	Venus	20	14	3	16	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+panel	expanded	window	sheet	Aquarius-	Taurus	Gemini	2	Venus	20	14	1	28	45	G2 G87 G54 G87|G3 G57 G8 G8|G3 G57 G8 G8 G9|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G87|G57 G8 G8 G9 G87 G3|G63 G57 G8 G8|G63 G57 G8 G8 G9|G63 G57 G8 G8 G9 G87|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G87 G3 G87|G8 G8 G9 G2|G8 G8 G9 G87|G8 G8 G9 G87 G3|G8 G9 G87 G3|G87 G54 G87 G3|G87 G54 G87 G54|G87 G64 G57 G8	G57 G8 G8 G9	G57 G8 G8 G9|G63 G57 G8 G8|G63 G57 G8 G8 G9
+panel	expanded	window	sheet	Capricorn+	Cancer	Sagittarius	48		34	28	3	16	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G75 G3 G57 G8|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G57 G8|G87 G64 G57 G8 G8|G87 G64 G57 G8 G8 G9|G87 G64 G75 G2	G57 G8 G8 G9|G64 G57 G8 G8|G64 G57 G8 G8 G9	
+panel	expanded	window	sheet	Aquarius-	Cancer	Sagittarius	48		34	28	0	45	45	G296 G296 G87 G64|G296 G296 G87 G64 G75|G296 G87 G64 G75|G296 G87 G64 G75 G2|G3 G296 G296 G75|G3 G296 G87 G54|G3 G296 G87 G64|G57 G8 G8 G9|G57 G8 G8 G9 G2|G57 G8 G8 G9 G2 G296|G57 G8 G8 G9 G75|G57 G8 G8 G9 G75 G3|G64 G57 G8 G8|G64 G57 G8 G8 G9|G75 G2 G296 G87|G75 G3 G296 G296|G75 G3 G296 G87|G75 G3 G296 G87 G54|G75 G3 G57 G54|G75 G3 G57 G8|G8 G8 G9 G2|G8 G8 G9 G2 G296|G8 G8 G9 G75|G8 G8 G9 G75 G3|G8 G9 G2 G296|G8 G9 G75 G3|G87 G3 G296 G75|G87 G3 G57 G54|G87 G3 G57 G63|G87 G54 G64 G75|G87 G64 G57 G8|G87 G64 G57 G8 G8|G87 G64 G57 G8 G8 G9|G87 G64 G75 G2		
+panel	expanded	window	sheet	Capricorn+	Libra	Jupiter	64	Mercury	0	70	0	70	70			
+panel	expanded	window	sheet	Aquarius-	Libra	Jupiter	64	Mercury	0	70	0	70	70			

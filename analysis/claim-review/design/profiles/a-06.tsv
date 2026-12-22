@@ -1,0 +1,238 @@
+plant	column	status	codes	basis
+Herb Paris	rootform	N	horiz tuft	Slender creeping rhizome with fine roots; never a taproot, bulb or tubers; tuft allowed if only an end is lifted
+Herb Paris	stems	T	1	One aerial stem per growing tip; a longer rhizome can carry two or three
+Herb Paris	habit	N	unb	Single stem with one ring of leaves and one flower stalk; never branches
+Herb Paris	branch	N	none	The stem never branches
+Herb Paris	surface	N	plain	Stem hairless, thornless and without swollen joints
+Herb Paris	where	N	stem top	All green leaves sit in one ring high on the stem; none at the base
+Herb Paris	insert	N	ring	All leaves arise at one level, normally four, rarely three or five to eight
+Herb Paris	attach	T	sessile	Leaves sessile or nearly so; a very short stalk can show
+Herb Paris	divide	N	undiv f3 f4 f5 f6 f8	Each leaf undivided; f-codes allowed only because the ring can be read as blades from one point
+Herb Paris	ringend	T	on	Flower stalk rises from the middle of the ring; sterile shoots end at the ring
+Herb Paris	outline	N	oval	Leaves broadly elliptic to obovate, less than four times as long as wide
+Herb Paris	margin	N	smooth	Leaf edge entire
+Herb Paris	change	T	same	Only one ring, all leaves alike
+Herb Paris	pos	N	one	Always one flower or berry at the top
+Herb Paris	count	N	1	One flower or fruit per stem
+Herb Paris	form	T	rays petals ball	Four narrow green outer parts, four thread-like inner parts, stamens round a dark ball; closed bud or berry gives ball
+Herb Paris	petals	T	4	Flower usually has four outer and four thread-like inner parts; five or more occurs
+Herb Paris	under	T	collar none	Narrow green outer flower parts persist below the berry; the leaf ring is well below
+Herb Paris	form2	T	none round crown	Fruit one round dark berry, sometimes with style remains on top
+Herb Paris	climb	N	none	Erect herb without climbing organs
+Herb Paris	marks	T	none	Leaves plain green
+Herb Paris	special	N	yes	Does a single stalk carry one ring of broad leaves and then, above a bare length of stalk, just one flower or round fruit? (Sterile shoots lack the part above)
+Herb Paris	special	T	yes	Are there exactly four broad leaves in the ring, and four narrow pointed parts spreading in a cross under or around the flower or round fruit?
+Moonwort	rootform	T	many tuft	Short upright underground stem with several fleshy, little-branched roots
+Moonwort	stems	T	1	Normally one frond a year on one common stalk
+Moonwort	runner	N	none	No runners
+Moonwort	habit	T	fork unb upper	One stalk parting into a green blade and an upright spore-bearing branch
+Moonwort	surface	N	plain	Stalk smooth and hairless, without thorns or joints
+Moonwort	insert	N	opp alt mixed	Green segments in two rows, paired or slightly offset; never in a ring
+Moonwort	divide	T	r3 r7 r8	Usually 2 to 9 pairs of separate segments in two rows; undiv possible if the blade is read as a leafy stem
+Moonwort	ringend	N	x	No ring of blades at any stage
+Moonwort	outline	N	wedge round	Segments fan-shaped to half-moon or kidney-shaped
+Moonwort	margin	T	smooth scallop	Outer edge entire to wavy or shallowly notched
+Moonwort	veins	N	none rad	Segments have forking fan veins and no midrib
+Moonwort	pos	T	spike cluster	Spore cases in a narrow branched cluster at the top of the fertile branch
+Moonwort	count	T	21 20	Many small spore cases; a very small plant has few
+Moonwort	form	N	dots ball	Only small round spore cases; never petals, tube, rays or lipped flowers
+Moonwort	petals	N	x	A fern relative; there are no petals
+Moonwort	under	T	none	Nothing sits under the spore cases
+Moonwort	form2	T	none bunch	Fertile part can read as a bunch of small round bodies
+Moonwort	climb	N	none	No climbing organs
+Moonwort	marks	T	none	Segments plain green
+Moonwort	special	N	yes	Does one stalk part into just two unlike portions, one flat and green, the other upright and carrying beads without any flat green part? (Sterile fronds lack the second portion)
+Moonwort	special	N	yes	Are the flat segments broadest at their outer curved edge, tapering to the axis, with no midline?
+Masterwort	rootform	T	horiz many tuft	Short dark rhizome, level or oblique, with several cord-like roots
+Masterwort	runner	N	none	Clump-forming, no runners
+Masterwort	habit	T	upper unb	Stem little branched, branches in the upper part
+Masterwort	surface	T	plain	Stem hairless, finely ribbed at most
+Masterwort	where	T	both base	Long-stalked basal leaves and a few smaller stem leaves
+Masterwort	insert	T	alt mixed	Few stem leaves, single; upper ones can be paired at a branching point
+Masterwort	attach	T	stalk mixed	Basal leaves long-stalked, upper ones sheathing the stem
+Masterwort	divide	N	lob cut f3 f4 f5 f6 two	Leaves palmately parted into 3 to 7 segments; never in two rows or thread-fine; small upper leaves simpler
+Masterwort	outline	T	wedge oval	Segments obovate to lanceolate, wedge-shaped at the base
+Masterwort	margin	N	fine coarse spine	Leaf edge toothed, teeth often bristle-tipped
+Masterwort	veins	T	side rad	Main veins from the stalk point, side veins in each segment
+Masterwort	change	T	smaller differ	Upper leaves few, smaller and simpler
+Masterwort	pos	T	ends one cluster	Each umbel ends its own stalk, a larger central one often with side ones
+Masterwort	count	T	1 3 7 20	Few to moderate number of heads
+Masterwort	form	T	rays brush	Dense head of tiny stalked flowers in a star of narrow pointed bracts; the head reads as one body
+Masterwort	under	T	collar	Star of narrow bracts always under each head; may instead be read as rays
+Masterwort	form2	T	none	Fruits small, ribbed, remaining within the bract star
+Masterwort	climb	N	none	No climbing organs
+Masterwort	marks	T	none	Leaves plain green
+Masterwort	special	N	yes	Is each head at a stalk end made of many tiny separately stalked bodies set in a star of more than seven narrow pointed leaf-like parts all from one level?
+Masterwort	special	T	yes	Do the pointed parts around the head reach about as far as, or beyond, the tiny flowers inside?
+Houseleek	rootform	T	tuft many	Fibrous roots from a short stock; no bulb or fleshy taproot
+Houseleek	runner	T	plantlet ext none	Most species make offset rosettes on short runners; some moments show none
+Houseleek	habit	T	basal unb upper	Leaf rosette alone, or one leafy flowering stem branched only at the top
+Houseleek	where	T	base both	Dense rosette at the base; flowering stem also leafy
+Houseleek	insert	T	alt unclear	Leaves in tight spirals; flowering-stem leaves single; from above the rosette can read as ring
+Houseleek	attach	N	sessile clasp	Leaves without stalks, broad at the base
+Houseleek	divide	N	undiv	Leaves always simple
+Houseleek	outline	N	oval narrow wedge	Leaves obovate to oblong or lance-shaped, pointed; never heart, arrow or thread-shaped
+Houseleek	margin	T	smooth fine	Edge entire, usually fringed with fine hairs
+Houseleek	veins	T	none mid	Leaves fleshy, side veins not visible
+Houseleek	pos	T	cluster ends	Flowers in a dense branched flat or domed group at the stem top
+Houseleek	count	T	7 20 21	Several to many flowers
+Houseleek	form	T	rays petals	Star of usually 8 to 16 narrow petals; six or seven in the globe-rosette group
+Houseleek	under	T	teeth none	Fleshy cup with as many pointed teeth as petals
+Houseleek	form2	T	none	Fruits a small star of pods within the old flower
+Houseleek	climb	N	none	No climbing organs
+Houseleek	marks	T	none band	Leaf tips often red or brown
+Houseleek	special	N	yes	Do many thick stalkless blades overlap in close spiral layers from one centre, like an open rose or an artichoke? (Can be loosened on the plant in flower)
+Houseleek	special	T	yes	Do smaller copies of the same leaf cluster sit beside the main one, attached by short stalks?
+Burdock	rootform	N	tap fork	One stout long main root; old or obstructed roots may fork
+Burdock	stems	T	1	One stout stem in the flowering year; 0 in the first year
+Burdock	runner	N	none	Biennial without runners
+Burdock	habit	T	upper lower basal	Freely branched in flower; first-year plant only a rosette
+Burdock	branch	T	alt	Branches single, from the leaf angles
+Burdock	surface	T	plain hair	Stem grooved, often hairy or woolly; no thorns
+Burdock	where	T	both base	Large basal leaves, smaller stem leaves
+Burdock	insert	N	alt	Stem leaves single; never paired or ringed
+Burdock	attach	N	stalk mixed	Leaves clearly stalked; only uppermost may be nearly stalkless
+Burdock	divide	N	undiv	Leaves simple in all normal plants (rare cut-leaved sports ignored)
+Burdock	ringend	N	x	No ring of leaves on the stem
+Burdock	outline	T	heart oval	Lower leaves very large and heart-shaped, upper ones oval
+Burdock	margin	T	smooth fine	Edge entire, wavy or with small distant teeth; no spines
+Burdock	veins	T	side	Strong midrib with side veins
+Burdock	change	T	smaller	Leaves become smaller up the stem
+Burdock	pos	T	ends cluster spike	Heads on side branches, in flat groups or along the branches
+Burdock	count	T	7 20 21	Several to many heads
+Burdock	form	N	brush ball cup	Round head with a small tuft of tube florets on top; no broad petals or outer rays
+Burdock	under	T	tiles ball	Globe of many overlapping narrow hooked bracts
+Burdock	form2	T	none spiny	Fruiting heads are bristly balls
+Burdock	climb	N	none hook	Does not climb; hook allowed only because the burs have hooks
+Burdock	marks	T	none	Leaves plain, paler beneath
+Burdock	special	N	yes	Is each round head covered all over with narrow bristles whose tips are bent back like small hooks?
+Burdock	special	T	yes	Does the round bristly body carry a much narrower tuft of short threads at its top?
+Liquorice	rootform	T	tap horiz fork many	Long main root plus long level underground runners; a dug piece can show either
+Liquorice	runner	T	ext none	Long underground sideways runners; often not visible
+Liquorice	habit	T	lower upper unb	Erect stem, simple or branched
+Liquorice	branch	T	alt none	Branches single, from the leaf angles
+Liquorice	surface	T	plain hair	Stem slightly hairy or sticky; no thorns
+Liquorice	where	T	stem	Leaves along the stem, no basal rosette
+Liquorice	insert	N	alt opp mixed	Leaves single on the stem; opp allowed only if leaflets on the leaf stalk are coded
+Liquorice	divide	N	r3 r7 r8	Two rows of leaflets with one at the end, usually 4 to 8 pairs; seedling leaves ignored
+Liquorice	ringend	N	x	No ring of leaves
+Liquorice	outline	N	oval	Leaflets oval to elliptic or oblong
+Liquorice	margin	N	smooth	Leaflet edge entire
+Liquorice	veins	T	mid side	Midline with fine side veins
+Liquorice	change	T	same	Leaves much alike up the stem
+Liquorice	pos	T	axil spike	Flowers along stalked upright clusters from the leaf angles
+Liquorice	count	T	20 21	Many small flowers or pods; clusters count fewer if read as single bodies
+Liquorice	form	T	lip ball	Small pea-type flowers, bud-like when closed
+Liquorice	under	T	teeth	Each flower in a small tube with pointed teeth
+Liquorice	form2	T	none pod	Short flat oblong pods
+Liquorice	climb	N	none	Stands without tendrils, winding or hooks
+Liquorice	marks	T	none	Leaflets plain green
+Liquorice	special	N	yes	Does each two-rowed leaf end in one single blade at its tip, rather than in a pair or a tendril?
+Liquorice	special	N	yes	Do the flower or fruit clusters rise from the angles between leaf and stem, so that no cluster ends the main stem?
+Nettle	rootform	T	horiz tuft tap	Perennials with creeping rhizome; annual kinds with a small main root
+Nettle	habit	T	unb lower	Erect stem, unbranched or branched from below
+Nettle	branch	T	none opp	Branches in the angles of paired leaves
+Nettle	surface	T	hair	Stem with stinging bristles; nearly plain in a few forms
+Nettle	where	N	stem	Leaves on the stem only, never a basal rosette
+Nettle	insert	N	opp	Leaves in opposite pairs throughout the genus
+Nettle	attach	N	stalk	Leaves stalked; upper stalks may be short
+Nettle	divide	N	undiv lob cut f3	Nearly always undivided; one Asian species deeply cut palmately
+Nettle	ringend	N	x	Leaves paired, no rings
+Nettle	outline	T	oval heart	Leaves oval to heart-shaped with a drawn-out tip; narrow in some
+Nettle	margin	T	coarse fine	Saw-toothed; an odd garden form of one species is nearly entire
+Nettle	veins	T	side rad	Three to five main veins from the base plus side veins
+Nettle	change	T	same smaller	Leaves alike, somewhat smaller upwards
+Nettle	pos	T	axil	Flower strings arise in the leaf angles; crowded tips may look like a spike
+Nettle	count	T	21 20	Many tiny flowers; strings may be counted instead
+Nettle	form	T	dots ball	Tiny green flowers like beads on strings; stalked balls in one species
+Nettle	petals	N	x	Flowers minute and without petals
+Nettle	under	T	none	Nothing visible under the flowers
+Nettle	climb	N	none	No climbing organs
+Nettle	marks	T	none	Leaves plain green
+Nettle	special	N	yes	Do the strings, tufts or balls of tiny petal-less bodies arise from the angles between paired leaves and the stem?
+Nettle	special	T	yes	Do thin beaded strings, usually two or more at each leaf level, hang or spread beside the stem?
+Ivy	stems	T	1 2 3	Woody stems, one to several
+Ivy	habit	T	wind lower	Trailing or climbing; flowering shoots stand free and bushy
+Ivy	branch	T	alt irr	Branches single, irregular
+Ivy	where	N	stem	Leaves along the stem, never a basal rosette
+Ivy	insert	N	alt	Leaves single at each level
+Ivy	attach	N	stalk	Leaves clearly stalked
+Ivy	divide	N	undiv lob cut two	Climbing shoots with 3 to 5 lobes, flowering shoots with undivided leaves; never separate leaflets
+Ivy	ringend	N	x	No ring of leaves
+Ivy	outline	T	heart oval wedge	Lobed leaves often heart-shaped at the base, flowering-shoot leaves oval to diamond-shaped
+Ivy	margin	N	smooth	No teeth on the edge, apart from the lobes
+Ivy	veins	T	rad side	Main veins from the stalk point; often drawn paler
+Ivy	pos	T	ends cluster one	Round umbels at the ends of the flowering shoots
+Ivy	form	T	ball dots petals	Umbel reads as a ball of beads; close up, small flowers with five petals
+Ivy	petals	T	5	Each small flower has five petals; x if only balls are drawn
+Ivy	under	T	none	Nothing conspicuous below the umbels
+Ivy	form2	T	none bunch crown	Round bunches of berries, each berry with a flat disc on top
+Ivy	climb	T	hook none	Clinging rootlets on climbing shoots, absent on flowering ones; never tendrils
+Ivy	marks	T	none	Wild plant plain green, often with paler veins
+Ivy	special	T	yes	Does the stem bear dense rows or tufts of short rootlets along one side, away from the ground?
+Ivy	special	T	yes	Do the stalks of the small round bodies all spread from one point, making a rounded bunch, each body marked with a ring or disc on top?
+Mint	rootform	T	horiz tuft	Creeping rhizomes with fine roots; no thick taproot
+Mint	runner	T	ext plantlet none	Runners above or below ground in most kinds
+Mint	habit	T	unb upper lower	Erect or rising stem, simple or branched
+Mint	branch	T	none opp	Branches in opposite pairs
+Mint	surface	T	hair plain	Stem hairy to hairless; no thorns
+Mint	where	T	stem	Leaves along the stem
+Mint	insert	N	opp	Leaves in opposite pairs throughout the genus
+Mint	attach	T	stalk sessile	Short-stalked or stalkless by species
+Mint	divide	N	undiv	Leaves always simple
+Mint	ringend	N	x	Leaves paired; extra small leaves in the angles are not a true ring
+Mint	outline	T	oval narrow round	Mostly oval to lance-shaped, nearly round or very narrow in some
+Mint	margin	T	fine coarse smooth	Usually toothed, nearly entire in some species
+Mint	veins	T	side	Midline with side veins; not visible in the narrowest leaves
+Mint	change	T	same smaller	Leaves alike, smaller towards the flowers
+Mint	pos	T	axil spike cluster	Flowers in dense rings at leaf pairs, or in end spikes or heads
+Mint	count	T	21 20 7	Many small flowers; fewer if each ring counts as one body
+Mint	form	T	dots ball brush	Tiny flowers in dense rings or heads, stamens often sticking out; single flower almost evenly four-lobed
+Mint	under	T	teeth none	Small tube with five teeth, only visible close up
+Mint	form2	T	none	Fruits hidden in the old flower tube
+Mint	climb	N	none	No climbing organs
+Mint	marks	T	none	Leaves plain green
+Mint	special	N	yes	Are the small flowers packed in dense rings right round the stem, one ring above another or merged into a spike or head?
+Mint	special	N	yes	Is the stem four-edged (square in section)?
+Gentian	rootform	T	tap many tuft fork	Thick taproot, cord-like roots or fine roots by species; not a bulb
+Gentian	runner	T	none	Few species spread by runners
+Gentian	habit	T	unb basal upper	Usually unbranched stems, or a rosette with an almost stalkless flower
+Gentian	branch	T	none	Usually unbranched
+Gentian	surface	T	plain	Stem hairless in nearly all species
+Gentian	insert	N	opp ring	Leaves in opposite pairs, in a few species in rings; never single along the stem
+Gentian	attach	T	sessile clasp	Stem leaves stalkless, pair often joined round the stem; lower leaves may be stalked
+Gentian	divide	N	undiv	Leaves always simple
+Gentian	outline	T	oval narrow	Oval to lance-shaped or linear
+Gentian	margin	N	smooth	Edge entire, never toothed
+Gentian	veins	T	par mid none	Three to seven lengthwise veins in broad leaves, only a midline in narrow ones
+Gentian	pos	T	one ends axil cluster	One flower at the top, or flowers in groups at the top and in upper leaf angles
+Gentian	form	T	tube petals ball	Mostly a trumpet or bell; a few with a star of narrow lobes; closed bud
+Gentian	petals	T	5 4	Usually five lobes, four in some, up to nine in a few; applies only if lobes read as petals
+Gentian	under	T	teeth collar none	Green tube with pointed teeth; upper leaves often close below the flower
+Gentian	form2	T	none	Fruit a slim capsule mostly inside the old flower
+Gentian	climb	N	none	No climbing organs
+Gentian	special	T	yes	Do the lobes at the flower's mouth alternate with smaller folds or teeth between them?
+Gentian	special	T	yes	Do the two leaves of a pair meet at their bases round the stem, with veins running in curves from base to tip?
+Jacob's ladder	rootform	T	horiz tuft many	Short level or oblique rhizome with many fine roots
+Jacob's ladder	stems	T	1 2 3	One to several erect stems
+Jacob's ladder	runner	N	none	Clump-forming, no runners
+Jacob's ladder	habit	T	unb upper	Erect, branched only in the flower group
+Jacob's ladder	where	T	both base	Basal leaves plus stem leaves
+Jacob's ladder	insert	N	alt opp mixed	Leaves single on the stem; opp allowed only if leaflets on the leaf stalk are coded
+Jacob's ladder	attach	T	stalk mixed sessile	Lower leaves stalked, upper nearly stalkless; leaflets stalkless
+Jacob's ladder	divide	N	r3 r7 r8	Two rows of leaflets with one at the end, mostly 6 to 12 or more pairs; fewest in the top leaves
+Jacob's ladder	ringend	N	x	No ring of leaves
+Jacob's ladder	outline	N	oval narrow	Leaflets lance-shaped to oval-oblong, pointed
+Jacob's ladder	margin	N	smooth	Leaflet edge entire
+Jacob's ladder	veins	T	mid none	Midline, side veins faint
+Jacob's ladder	change	T	smaller	Leaves smaller with fewer leaflets upwards
+Jacob's ladder	pos	T	cluster ends	Flowers in a loose to dense group at the stem top
+Jacob's ladder	count	T	7 20 21	Several to many flowers
+Jacob's ladder	form	T	petals tube cup ball	Broad open bell with five rounded lobes and projecting stamens; ball in bud
+Jacob's ladder	petals	N	5	Flower has five broad lobes; applies only where lobes are drawn as petals
+Jacob's ladder	under	T	teeth	Green bell with five pointed teeth, enclosing the fruit
+Jacob's ladder	form2	T	none round	Small roundish capsule inside the toothed cup
+Jacob's ladder	climb	N	none	No climbing organs
+Jacob's ladder	marks	T	none	Leaflets plain green
+Jacob's ladder	special	N	yes	Does each two-rowed leaf end in one single blade at its tip, while the flower group ends the main stem?
+Jacob's ladder	special	T	yes	Are the flowers open bells with five broad rounded lobes, from which a few long threads project?

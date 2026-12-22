@@ -1,0 +1,16 @@
+# Visual reading B
+
+I read the small drawing first, then the continuous sequence 125–128 in ordinary Yale colour. Coordinates are approximate original pixels from upper left, x then y. Links pair the local TIFF and the Yale original. [Index](../../../index.csv) gives file IDs and checksums.
+
+**[158, 85v and 86r foldout](../../../images/158_85v_and_86r_foldout_1006231.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006231)**
+
+At x985–1405 y6230–6640 two outlines form a narrow ring (x1100–1321 y6335–6560). I see eight spaced groups of short strokes across its width, at the top, right, bottom, left and the four diagonals. Several look like triples, especially top and bottom. Fainter strokes at left make an exact total less secure. Small curls near (1191,6411), (1173,6467) and (1227,6474) lie at the ends and bend of an apparent angle. The nearly upright side is darker than the side going right and slightly down. The bend is well left and a little below the ring centre (~1210,6448). Neither side reaches the ring. Writing follows the outer curve. More runs diagonally away to lower left and upper right (wider view x880–1620 y5970–6750). The ring sits in open space below and left of a much larger blue-edged drawing.
+
+## Comparison
+
+- **[125, 69r](../../../images/125_69r_1006198.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006198)**. The narrow wedge at x1510–1995 y1300–1630 has groups of short crossbars between two edges, with dots in the wider intervals. They run out along a spoke. The surrounding wheel has oval ends, writing and a pointed star at the centre.
+- **[126, 69v and 70r](../../../images/126_69v_and_70r_1006199.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006199)**. Left, x1250–2530 y1080–2290, long blue and shorter pale tubes alternate around a star. I count 14 of each, with green ends and short lines of writing beyond. Middle, x3340–4700 y1010–2400, a narrow rim of closely packed rounded cells surrounds a star with writing between its six rays. Outside it are writing and nine blue lobes with radial writing in the gaps. Right, x5510–7200 y870–2550, eight broad blue points alternate with eight thin rays around a face. This shares the eightfold spacing, though the points extend far from the centre and there are no corresponding groups of short bars.
+- **[127, 70v part](../../../images/127_70v_part_1006200.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006200)**. Closest marked ring. See its upper arc x1450–2370 y1080–1350 around two fish. Many bars run across it, mixed with shorter opposed strokes and angular patterns. Writing follows the inside. The bars do not make eight isolated groups.
+- **[128, 70v part](../../../images/128_70v_part_1006201.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006201)**. At x1330–2010 y1320–2010 a horned quadruped and green plant occupy a plain circular frame. Figures with stars recur around it as on 127. The patterned border of 127 is absent.
+
+I found no corresponding three curls joined at an angle in these centres. Grouped bars, a marked rim and eightfold spacing have separate parallels. These comparisons alone do not identify what the angle represents or give a reading for the writing.

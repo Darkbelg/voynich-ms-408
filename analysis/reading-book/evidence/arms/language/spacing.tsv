@@ -1,0 +1,13 @@
+edition	subset	extra_locations	n	outer_wide	internal_wide	outer_wide_only
+before	training	0	307	32		32
+before	training	1	212	194	0	194
+before	training	2	133	109	0	109
+before	reserve	0	65	15		15
+before	reserve	1	42	40	0	40
+before	reserve	2	26	24	0	24
+review	training	0	293	23		23
+review	training	1	226	205	0	205
+review	training	2	133	109	0	109
+review	reserve	0	58	9		9
+review	reserve	1	48	46	0	46
+review	reserve	2	26	24	0	24

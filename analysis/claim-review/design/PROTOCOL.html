@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claim review of MS 408 · protocol</title><style>:root{--b:#f7f5f0;--i:#22201c;--l:#ddd7ca;--a:#2f5d62;--c:#fff}@media(prefers-color-scheme:dark){:root{--b:#1b1a18;--i:#ece7dc;--l:#3c3933;--a:#8fc1c6;--c:#262421}}body{margin:0 auto;max-width:900px;padding:24px;background:var(--b);color:var(--i);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:var(--a)}table{border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}td,th{border:1px solid var(--l);padding:5px 9px;text-align:left;vertical-align:top;overflow-wrap:normal}img{max-width:100%;height:auto;background:var(--c);border-radius:4px}blockquote{border-left:3px solid var(--l);margin-left:0;padding-left:16px}code{font-size:.88em}h1{line-height:1.2}</style><body><h1 id="claim-review-of-ms-408-protocol">Claim review of MS 408 · protocol</h1>
+<p>Written 21 December 2026, before the coordinator opened any MS 408 photograph for this review. The coordinator had read PLANTS.md, HYPOTHESES.md, HANDOFF.md and the earlier vessel, sky and shelf reports, so this is a fresh test of old claims and not a naive reading. The writing in MS 408 stays uninterpreted throughout.</p>
+<h2 id="claims">Claims</h2>
+<p>Every claim has one row and one ID. Different kinds of claim never share a row.</p>
+<table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Claim</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P</td>
+<td>This drawing depicts this plant (or genus, or group)</td>
+<td>P08-H089, poppy on f44v</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Two drawings depict the same plant</td>
+<td>R01, f44v and f6r</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Two drawings share a pictorial source</td>
+<td>F212 and f18v</td>
+</tr>
+<tr>
+<td>V</td>
+<td>This object is a container; this object had this function</td>
+<td>V38</td>
+</tr>
+<tr>
+<td>L</td>
+<td>This writing or drawing belongs to this page, panel or object</td>
+<td>the trace under F204</td>
+</tr>
+<tr>
+<td>S</td>
+<td>MS 408 or a drawing in it derives from a named source or tradition</td>
+<td>f3r and Cotton f. 23r</td>
+</tr>
+<tr>
+<td>D</td>
+<td>A diagram or bathing scene had this use</td>
+<td>the zodiac wheels as a gestation table</td>
+</tr>
+<tr>
+<td>N</td>
+<td>A historical name points to one modern plant</td>
+<td><em>lunaria</em></td>
+</tr>
+</tbody>
+</table>
+<p>"A medieval author gave both drawings the same name" is not testable without reading the text. It is recorded as untestable here and never inferred from P or R.</p>
+<p>Each row states the claim, the best alternative, a distinguishing observation, and what would count against each. Rows are locked with a checksum before the image readers start. A test chosen after seeing its result is marked <strong>exploratory</strong>.</p>
+<h2 id="tests-for-plants">Tests for plants</h2>
+<ol>
+<li><strong>New structural prediction.</strong> Name a visible feature that the claimed plant requires or strongly predicts and the rival does not, and that PLANTS.md does not already cite for that drawing. If every visible feature was already used to make the identification, say so and mark the row exploratory.</li>
+<li><strong>Blind description.</strong> Two readers who are not told the proposed name answer neutral questions about the drawing alone, and save the answers before seeing any comparison picture.</li>
+<li><strong>Fresh-picture line-up.</strong> The same readers then rank six plants for each drawing. Each plant is shown by up to three medieval pictures that PLANTS.md does <strong>not</strong> cite. The six are the claimed plant, its strongest named rival and four fillers drawn at random from the other working names. Order is random. Readers are not told which is claimed.</li>
+<li><strong>Controls.</strong> Labelled drawings from readable herbals go through the same line-up, with their own book excluded from the options. Their success rate shows what the method can detect. The rate at which <em>filler</em> plants win on MS 408 drawings shows how often a wrong name would succeed.</li>
+</ol>
+<p>Pictures are chosen by a script from the written catalogue fields with a fixed random seed. Nobody picks them by eye. Related copies (Vienna, Naples and Morgan M.652; the Old English and Pseudo-Apuleius herbals; Florence, Pavia and Bologna) supply at most one picture per plant.</p>
+<h2 id="verdict-rules-for-plants">Verdict rules for plants</h2>
+<ul>
+<li><strong>Ruled out.</strong> Both readers and the coordinator see that a <em>necessary</em> feature of the claimed plant is contradicted, and paint, cropping, damage, growth stage and rough drawing have each been checked as explanations.</li>
+<li><strong>Weakened.</strong> The locked prediction failed for both readers, or both ranked the rival above the claimed plant, but a reasonable explanation remains.</li>
+<li><strong>Still plausible.</strong> Results are mixed, or the claimed plant and a rival do about equally well.</li>
+<li><strong>Supported.</strong> The locked prediction succeeded for both readers, the claimed plant ranked first of six for both, and no necessary feature is contradicted. Where no fresh picture exists the line-up cannot be run, so the claim cannot rise above <em>still plausible</em> on this evidence.</li>
+<li><strong>Insufficient evidence.</strong> The part needed for the test is missing, hidden or unreadable, or the readers disagree about what is there.</li>
+</ul>
+<p>A verdict of <em>supported</em> means the drawing is better explained by this plant than by the alternatives tried. It does not mean the author had that plant in mind.</p>
+<h2 id="other-tests">Other tests</h2>
+<ul>
+<li><strong>Repeats.</strong> The features that led to the grouping are listed. A different feature is predicted for the second drawing.</li>
+<li><strong>Counterparts between small and large drawings.</strong> Two readers match in greyscale among look-alikes, with "none" allowed. They must name interior details, not colour or outline.</li>
+<li><strong>Smaller drawings.</strong> Two readers classify all 238 independently.</li>
+<li><strong>Vessels.</strong> Two readers record opening, lid, base, supports, straps and connections for all 45 objects and the 22 look-alikes, without being told a proposed function.</li>
+<li><strong>Shared sources.</strong> Known related books (Florence and Pavia; Vienna and Naples) must score as related, and unrelated books must not, before the same measure is applied to MS 408. Dependent copies count once.</li>
+<li><strong>Diagrams.</strong> Two readers count people, stars and divisions. Hidden positions give a range. Predictions for each use are written first.</li>
+<li><strong>Historical passages.</strong> Each passage that decides a claim is checked against the page image with its heading, the entry before and the lines after.</li>
+</ul>
+<h2 id="independence">Independence</h2>
+<p>Readers are separate AI agents of the same model family. Their agreement shows that an observation is repeatable, not that it is true. They may recognise MS 408 or a famous herbal page. They are asked to report any prior knowledge they notice. After provisional verdicts, separate reviewers try to overturn every <em>supported</em> and every <em>ruled out</em> verdict.</p></body></html>

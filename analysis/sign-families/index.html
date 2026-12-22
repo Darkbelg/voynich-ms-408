@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G3 and G7 in repeated sequences · MS 408</title>
+<link rel="stylesheet" href="../font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:15px 20px;max-width:1070px;background:#eeede5;color:#173c33;font:15px/1.45 "MS 408 Forms",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:3px}a:hover{color:#8f390f}
+header,nav,.bar,footer,.keys{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+h1,h2,p{margin:0}h1,h2{font:normal 28px/1.16 "MS 408 Forms",Georgia,serif}h2{font-size:21px}
+p{margin:7px 0 12px}
+button,select{font:inherit;color:inherit;background:#fcfbf7;border:1px solid #c5cbbe;padding:7px 11px;border-radius:6px;max-width:100%;cursor:pointer}
+select{font-weight:550}button:hover:enabled{background:#e2eadc}button:disabled{opacity:.42;cursor:default}
+#summary{font-variant-numeric:tabular-nums;margin-right:auto}
+#controls{margin-bottom:13px;font-size:14px;gap:8px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+article{background:#fcfbf7;border:1px solid #d5d5c9;border-radius:10px;padding:12px;min-width:0}
+.bar{margin-bottom:8px;gap:3px}
+small,.meta{font-size:13px;color:#51665e}
+canvas{display:block;width:100%;height:174px;background:#e6dfd0;object-fit:contain;border-radius:4px 4px 0 0}
+.keys{margin:0 auto 6px;gap:2px;flex-wrap:nowrap}
+.keys a{flex:1;background:#e6ede7;text-align:center;padding:3px 0;font-size:30px;line-height:1.1;text-decoration:none}
+.keys b{display:block;margin-top:4px;font:600 13px/1.5 system-ui}.keys a.hot{background:#f7d8b8;color:#753017}.keys a.next{background:#d6e5f5;color:#1c4469}
+.keys a:hover{outline:2px solid currentColor}.meta{display:flex;justify-content:space-between;gap:7px;flex-wrap:wrap}
+footer{padding:14px 0 6px;font-size:13px}#empty{padding:22px;background:#fcfbf7}#prev,#more{font-weight:600}
+@media(max-width:735px){body{padding:12px}main{grid-template-columns:1fr}h1{font-size:25px}select{font-size:14px}canvas{height:150px}.keys a{font-size:24px}.keys b{font-size:11px}}
+</style></head>
+<body>
+<header><h1>G3 ■ and G7 △ in repeated sequences</h1><nav><a href="README.md">Findings</a><a href="audit/README.md">Gap checks</a><a href="occurrences.tsv">Occurrence list</a></nav></header>
+<p>Orange marks the tall shape. Blue marks the next shape. Select a symbol to inspect its ink in the visual book.</p>
+<nav id="controls">
+<select id="group" aria-label="Sequence">
+<option value="examples">Selected comparisons</option>
+<option value="exact">◇▲_◆●★✚ · 98 whole runs</option>
+<option value="short">◇▲_●★✚ · 347</option>
+<option value="double">◇▲_●●★✚ · 371</option>
+<option value="triple">◇▲_●●●★✚ · 13</option>
+<option value="marked">◇▲_◉●★✚ · 19</option>
+<option value="longer">Extra ★ on f115r</option>
+<option value="with">Five patterns with ◆ · 167</option>
+<option value="without">Five patterns without ◆ · 364</option>
+<option value="rare">Three earlier exceptions</option>
+</select>
+<select id="form" aria-label="Tall shape"><option value="">Both shapes</option><option>■</option><option>△</option></select>
+<select id="gap" aria-label="Gaps"><option value="">All gaps</option><option value="firm">Firm edges</option><option value="possible">Doubtful gap</option></select>
+<select id="set" aria-label="Sample"><option value="">All pages</option><option value="test">Reserved</option><option value="development">Development</option><option value="anchor">f115r/v</option></select>
+<span id="summary" aria-live="polite"></span><button id="prev">Back</button><button id="more">Next</button></nav>
+<main id="cards"></main><p id="empty" hidden>No matches for these filters. <button id="reset">Reset</button></p>
+<footer>Book divisions are provisional. A firm edge is a clear gap or segment boundary. Turned writing is levelled for comparison. <a href="../grounding/sources.tsv">Ordinary Yale scans and checksums</a></footer>
+<script src="sites.js"></script><script src="view.js"></script></body></html>

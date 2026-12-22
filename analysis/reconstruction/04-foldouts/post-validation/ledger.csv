@@ -1,0 +1,5 @@
+reader,session,effort,first,second,traversal,task,execution,first_notes,second_notes,first_raw,second_raw,spans,measured,changes
+01,/root/r01,low (original role),139,140,top down increasing x,readers/01/task.md,resumed and filed,readers/01/139.md,readers/01/140.md,readers/01/139.tsv,readers/01/140.tsv,737,14,readers/01/corrections.md
+02,/root/r02,low (original role),140,139,bottom up decreasing x,readers/02/task.md,resumed and filed,readers/02/140.md,readers/02/139.md,readers/02/140.tsv,readers/02/139.tsv,1021,730,
+05,/root/r05,low (original role),147,148,top down increasing x,readers/05/task.md,"no initial output or acknowledgement, interrupted then same session resumed and filed",readers/05/147.md,readers/05/148.md,readers/05/147.tsv,readers/05/148.tsv,746,50,
+06,/root/r06,low (original role),148,147,bottom up decreasing x,readers/06/task.md,"no initial output or acknowledgement, interrupted then same session resumed and filed",readers/06/148.md,readers/06/147.md,readers/06/148.tsv,readers/06/147.tsv,594,375,readers/06/corrections.md

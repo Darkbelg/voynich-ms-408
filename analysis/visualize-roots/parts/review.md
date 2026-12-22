@@ -1,0 +1,11 @@
+# Independent visual comparisons
+Work in analysis/visualize-roots/parts. Read your assigned sheets/NN.txt and inspect ALL the listed colour photographs via view_image (use batches of 3-4). Each sheet shows a small target at upper left on green and 15 possibilities in arbitrary order. Assess ONLY the indicated structure. Compare roots with roots, leaves with leaves, heads with flowers or fruits. Ignore stray pieces from other parts. Exclude wrong parts or unusable crops. Also check the three complete gallery sheets sheets/all-{part}-1.jpg through -3.jpg for each part in your batch and bring in stronger overlooked candidates from them where appropriate. Codes are identical across sheets. No need to see any earlier studies, code key, reference names or other readers' results. Report suspect boxes separately with the code. No subagents.
+
+Write only reviews/NN.tsv. Exact tab header below. For each target select FIVE DISTINCT codes of the same organ in order from LEAST to MOST similar among your five. On ties put the visually preferred one later. Score on absolute resemblance. Even if all five are weak keep five, score honestly. Count no points for colour alone or missing evidence.
+* shape (0-4) outline and proportion. 0 none, 1 broad family only, 2 partial contour, 3 close outline, 4 distinctive near match.
+* arrangement (0-3) count, branching, direction and attachment. 0 different, 1 shared tendency, 2 similar structure, 3 matching topology.
+* detail (0-3) distinctive lobes, margins, tip shapes, surface marks or fine offshoots. 0 no specific match, 1 isolated detail, 2 several, 3 distinctive pattern repeated.
+* Sum 0-4 weak, 5-7 partial, 8-10 close. Reason in 10-18 plain English words per pair. Describe a specific shared visible trait and a concrete difference or limitation. No codes in reason. No invented botany, no translations. Use only visible evidence. No need to quote scores in text. Use plain integers including small. Example header ONLY
+small	part	code	shape	arrangement	detail	reason
+
+Write efficiently in batches. Check the file has five codes per target, nondecreasing score, correct headers and part. If your context is short, save completed rows before going on. Respond very briefly when done.

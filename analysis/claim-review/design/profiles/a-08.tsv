@@ -1,0 +1,239 @@
+plant	column	status	codes	basis
+Poppy	rootform	T	tap fork	annuals and many perennials have one main root, sometimes divided; some perennials are tufted or creeping
+Poppy	runner	T	none	no runners in most species; a few perennials creep underground
+Poppy	habit	N	unb upper lower fork basal	erect stems or leafless flower stalks from a rosette; never winding or trailing
+Poppy	surface	T	hair plain	usually bristly-hairy; opium poppy nearly smooth
+Poppy	insert	T	alt	stem leaves single; some species have basal leaves only
+Poppy	attach	N	stalk sessile clasp mixed	lower leaves stalked, upper ones sessile or clasping; stalk never meets the middle of the blade
+Poppy	divide	T	lob cut fine	mostly deeply cut once or twice; opium poppy lobed, some nearly undivided
+Poppy	change	T	same smaller	upper leaves usually smaller and less stalked
+Poppy	pos	T	one ends basal	flowers single on long stalks; a few species have racemes or panicles
+Poppy	form	T	petals ball cup	broad petals when open, closed ball as bud or capsule; double garden forms exist
+Poppy	petals	T	4 5 6 x	normally four, up to six; x in bud or fruit
+Poppy	under	T	none	the two sepals fall as the flower opens
+Poppy	form2	T	crown round none	capsule with a flat cap; buds plain and round
+Poppy	climb	N	none	no climbing organs in the genus
+Poppy	marks	T	none	leaves plain
+Poppy	special	T	yes	Does the round or egg-shaped fruit end in a flat or low lid with lines radiating from its centre, rather than in separate horns?
+Poppy	special	T	yes	Do closed buds hang from the sharply bent tip of a long bare stalk while open flowers or fruits stand upright?
+Nigella	rootform	T	tap tuft	annual with one slender main root and fine side roots
+Nigella	runner	N	none	annuals without runners
+Nigella	habit	N	unb upper lower fork	erect leafy annual stem; no trailing or leafless-stalk habit once it flowers
+Nigella	branch	T	none alt irr	branches rise singly
+Nigella	surface	T	plain hair	smooth or finely hairy, never thorny
+Nigella	where	T	stem both	leaves spread along the stem
+Nigella	insert	T	alt	stem leaves single; some species add a ring directly under the flower
+Nigella	attach	N	stalk sessile clasp mixed	lower leaves stalked, upper ones nearly sessile; never joined at the middle of the blade
+Nigella	divide	T	fine	two or three times cut into narrow segments; one or two species have simpler leaves
+Nigella	outline	T	thread narrow	segments are threadlike to linear
+Nigella	margin	T	smooth	segments are entire
+Nigella	pos	T	one ends	flowers single at the tips of stem and branches
+Nigella	form	T	petals ball cup	five petal-like parts, or an inflated fruit; double garden forms exist
+Nigella	petals	T	5 x	five petal-like sepals; x in bud or fruit
+Nigella	under	T	none collar	bare in some species, a collar of threadlike leaves in others
+Nigella	form2	T	crown rib none	joined seed vessels form a ribbed body with projecting horns
+Nigella	climb	N	none	no climbing organs
+Nigella	marks	T	none	leaves plain
+Nigella	special	T	yes	Does the fruit end in several separate long thin horns, rather than in one flat lid?
+Nigella	special	T	yes	Do the broad petals narrow to a short stalk at their base, around a ring of much smaller bodies with several long points standing in the centre?
+Bogbean	rootform	N	horiz many tuft	long creeping horizontal body with roots; a short piece may show roots only; never tapering, round or swollen in lumps
+Bogbean	runner	T	ext none	the thick creeping body extends sideways, in or on mud or water
+Bogbean	habit	T	basal wind	leaves and bare flower stalk rise from a creeping body
+Bogbean	branch	T	none	flower stalk unbranched; only the creeping body branches
+Bogbean	surface	T	plain joint	hairless; creeping body ringed by old leaf bases
+Bogbean	where	T	base both	leaves crowd at the end of the creeping body, none on the flower stalk
+Bogbean	insert	T	ring alt	three blades from one point; whole leaves single along the creeping body
+Bogbean	attach	N	stalk clasp mixed	long leaf stalk with a sheathing base
+Bogbean	divide	N	f3	always three blades from one point (first seedling leaves ignored)
+Bogbean	ringend	T	end x	the three blades end the leaf stalk; x if not read as a ring
+Bogbean	outline	N	oval round wedge	blades elliptic to obovate
+Bogbean	margin	N	smooth scallop	entire or faintly wavy, never sharply toothed
+Bogbean	veins	T	mid side	clear midline with weak side veins
+Bogbean	change	T	same	all leaves have the same form
+Bogbean	pos	N	spike cluster basal	upright raceme on a leafless stalk from the base
+Bogbean	count	T	7 20 21	usually about ten to twenty flowers
+Bogbean	form	T	petals tube brush ball	short tube with five fringed lobes; buds and fruits round
+Bogbean	petals	T	5 x	five lobes, rarely six
+Bogbean	under	T	none teeth	small five-lobed calyx
+Bogbean	form2	T	none round	small round capsule
+Bogbean	climb	N	none	no climbing organs
+Bogbean	marks	T	none	leaves plain
+Bogbean	special	N	yes	Is the upper face or edge of each petal of an open flower covered with long threads?
+Bogbean	special	T	yes	Do long-stalked leaves and a separate bare flower stalk rise from the end of a thick horizontal body marked with rings or old sheaths?
+Dragon arum	rootform	N	round lumps	one rounded or flattened tuber, with or without offsets
+Dragon arum	stems	T	1	one false stem of rolled leaf sheaths from each tuber
+Dragon arum	runner	N	none	no runners
+Dragon arum	habit	N	unb basal	false stem never branches; young or non-flowering plants show leaves only
+Dragon arum	branch	N	none	no branches
+Dragon arum	surface	T	plain	smooth and hairless, though blotched
+Dragon arum	where	T	base stem both	leaf sheaths wrap one another up the false stem
+Dragon arum	attach	N	stalk clasp mixed	long leaf stalk with a sheath round the stem; never joined at the middle of the blade
+Dragon arum	divide	T	f8 f6 cut	foot-shaped leaf with about nine to fifteen fingers; juvenile leaves undivided
+Dragon arum	outline	T	narrow oval	separate fingers are lance-shaped
+Dragon arum	margin	N	smooth	edges entire
+Dragon arum	veins	T	mid side	each finger has a midline
+Dragon arum	pos	N	one cluster basal	single flowering body at the top; the berries form one dense head
+Dragon arum	count	T	1	one body per stem; separate berries may be counted in fruit
+Dragon arum	form	T	cup tube lip	one wrapped sheet with a projecting rod; in fruit a head of berries
+Dragon arum	petals	N	x 1	no separate petals; the single sheet might be counted as one
+Dragon arum	under	T	none	only stalk below the sheet
+Dragon arum	form2	N	none bunch	the fruit is a dense club of berries
+Dragon arum	climb	N	none	no climbing organs
+Dragon arum	marks	T	none dots band	leaves often carry pale flecks or streaks, sometimes none
+Dragon arum	special	N	yes	Is the flowering body one large pointed sheet wrapped at its base round a single long smooth rod?
+Dragon arum	special	T	yes	Is the stem marked all over with irregular blotches or streaks of a second colour?
+Pot marigold	rootform	T	tap tuft	slender main root with many fine side roots
+Pot marigold	runner	N	none	no runners
+Pot marigold	habit	N	unb upper lower fork	leafy stem, simple or branched
+Pot marigold	branch	T	none alt irr	branches rise singly
+Pot marigold	surface	T	hair plain	short glandular hairs, easily overlooked
+Pot marigold	where	T	stem both	leafy to near the heads
+Pot marigold	insert	T	alt	leaves single; only the seed leaves are paired
+Pot marigold	attach	N	stalk sessile clasp mixed	lower leaves taper to a stalklike base, upper ones sessile or half clasping; never joined at the middle
+Pot marigold	divide	N	undiv	leaves always simple
+Pot marigold	ringend	T	x	no rings of leaves on the stem
+Pot marigold	outline	N	oval narrow wedge	oblong, lance-shaped or spatula-shaped
+Pot marigold	margin	N	smooth fine scallop	entire or with weak distant teeth
+Pot marigold	veins	T	mid side	clear midline with weak side veins
+Pot marigold	change	T	smaller same	upper leaves smaller
+Pot marigold	pos	N	one ends	single heads end stem and branches
+Pot marigold	form	N	rays ball cup brush	rayed head when open; closed bud; compact fruit head; never a few broad petals, tube or lip
+Pot marigold	petals	T	x	a head of rays, not separate petals; rays far exceed seven
+Pot marigold	under	T	teeth collar	one or two rows of narrow pointed green bracts
+Pot marigold	form2	T	none spiny	the ripe head can look rough or clawed
+Pot marigold	climb	N	none	no climbing organs
+Pot marigold	marks	T	none	leaves plain
+Pot marigold	special	N	yes	Does the ripe head consist of a ring of large curved, claw-like or boat-shaped bodies with rough backs?
+Pot marigold	special	T	yes	Do many narrow strap-shaped rays, with blunt or finely notched tips, surround one broad flat centre?
+Comfrey	rootform	T	tap fork many	thick fleshy root, often divided
+Comfrey	runner	N	none	no runners
+Comfrey	habit	N	unb upper lower fork	erect leafy flowering stem, never trailing
+Comfrey	surface	T	hair plain	always bristly in life, but a simple drawing may omit hairs
+Comfrey	where	T	both	large leaves at the base and smaller ones up the stem
+Comfrey	insert	T	alt mixed	leaves single; the uppermost may be nearly paired
+Comfrey	attach	N	stalk sessile clasp mixed	lower leaves stalked, upper ones sessile and running down the stem; never joined at the middle
+Comfrey	divide	N	undiv	leaves always simple
+Comfrey	ringend	T	x	no rings of leaves on the stem
+Comfrey	outline	N	oval narrow	egg- to lance-shaped, tapering at the base
+Comfrey	margin	N	smooth	edges entire
+Comfrey	veins	T	side mid	strong net with side veins
+Comfrey	change	T	smaller	upper leaves smaller
+Comfrey	pos	T	side cluster ends	drooping groups on curved branch tips
+Comfrey	count	T	7 20 21	several to many flowers
+Comfrey	form	N	tube ball cup	hanging tube or bell; buds closed; calyx with projecting style after flowering
+Comfrey	petals	N	x	petals joined into a tube
+Comfrey	under	T	teeth none	calyx with five pointed teeth
+Comfrey	form2	T	none	four small nutlets hidden in the calyx
+Comfrey	climb	N	none	no climbing organs
+Comfrey	marks	T	none	leaves plain
+Comfrey	special	N	yes	Do the edges of the upper leaves continue down the stem as raised strips or wings below the point where the leaf joins?
+Comfrey	special	T	yes	Do closed-sided, bell-like flowers hang in a row from a stalk whose tip curls over, with younger buds nearest the curl?
+Wild strawberry	rootform	T	horiz tuft many	short stock with many fibrous roots
+Wild strawberry	runner	T	plantlet ext	long thin runners that root and form new plants; absent early or in some forms
+Wild strawberry	habit	T	basal wind	leaves and flower stalks from the crown; runners trail
+Wild strawberry	surface	T	hair plain	hairy stalks, easily overlooked
+Wild strawberry	where	T	base	leaves in a tuft; at most one small leaf on the flower stalk
+Wild strawberry	insert	T	ring	three blades from one point on each leaf stalk
+Wild strawberry	attach	N	stalk mixed	leaves long-stalked; only small bracts are sessile
+Wild strawberry	divide	N	f3	always three blades from one point (first seedling leaves and one garden sport ignored)
+Wild strawberry	ringend	T	end x	the three blades end the leaf stalk; x if not read as a ring
+Wild strawberry	outline	N	oval round wedge	blades egg-shaped to wedge-based
+Wild strawberry	margin	N	coarse fine scallop	edge always clearly toothed
+Wild strawberry	veins	T	side	straight parallel side veins, one to each tooth
+Wild strawberry	change	T	same	all leaves have the same form
+Wild strawberry	pos	T	basal cluster ends	small loose group on a stalk from the crown
+Wild strawberry	count	T	3 7	a few flowers or fruits on each stalk
+Wild strawberry	form	T	petals ball dots	broad petals, or a round fruit with seeds on its surface
+Wild strawberry	petals	T	5 x	normally five; x in bud or fruit
+Wild strawberry	under	T	teeth collar	ring of ten pointed green parts, persisting in fruit
+Wild strawberry	form2	T	round none	small round or egg-shaped fleshy fruit
+Wild strawberry	climb	N	none	runners trail but do not climb
+Wild strawberry	marks	T	none	leaves plain
+Wild strawberry	special	N	yes	Is the fruit a round or cone-shaped solid body dotted over its whole surface with small seeds, with pointed green parts at its stalk end?
+Cinquefoil or tormentil	habit	T	basal lower upper wind	rosette, erect, spreading or creeping stems according to species
+Cinquefoil or tormentil	surface	T	hair plain	usually hairy, not thorny
+Cinquefoil or tormentil	insert	T	ring alt	blades from one point; whole leaves single on the stem
+Cinquefoil or tormentil	attach	N	stalk sessile clasp mixed	lower leaves stalked, upper ones may be sessile; stalk never meets the middle of a blade
+Cinquefoil or tormentil	divide	T	f3 f5 f6	mostly three to seven blades from one point; silverweed and shrubby species have blades in two rows
+Cinquefoil or tormentil	ringend	T	end x	blades end the leaf stalk; x if not read as a ring
+Cinquefoil or tormentil	outline	T	oval wedge narrow	blades mostly widest above the middle
+Cinquefoil or tormentil	margin	T	coarse fine	toothed in most species; shrubby species entire
+Cinquefoil or tormentil	veins	T	side mid	side veins run to the teeth
+Cinquefoil or tormentil	pos	T	ends cluster axil one	loose groups or single long-stalked flowers
+Cinquefoil or tormentil	form	T	petals ball	broad petals, or a closed bud or fruiting calyx
+Cinquefoil or tormentil	petals	T	5 4 x	five in most, four in tormentil
+Cinquefoil or tormentil	under	T	teeth collar	double ring of pointed green parts
+Cinquefoil or tormentil	form2	T	none	dry seeds stay small inside the calyx; one mock-strawberry species has a round fruit
+Cinquefoil or tormentil	climb	N	none	no climbing organs
+Cinquefoil or tormentil	marks	T	none	blades plain; undersides may be silvery
+Cinquefoil or tormentil	special	N	yes	Is there a double ring of pointed green parts under the flower, with narrow and broad ones alternating and twice as many in all as there are petals?
+Cinquefoil or tormentil	special	T	yes	Is the outer edge of each broad petal notched, so that the petal is heart-shaped?
+Viper's bugloss	rootform	N	tap fork	long stout main root, at most divided
+Viper's bugloss	runner	N	none	no runners
+Viper's bugloss	habit	N	unb upper lower fork basal	first-year rosette, then erect flowering stem; never trailing
+Viper's bugloss	surface	T	hair thorn	stiff bristles all over; a simple drawing may omit them
+Viper's bugloss	where	T	both base	basal rosette and leafy stem
+Viper's bugloss	insert	T	alt	stem leaves single
+Viper's bugloss	attach	N	stalk sessile clasp mixed	rosette leaves stalked, stem leaves sessile; never joined at the middle
+Viper's bugloss	divide	N	undiv	leaves always simple
+Viper's bugloss	ringend	T	x	no rings of leaves on the stem
+Viper's bugloss	outline	N	narrow oval	lance- to strap-shaped
+Viper's bugloss	margin	N	smooth	edges entire
+Viper's bugloss	veins	T	mid none	only the midline is prominent
+Viper's bugloss	change	T	smaller	upper leaves smaller
+Viper's bugloss	pos	T	spike side axil	short curled side sprays up the stem, together a tall spike
+Viper's bugloss	count	T	20 21	many flowers
+Viper's bugloss	form	N	tube lip cup ball	unequal funnel with projecting threads; closed buds
+Viper's bugloss	petals	N	x	petals joined into a funnel
+Viper's bugloss	under	T	teeth none	calyx with five narrow teeth
+Viper's bugloss	form2	T	none	small nutlets hidden in the calyx
+Viper's bugloss	climb	N	none	no climbing organs
+Viper's bugloss	marks	T	none	leaves plain
+Viper's bugloss	special	N	yes	Do several long threads stick out beyond the slanting open mouth of the funnel-shaped flower?
+Viper's bugloss	special	T	yes	Is the stem covered with stiff hairs, many of them rising from a dark dot?
+Elder	runner	N	none	shrub or small tree without runners
+Elder	habit	T	lower upper	branched woody plant; a cut shoot may be unbranched
+Elder	branch	T	opp none	branches in opposite pairs, though one of a pair often fails
+Elder	surface	T	plain joint	hairless, with thickened leaf nodes
+Elder	where	T	stem	leaves on the shoots
+Elder	insert	N	opp	leaves in pairs, and blades in pairs along the leaf stalk
+Elder	attach	N	stalk	leaves always stalked
+Elder	divide	N	r3 r7	two to three pairs of blades and an end blade, sometimes one or four pairs (first seedling leaves and cut-leaved garden sport ignored)
+Elder	outline	N	oval narrow	elliptic to lance-shaped with a long point
+Elder	margin	N	fine coarse	edge saw-toothed
+Elder	veins	T	side mid	side veins from a midline
+Elder	change	T	same	same leaf form along the shoot
+Elder	pos	N	cluster ends one	broad flat group ends the shoot; might be read as a single body
+Elder	count	T	21	very many flowers or berries
+Elder	form	N	petals dots ball	tiny open flowers, buds or berries
+Elder	petals	T	5 x	five small lobes; x in bud, in fruit or when drawn as dots
+Elder	under	T	none	calyx minute
+Elder	form2	T	bunch none round	bunch of small round berries
+Elder	climb	N	none	no climbing organs
+Elder	marks	T	none	leaves plain
+Elder	special	T	yes	Do about five main stalks spread from one point at the shoot tip and divide again and again, bringing very many tiny bodies to one broad flat or slightly domed level?
+Elder	special	T	yes	Is the bark of the older shoots scattered with small raised spots or warts?
+Clubmoss	stem	N	y	the plant body is a leafy stem; there is no leaf-only stage in the mature plant
+Clubmoss	flower	N	n	spore plant without flowers; only narrow cones, which a viewer might take for flowers
+Clubmoss	rootform	N	tuft horiz many	thin forked rootlets from a creeping stem; no tapering or swollen root
+Clubmoss	runner	T	ext	long leafy stems creep sideways and root
+Clubmoss	habit	T	wind fork lower	creeping main stem with rising branches
+Clubmoss	branch	T	repeat irr	repeated forking, equal or unequal
+Clubmoss	where	N	stem	leaves cover the stems; no basal leaves
+Clubmoss	insert	T	ring alt	leaves crowded in close spirals or false rings
+Clubmoss	attach	N	sessile clasp	leaves have no stalk; base may run along the stem
+Clubmoss	divide	N	undiv	leaves always simple
+Clubmoss	ringend	T	on x	where leaves seem ringed, the stem continues
+Clubmoss	outline	T	thread narrow	small needles; flat-stemmed relatives have broader scales
+Clubmoss	margin	N	smooth fine	entire or minutely toothed
+Clubmoss	veins	N	none mid	a single vein only
+Clubmoss	change	T	same	leaves alike, smaller on the cone stalks
+Clubmoss	pos	T	ends one	cones end branches or stalks
+Clubmoss	form	N	ball brush dots	only narrow scaly cones, for which no code fits well; never petals, rays, bell or lip
+Clubmoss	petals	N	x	no petals
+Clubmoss	under	T	none	the cone joins its stalk without a cup
+Clubmoss	form2	N	none pod	no fruit; an upright cone might be read as a pod
+Clubmoss	climb	T	none	trailing; one climbing species is sometimes included
+Clubmoss	marks	T	none	leaves plain
+Clubmoss	special	N	yes	Are the stem and its branches clothed on all sides with crowded small needle- or scale-like leaves, hiding most of the stem surface?
+Clubmoss	special	T	yes	Do upright, thinly scaled stalks carry one to a few narrow upright cylinders covered with overlapping scales?

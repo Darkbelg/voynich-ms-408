@@ -1,0 +1,162 @@
+test	sample	subset	G75_G1	G75_n	G75_pct	others_G1	others_n	others_pct	paired_scans	positive	negative	weight	difference_pp
+G3_next	all	same	2662	4042	65.86	742	2620	28.32	171	130	26	1410.342	34.29
+G3_next	all	rank first	542	802	67.58	159	510	31.18	78	58	6	261.843	36.45
+G3_next	all	rank later	2061	3149	65.45	573	2073	27.64	165	123	25	1082.815	33.81
+G3_next	all	rank unknown	59	91	64.84	10	37	27.03	10	7	2	18.315	22.15
+G3_next	all	gap -25..19	687	752	91.36	173	587	29.47	85	72	5	265.469	59.81
+G3_next	all	gap 20..39	1763	2613	67.47	497	1594	31.18	158	115	24	849.497	32.89
+G3_next	all	gap 40..59	201	628	32.01	70	408	17.16	91	47	13	197.953	16.22
+G3_next	all	gap 60..150	9	41	21.95	2	29	6.9	11	4	1	8.533	23.05
+G3_next	all	gap >150	2	8	25.0	0	2	0.0	1	1	0	0.5	100.0
+G3_next	all	ring_gap -25..19	0	65	0.0	0	414	0.0	36	0	0	40.782	0.0
+G3_next	all	ring_gap 20..39	54	904	5.97	6	1103	0.54	120	16	0	414.467	4.38
+G3_next	all	ring_gap 40..59	895	1322	67.7	219	557	39.32	100	53	16	316.742	16.57
+G3_next	all	ring_gap 60..150	1711	1743	98.16	517	544	95.04	124	19	17	343.547	2.43
+G3_next	all	ring_gap >150	2	8	25.0	0	2	0.0	1	1	0	0.5	100.0
+G3_next	all	fragment	3	39	7.69	5	46	10.87	13	2	1	8.75	5.71
+G3_next	all	wrap	152	224	67.86	156	231	67.53	69	19	24	75.449	-0.06
+G3_next	all	end	10	18	55.56	7	10	70.0	3	1	1	2.0	0.0
+G3_next	development	same	2238	3433	65.19	601	2080	28.89	146	107	24	1143.934	32.95
+G3_next	development	rank first	441	653	67.53	124	380	32.63	62	46	6	198.887	36.15
+G3_next	development	rank later	1746	2699	64.69	468	1664	28.12	141	101	23	887.075	32.31
+G3_next	development	rank unknown	51	81	62.96	9	36	25.0	9	7	2	17.515	23.17
+G3_next	development	gap -25..19	616	672	91.67	135	467	28.91	68	57	5	220.873	60.36
+G3_next	development	gap 20..39	1460	2197	66.45	405	1253	32.32	133	93	22	681.336	31.01
+G3_next	development	gap 40..59	153	519	29.48	60	333	18.02	76	36	11	158.236	12.0
+G3_next	development	gap 60..150	8	38	21.05	1	26	3.85	10	3	1	8.033	18.26
+G3_next	development	gap >150	1	7	14.29	0	1	0.0	0	0	0	0	
+G3_next	development	ring_gap -25..19	0	56	0.0	0	332	0.0	27	0	0	34.009	0.0
+G3_next	development	ring_gap 20..39	52	789	6.59	6	854	0.7	100	15	0	339.513	4.94
+G3_next	development	ring_gap 40..59	776	1142	67.95	162	435	37.24	83	45	12	250.627	17.78
+G3_next	development	ring_gap 60..150	1409	1439	97.92	433	458	94.54	105	17	16	284.575	2.53
+G3_next	development	ring_gap >150	1	7	14.29	0	1	0.0	0	0	0	0	
+G3_next	development	fragment	3	32	9.38	5	40	12.5	10	2	1	6.75	7.41
+G3_next	development	wrap	129	187	68.98	128	190	67.37	54	15	16	59.804	2.98
+G3_next	development	end	9	16	56.25	6	8	75.0	3	1	1	2.0	0.0
+G3_next	reserve	same	424	609	69.62	141	540	26.11	25	23	2	266.408	40.04
+G3_next	reserve	rank first	101	149	67.79	35	130	26.92	16	12	0	62.956	37.4
+G3_next	reserve	rank later	315	450	70.0	105	409	25.67	24	22	2	195.74	40.58
+G3_next	reserve	rank unknown	8	10	80.0	1	1	100.0	1	0	0	0.8	0.0
+G3_next	reserve	gap -25..19	71	80	88.75	38	120	31.67	17	15	0	44.596	57.09
+G3_next	reserve	gap 20..39	303	416	72.84	92	341	26.98	25	22	2	168.16	40.52
+G3_next	reserve	gap 40..59	48	109	44.04	10	75	13.33	15	11	2	39.717	33.03
+G3_next	reserve	gap 60..150	1	3	33.33	1	3	33.33	1	1	0	0.5	100.0
+G3_next	reserve	gap >150	1	1	100.0	0	1	0.0	1	1	0	0.5	100.0
+G3_next	reserve	ring_gap -25..19	0	9	0.0	0	82	0.0	9	0	0	6.773	0.0
+G3_next	reserve	ring_gap 20..39	2	115	1.74	0	249	0.0	20	1	0	74.954	1.8
+G3_next	reserve	ring_gap 40..59	119	180	66.11	57	122	46.72	17	8	4	66.115	12.0
+G3_next	reserve	ring_gap 60..150	302	304	99.34	84	86	97.67	19	2	1	58.972	1.97
+G3_next	reserve	ring_gap >150	1	1	100.0	0	1	0.0	1	1	0	0.5	100.0
+G3_next	reserve	fragment	0	7	0.0	0	6	0.0	3	0	0	2.0	0.0
+G3_next	reserve	wrap	23	37	62.16	28	41	68.29	15	4	8	15.645	-11.69
+G3_next	reserve	end	1	2	50.0	1	2	50.0	0	0	0	0	
+firm_next	all	same	3230	5343	60.45	951	5472	17.38	181	157	14	2491.317	42.25
+firm_next	all	rank first	713	1203	59.27	223	1169	19.08	126	91	10	518.574	39.83
+firm_next	all	rank later	2454	4034	60.83	715	4229	16.91	172	149	15	1878.536	43.09
+firm_next	all	rank unknown	63	106	59.43	13	74	17.57	17	13	2	30.827	36.66
+firm_next	all	gap -25..19	840	980	85.71	225	2175	10.34	119	99	8	584.252	73.48
+firm_next	all	gap 20..39	2110	3378	62.46	628	2570	24.44	166	131	21	1277.777	36.43
+firm_next	all	gap 40..59	266	916	29.04	96	665	14.44	113	59	17	326.748	15.13
+firm_next	all	gap 60..150	12	61	19.67	2	56	3.57	18	6	1	14.97	23.82
+firm_next	all	gap <-25	0	0		0	3	0.0	0	0	0	0	
+firm_next	all	gap >150	2	8	25.0	0	3	0.0	1	1	0	0.5	100.0
+firm_next	all	ring_gap -25..19	0	140	0.0	0	1950	0.0	63	0	0	115.667	0.0
+firm_next	all	ring_gap 20..39	62	1330	4.66	7	1949	0.36	133	18	0	677.531	3.47
+firm_next	all	ring_gap 40..59	1093	1743	62.71	266	835	31.86	121	65	19	469.094	19.16
+firm_next	all	ring_gap 60..150	2073	2122	97.69	678	732	92.62	141	33	20	457.717	4.81
+firm_next	all	ring_gap <-25	0	0		0	3	0.0	0	0	0	0	
+firm_next	all	ring_gap >150	2	8	25.0	0	3	0.0	1	1	0	0.5	100.0
+firm_next	all	fragment	3	53	5.66	5	62	8.06	17	2	1	13.107	2.54
+firm_next	all	wrap	181	339	53.39	181	369	49.05	101	40	37	130.952	1.6
+firm_next	all	end	12	25	48.0	9	15	60.0	5	2	1	3.333	15.0
+firm_next	development	same	2730	4557	59.91	779	4428	17.59	156	133	13	2059.187	41.32
+firm_next	development	rank first	586	999	58.66	179	917	19.52	105	74	9	412.71	39.23
+firm_next	development	rank later	2089	3463	60.32	588	3439	17.1	148	126	14	1561.494	42.17
+firm_next	development	rank unknown	55	95	57.89	12	72	16.67	16	12	2	29.494	36.06
+firm_next	development	gap -25..19	752	877	85.75	181	1795	10.08	100	81	8	507.767	73.68
+firm_next	development	gap 20..39	1756	2847	61.68	511	2035	25.11	141	108	20	1026.724	34.86
+firm_next	development	gap 40..59	210	770	27.27	86	549	15.66	98	48	16	267.49	11.88
+firm_next	development	gap 60..150	11	56	19.64	1	44	2.27	16	5	1	12.914	21.59
+firm_next	development	gap <-25	0	0		0	3	0.0	0	0	0	0	
+firm_next	development	gap >150	1	7	14.29	0	2	0.0	0	0	0	0	
+firm_next	development	ring_gap -25..19	0	125	0.0	0	1614	0.0	52	0	0	101.995	0.0
+firm_next	development	ring_gap 20..39	58	1149	5.05	7	1531	0.46	112	15	0	557.539	3.73
+firm_next	development	ring_gap 40..59	944	1504	62.77	200	663	30.17	103	56	15	376.81	19.6
+firm_next	development	ring_gap 60..150	1727	1772	97.46	572	615	93.01	120	28	19	378.513	3.79
+firm_next	development	ring_gap <-25	0	0		0	3	0.0	0	0	0	0	
+firm_next	development	ring_gap >150	1	7	14.29	0	2	0.0	0	0	0	0	
+firm_next	development	fragment	3	46	6.52	5	52	9.62	14	2	1	10.679	3.12
+firm_next	development	wrap	155	284	54.58	149	301	49.5	84	32	29	107.601	3.13
+firm_next	development	end	11	23	47.83	8	11	72.73	4	1	1	2.667	6.25
+firm_next	reserve	same	500	786	63.61	172	1044	16.48	25	24	1	432.13	46.7
+firm_next	reserve	rank first	127	204	62.25	44	252	17.46	21	17	1	105.864	42.17
+firm_next	reserve	rank later	365	571	63.92	127	790	16.08	24	23	1	317.043	47.62
+firm_next	reserve	rank unknown	8	11	72.73	1	2	50.0	1	1	0	1.333	50.0
+firm_next	reserve	gap -25..19	88	103	85.44	44	380	11.58	19	18	0	76.485	72.18
+firm_next	reserve	gap 20..39	354	531	66.67	117	535	21.87	25	23	1	251.054	42.89
+firm_next	reserve	gap 40..59	56	146	38.36	10	116	8.62	15	11	1	59.258	29.76
+firm_next	reserve	gap 60..150	1	5	20.0	1	12	8.33	2	1	0	2.056	37.84
+firm_next	reserve	gap >150	1	1	100.0	0	1	0.0	1	1	0	0.5	100.0
+firm_next	reserve	ring_gap -25..19	0	15	0.0	0	336	0.0	11	0	0	13.672	0.0
+firm_next	reserve	ring_gap 20..39	4	181	2.21	0	418	0.0	21	3	0	119.992	2.28
+firm_next	reserve	ring_gap 40..59	149	239	62.34	66	172	38.37	18	9	4	92.284	17.34
+firm_next	reserve	ring_gap 60..150	346	350	98.86	106	117	90.6	21	5	1	79.204	9.72
+firm_next	reserve	ring_gap >150	1	1	100.0	0	1	0.0	1	1	0	0.5	100.0
+firm_next	reserve	fragment	0	7	0.0	0	10	0.0	3	0	0	2.429	0.0
+firm_next	reserve	wrap	26	55	47.27	32	68	47.06	17	8	8	23.351	-5.48
+firm_next	reserve	end	1	2	50.0	1	4	25.0	1	1	0	0.667	50.0
+any	all	same	3234	5367	60.26	957	5546	17.26	181	157	14	2514.24	42.26
+any	all	rank first	714	1211	58.96	224	1181	18.97	128	90	11	523.609	39.54
+any	all	rank later	2457	4049	60.68	720	4290	16.78	172	149	15	1895.979	43.18
+any	all	rank unknown	63	107	58.88	13	75	17.33	17	13	2	32.022	35.35
+any	all	gap -25..19	842	984	85.57	226	2234	10.12	120	99	8	591.45	73.62
+any	all	gap 20..39	2112	3390	62.3	632	2577	24.52	166	131	21	1282.658	36.23
+any	all	gap 40..59	266	923	28.82	97	672	14.43	113	59	17	328.764	14.95
+any	all	gap 60..150	12	62	19.35	2	57	3.51	18	6	1	14.97	23.82
+any	all	gap <-25	0	0		0	3	0.0	0	0	0	0	
+any	all	gap >150	2	8	25.0	0	3	0.0	1	1	0	0.5	100.0
+any	all	ring_gap -25..19	0	142	0.0	0	2008	0.0	65	0	0	117.71	0.0
+any	all	ring_gap 20..39	62	1340	4.63	7	1952	0.36	133	18	0	680.976	3.45
+any	all	ring_gap 40..59	1096	1753	62.52	267	842	31.71	121	65	19	471.743	19.23
+any	all	ring_gap 60..150	2074	2124	97.65	683	738	92.55	142	33	21	460.335	4.65
+any	all	ring_gap <-25	0	0		0	3	0.0	0	0	0	0	
+any	all	ring_gap >150	2	8	25.0	0	3	0.0	1	1	0	0.5	100.0
+any	all	fragment	3	53	5.66	5	62	8.06	17	2	1	13.107	2.54
+any	all	wrap	183	344	53.2	183	377	48.54	101	40	37	133.854	1.85
+any	all	end	12	25	48.0	9	15	60.0	5	2	1	3.333	15.0
+any	development	same	2734	4579	59.71	785	4493	17.47	156	133	13	2080.216	41.33
+any	development	rank first	587	1005	58.41	180	926	19.44	107	74	10	416.618	38.94
+any	development	rank later	2092	3478	60.15	593	3494	16.97	148	126	14	1578.093	42.27
+any	development	rank unknown	55	96	57.29	12	73	16.44	16	12	2	30.689	34.72
+any	development	gap -25..19	754	881	85.58	182	1846	9.86	101	81	8	514.487	73.8
+any	development	gap 20..39	1758	2858	61.51	515	2041	25.23	141	108	20	1031.269	34.63
+any	development	gap 40..59	210	776	27.06	87	556	15.65	98	48	16	269.261	11.77
+any	development	gap 60..150	11	57	19.3	1	45	2.22	16	5	1	12.914	21.59
+any	development	gap <-25	0	0		0	3	0.0	0	0	0	0	
+any	development	gap >150	1	7	14.29	0	2	0.0	0	0	0	0	
+any	development	ring_gap -25..19	0	127	0.0	0	1664	0.0	54	0	0	103.973	0.0
+any	development	ring_gap 20..39	58	1158	5.01	7	1533	0.46	112	15	0	560.555	3.7
+any	development	ring_gap 40..59	947	1513	62.59	201	670	30.0	103	56	15	379.222	19.75
+any	development	ring_gap 60..150	1728	1774	97.41	577	621	92.91	121	28	20	381.131	3.6
+any	development	ring_gap <-25	0	0		0	3	0.0	0	0	0	0	
+any	development	ring_gap >150	1	7	14.29	0	2	0.0	0	0	0	0	
+any	development	fragment	3	46	6.52	5	52	9.62	14	2	1	10.679	3.12
+any	development	wrap	157	289	54.33	151	309	48.87	84	32	29	110.503	3.39
+any	development	end	11	23	47.83	8	11	72.73	4	1	1	2.667	6.25
+any	reserve	same	500	788	63.45	172	1053	16.33	25	24	1	434.024	46.7
+any	reserve	rank first	127	206	61.65	44	255	17.25	21	16	1	106.991	41.87
+any	reserve	rank later	365	571	63.92	127	796	15.95	24	23	1	317.886	47.74
+any	reserve	rank unknown	8	11	72.73	1	2	50.0	1	1	0	1.333	50.0
+any	reserve	gap -25..19	88	103	85.44	44	388	11.34	19	18	0	76.963	72.4
+any	reserve	gap 20..39	354	532	66.54	117	536	21.83	25	23	1	251.39	42.82
+any	reserve	gap 40..59	56	147	38.1	10	116	8.62	15	11	1	59.504	29.36
+any	reserve	gap 60..150	1	5	20.0	1	12	8.33	2	1	0	2.056	37.84
+any	reserve	gap >150	1	1	100.0	0	1	0.0	1	1	0	0.5	100.0
+any	reserve	ring_gap -25..19	0	15	0.0	0	344	0.0	11	0	0	13.737	0.0
+any	reserve	ring_gap 20..39	4	182	2.2	0	419	0.0	21	3	0	120.421	2.28
+any	reserve	ring_gap 40..59	149	240	62.08	66	172	38.37	18	9	4	92.521	17.12
+any	reserve	ring_gap 60..150	346	350	98.86	106	117	90.6	21	5	1	79.204	9.72
+any	reserve	ring_gap >150	1	1	100.0	0	1	0.0	1	1	0	0.5	100.0
+any	reserve	fragment	0	7	0.0	0	10	0.0	3	0	0	2.429	0.0
+any	reserve	wrap	26	55	47.27	32	68	47.06	17	8	8	23.351	-5.48
+any	reserve	end	1	2	50.0	1	4	25.0	1	1	0	0.667	50.0

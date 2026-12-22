@@ -1,0 +1,92 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+175	17500204	175002012	control	G87	G87	G87	firm match	1
+175	17500204	175002013	target	?	G63	G63	firm match	-
+175	17501007	175010028	target	?	G2	G2	firm match	-
+175	17501804	175018011	target	?	G64	G64	firm match	-
+175	17501804	175018015	control	G87	[G87]	[G87]	tentative match	1
+175	17510501	175105001	target	?	[G63]	[G63]	tentative match	-
+175	17510501	175105002	target	?	[G57]	[G57]	tentative match	-
+175	17510501	175105003	target	?	G54	G54	firm match	-
+175	17510601	175106002	target	?	G63	[G63]	tentative match	-
+175	17510701	175107003	target	?	[G9]	[G87]	different	-
+175	17511501	175115002	target	?	G87+[G7]	[G3]	different	-
+175	17511501	175115003	target	?	[G296]	G296	tentative match	-
+175	17511501	175115004	control	G63	G63	G63	firm match	1
+175	17511501	175115006	target	?	?	?	both open	-
+175	17512401	175124001	target	?	G3	[G3]	tentative match	-
+175	17512401	175124002	target	?	[G5]	[G296]	different	-
+175	17512401	175124003	target	?	[G5]	[G5]	tentative match	-
+175	17512401	175124005	target	?	[G54]	[G87]	different	-
+175	17512401	175124007	target	?	[G64]	[G64]	tentative match	-
+175	17512901	175129005	target	?	G296	[G296]	tentative match	-
+175	17513201	175132001	control	G64	G64	G64	firm match	1
+175	17513201	175132003	target	?	[G63]	[G63]	tentative match	-
+175	17513301	175133001	target	?	[G57]	[G75]	different	-
+175	17513301	175133002	target	?	[G3]	[G3]	tentative match	-
+176	17601001	176010004	target	?	?	?	both open	-
+176	17601001	176010005	target	?	?	[G75]	different	-
+176	17601105	176011014	target	?	[G64]	[G64]	tentative match	-
+176	17601502	176015004	target	?	[G4]	[G2]	different	-
+176	17601502	176015006	control	G296	[G296]	G296	tentative match	1
+176	17601803	176018012	target	?	[G63]	[G63]	tentative match	-
+176	17602908	176029040	target	?	[G3]	[G3]	tentative match	-
+176	17603301	176033001	target	?	G87+[G3]+G2	[G3]+G87+G2	different	-
+176	17603301	176033003	control	G296	[G296]	[G8]	different	0
+176	17610101	176101005	control	G57	?	[G57]	different	0
+176	17610101	176101006	target	?	[G799]	[G799]	tentative match	-
+176	17610101	176101007	target	?	?	[G87]	different	-
+176	17610201	176102003	control	G57	[G57]	[G87]	different	0
+176	17610201	176102004	target	?	?	[G54]	different	-
+176	17610201	176102005	target	?	[G63]	[G64]	different	-
+176	17610201	176102006	target	?	[G87]	[G87]	tentative match	-
+176	17610201	176102007	target	?	[G64]	[G64]	tentative match	-
+176	17610201	176102008	target	?	[G75]	[G75]	tentative match	-
+176	17610301	176103002	target	?	[G57]	[G57]	tentative match	-
+176	17610301	176103003	target	?	[G63]	[G63]	tentative match	-
+176	17610301	176103007	target	?	[G54]	[G54]	tentative match	-
+176	17610401	176104002	target	?	[G5]	[G5]	tentative match	-
+176	17610401	176104005	target	?	[G63]	[G63]	tentative match	-
+176	17695001	176950001	target	?	?	?	both open	-
+177	17700105	177001022	target	?	G2+[G3]+G87	[G3]+G2+[G87]	different	-
+177	17700407	177004032	target	?	[G63]	[G63]	tentative match	-
+177	17700501	177005001	target	?	[G296]	[G296]	tentative match	-
+177	17700704	177007019	target	?	G64	G64	firm match	-
+177	17700910	177009044	target	?	[G54]	[G54]	tentative match	-
+177	17710801	177108002	target	?	[G63]	[G63]	tentative match	-
+177	17710801	177108003	control	G57	G57	G57	firm match	1
+177	17710801	177108004	control	G63	G63	G63	firm match	1
+177	17790201	177902001	target	?	?	?	both open	-
+177	17790201	177902002	target	?	?	?	both open	-
+177	17790201	177902003	target	?	?	?	both open	-
+178	17800101	178001001	target	?	G2+[G3]+G2	[G3]+G2+G2	different	-
+178	17800101	178001901	control	G5	G2	G2	firm match	0
+178	17800109	178001032	control	G87	G87	G87	firm match	1
+178	17800109	178001035	target	?	[G64]	[G64]	tentative match	-
+178	17800109	178001036	target	?	?	?	both open	-
+178	17801013	178010044	target	?	[G57]	[G57]	tentative match	-
+178	17801013	178010045	target	?	[G54]	[G54]	tentative match	-
+178	17801019	178010078	target	?	?	[G87]	different	-
+178	17801022	178010089	target	?	[G2]	[G2]	tentative match	-
+178	17801022	178010090	target	?	?	?	both open	-
+178	17801022	178010091	target	?	?	?	both open	-
+178	17801022	178010092	target	?	?	?	both open	-
+178	17801201	178012001	target	?	[G87]+[G3]+G2	[G3]+G87+G2	different	-
+178	17801215	178012052	target	?	[G2]	[G2]	tentative match	-
+178	17801215	178012053	target	?	?	[G296]	different	-
+178	17801227	178012093	target	?	[G57]	[G57]	tentative match	-
+178	17801227	178012094	target	?	[G63]	[G63]	tentative match	-
+178	17801312	178013045	target	?	?	?	both open	-
+178	17801312	178013047	control	G75	[G57]	[G75]	different	0
+178	17801322	178013098	target	?	[G63]	[G63]	tentative match	-
+178	17801512	178015052	target	?	[G5]	[G5]	tentative match	-
+178	17801512	178015059	control	G75	[G57]	[G75]	different	0
+178	17801608	178016027	target	?	[G7]	[G7]	tentative match	-
+178	17801725	178017075	target	?	G296	G296	firm match	-
+178	17801811	178018041	target	?	[G54]	[G54]	tentative match	-
+178	17801813	178018051	target	?	[G54]	[G54]	tentative match	-
+178	17801816	178018060	target	?	[G63]	[G63]	tentative match	-
+178	17801901	178019001	target	?	?	?	both open	-
+178	17801901	178019003	control	G5	G5	G5	firm match	1
+178	17801902	178019011	target	?	[G54]	[G54]	tentative match	-
+178	17810901	178109003	target	?	G296	[G296]	tentative match	-
+178	17811201	178112006	target	?	G296	G296	firm match	-

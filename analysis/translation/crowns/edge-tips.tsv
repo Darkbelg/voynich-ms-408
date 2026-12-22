@@ -1,0 +1,13 @@
+mode	control	prefix	total	reviewed	first_point	first_loop	last_point	last_loop	n	observed	scans	expected	p	p8
+index	scan	ordinary	596	85	19	12	33	21	54	21	17	21.6667	0.8694949	1
+index	scan	G1	667	121	58	20	26	17	43	17	11	15.4333	0.218961	1
+index	scan	all	1263	206	77	32	59	38	97	38	23	37.6035	0.5214731	1
+index	both	ordinary	596	85	19	12	33	21	54	21	17	21.3333	1.0	1
+index	both	G1	667	121	58	20	26	17	43	17	11	16.25	0.25	1
+index	both	all	1263	206	77	32	59	38	97	38	23	37.5833	0.5	1
+trial	scan	ordinary	597	87	19	12	33	23	56	23	18	23.3333	0.7684848	1
+trial	scan	G1	670	121	58	20	26	17	43	17	11	15.4333	0.218961	1
+trial	scan	all	1267	208	77	32	59	40	99	40	24	39.0321	0.4175984	1
+trial	both	ordinary	597	87	19	12	33	23	56	23	18	23.3333	1.0	1
+trial	both	G1	670	121	58	20	26	17	43	17	11	16.25	0.25	1
+trial	both	all	1267	208	77	32	59	40	99	40	24	39.5833	0.5	1

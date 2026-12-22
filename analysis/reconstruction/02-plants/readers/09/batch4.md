@@ -1,0 +1,8 @@
+Reinspection of five corridors only. Original pixel windows overlap. V numbers locate bands within each scan, not new independent lines. Earlier broad descriptions sometimes include ink belonging to adjacent rows. Prefer these narrower windows there. No new gap measurements.
+
+96 [580,475,2570,620) V1 slopes toward the upper right. Its high forms leave the crop. V2 left matches V3 right in vertical sequence around the flower, though V3 is higher. V4 right may continue a lower left band. No physical join established.
+97 [410,380,2100,450) V1 shows low ends of top forms. The pale eyes and dark eye rising through the gap are part of the lower alignment V2. The earlier gap estimate near x736 is unreliable as a full-height separation and should be excluded from such counts.
+98 [780,2340,2670,2740) V1 crosses the stem in projection. V2 and V3, V4 and V5, V6 and V7 are candidate alignments only. V8 stops well left. At x2200 the dark hook may overlap the outline. Pale outer column marks were recorded separately in batch one. Their relation to rows is unresolved.
+100 [790,449,2810,710) Four sloping windows. V1 and V2 at right may be offset by a row, with the upper row still entering V1. V3 dark cross reaches into V4 at left. No assumed attachment to V4.
+104 [834,919,1810,1275) Three principal rows. V4 included for the upper strokes entering from below. The pale arch in V1 is visibly spaced above the bridge. In V2 the far pinch approaches green ink and its full extent is uncertain.
+No additional uninspected main band identified within these corridors. Vertical overlap, faint edges and placement of right fragments remain open.

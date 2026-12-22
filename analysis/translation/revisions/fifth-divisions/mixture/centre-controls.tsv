@@ -1,0 +1,57 @@
+strict	mode	term	lily	house	n	near	anywhere	contexts
+1	index	G2 G75	lily	0	131	0	3	H028 H082
+1	index	G2 G75	lily_t	0	131	0	1	H028
+1	index	G2 G87	lily	0	71	0	0	
+1	index	G2 G87	lily_t	0	71	0	3	H036 H121
+1	index	G3 G13.2	lily	0	72	0	1	H082
+1	index	G3 G13.2	lily_t	0	72	0	0	
+1	index	G4 G75	lily	0	135	0	2	H099
+1	index	G4 G75	lily_t	0	135	0	3	H036 H121
+1	index	G5 G75	lily	0	77	0	2	H088
+1	index	G5 G75	lily_t	0	77	0	2	H039 H121
+1	index	G5 G87	lily	0	103	0	2	H082 H099
+1	index	G5 G87	lily_t	0	103	0	2	H036 H121
+1	index	G57 G54	lily	0	123	0	0	
+1	index	G57 G54	lily_t	0	123	0	0	
+1	index	G57 G63	lily	0	167	0	0	
+1	index	G57 G63	lily_t	0	167	0	0	
+1	index	G63 G13.2	lily	0	104	0	1	H028
+1	index	G63 G13.2	lily_t	0	104	0	2	H028
+1	index	G64 G13.1	lily	1	118	0	1	H099
+1	index	G64 G13.1	lily_t	1	118	0	0	
+1	index	G64 G75	lily	0	174	0	6	H028 H053 H088
+1	index	G64 G75	lily_t	0	174	0	2	H028
+1	index	G87 G54	lily	0	211	0	0	
+1	index	G87 G54	lily_t	0	211	0	2	H036 H121
+1	index	G87 G63	lily	0	181	0	0	
+1	index	G87 G63	lily_t	0	181	0	0	
+1	trial	G2 G75	lily	0	125	0	3	H028 H082
+1	trial	G2 G75	lily_t	0	125	0	1	H028
+1	trial	G2 G87	lily	0	57	0	0	
+1	trial	G2 G87	lily_t	0	57	0	1	H036
+1	trial	G3 G13.2	lily	0	69	0	0	
+1	trial	G3 G13.2	lily_t	0	69	0	0	
+1	trial	G4 G75	lily	0	120	0	2	H099
+1	trial	G4 G75	lily_t	0	120	0	1	H121
+1	trial	G5 G75	lily	0	72	0	2	H088
+1	trial	G5 G75	lily_t	0	72	0	1	H121
+1	trial	G5 G87	lily	0	94	0	1	H099
+1	trial	G5 G87	lily_t	0	94	0	2	H036 H121
+1	trial	G57 G54	lily	0	121	0	0	
+1	trial	G57 G54	lily_t	0	121	0	0	
+1	trial	G57 G63	lily	0	159	0	0	
+1	trial	G57 G63	lily_t	0	159	0	0	
+1	trial	G63 G13.2	lily	0	100	0	1	H028
+1	trial	G63 G13.2	lily_t	0	100	0	2	H028
+1	trial	G64 G13.1	lily	1	114	0	1	H099
+1	trial	G64 G13.1	lily_t	1	114	0	0	
+1	trial	G64 G75	lily	0	151	0	5	H028 H053 H088
+1	trial	G64 G75	lily_t	0	151	0	2	H028
+1	trial	G87 G54	lily	0	206	0	0	
+1	trial	G87 G54	lily_t	0	206	0	2	H036 H121
+1	trial	G87 G63	lily	0	177	0	0	
+1	trial	G87 G63	lily_t	0	177	0	0	
+0	index	G64 G13	lily	1	697	0	10	H028 H053 H089 H099
+0	index	G64 G13	lily_t	1	697	0	4	H028 H039
+0	trial	G64 G13	lily	1	681	0	9	H028 H053 H089 H099
+0	trial	G64 G13	lily_t	1	681	0	4	H028 H039

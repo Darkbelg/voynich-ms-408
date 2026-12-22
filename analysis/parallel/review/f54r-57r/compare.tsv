@@ -1,0 +1,135 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+107	10700101	107001001	target	?	G7	G7	firm match	-
+107	10700101	107001003	control	G64	G64	G64	firm match	1
+107	10700103	107001011	control	G87	G87	G87	firm match	1
+107	10700103	107001012	target	?	G7	G7	firm match	-
+107	10700103	107001014	control	G87	G87	G87	firm match	1
+107	10700103	107001015	target	?	G54	G54	firm match	-
+107	10700104	107001019	target	?	[G64]	[G64]	tentative match	-
+107	10700201	107002002	target	?	G87+G7	G7	different	-
+107	10700201	107002004	control	G296	G296	G296	firm match	1
+107	10700303	107003013	control	G2	G2	G2	firm match	1
+107	10700303	107003015	target	?	G75	G75	firm match	-
+107	10700402	107004009	target	?	G63	G63	firm match	-
+107	10700602	107006006	control	G64	G64	G64	firm match	1
+107	10700602	107006008	target	?	G8	G8	firm match	-
+107	10700704	107007015	target	?	G54	G54	firm match	-
+107	10700705	107007018	target	?	G799	G799	firm match	-
+107	10700901	107009001	target	?	G63	[G63]	tentative match	-
+107	10700901	107009003	target	?	G63	G63	firm match	-
+107	10700902	107009004	target	?	G5	G5	firm match	-
+107	10701202	107012005	target	?	G63	G63	firm match	-
+107	10701202	107012006	target	?	G296	G296	firm match	-
+107	10701205	107012012	target	?	G7	G7	firm match	-
+107	10701205	107012014	target	?	G799	G799	firm match	-
+107	10701207	107012018	target	?	G5	G5	firm match	-
+107	10701302	107013005	control	G2	G2	G2	firm match	1
+107	10701302	107013006	control	G87	G87	G87	firm match	1
+107	10701302	107013007	target	?	G54	G54	firm match	-
+107	10701303	107013008	target	?	G64	G64	firm match	-
+107	10701303	107013010	target	?	G799	G799	firm match	-
+107	10701406	107014018	target	?	G63	G63	firm match	-
+107	10701501	107015003	target	?	G54	G54	firm match	-
+107	10701502	107015005	target	?	[G87]	[G87]	tentative match	-
+107	10701504	107015007	target	?	G64	G64	firm match	-
+107	10701505	107015010	target	?	G64	G64	firm match	-
+107	10701505	107015012	target	?	[G8]	G8	tentative match	-
+107	10701505	107015013	target	?	G799	G799	firm match	-
+107	10701602	107016009	target	?	G54	G54	firm match	-
+107	10701606	107016021	target	?	G63	G63	firm match	-
+107	10701607	107016022	target	?	G57	G57	firm match	-
+107	10701702	107017010	target	?	G54	G54	firm match	-
+107	10701803	107018006	target	?	G54	G87+G54	different	-
+107	10701804	107018009	target	?	G54	G57+G54	different	-
+107	10701807	107018019	control	G87	G87	G87	firm match	1
+107	10701807	107018020	target	?	G54	G54	firm match	-
+107	10701903	107019006	target	?	G54	G54	firm match	-
+107	10702002	107020005	target	?	G54	G54	firm match	-
+107	10702003	107020007	control	G87	G87	G87	firm match	1
+107	10702003	107020008	target	?	[G54]	[G54]	tentative match	-
+107	10702006	107020016	target	?	G54	G54	firm match	-
+107	10702007	107020019	target	?	G54	G54	firm match	-
+107	10702102	107021007	target	?	G54	G54	firm match	-
+107	10702103	107021011	target	?	G64	G64	firm match	-
+107	10702204	107022010	target	?	G54	G54	firm match	-
+107	10702205	107022013	target	?	G54	G87+G54	different	-
+107	10702207	107022019	target	?	?	[G799]	different	-
+107	10702403	107024008	target	?	G57+G54	G57+G54	firm match	-
+107	10702406	107024012	target	?	G54	G54	firm match	-
+107	10702407	107024015	target	?	G54	G54	firm match	-
+107	10702409	107024024	target	?	G54	G54	firm match	-
+108	10800501	108005001	control	G87	G87	G87	firm match	1
+108	10800501	108005002	target	?	[G64]	[G64]	tentative match	-
+109	10900212	109002029	target	?	[G296]	[G54]	different	-
+109	10900402	109004003	target	?	?	?	both open	-
+109	10900408	109004022	target	?	[G296]	G296	tentative match	-
+109	10900604	109006011	target	?	[G63]	[G63]	tentative match	-
+109	10900709	109007041	control	G57	[G57]	[G57]	tentative match	1
+109	10900709	109007042	target	?	G799	G799	firm match	-
+109	10900805	109008014	target	?	G10	G10	firm match	-
+109	10900805	109008015	target	?	[G296]+G8	[G8]+G8	different	-
+109	10900807	109008022	target	?	G10	G10	firm match	-
+109	10900911	109009036	target	?	[G799]	[G799]	tentative match	-
+109	10901111	109011039	target	?	G8	G8	firm match	-
+109	10901111	109011041	target	?	G63	G9a	different	-
+109	10901204	109012008	control	G8	G8	G8	firm match	1
+109	10901204	109012010	control	G8	G8	G8	firm match	1
+109	10901204	109012011	target	?	G9	G9a	different	-
+109	10901210	109012030	target	?	[G63]	[G63]	tentative match	-
+110	11000302	110003009	target	?	[G63]	[G63]	tentative match	-
+110	11001202	110012006	target	?	[G3]	[G3]	tentative match	-
+110	11001205	110012018	target	?	[G8]	[G8]	tentative match	-
+110	11001205	110012019	target	?	[G9]	[G9a]	different	-
+110	11001801	110018001	target	?	?	?	both open	-
+110	11002102	110021006	control	G296	[G296]	[G57]	different	0
+110	11002102	110021009	target	?	[G63]	?	different	-
+110	11002204	110022012	target	?	[G63]	[G63]	tentative match	-
+111	11100101	111001002	target	?	G3	G3	firm match	-
+111	11100103	111001011	target	?	G3	G3	firm match	-
+111	11100104	111001013	target	?	G296+[G63]	[G296]+G63	tentative match	-
+111	11100308	111003031	control	G2	G2	G2	firm match	1
+111	11100308	111003034	target	?	[G63]	[G63]	tentative match	-
+112	11200105	112001020	control	G5	G5	G5	firm match	1
+112	11200105	112001022	target	?	[G63]	[G63]	tentative match	-
+113	11300101	113001001	control	G7	G7	G7	firm match	1
+113	11300101	113001003	target	?	G296	G296	firm match	-
+113	11300103	113001009	target	?	[G87]	[G57]	different	-
+113	11300104	113001013	target	?	[G2]	[G2]	tentative match	-
+113	11300106	113001022	target	?	[G5]	[G5]	tentative match	-
+113	11300106	113001025	target	?	[G7]	[G6]	different	-
+113	11300106	113001027	control	G296	[G296]	[G296]	tentative match	1
+113	11300107	113001028	target	?	[G64]	[G64]	tentative match	-
+113	11300108	113001033	target	?	[G7]	[G7]	tentative match	-
+113	11300109	113001034	target	?	[G2]	[G2]	tentative match	-
+113	11300110	113001039	target	?	?	?	both open	-
+113	11300110	113001040	target	?	?	?	both open	-
+113	11300110	113001042	target	?	[G57]	[G57]	tentative match	-
+113	11300110	113001043	target	?	?	?	both open	-
+113	11300203	113002006	control	G2	G2	G2	firm match	1
+113	11300203	113002009	target	?	[G57]	[G75]	different	-
+113	11300302	113003003	target	?	[G3]	[G3]	tentative match	-
+113	11300304	113003013	target	?	[G3]	[G3]+G296	different	-
+113	11300310	113003046	control	G296	G296	G296	firm match	1
+113	11300310	113003049	target	?	[G3]	[G3]	tentative match	-
+113	11300311	113003053	target	?	?	?	both open	-
+113	11300505	113005013	control	G57	[G57]	[G57]	tentative match	1
+113	11300505	113005014	target	?	G799	G799	firm match	-
+113	11300601	113006006	control	G64	G64	G64	firm match	1
+113	11300601	113006008	target	?	[G63]	[G63]	tentative match	-
+113	11300605	113006029	target	?	[G87]	[G87]	tentative match	-
+113	11300607	113006035	target	?	[G64]	[G64]	tentative match	-
+113	11300607	113006036	control	G296	[G75]	[G296]	different	0
+113	11300608	113006037	target	?	[G3]	[G3]	tentative match	-
+113	11300610	113006044	target	?	[G5]	[G63]+[G296]	different	-
+113	11300610	113006045	target	?	[G799]	[G64]	different	-
+113	11300801	113008001	target	?	[G87]	[G87]	tentative match	-
+113	11300804	113008017	target	?	[G3]	[G3]	tentative match	-
+113	11300804	113008021	target	?	[G799]	[G799]	tentative match	-
+113	11300904	113009014	target	?	[G4]	[G87]	different	-
+113	11300904	113009019	target	?	[G57]	[G75]	different	-
+113	11301004	113010013	target	?	?	?	both open	-
+113	11301205	113012013	target	?	[G57]	[G296]	different	-
+113	11301301	113013001	target	?	[G63]	[G63]	tentative match	-
+113	11301305	113013018	target	?	[G6]	[G6]	tentative match	-
+113	11301502	113015006	target	?	[G4]	[G3]	different	-
+113	11301503	113015015	target	?	[G799]	[G799]	tentative match	-

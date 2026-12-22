@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicine in manuscript · 1350–1500</title>
+<style>
+:root{--ink:#1f302f;--faint:#526361;--pine:#174b48;--rule:#d8d6ca;--paper:#fbfaf6;--rust:#8d3c24;--pale:#e7efeb;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.53 system-ui,sans-serif}
+header{background:#123d3c;color:#fff9ed;padding:20px 3.2vw;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1,h2,h3{font:normal 2.15rem/1.12 var(--serif);margin:0}h1 span{font-size:.65em;color:#e3c28d;white-space:nowrap}h2{font-size:clamp(1.7rem,2.4vw,2.45rem)}h3{font-size:1.45rem;margin-bottom:.5rem}header a{color:inherit}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-size:.86rem}a{color:var(--pine);text-underline-offset:3px}
+#filters{padding:14px 3.2vw;background:#f0eee6;border-bottom:1px solid var(--rule);display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+input,select,button{font:inherit;color:inherit;min-width:0;padding:8px 11px;background:var(--paper);border:1px solid #babab0;border-radius:4px}select,button{cursor:pointer}select,input{width:100%;height:40px}button:hover{background:#e8e4d7}button:disabled{opacity:.38;cursor:default}
+label{display:grid;gap:4px;font-size:.85rem;flex:1 1 124px}.query{flex:3 1 205px}label span,.eyebrow,.minor,th{font:650 .7rem/1.35 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--faint)}.minor{color:var(--rust)}.btn{background:var(--pine);color:white;border-color:var(--pine);font-size:.87rem;height:40px}.btn:hover{background:#246360}
+#bar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:10px 3.2vw;border-bottom:1px solid var(--rule);font-size:.84rem;color:var(--faint)}#bar button{font-size:.8rem;border-radius:18px;padding:4px 11px}button.on,#bar button.on{background:var(--pine);color:white;border-color:var(--pine)}
+#bar small{font-size:.78rem;margin-left:auto}main{display:grid;grid-template-columns:clamp(236px,22vw,350px) minmax(0,1fr);max-width:2150px;margin:auto}aside{background:#f5f4ed;border-right:1px solid var(--rule);max-height:100vh;overflow-y:auto;position:sticky;top:0}
+#count{position:sticky;top:0;padding:16px 1.6vw;background:#f5f4ed;border-bottom:1px solid var(--rule);z-index:1}
+#list button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);border-left:4px solid transparent;border-radius:0;padding:13px 15px 13px max(16px,1.35vw);background:transparent}
+#list button:hover{background:#ecece4}#list button[aria-current=true]{border-left-color:var(--rust);background:#dfece7}
+#list button b{display:block;font:normal 1.11rem/1.27 var(--serif);margin:4px 0}
+#list small,.fine{font-size:.81rem;color:var(--faint)}.fine{margin:5px 0 0}.hit{color:var(--rust);font-size:.79rem;display:block}
+article{padding:22px 3vw 60px;min-width:0;overflow-wrap:anywhere}.top,.controls,.tools{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.top{justify-content:space-between;margin-bottom:8px}.controls button,.tools button{font-size:.8rem;padding:5px 9px}.tools{margin:10px 0 6px}.tools a{font-size:.82rem;margin-left:auto}
+.meta{margin:7px 0 16px;font-size:.92rem}.meta em{font-family:var(--serif);font-size:1.05rem}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;padding-top:16px;border-top:1px solid var(--rule);align-items:start}.grid>div{min-width:0}
+.stage{background:#eae5d8;border:1px solid var(--rule);overflow:auto;max-height:61vh;line-height:0;overscroll-behavior:contain}
+#frame{position:relative;overflow:hidden}#frame img{display:block;position:absolute;max-width:none;height:auto}#marker{position:absolute;outline:2px solid #a0431e;box-shadow:0 0 0 100vmax #17272555;pointer-events:none}
+.stage:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ba6934;outline-offset:2px}
+.prose{font:1.12rem/1.52 var(--serif);margin:8px 0 13px}.note{font-size:.88rem;margin:10px 0}.note b{color:var(--pine)}.caution{border-left:3px solid #bb845a;padding:6px 12px;background:#f5eee2;font-size:.87rem}.selection{background:var(--pale);padding:12px 15px;margin-bottom:18px;color:#143f3d}
+section{margin-top:22px}table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:10px 12px 10px 2px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}th{border-top:2px solid var(--pine);background:var(--paper);position:sticky;top:0}td{font:1.09rem/1.6 var(--serif);white-space:pre-wrap;overflow-wrap:anywhere}td:first-child,th:first-child{width:44px;font:600 .85rem/1.7 system-ui,sans-serif;color:var(--rust);text-align:center}[hidden]{display:none!important}td small{font:normal .83rem/1.5 system-ui,sans-serif;color:var(--faint);display:block;margin-top:6px;white-space:normal}tr.match{background:#fff0c8}td em{font-style:normal;color:var(--rust)}
+details{margin-top:16px;border-top:1px solid var(--rule);padding-top:12px}summary{cursor:pointer;font-weight:600;color:var(--pine)}code{font-size:.86em}.links{display:flex;flex-wrap:wrap;gap:10px 17px;margin:12px 0;font-size:.85rem}
+@media(max-width:1100px){.grid{grid-template-columns:1fr}.stage{max-height:50vh}.top .minor{max-width:64%}article{padding:18px 22px}.grid>div:first-child{max-width:100%}}
+@media(max-width:740px){h1{font-size:1.65rem}header{padding:15px 16px}nav{gap:13px}#filters{padding:11px 14px;display:grid;grid-template-columns:1fr 1fr;gap:6px}label{min-width:0}.query{grid-column:span 2}input,select{font-size:16px;padding:6px}#bar small{width:100%;margin-top:3px}main{display:block}aside{position:static;max-height:200px;border-bottom:1px solid var(--rule)}#count{padding:8px 14px}#list button{padding:9px 14px}article{padding:18px 14px}td{font-size:1rem;padding:8px 6px 8px 1px}td:first-child,th:first-child{width:27px;font-size:.73rem}th{font-size:.65rem;letter-spacing:.03em}.top .minor{max-width:none}.controls{gap:4px}.controls button{padding:6px}#bar{padding:9px 14px}}
+</style></head>
+<body><header><h1>Medicine in manuscript <span>1350–1500</span></h1>
+<nav><a href="guide/README.html">Study guide</a><a href="guide/FERTILITY.html">Fertility study</a><a href="guide/MOON.html">Moon and zodiac</a><a href="guide/METHODOLOGY.html">Method</a><a href="corpus.sqlite" download>SQLite ↓</a></nav></header>
+<div id="filters">
+<label class="query"><span>Find a phrase</span><input id="q" type="search" placeholder="Try impregnat steriles, soltu, ♡" autocomplete="off"></label>
+<label><span>Search within</span><select id="layer"><option value="all">All fields</option><option value="diplomatic">Diplomatic</option><option value="expanded">Expanded</option><option value="english">English</option><option value="analysis">Commentary</option></select></label>
+<label><span>Match</span><select id="mode"><option value="fold">Flexible</option><option value="exact">Literal</option></select></label>
+<label><span>Language</span><select id="lang"><option value="">All languages</option></select></label>
+<label><span>Subject</span><select id="topic"><option value="">All subjects</option></select></label>
+<button id="reset" class="btn">Reset</button></div>
+<div id="bar">Read together <button data-set="moon">Moon &amp; zodiac</button><button data-set="fertility">Fertility &amp; timing</button><button data-set="degrees">Qualities &amp; degrees</button><button data-set="zodiac">Two zodiac copies</button><button data-set="openings">Recipe openings</button><small>Historical claims only. No medical advice.</small></div>
+<main><aside><div id="count" class="eyebrow" aria-live="polite"></div><div id="list"></div></aside><article id="detail"></article></main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const collections={
+moon:['ghent/lookup','ghent/return','ghent/title','ghent/exchange','ghent/opposite','ghent/aries','ghent/wives','ghent/months','ghent/girl','ghent/bull','ghent/sextile','ghent/square','ghent/join','ghent/opposition','ghent/verses','paired/lunary-start','paired/lunary-end','obstetrics/conception','obstetrics/signs','obstetrics/wheel'],
+fertility:['obstetrics/conception','occitan/children','occitan/before','occitan/after','occitan/mayre','baths/index-s','baths/sulphatara','baths/saluiana','italian/brionia','italian/camomila','obstetrics/birth','german/guide','german/ankles','german/toes','german/moon','obstetrics/signs','obstetrics/planets','obstetrics/wheel'],
+degrees:['latin/t04v','latin/t05r','latin/t05v','latin/t06r','italian/brionia','italian/camomila','french/a','french/b'],
+zodiac:['obstetrics/signs','paired/paired114v','paired/paired115r','obstetrics/planets'],
+openings:['english/four-r','french/a','occitan/fenolh','occitan/uffrasia','occitan/mayre','german/january','german/february']};
+const prompts={moon:'What is being dated or predicted? Compare a past conception with a forecast of children, survival or a suitable day for marriage.',fertility:'Which passages name the desire for a child? Which instead describe menstruation, delivery or an unrelated use of lunar time? The surrounding passages are included as checks.',
+degrees:'Look for a number after each adjective, a single number for both, or no ordinal. Compare the ordinal in French with the raised circles in Italian and Latin.',
+zodiac:'Read the left block of London 43v against the last two lines of Heidelberg 114v and the first twelve of 115r. The red initials do not always mark the names.',
+openings:'Where does a new subject start? Compare the two English headings and line 12 with the way an Occitan subject is repeated and a German month is introduced.'};
+const shelves={ghent:'Ghent · 5',latin:'Vienna · 2644',italian:'London · 336',occitan:'London · 418',french:'London · 626',english:'Cambridge · 9309',german:'Heidelberg · 5',paired:'Heidelberg · 644',obstetrics:'London · 49',baths:'València · 838'};
+const topics={reproduction:'Reproduction',astrology:'Moon & zodiac',bathing:'Baths',herbal:'Plants',pharmacy:'Pharmacy',other:'Other'};
+for(const l of [...new Set(data.map(p=>p.language_group))].sort())$('lang').add(new Option(l,l));
+for(const [v,l] of Object.entries(topics))$('topic').add(new Option(l,v));
+let route=Object.hasOwn(collections,location.search.slice(1))?location.search.slice(1):'',key=location.hash.slice(1),results=[];
+function norm(s){return $('mode').value==='exact'?s:s.replaceAll('ſ','s').toLowerCase().normalize('NFD').replace(/\p{M}|[()[\]?]/gu,'').replace(/\s+/g,' ').trim()}
+function match(p){
+ const q=norm($('q').value),layer=$('layer').value;
+ if(!q)return $('q').value.trim()&&$('mode').value==='fold'?null:{hits:[],why:''};
+ const hits=[],why=[],ok=s=>norm(s).includes(q);
+ const include=name=>layer==='all'||layer===name;
+ for(const f of ['diplomatic','expanded','note']){
+   if(!include(f==='note'?'analysis':f))continue;
+   const body=p.lines.map(l=>l[f]);
+   if(ok(body.join(' '))){
+     why.push(f==='note'?'line notes':f);
+     for(let i=0;i<body.length;i++){
+       if(ok(body[i]))hits.push(p.lines[i].line);
+       else if(i+1<body.length&&!ok(body[i+1])&&ok(body[i]+' '+body[i+1]))hits.push(p.lines[i].line,p.lines[i+1].line)
+     }
+   }
+ }
+ if(include('english')&&ok(p.english))why.push('English');
+ if(include('analysis')&&[p.grammar,p.layout,p.caution,p.review].some(ok))why.push('commentary');
+ if(layer==='all'&&[p.title,p.work,p.language,p.shelfmark,p.folio,p.origin,p.date,p.location,p.uid,p.selection,p.topics].some(ok))why.push('record');
+ return why.length?{hits:[...new Set(hits)],why:why.join(', ')}:null
+}
+
+function draw(){
+ const order=route?collections[route].map(uid=>data.find(p=>p.uid===uid)).filter(Boolean):data;
+ results=order.filter(p=>(!$('lang').value||$('lang').value===p.language_group)&&(!$('topic').value||p.topics.split('|').includes($('topic').value))).map(p=>({p,m:match(p)})).filter(r=>r.m);
+ if(!results.some(r=>r.p.uid===key)) key=results[0]?.p.uid||'';
+ for(const b of document.querySelectorAll('[data-set]')){
+   b.classList.toggle('on',b.dataset.set===route);b.setAttribute('aria-pressed',String(b.dataset.set===route))
+ }
+ $('count').textContent=results.length+' of '+data.length+' passages · '+new Set(results.map(r=>r.p.witness)).size+' manuscripts';
+ $('list').innerHTML=results.map(({p,m},i)=>'<button data-idx="'+i+'" aria-current="'+(key===p.uid)+'"><span class="minor">'+esc(shelves[p.witness])+' · '+esc(p.folio.replace("f. ",""))+'</span><b>'+esc(p.title)+'</b><small>'+esc(p.language_group)+' · '+p.lines.length+(p.lines.length===1?' row':' rows')+'</small>'+(m.why?'<span class="hit">'+esc(m.why)+(m.hits.length?' · '+esc(m.hits.join(', ')):'')+'</span>':'')+'</button>').join('');
+ $('list').querySelectorAll('button').forEach(b=>b.onclick=()=>choose(Number(b.dataset.idx),true));
+ if(!key){window.onresize=null;$('detail').innerHTML='<h2>No matching passages</h2><p>Try a shorter phrase or reset the filters. Literal search keeps case, spacing and marks.</p>';return}
+ choose(results.findIndex(r=>r.p.uid===key),false);
+}
+function choose(index,jump){
+ const {p,m}=results[index];key=p.uid;
+ history.replaceState(null,'',location.pathname+(route?'?'+route:'')+'#'+key);
+ document.querySelectorAll('[data-idx]').forEach((b,i)=>b.setAttribute('aria-current',String(i===index)));
+ const el=document.querySelector('[aria-current=true]'),side=document.querySelector('aside');
+ if(el){const rect=el.getBoundingClientRect(),box=side.getBoundingClientRect();
+   if(rect.bottom>box.bottom||rect.top<box.top+$('count').offsetHeight)side.scrollTop+=rect.top-box.top-$('count').offsetHeight}
+ const dir='cases/'+p.witness+'/',audit=['occitan','english','french','italian'].includes(p.witness)?'vernacular':['latin','german','baths'].includes(p.witness)?'other':'';
+ const local=url=>url.endsWith('.md')?'guide/'+url.slice(0,-3).replaceAll('/','--')+'.html':url;
+ const link=(url,txt)=>'<a target="_blank" rel="noopener" href="'+esc(local(url))+'">'+esc(txt)+'</a>';
+ const exp=s=>esc(s).replace(/\([^()]+\)/g,x=>'<em>'+x+'</em>');
+ const lunar=p.uid.startsWith('paired/lunary-');
+ const folder=lunar?dir+'lunar-':p.folio==='27r'&&p.witness==='occitan'?'review/27r-':dir;
+ $('detail').innerHTML=(route?'<div class="selection">'+esc(prompts[route])+(route==='moon'?' <a href="guide/MOON.html">Read the study →</a>':route==='zodiac'?' <a href="guide/COLLATION.html">Side by side →</a>':route==='fertility'?' <a href="guide/FERTILITY.html">Read the study →</a>':'')+'</div>':'')+
+ '<div class="top"><div class="minor">'+esc(p.language)+' · '+esc(p.date)+' · '+esc(p.selection)+'</div><div class="controls"><button id="back" '+(index===0?'disabled':'')+'>← Previous</button><button id="next" '+(index===results.length-1?'disabled':'')+'>Next →</button></div></div>'+
+ '<h2>'+esc(p.title)+'</h2><p class="meta">'+esc(p.shelfmark)+' · <b>f. '+esc(p.folio.replace('f. ',''))+'</b><br><em>'+esc(p.work)+'</em> · '+esc(p.origin)+'</p>'+
+ '<div class="grid"><div><div class="eyebrow">Manuscript photograph</div>'+
+ '<div class="tools"><button id="cut">Passage</button><button id="full">Page</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="native">1:1</button>'+link(p.scan,'Open scan ↗')+'</div>'+
+ '<div class="stage" tabindex="0" aria-label="Scrollable scan"><div id="frame"><img id="photo" src="'+esc(p.scan)+'" alt="'+esc(p.shelfmark+' '+p.folio)+'"><div id="marker"></div></div></div>'+
+ '<p class="fine">'+esc(p.location)+'</p><p class="fine">Bounds in pixels · '+esc(p.bbox.replaceAll(',',', '))+'<br>Page · '+p.width+' × '+p.height+'</p></div>'+
+ '<div><div class="eyebrow">English sense</div><p class="prose">'+esc(p.english)+'</p>'+
+ '<p class="note"><b>Grammar</b> &nbsp;'+esc(p.grammar)+'</p><p class="note"><b>Layout</b> &nbsp;'+esc(p.layout)+'</p><div class="caution"><b>Reading limits</b> &nbsp;'+esc(p.caution)+'</div>'+
+ (p.review?'<p class="note"><b>After review</b> &nbsp;'+esc(p.review)+'</p>':'')+
+ '<div class="links">'+(lunar?link('MOON.md','Lunary notes'):folder===dir?link(dir+'notes.md','Case notes'):link('FERTILITY.md','Notes on 27r'))+link(p.url,p.witness==='english'?'Cambridge manifest ↗':'Institutional scan ↗')+(audit?link('review/'+audit+'.md','Review'):'')+link(dir+'sources.tsv','Source register')+'</div></div></div>'+
+ '<section><h3>Line by line</h3><div class="fine">Proposed supplies in <span style="color:var(--rust)">(parentheses)</span>. Brackets mark uncertain text or gaps. Names for signs vary by case. Rows follow the manuscript, with long lines wrapped on screen.</div>'+
+ '<div class="tools"><label style="display:block"><input id="show" type="checkbox" checked style="height:auto;width:auto"> Show line notes</label>'+
+ (m.why?'<span class="hit">Found in '+esc(m.why)+'</span>':'')+'</div>'+
+ '<table><thead><tr><th>Ln</th><th>Diplomatic</th><th>Expanded</th></tr></thead><tbody>'+
+ p.lines.map(l=>'<tr'+(m.hits.includes(l.line)?' class="match"':'')+'><td>'+esc(l.line)+'</td><td>'+esc(l.diplomatic)+'</td><td>'+exp(l.expanded)+(l.note?'<small>'+esc(l.note)+'</small>':'')+'</td></tr>').join('')+
+ '</tbody></table></section>'+
+ '<details><summary>Evidence, readers and files</summary><p>'+esc(p.version)+' · Retrieved '+esc(p.retrieved)+'</p><p>Local page SHA-256 &nbsp;<code>'+p.photo_sha256+'</code></p>'+
+ (p.witness==='english'?'<p>The local image joins fifteen archived tiles at native scale. Their individual URLs and hashes are in the source register.</p>':'')+
+ '<div class="links">'+(lunar?link('review/lunary/README.md','First survey'):p.id==='saluiana'?link(dir+'first-20v.md','First pass at 20v'):link(dir+'first.md','Case first pass'))+link(folder+'lines.tsv','Line data')+link(folder+'passages.tsv','Passage data')+
+ p.readers.split('|').filter(Boolean).map(k=>link('readers/'+k+'.md','Reader '+k)).join('')+
+ (folder!==dir&&!lunar?link('review/27r-first.md','27r first pass'):'')+'</div></details>'+
+ '<details><summary>How search works</summary><p>Flexible matching ignores case, repeated spaces, combining marks, brackets, parentheses and question marks, and maps long ſ to s. It can find an uncertain expansion as easily as a certain one. Literal matching preserves these differences. Rows are joined by one space for phrase searches within a passage. Search fragments separately when a word splits over a line. Commentary includes grammar, layout, cautions and line notes. Case essays and reader reports are separate files.</p></details>';
+ $('back').onclick=()=>choose(index-1,true);$('next').onclick=()=>choose(index+1,true);
+ $('show').onchange=()=>document.querySelectorAll('td small').forEach(s=>s.hidden=!$('show').checked);
+ const [x,y,a,b]=p.bbox.split(',').map(Number),stage=document.querySelector('.stage');
+ let page=false,z=1;
+ function paint(){
+   const w=page?p.width:a-x,h=page?p.height:b-y;
+   const scale=z==='native'?1:z*Math.min(stage.clientWidth/w,window.innerHeight*(page?.60:.58)/h);
+   $('frame').style.cssText='width:'+w*scale+'px;height:'+h*scale+'px;margin:auto';
+   $('photo').style.cssText='width:'+p.width*scale+'px;left:'+(-scale*(page?0:x))+'px;top:'+(-scale*(page?0:y))+'px';
+   $('marker').style.cssText='display:'+(page?'block':'none')+';left:'+x*scale+'px;top:'+y*scale+'px;width:'+(a-x)*scale+'px;height:'+(b-y)*scale+'px';
+   $('full').classList.toggle('on',page);$('cut').classList.toggle('on',!page);$('native').classList.toggle('on',z==='native');
+   $('minus').disabled=z===1;$('plus').disabled=z>=12;
+ }
+ function view(full,zoom){page=full;z=zoom;paint();stage.scrollTop=stage.scrollLeft=0}
+ $('cut').onclick=()=>view(false,1);$('full').onclick=()=>view(true,1);$('native').onclick=()=>view(page,'native');
+ function zoomBy(f){
+   const ratio=$('frame').getBoundingClientRect().width/Math.min(stage.clientWidth,window.innerHeight*(page?.60:.58)*(page?p.width/p.height:(a-x)/(b-y)));
+   const old=$('frame').offsetWidth,px=(stage.scrollLeft+Math.min(stage.clientWidth,old)/2)/old,py=(stage.scrollTop+stage.clientHeight/2)/$('frame').offsetHeight;
+   z=Math.min(12,Math.max(1,ratio*f));paint();stage.scrollLeft=px*$('frame').offsetWidth-stage.clientWidth/2;stage.scrollTop=py*$('frame').offsetHeight-stage.clientHeight/2;
+ }
+ $('plus').onclick=()=>zoomBy(1.6);$('minus').onclick=()=>zoomBy(1/1.6);window.onresize=paint;paint();
+ if(jump){if(innerWidth<741)$('detail').scrollIntoView();else if($('detail').getBoundingClientRect().top<0)window.scrollTo(0,0)}
+}
+function clearFields(){for(const id of ['lang','topic','q'])$(id).value='';$('mode').value='fold';$('layer').value='all';route='';key=''}
+$('reset').onclick=()=>{clearFields();draw()};
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{const r=route;clearFields();route=r===b.dataset.set?'':b.dataset.set;draw()});
+$('q').oninput=draw;for(const id of ['layer','mode','lang','topic'])$(id).onchange=draw;
+window.onhashchange=()=>{clearFields();key=location.hash.slice(1);draw()};draw();
+</script></body></html>

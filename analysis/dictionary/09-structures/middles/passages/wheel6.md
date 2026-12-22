@@ -1,0 +1,37 @@
+# Visual record for panels 46–52
+
+I inspected each page, 1660 × 560 panel and local detail. Coordinates below are approximate pixels from the top left of **each panel PNG**, not the original scan. Left and right refer to position only. The red corners are guides. I have not counted a gap as a division into words or assumed a pen order.
+
+All seven boxes are in running rows on the same page, numbered 84 at upper right. Short separate inscriptions are visible among the figures under the scalloped canopy, and one lies beside the long line at the left of the middle pool. None of the boxes is there or appears to follow an arc. The first two are on consecutive rows below the long middle pool. The next three occupy successive rows at the transition to the block beside the lower cluster of figures. The last two are on the bottom two rows of that block. These views overlap.
+
+## 46 · [page](46-page.jpg) · [panel](46.png) · [detail](46-local.png)
+
+At x740–920, y246–318, a low oval with a light centre stands apart from a small angular loop with crossed legs. Its fine lower-left diagonal reaches towards a raised hook in the row below. Then a clear interval, two tall shafts joined high by a short bar, a loop projecting to the right at the head of the second, and a distinct small curve open to the right at the baseline. A narrow light interval appears at the right foot of the shafts. The curve almost meets the darker lower of two stacked lobes. The upper lobe has a pale rim. A separate small eye has a long right edge bending down and left. To the left across a wider space are stacked lobes, an angular low form and a rising curl. To the right across another space a triangular head with a falling stem links horizontally to a round, then a pair with projections on both sides, a low curve, lobes and a falling eye again.
+
+## 47 · [page](47-page.jpg) · [panel](47.png) · [detail](47-local.png)
+
+At x738–932, y247–321, a round with a low flat foot, then an angular loop crossing over a long fine diagonal, then a gap to a close pair of upright shafts with a high crossbar and right loop. A thin line from the row above comes down to that loop. A low open bend to the right of the feet runs into a dark, cramped lower return beneath a faint raised hook. I cannot separate the returns precisely or close the upper hook with confidence. A narrow gap precedes a small eye with a descending right side that meets the dark head of the pair **below** near x918, y307. The end of the descent is unresolved. The immediate left group has an eye and long sweep below the line. To the right after a wide gap, a round is followed directly by another pair, low curve and lobes, then a low angular shape and rising curl. The crossed loop is absent there. Panel 46's target is visible above left.
+
+## 48 · [page](48-page.jpg) · [panel](48.png) · [detail](48-local.png)
+
+At x760–901, y242–327, a round stands clear of two tall shafts, joined high, with a triangular loop on the right. No crossed loop intervenes. The right foot bends outward into or very near one low open curve that meets a triangular lower lobe. Above this the two ends spread apart, one a faint short tip. I see an open top here. A separate broad eye has a long fine descent approaching the round below. To the left beyond a wide gap are another tall pair, low angular form and high curl. To the right a projecting triangular head and long stem link to a round beside another pair. Although the left stretch of this row runs above the heads of figures, it continues well beyond them and aligns with the writing above and below.
+
+## 49 · [page](49-page.jpg) · [panel](49.png) · [detail](49-local.png)
+
+At x770–898, y242–322, a small closed round lies low beside the first shaft. A triangular projection extends **left** of that shaft high above the round. The bar reaches the second shaft with a loop on its right, meeting a stroke from the row above. At the feet a short gap precedes one low curve open right, apparently touching the lower loop of a pinched double lobe. Both lobes show pale interiors. A separate angular eye has a falling line that merges visually with a shaft in the next row. A crossed low loop lies to the left across a gap. To the right there is a low horizontal link with a raised hook, then a curve, lobes and a falling eye. Panel 48's target is above left.
+
+## 50 · [page](50-page.jpg) · [panel](50.png) · [detail](50-local.png)
+
+At x774–890, y235–313, a closed low round is just clear of a tall pair with a broad pointed left projection, high connecting bar and dark narrow right loop. The shafts converge at their feet. A shallow open curve appears continuous with the right foot and lower lobe. The upper turn is lighter. The small final eye and its thin down-left sweep are faded, with little open space visible inside the eye. Left of the target, lobes, an angular low form and a crossed loop sit under a stem from above. After a broad space on the right, a falling eye sits beside another pair with the left projection. Directly below the target, a pair with two projections sits beside **two** distinct low bends, lobes and a falling eye. This is a useful comparison for the single shallow bend in the box.
+
+## 51 · [page](51-page.jpg) · [panel](51.png) · [detail](51-local.png)
+
+At x772–904, y240–323, a closed round is separated by a sliver of light from two long straight shafts with a thin high bar and faint right loop. The left head has only a small thickening. A light gap at the right foot precedes a small, distinct open bend. The lower lobe beside it has a dark left edge, the upper a faint, possibly incomplete right rim. The separate eye has a fine tail sweeping down-left into the interline space. Across a large gap to the left is another pair, low curve, stacked lobes and eye with a much clearer descent. At right a low horizontal stroke runs across the feet of a pair with projections on both sides. One more row runs beneath this one.
+
+## 52 · [page](52-page.jpg) · [panel](52.png) · [detail](52-local.png)
+
+At x893–1037, y244–310, the leftmost low form is oblique and dark with several small light spaces. It may be reinforced or compound. I cannot identify one clean oval there. A narrow separation precedes two shafts linked by a high bar, with a small right loop. A faint low bend is close to the right foot. I cannot resolve its exact contact or see a closed contour there. A space separates it from a darker lower loop with a raised open hook. Another space leads to a faint angular eye with a short visible descent. Ink is weak across this end of the row. At left across a broad gap a clearer low round, tall pair with a long curved right head, low bend and several short upright marks occupy the same sloping row. Blank parchment extends to the right and below. This is the last visible group on the row.
+
+## Comparison
+
+The clearest distinguishing positions are **left of the shafts**. A crossed loop separates the round and shafts in 46–47. In 48–51 the round lies directly beside the shafts, with a conspicuous high left projection in 49–50. The dark form in 52 remains uncertain. **Between the shafts and lobes** the clearest examples show one low open curve, sometimes touching adjacent ink. I see no secure separate closed round in that interval. The shapes below 50 show how two open curves can occupy it. Neither the repeated arrangement nor the changing contacts establish how many signs were intended or what they meant.

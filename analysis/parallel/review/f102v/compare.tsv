@@ -1,0 +1,58 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+181	18100101	181001006	target	?	[G5]	G5	tentative match	-
+181	18100105	181001023	target	?	G2	G296+G296	different	-
+181	18100105	181001024	control	G4	G4	G4	firm match	1
+181	18100402	181004008	target	?	?	?	both open	-
+181	18100402	181004010	control	G296	G296	[G296]	tentative match	1
+181	18100402	181004013	control	G54	G54	G54	firm match	1
+181	18100411	181004052	target	?	[G2]	[G2]	tentative match	-
+181	18100411	181004053	target	?	G296	G296	firm match	-
+181	18100411	181004054	target	?	G87	[G87]	tentative match	-
+181	18100411	181004055	target	?	[G2]	[G2]	tentative match	-
+181	18100509	181005036	control	G296	G296	G296	firm match	1
+181	18100509	181005038	target	?	[G63]	[G63]	tentative match	-
+181	18100513	181005048	target	?	G87	G87	firm match	-
+181	18100513	181005049	target	?	G3	G3	firm match	-
+181	18100513	181005050	target	?	?	[G296]	different	-
+181	18100513	181005051	target	?	[G87]	[G87]	tentative match	-
+181	18100603	181006009	target	?	[G9]	[G9]	tentative match	-
+181	18100610	181006035	target	?	[G8]	[G8]	tentative match	-
+181	18100613	181006047	target	?	[G2]	[G2]	tentative match	-
+181	18100613	181006048	target	?	?	?	both open	-
+181	18100701	181007001	target	?	[G75]	[G87]	different	-
+181	18100905	181009021	target	?	G63	G63	firm match	-
+181	18101001	181010001	target	?	[G64]	[G54]	different	-
+181	18101103	181011009	target	?	?	?	both open	-
+181	18101103	181011011	control	G296	G296	G296	firm match	1
+181	18101103	181011012	control	G296	[G296]	[G296]	tentative match	1
+181	18101103	181011015	control	G63	[G63]	[G63]	tentative match	1
+181	18101310	181013041	target	?	G64	G64	firm match	-
+181	18101310	181013042	target	?	[G57]	[G57]	tentative match	-
+181	18101310	181013043	target	?	[G8]	[G8]	tentative match	-
+181	18101310	181013044	target	?	G8	[G8]	tentative match	-
+181	18101310	181013045	target	?	[G9]	[G9]	tentative match	-
+181	18101501	181015001	target	?	[G3]	G3	tentative match	-
+181	18101610	181016037	target	?	G63	G63	firm match	-
+181	18101610	181016038	target	?	[G57]	[G57]	tentative match	-
+181	18101610	181016039	target	?	G8	G8	firm match	-
+181	18101610	181016040	target	?	[G8]	[G8]	tentative match	-
+181	18101610	181016041	target	?	?	?	both open	-
+181	18110201	181102001	target	?	[G2]	[G2]	tentative match	-
+181	18110201	181102003	target	?	?	[G63]	different	-
+181	18110701	181107001	target	?	[G87]	[G87]	tentative match	-
+181	18110701	181107002	target	?	[G3]	[G3]	tentative match	-
+181	18110701	181107003	target	?	?	?	both open	-
+181	18110901	181109005	target	?	[G296]	[G296]	tentative match	-
+181	18111401	181114001	target	?	G3	G3	firm match	-
+181	18111401	181114002	target	?	[G296]	[G296]	tentative match	-
+181	18111401	181114003	target	?	?	?	both open	-
+181	18111801	181118003	target	?	[G3]	[G3]	tentative match	-
+181	18111801	181118004	control	G75	[G75]	[G75]	tentative match	1
+181	18112101	181121001	target	?	G296	G296	firm match	-
+182	18200501	182005001	target	?	[G63]	?	different	-
+182	18201102	182011008	target	?	[G75]	[G75]	tentative match	-
+182	18201201	182012001	control	G75	G75	G75	firm match	1
+182	18201201	182012003	target	?	[G296]	?	different	-
+182	18201201	182012004	target	?	?	[G87]	different	-
+182	18295901	182959001	target	?	?	?	both open	-
+182	18295901	182959002	target	?	?	?	both open	-

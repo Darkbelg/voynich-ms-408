@@ -1,0 +1,90 @@
+[
+  {
+    "id": "f104v-next",
+    "scan": "186",
+    "title": "Before the stacked loops",
+    "prompt": "Compare the two low bars on the same line. Would you look them up together after checking the space above each one?",
+    "sides": [
+      {"caption": "Left run", "area": [1306, 488, 1364, 552], "crop": [1140, 414, 1530, 626]},
+      {"caption": "Right run", "area": [1459, 469, 1517, 534], "crop": [1293, 395, 1683, 607]}
+    ],
+    "reading": "I would keep these apart for lookup. A short hook sits above the second bar. Both runs continue through a low curve, stacked loops and a hanging curl. That makes this a useful comparison, though the hook could be an added mark with its own function."
+  },
+  {
+    "id": "f88r-above",
+    "scan": "161",
+    "title": "A stroke from above",
+    "prompt": "Follow the ink above each bar up to the preceding line. Would you put these two bars in the same group?",
+    "sides": [
+      {"caption": "Near the middle", "area": [1072, 2749, 1140, 2816], "crop": [911, 2676, 1301, 2888]},
+      {"caption": "Farther right", "area": [1593, 2749, 1659, 2815], "crop": [1431, 2676, 1821, 2888]}
+    ],
+    "reading": "I would keep the two apart. The straight stroke on the left reaches down from the angular shape one line up. On the right I see a short hook with space above it. Dark ink hides the joins at the bars. The long stroke alone is poor evidence for a mark on the lower line."
+  },
+  {
+    "id": "f75r-start",
+    "scan": "135",
+    "title": "Two ways to start a run",
+    "prompt": "Look at the descending stroke just before each small oval. Does the shape at the top change your grouping?",
+    "sides": [
+      {"caption": "Third repeat", "area": [921, 2708, 970, 2778], "crop": [750, 2637, 1140, 2849]},
+      {"caption": "Fourth repeat", "area": [1160, 2707, 1204, 2777], "crop": [987, 2636, 1377, 2848]}
+    ],
+    "reading": "I would link these for searching and keep a note about the top. One looks angular and one rounded. The oval and paired uprights recur, and the next low curve runs into the stack in both. The faint link on the right makes the boundary uncertain."
+  },
+  {
+    "id": "f75r-ink",
+    "scan": "135",
+    "title": "An opening in the ink",
+    "prompt": "Compare the tops of the paired uprights. Would you file these two examples together?",
+    "sides": [
+      {"caption": "First repeat", "area": [486, 2659, 541, 2703], "crop": [318, 2575, 708, 2787]},
+      {"caption": "Second repeat", "area": [750, 2668, 807, 2712], "crop": [583, 2584, 973, 2796]}
+    ],
+    "reading": "I would link them. The dark tip on the second could hide a small opening like the one on the first. Both occur after the oval and before low bends. I cannot tell whether the opening was deliberately filled."
+  },
+  {
+    "id": "f87r-crossing",
+    "scan": "159",
+    "title": "Where the low bar goes",
+    "prompt": "Follow the low horizontal past the two uprights. Would you group the entire outlined shapes together?",
+    "sides": [
+      {"caption": "Upper line", "area": [1245, 1462, 1381, 1558], "crop": [1118, 1404, 1508, 1616]},
+      {"caption": "Two lines lower", "area": [848, 1626, 961, 1714], "crop": [709, 1564, 1099, 1776]}
+    ],
+    "reading": "I would keep the whole shapes apart. The upper bar sits to the right of the uprights. The lower bar runs across both. The tops look similar enough that I would also try searching for the uprights on their own."
+  },
+  {
+    "id": "f104r-slants",
+    "scan": "185",
+    "title": "The return after the slants",
+    "prompt": "Count the short slants before the wide curve turns back. Would you give these two endings one entry?",
+    "sides": [
+      {"caption": "Upper line", "area": [507, 2548, 609, 2606], "crop": [363, 2471, 753, 2683]},
+      {"caption": "Line immediately below", "area": [507, 2609, 609, 2664], "crop": [363, 2530, 753, 2742]}
+    ],
+    "reading": "I would link these. I see two short slants between the angular bend and the return on each line. The writing before them also repeats. Nearby ink makes contact at the top difficult to judge. A match across the whole run leaves its internal divisions open."
+  },
+  {
+    "id": "f8v-arches",
+    "scan": "18",
+    "title": "An arch and a narrow loop",
+    "prompt": "Compare the raised shapes and the low bars beneath them. Would you use one entry for both?",
+    "sides": [
+      {"caption": "First line", "area": [1039, 457, 1121, 549], "crop": [885, 397, 1275, 609]},
+      {"caption": "Third line", "area": [1496, 648, 1570, 720], "crop": [1338, 578, 1728, 790]}
+    ],
+    "reading": "I would link these as marked examples. Both continue into a round loop and a crossing loop. I would record the wider opening on the first and the small eye on the second in case that difference predicts another continuation elsewhere."
+  },
+  {
+    "id": "f88r-descent",
+    "scan": "161",
+    "title": "How far the stroke reaches",
+    "prompt": "Compare the angular starts on the same line, including their lowest tips. Do they belong together?",
+    "sides": [
+      {"caption": "Left run", "area": [891, 2711, 950, 2791], "crop": [725, 2645, 1115, 2857]},
+      {"caption": "Next run", "area": [1078, 2711, 1127, 2806], "crop": [907, 2652, 1297, 2864]}
+    ],
+    "reading": "I would link the angular starts. Both lead into an oval, tall paired strokes, another small round and a crossing loop. Only the second meets the lower bar. This is the upper half of the same encounter seen in “A stroke from above”."
+  }
+]

@@ -1,0 +1,133 @@
+sample	after	mode	group	n75	y75	other	yes	paired	diff	score	wins	loss	ties
+dev	G3	page	line	3433	2238	2080	601	5451	0.3295	23.467	107	24	15
+dev	G3	page	short	672	616	467	135	1064	0.6036	19.346	57	5	6
+dev	G3	page	medium	2197	1460	1253	405	3370	0.3101	17.258	93	22	18
+dev	G3	page	long	519	153	333	60	722	0.12	3.693	36	11	29
+dev	G3	page	extra	38	8	26	1	33	0.1826	1.41	3	1	6
+dev	G3	page	exception	7	1	1	0	0			0	0	0
+dev	G3	page	join	32	3	40	5	30	0.0741	0.6	2	1	7
+dev	G3	page	wrap	187	129	190	128	270	0.0298	0.588	15	16	23
+dev	G3	page	stop	16	9	8	6	8	0.0	0.0	1	1	1
+dev	G3	page	first	653	441	380	124	947	0.3615	10.598	46	6	10
+dev	G3	page	later	2704	1746	1667	468	4305	0.3224	20.459	101	23	17
+dev	G3	page+next	line	3433	2238	2080	601	5260	0.3293	23.183	148	28	39
+dev	G3	page+next	short	672	616	467	135	987	0.6147	19.022	61	3	13
+dev	G3	page+next	medium	2197	1460	1253	405	3209	0.3087	16.929	112	23	37
+dev	G3	page+next	long	519	153	333	60	662	0.1118	3.281	37	11	36
+dev	G3	page+next	extra	38	8	26	1	31	0.1947	1.41	3	1	5
+dev	G3	page+next	exception	7	1	1	0	0			0	0	0
+dev	G3	page+next	join	32	3	40	5	27	-0.0274	-0.243	1	1	7
+dev	G3	page+next	wrap	187	129	190	128	234	0.038	0.676	15	15	22
+dev	G3	page+next	stop	16	9	8	6	6	-0.3333	-1.0	0	1	1
+dev	G3	page+next	first	653	441	380	124	898	0.3558	10.221	50	7	15
+dev	G3	page+next	later	2704	1746	1667	468	4127	0.3234	20.28	134	23	44
+dev	any	page	line	4557	2730	4428	779	8963	0.4132	39.7	133	13	10
+dev	any	page	short	877	752	1795	181	2461	0.7368	34.82	81	8	11
+dev	any	page	medium	2847	1756	2035	511	4812	0.3486	23.617	108	20	13
+dev	any	page	long	770	210	549	86	1217	0.1188	4.966	48	16	34
+dev	any	page	extra	56	11	44	1	57	0.2159	2.161	5	1	10
+dev	any	page	exception	7	1	5	0	0			0	0	0
+dev	any	page	join	46	3	52	5	47	0.0312	0.392	2	1	11
+dev	any	page	wrap	284	155	301	149	489	0.0313	0.717	32	29	23
+dev	any	page	stop	23	11	11	8	11	0.0625	0.243	1	1	2
+dev	any	page	first	999	586	917	179	1823	0.3923	16.71	74	9	22
+dev	any	page	later	3469	2089	3444	588	6845	0.421	35.385	126	14	8
+dev	any	page+next	line	4557	2730	4428	779	7801	0.322	29.264	284	51	160
+dev	any	page+next	short	877	752	1795	181	1595	0.591	23.398	98	5	46
+dev	any	page+next	medium	2847	1756	2035	511	4159	0.3048	19.77	187	33	112
+dev	any	page+next	long	770	210	549	86	886	0.0888	3.211	48	21	77
+dev	any	page+next	extra	56	11	44	1	35	0.1719	1.41	3	1	7
+dev	any	page+next	exception	7	1	5	0	0			0	0	0
+dev	any	page+next	join	46	3	52	5	31	-0.0235	-0.243	1	1	9
+dev	any	page+next	wrap	284	155	301	149	281	0.0299	0.577	19	19	30
+dev	any	page+next	stop	23	11	11	8	6	-0.3333	-1.0	0	1	1
+dev	any	page+next	first	999	586	917	179	1370	0.3251	12.129	96	14	61
+dev	any	page+next	later	3469	2089	3444	588	5886	0.3213	25.591	224	35	143
+reserve	G3	page	line	609	424	540	141	1144	0.4004	13.52	23	2	0
+reserve	G3	page	short	80	71	120	38	192	0.5709	7.638	15	0	2
+reserve	G3	page	medium	416	303	341	92	753	0.4052	11.018	22	2	1
+reserve	G3	page	long	109	48	75	10	177	0.3303	4.731	11	2	2
+reserve	G3	page	extra	3	1	3	1	2	1.0	1.0	1	0	0
+reserve	G3	page	exception	1	1	1	0	2	1.0	1.0	1	0	0
+reserve	G3	page	join	7	0	6	0	8	0.0		0	0	3
+reserve	G3	page	wrap	37	23	41	28	72	-0.1169	-1.007	4	8	3
+reserve	G3	page	stop	2	1	2	1	0			0	0	0
+reserve	G3	page	first	149	101	130	35	265	0.374	6.191	12	0	4
+reserve	G3	page	later	450	315	409	105	851	0.4058	11.759	22	2	0
+reserve	G3	page+next	line	609	424	540	141	1115	0.3956	13.152	34	3	2
+reserve	G3	page+next	short	80	71	120	38	183	0.5826	7.422	17	1	3
+reserve	G3	page+next	medium	416	303	341	92	736	0.3945	10.595	30	3	4
+reserve	G3	page+next	long	109	48	75	10	153	0.3589	4.624	10	1	3
+reserve	G3	page+next	extra	3	1	3	1	0			0	0	0
+reserve	G3	page+next	exception	1	1	1	0	2	1.0	1.0	1	0	0
+reserve	G3	page+next	join	7	0	6	0	4	0.0		0	0	1
+reserve	G3	page+next	wrap	37	23	41	28	62	-0.1418	-1.075	4	8	3
+reserve	G3	page+next	stop	2	1	2	1	0			0	0	0
+reserve	G3	page+next	first	149	101	130	35	252	0.341	5.488	13	1	7
+reserve	G3	page+next	later	450	315	409	105	827	0.4016	11.491	31	3	3
+reserve	any	page	line	786	500	1044	172	1824	0.467	20.363	24	1	0
+reserve	any	page	short	103	88	380	44	461	0.7218	13.752	18	0	1
+reserve	any	page	medium	531	354	535	117	1061	0.4289	14.179	23	1	1
+reserve	any	page	long	146	56	116	10	253	0.2976	5.489	11	1	3
+reserve	any	page	extra	5	1	12	1	11	0.3784	1.871	1	0	1
+reserve	any	page	exception	1	1	1	0	2	1.0	1.0	1	0	0
+reserve	any	page	join	7	0	10	0	11	0.0		0	0	3
+reserve	any	page	wrap	55	26	68	32	110	-0.0548	-0.55	8	8	1
+reserve	any	page	stop	2	1	4	1	3	0.5	0.707	1	0	0
+reserve	any	page	first	204	127	252	44	447	0.4217	9.228	17	1	3
+reserve	any	page	later	571	365	790	127	1351	0.4762	17.834	23	1	0
+reserve	any	page+next	line	786	500	1044	172	1631	0.3711	15.443	62	6	13
+reserve	any	page+next	short	103	88	380	44	302	0.5922	9.13	26	1	6
+reserve	any	page+next	medium	531	354	535	117	980	0.3721	12.022	46	5	15
+reserve	any	page+next	long	146	56	116	10	205	0.2978	5.031	12	1	9
+reserve	any	page+next	extra	5	1	12	1	8	0.0		0	0	2
+reserve	any	page+next	exception	1	1	1	0	2	1.0	1.0	1	0	0
+reserve	any	page+next	join	7	0	10	0	4	0.0		0	0	1
+reserve	any	page+next	wrap	55	26	68	32	76	-0.1456	-1.305	4	9	7
+reserve	any	page+next	stop	2	1	4	1	0			0	0	0
+reserve	any	page+next	first	204	127	252	44	351	0.3384	6.533	24	1	13
+reserve	any	page+next	later	571	365	790	127	1198	0.3736	13.461	48	6	11
+all	G3	page	line	4042	2662	2620	742	6595	0.3429	27.024	130	26	15
+all	G3	page	short	752	687	587	173	1256	0.5981	20.741	72	5	8
+all	G3	page	medium	2613	1763	1594	497	4123	0.3289	20.372	115	24	19
+all	G3	page	long	628	201	408	70	899	0.1622	5.497	47	13	31
+all	G3	page	extra	41	9	29	2	35	0.2305	1.704	4	1	6
+all	G3	page	exception	8	2	2	0	2	1.0	1.0	1	0	0
+all	G3	page	join	39	3	46	5	38	0.0571	0.6	2	1	10
+all	G3	page	wrap	224	152	231	156	342	-0.0006	-0.014	19	24	26
+all	G3	page	stop	18	10	10	7	8	0.0	0.0	1	1	1
+all	G3	page	first	802	542	510	159	1212	0.3645	12.271	58	6	14
+all	G3	page	later	3154	2061	2076	573	5156	0.3374	23.536	123	25	17
+all	G3	page+next	line	4042	2662	2620	742	6375	0.3418	26.608	182	31	41
+all	G3	page+next	short	752	687	587	173	1170	0.6092	20.34	78	4	16
+all	G3	page+next	medium	2613	1763	1594	497	3945	0.3258	19.888	142	26	41
+all	G3	page+next	long	628	201	408	70	815	0.1582	5.059	47	12	39
+all	G3	page+next	extra	41	9	29	2	31	0.1947	1.41	3	1	5
+all	G3	page+next	exception	8	2	2	0	2	1.0	1.0	1	0	0
+all	G3	page+next	join	39	3	46	5	31	-0.0235	-0.243	1	1	8
+all	G3	page+next	wrap	224	152	231	156	296	0.0002	0.003	19	23	25
+all	G3	page+next	stop	18	10	10	7	6	-0.3333	-1.0	0	1	1
+all	G3	page+next	first	802	542	510	159	1150	0.3523	11.601	63	8	22
+all	G3	page+next	later	3154	2061	2076	573	4954	0.3376	23.261	165	26	47
+all	any	page	line	5343	3230	5472	951	10787	0.4225	44.58	157	14	10
+all	any	page	short	980	840	2175	225	2922	0.7348	37.431	99	8	12
+all	any	page	medium	3378	2110	2570	628	5873	0.3643	27.467	131	21	14
+all	any	page	long	916	266	665	96	1470	0.1513	6.901	59	17	37
+all	any	page	extra	61	12	56	2	68	0.2382	2.631	6	1	11
+all	any	page	exception	8	2	6	0	2	1.0	1.0	1	0	0
+all	any	page	join	53	3	62	5	58	0.0254	0.392	2	1	14
+all	any	page	wrap	339	181	369	181	599	0.016	0.399	40	37	24
+all	any	page	stop	25	12	15	9	14	0.15	0.6	2	1	2
+all	any	page	first	1203	713	1169	223	2270	0.3983	19.072	91	10	25
+all	any	page	later	4040	2454	4234	715	8196	0.4303	39.593	149	15	8
+all	any	page+next	line	5343	3230	5472	951	9432	0.3308	33.061	346	57	173
+all	any	page+next	short	980	840	2175	225	1897	0.5912	25.061	124	6	52
+all	any	page+next	medium	3378	2110	2570	628	5139	0.3183	23.062	233	38	127
+all	any	page+next	long	916	266	665	96	1091	0.1288	5.135	60	22	86
+all	any	page+next	extra	61	12	56	2	43	0.1486	1.41	3	1	9
+all	any	page+next	exception	8	2	6	0	2	1.0	1.0	1	0	0
+all	any	page+next	join	53	3	62	5	35	-0.0206	-0.243	1	1	10
+all	any	page+next	wrap	339	181	369	181	357	-0.0075	-0.159	23	28	37
+all	any	page+next	stop	25	12	15	9	6	-0.3333	-1.0	0	1	1
+all	any	page+next	first	1203	713	1169	223	1721	0.3279	13.775	120	15	74
+all	any	page+next	later	4040	2454	4234	715	7084	0.3306	28.89	272	41	154

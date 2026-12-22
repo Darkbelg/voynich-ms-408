@@ -1,0 +1,21 @@
+# Do two neighbours recur together?
+
+**The first two plants in the top row of [Yale 179, f.101v (part)](../../../images/179_101v_part_1006250.tif) have the closest parallel in [Wellcome MS.574, mejce2xx view 106, f.49v](../../manuscript-shelf/originals/mejce2xx/0106.jpg).** The two foliage patterns recur together in the same order. Their roots disagree in both cases. I would test the second drawing against other illustrations called *lunaria* before assigning a name to either Yale plant.
+
+I saved the [visual ranking and row descriptions](rank/survey.md) before checking names. I compared neighbours left to right on each row with drawings on one page or in sequence across pages, surveying views 9–112 at up to 400 × 535 pixels each. The following checks used full-size images. Boxes give left, top, right, bottom in source pixels.
+
+## First choice
+
+- Yale (530,165,971,910) and view 106 (430,420,1085,1920) have stalked blades with about five radiating divisions, each edged with teeth, on one upright stem. Wellcome has six alternating side leaves below a three-part tip. Yale has four side leaves and a terminal one. Wellcome has two dark pointed swellings joined side by side. Yale has a ringed horizontal arm on the left and a bent return on the right.
+- Yale (970,95,1277,890) and view 106 (1250,1030,1435,1795) have successive green crescents with both tips turned down. Wellcome shows four paired levels and a cap, with a second stalk rising **beside** them to a striped spike and fine roots below. Yale has four levels with rough edges. A bending stalk emerges **above** the top pair and ends in a round scalloped head. A single orange swelling tapers below.
+- At (1205,1770,1385,1840) I read *lunaria*, a moon herb. This names the Wellcome drawing without determining a species. The left margin (190,1310,330,1415) gives only *…pelus* clearly to me. A possible restoration is *[na]pelus* (monkshood). Compare [76, f.34v](../../manuscript-shelf/originals/mejce2xx/0076.jpg), *napellus* (370,1570,600,1650), with strikingly similar paired dark swellings (885,1400,1195,1695) but finely divided foliage. The third Yale plant (1300,85,1830,845) has two pointed swellings, too. They hang from separate arms. Its seven cones have no counterpart among the pink hoods and divided leaves of 76.
+
+**The sequence breaks.** Facing 106, [107, f.50r](../../manuscript-shelf/originals/mejce2xx/0107.jpg) (70,70,1270,1400) shows side branches with paired blades and pink flowers. [108, f.50v](../../manuscript-shelf/originals/mejce2xx/0108.jpg) (260,420,1550,2060) has split red pods and five hanging chains. Neither supplies the seven cones. The fourth Yale plant (1800,65,2310,875) resembles the arrow-shaped leaves on [109, f.51r](../../manuscript-shelf/originals/mejce2xx/0109.jpg) (135,235,955,1750), which also has conspicuous clusters of round bodies missing at Yale.
+
+## Other choices
+
+1. Bottom row, first two (565,1390,1280,2250). [42, f.17v](../../manuscript-shelf/originals/mejce2xx/0042.jpg) (200,990,1440,2145) has fine foliage followed by six paired tiers. Its three fine branches all lean left. Its second plant has broad toothed blades with little hanging flowers where Yale shows narrow blades. The change from dense foliage to paired leaves also occurs across 26–27 (ff.9v–10r, 200,395,1370,1375 and 350,605,980,1650) and 86–87 (ff.39v–40r, 245,700,780,1500 and 140,985,560,1735), so that alone carries little weight.
+2. Bottom row, next two (1220,1370,2190,2210). At survey scale [63, f.28r](../../manuscript-shelf/originals/mejce2xx/0063.jpg) (130,205,1580,1680) seemed to show two heads followed by lobed leaves. There are four flowers on two arms. Neither the central fan nor the face in the next root recurs.
+3. Views 75–76 give a single then a double base, but 75 (f.34r, 200,285,1200,2230) has three fruit-bearing shoots. In the middle row the neighbouring comb-like roots (950,1180,1700,1400) each resemble [77, f.35r](../../manuscript-shelf/originals/mejce2xx/0077.jpg) (430,1730,1090,2060). That one root supports long upright blades, unlike either Yale plant.
+
+No pair yet lets me read manuscript writing. A second named witness preserving the order **and** the transverse first root and single swollen second root would change my assessment.

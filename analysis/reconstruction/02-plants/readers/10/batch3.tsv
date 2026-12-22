@@ -1,0 +1,561 @@
+scan	panel	reader	line	order	x0	y0	x1	y1	observed	alternatives	gap_px	status
+104	52v	10	U2	1	865	463	1050	565	hook filled ears bridge cups hook	fine descent	32	observed
+104	52v	10	U2	2	1050	463	1180	565	bridge oval crossed loop	tail long		observed
+104	52v	10	U2	3	1180	463	1470	565	crossed shelf bar oval bulbs arch two ticks curl	filled bar		observed
+104	52v	10	U2	4	1470	463	1710	565	cup high curl cup hook tall pair oval return	pale		observed
+104	52v	10	U2	5	1710	463	1960	565	arc over cups cups oval curl	arc broken		observed
+104	52v	10	U2	6	1960	463	2200	565	bridge hook bulbs arch tick loop	thin		observed
+104	52v	10	U3	1	865	551	1120	652	two rounds curl bridge oval curl	first light		observed
+104	52v	10	U3	2	1120	551	1420	652	bridge oval compressed cups arch curl dark crossed bar curl	overwritten		observed
+104	52v	10	U3	3	1420	551	1660	652	bridge pair cups oval curl	pale cap		observed
+104	52v	10	U3	4	1660	551	1820	652	hook pair oval crossed loop	thin		observed
+104	52v	10	U3	5	1820	551	2135	652	capped bridge cup oval crossed loop oval crossed pair arch tick loop	upper contact weak		observed
+104	52v	10	U5	1	850	720	1050	851	hook pair cups hook	tail low		observed
+104	52v	10	U5	2	1050	720	1370	851	pierced bar oval curl bridge cup oval curl	faint		observed
+104	52v	10	U5	3	1370	720	1720	851	shelf over bridge cup oval bulbs arch return bulbs hook	edge		observed
+104	52v	10	U5	4	1720	720	2220	851	curl arch tick curl bulbs beyond leaf	offset		observed
+104	52v	10	L1	1	875	975	1080	1115	stem bridge cup oval loop	thin		observed
+104	52v	10	L1	2	1080	975	1330	1115	detached cap bridge oval crossed loop oval two ticks return	cap pale		observed
+104	52v	10	L1	3	1330	975	1660	1115	ears over bar oval curl arch two ticks arc	arc open		observed
+104	52v	10	L2	1	860	1070	1120	1200	pair oval bulbs arch two ticks arc	high pale		observed
+104	52v	10	L2	2	1120	1070	1290	1200	filled ear crossed bar hook	low		observed
+104	52v	10	L2	3	1290	1070	1550	1200	triangle oval pair cups hook	foot long		observed
+104	52v	10	L2	4	1550	1070	1680	1200	curl arch crossed loop	green		observed
+104	52v	10	L3	1	860	1160	1040	1275	bulbs arch two ticks return	dark		observed
+104	52v	10	L3	2	1040	1160	1250	1275	pierced bar cups oval crossed loop	low		observed
+104	52v	10	L3	3	1250	1160	1410	1275	bridge oval crossed tail	thin		observed
+104	52v	10	L3	4	1410	1160	1630	1275	triangle oval pair cup oval crossed loop arch	touch		observed
+104	52v	10	L3	5	1630	1160	1810	1275	bulbs cups two ticks return	green		observed
+104	52v	10	L4	1	840	1240	1080	1370	hook oval pair cups arch	pale		observed
+104	52v	10	L4	2	1080	1240	1320	1370	triangle oval pair oval bulbs hook	dark		observed
+104	52v	10	L4	3	1320	1240	1480	1370	bridge oval crossed loop	long		observed
+104	52v	10	L4	4	1480	1240	1800	1370	curl oval crossed loop curl arch two ticks return	pale		observed
+104	52v	10	L6	1	850	1400	1090	1520	triangle oval pierced cup arch curl	light		observed
+104	52v	10	L6	2	1090	1400	1280	1520	gridded bar cup oval crossed loop	low		observed
+104	52v	10	L6	3	1280	1400	1550	1520	hook tall pair bridge oval bulbs hook	filled		observed
+104	52v	10	L6	4	1550	1400	1690	1520	pierced bridge arch	edge		observed
+104	52v	10	L7	1	850	1470	1030	1600	hook pair arch curl	tail		observed
+104	52v	10	L7	2	1030	1470	1240	1600	oval pair arch three ticks return	connected		observed
+104	52v	10	L7	3	1240	1470	1460	1600	pierced bar three cups hook	low		observed
+104	52v	10	L7	4	1460	1470	1640	1600	bulbs arch two ticks bulbs hook	light		observed
+103	52r	10	U2	1	340	490	620	600	oval ears hook capped bridge arch curl	cap detached	42	observed
+103	52r	10	U2	2	620	490	870	600	faint pair oval crossed loop bulbs hook	blue ground		observed
+103	52r	10	U2	3	870	490	1060	600	triangle oval pair hook	low		observed
+103	52r	10	U2	4	1060	490	1260	600	pair oval crossed loop bulbs arch crossed loop	touch		observed
+103	52r	10	U2	5	1260	490	1640	600	oval ears cups curl bulbs arch crossed loop curl	edge		observed
+103	52r	10	U2	6	1640	490	2120	600	oval ears arch curl bulbs beyond blue	faint		observed
+103	52r	10	U3	1	340	565	690	680	triangle pair cups oval ears capped bridge cups hook	pale		observed
+103	52r	10	U3	2	690	565	875	680	triangle oval ears arch	thin		observed
+103	52r	10	U3	3	875	565	1090	680	oval filled ear bridge oval crossed loop	low		observed
+103	52r	10	U3	4	1090	565	1320	680	pair cups oval bulbs hook	light		observed
+103	52r	10	U3	5	1320	565	1610	680	triangle oval pair arch loop oval pair hook	edge		observed
+103	52r	10	U3	6	1610	565	2120	680	hook pair oval crossed loop bulbs hook beyond blue	faint		observed
+103	52r	10	U5	1	340	718	660	830	oval pair hook bridge arch curl	pale		observed
+103	52r	10	U5	2	660	718	890	830	oval pair cups arch crossed tail	thin		observed
+103	52r	10	U5	3	890	718	1120	830	oval pair cups arch curl	touch		observed
+103	52r	10	U5	4	1120	718	1400	830	capped bridge oval curl pair oval crossed tail	open		observed
+103	52r	10	U5	5	1400	718	1580	830	hook pair arch tick curl	edge		observed
+103	52r	10	U5	6	1580	718	2150	830	hook ears bridge bulbs arch loop beyond blue	offset		observed
+103	52r	10	U6	1	355	800	560	912	bulbs arch two ticks return	faint		observed
+103	52r	10	U6	2	560	800	830	912	capped cups bulbs arch two ticks arc	weak		observed
+103	52r	10	U6	3	830	800	1120	912	triangle oval bulbs arch loop bulbs hook	pale		observed
+103	52r	10	U6	4	1120	800	1320	912	bridge oval pair arch loop	light		observed
+103	52r	10	U6	5	1320	800	1620	912	oval ears cups oval curl bulbs hook	edge		observed
+103	52r	10	U6	6	1620	800	2150	912	pair bridge oval crossed loop bulbs oval beyond blue	offset		observed
+102	51v	10	U2	1	905	530	1100	646	bulbs capped bridge arch bulbs hook	open	27	observed
+102	51v	10	U2	2	1100	530	1340	646	pierced long bar oval bulbs hook	tail		observed
+102	51v	10	U2	3	1340	530	1550	646	triangle oval pair oval crossed tail	faint		observed
+102	51v	10	U2	4	1550	530	1900	646	bulbs hook pair cup three ticks return bridge hook	thin		observed
+102	51v	10	U2	5	1900	530	2420	646	triangle oval pair cup hook beyond blue	offset		observed
+102	51v	10	U2	6	2420	530	2720	646	filled bulbs arch two ticks return crossed shelf hook	low		observed
+102	51v	10	U3	1	900	620	1120	748	pair bridge oval bulbs hook	low		observed
+102	51v	10	U3	2	1120	620	1280	748	crossed shelf bar cup hook	dark		observed
+102	51v	10	U3	3	1280	620	1480	748	two bridges pierced by pair cups hook	touch		observed
+102	51v	10	U3	4	1480	620	1610	748	triangle oval bulbs	pale		observed
+102	51v	10	U3	5	1610	620	1870	748	hook ears bridge oval bulbs hook	dark		observed
+102	51v	10	U3	6	1870	620	2370	748	bulbs bridge oval crossed loop beyond blue	offset		observed
+102	51v	10	U3	7	2370	620	2710	748	curl arch two ticks return hook ears arch loop	tail		observed
+102	51v	10	U4	1	905	707	1150	810	oval ears arch two ticks arc	weak		observed
+102	51v	10	U4	2	1150	707	1340	810	triangle oval bulbs arch crossed loop	low		observed
+102	51v	10	U4	3	1340	707	1510	810	hook ears arch crossed loop	pale		observed
+102	51v	10	U4	4	1510	707	1920	810	bridge cup oval bulbs arch curl angular cap oval bulbs hook	broken		observed
+102	51v	10	U4	5	1920	707	2490	810	oval ears cups oval bulbs arch two ticks return beyond blue	offset		observed
+102	51v	10	U4	6	2490	707	2720	810	cap bridge arch pair oval loop	thin		observed
+102	51v	10	U5	1	910	780	1180	890	pair oval bulbs arch two ticks arc	weak		observed
+102	51v	10	U5	2	1180	780	1360	890	hook ears arch bulbs hook	tail		observed
+102	51v	10	U5	3	1360	780	1550	890	triangle oval pair oval loop	thin		observed
+102	51v	10	U5	4	1550	780	1740	890	cap bridge oval bulbs oval loop	dark		observed
+102	51v	10	U5	5	1740	780	1950	890	triangle oval gridded bar hook	pale		observed
+102	51v	10	U5	6	1950	780	2340	890	hook pair oval loop beyond blue	offset		observed
+102	51v	10	U5	7	2340	780	2720	890	oval ears arch two ticks arc bulbs arch curl hook	spot		observed
+102	51v	10	C9	1	930	1004	1210	1140	oval loop pair cups oval bulbs hook	low		observed
+102	51v	10	C9	2	1210	1004	1390	1140	triangle oval pair arch loop	pale		observed
+102	51v	10	C9	3	1390	1004	1620	1140	triangle oval filled bulb arch two ticks curl	dark		observed
+102	51v	10	C9	4	1620	1004	1980	1140	pierced bridge oval return black stepped crossing hook loop	filled		observed
+102	51v	10	C10	1	930	1080	1090	1220	bulbs arch two ticks return	touch		observed
+102	51v	10	C10	2	1090	1080	1270	1220	pierced bridge oval crossed loop	tail		observed
+102	51v	10	C10	3	1270	1080	1450	1220	cap bridge arch broad return	open		observed
+102	51v	10	C10	4	1450	1080	1700	1220	tall loop bridge oval crossed loop oval crossed loop	small		observed
+102	51v	10	C11	1	930	1170	1110	1300	hook pair cup oval crossed loop	tail		observed
+102	51v	10	C11	2	1110	1170	1230	1300	capped bridge cup oval	weak		observed
+102	51v	10	C11	3	1230	1170	1460	1300	triangle oval pair cup bulbs hook	touch		observed
+102	51v	10	C11	4	1460	1170	1620	1300	high stepped loop oval crossed loop bulbs	left spur		observed
+102	51v	10	C12	1	930	1270	1170	1380	hook bridge cup oval pair hook	fine		observed
+102	51v	10	C12	2	1170	1270	1300	1380	cap bridge cups hook	pale		observed
+102	51v	10	C12	3	1300	1270	1470	1380	hook filled ear cups hook	dark		observed
+102	51v	10	C12	4	1470	1270	1590	1380	three cups hook	near blue		observed
+102	51v	10	C13	1	930	1350	1200	1450	oval bridge oval pierced bridge hook	low		observed
+102	51v	10	C13	2	1200	1350	1350	1450	bulbs arch two ticks arc	weak		observed
+102	51v	10	C13	3	1350	1350	1590	1450	bridge oval crossed shelf arch	edge		observed
+101	51r	10	U2	1	370	585	660	690	stacked bulbs linked cups linked cups oval stacked bulbs arch two ticks high return	open	45	observed
+101	51r	10	U2	2	660	585	915	690	cup parallel uprights with high loop linked cups oval stacked bulbs low hook	dark		observed
+101	51r	10	U2	3	915	585	1140	690	bar across paired uprights oval stacked bulbs low hook	tail		observed
+101	51r	10	U2	4	1140	585	1320	690	linked cups oval stacked bulbs low hook	petal		observed
+101	51r	10	U3	1	355	658	630	775	low hook stacked bulbs linked cups oval stacked bulbs low hook	long		observed
+101	51r	10	U3	2	630	658	810	775	bar across paired uprights cup arch	faint		observed
+101	51r	10	U3	3	810	658	935	775	oval paired ears on uprights low hook	tail		observed
+101	51r	10	U3	4	935	658	1190	775	bar across paired uprights cups arch stacked bulbs arch high return	arc weak		observed
+101	51r	10	U3	5	1190	658	1340	775	triangle beside oval parallel uprights with high loop low hook	petal		observed
+101	51r	10	U4	1	365	730	535	840	stacked bulbs arch tick high return	weak		observed
+101	51r	10	U4	2	535	730	700	840	cup paired ears on uprights cups high return	thin		observed
+101	51r	10	U4	3	700	730	845	840	oval parallel uprights with high loop oval crossed loop	low		observed
+101	51r	10	U4	4	845	730	1040	840	linked cups cup oval filled bulb low hook	dark		observed
+101	51r	10	U4	5	1040	730	1210	840	cup parallel uprights with high loop linked cups low hook	filled		observed
+101	51r	10	U4	6	1210	730	1380	840	linked cups three cups low hook	tail		observed
+101	51r	10	U5	1	365	804	600	916	paired ears on uprights linked cups cup oval stacked bulbs low hook	thin		observed
+101	51r	10	U5	2	600	804	835	916	triangle beside oval stacked bulbs arch two ticks high return	open		observed
+101	51r	10	U5	3	835	804	995	916	oval parallel uprights with high loop cups low hook	filled		observed
+101	51r	10	U5	4	995	804	1220	916	triangle beside oval bar across paired uprights cups low hook	touch		observed
+101	51r	10	U5	5	1220	804	1420	916	parallel uprights with high loop arch two ticks high return	weak		observed
+101	51r	10	U6	1	365	877	675	993	low hook linked cups oval stacked bulbs arch two ticks high return	long		observed
+101	51r	10	U6	2	675	877	930	993	linked cups oval parallel uprights with high loop arch two ticks high return	touch		observed
+101	51r	10	U6	3	930	877	1260	993	low hook parallel uprights with high loop linked cups low hook stacked bulbs arch two ticks high return	stain		observed
+101	51r	10	U6	4	1260	877	1450	993	low hook paired ears on uprights arch crossed loop stacked bulbs	edge		observed
+101	51r	10	U9	1	380	1030	560	1130	oval cap linked cups oval crossed loop	free		observed
+101	51r	10	U9	2	560	1030	745	1130	oval stacked bulbs arch two ticks high return	weak		observed
+101	51r	10	U9	3	745	1030	904	1130	bar across paired uprights cups low hook	dark		observed
+101	51r	10	U9	4	904	1030	1110	1130	bar across paired uprights cups oval stacked bulbs low hook	tail		observed
+101	51r	10	U9	5	1110	1030	1290	1130	triangle beside oval parallel uprights with high loop cup low hook	dark		observed
+101	51r	10	U9	6	1290	1030	1490	1130	oval paired ears on uprights low hook stacked bulbs low hook	low		observed
+101	51r	10	U10	1	380	1110	670	1210	paired ears on uprights oval stacked bulbs stacked bulbs arch two ticks high return	thin		observed
+101	51r	10	U10	2	670	1110	830	1210	stacked bulbs arch two ticks loop	low		observed
+101	51r	10	U10	3	830	1110	1060	1210	triangle linked cups oval stacked bulbs arch crossed loop	filled		observed
+101	51r	10	U10	4	1060	1110	1190	1210	stacked bulbs arch crossed loop	touch		observed
+101	51r	10	U10	5	1190	1110	1330	1210	triangle beside oval stacked bulbs low hook	low		observed
+101	51r	10	U10	6	1330	1110	1550	1210	triangle beside oval cup paired ears on uprights arch loop	edge		observed
+101	51r	10	U11	1	385	1170	615	1280	low hook parallel uprights with high loop linked cups oval crossed loop	tail		observed
+101	51r	10	U11	2	615	1170	840	1280	stacked bulbs arch high return cap cups low hook	weak		observed
+101	51r	10	U11	3	840	1170	1060	1280	triangle beside oval parallel uprights with high loop cup low hook loop	dark		observed
+101	51r	10	U11	4	1060	1170	1250	1280	parallel uprights with high loop linked cups cups low hook	light		observed
+101	51r	10	U11	5	1250	1170	1380	1280	cap linked cups arch crossed loop	low		observed
+101	51r	10	U11	6	1380	1170	1550	1280	oval parallel uprights with high loop arch loop	filled		observed
+101	51r	10	U12	1	380	1240	675	1350	paired ears on uprights linked cups oval stacked bulbs arch two ticks high return	open		observed
+101	51r	10	U12	2	675	1240	900	1350	stepped cross cups filled bulb low hook	spot		observed
+101	51r	10	U12	3	900	1240	1100	1350	triangle beside oval parallel uprights with high loop oval crossed loop	long		observed
+101	51r	10	U12	4	1100	1240	1350	1350	oval paired ears on uprights cups stacked bulbs arch two ticks high return	arc weak		observed
+101	51r	10	U12	5	1350	1240	1620	1350	parallel uprights with high loop arch crossed loop oval paired ears on uprights arch loop	touch		observed
+101	51r	10	U13	1	380	1330	550	1440	low hook oval cups high return	low		observed
+101	51r	10	U13	2	550	1330	745	1440	bar across paired uprights cups low hook	filled		observed
+101	51r	10	U13	3	745	1330	875	1440	parallel uprights with high loop oval crossed loop	dark		observed
+101	51r	10	U13	4	875	1330	1050	1440	three cups arch crossed loop	spot		observed
+101	51r	10	U13	5	1050	1330	1220	1440	oval parallel uprights with high loop cup arch high return	thin		observed
+101	51r	10	U13	6	1220	1330	1450	1440	triangle beside oval bar across paired uprights cup low hook	tail		observed
+101	51r	10	U13	7	1450	1330	1680	1440	stepped cross linked cups oval stacked bulbs arch crossed loop	overlap		observed
+101	51r	10	U14	1	385	1400	560	1515	oval arch two ticks high return	open		observed
+101	51r	10	U14	2	560	1400	740	1515	bar across paired uprights cup oval crossed loop	low		observed
+101	51r	10	U14	3	740	1400	930	1515	low hook parallel uprights with high loop cups oval crossed loop	stain		observed
+101	51r	10	U14	4	930	1400	1140	1515	oval paired ears on uprights linked cups cups arch	green		observed
+101	51r	10	U14	5	1140	1400	1450	1515	stepped cross linked cups oval stacked bulbs arch two ticks high return	left spur		observed
+101	51r	10	U14	6	1450	1400	1680	1515	low hook parallel uprights with high loop cup oval crossed loop stacked bulbs low hook	tail		observed
+101	51r	10	U15a	1	390	1480	640	1595	stacked bulbs arch two ticks bar across paired uprights low hook	dark		observed
+101	51r	10	U15a	2	640	1480	890	1595	triangle beside oval stacked bulbs arch two ticks high return	stain		observed
+101	51r	10	U15a	3	890	1480	1110	1595	parallel uprights with high loop arch three ticks stacked bulbs arch crossed loop	leaf		observed
+101	51r	10	U15a	4	1110	1480	1340	1595	stepped cross linked cups oval stacked bulbs arch crossed loop	edge		observed
+101	51r	10	U15a	5	1340	1480	1650	1595	high return arch crossed loop stacked bulbs arch loop across tips	offset		observed
+100	50v	10	U2	1	820	422	1140	511	paired ears on uprights linked cups oval filled bulb arch tick high return	dark	46	observed
+100	50v	10	U2	2	1140	422	1350	511	oval three cups low hook	pale		observed
+100	50v	10	U2	3	1350	422	1570	511	oval parallel uprights with high loop arch two ticks high return	thin		observed
+100	50v	10	U2	4	1570	422	1770	511	curl linked cups cup stacked bulbs low hook	tail		observed
+100	50v	10	U2	5	1770	422	2010	511	triangle beside oval parallel uprights with high loop arch crossed loop low hook	low		observed
+100	50v	10	U2	6	2010	422	2290	511	linked cups stacked bulbs low hook oval parallel uprights with high loop low hook	touch		observed
+100	50v	10	U2	7	2290	422	2460	511	parallel uprights with high loop cup oval stacked bulbs low hook	filled		observed
+100	50v	10	U2	8	2460	422	2800	511	linked cups cups low hook oval parallel uprights with high loop arch two ticks high return	dark		observed
+100	50v	10	U3	1	810	475	1070	581	stepped shelf oval linked cups cup stacked bulbs low hook	left curl		observed
+100	50v	10	U3	2	1070	475	1310	581	triangle beside oval parallel uprights with high loop cup stacked bulbs low hook	filled		observed
+100	50v	10	U3	3	1310	475	1570	581	three cups bar across paired uprights low hook	tail		observed
+100	50v	10	U3	4	1570	475	1790	581	cap cups bar across paired uprights low hook	dark		observed
+100	50v	10	U3	5	1790	475	2000	581	stacked bulbs arch crossed loop oval crossed loop	long		observed
+100	50v	10	U3	6	2000	475	2210	581	low hook parallel uprights with high loop three cups low hook	thin		observed
+100	50v	10	U3	7	2210	475	2450	581	triangle beside oval parallel uprights with high loop cup stacked bulbs low hook	pale		observed
+100	50v	10	U3	8	2450	475	2800	581	parallel uprights with high loop arch tick high return oval parallel uprights with high loop arch crossed loop	touch		observed
+100	50v	10	U4	1	840	550	980	650	stacked bulbs arch curl	faint		observed
+100	50v	10	U4	2	980	550	1170	650	dark triangle oval arch tick high return	low		observed
+100	50v	10	U4	3	1170	550	1380	650	oval crossed loop arch two ticks high return	touch		observed
+100	50v	10	U4	4	1380	550	1650	650	oval crossed loop curl three ticks return	low		observed
+100	50v	10	U4	5	1650	550	1770	650	oval crossed loop	faint		observed
+100	50v	10	U4	6	1770	550	2000	650	oval parallel uprights with high loop cups stacked bulbs low hook	filled		observed
+100	50v	10	U4	7	2000	550	2230	650	oval parallel uprights with high loop linked cups cup stacked bulbs low hook	tail		observed
+100	50v	10	U4	8	2230	550	2420	650	oval paired ears on uprights arch high return	pale		observed
+100	50v	10	U4	9	2420	550	2790	650	linked cups bar across paired uprights cups low hook oval curl	light		observed
+100	50v	10	U4b	1	840	610	1010	708	low hook linked cups low hook	light		observed
+100	50v	10	U4b	2	1010	610	1200	708	paired ears on uprights arch tick high return	weak		observed
+100	50v	10	U4b	3	1200	610	1410	708	three cups bar across paired uprights cup low hook	pale		observed
+100	50v	10	U4b	4	1410	610	1640	708	triangle cup parallel uprights with high loop arch two ticks high return	low		observed
+100	50v	10	U4b	5	1640	610	1910	708	triangle beside oval stacked bulbs arch two ticks high return	touch		observed
+100	50v	10	U4b	6	1910	610	2160	708	oval crossed loop linked cups cup parallel uprights with high loop low hook	tail		observed
+100	50v	10	U4b	7	2160	610	2340	708	linked cups cups filled bulb low hook	dark		observed
+100	50v	10	U4b	8	2340	610	2570	708	linked cups paired ears on uprights cup stacked bulbs low hook	thin		observed
+100	50v	10	U4b	9	2570	610	2800	708	oval parallel uprights with high loop cup stacked bulbs low hook stacked bulbs	low		observed
+100	50v	10	U6	1	830	740	1100	848	paired ears on uprights cup stacked bulbs arch two ticks high return	thin		observed
+100	50v	10	U6	2	1100	740	1310	848	oval stacked bulbs arch two ticks high return	weak		observed
+100	50v	10	U6	3	1310	740	1610	848	arch curl oval parallel uprights with high loop arch two ticks high return	low		observed
+100	50v	10	U6	4	1610	740	1790	848	low hook parallel uprights with high loop oval curl	open		observed
+100	50v	10	U6	5	1790	740	1950	848	stacked bulbs arch two ticks high return	light		observed
+100	50v	10	U6	6	1950	740	2160	848	linked cups oval parallel uprights with high loop low hook	tail		observed
+100	50v	10	U6	7	2160	740	2430	848	triangle beside oval paired ears on uprights linked cups stacked bulbs low hook	touch		observed
+100	50v	10	U6	8	2430	740	2540	848	parallel uprights with high loop low hook	thin		observed
+100	50v	10	U6	9	2540	740	2790	848	stacked bulbs arch tick cap arch tick loop	high		observed
+100	50v	10	U7	1	840	815	1020	918	low hook parallel uprights with high loop arch high return	low		observed
+100	50v	10	U7	2	1020	815	1200	918	oval parallel uprights with high loop arch tick high return	thin		observed
+100	50v	10	U7	3	1200	815	1370	918	oval paired ears on uprights arch high return	light		observed
+100	50v	10	U7	4	1370	815	1610	918	triangle beside oval parallel uprights with high loop cup stacked bulbs low hook	tail		observed
+100	50v	10	U7	5	1610	815	1850	918	low hook filled pair cups oval crossed loop	low		observed
+100	50v	10	U7	6	1850	815	2160	918	parallel uprights with high loop arch high return cups bar across paired uprights low hook	dark		observed
+100	50v	10	U7	7	2160	815	2420	918	oval crossed loop parallel uprights with high loop arch two ticks high return	weak		observed
+100	50v	10	U7	8	2420	815	2610	918	oval parallel uprights with high loop arch tick high return	dark		observed
+100	50v	10	U7	9	2610	815	2760	918	triangle beside oval stacked bulbs	overlap		observed
+100	50v	10	U8	1	830	864	1230	995	low hook parallel uprights with high loop linked cups cup oval stacked bulbs arch two ticks high return	tail		observed
+100	50v	10	U8	2	1230	864	1460	995	capped cups second raised curl cups low hook	pale		observed
+100	50v	10	U8	3	1460	864	1680	995	cup linked cups cup stacked bulbs low hook	dark		observed
+100	50v	10	U8	4	1680	864	1860	995	parallel uprights with high loop linked cups stacked bulbs low hook	blue		observed
+100	50v	10	U8	5	1860	864	2450	995	oval paired ears on uprights arch two ticks high return beyond blue	offset		observed
+100	50v	10	U8	6	2450	864	2800	995	oval parallel uprights with high loop arch two ticks high return oval parallel uprights with high loop low hook	low		observed
+99	50r	10	U2	1	355	470	530	572	curl oval curl arch high return	thin	38	observed
+99	50r	10	U2	2	530	470	810	572	cap linked cups cups bar across paired uprights low hook	low		observed
+99	50r	10	U2	3	810	470	1070	572	oval bar across paired uprights oval stacked bulbs low hook	dark		observed
+99	50r	10	U2	4	1070	470	1210	572	raised curl linked cups oval curl	weak		observed
+99	50r	10	U2	5	1210	470	1430	572	arch crossed loop oval crossed loop stacked bulbs low hook	tail		observed
+99	50r	10	U2	6	1430	470	1670	572	parallel uprights with high loop arch high return oval parallel uprights with high loop low hook	touch		observed
+99	50r	10	U2	7	1670	470	1870	572	stacked bulbs arch two ticks high return	light		observed
+99	50r	10	U2	8	1870	470	2100	572	oval parallel uprights with high loop arch tick curl arch curl	thin		observed
+99	50r	10	U2	9	2100	470	2290	572	oval parallel uprights with high loop arch crossed loop	dark		observed
+99	50r	10	U3	1	355	533	570	635	paired ears on uprights cap linked cups oval crossed loop	free		observed
+99	50r	10	U3	2	570	533	700	635	parallel uprights with high loop arch high return	thin		observed
+99	50r	10	U3	3	700	533	900	635	cap linked cups cups stacked bulbs low hook	low		observed
+99	50r	10	U3	4	900	533	1110	635	oval parallel uprights with high loop cup oval stacked bulbs low hook	light		observed
+99	50r	10	U3	5	1110	533	1340	635	triangle beside oval parallel uprights with high loop cup stacked bulbs low hook	dark		observed
+99	50r	10	U3	6	1340	533	1520	635	linked cups oval stacked bulbs low hook	tail		observed
+99	50r	10	U3	7	1520	533	1700	635	parallel uprights with high loop linked cups stacked bulbs low hook	touch		observed
+99	50r	10	U3	8	1700	533	1880	635	stepped cross linked cups stacked bulbs low hook	low		observed
+99	50r	10	U3	9	1880	533	2110	635	linked cups parallel uprights with high loop arch two ticks high return	pale		observed
+99	50r	10	U3	10	2110	533	2310	635	oval stacked bulbs cup two ticks loop	thin		observed
+99	50r	10	U4	1	355	601	580	700	paired ears on uprights linked cups stacked bulbs low hook	light		observed
+99	50r	10	U4	2	580	601	790	700	triangle beside oval parallel uprights with high loop arch high return	low		observed
+99	50r	10	U4	3	790	601	976	700	linked cups cup stacked bulbs low hook	tail		observed
+99	50r	10	U4	4	976	601	1230	700	triangle beside oval parallel uprights with high loop linked cups stacked bulbs low hook	touch		observed
+99	50r	10	U4	5	1230	601	1500	700	tall uprights oval parallel uprights with high loop arch two ticks high return	overlap		observed
+99	50r	10	U4	6	1500	601	1700	700	oval curl arch curl	weak		observed
+99	50r	10	U4	7	1700	601	1840	700	arch crossed loop oval crossed loop	low		observed
+99	50r	10	U4	8	1840	601	2130	700	parallel uprights with high loop cup oval stacked bulbs arch three ticks high return	faint		observed
+99	50r	10	U4	9	2130	601	2300	700	arch bulbs curl	pale		observed
+99	50r	10	U5	1	365	645	630	774	curl oval arch parallel uprights with high loop cups low hook	tail		observed
+99	50r	10	U5	2	630	645	870	774	linked cups cup bar across paired uprights low hook	dark		observed
+99	50r	10	U5	3	870	645	1130	774	triangle beside oval parallel uprights with high loop linked cups stacked bulbs low hook	low		observed
+99	50r	10	U5	4	1130	645	1400	774	triangle beside oval parallel uprights with high loop linked cups stacked bulbs low hook	thin		observed
+99	50r	10	U5	5	1400	645	1690	774	oval parallel uprights with high loop arch high return arch curl low hook	filled		observed
+99	50r	10	U5	6	1690	645	1930	774	triangle beside oval parallel uprights with high loop cups stacked bulbs low hook	low		observed
+99	50r	10	U5	7	1930	645	2140	774	parallel uprights with high loop arch curl arch high return	weak		observed
+99	50r	10	U5	8	2140	645	2340	774	oval parallel uprights with high loop arch two ticks high return	arc		observed
+99	50r	10	U7	1	380	795	690	911	parallel uprights with high loop oval stacked bulbs arch crossed loop arch tick high return	left		observed
+99	50r	10	U7	2	690	795	910	911	triangle beside oval paired ears on uprights arch crossed loop	low		observed
+99	50r	10	U7	3	910	795	1080	911	parallel uprights with high loop arch two ticks high return	thin		observed
+99	50r	10	U7	4	1080	795	1300	911	oval paired ears on uprights arch two ticks high return	weak		observed
+99	50r	10	U7	5	1300	795	1470	911	oval paired ears on uprights arch crossed loop	dark		observed
+99	50r	10	U7	6	1470	795	1570	911	cap linked cups cup	open		observed
+99	50r	10	U7	7	1570	795	1690	911	parallel uprights with high loop arch high return	light		observed
+99	50r	10	U7	8	1690	795	1870	911	arch cap two ticks high return	touch		observed
+99	50r	10	U7	9	1870	795	2120	911	oval parallel uprights with high loop linked cups cup stacked bulbs low hook	stain		observed
+99	50r	10	U7	10	2120	795	2340	911	stacked bulbs arch two raised curls	weak		observed
+99	50r	10	U8	1	390	865	675	980	low hook parallel uprights with high loop low hook parallel uprights with high loop arch two ticks high return	low		observed
+99	50r	10	U8	2	675	865	960	980	cap linked cups cups filled pair arch high return	dark		observed
+99	50r	10	U8	3	960	865	1190	980	oval paired ears on uprights linked cups stacked bulbs low hook	tail		observed
+99	50r	10	U8	4	1190	865	1330	980	stacked bulbs arch tick high return	weak		observed
+99	50r	10	U8	5	1330	865	1460	980	parallel uprights with high loop arch high return	light		observed
+99	50r	10	U8	6	1460	865	1700	980	cap linked cups cups stacked bulbs arch tick high return	touch		observed
+99	50r	10	U8	7	1700	865	1950	980	paired ears on uprights arch two ticks parallel uprights with high loop cups high return	pale		observed
+99	50r	10	U8	8	1950	865	2290	980	oval short upright oval crossed loop parallel uprights with high loop arch tick high return	spot		observed
+99	50r	10	U9	1	390	925	650	1060	low hook paired ears on uprights linked cups stacked bulbs low hook	long		observed
+99	50r	10	U9	2	650	925	850	1060	parallel uprights with high loop three cups stacked bulbs low hook	flower		observed
+99	50r	10	U9	3	850	925	1530	1060	low hook parallel uprights with high loop cups low hook across outline	offset		observed
+99	50r	10	U9	4	1530	925	1710	1060	parallel uprights with high loop arch two ticks high return	weak		observed
+99	50r	10	U9	5	1710	925	1930	1060	triangle beside oval parallel uprights with high loop cup two ticks high return	dark		observed
+99	50r	10	U9	6	1930	925	2130	1060	arch crossed loop stacked bulbs arch crossed loop oval high return	low		observed
+99	50r	10	U9	7	2130	925	2300	1060	arch tick loop	tail		observed
+98	49v	10	U2	1	925	570	1170	677	triangle beside oval parallel uprights with high loop linked cups low hook	weak	36	observed
+98	49v	10	U2	2	1170	570	1470	677	triangle beside oval parallel uprights with high loop linked cups oval stacked bulbs	pale		observed
+98	49v	10	U2	3	1470	570	1590	677	cap cups oval	open		observed
+98	49v	10	U2	4	1590	570	1780	677	bar across paired uprights low hook	faint		observed
+98	49v	10	U3	1	930	645	1220	763	linked cups oval paired ears on uprights linked cups low hook	dark		observed
+98	49v	10	U3	2	1220	645	1450	763	linked cups cup bar across paired uprights low hook	weak		observed
+98	49v	10	U3	3	1450	645	1620	763	pierced bar green nick hook	obscured		observed
+98	49v	10	U3	4	1620	645	1810	763	parallel uprights with high loop oval stacked bulbs stacked bulbs low hook	green		observed
+98	49v	10	U4	1	930	731	1110	843	oval parallel uprights with high loop cup oval	light		observed
+98	49v	10	U4	2	1110	731	1250	843	stacked bulbs cap linked cups oval	faint		observed
+98	49v	10	U4	3	1250	731	1500	843	linked cups oval paired ears on uprights cap linked cups oval crossed loop	free		observed
+98	49v	10	U4	4	1500	731	1730	843	stacked bulbs arch loop	filled		observed
+98	49v	10	U6	1	930	895	1190	1010	triangle beside oval paired ears on uprights cups low hook	pale		observed
+98	49v	10	U6	2	1190	895	1480	1010	linked cups oval filled pair cups low hook	dark		observed
+98	49v	10	U6	3	1480	895	1680	1010	linked cups oval parallel uprights with high loop low hook	edge		observed
+98	49v	10	U7	1	930	970	1220	1080	linked cups oval paired ears on uprights cups low hook	weak		observed
+98	49v	10	U7	2	1220	970	1520	1080	linked cups oval filled bulb arch three ticks arc	arc open		observed
+98	49v	10	U7	3	1520	970	1660	1080	stacked bulbs arch high return	pale		observed
+98	49v	10	U8	1	925	1060	1200	1190	triangle beside oval filled pair four cups	touch		observed
+98	49v	10	U8	2	1200	1060	1360	1190	linked cups cup oval	pale		observed
+98	49v	10	U8	3	1360	1060	1560	1190	stacked bulbs arch two ticks high return	faint		observed
+98	49v	10	U8	4	1560	1060	1690	1190	stacked bulbs oval crossed loop	green		observed
+98	49v	10	U9	1	920	1150	1160	1270	oval cups oval high return	thin		observed
+98	49v	10	U9	2	1160	1150	1390	1270	linked cups cups oval stacked bulbs	weak		observed
+98	49v	10	U9	3	1390	1150	1680	1270	parallel uprights with high loop dark bridge cup oval stacked bulbs loop	faded		observed
+98	49v	10	U10	1	900	1250	1020	1395	triangle cap hook	free		observed
+98	49v	10	U10	2	1020	1250	1370	1395	parallel uprights with high loop linked cups oval filled bulb arch two ticks high return	dark		observed
+98	49v	10	U10	3	1370	1250	1640	1395	cap linked cups bar across paired uprights low hook	pale		observed
+98	49v	10	U10	4	1640	1250	1770	1395	stacked bulbs arch high return	edge		observed
+98	49v	10	U10b	1	900	1350	1130	1480	stacked bulbs linked cups oval crossed loop	low		observed
+98	49v	10	U10b	2	1130	1350	1370	1480	bar across paired uprights oval crossed loop	dark		observed
+98	49v	10	U10b	3	1370	1350	1590	1480	stacked bulbs arch two ticks high return	thin		observed
+98	49v	10	U10b	4	1590	1350	1810	1480	linked cups oval parallel uprights with high loop low hook	green		observed
+98	49v	10	U10c	1	900	1450	1230	1580	oval linked cups oval parallel uprights with high loop cups low hook	blue		observed
+98	49v	10	U10c	2	1230	1450	1460	1580	bar across paired uprights cups low hook	tail		observed
+98	49v	10	U10c	3	1460	1450	1660	1580	stacked bulbs arch two ticks high return	weak		observed
+98	49v	10	U10c	4	1660	1450	1890	1580	stacked bulbs arch two ticks high return	light		observed
+98	49v	10	U10c	5	1890	1450	2250	1580	linked cups oval parallel uprights with high loop arch loop low hook	stem		observed
+98	49v	10	L1	1	860	1640	1200	1845	tall stepped shelf linked cups oval linked cups oval high return	faint		observed
+98	49v	10	L1	2	1200	1640	1380	1845	cap linked cups oval crossed loop	low		observed
+98	49v	10	L1	3	1380	1640	1610	1845	paired ears on uprights linked cups oval crossed loop	weak		observed
+98	49v	10	L1	4	1610	1640	1950	1845	oval stepped cross linked cups cup oval stacked bulbs arch crossed loop	thin		observed
+98	49v	10	L1	5	1950	1640	2190	1845	stacked bulbs linked cups curl low hook	stem		observed
+98	49v	10	L1	6	2190	1640	2630	1845	linked cups oval pair linked cups low hook beyond stem	offset		observed
+98	49v	10	L2	1	865	1770	1230	1930	stacked bulbs linked cups oval stacked bulbs linked cups oval crossed loop	thin		observed
+98	49v	10	L2	2	1230	1770	1530	1930	linked cups oval parallel uprights with high loop linked cups oval	filled left		observed
+98	49v	10	L2	3	1530	1770	1720	1930	stacked bulbs arch two ticks high return	pale		observed
+98	49v	10	L2	4	1720	1770	2000	1930	linked cups oval parallel uprights with high loop linked cups low hook	low		observed
+98	49v	10	L2	5	2000	1770	2210	1930	paired ears on uprights cups oval crossed loop	stem		observed
+98	49v	10	L2	6	2210	1770	2620	1930	oval parallel uprights with high loop linked cups oval parallel uprights with high loop oval crossed loop beyond stem	offset		observed
+98	49v	10	L3	1	855	1840	1230	1995	paired ears on uprights linked cups oval paired ears on uprights three cups low hook	tail		observed
+98	49v	10	L3	2	1230	1840	1600	1995	linked cups oval parallel uprights with high loop cups oval stacked bulbs oval crossed loop	long		observed
+98	49v	10	L3	3	1600	1840	1880	1995	curl linked cups cups low hook	light		observed
+98	49v	10	L3	4	1880	1840	2210	1995	oval paired ears on uprights linked cups oval stacked bulbs arch curl	edge		observed
+98	49v	10	L3	5	2210	1840	2630	1995	stacked bulbs linked cups arch stacked bulbs cups oval stacked bulbs beyond stem	offset		observed
+98	49v	10	L4	1	865	1950	1110	2050	linked cups oval linked cups oval	weak		observed
+98	49v	10	L4	2	1110	1950	1320	2050	oval arch two ticks high return	faint		observed
+98	49v	10	L4	3	1320	1950	1480	2050	cap linked cups cup	dark		observed
+98	49v	10	L4	4	1480	1950	1720	2050	linked cups oval paired ears on uprights low hook	no right ink clear		observed
+98	49v	10	L7	1	850	2100	1080	2220	linked cups oval parallel uprights with high loop cup oval	pale		observed
+98	49v	10	L7	2	1080	2100	1210	2220	cap cups oval	weak		observed
+98	49v	10	L7	3	1210	2100	1420	2220	linked cups cup oval high return	dark		observed
+98	49v	10	L7	4	1420	2100	1630	2220	linked cups cup oval pair	faint		observed
+98	49v	10	L7	5	1630	2100	1940	2220	linked cups cup paired ears on uprights linked cups oval high return	light		observed
+98	49v	10	L7	6	1940	2100	2210	2220	stacked bulbs arch two ticks high return stacked bulbs arch	green		observed
+98	49v	10	L7	7	2210	2100	2630	2220	stacked bulbs arch three ticks high return triangle beside oval parallel uprights with high loop stacked bulbs beyond stem	offset		observed
+98	49v	10	L8	1	850	2180	1200	2305	oval arch two ticks high return linked cups low hook	faint		observed
+98	49v	10	L8	2	1200	2180	1420	2305	stacked bulbs arch two ticks high return	open		observed
+98	49v	10	L8	3	1420	2180	1630	2305	linked cups oval crossed loop	low		observed
+98	49v	10	L8	4	1630	2180	1840	2305	linked cups arch two ticks high return	weak		observed
+98	49v	10	L8	5	1840	2180	2200	2305	parallel uprights with high loop cap linked cups oval high return stacked bulbs low hook	green		observed
+98	49v	10	L8	6	2200	2180	2560	2305	linked cups oval pair linked cups low hook beyond stem	offset		observed
+98	49v	10	L9	1	845	2240	1140	2380	triangle beside oval parallel uprights with high loop cup arch two ticks high return	light		observed
+98	49v	10	L9	2	1140	2240	1480	2380	linked cups blue spot oval linked cups oval high return	spot		observed
+98	49v	10	L9	3	1480	2240	1810	2380	linked cups oval paired ears on uprights cups low hook	pale		observed
+98	49v	10	L9	4	1810	2240	2060	2380	parallel uprights with high loop linked cups cup oval crossed loop	dark		observed
+98	49v	10	L9	5	2060	2240	2200	2380	stacked bulbs arch two ticks high return	stem		observed
+98	49v	10	L9	6	2200	2240	2630	2380	linked cups oval stacked bulbs arch three ticks arc beyond stem	offset		observed
+98	49v	10	L10	1	840	2320	1160	2470	linked cups oval parallel uprights with high loop arch two ticks high return	pale		observed
+98	49v	10	L10	2	1160	2320	1470	2470	linked cups oval stacked bulbs crossed loop curl	low		observed
+98	49v	10	L10	3	1470	2320	1700	2470	linked cups arch two arcs three ticks	overlap		observed
+98	49v	10	L10	4	1700	2320	1890	2470	stacked bulbs arch two ticks high return	light		observed
+98	49v	10	L10	5	1890	2320	2200	2470	linked cups arch two ticks high return stacked bulbs low hook	edge		observed
+98	49v	10	L10	6	2200	2320	2620	2470	linked cups cup paired ears on uprights linked cups oval stacked bulbs low hook beyond stem	offset		observed
+98	49v	10	L11	1	835	2405	1250	2550	oval arch two ticks high return linked cups bar across paired uprights low hook	light		observed
+98	49v	10	L11	2	1250	2405	1510	2550	curl linked cups oval	weak		observed
+98	49v	10	L11	3	1510	2405	1810	2550	curl linked cups raised curl cup high return low hook	touch		observed
+98	49v	10	L11	4	1810	2405	2020	2550	parallel uprights with high loop cups oval high return	faint		observed
+98	49v	10	L11	5	2020	2405	2200	2550	curl oval low hook	stem		observed
+98	49v	10	L11	6	2200	2405	2570	2550	cups bar across paired uprights arch high return beyond stem	offset		observed
+98	49v	10	L12	1	820	2460	1160	2620	triangle beside oval paired ears on uprights linked cups cup oval crossed loop	low		observed
+98	49v	10	L12	2	1160	2460	1380	2620	linked cups cup low hook	pale		observed
+98	49v	10	L12	3	1380	2460	1610	2620	cups oval high return	weak		observed
+98	49v	10	L12	4	1610	2460	1910	2620	linked cups oval parallel uprights with high loop arch crossed loop low hook	dark		observed
+98	49v	10	L12	5	1910	2460	2200	2620	linked cups oval high return stacked bulbs arch loop	edge		observed
+98	49v	10	L12	6	2200	2460	2590	2620	linked cups arch two ticks high return stacked bulbs beyond stem	offset		observed
+97	49r	10	M1	1	450	1340	615	1520	parallel uprights with high loop cap linked cups oval	free	32	observed
+97	49r	10	M1	2	615	1340	855	1520	triangle beside oval stacked bulbs arch two ticks high return	open		observed
+97	49r	10	M1	3	855	1340	1140	1520	linked cups oval paired ears on uprights cap linked cups low hook	spot		observed
+97	49r	10	M1	4	1140	1340	1340	1520	stacked bulbs oval stacked bulbs arch high return	green		observed
+97	49r	10	M2	1	460	1480	630	1588	linked cups oval high return	light		observed
+97	49r	10	M2	2	630	1480	845	1588	cap linked cups cup oval high return	dark		observed
+97	49r	10	M2	3	845	1480	1160	1588	cups low hook paired ears on uprights cups low hook	pale		observed
+97	49r	10	M2	4	1160	1480	1390	1588	triangle beside oval paired ears on uprights arch high return	edge		observed
+97	49r	10	M3	1	450	1560	630	1660	oval loop oval high return	open		observed
+97	49r	10	M3	2	630	1560	815	1660	two caps linked cups four cups	weak		observed
+97	49r	10	M3	3	815	1560	1080	1660	cap linked cups cup oval paired ears on uprights low hook	faint		observed
+97	49r	10	M3	4	1080	1560	1400	1660	linked cups oval crossed loop stacked bulbs arch two ticks high return	arc		observed
+97	49r	10	M4	1	445	1630	715	1745	triangle beside oval parallel uprights with high loop cup oval curl	spot		observed
+97	49r	10	M4	2	715	1630	900	1745	linked cups cups low hook	dark		observed
+97	49r	10	M4	3	900	1630	1160	1745	triangle beside oval parallel uprights with high loop linked cups low hook	thin		observed
+97	49r	10	M4	4	1160	1630	1410	1745	triangle beside oval paired ears on uprights oval stacked bulbs low hook	edge		observed
+97	49r	10	M6	1	450	1790	760	1910	oval low hook parallel uprights with high loop three cups low hook	light		observed
+97	49r	10	M6	2	760	1790	930	1910	linked cups cup low hook	pale		observed
+97	49r	10	M6	3	930	1790	1120	1910	parallel uprights with high loop cap linked cups cups low hook	open		observed
+97	49r	10	M6	4	1120	1790	1430	1910	linked cups oval high return oval two ticks high return	edge		observed
+97	49r	10	M7	1	450	1880	675	1990	cap linked cups oval curl	faint		observed
+97	49r	10	M7	2	675	1880	910	1990	linked cups oval two ticks high return	weak		observed
+97	49r	10	M7	3	910	1880	1090	1990	cap linked cups oval high return	dark		observed
+97	49r	10	M7	4	1090	1880	1370	1990	cap linked cups oval high return cap linked cups low hook	light		observed
+97	49r	10	L1	1	455	2128	750	2316	wide double shelf oval stacked bulbs arch two ticks high return	upper faint		observed
+97	49r	10	L1	2	750	2128	1090	2316	linked cups cup oval loop cups oval	filled		observed
+97	49r	10	L1	3	1090	2128	1260	2316	stacked bulbs arch two ticks high return	open		observed
+97	49r	10	L1	4	1260	2128	1490	2316	linked cups bar across paired uprights low hook	edge		observed
+97	49r	10	L2	1	475	2290	620	2410	linked cups stacked bulbs	pale		observed
+97	49r	10	L2	2	620	2290	845	2410	linked cups oval crossed loop low hook	low		observed
+97	49r	10	L2	3	845	2290	1080	2410	paired ears on uprights linked cups oval crossed loop	dark		observed
+97	49r	10	L2	4	1080	2290	1270	2410	stacked bulbs arch two ticks high return	faint		observed
+97	49r	10	L2	5	1270	2290	1490	2410	cup parallel uprights with high loop cups stacked bulbs stacked bulbs	edge		observed
+97	49r	10	L3	1	465	2360	600	2480	cap bar oval	free		observed
+97	49r	10	L3	2	600	2360	895	2480	cap linked cups oval triangle beside oval parallel uprights with high loop low hook	touch		observed
+97	49r	10	L3	3	895	2360	1070	2480	cap linked cups oval high return	light		observed
+97	49r	10	L3	4	1070	2360	1280	2480	cap linked cups cup oval curl	open		observed
+97	49r	10	L3	5	1280	2360	1560	2480	oval paired ears on uprights oval crossed loop stacked bulbs arch three ticks	stain		observed
+97	49r	10	L4	1	480	2450	710	2550	oval linked cups oval crossed loop	low		observed
+97	49r	10	L4	2	710	2450	840	2550	linked cups oval crossed loop	weak		observed
+97	49r	10	L4	3	840	2450	1040	2550	linked cups oval stacked bulbs low hook	dark		observed
+97	49r	10	L4	4	1040	2450	1380	2550	stacked bulbs linked cups oval stacked bulbs arch two ticks high return	faint		observed
+97	49r	10	L4	5	1380	2450	1570	2550	stacked bulbs arch two ticks high return	edge		observed
+97	49r	10	L5	1	480	2520	710	2620	cap bar oval linked cups oval	light		observed
+97	49r	10	L5	2	710	2520	910	2620	linked cups cups low hook	pale		observed
+97	49r	10	L5	3	910	2520	1120	2620	stacked bulbs linked cups cups low hook	weak		observed
+97	49r	10	L5	4	1120	2520	1460	2620	triangle beside oval paired ears on uprights linked cups oval stacked bulbs low hook	thin		observed
+97	49r	10	L5b	1	490	2590	790	2710	oval loop oval crossed loop oval crossed loop	low		observed
+97	49r	10	L5b	2	790	2590	950	2710	linked cups cup low hook	light		observed
+97	49r	10	L5b	3	950	2590	1260	2710	linked cups cup low hook pair linked cups low hook	faint		observed
+97	49r	10	L5b	4	1260	2590	1540	2710	triangle beside oval paired ears on uprights linked cups oval crossed loop	thin		observed
+97	49r	10	L5b	5	1540	2590	1830	2710	linked cups oval high return oval high return low hook	edge		observed
+97	49r	10	L7	1	500	2750	790	2860	stacked bulbs linked cups cup oval curl	dark		observed
+97	49r	10	L7	2	790	2750	970	2860	linked cups cups low hook	pale		observed
+97	49r	10	L7	3	970	2750	1280	2860	pair cup oval crossed loop linked cups cup low hook	spot		observed
+97	49r	10	L7	4	1280	2750	1600	2860	linked cups oval parallel uprights with high loop linked cups oval crossed loop	low		observed
+97	49r	10	L7	5	1600	2750	1860	2860	linked cups oval parallel uprights with high loop arch high return	thin		observed
+97	49r	10	L8	1	500	2830	800	2960	triangle beside oval paired ears on uprights linked cups oval	thin		observed
+97	49r	10	L8	2	800	2830	1020	2960	linked cups oval stacked bulbs high return	light		observed
+97	49r	10	L8	3	1020	2830	1180	2960	linked cups oval	weak		observed
+97	49r	10	L8	4	1180	2830	1450	2960	linked cups oval linked cups low hook	pale		observed
+97	49r	10	L8	5	1450	2830	1780	2960	linked cups cup oval high return two ticks arc	open		observed
+96	48v	10	U2	1	630	505	885	625	cup cups low hook paired ears on uprights cup stacked bulbs	light	21	observed
+96	48v	10	U2	2	885	505	1080	625	oval paired ears on uprights linked cups oval stacked bulbs low hook	stain		observed
+96	48v	10	U2	3	1080	505	1260	625	low hook filled pair cups stacked bulbs low hook	smear		observed
+96	48v	10	U2	4	1260	505	1400	625	oval paired ears on uprights cup tick high return	dark		observed
+96	48v	10	U2	5	1400	505	1550	625	low hook oval paired ears on uprights cup stacked bulbs low hook	tail		observed
+96	48v	10	U2	6	1550	505	1680	625	bar across paired uprights cup stacked bulbs low hook	blue		observed
+96	48v	10	U2	7	1680	505	2170	625	oval parallel uprights with high loop cups oval high return beyond flowers	offset		observed
+96	48v	10	U2	8	2170	505	2290	625	arch two ticks high return	light		observed
+96	48v	10	U2	9	2290	505	2550	625	oval parallel uprights with high loop tick cap arch two ticks high return arch tick loop	thin		observed
+96	48v	10	U5	1	640	630	800	735	stacked bulbs cups stacked bulbs low hook	smear		observed
+96	48v	10	U5	2	800	630	990	735	pair cups stacked bulbs cups low hook	pale		observed
+96	48v	10	U5	3	990	630	1140	735	oval pair curl linked cups	stain		observed
+96	48v	10	U5	4	1140	630	1360	735	oval filled pair cups low hook ears arch	dark		observed
+96	48v	10	U5	5	1360	630	1510	735	oval ears arch high return	open		observed
+96	48v	10	U5	6	1510	630	1660	735	arch crossed loop linked cups stacked bulbs low hook	edge		observed
+96	48v	10	U5	7	1660	630	2120	735	pair arch two ticks high return beyond blue	offset		observed
+96	48v	10	U5	8	2120	630	2360	735	paired ears on uprights oval crossed loop pair arch two ticks high return	low		observed
+96	48v	10	U5	9	2360	630	2500	735	oval ears arch tick loop	dark		observed
+96	48v	10	U6	1	640	685	810	800	loop pair cups low hook	low		observed
+96	48v	10	U6	2	810	685	1030	800	arch oval cup paired ears on uprights cups stacked bulbs low hook	weak		observed
+96	48v	10	U6	3	1030	685	1190	800	paired ears on uprights arch three ticks high return	light		observed
+96	48v	10	U6	4	1190	685	1310	800	cap three cups arch	free		observed
+96	48v	10	U6	5	1310	685	1480	800	triangle beside oval pair arch high return	dark		observed
+96	48v	10	U6	6	1480	685	1700	800	oval ears cup stacked bulbs low hook stacked bulbs low hook	edge		observed
+96	48v	10	L1	1	665	946	860	1130	stepped shelf three cups stacked bulbs arch high return	left curl		observed
+96	48v	10	L1	2	860	946	980	1130	cups low hook	pale		observed
+96	48v	10	L1	3	980	946	1370	1130	low hook stepped shelf three cups stacked bulbs low hook beyond green	offset		observed
+96	48v	10	L1	4	1370	946	1530	1130	oval paired ears on uprights cup stacked bulbs low hook	light		observed
+96	48v	10	L1	5	1530	946	1770	1130	cap cups upright cups stacked bulbs low hook	weak		observed
+96	48v	10	L1	6	1770	946	1830	1130	arch crossed loop	stem		observed
+96	48v	10	L1	7	1830	946	2020	1130	cap three cups stacked bulbs low hook beyond stem	offset		observed
+96	48v	10	L1	8	2020	946	2160	1130	oval paired ears on uprights cup stacked bulbs low hook	light		observed
+96	48v	10	L1	9	2160	946	2360	1130	stepped shelf cups oval stacked bulbs arch crossed loop	long		observed
+96	48v	10	L1	10	2360	946	2520	1130	stepped shelf cups low hook	light		observed
+96	48v	10	L2	1	680	1030	860	1190	oval ears cup oval stacked bulbs low hook	filled		observed
+96	48v	10	L2	2	860	1030	1020	1190	cups parallel uprights with high loop cup low hook	green		observed
+96	48v	10	L2	3	1020	1030	1300	1190	oval parallel uprights with high loop cup stacked bulbs low hook across stem	offset		observed
+96	48v	10	L2	4	1300	1030	1510	1190	linked cups bar across paired uprights cup stacked bulbs low hook	dark		observed
+96	48v	10	L2	5	1510	1030	1700	1190	low hook parallel uprights with high loop cup stacked bulbs low hook	tail		observed
+96	48v	10	L2	6	1700	1030	1820	1190	oval crossed loop stacked bulbs low hook	stem		observed
+96	48v	10	L2	7	1820	1030	2050	1190	oval paired ears on uprights oval crossed loop low hook linked cups cup low hook across stem	offset		observed
+96	48v	10	L2	8	2050	1030	2220	1190	parallel uprights with high loop arch crossed loop low hook	low		observed
+96	48v	10	L2	9	2220	1030	2390	1190	paired ears on uprights oval parallel uprights with high loop tick high return	thin		observed
+96	48v	10	L2	10	2390	1030	2520	1190	oval paired ears on uprights arch loop	tail		observed
+96	48v	10	L4	1	675	1215	825	1330	pair oval crossed loop	low		observed
+96	48v	10	L4	2	825	1215	955	1330	three cups stacked bulbs low hook	light		observed
+96	48v	10	L4	3	955	1215	1100	1330	low hook parallel uprights with high loop cups stacked bulbs low hook	green		observed
+96	48v	10	L4	4	1100	1215	1270	1330	low hook filled pair cups oval crossed loop beyond stem	offset		observed
+96	48v	10	L4	5	1270	1215	1400	1330	cups stacked bulbs low hook	light		observed
+96	48v	10	L4	6	1400	1215	1550	1330	linked cups stacked bulbs oval high return	dark		observed
+96	48v	10	L4	7	1550	1215	1700	1330	linked cups paired ears on uprights oval crossed loop	low		observed
+96	48v	10	L4	8	1700	1215	1820	1330	linked cups filled bulb low hook	edge		observed
+95	48r	10	U2	1	300	390	440	469	stacked bulbs arch two ticks high return	open	27	observed
+95	48r	10	U2	2	440	390	610	469	low hook paired ears on uprights linked cups oval crossed loop	low		observed
+95	48r	10	U2	3	610	390	825	469	linked cups linked cups oval stacked bulbs low hook	dark		observed
+95	48r	10	U2	4	825	390	1100	469	pair cup linked cups oval stacked bulbs cap linked cups cups low hook	long		observed
+95	48r	10	U2	5	1100	390	1300	469	triangle beside oval paired ears on uprights cup stacked bulbs low hook	light		observed
+95	48r	10	U2	6	1300	390	1500	469	cup paired ears on uprights arch three ticks high return	weak		observed
+95	48r	10	U2	7	1500	390	1690	469	oval paired ears on uprights linked cups cup stacked bulbs low hook	touch		observed
+95	48r	10	U2	8	1690	390	1870	469	pair cup stacked bulbs arch two ticks high return	thin		observed
+95	48r	10	U2	9	1870	390	2040	469	oval pair arch two ticks high return	light		observed
+95	48r	10	U2	10	2040	390	2210	469	bar across paired uprights cups low hook	tail		observed
+95	48r	10	U3	1	310	450	460	555	curl cups oval stacked bulbs low hook	low		observed
+95	48r	10	U3	2	460	450	570	555	cap three cups	open		observed
+95	48r	10	U3	3	570	450	820	555	paired ears on uprights cup oval crossed loop paired ears on uprights three cups low hook	touch		observed
+95	48r	10	U3	4	820	450	1070	555	oval paired ears on uprights oval stacked bulbs arch two ticks high return	weak		observed
+95	48r	10	U3	5	1070	450	1190	555	oval stacked bulbs low hook	light		observed
+95	48r	10	U3	6	1190	450	1400	555	triangle beside oval paired ears on uprights cup oval crossed loop	low		observed
+95	48r	10	U3	7	1400	450	1510	555	pair cups stacked bulbs low hook	thin		observed
+95	48r	10	U3	8	1510	450	1710	555	stacked bulbs arch crossed loop oval stacked bulbs arch crossed loop	low		observed
+95	48r	10	U3	9	1710	450	1930	555	low hook oval pair arch high return	thin		observed
+95	48r	10	U3	10	1930	450	2120	555	oval pair three cups paired ears on uprights arch	light		observed
+95	48r	10	U3	11	2120	450	2260	555	stacked bulbs loop stacked bulbs arch	weak		observed
+95	48r	10	U4	1	310	500	480	590	pair oval crossed loop filled pair cup oval loop	low		observed
+95	48r	10	U4	2	480	500	620	590	stacked bulbs arch tick high return	open		observed
+95	48r	10	U4	3	620	500	820	590	oval paired ears on uprights arch two ticks high return	dark		observed
+95	48r	10	U4	4	820	500	1010	590	low hook pair cups stacked bulbs low hook	tail		observed
+95	48r	10	U4	5	1010	500	1150	590	linked cups cup paired ears on uprights	pale		observed
+95	48r	10	U4	6	1150	500	1300	590	low hook paired ears on uprights cup stacked bulbs low hook	long		observed
+95	48r	10	U4	7	1300	500	1410	590	pair cup stacked bulbs low hook	dark		observed
+95	48r	10	U4	8	1410	500	1540	590	triangle beside oval parallel uprights with high loop stacked bulbs low hook	tail		observed
+95	48r	10	U4	9	1540	500	1730	590	paired ears on uprights cap linked cups stacked bulbs low hook	filled		observed
+95	48r	10	U4	10	1730	500	1930	590	linked cups bar across paired uprights cup stacked bulbs low hook	light		observed
+95	48r	10	U4	11	1930	500	2140	590	bar across paired uprights cups paired ears on uprights low hook	low		observed
+95	48r	10	U4	12	2140	500	2220	590	curl	thin		observed
+95	48r	10	U6	1	325	612	490	705	arch crossed loop cap linked cups cup low hook	low		observed
+95	48r	10	U6	2	490	612	690	705	low hook paired ears on uprights three cups stacked bulbs low hook	light		observed
+95	48r	10	U6	3	690	612	920	705	low hook paired ears on uprights three cups stacked bulbs low hook	tail		observed
+95	48r	10	U6	4	920	612	1110	705	triangle beside oval parallel uprights with high loop cup stacked bulbs low hook	pale		observed
+95	48r	10	U6	5	1110	612	1300	705	loop oval paired ears on uprights arch crossed loop	weak		observed
+95	48r	10	U6	6	1300	612	1450	705	triangle beside oval paired ears on uprights oval crossed loop	low		observed
+95	48r	10	U6	7	1450	612	1710	705	oval paired ears on uprights arch crossed loop linked cups cup stacked bulbs	dark		observed
+95	48r	10	U6	8	1710	612	1860	705	oval pair arch low hook	tail		observed
+95	48r	10	U6	9	1860	612	2030	705	low hook parallel uprights with high loop cup arch low hook	light		observed
+95	48r	10	U6	10	2030	612	2210	705	stacked bulbs arch stacked bulbs low hook	stain		observed
+95	48r	10	U7	1	310	662	510	765	paired ears on uprights cup stepped bar low hook	filled		observed
+95	48r	10	U7	2	510	662	710	765	triangle beside oval filled pair cup oval crossed loop	low		observed
+95	48r	10	U7	3	710	662	930	765	low hook paired ears on uprights cups stacked bulbs low hook	long		observed
+95	48r	10	U7	4	930	662	1170	765	loop oval loop filled pair cup oval loop	dark		observed
+95	48r	10	U7	5	1170	662	1420	765	oval pair arch crossed loop three cups high return	weak		observed
+95	48r	10	U7	6	1420	662	1610	765	arch crossed loop arch curl	low		observed
+95	48r	10	U7	7	1610	662	1870	765	low hook pair cups oval stacked bulbs arch tick loop	tail		observed
+95	48r	10	U7	8	1870	662	2050	765	oval pair cup stacked bulbs low hook	light		observed
+95	48r	10	U7	9	2050	662	2220	765	oval pair arch loop	long		observed
+95	48r	10	U8	1	1100	730	1350	830	oval paired ears on uprights linked cups stacked bulbs arch tick high return	light		observed
+95	48r	10	U8	2	1350	730	1490	830	cap linked cups oval crossed loop	low		observed
+95	48r	10	U8	3	1490	730	1660	830	oval paired ears on uprights cup oval crossed loop	long		observed
+95	48r	10	U8	4	1660	730	1870	830	oval paired ears on uprights cup oval crossed loop low hook	thin		observed
+95	48r	10	U8	5	1870	730	2040	830	low hook pair cups low hook	filled		observed
+95	48r	10	U8	6	2040	730	2250	830	stacked bulbs arch loop stacked bulbs high return	tail		observed

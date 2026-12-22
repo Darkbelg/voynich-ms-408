@@ -1,0 +1,25 @@
+# f88r · three short inscriptions in the middle row
+
+**The first inscription fits the orange root more closely than the vessel.** Its right end follows the root outline within roughly 8–12 px. Its left end is about 60–70 px from the red lid at the same height. A second inscription fits under leaves attached to that root, while a third lies between plants. I would keep the first two as possible separate annotations of one drawing. Placement alone cannot distinguish the plant, one of its parts, or a reference to the vessel.
+
+## Ink
+
+[Row and adjacent paragraphs](middle.png) · [enlarged inscriptions](inscriptions.png). Coordinates and approximate gaps in original pixels, from the top left. Independent readings follow the photograph from left to right.
+
+- **Between lid and root**, x527–683 y1321–1413. Low closed G87, about 6 px to G3 with two complete stems and a high link. Its left projection is a solid wedge without a clear inner light, G3u, possibly a filled G3b. The right eye is large and light. The right foot contacts G57, whose short leg reaches the crossed G54. The latter has a fine diagonal down left to (602,1399). Both lobes of the next G64 are visible. A separate G75 pocket has a right tail curving down left, distinct from the darker root outline. No free slant, extra cup or conspicuous internal space.
+- **Under lobed foliage**, x840–948 y1408–1478. Closed G87, G63 with a short open left hook above a projecting foot, G57 with its own joined right leg, then likely G799. The last short slant is linked to a curved descent under a dark raised knob. A light centre is doubtful, leaving G75 with a thickened top possible. Gaps roughly 4–9 px. No clear division after the hook.
+- **Beside brown root**, x1054–1154 y1307–1381. The beginning is much darker, a thick inward curl above a filled lower swelling. Possible G64, but neither an eye nor a narrow waist is clear enough to exclude a blot or retouch. Then a low G57 with a small top link, a gap around 10 px, G63 with open return and a low pocket with weak descending right edge, likely G75. A short gap in the pocket's top leaves its join doubtful. No certain split into words.
+
+## Placement and comparisons
+
+The first two inscriptions flank the same pale orange crown. Long roots cross below it, and its bent upper neck leads to the lobed leaves. The second inscription ends within about 5 px of a hanging lobe. The third is closest at its right end to the slender brown root's shoulder. Its dark start is also just beneath the first plant's upper leaf. I lean toward the brown root, with the lobed branch a real alternative. No visible leader settles any assignment. A short dark dash at (671,1790) crosses a lower root outline in isolation. The writing around y1180 and y1900 continues along the paragraph rows.
+
+- [Top left](top.png), x605–820 y328–435. Here too a short inscription sits between vessel and plant, ending about 15–20 px before the stalk and starting about 95 px past the rim. It has a clear left eye on its first G3, and a second tall pair farther right. The [upper right](right.png) inscription at x2062–2215 y362–480 also has a two-eyed G3 followed by G57 and crossed G54, but goes straight to the descending pocket without the middle row's G64.
+- [Lower row](foot.png), x748–950 y2360–2450. The closing G87, G63, G57 and G799 resemble the short group under the lobed leaves. Here the last upper eye is open to view and the space after G63 is wider, about 18 px. A separate long group x490–814 y2393–2520 also sits near the vessel. Its leftward flourish is closer to the vessel and its final diagonal reaches the root. This is the strongest reason to keep the vessel interpretation open.
+- At x1980–2140 y2206–2307 beside the lower right plant, G57, crossed G54 and G64 resemble the middle left inscription. The tall sign has one full shaft with a returning arm, G7, and the last sign is a closed G87. The similar middle strokes do not establish a repeated name.
+
+## Source and independence
+
+Yale University Library, Beinecke MS 408, f88r, scan 161. [Ordinary colour TIFF](../../../images/161_88r_1037112.tif) · [Yale original 1037112](https://collections.library.yale.edu/download/tiff/1037112) · [index](../../../index.csv) · [source register](../../readings-g7/sources.tsv), existing copy recorded 2026-12-18. Verified SHA-256 `feb5555c8fb683b7b51cdd4daaa98759acea5e068a08e7c8b7bd8302c73a9c4e`. All linked details come from that 2714 × 3735 image.
+
+I have previously examined other plant rows. I used no prior reading of these inscriptions. I opened the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png), [late key](../../parallel/review/late-guide/key.png) and [late definitions](../../parallel/review/late-guide/definitions.tsv) with the whole page. Positions identify the marks directly, without consulting transcriptions or other readers.

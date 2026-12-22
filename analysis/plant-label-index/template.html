@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · Plant fragments and inscriptions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242c27;background:#f7f5ee;font:15px/1.53 -apple-system,system-ui,sans-serif}
+main{width:min(1360px,95vw);margin:27px auto 70px}header{border-top:3px solid #18554f;padding-top:15px}
+h1,h2,h3{font:normal 37px/1.1 Georgia,serif;margin:8px 0 10px}h2{font-size:27px}h3{font-size:21px}
+p{margin:5px 0 11px}header p{max-width:85ch}.lab,dt{font-weight:650;font-size:11px;text-transform:uppercase;letter-spacing:.085em;color:#35635c}
+a{color:#095951;text-underline-offset:3px}nav{font-size:13px;line-height:2}nav a{margin-right:15px}
+form{display:flex;gap:7px;flex-wrap:wrap;margin:17px 0 9px}input,select,button{font:inherit;border:1px solid #b9bfb7;border-radius:6px;color:inherit;background:#fff;padding:7px 10px;font-size:14px;min-width:0}input{flex:2 1 200px}button,select{cursor:pointer}button:hover,select:hover{border-color:#366058}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:9px;font-size:13px;margin:9px 0}.bar span{margin-right:auto}.bar button{padding:5px 10px}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:18px}aside{max-height:820px;overflow:auto;position:sticky;top:10px}
+aside button{display:flex;text-align:left;gap:10px;align-items:center;width:100%;margin-bottom:5px;line-height:1.35;padding:6px}aside img{width:53px;height:62px;object-fit:contain;background:#ede3d2;border-radius:3px}aside b{font-weight:600;display:block;margin:2px 0}aside small{color:#54645d}aside button[aria-current=true]{border:2px solid #1b6c61;background:#e6f2ec;padding:5px}
+article{min-width:0}section{padding:16px;border:1px solid #dadbd1;border-radius:8px;background:#fffefa;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.view{display:flex;height:280px;background:#eee7dc;align-items:center;justify-content:center;margin:10px 0;border-radius:6px;overflow:hidden}
+.view img{object-fit:contain;width:100%;height:100%}.ink{height:110px}.ink img{max-width:450px}
+.muted,summary,small{font-size:13px;color:#54645d}.muted{margin:4px 0}.pill{display:inline-block;background:#e3efea;color:#19574b;border-radius:4px;padding:3px 7px;font-size:13px;font-weight:600}summary{cursor:pointer;margin-top:8px}
+code,.raw{font:14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}.raw{background:#f4f1e9;display:block;padding:9px;margin:5px 0 9px}strong{font-weight:620}.sub{padding-top:12px;border-top:1px solid #d5dad3;margin-top:12px}
+.hit{color:#19574b;font-weight:600}.note{font-size:14px}#jump{display:none}
+@media(max-width:900px){.layout{grid-template-columns:1fr}aside{display:none}#jump{display:block;width:100%;margin:0 0 12px}.view{height:234px}.ink{height:95px}}
+@media(max-width:620px){.grid{gap:10px}h1{font-size:28px}h2{font-size:21px}h3{font-size:18px}.view{height:168px}.ink{height:88px}section{padding:11px}form>*{flex:1 1 120px}.grid.words{grid-template-columns:1fr}body{font-size:14px}.grid>div{overflow-wrap:anywhere}}
+</style></head>
+<body><main><header><div class="lab">Beinecke MS 408 &nbsp; / &nbsp; Visual index</div>
+<h1>Plant fragments and their inscriptions</h1>
+<p>238 drawings from 12 scans. Compare each fragment with a detail from a larger plant drawing. The names come from a local botanical atlas and remain guesses. The letters below each inscription are editorial transcriptions. No name has been translated.</p>
+<nav><a href="README.md">Findings and methods</a><a href="index.csv">Index CSV</a><a href="labels.csv">All captions</a><a href="comparisons.csv">All page searches</a><a href="controls.csv">Controls</a><a href="shared-prose.csv">Shared passages</a><a href="sources.csv">Sources</a></nav>
+</header>
+<form><input id="q" type="search" aria-label="Search" placeholder="Search #93, f99v, ginger, dam…">
+<select id="page" aria-label="Scan"><option value="">All scans</option><option value="top">Six priority scans</option></select>
+<select id="part" aria-label="Part"><option value="">Roots and leaves</option><option value="root">Root</option><option value="leaf">Leaf / upper part</option></select>
+<select id="grade" aria-label="Visual comparison"><option value="">All visual grades</option><option>strong</option><option>partial</option><option>weak</option></select>
+<select id="attach" aria-label="Label placement"><option value="">All attachments</option><option>clear</option><option>uncertain</option><option>none</option></select>
+<select id="res" aria-label="Text result"><option value="">All text results</option><option value="primary">Main comparison</option></select>
+<button type="reset">Reset</button></form>
+<div class="bar"><span id="counter" role="status"></span><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<select id="jump" aria-label="Choose a fragment"></select>
+<div class="layout"><aside aria-label="Matching drawings"></aside><article aria-live="polite"></article></div>
+</main><script>
+const data=/*RECORDS*/;
+const $=q=>document.querySelector(q),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const option=(v,t)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>';
+for(const v of new Set(data.map(d=>d.source.scan)))$('#page').innerHTML+=option(v,'Scan '+v);
+for(const v of new Set(data.map(d=>d.result)))$('#res').innerHTML+=option(v,v);
+let matches=[],at=0;
+function view(id,type,alt){let src='views/'+id+'-'+type+'.jpg';return '<a target="_blank" class="view '+type+'" href="'+src+'"><img src="'+src+'" alt="'+esc(alt)+'"></a>'}
+function plant(d,source){
+ const r=source?d.source:d.target,b=source?r.box:d.region;
+ return '<div><div class="lab">'+(source?'Fragment #'+d.id:'Herbal '+d.visual.part+' detail')+' · '+r.folio+' · scan '+r.scan+'</div>'+view(d.id,source?'plant':'detail',r.look)+
+ '<h3>'+esc(r.name)+'?</h3><em>'+esc(r.taxon)+'</em><p class="muted">Other suggestions · '+esc(r.alt||'None recorded')+'</p>'+
+ '<p>'+esc(r.look)+'</p><p class="muted"><a href="../../inventory/views/'+r.scan.padStart(3,'0')+'.jpg" target="_blank">Full page</a> · <a href="'+r.file+'">TIFF</a> · <a href="'+r.url+'">Yale</a></p><div class="muted">Original pixels '+b+'</div><details><summary>Why this suggestion?</summary><p>'+esc(r.why)+'</p><a href="../../Historical%20plant%20matches.csv">Atlas record '+r.atlas+'</a></details></div>'
+}
+function word(r,ed,file){
+ let t='<div><div class="lab">'+ed+'</div>';
+ if(!r.loc)return t+'<p>No separate transcription assigned.</p></div>';
+ t+='<p><b>'+r.loc+'</b> · <a href="../../handoff/sources/'+file+'#L'+r.line+'">line '+r.line+'</a></p><code class="raw">'+esc(r.raw)+'</code>';
+ if(!r.query)return t+'<p>'+(r.kind==='no prose'?'No paragraph on f65r. Its separate inscription is transcribed as otaim,dam.alam or otaim.dam.alam. Neither contains otchar.':'The source has an interruption or an unresolved reading. No match scored.')+'</p></div>';
+ t+='<p class="hit">'+({exact:'Exact spelling',near:'One edit',gaps:'Different spacing',distant:'No close hit','no window':'No readable comparison'}[r.kind])+'</p>';
+ if(r.pick)t+='<p>'+r.pick+' · <a href="../../handoff/sources/'+file+'#L'+r.textline+'">line '+r.textline+'</a></p><code class="raw">'+esc(r.context)+'</code>';
+ if(r.nearest)t+='<p>Closest on this page with the same group count · <code>'+esc(r.nearest)+'</code> ('+r.distance+ (Number(r.distance)===1?' edit':' edits')+' at '+r.locus+')</p>';
+ t+='<p class="note">Exact spelling on '+r.exactN+' of 128 herbal pages. Allowing internal gaps gives '+r.gapsN+'.</p><details><summary>Other occurrences and alternatives</summary><p>Exact lines on the chosen page · '+(r.exact||'none')+'</p><p>Allowing gaps · '+(r.gaps||'none')+'</p><p>One edit · '+(r.near||'none or ineligible')+'</p><p>All exact herbal pages · '+(r.exactPages||'none')+'</p><p>Other caption loci · '+(r.others||'none')+'</p><p>Exact in prose on fragment pages · '+(r.home||'none')+'</p></details></div>';
+ return t
+}
+function common(d){
+ if(!d.phrases.length)return '<p>No paragraph comparison is available.</p>';
+ return '<section><h3>Shared writing in the longer passages</h3><p class="muted">Same spelling and location across the two editions on each page. Adjacent pairs come first, then single groups of four or more letters. The passages may concern other drawings.</p>'+
+ d.phrases.map(s=>'<details><summary><code>'+esc(s.phrase)+'</code> &nbsp;·&nbsp; '+s.herbal_pages+' of 128 herbal pages</summary><p class="note">'+s.source_lines+' &nbsp; / &nbsp; '+s.target_lines+'</p></details>').join('')+'</section>'
+}
+function select(i,scroll=false){
+ const n=matches.length;at=n?(i+n)%n:0;
+ $('#counter').textContent=n?(at+1)+' of '+n+' drawings':'No matches. Reset or try fewer filters.';
+ $('#prev').disabled=$('#next').disabled=!n;
+ $('#jump').selectedIndex=n?at:-1;
+ if(!n){$('article').innerHTML='';return}
+ const d=matches[at],a=d.ink,v=d.visual;
+ for(const [j,b] of [...$('aside').children].entries())b.setAttribute('aria-current',j===at);
+ if(scroll&&$('aside').clientHeight){let list=$('aside'),b=list.children[at];list.scrollTop=b.offsetTop-list.clientHeight/3}
+ $('article').innerHTML='<section><div class="grid">'+plant(d,true)+plant(d,false)+'</div><div class="sub"><span class="pill">'+esc(v.grade)+' resemblance</span> '+esc(v.shared)+'<p class="muted">Difference · '+esc(v.difference)+'</p></div></section>'+
+ '<section><div class="grid words"><div><div class="lab">Nearby inscription · '+a.confidence+' attachment</div>'+(a.box!=='-'?view(d.id,'ink','Inscription by fragment '+d.id)+'<div class="muted">Original pixels '+a.box+'</div>':'')+'<p>'+esc(a.note)+'</p></div><div><div class="lab">Text on '+d.target.folio+' · '+(d.primary?'main comparison':'exploratory')+'</div><h2>'+esc(d.result)+'</h2><p>'+esc(explain[d.result]||'')+'</p>'+(d.repeated===null?'':'<p class="muted">Both editions give the full spelling on the same line on '+d.repeated+' of 128 herbal pages.</p>')+'</div></div><div class="grid words sub">'+word(d.ZL,'Zandbergen–Landini 3b','ZL3b-n.txt')+word(d.IT,'Takahashi 2a','IT2a-n.txt')+'</div></section>'+common(d)+
+ '<p class="muted">Coordinates run left, top, right, bottom from the upper left of each Yale scan. Select an image to enlarge it. Dots and commas mark editorial divisions. An edit changes one transcription letter. Single edits count only for captions of at least four letters. A shared spelling alone does not establish a shared meaning.</p>'
+}
+const explain={'Exact':'Both editions have the complete spelling at the same target locus. Check how often it occurs elsewhere.','Gap change':'The same letters appear only after changing internal spacing.','One edit':'Both editions have a candidate one letter away at a common locus. The candidates may differ.','Editions differ':'The source spellings, eligibility or target matches disagree. See the separate readings.','No close hit':'No exact match or qualifying near match under the tested rules.','No label':'No separate inscription was assigned.','Unscored':'The inscription or its transcription could not be used.','No prose':'No paragraph text was available.'}
+function filter(id){
+ const terms=$('#q').value.trim().toLowerCase().split(/\s+/),p=$('#page').value;
+ const allow=(key,v)=>!$(key).value||$(key).value===v;
+ matches=data.filter(d=>(p==='top'?['161','162','175','176','177','178'].includes(d.source.scan):allow('#page',d.source.scan))&&allow('#grade',d.visual.grade)&&allow('#part',d.visual.part)&&allow('#attach',d.ink.confidence)&&($('#res').value==='primary'?d.primary:allow('#res',d.result))&&terms.every(t=>/^#\d+$/.test(t)?d.id===t.slice(1):d.search.includes(t)));
+ $('aside').innerHTML=matches.map((d,i)=>'<button data-i="'+i+'"><img loading="lazy" src="views/'+d.id+'-plant.jpg" alt=""><span><small>#'+d.id+' · '+d.source.folio+' → '+d.target.folio+'</small><b>'+esc(d.source.name)+'?</b><small>'+esc(d.result)+'</small></span></button>').join('');
+ $('#jump').innerHTML=matches.map(d=>option(d.id,'#'+d.id+' · '+d.source.name+' · '+d.source.folio)).join('');
+ select(Math.max(0,matches.findIndex(d=>d.id===id)),true)
+}
+for(const d of data)d.search=[d.id,d.source.folio,d.target.folio,d.source.scan,d.target.scan,d.source.look,d.source.name,d.source.alt,d.target.name,d.target.alt,d.source.taxon,d.target.taxon,d.visual.shared,d.visual.difference,d.ZL.loc,d.IT.loc,d.ZL.printed,d.IT.printed,d.ZL.nearest,d.IT.nearest,...d.phrases.map(s=>s.phrase)].join(' ').toLowerCase();
+$('aside').onclick=e=>{let b=e.target.closest('button');if(b)select(+b.dataset.i)};
+$('#prev').onclick=()=>select(at-1,true);$('#next').onclick=()=>select(at+1,true);$('#jump').onchange=e=>select(e.target.selectedIndex);
+$('form').oninput=()=>filter();$('form').onreset=()=>setTimeout(()=>filter(),0);$('form').onsubmit=e=>e.preventDefault();
+filter(location.hash.slice(1)||'93')
+</script></body></html>

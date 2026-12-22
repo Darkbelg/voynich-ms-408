@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four zodiac wheels · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:96%;max-width:1280px;color:#1b3d35;background:#f3f1ea;font:15px/1.5 "MS 408 Forms",system-ui,sans-serif}
+header,nav,.bar,.buttons{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{margin:14px 0;justify-content:space-between}a{color:inherit;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:normal;font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(23px,3vw,34px)}h2{font-size:24px}h3{font-size:21px}
+small,.small,nav,footer{font:13px/1.45 system-ui;color:#455f57}
+button,select{font:inherit;color:inherit;border:1px solid #b6c4b9;border-radius:6px;padding:7px 12px;background:#fffcf6;cursor:pointer}
+button:hover,a:hover{color:#8e431d}button[aria-pressed=true]{background:#244e42;color:#fff;border-color:#244e42}
+.buttons{gap:7px}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.tabs button{text-align:left;padding:9px 13px}.tabs span{font-size:13px;display:block;opacity:.88}.tabs strong{font:normal 20px/1.3 Georgia,serif}
+main{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(355px,1fr);gap:14px;align-items:start}
+article,aside,.panel{background:#fffcf7;border:1px solid #d5d6c9;border-radius:10px;padding:13px}
+article{padding:9px}canvas{display:block;width:100%;height:auto;border-radius:5px}
+#map{cursor:crosshair}#scene{position:relative;margin:0 auto;max-width:635px}#labels{position:absolute;inset:0;pointer-events:none}
+#labels button{pointer-events:all;border-radius:50%;font:600 12px system-ui;position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;background:#fcfbefdd;color:#233831;border:1px solid #7d826e;padding:0}
+#labels [data-kind=repeat]{background:#ffdc90;border-color:#804119}#labels button[aria-pressed=true]{background:#983d16;color:white;box-shadow:0 0 0 2px white}
+.bar{margin:0 0 10px;justify-content:space-between}.bar button{font-size:14px;padding:5px 10px}
+#scene + p{margin:8px 4px 2px}aside>p{margin:9px 0 12px}#cap{font:15px/1.35 system-ui;color:#5a6459}
+#where{margin:0 0 10px;font-size:13px}#where button{padding:5px 9px}
+#detail{background:#e5ddca;border-radius:5px 5px 0 0}#note{font-size:14px}#where select{max-width:100%}
+.signs{display:flex;align-items:stretch;justify-content:center;padding:0;flex-wrap:wrap;gap:3px 1px;background:#ecefe8}
+.signs a{min-width:28px;flex:0 1 43px;padding:6px 1px 5px;line-height:1.2;font-size:29px;text-decoration:none;text-align:center}
+.signs a:hover{background:#fbe2c0}.signs small{font-size:11px;display:block;margin-top:3px}
+.gap{min-width:10px;align-self:center;font-size:13px;color:#876440}
+.match{border-top:1px solid #d5d6c9;padding-top:12px;margin:12px 0 5px;font-size:13px}.match button{padding:5px 7px;margin:4px 0 0}
+#shortcuts{margin-top:9px;display:flex;gap:6px;flex-wrap:wrap}
+#shortcuts button{font-size:18px;padding:5px 8px}article .bar{margin:0 2px 8px}
+section{margin-top:22px}
+section>p{max-width:880px;margin:7px 0 12px}.pair,.trio{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}.panel img{width:100%;display:block;border-radius:5px 5px 0 0}.panel h3{margin:0 0 8px}
+.panel p{font-size:14px;margin-top:7px}.barshot{background:#ecefe8;text-align:center;padding:6px;letter-spacing:1px;font-size:30px}
+footer{padding:19px 0 32px}#repeat{scroll-margin:10px}
+@media(max-width:850px){body{max-width:665px}main,.pair,.trio{grid-template-columns:1fr}.tabs{grid-template-columns:1fr 1fr}.tabs strong{font-size:17px}.tabs span{font-size:12px}.tabs button{padding:6px}#labels button{font-size:10px;width:19px;height:19px}#labels button:hover{z-index:3}}
+</style></head>
+<body>
+<header><h1>Four zodiac wheels <span class="small">MS 408 · f71v and f72r</span></h1>
+<nav><a href="../centres/index.html">All zodiac signs</a><a href="../dial/index.html">Rotate the captions</a><a href="#repeat">Repeated labels</a><a href="#direction">Direction</a><a href="spread.jpg">Full spread</a><a href="README.md">Findings</a></nav></header>
+<div id="tabs" class="tabs"></div>
+<main>
+<article>
+<div class="bar"><span id="counts"></span><button id="pins">Hide numbers</button></div>
+<div id="scene"><canvas id="map" width="1600" height="1600"></canvas><div id="labels"></div></div>
+<p class="small">Select a number to turn its inscription upright. Gold marks a repeated sequence. Numbers are assigned here for navigation.</p>
+</article>
+<aside>
+<div class="bar"><h2 id="title"></h2><span id="cap"></span></div>
+<p id="story"></p>
+<div class="buttons" id="where"><select id="pick" aria-label="Figure and inscription"></select><button id="prev" aria-label="Previous space">←</button><button id="next" aria-label="Next space">→</button></div>
+<canvas id="detail" width="1100" height="545"></canvas>
+<div id="glyphs" class="signs"></div>
+<p id="note"></p>
+<div id="matches" class="match"></div>
+<div class="small">Inspect all five repeats</div>
+<div id="shortcuts"></div>
+</aside>
+</main>
+<section id="repeat">
+<h2>The same two groups beside different figures</h2>
+<p>Of 90 positions, 89 have some writing. We can compare 76 complete inscriptions. They give 70 distinct sequences. Four occur twice and one occurs three times. The numbers above follow the gaps clockwise, starting near noon on each ring. The five figures above Gemini run left to right.</p>
+<p>On the red bull and Gemini wheels, the same small round, tall pair, two low curves and descending curl precede a gap. The next arch has a short right leg in both photographs. The gap is wider in Gemini.</p>
+<div class="pair" id="two"></div>
+<p>One sign changes the comparison. Three neighbouring inscriptions near the top of Gemini read A, A with an extra ✚, then A again in the book. Look closely at the varying height of the last loop.</p>
+<div class="trio" id="three"></div>
+</section>
+<section id="direction">
+<h2>Which way round?</h2>
+<p>After rotation, ▲ ■ sits at the left edge of 39 complete inscriptions and the right edge of none. This pair appears on the left in 22 of 26 comparable Gemini inscriptions but only 2 of 21 in Cancer. The difference survives counting only single groups. <a href="edges.tsv">Check the counts</a></p>
+<p>Turn the heads upright. Clockwise now runs left to right. In Gemini and Cancer the same five shapes follow a bar. A possible bar on the next side has only the first two in common. None of these marks establishes where to begin an entire wheel.</p>
+<div class="trio">
+<article class="panel"><h3>Gemini · Single bar</h3><img src="bar1.png" alt="Single bar and the five shapes clockwise from it"><div class="barshot"><a href="../../parallel/index.html#130/0/130111001">▲■●●✚</a></div></article>
+<article class="panel"><h3>Cancer · Double bar</h3><img src="bar2.png" alt="Two bars and the five shapes clockwise from them"><div class="barshot"><a href="../../parallel/index.html#130/0/130205001">▲■●●✚</a></div></article>
+<article class="panel"><h3>Libra · Possible bar</h3><img src="bar3.png" alt="Faint line to the left of the round and tall strokes"><div class="barshot"><a href="../../parallel/index.html#132/0/132023001">▲■✦◈●▼◈</a></div></article>
+</div>
+<p>The direction of an arm can differ from the direction of the writing. On the left of Cancer, two figures face each other. One reaches towards a star on the left when upright.</p>
+<div class="pair">
+<article class="panel"><h3>Cancer · Opposing arms</h3><img src="line.png" alt="Two neighbouring figures turned upright with outstretched arms facing one another."></article>
+<article class="panel"><h3>Gemini · Four neighbours in clothing</h3><img src="dress.png" alt="Four garments in the lower left of the middle ring turned upright."></article>
+</div>
+</section>
+<footer>Ordinary colour photographs, Yale University Library, Beinecke MS 408. <a href="../../../images/130_71v_and_72r_1006203.tif">Local original</a> · <a href="https://collections.library.yale.edu/download/tiff/1006203">Yale</a> · <a href="../../parallel/index.html#130/0">Visual book</a> · <a href="spaces.tsv">Figure positions</a> · <a href="runs.tsv">Indexed runs</a> · <a href="sources/q11.html#f71v">Zandbergen offline</a></footer>
+<script src="slots.js"></script><script src="view.js"></script>
+</body></html>

@@ -1,0 +1,9 @@
+family	records	scored	mean	cutoff	positive
+copy_padded	9	9	0.627753	0.0056437117	9
+human_gibberish	1	0		0.0056437117	0
+meaningless_copy	9	9	0.016627	0.0056437117	9
+meaningless_padded	9	9	1.328582	0.0056437117	9
+morphology	3	2	-0.00664	0.0056437117	1
+prose	4	4	0.001373	0.0056437117	1
+verbose	9	4	0.000544	0.0056437117	0
+verse	2	2	3.3e-05	0.0056437117	0

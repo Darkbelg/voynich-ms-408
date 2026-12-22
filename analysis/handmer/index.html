@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which leaf carries the ink? · MS 408</title>
+<link rel="stylesheet" href="../font/forms.css">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#21332d;--green:#145948;--rust:#8b391d;--paper:#f9f7f0;--rule:#ccc9ba}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.53 system-ui,sans-serif}
+main,header,footer{width:min(1120px,93%);margin:auto}header,nav,.tools,.key,h4{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:18px 0;justify-content:space-between;border-bottom:1px solid var(--rule);font-size:14px}
+header b,.k{color:var(--rust);font-weight:700;letter-spacing:.13em;font-size:12px;text-transform:uppercase}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover,a:focus{color:var(--rust)}section{padding:32px 0 42px;border-bottom:1px solid var(--rule)}
+h1,h2,h3{font:normal clamp(31px,4vw,47px)/1.08 Georgia,serif;margin:8px 0 15px;letter-spacing:-.03em}
+h1{font-size:clamp(39px,5.3vw,67px)}h3{font-size:28px;letter-spacing:-.01em;margin-top:24px}
+p{margin:.65em 0;max-width:83ch}.lead{font:normal clamp(20px,2.1vw,25px)/1.34 Georgia,serif;max-width:76ch}
+.pair,.trio,.catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.trio,.catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+figure{margin:0}img{display:block;width:100%;height:auto}figure a:has(img){display:block}
+figcaption,article div,.sub{font-size:14px}figcaption b,figcaption span{display:block}figcaption{padding:7px 0 0}
+summary{cursor:pointer;color:var(--green);font-weight:600}details{margin-top:16px;border-left:3px solid #c8c0ab;padding-left:17px}
+details figure{max-width:850px;margin:16px 0}.tools{margin:15px 0}.key{color:var(--green);font-size:15px;gap:20px}
+.forms{font:normal 49px/1.4 "MS 408 Forms";text-rendering:geometricPrecision;visibility:hidden}
+.loaded .forms{visibility:visible}
+button{color:var(--green);background:transparent;border:1px solid #7d9789;border-radius:4px;padding:8px 14px;cursor:pointer;font:600 14px system-ui}
+button[aria-pressed=true]{color:white;background:var(--green)}
+label{display:flex;gap:6px;align-items:center;font-size:15px;cursor:pointer}input{accent-color:var(--green);width:18px;height:18px}
+#blend{position:relative;max-width:750px;margin:auto}#blend img+img{position:absolute;inset:0;opacity:.5}
+#mix{display:block;width:min(750px,100%);margin:14px auto 4px}#slide p{text-align:center;margin:auto}
+#double{max-width:920px;margin:14px 0}.window{position:relative;display:block;margin:6px 0}
+.marked i{position:absolute;outline:2px solid #006552;outline-offset:3px;box-shadow:0 0 0 3px #fff9}
+h4{justify-content:space-between;margin:0}small{color:var(--rust);font-weight:500}footer{padding:25px 0 60px;font-size:14px}
+@media(max-width:800px){.catalog,.trio{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.pair,.trio,.catalog{grid-template-columns:1fr}section{padding:23px 0}body{font-size:16px}.tools{gap:7px}button{padding:8px 10px}.catalog{max-width:400px;margin:auto}}
+@media print{.tools,nav{display:none}article,figure{break-inside:avoid}}
+</style></head>
+<body>
+<header><b>Beinecke MS 408 &nbsp; / &nbsp; Photo study</b><nav><a href="#edge">Drawing 204</a><a href="#spacing">Spacing</a><a href="#plates">Three examples</a><a href="#list">33 locations</a><a href="README.md">Report</a></nav></header>
+<main>
+<section id="edge">
+<span class="k">01 &nbsp; / &nbsp; Checking Handmer’s plant comparison</span>
+<h1>Which leaf carries the ink?</h1>
+<p class="lead">The writing under the blue base of drawing 204 belongs to f103r. The edge of the painted leaf hides the top of the first sign. The same two groups end a line on the sheet beneath it.</p>
+<div class="tools"><button id="side" aria-pressed="true">Side by side</button><button id="overlay" aria-pressed="false">Overlay the photographs</button><span class="sub">Both views use the same scale.</span></div>
+<div class="pair" id="photos"><figure><a href="photos/edge.png"><img src="photos/edge.png" alt="f102r1 · Below drawing 204 · scan 180"></a><figcaption><b>f102r1 · Below drawing 204</b><span><a href="../parallel/index.html#180/2/180115001">Ink 180115001</a> · <a href="../../images/180_101v_part_and_102r_1006251.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></span></figcaption></figure> <figure><a href="photos/page.png"><img src="photos/page.png" alt="f103r · Line 53 · scan 183"></a><figcaption><b>f103r · Line 53</b><span><a href="../parallel/index.html#183/0/183053041">Ink 183053041</a> · <a href="../../images/183_103r_1006254.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006254">Yale</a></span></figcaption></figure></div>
+<div id="slide" hidden>
+<div id="blend"><img src="photos/edge.png" alt="Below drawing 204"><img src="photos/page.png" alt="Line 53 on f103r"></div>
+<input type="range" id="mix" aria-label="Opacity of f103r" min="0" max="100" value="50">
+<p class="sub">Left shows drawing 204. Right reveals f103r. <output for="mix">50%</output> of f103r visible.</p></div>
+<p>Follow the dark double loop and descending tail, then the pale right end. The vertical ruling and the diagonal stain near the lower right also line up. Only the edge of the upper leaf runs through the first eye.</p>
+<p>Handmer’s only hit in a nine-item plant test linked drawing 204 to f1v. He called the test inconclusive. The position and machine reading point to this exposed ink. The published boxes omit the original IDs, so the link to his precise record remains an inference. <a href="edge.json">Measurements</a> · <a href="../recipe-reverse/v38/README.md">Earlier observation</a></p>
+<details><summary>See both plants beside vessel 38</summary><figure><a href="photos/layout.png"><img src="photos/layout.png" alt="f102r1 · Vessel 38 and the two plants · scan 180"></a><figcaption><b>f102r1 · Vessel 38 and the two plants</b><span><a href="../parallel/index.html#180/2/180023001">Ink 180023001</a> · <a href="../../images/180_101v_part_and_102r_1006251.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></span></figcaption></figure><p>Follow both stalks upward into the last lines. The blue base is at lower right. The writing inside the red vessel is separate.</p></details>
+<h3>A closer look at the proposed counterpart on f1v</h3>
+<div class="key"><span class="forms" aria-hidden="true">◣●✚</span><span>G4 G296 G75</span> <span>Broad index grouping</span></div>
+<div class="trio"><figure><a href="photos/herb.png"><img src="photos/herb.png" alt="f1v · Left of the stalk · scan 4"></a><figcaption><b>f1v · Left of the stalk</b><span><a href="../parallel/index.html#4/0/909">Ink 909</a> · <a href="../../images/004_1v_1006077.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006077">Yale</a></span></figcaption></figure> <figure><a href="photos/middle.png"><img src="photos/middle.png" alt="f102r1 · Above the green leaf · scan 180"></a><figcaption><b>f102r1 · Above the green leaf</b><span><a href="../parallel/index.html#180/2/180019041">Ink 180019041</a> · <a href="../../images/180_101v_part_and_102r_1006251.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></span></figcaption></figure> <figure><a href="photos/other.png"><img src="photos/other.png" alt="f101v · Below the roots · scan 180"></a><figcaption><b>f101v · Below the roots</b><span><a href="../parallel/index.html#180/1/180004008">Ink 180004008</a> · <a href="../../images/180_101v_part_and_102r_1006251.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></span></figcaption></figure></div>
+<p>Look at the high left tip above the two stems. It appears to return in the first and third photographs. The middle example has a free tip and a faint stretch across the stems. Count one extra cup beyond the crossing. Even the whole three-form run occurs on 58 scans. Its presence beside vessel 38 cannot identify the plant.</p>
+<h3 id="longer">What if we include the two preceding signs?</h3>
+<div class="key"><span class="forms" aria-hidden="true">▲□◣●✚</span><span>G87 G54 G4 G296 G75</span> <span>Ring and crossed eye before the tall stems</span></div>
+<p>The longer sequence occurs 11 times on nine scans. Look at the gap before the two tall stems. The index puts 36 pixels between the boxes on both f1v and the left panel of scan 180. Beside vessel 38 the boxes overlap by two pixels. The rival on the left also has a closer upper return. The group immediately before the five differs at all three locations.</p>
+<details><summary>Compare all 11 places, including the two on f99r</summary>
+<p class="sub">Labels describe the indexed gap after the ring and eye. The unresolved mark on f101v is earlier in the row, outside these five forms. <a href="extended.tsv">Positions</a></p>
+<div class="catalog marked"><article data-gap="clear">
+<h4>f1v <small>Clear</small></h4>
+<a href="photos/907.png" class="window"><img loading="lazy" src="photos/907.png" width="450" height="270" alt="Scan 4, ink 907"><i style="left:23.11%;top:33.70%;width:54.00%;height:32.96%"></i></a>
+<div><a href="../parallel/index.html#4/0/907">Ink 907</a> · <a href="../../images/004_1v_1006077.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006077">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f27r <small>Possible</small></h4>
+<a href="photos/53002020.png" class="window"><img loading="lazy" src="photos/53002020.png" width="450" height="270" alt="Scan 53, ink 53002020"><i style="left:20.67%;top:30.00%;width:58.67%;height:40.37%"></i></a>
+<div><a href="../parallel/index.html#53/0/53002020">Ink 53002020</a> · <a href="../../images/053_27r_1006126.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006126">Yale</a></div></article>
+<article data-gap="none">
+<h4>f68v <small>No break</small></h4>
+<a href="photos/124007007.png" class="window"><img loading="lazy" src="photos/124007007.png" width="450" height="270" alt="Scan 124, ink 124007007"><i style="left:32.89%;top:35.56%;width:34.44%;height:29.26%"></i></a>
+<div><a href="../parallel/index.html#124/1/124007007">Ink 124007007</a> · <a href="../../images/124_68v_1006197.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006197">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f69v and 70r <small>Possible</small></h4>
+<a href="photos/126007016.png" class="window"><img loading="lazy" src="photos/126007016.png" width="450" height="270" alt="Scan 126, ink 126007016"><i style="left:23.78%;top:28.15%;width:52.44%;height:43.70%"></i></a>
+<div><a href="../parallel/index.html#126/3/126007016">Ink 126007016</a> · <a href="../../images/126_69v_and_70r_1006199.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006199">Yale</a></div></article>
+<article data-gap="none">
+<h4>f71v and 72r <small>No break · 7°</small></h4>
+<a href="photos/130085009.png" class="window"><img loading="lazy" src="photos/130085009.png" width="450" height="270" alt="Scan 130, ink 130085009"><i style="left:35.78%;top:35.93%;width:28.44%;height:28.15%"></i></a>
+<div><a href="../parallel/index.html#130/3/130085009">Ink 130085009</a> · <a href="../../images/130_71v_and_72r_1006203.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006203">Yale</a></div></article>
+<article data-gap="clear">
+<h4>f82r <small>Clear</small></h4>
+<a href="photos/149031007.png" class="window"><img loading="lazy" src="photos/149031007.png" width="450" height="270" alt="Scan 149, ink 149031007"><i style="left:24.44%;top:33.70%;width:51.33%;height:32.59%"></i></a>
+<div><a href="../parallel/index.html#149/0/149031007">Ink 149031007</a> · <a href="../../images/149_82r_1006222.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006222">Yale</a></div></article>
+<article data-gap="clear">
+<h4>f87r <small>Clear</small></h4>
+<a href="photos/159014004.png" class="window"><img loading="lazy" src="photos/159014004.png" width="450" height="270" alt="Scan 159, ink 159014004"><i style="left:20.67%;top:28.52%;width:58.67%;height:42.96%"></i></a>
+<div><a href="../parallel/index.html#159/0/159014004">Ink 159014004</a> · <a href="../../images/159_87r_1006232.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006232">Yale</a></div></article>
+<article data-gap="clear">
+<h4>f99r <small>Clear</small></h4>
+<a href="photos/175006004.png" class="window"><img loading="lazy" src="photos/175006004.png" width="450" height="270" alt="Scan 175, ink 175006004"><i style="left:21.56%;top:28.89%;width:56.89%;height:42.59%"></i></a>
+<div><a href="../parallel/index.html#175/0/175006004">Ink 175006004</a> · <a href="../../images/175_99r_1006246.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006246">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f99r <small>Possible</small></h4>
+<a href="photos/175009017.png" class="window"><img loading="lazy" src="photos/175009017.png" width="450" height="270" alt="Scan 175, ink 175009017"><i style="left:27.78%;top:31.11%;width:44.44%;height:37.78%"></i></a>
+<div><a href="../parallel/index.html#175/0/175009017">Ink 175009017</a> · <a href="../../images/175_99r_1006246.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006246">Yale</a></div></article>
+<article data-gap="clear">
+<h4>f101v <small>Clear</small></h4>
+<a href="photos/180004006.png" class="window"><img loading="lazy" src="photos/180004006.png" width="450" height="270" alt="Scan 180, ink 180004006"><i style="left:21.78%;top:24.81%;width:56.44%;height:50.37%"></i></a>
+<div><a href="../parallel/index.html#180/1/180004006">Ink 180004006</a> · <a href="../../images/180_101v_part_and_102r_1006251.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f102r1 <small>Possible</small></h4>
+<a href="photos/180019039.png" class="window"><img loading="lazy" src="photos/180019039.png" width="450" height="270" alt="Scan 180, ink 180019039"><i style="left:24.89%;top:25.56%;width:50.44%;height:48.89%"></i></a>
+<div><a href="../parallel/index.html#180/2/180019039">Ink 180019039</a> · <a href="../../images/180_101v_part_and_102r_1006251.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></div></article></div></details>
+</section>
+<section id="spacing"><span class="k">02 &nbsp; / &nbsp; The strongest spacing comparison</span>
+<h2>Two gaps in the same line</h2>
+<p>Find the two offset loops, the short arch and the eye with a fine diagonal below it. Compare the distance from that eye’s right spur to the next double loop. The last pocket has a long right descent.</p>
+<div class="key"><span class="forms" aria-hidden="true">★✦□★✚</span><span>G64 G57 G54 G64 G75</span> <span>Working groups, in order</span></div>
+<div id="double"><figure><a href="photos/double.png"><img src="photos/double.png" alt="f68v2 · Second line, above the diagram · scan 124"></a><figcaption><b>f68v2 · Second line, above the diagram</b><span><a href="../parallel/index.html#124/2/124023024">Ink 124023024</a> · <a href="../../images/124_68v_1006197.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006197">Yale</a></span></figcaption></figure></div>
+<p>On the second row, the first occurrence has about 21–23 pixels of clear space at the height of the low strokes. Farther right it has about 5–8. The lower loop there is open. <a href="../parallel/index.html#124/2/124023035">Inspect the second occurrence</a>.</p>
+<div class="trio"><figure><a href="photos/label.png"><img src="photos/label.png" alt="f75v · Eighth compartment · scan 136"></a><figcaption><b>f75v · Eighth compartment</b><span><a href="../parallel/index.html#136/0/136037001">Ink 136037001</a> · <a href="../../images/136_75v_1006209.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></span></figcaption></figure> <figure><a href="photos/second.png"><img src="photos/second.png" alt="f75v · Third compartment · scan 136"></a><figcaption><b>f75v · Third compartment</b><span><a href="../parallel/index.html#136/0/136027001">Ink 136027001</a> · <a href="../../images/136_75v_1006209.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></span></figcaption></figure> <figure><a href="photos/wide.png"><img src="photos/wide.png" alt="f94r · Sixth line · scan 169"></a><figcaption><b>f94r · Sixth line</b><span><a href="../parallel/index.html#169/0/169006023">Ink 169006023</a> · <a href="../../images/169_94r_1006240.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006240">Yale</a></span></figcaption></figure></div>
+<p>Both short rows on f75v look close to this sequence. The f94r example leaves about 45 pixels after the eye. Search across a possible space here and keep the original spacing at every location. These examples cannot decide whether one word, two words or a repeated phrase was intended.</p></section>
+<section id="plates"><span class="k">03 &nbsp; / &nbsp; The three examples Handmer’s team selected</span>
+<h2>How much does the photograph support?</h2>
+<p>Each pair shows an isolated inscription first and running writing second. The numbers after the folios are the editions’ line references. Select a photograph for its unmarked crop or an ink number for the visual book.</p>
+<h3>Plant · Two short slants</h3>
+<div class="pair"><figure><a href="photos/leaf.png"><img src="photos/leaf.png" alt="f102v2.27 · Below the green shape · scan 181"></a><figcaption><b>f102v2.27 · Below the green shape</b><span><a href="../parallel/index.html#181/0/181119001">Ink 181119001</a> · <a href="../../images/181_102v_part_1006252.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006252">Yale</a></span></figcaption></figure> <figure><a href="photos/arch.png"><img src="photos/arch.png" alt="f48v.3 · Beyond the drawing · scan 96"></a><figcaption><b>f48v.3 · Beyond the drawing</b><span><a href="../parallel/index.html#96/0/96005001">Ink 96005001</a> · <a href="../../images/096_48v_1006169.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006169">Yale</a></span></figcaption></figure></div>
+<p>The gap before the last arch widens from at most about 7 pixels to about 44. There are two clear free slants before the final returning bowl. The faint arch on f48v could also be an open cup and a third slant.</p>
+<h3>Zodiac · The gap after the eye</h3>
+<div class="pair"><figure><a href="photos/tub.png"><img src="photos/tub.png" alt="f70v2.30 · Turned 120° clockwise · scan 127"></a><figcaption><b>f70v2.30 · Turned 120° clockwise</b><span><a href="../parallel/index.html#127/0/127061001">Ink 127061001</a> · <a href="../../images/127_70v_part_1006200.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006200">Yale</a></span></figcaption></figure> <figure><a href="photos/dab.png"><img src="photos/dab.png" alt="f75v.3 · Second running line · scan 136"></a><figcaption><b>f75v.3 · Second running line</b><span><a href="../parallel/index.html#136/0/136002012">Ink 136002012</a> · <a href="../../images/136_75v_1006209.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></span></figcaption></figure></div>
+<p>The interval after the fourth group widens from about 9–11 pixels to 42. The first arch on the curved page is weak. There is a separate dab above the opening ring on f75v.</p>
+<h3>Bath · A doubtful bridge</h3>
+<div class="pair"><figure><a href="photos/above.png"><img src="photos/above.png" alt="f80r.2 · Above the head · scan 145"></a><figcaption><b>f80r.2 · Above the head</b><span><a href="../parallel/index.html#145/0/145102001">Ink 145102001</a> · <a href="../../images/145_80r_1006218.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006218">Yale</a></span></figcaption></figure> <figure><a href="photos/bar.png"><img src="photos/bar.png" alt="f76r.11 · The low bridge · scan 137"></a><figcaption><b>f76r.11 · The low bridge</b><span><a href="../parallel/index.html#137/0/137008024">Ink 137008024</a> · <a href="../../images/137_76r_1006210.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006210">Yale</a></span></figcaption></figure></div>
+<p>The running line has two cups under a clear shared bar. On f80r the same bar would be very faint. The visual book treats the cups separately. Agreement between the editions leaves this difference open.</p></section>
+<section id="list"><span class="k">04 &nbsp; / &nbsp; Search the visual book</span>
+<h2>33 occurrences on 25 scans</h2>
+<p>The filter describes the indexed break after the third group of the five on f68v. Some examples continue into longer runs. The rectangles show the indexed bounds, including descending strokes. The photographs keep their original orientation.</p>
+<div class="tools" id="filters"><button data-mode="all" aria-pressed="true">All 33</button><button data-mode="none" aria-pressed="false">No break 22</button><button data-mode="possible" aria-pressed="false">Possible 9</button><button data-mode="clear" aria-pressed="false">Clear 2</button><label><input id="frame" type="checkbox" checked>Show bounds</label></div>
+<div class="catalog marked"><article data-gap="none">
+<h4>f13r <small>No break</small></h4>
+<a href="photos/25012006.png" class="window"><img loading="lazy" src="photos/25012006.png" width="360" height="240" alt="Scan 25, ink 25012006"><i style="left:28.06%;top:35.83%;width:43.89%;height:28.33%"></i></a>
+<div><a href="../parallel/index.html#25/0/25012006">Ink 25012006</a> · <a href="../../images/025_13r_1006098.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006098">Yale</a></div></article>
+<article data-gap="none">
+<h4>f17v <small>No break</small></h4>
+<a href="photos/34001019.png" class="window"><img loading="lazy" src="photos/34001019.png" width="360" height="240" alt="Scan 34, ink 34001019"><i style="left:25.28%;top:36.25%;width:49.44%;height:27.92%"></i></a>
+<div><a href="../parallel/index.html#34/0/34001019">Ink 34001019</a> · <a href="../../images/034_17v_1006107.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006107">Yale</a></div></article>
+<article data-gap="none">
+<h4>f33v <small>No break</small></h4>
+<a href="photos/66031004.png" class="window"><img loading="lazy" src="photos/66031004.png" width="360" height="240" alt="Scan 66, ink 66031004"><i style="left:27.50%;top:33.33%;width:45.00%;height:33.33%"></i></a>
+<div><a href="../parallel/index.html#66/0/66031004">Ink 66031004</a> · <a href="../../images/066_33v_1006139.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006139">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f36v <small>Possible</small></h4>
+<a href="photos/72008008.png" class="window"><img loading="lazy" src="photos/72008008.png" width="360" height="240" alt="Scan 72, ink 72008008"><i style="left:23.89%;top:34.58%;width:52.22%;height:30.83%"></i></a>
+<div><a href="../parallel/index.html#72/0/72008008">Ink 72008008</a> · <a href="../../images/072_36v_1006145.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006145">Yale</a></div></article>
+<article data-gap="none">
+<h4>f38v <small>No break</small></h4>
+<a href="photos/76014003.png" class="window"><img loading="lazy" src="photos/76014003.png" width="360" height="240" alt="Scan 76, ink 76014003"><i style="left:21.94%;top:34.58%;width:56.11%;height:31.25%"></i></a>
+<div><a href="../parallel/index.html#76/0/76014003">Ink 76014003</a> · <a href="../../images/076_38v_1006149.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006149">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f45r <small>Possible</small></h4>
+<a href="photos/89010017.png" class="window"><img loading="lazy" src="photos/89010017.png" width="360" height="240" alt="Scan 89, ink 89010017"><i style="left:28.06%;top:37.08%;width:44.17%;height:25.83%"></i></a>
+<div><a href="../parallel/index.html#89/0/89010017">Ink 89010017</a> · <a href="../../images/089_45r_1006162.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006162">Yale</a></div></article>
+<article data-gap="none">
+<h4>f58r <small>No break</small></h4>
+<a href="photos/115020029.png" class="window"><img loading="lazy" src="photos/115020029.png" width="360" height="240" alt="Scan 115, ink 115020029"><i style="left:30.83%;top:34.17%;width:38.61%;height:31.67%"></i></a>
+<div><a href="../parallel/index.html#115/0/115020029">Ink 115020029</a> · <a href="../../images/115_58r_1006188.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006188">Yale</a></div></article>
+<article data-gap="none">
+<h4>f58v <small>No break</small></h4>
+<a href="photos/116008006.png" class="window"><img loading="lazy" src="photos/116008006.png" width="360" height="240" alt="Scan 116, ink 116008006"><i style="left:27.50%;top:35.00%;width:45.28%;height:30.42%"></i></a>
+<div><a href="../parallel/index.html#116/0/116008006">Ink 116008006</a> · <a href="../../images/116_58v_1006189.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006189">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f58v <small>Possible</small></h4>
+<a href="photos/116012023.png" class="window"><img loading="lazy" src="photos/116012023.png" width="360" height="240" alt="Scan 116, ink 116012023"><i style="left:25.83%;top:34.17%;width:48.33%;height:32.08%"></i></a>
+<div><a href="../parallel/index.html#116/0/116012023">Ink 116012023</a> · <a href="../../images/116_58v_1006189.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006189">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f68v <small>Possible</small></h4>
+<a href="photos/124023024.png" class="window"><img loading="lazy" src="photos/124023024.png" width="360" height="240" alt="Scan 124, ink 124023024"><i style="left:26.11%;top:35.00%;width:48.06%;height:30.42%"></i></a>
+<div><a href="../parallel/index.html#124/2/124023024">Ink 124023024</a> · <a href="../../images/124_68v_1006197.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006197">Yale</a></div></article>
+<article data-gap="none">
+<h4>f68v <small>No break</small></h4>
+<a href="photos/124023035.png" class="window"><img loading="lazy" src="photos/124023035.png" width="360" height="240" alt="Scan 124, ink 124023035"><i style="left:30.83%;top:34.17%;width:38.61%;height:32.08%"></i></a>
+<div><a href="../parallel/index.html#124/2/124023035">Ink 124023035</a> · <a href="../../images/124_68v_1006197.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006197">Yale</a></div></article>
+<article data-gap="none">
+<h4>f69v and 70r <small>No break · 350°</small></h4>
+<a href="photos/126122005.png" class="window"><img loading="lazy" src="photos/126122005.png" width="360" height="240" alt="Scan 126, ink 126122005"><i style="left:30.00%;top:38.33%;width:40.00%;height:23.75%"></i></a>
+<div><a href="../parallel/index.html#126/2/126122005">Ink 126122005</a> · <a href="../../images/126_69v_and_70r_1006199.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006199">Yale</a></div></article>
+<article data-gap="none">
+<h4>f69v and 70r <small>No break · 271°</small></h4>
+<a href="photos/126176006.png" class="window"><img loading="lazy" src="photos/126176006.png" width="360" height="240" alt="Scan 126, ink 126176006"><i style="left:40.00%;top:15.83%;width:20.28%;height:68.75%"></i></a>
+<div><a href="../parallel/index.html#126/3/126176006">Ink 126176006</a> · <a href="../../images/126_69v_and_70r_1006199.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006199">Yale</a></div></article>
+<article data-gap="none">
+<h4>f75r <small>No break</small></h4>
+<a href="photos/135071038.png" class="window"><img loading="lazy" src="photos/135071038.png" width="360" height="240" alt="Scan 135, ink 135071038"><i style="left:29.17%;top:35.42%;width:41.67%;height:29.17%"></i></a>
+<div><a href="../parallel/index.html#135/0/135071038">Ink 135071038</a> · <a href="../../images/135_75r_1006208.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006208">Yale</a></div></article>
+<article data-gap="none">
+<h4>f75v <small>No break</small></h4>
+<a href="photos/136027001.png" class="window"><img loading="lazy" src="photos/136027001.png" width="360" height="240" alt="Scan 136, ink 136027001"><i style="left:31.67%;top:33.75%;width:36.67%;height:32.92%"></i></a>
+<div><a href="../parallel/index.html#136/0/136027001">Ink 136027001</a> · <a href="../../images/136_75v_1006209.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></div></article>
+<article data-gap="none">
+<h4>f75v <small>No break</small></h4>
+<a href="photos/136037001.png" class="window"><img loading="lazy" src="photos/136037001.png" width="360" height="240" alt="Scan 136, ink 136037001"><i style="left:33.33%;top:37.92%;width:33.61%;height:24.17%"></i></a>
+<div><a href="../parallel/index.html#136/0/136037001">Ink 136037001</a> · <a href="../../images/136_75v_1006209.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006209">Yale</a></div></article>
+<article data-gap="none">
+<h4>f78v <small>No break</small></h4>
+<a href="photos/142019023.png" class="window"><img loading="lazy" src="photos/142019023.png" width="360" height="240" alt="Scan 142, ink 142019023"><i style="left:29.44%;top:35.83%;width:41.11%;height:28.33%"></i></a>
+<div><a href="../parallel/index.html#142/0/142019023">Ink 142019023</a> · <a href="../../images/142_78v_1006215.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006215">Yale</a></div></article>
+<article data-gap="none">
+<h4>f79v <small>No break</small></h4>
+<a href="photos/144041022.png" class="window"><img loading="lazy" src="photos/144041022.png" width="360" height="240" alt="Scan 144, ink 144041022"><i style="left:29.17%;top:37.08%;width:41.67%;height:26.25%"></i></a>
+<div><a href="../parallel/index.html#144/0/144041022">Ink 144041022</a> · <a href="../../images/144_79v_1006217.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006217">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f81v <small>Possible</small></h4>
+<a href="photos/148006027.png" class="window"><img loading="lazy" src="photos/148006027.png" width="360" height="240" alt="Scan 148, ink 148006027"><i style="left:28.06%;top:35.83%;width:44.17%;height:28.75%"></i></a>
+<div><a href="../parallel/index.html#148/0/148006027">Ink 148006027</a> · <a href="../../images/148_81v_1006221.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006221">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f82r <small>Possible</small></h4>
+<a href="photos/149025011.png" class="window"><img loading="lazy" src="photos/149025011.png" width="360" height="240" alt="Scan 149, ink 149025011"><i style="left:27.50%;top:35.42%;width:45.28%;height:29.17%"></i></a>
+<div><a href="../parallel/index.html#149/0/149025011">Ink 149025011</a> · <a href="../../images/149_82r_1006222.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006222">Yale</a></div></article>
+<article data-gap="none">
+<h4>f83v <small>No break</small></h4>
+<a href="photos/152004018.png" class="window"><img loading="lazy" src="photos/152004018.png" width="360" height="240" alt="Scan 152, ink 152004018"><i style="left:30.28%;top:37.08%;width:39.72%;height:25.83%"></i></a>
+<div><a href="../parallel/index.html#152/0/152004018">Ink 152004018</a> · <a href="../../images/152_83v_1006225.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006225">Yale</a></div></article>
+<article data-gap="none">
+<h4>f85r <small>No break</small></h4>
+<a href="photos/155013037.png" class="window"><img loading="lazy" src="photos/155013037.png" width="360" height="240" alt="Scan 155, ink 155013037"><i style="left:30.56%;top:36.25%;width:39.17%;height:27.50%"></i></a>
+<div><a href="../parallel/index.html#155/0/155013037">Ink 155013037</a> · <a href="../../images/155_85r_part_part_of_85-86_foldout_1006228.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006228">Yale</a></div></article>
+<article data-gap="none">
+<h4>f85r <small>No break</small></h4>
+<a href="photos/155021020.png" class="window"><img loading="lazy" src="photos/155021020.png" width="360" height="240" alt="Scan 155, ink 155021020"><i style="left:31.94%;top:34.17%;width:36.11%;height:31.67%"></i></a>
+<div><a href="../parallel/index.html#155/0/155021020">Ink 155021020</a> · <a href="../../images/155_85r_part_part_of_85-86_foldout_1006228.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006228">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f89v <small>Possible</small></h4>
+<a href="photos/164009041.png" class="window"><img loading="lazy" src="photos/164009041.png" width="360" height="240" alt="Scan 164, ink 164009041"><i style="left:33.33%;top:34.17%;width:33.33%;height:31.67%"></i></a>
+<div><a href="../parallel/index.html#164/1/164009041">Ink 164009041</a> · <a href="../../images/164_89v_part_and_90r_1006235.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006235">Yale</a></div></article>
+<article data-gap="none">
+<h4>f89v <small>No break</small></h4>
+<a href="photos/164010039.png" class="window"><img loading="lazy" src="photos/164010039.png" width="360" height="240" alt="Scan 164, ink 164010039"><i style="left:32.22%;top:26.67%;width:35.56%;height:46.67%"></i></a>
+<div><a href="../parallel/index.html#164/1/164010039">Ink 164010039</a> · <a href="../../images/164_89v_part_and_90r_1006235.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006235">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f89v <small>Possible</small></h4>
+<a href="photos/164011014.png" class="window"><img loading="lazy" src="photos/164011014.png" width="360" height="240" alt="Scan 164, ink 164011014"><i style="left:25.28%;top:34.17%;width:49.44%;height:32.08%"></i></a>
+<div><a href="../parallel/index.html#164/1/164011014">Ink 164011014</a> · <a href="../../images/164_89v_part_and_90r_1006235.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006235">Yale</a></div></article>
+<article data-gap="clear">
+<h4>f94r <small>Clear</small></h4>
+<a href="photos/169006023.png" class="window"><img loading="lazy" src="photos/169006023.png" width="360" height="240" alt="Scan 169, ink 169006023"><i style="left:24.44%;top:35.00%;width:51.39%;height:30.00%"></i></a>
+<div><a href="../parallel/index.html#169/0/169006023">Ink 169006023</a> · <a href="../../images/169_94r_1006240.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006240">Yale</a></div></article>
+<article data-gap="possible">
+<h4>f103r <small>Possible</small></h4>
+<a href="photos/183001057.png" class="window"><img loading="lazy" src="photos/183001057.png" width="360" height="240" alt="Scan 183, ink 183001057"><i style="left:30.56%;top:35.42%;width:38.89%;height:29.17%"></i></a>
+<div><a href="../parallel/index.html#183/0/183001057">Ink 183001057</a> · <a href="../../images/183_103r_1006254.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006254">Yale</a></div></article>
+<article data-gap="none">
+<h4>f105v <small>No break</small></h4>
+<a href="photos/188025003.png" class="window"><img loading="lazy" src="photos/188025003.png" width="360" height="240" alt="Scan 188, ink 188025003"><i style="left:30.00%;top:31.25%;width:40.28%;height:37.92%"></i></a>
+<div><a href="../parallel/index.html#188/0/188025003">Ink 188025003</a> · <a href="../../images/188_105v_1006259.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006259">Yale</a></div></article>
+<article data-gap="clear">
+<h4>f105v <small>Clear</small></h4>
+<a href="photos/188036026.png" class="window"><img loading="lazy" src="photos/188036026.png" width="360" height="240" alt="Scan 188, ink 188036026"><i style="left:27.22%;top:32.92%;width:45.56%;height:34.58%"></i></a>
+<div><a href="../parallel/index.html#188/0/188036026">Ink 188036026</a> · <a href="../../images/188_105v_1006259.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006259">Yale</a></div></article>
+<article data-gap="none">
+<h4>f106r <small>No break</small></h4>
+<a href="photos/189040035.png" class="window"><img loading="lazy" src="photos/189040035.png" width="360" height="240" alt="Scan 189, ink 189040035"><i style="left:31.94%;top:36.25%;width:36.11%;height:27.92%"></i></a>
+<div><a href="../parallel/index.html#189/0/189040035">Ink 189040035</a> · <a href="../../images/189_106r_1006260.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006260">Yale</a></div></article>
+<article data-gap="none">
+<h4>f112v <small>No break</small></h4>
+<a href="photos/198046035.png" class="window"><img loading="lazy" src="photos/198046035.png" width="360" height="240" alt="Scan 198, ink 198046035"><i style="left:32.50%;top:31.67%;width:35.00%;height:36.67%"></i></a>
+<div><a href="../parallel/index.html#198/0/198046035">Ink 198046035</a> · <a href="../../images/198_112v_1006269.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006269">Yale</a></div></article>
+<article data-gap="none">
+<h4>f114r <small>No break</small></h4>
+<a href="photos/201014023.png" class="window"><img loading="lazy" src="photos/201014023.png" width="360" height="240" alt="Scan 201, ink 201014023"><i style="left:31.67%;top:33.75%;width:36.67%;height:32.50%"></i></a>
+<div><a href="../parallel/index.html#201/0/201014023">Ink 201014023</a> · <a href="../../images/201_114r_1006272.tif">TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006272">Yale</a></div></article></div></section>
+</main>
+<footer>Ordinary colour photographs by Yale University Library. The drawings in MS 408 Forms are comparison aids. <a href="witnesses.tsv">Locations and coordinates</a> · <a href="sources.tsv">Sources and checksums</a> · <a href="originals/post.json">Archived post</a> · <a href="https://x.com/CJHandmer/status/2134946519182893520">X</a> · <a href="originals/summary.html">Archived write-up</a> · <a href="https://science.caseyhandmer.com/voynich/">Handmer’s site</a></footer>
+<script>
+const $=s=>document.querySelector(s)
+document.fonts.load('49px "MS 408 Forms"',$('.forms').textContent).then(f=>{if(f.length)document.body.classList.add('loaded')})
+function showOverlay(on){
+  $('#photos').hidden=on
+  $('#photos').style.display=on?'none':''
+  $('#slide').hidden=!on
+  $('#side').setAttribute('aria-pressed',String(!on))
+  $('#overlay').setAttribute('aria-pressed',String(on))
+}
+$('#side').onclick=()=>showOverlay(false)
+$('#overlay').onclick=()=>showOverlay(true)
+$('#mix').oninput=e=>{$('#blend img+img').style.opacity=e.target.value/100;$('output').value=e.target.value+'%'}
+$('#filters').onclick=e=>{
+  const mode=e.target.dataset.mode
+  if(!mode)return
+  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===e.target)))
+  document.querySelectorAll('#list article').forEach(a=>a.hidden=mode!=='all' && a.dataset.gap!==mode)
+}
+$('#frame').onchange=e=>$('#list .catalog').classList.toggle('marked',e.target.checked)
+</script></body></html>

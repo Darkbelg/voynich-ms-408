@@ -1,0 +1,42 @@
+Native top to bottom inspection on both the right intermediate bend b3R and neighbouring short run b3S. No traversal preferred, reverse order or another origin possible. Coordinates exclusive lower and right. Gaps when present estimated vertically between bottom and following top at body width ±4 px, otherwise blank. No overlap with top, centre or bottom samples intended.
+- 127 70v2 b3R 2810 1297 2966 2021
+- 127 70v2 b3S 2764 1661 2816 1856
+- 128 70v1 b3R 2219 1288 2362 2008
+- 128 70v1 b3S 2543 1678 2652 1844
+- 129 71r b3R 1881 1320 2074 2070
+- 129 71r b3S 2210 1467 2278 1671
+- 130 71v b3R 1821 984 2061 1697
+- 130 71v b3S 1801 1490 1892 1659
+- 130 72r1 b3R 3659 971 3865 1688
+- 130 72r1 b3S 3658 1320 3720 1479
+- 130 72r2 b3R 5437 962 5695 1664
+- 130 72r2 b3S 5482 1229 5563 1362
+- 130 72r3 b3R 7378 1034 7572 1769
+- 130 72r3 b3S 7319 1300 7389 1451
+- 131 72v3 b3R 3065 1396 3177 2125
+- 131 72v3 b3S 2839 1825 2910 2022
+- 131 72v2 b3R 5298 1442 5426 2134
+- 131 72v2 b3S 5042 1554 5121 1681
+- 132 72v1 b3R 2133 1269 2312 2126
+- 132 72v1 b3R 2061 2131 2162 2239
+- 132 72v1 b3S 2491 1619 2559 1742
+- 133 73r b3R 1651 1327 1871 2081
+- 133 73r b3S 1914 1748 2035 1908
+- 134 73v b3R 2153 1387 2329 2056
+- 134 73v b3S 2366 1571 2437 1691
+
+132 b3R boxes above are successive parts of one run, combined 2061 1269 2312 2239. Opening approximately 2150–2327 x 1510–1760 y interrupts the band. Visible pale curves inside the opening excluded, no estimate of missing forms. On 129 brown spreading ink interrupts the band near the red vessel. 130 72r3 uses the band immediately inside the crease with the short sample on its inner side. No clear text row crossover, but possible rule, limb and ray contacts noted. These samples cover about 700 px per bend and one local inscription. Remaining circumference outside the three batches, other isolated runs and marginal fragments remain undescribed. Native PNG crop boxes follow.
+
+- 127-2620-1260.png 2620 1260 3230 2180
+- 128-2030-1190.png 2030 1190 2700 2110
+- 129-1680-1270.png 1680 1270 2360 2190
+- 130-1590-940.png 1590 940 2170 1810
+- 130-3350-900.png 3350 900 3920 1780
+- 130-5240-840.png 5240 840 5770 1720
+- 130-7260-960.png 7260 960 7900 1850
+- 131-2730-1350.png 2730 1350 3430 2280
+- 131-4950-1290.png 4950 1290 5610 2210
+- 132-2080-1260.png 2080 1260 2720 2190
+- 132-1820-1940.png 1820 1940 2320 2440
+- 133-1450-1250.png 1450 1250 2160 2170
+- 134-1800-1270.png 1800 1270 2480 2180

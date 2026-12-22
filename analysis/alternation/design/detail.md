@@ -1,0 +1,7 @@
+Read left to right then top to bottom on the two assigned panels. Four columns and five rows, twenty tiles per panel. The writing has been enlarged 1.65 times. The target is the high construction with the first long shaft near one quarter to one third of the width from the left and foot about two thirds down from the top. Ignore the line above and below. If there are multiple tall forms, use the one closest to that point.
+
+Describe the upright(s) at the small writing level, then the succession of low right-opening curves or scoops immediately after the high construction. Count the low bodies before the next different shape, usually a double loop, descending curve or closed oval. Do not count the return belonging to the upright or the bowl of a falling tail. Look for an ink line spanning the tops of at least two low curves. A raised mark may be present. If there are only low contacts, the top link is absent. If the upper ink is doubtful, keep it doubtful. Keep boundaries open and record alternatives. No assumed number of scoops, letters or word boundaries. No other sources or discussion.
+
+Save a UTF-8 TSV with tab-separated fields
+panel tile observation shafts count bar
+Use 1-based numeric panel and tile numbers, counting tiles 1 to 20 within each panel. Use a short description including uncertainties, integer number of shafts reaching writing level, integer number of following low bodies, yes/no for the top link. You can use ? in any of the three classification fields when undecided. End when done.

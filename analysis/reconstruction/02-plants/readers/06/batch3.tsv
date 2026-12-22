@@ -1,0 +1,428 @@
+scan	panel	reader	line	order	x0	y0	x1	y1	observed	alternatives	gap_px	status
+86	43v	06	y424	1	820	424	940	510	raised bend cups twist hook	contacts at window edges unresolved	33	observed
+86	43v	06	y424	2	940	424	1100	510	ring bridge crossed flags hook	contacts at window edges unresolved		observed
+86	43v	06	y424	3	1100	424	1235	510	ring flags cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y424	4	1235	424	1380	510	cups twist long hook	contacts at window edges unresolved		observed
+86	43v	06	y424	5	1380	424	1490	510	twist angle reverse bend	contacts at window edges unresolved		observed
+86	43v	06	y424	6	1490	424	1740	510	three cups high bend pair cups hook	contacts at window edges unresolved		observed
+86	43v	06	y424	7	1740	424	1940	510	ring paired shafts cup ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y424	8	1940	424	2060	510	ring high pair hook	contacts at window edges unresolved		observed
+86	43v	06	y424	9	2060	424	2245	510	ring pair angle knot twist hook	contacts at window edges unresolved		observed
+86	43v	06	y424	10	2245	424	2400	510	high shafts bridge twist hook	contacts at window edges unresolved		observed
+86	43v	06	y424	11	2400	424	2550	510	ring high pair angle broad bend	contacts at window edges unresolved		observed
+86	43v	06	y470	1	810	470	945	565	high flags ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y470	2	945	470	1080	565	dark flags cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y470	3	1080	470	1200	565	triangle ring flags	contacts at window edges unresolved		observed
+86	43v	06	y470	4	1200	470	1390	565	cups ring crossed flags hook	contacts at window edges unresolved		observed
+86	43v	06	y470	5	1390	470	1550	565	bridge pair hook	contacts at window edges unresolved		observed
+86	43v	06	y470	6	1550	470	1800	565	ring pair hook cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y470	7	1800	470	1960	565	ring pair cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y470	8	1960	470	2160	565	hook pair angle two slants return	contacts at window edges unresolved		observed
+86	43v	06	y470	9	2160	470	2290	565	three cups hook	contacts at window edges unresolved		observed
+86	43v	06	y470	10	2290	470	2420	565	ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y470	11	2420	470	2550	565	twist angle bend hook	contacts at window edges unresolved		observed
+86	43v	06	y535	1	820	535	975	615	twist raised bend twist hook	contacts at window edges unresolved		observed
+86	43v	06	y535	2	975	535	1175	615	hook pair cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y535	3	1175	535	1440	615	four cups reverse bend angle two slants return	contacts at window edges unresolved		observed
+86	43v	06	y535	4	1440	535	1580	615	raised bridge hook	contacts at window edges unresolved		observed
+86	43v	06	y535	5	1580	535	1700	615	triangle ring	contacts at window edges unresolved		observed
+86	43v	06	y535	6	1700	535	1860	615	crossed flags cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y535	7	1860	535	1990	615	three cups hook	contacts at window edges unresolved		observed
+86	43v	06	y535	8	1990	535	2170	615	triangle ring pair angle bend	contacts at window edges unresolved		observed
+86	43v	06	y535	9	2170	535	2360	615	cups crossed flags hook	contacts at window edges unresolved		observed
+86	43v	06	y535	10	2360	535	2510	615	ring high pair angle dark tail	contacts at window edges unresolved		observed
+86	43v	06	y705	1	825	705	1040	800	hook flags raised curl cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y705	2	1040	705	1245	800	hook pair cup ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y705	3	1245	705	1460	800	ring angle pair cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y705	4	1460	705	1620	800	bridge cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y705	5	1620	705	1760	800	flags cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y705	6	1760	705	1970	800	bridge crossed flags hook	contacts at window edges unresolved		observed
+86	43v	06	y705	7	1970	705	2140	800	ring pair angle hook	contacts at window edges unresolved		observed
+86	43v	06	y705	8	2140	705	2230	800	ring high flags	contacts at window edges unresolved		observed
+86	43v	06	y705	9	2230	705	2400	800	hook shaded pair angle two slants return	contacts at window edges unresolved		observed
+86	43v	06	y705	10	2400	705	2570	800	ring pair angle bend	contacts at window edges unresolved		observed
+86	43v	06	y748	1	825	748	975	865	bridge raised bend cup flags	contacts at window edges unresolved		observed
+86	43v	06	y748	2	975	748	1220	865	bridge cups twist cups high bend	contacts at window edges unresolved		observed
+86	43v	06	y748	3	1220	748	1430	865	ring bridge cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y748	4	1430	748	1640	865	ring flags ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y748	5	1640	748	1790	865	bridge cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y748	6	1790	748	1950	865	bridge ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y748	7	1950	748	2120	865	twist angle two slants return	contacts at window edges unresolved		observed
+86	43v	06	y748	8	2120	748	2310	865	raised curl cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y748	9	2310	748	2470	865	low sweep pair angle bend	contacts at window edges unresolved		observed
+86	43v	06	y748	10	2470	748	2600	865	bridge cup stepped flags	contacts at window edges unresolved		observed
+86	43v	06	y850	1	810	850	945	1020	flags angle bend	contacts at window edges unresolved		observed
+86	43v	06	y850	2	945	850	1060	1020	bridge ring bend	contacts at window edges unresolved		observed
+86	43v	06	y850	3	1060	850	1180	1020	angle pale curve	contacts at window edges unresolved		observed
+86	43v	06	y850	4	1180	850	1330	1020	angle knot twist angle bend	contacts at window edges unresolved		observed
+86	43v	06	y850	5	1330	850	1490	1020	bridge twist hook	contacts at window edges unresolved		observed
+86	43v	06	y850	6	1490	850	1710	1020	twist angle knot twist angle bend	contacts at window edges unresolved		observed
+86	43v	06	y850	7	1710	850	1860	1020	three cups stepped shaft ring	contacts at window edges unresolved		observed
+86	43v	06	y850	8	1860	850	2085	1020	hook pair cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y850	9	2085	850	2280	1020	raised arc cup hook stepped shaft bridge hook	contacts at window edges unresolved		observed
+86	43v	06	y850	10	2280	850	2450	1020	stepped shaft bridge twist hook	contacts at window edges unresolved		observed
+86	43v	06	y850	11	2450	850	2580	1020	hook stepped shaft ring bend	contacts at window edges unresolved		observed
+86	43v	06	y925	1	810	925	1010	1045	hook raised bridge hook	contacts at window edges unresolved		observed
+86	43v	06	y925	2	1010	925	1200	1045	ring bend angle bend	contacts at window edges unresolved		observed
+86	43v	06	y925	3	1200	925	1360	1045	hook flags cups hook	contacts at window edges unresolved		observed
+86	43v	06	y925	4	1360	925	1570	1045	bridge cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y925	5	1570	925	1780	1045	angle bend raised curl cups ring	contacts at window edges unresolved		observed
+86	43v	06	y925	6	1780	925	1940	1045	triangle ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y925	7	1940	925	2110	1045	cups crossed pair hook	contacts at window edges unresolved		observed
+86	43v	06	y925	8	2110	925	2260	1045	bridge twist hook	contacts at window edges unresolved		observed
+86	43v	06	y925	9	2260	925	2420	1045	bridge ring dark pair hook	contacts at window edges unresolved		observed
+86	43v	06	y925	10	2420	925	2620	1045	cups crossed flags hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	1	827	1055	1015	1160	twist raised bridge cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	2	1015	1055	1160	1160	flags cups twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	3	1160	1055	1350	1160	bridge crossed shafts twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	4	1350	1055	1595	1160	cups high pair bridge cups hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	5	1595	1055	1835	1160	twist hook pair cup ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	6	1835	1055	2025	1160	ring flags cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1055	7	2025	1055	2250	1160	bridge cups flags angle twist	contacts at window edges unresolved		observed
+86	43v	06	y1055	8	2250	1055	2440	1160	ring pair cups twist angle bend	contacts at window edges unresolved		observed
+86	43v	06	y1055	9	2440	1055	2600	1160	angle hook angle tail	contacts at window edges unresolved		observed
+86	43v	06	y1120	1	825	1120	1100	1230	twist hook pair cups twist two slants return	contacts at window edges unresolved		observed
+86	43v	06	y1120	2	1100	1120	1260	1230	bridge cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1120	3	1260	1120	1480	1230	ring pair cups twist angle	contacts at window edges unresolved		observed
+86	43v	06	y1120	4	1480	1120	1670	1230	bridge twist angle knot	contacts at window edges unresolved		observed
+86	43v	06	y1120	5	1670	1120	1830	1230	ring knot high pair cups hook	contacts at window edges unresolved		observed
+86	43v	06	y1120	6	1830	1120	2000	1230	cups high pair hook	contacts at window edges unresolved		observed
+86	43v	06	y1120	7	2000	1120	2185	1230	bridge ring hook knot	contacts at window edges unresolved		observed
+86	43v	06	y1120	8	2185	1120	2350	1230	bridge cup twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1120	9	2350	1120	2590	1230	ring flags cup bend ring twist	contacts at window edges unresolved		observed
+86	43v	06	y1150	1	1110	1150	1285	1270	ring pair cup ring twist	contacts at window edges unresolved		observed
+86	43v	06	y1150	2	1285	1150	1525	1270	triangle ring knot pair cups hook	contacts at window edges unresolved		observed
+86	43v	06	y1150	3	1525	1150	1700	1270	pair cup knot twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1150	4	1700	1150	1830	1270	three cups hook	contacts at window edges unresolved		observed
+86	43v	06	y1150	5	1830	1150	2030	1270	twist angle bend ring twist hook	contacts at window edges unresolved		observed
+86	43v	06	y1150	6	2030	1150	2210	1270	triangle ring pair cups hook	contacts at window edges unresolved		observed
+86	43v	06	y1150	7	2210	1150	2330	1270	high pair ring knot	contacts at window edges unresolved		observed
+86	43v	06	y1150	8	2330	1150	2470	1270	twist angle bend hook	contacts at window edges unresolved		observed
+86	43v	06	y1150	9	2470	1150	2625	1270	pair angle bend ring bend	contacts at window edges unresolved		observed
+85	43r	06	y455	1	315	455	475	545	hook shaded flags cup ring twist hook	contacts at window edges unresolved	33	observed
+85	43r	06	y455	2	475	455	660	545	ring flags cup ring knot	contacts at window edges unresolved		observed
+85	43r	06	y455	3	660	455	830	545	hook flags cup twist hook	contacts at window edges unresolved		observed
+85	43r	06	y455	4	830	455	1070	545	angle bend cups paired flags hook	contacts at window edges unresolved		observed
+85	43r	06	y455	5	1070	455	1200	545	twist angle reverse bend	contacts at window edges unresolved		observed
+85	43r	06	y455	6	1200	455	1320	545	angle two slants under return	contacts at window edges unresolved		observed
+85	43r	06	y455	7	1320	455	1520	545	ring paired shafts angle knot twist hook	contacts at window edges unresolved		observed
+85	43r	06	y455	8	1520	455	1710	545	twist angle bend angle knot	contacts at window edges unresolved		observed
+85	43r	06	y455	9	1710	455	1880	545	ring high pair cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y455	10	1880	455	2040	545	twist angle two slants return	contacts at window edges unresolved		observed
+85	43r	06	y455	11	2040	455	2220	545	twist angle knot bend	contacts at window edges unresolved		observed
+85	43r	06	y570	1	320	570	500	680	twist angle bend angle bend	contacts at window edges unresolved		observed
+85	43r	06	y570	2	500	570	635	680	ring flags cup hook	contacts at window edges unresolved		observed
+85	43r	06	y570	3	635	570	780	680	flags cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y570	4	780	570	900	680	pair angle bend	contacts at window edges unresolved		observed
+85	43r	06	y570	5	900	570	1080	680	ring curl angle bend	contacts at window edges unresolved		observed
+85	43r	06	y570	6	1080	570	1300	680	raised curl cups pair angle knot	contacts at window edges unresolved		observed
+85	43r	06	y570	7	1300	570	1430	680	bridge twist hook	contacts at window edges unresolved		observed
+85	43r	06	y570	8	1430	570	1580	680	cups ring knot pair hook	contacts at window edges unresolved		observed
+85	43r	06	y570	9	1580	570	1790	680	triangle ring pair knot hook	contacts at window edges unresolved		observed
+85	43r	06	y570	10	1790	570	1950	680	bridge cup twist hook	contacts at window edges unresolved		observed
+85	43r	06	y570	11	1950	570	2070	680	ring flags hook	contacts at window edges unresolved		observed
+85	43r	06	y570	12	2070	570	2240	680	ring flags angle twist	contacts at window edges unresolved		observed
+85	43r	06	y625	1	310	625	460	748	hook flags ring bend	contacts at window edges unresolved		observed
+85	43r	06	y625	2	460	625	620	748	cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y625	3	620	625	860	748	raised bend cups pair ring twist hook	contacts at window edges unresolved		observed
+85	43r	06	y625	4	860	625	1070	748	triangle ring pair ring twist hook	contacts at window edges unresolved		observed
+85	43r	06	y625	5	1070	625	1260	748	triangle ring flags angle bend	contacts at window edges unresolved		observed
+85	43r	06	y625	6	1260	625	1390	748	ring pair cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y625	7	1390	625	1510	748	twist angle slant return	contacts at window edges unresolved		observed
+85	43r	06	y625	8	1510	625	1760	748	cup stained ring flags bridge hook	contacts at window edges unresolved		observed
+85	43r	06	y625	9	1760	625	1910	748	twist angle bend	contacts at window edges unresolved		observed
+85	43r	06	y625	10	1910	625	2090	748	ring flags cup two slants return	contacts at window edges unresolved		observed
+85	43r	06	y625	11	2090	625	2270	748	hook flags two slants dark tail	contacts at window edges unresolved		observed
+85	43r	06	y960	1	300	960	510	1100	long double rail raised bridge twist angle bend	contacts at window edges unresolved		observed
+85	43r	06	y960	2	510	960	710	1100	raised bridge cup twist ring twist hook	contacts at window edges unresolved		observed
+85	43r	06	y960	3	710	960	920	1100	triangle ring flags cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y960	4	920	960	1095	1100	hook stepped shaft cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y960	5	1095	960	1350	1100	red over triangle ring crossed pair twist hook	contacts at window edges unresolved		observed
+85	43r	06	y960	6	1350	960	1510	1100	ring stepped shaft cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y960	7	1510	960	1660	1100	twist angle two slants return	contacts at window edges unresolved		observed
+85	43r	06	y960	8	1660	960	1870	1100	triangle ring pair cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y960	9	1870	960	2075	1100	three twists with hooks	contacts at window edges unresolved		observed
+85	43r	06	y960	10	2075	960	2280	1100	triangle ring pair angle bend	contacts at window edges unresolved		observed
+85	43r	06	y1040	1	320	1040	515	1170	hook flags cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	2	515	1040	610	1170	pair hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	3	610	1040	725	1170	raised bridge ring knot	contacts at window edges unresolved		observed
+85	43r	06	y1040	4	725	1040	880	1170	flags ring knot twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	5	880	1040	1030	1170	raised bridge ring twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	6	1030	1040	1200	1170	ring flags cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	7	1200	1040	1340	1170	raised bridge twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	8	1340	1040	1530	1170	ring flags ring knot ring knot	contacts at window edges unresolved		observed
+85	43r	06	y1040	9	1530	1040	1780	1170	raised bridge twist ring knot pair hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	10	1780	1040	1910	1170	hook flags ring knot	contacts at window edges unresolved		observed
+85	43r	06	y1040	11	1910	1040	2080	1170	ring flags angle raised curl hook	contacts at window edges unresolved		observed
+85	43r	06	y1040	12	2080	1040	2290	1170	cups pair hook twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	1	320	1170	490	1280	flags raised bridge cup twist	contacts at window edges unresolved		observed
+85	43r	06	y1170	2	490	1170	780	1280	triangle ring raised bridge cup crossed pair cups hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	3	780	1170	960	1280	ring twist cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	4	960	1170	1175	1280	triangle cups pair cups hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	5	1175	1170	1370	1280	triangle ring flags cups twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	6	1370	1170	1520	1280	twist angle two slants return	contacts at window edges unresolved		observed
+85	43r	06	y1170	7	1520	1170	1700	1280	raised bridge ring twist ring twist hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	8	1700	1170	1905	1280	raised bridge ring cups ring knot	contacts at window edges unresolved		observed
+85	43r	06	y1170	9	1905	1170	2060	1280	cups crossed flags hook	contacts at window edges unresolved		observed
+85	43r	06	y1170	10	2060	1170	2290	1280	hook dark pair twist hook twist hook	contacts at window edges unresolved		observed
+84	42v	06	y710	1	910	710	1090	825	twist faint arc over bridge cup hook	contacts at window edges unresolved		observed
+84	42v	06	y710	2	1090	710	1283	825	shaded flags bridge cup hook	contacts at window edges unresolved	36	observed
+84	42v	06	y710	3	1283	710	1570	825	hook pair bridge cup hook	contacts at window edges unresolved		observed
+84	42v	06	y710	4	1570	710	1800	825	bridge flags bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y710	5	1800	710	1965	825	cup tall stepped loop bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y710	6	1965	710	2090	825	twist angle slant return	contacts at window edges unresolved		observed
+84	42v	06	y710	7	2090	710	2310	825	after stem twist angle two slants return	contacts at window edges unresolved		observed
+84	42v	06	y710	8	2310	710	2490	825	ring pair ring knot	contacts at window edges unresolved		observed
+84	42v	06	y710	9	2490	710	2650	825	twist angle three slants return	contacts at window edges unresolved		observed
+84	42v	06	y797	1	910	797	1050	905	raised bridge ring	contacts at window edges unresolved		observed
+84	42v	06	y797	2	1050	797	1340	905	bridge ring flags ring twist hook	contacts at window edges unresolved		observed
+84	42v	06	y797	3	1340	797	1590	905	bridge ring dark flags ring knot	contacts at window edges unresolved		observed
+84	42v	06	y797	4	1590	797	1750	905	ring pair hook	contacts at window edges unresolved		observed
+84	42v	06	y797	5	1750	797	1910	905	bridge ring knot	contacts at window edges unresolved		observed
+84	42v	06	y797	6	1910	797	2070	905	bridge ring knot	contacts at window edges unresolved		observed
+84	42v	06	y797	7	2070	797	2215	905	past stem twist knot	contacts at window edges unresolved		observed
+84	42v	06	y797	8	2215	797	2440	905	bridge crossed flags hook	contacts at window edges unresolved		observed
+84	42v	06	y797	9	2440	797	2640	905	ring flags ring hook	contacts at window edges unresolved		observed
+84	42v	06	y860	1	900	860	1170	990	triangle ring flags cups hook	contacts at window edges unresolved		observed
+84	42v	06	y860	2	1170	860	1420	990	dark bridge pair bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y860	3	1420	860	1680	990	high bend angle bend twist hook	contacts at window edges unresolved		observed
+84	42v	06	y860	4	1680	860	2070	990	past leaf ring twist angle two slants knot	contacts at window edges unresolved		observed
+84	42v	06	y860	5	2070	860	2350	990	past stem hook pair bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y860	6	2350	860	2640	990	ring pair ring knot twist twist	contacts at window edges unresolved		observed
+84	42v	06	y1050	1	910	1050	1230	1160	ring pair cup ring pair cup angle bend	contacts at window edges unresolved		observed
+84	42v	06	y1050	2	1230	1050	1490	1160	dark bridge cup ring flags	contacts at window edges unresolved		observed
+84	42v	06	y1050	3	1490	1050	1640	1160	bridge angle bend	contacts at window edges unresolved		observed
+84	42v	06	y1050	4	1640	1050	2070	1160	across leaf bend hook	contacts at window edges unresolved		observed
+84	42v	06	y1050	5	2070	1050	2320	1160	past stem bend angle two slants return	contacts at window edges unresolved		observed
+84	42v	06	y1050	6	2320	1050	2540	1160	crossed flags angle bend	contacts at window edges unresolved		observed
+84	42v	06	y1050	7	2540	1050	2670	1160	twist angle slant twist	contacts at window edges unresolved		observed
+84	42v	06	y1900	1	825	1900	1070	2180	long stepped rail shaft ring raised bridge cup	contacts at window edges unresolved		observed
+84	42v	06	y1900	2	1070	1900	1290	2180	ring bend raised bridge ring	contacts at window edges unresolved		observed
+84	42v	06	y1900	3	1290	1900	1510	2180	bridge angle broken bend	contacts at window edges unresolved		observed
+84	42v	06	y1900	4	1510	1900	1820	2180	cups pair bridge cup hook	contacts at window edges unresolved		observed
+84	42v	06	y1900	5	1820	1900	2090	2180	triangle ring pair ring twist	contacts at window edges unresolved		observed
+84	42v	06	y1900	6	2090	1900	2310	2180	past stem raised bridge ring	contacts at window edges unresolved		observed
+84	42v	06	y1900	7	2310	1900	2530	2180	stepped flags bridge cup ring	contacts at window edges unresolved		observed
+84	42v	06	y1900	8	2530	1900	2680	2180	bend bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y2100	1	875	2100	1060	2260	bend bridge ring bend	contacts at window edges unresolved		observed
+84	42v	06	y2100	2	1060	2100	1320	2260	ring pair bridge cup hook	contacts at window edges unresolved		observed
+84	42v	06	y2100	3	1320	2100	1460	2260	dark bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y2100	4	1460	2100	1630	2260	raised loop cups ring knot	contacts at window edges unresolved		observed
+84	42v	06	y2100	5	1630	2100	1820	2260	ring knot ring bend	contacts at window edges unresolved		observed
+84	42v	06	y2100	6	1820	2100	2090	2260	bridge angle two slants return	contacts at window edges unresolved		observed
+84	42v	06	y2100	7	2090	2100	2370	2260	across stem crossed flags cup hook	contacts at window edges unresolved		observed
+84	42v	06	y2100	8	2370	2100	2640	2260	flags bridge cups wide bend twist	contacts at window edges unresolved		observed
+84	42v	06	y2200	1	870	2200	1120	2340	triangle ring angle three slants return	contacts at window edges unresolved		observed
+84	42v	06	y2200	2	1120	2200	1370	2340	triangle ring pair cups hook	contacts at window edges unresolved		observed
+84	42v	06	y2200	3	1370	2200	1610	2340	high pair bridge ring knot	contacts at window edges unresolved		observed
+84	42v	06	y2200	4	1610	2200	1810	2340	bridge angle knot	contacts at window edges unresolved		observed
+84	42v	06	y2200	5	1810	2200	2090	2340	ring flags cup ring knot twist	contacts at window edges unresolved		observed
+84	42v	06	y2200	6	2090	2200	2320	2340	past stem raised bridge angle	contacts at window edges unresolved		observed
+84	42v	06	y2200	7	2320	2200	2610	2340	flags cup angle two slants return twist	contacts at window edges unresolved		observed
+84	42v	06	y2370	1	885	2370	1020	2510	raised bridge ring	contacts at window edges unresolved		observed
+84	42v	06	y2370	2	1020	2370	1200	2510	bridge cup hook	contacts at window edges unresolved		observed
+84	42v	06	y2370	3	1200	2370	1410	2510	flags cup ring bend	contacts at window edges unresolved		observed
+84	42v	06	y2370	4	1410	2370	1600	2510	bridge cups hook	contacts at window edges unresolved		observed
+84	42v	06	y2370	5	1600	2370	1890	2510	cups crossed flags bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y2370	6	1890	2370	2090	2510	twist angle two slants return	contacts at window edges unresolved		observed
+84	42v	06	y2370	7	2090	2370	2430	2510	after stem bridge ring pair cups hook	contacts at window edges unresolved		observed
+84	42v	06	y2370	8	2430	2370	2620	2510	twist angle two slants return	contacts at window edges unresolved		observed
+84	42v	06	y2460	1	880	2460	1140	2605	triangle ring pair cups hook	contacts at window edges unresolved		observed
+84	42v	06	y2460	2	1140	2460	1260	2605	cups hook	contacts at window edges unresolved		observed
+84	42v	06	y2460	3	1260	2460	1460	2605	pair bridge hook	contacts at window edges unresolved		observed
+84	42v	06	y2460	4	1460	2460	1660	2605	crossed flags cup hook	contacts at window edges unresolved		observed
+84	42v	06	y2460	5	1660	2460	1880	2605	ring flags double bend	contacts at window edges unresolved		observed
+84	42v	06	y2460	6	1880	2460	2080	2605	bridge ring knot hook	contacts at window edges unresolved		observed
+84	42v	06	y2460	7	2080	2460	2400	2605	across stem bend angle bend angle bend	contacts at window edges unresolved		observed
+84	42v	06	y2460	8	2400	2460	2610	2605	angle return angle knot	contacts at window edges unresolved		observed
+83	42r	06	y651	1	420	651	530	802	bend ring knot	contacts at window edges unresolved		observed
+83	42r	06	y651	2	530	651	694	802	pair angle two slants return	contacts at window edges unresolved	37	observed
+83	42r	06	y651	3	694	651	880	802	bridge angle bend	contacts at window edges unresolved		observed
+83	42r	06	y651	4	880	651	1090	802	bridge cup pair hook	contacts at window edges unresolved		observed
+83	42r	06	y651	5	1090	651	1280	802	ring flags raised bridge	contacts at window edges unresolved		observed
+83	42r	06	y651	6	1280	651	1410	802	angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y651	7	1410	651	1570	802	twist angle knot return	contacts at window edges unresolved		observed
+83	42r	06	y850	1	430	850	600	960	raised bridge ring bend	contacts at window edges unresolved		observed
+83	42r	06	y850	2	600	850	840	960	bridge cup pair angle bend	contacts at window edges unresolved		observed
+83	42r	06	y850	3	840	850	1150	960	bridge ring flags angle slant bend	contacts at window edges unresolved		observed
+83	42r	06	y850	4	1150	850	1300	960	twist angle bend	contacts at window edges unresolved		observed
+83	42r	06	y850	5	1300	850	1580	960	crossed flags angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y920	1	420	920	665	1060	triangle ring pair angle bend	contacts at window edges unresolved		observed
+83	42r	06	y920	2	665	920	970	1060	bridge ring crossed pair hook	contacts at window edges unresolved		observed
+83	42r	06	y920	3	970	920	1250	1060	bridge ring flags ring bend	contacts at window edges unresolved		observed
+83	42r	06	y920	4	1250	920	1390	1060	bridge hook	contacts at window edges unresolved		observed
+83	42r	06	y920	5	1390	920	1590	1060	pair angle bend hook	contacts at window edges unresolved		observed
+83	42r	06	y1080	1	365	1080	605	1310	long stepped rail bridge ring	contacts at window edges unresolved		observed
+83	42r	06	y1080	2	605	1080	770	1310	bridge hook	contacts at window edges unresolved		observed
+83	42r	06	y1080	3	770	1080	1050	1310	pair raised dark bridge angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y1080	4	1050	1080	1270	1310	raised bridge ring flags	contacts at window edges unresolved		observed
+83	42r	06	y1080	5	1270	1080	1410	1310	angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y1080	6	1410	1080	1575	1310	bridge angle twist	contacts at window edges unresolved		observed
+83	42r	06	y1080	7	1575	1080	1790	1310	dark raised bridge angle return	contacts at window edges unresolved		observed
+83	42r	06	y1250	1	420	1250	640	1390	hook raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1250	2	640	1250	820	1390	bridge cups bend	contacts at window edges unresolved		observed
+83	42r	06	y1250	3	820	1250	1040	1390	crossed flags ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1250	4	1040	1250	1235	1390	raised bridge ring bend	contacts at window edges unresolved		observed
+83	42r	06	y1250	5	1235	1250	1410	1390	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1250	6	1410	1250	1560	1390	shaded flags hook	contacts at window edges unresolved		observed
+83	42r	06	y1250	7	1560	1250	1780	1390	bridge angle bend hook	contacts at window edges unresolved		observed
+83	42r	06	y1330	1	410	1330	590	1470	triangle ring flags	contacts at window edges unresolved		observed
+83	42r	06	y1330	2	590	1330	740	1470	dark bridge angle bend	contacts at window edges unresolved		observed
+83	42r	06	y1330	3	740	1330	1020	1470	ring flags bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1330	4	1020	1330	1190	1470	crossed flags ring	contacts at window edges unresolved		observed
+83	42r	06	y1330	5	1190	1330	1360	1470	pair bridge ring	contacts at window edges unresolved		observed
+83	42r	06	y1330	6	1360	1330	1490	1470	twist angle return	contacts at window edges unresolved		observed
+83	42r	06	y1330	7	1490	1330	1820	1470	bridge pair bridge ring bend hook	contacts at window edges unresolved		observed
+83	42r	06	y1430	1	420	1430	645	1560	bridge ring flags hook	contacts at window edges unresolved		observed
+83	42r	06	y1430	2	645	1430	805	1560	twist ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1430	3	805	1430	1020	1560	pair raised bridge cup ring	contacts at window edges unresolved		observed
+83	42r	06	y1430	4	1020	1430	1240	1560	crossed flags ring bend	contacts at window edges unresolved		observed
+83	42r	06	y1430	5	1240	1430	1450	1560	ring flags ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1430	6	1450	1430	1670	1560	crossed flags ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1430	7	1670	1430	1820	1560	bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1430	8	1820	1430	2010	1560	past stem bend cup ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1430	9	2010	1430	2170	1560	twist angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y1610	1	430	1610	670	1740	twist bridge cups hook	contacts at window edges unresolved		observed
+83	42r	06	y1610	2	670	1610	855	1740	dark bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1610	3	855	1610	1030	1740	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1610	4	1030	1610	1200	1740	bridge ring pair	contacts at window edges unresolved		observed
+83	42r	06	y1610	5	1200	1610	1340	1740	angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y1610	6	1340	1610	1600	1740	bridge ring cup pair hook	contacts at window edges unresolved		observed
+83	42r	06	y1610	7	1600	1610	1820	1740	twist crossed pair hook	contacts at window edges unresolved		observed
+83	42r	06	y1610	8	1820	1610	2050	1740	past stem twist angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y1610	9	2050	1610	2200	1740	twist angle knot	contacts at window edges unresolved		observed
+83	42r	06	y1690	1	425	1690	665	1830	triangle ring stepped flags ring bend	contacts at window edges unresolved		observed
+83	42r	06	y1690	2	665	1690	840	1830	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1690	3	840	1690	1030	1830	raised bridge ring flags	contacts at window edges unresolved		observed
+83	42r	06	y1690	4	1030	1690	1200	1830	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1690	5	1200	1690	1380	1830	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y1690	6	1380	1690	1570	1830	twist angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y1690	7	1570	1690	1830	1830	twist angle two slants return bend	contacts at window edges unresolved		observed
+83	42r	06	y1690	8	1830	1690	2090	1830	past stem bridge cup angle twist	contacts at window edges unresolved		observed
+83	42r	06	y2030	1	425	2030	720	2260	long stepped rail shaft hook twist angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2030	2	720	2030	940	2260	raised bridge cup ring bend	contacts at window edges unresolved		observed
+83	42r	06	y2030	3	940	2030	1180	2260	raised bridge angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2030	4	1180	2030	1360	2260	flags raised dark bridge	contacts at window edges unresolved		observed
+83	42r	06	y2030	5	1360	2030	1550	2260	tiny dash high above ring knot bridge hook	speck unrelated possible		observed
+83	42r	06	y2030	6	1550	2030	1770	2260	raised bridge ring knot hook	contacts at window edges unresolved		observed
+83	42r	06	y2235	1	455	2235	690	2365	raised bridge ring flags ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2235	2	690	2235	870	2365	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2235	3	870	2235	1090	2365	bridge cup shaded flags hook	contacts at window edges unresolved		observed
+83	42r	06	y2235	4	1090	2235	1310	2365	twist angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2235	5	1310	2235	1600	2365	bridge ring pair bridge hook	contacts at window edges unresolved		observed
+83	42r	06	y2235	6	1600	2235	1870	2365	bridge pair angle three slants return	contacts at window edges unresolved		observed
+83	42r	06	y2325	1	440	2325	640	2460	triangle ring twist hook	contacts at window edges unresolved		observed
+83	42r	06	y2325	2	640	2325	940	2460	crossed flags ring bridge hook	contacts at window edges unresolved		observed
+83	42r	06	y2325	3	940	2325	1190	2460	ring flags angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2325	4	1190	2325	1340	2460	raised bridge hook	contacts at window edges unresolved		observed
+83	42r	06	y2325	5	1340	2325	1540	2460	shaded pair raised bridge cup bend	contacts at window edges unresolved		observed
+83	42r	06	y2325	6	1540	2325	1860	2460	bridge ring bend angle slant return	contacts at window edges unresolved		observed
+83	42r	06	y2500	1	460	2500	650	2630	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2500	2	650	2500	810	2630	bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2500	3	810	2500	1040	2630	raised bridge ring pair hook	contacts at window edges unresolved		observed
+83	42r	06	y2500	4	1040	2500	1240	2630	ring pair ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2500	5	1240	2500	1390	2630	raised bridge ring	contacts at window edges unresolved		observed
+83	42r	06	y2500	6	1390	2500	1550	2630	bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2500	7	1550	2500	1700	2630	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2500	8	1700	2500	1850	2630	bridge angle knot	contacts at window edges unresolved		observed
+83	42r	06	y2575	1	485	2575	675	2705	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2575	2	675	2575	845	2705	bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2575	3	845	2575	1010	2705	bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2575	4	1010	2575	1230	2705	raised bridge ring knot	contacts at window edges unresolved		observed
+83	42r	06	y2575	5	1230	2575	1520	2705	bridge flags ring two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2575	6	1520	2575	1680	2705	raised cup ring bend	contacts at window edges unresolved		observed
+83	42r	06	y2575	7	1680	2575	1850	2705	ring twist angle return	contacts at window edges unresolved		observed
+83	42r	06	y2660	1	485	2660	750	2795	pair bridge angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2660	2	750	2660	930	2795	bridge ring bend	contacts at window edges unresolved		observed
+83	42r	06	y2660	3	930	2660	1230	2795	crossed pair angle two slants return	contacts at window edges unresolved		observed
+83	42r	06	y2660	4	1230	2660	1440	2795	bridge ring bend ring bend	contacts at window edges unresolved		observed
+83	42r	06	y2660	5	1440	2660	1770	2795	bridge angle two slants return	contacts at window edges unresolved		observed
+82	41v	06	y2415	1	665	2415	810	2560	twist raised bridge cup twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	2	810	2415	949	2560	flags cups crossed by shaft hook	contacts at window edges unresolved	20	observed
+82	41v	06	y2415	3	949	2415	1110	2560	bend angle two slants return	contacts at window edges unresolved		observed
+82	41v	06	y2415	4	1110	2415	1270	2560	raised dark bridge cup pair cup hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	5	1270	2415	1430	2560	ring pair cup twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	6	1430	2415	1580	2560	ring pair angle knot hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	7	1580	2415	1840	2560	beyond root twist angle two slants return	contacts at window edges unresolved		observed
+82	41v	06	y2415	8	1840	2415	1990	2560	ring pair cup twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	9	1990	2415	2195	2560	hook pair cups ring twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	10	2195	2415	2290	2560	bridge ring hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	11	2290	2415	2430	2560	pair cup ring hook	contacts at window edges unresolved		observed
+82	41v	06	y2415	12	2430	2415	2560	2560	twist angle twist	contacts at window edges unresolved		observed
+82	41v	06	y2560	1	650	2560	865	2650	flags ring twist angle two slants return	contacts at window edges unresolved		observed
+82	41v	06	y2560	2	865	2560	960	2650	ring knot	contacts at window edges unresolved		observed
+82	41v	06	y2560	3	960	2560	1090	2650	bridge ring bend	contacts at window edges unresolved		observed
+82	41v	06	y2560	4	1090	2560	1200	2650	angle two slants return above adjacent flags	flags belong below		observed
+82	41v	06	y2560	5	1200	2560	1320	2650	angle bend	contacts at window edges unresolved		observed
+82	41v	06	y2560	6	1320	2560	1410	2650	bridge ring knot	contacts at window edges unresolved		observed
+82	41v	06	y2560	7	1410	2560	1560	2650	ring angle two slants return	contacts at window edges unresolved		observed
+82	41v	06	y2560	8	1560	2560	1930	2650	past root ring pair cups twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2560	9	1930	2560	2130	2650	triangle ring flags cup ring knot	contacts at window edges unresolved		observed
+82	41v	06	y2560	10	2130	2560	2350	2650	ring flags cup ring twist angle bend	contacts at window edges unresolved		observed
+82	41v	06	y2560	11	2350	2560	2540	2650	ring bend angle slant return	contacts at window edges unresolved		observed
+81	41r	06	y345	1	335	345	480	450	hook shaded pair cups ring	contacts at window edges unresolved		observed
+81	41r	06	y345	2	480	345	625	450	cup knot raised bridge cup hook	contacts at window edges unresolved	47	observed
+81	41r	06	y345	3	625	345	830	450	curl pair cup twist pale angle	contacts at window edges unresolved		observed
+81	41r	06	y345	4	830	345	1010	450	pair cups raised bridge twist hook	contacts at window edges unresolved		observed
+81	41r	06	y345	5	1010	345	1080	450	pale bend cup	contacts at window edges unresolved		observed
+81	41r	06	y345	6	1080	345	1550	450	past crown twist ring bend	contacts at window edges unresolved		observed
+81	41r	06	y345	7	1550	345	1750	450	hook cups pair hook	vertical stain		observed
+81	41r	06	y345	8	1750	345	1950	450	triangle ring pair cups	contacts at window edges unresolved		observed
+81	41r	06	y345	9	1950	345	2060	450	raised bridge hook	contacts at window edges unresolved		observed
+81	41r	06	y345	10	2060	345	2230	450	triangle ring pair twist hook	contacts at window edges unresolved		observed
+81	41r	06	y345	11	2230	345	2315	450	twist hook	contacts at window edges unresolved		observed
+81	41r	06	y465	1	350	465	540	557	triangle twist cups hook	contacts at window edges unresolved		observed
+81	41r	06	y465	2	540	465	775	557	hook shaded flags three cups pale shaft	contacts at window edges unresolved		observed
+81	41r	06	y465	3	775	465	970	557	stepped shaft cups dark twist hook	contacts at window edges unresolved		observed
+81	41r	06	y465	4	970	465	1130	557	raised arc bridge twist hook	contacts at window edges unresolved		observed
+81	41r	06	y465	5	1130	465	1580	557	after drawing pale hook pair twist hook	contacts at window edges unresolved		observed
+81	41r	06	y465	6	1580	465	1730	557	dark flags bridge cup	contacts at window edges unresolved		observed
+81	41r	06	y465	7	1730	465	1860	557	three cups bend	contacts at window edges unresolved		observed
+81	41r	06	y465	8	1860	465	2020	557	ring flags cups hook	contacts at window edges unresolved		observed
+81	41r	06	y465	9	2020	465	2210	557	ring flags angle knot	contacts at window edges unresolved		observed
+81	41r	06	y465	10	2210	465	2260	557	twist angle dark tail	contacts at window edges unresolved		observed
+81	41r	06	y2625	1	310	2625	465	2770	raised nick cups twist cup hook	contacts at window edges unresolved		observed
+81	41r	06	y2625	2	465	2625	670	2770	stepped flags long shaft ring pale cups twist	contacts at window edges unresolved		observed
+81	41r	06	y2625	3	670	2625	880	2770	triangle ring shaded pair cups hook	contacts at window edges unresolved		observed
+81	41r	06	y2625	4	880	2625	1090	2770	cups high pair cup twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2625	5	1090	2625	1210	2770	hook flags cups hook	contacts at window edges unresolved		observed
+81	41r	06	y2625	6	1210	2625	1610	2770	beyond root bridge pair cups ring twist	contacts at window edges unresolved		observed
+81	41r	06	y2625	7	1610	2625	2060	2770	past leaf stepped shaft cups twist	contacts at window edges unresolved		observed
+81	41r	06	y2625	8	2060	2625	2130	2770	dark stepped shaft hook	contacts at window edges unresolved		observed
+81	41r	06	y2625	9	2130	2625	2270	2770	pale stepped flags cups	contacts at window edges unresolved		observed
+81	41r	06	y2625	10	2270	2625	2400	2770	pale cups twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	1	300	2720	535	2835	shaded stepped flags angle bend cups twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	2	535	2720	710	2835	high pair four cups	contacts at window edges unresolved		observed
+81	41r	06	y2720	3	710	2720	905	2835	pale hook flags cups twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	4	905	2720	1130	2835	triangle ring tall shaft angle twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	5	1130	2720	1620	2835	past root ring pair cup twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	6	1620	2720	1820	2835	cup pair cup twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	7	1820	2720	2020	2835	triangle ring pair cup twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	8	2020	2720	2200	2835	pale cups twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2720	9	2200	2720	2410	2835	triangle ring pair twist cups	contacts at window edges unresolved		observed
+81	41r	06	y2830	1	315	2830	530	2930	triangle ring pair cups twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2830	2	530	2830	700	2930	hook pair cup twist cup	contacts at window edges unresolved		observed
+81	41r	06	y2830	3	700	2830	930	2930	pale cups angle shaded pair cup twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2830	4	930	2830	1080	2930	bridge cup twist knot	contacts at window edges unresolved		observed
+81	41r	06	y2830	5	1080	2830	1730	2930	past root cups pair cups ring twist angle	contacts at window edges unresolved		observed
+81	41r	06	y2830	6	1730	2830	1900	2930	cups pair cup twist	contacts at window edges unresolved		observed
+81	41r	06	y2830	7	1900	2830	2040	2930	dark twist angle two slants return	contacts at window edges unresolved		observed
+81	41r	06	y2830	8	2040	2830	2230	2930	pale cups hook	contacts at window edges unresolved		observed
+81	41r	06	y2830	9	2230	2830	2400	2930	tall shaft cups twist	contacts at window edges unresolved		observed
+81	41r	06	y2880	1	300	2880	455	2990	pale bend cups ring pair	contacts at window edges unresolved		observed
+81	41r	06	y2880	2	455	2880	620	2990	raised bridge twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2880	3	620	2880	840	2990	triangle ring pair cups twist hook	contacts at window edges unresolved		observed
+81	41r	06	y2880	4	840	2880	1070	2990	twist cups twist angle twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2570	1	650	2570	820	2710	low sweep pair cups hook	contacts at window edges unresolved		observed
+82	41v	06	y2570	2	820	2570	950	2710	ring shaded pair cup hook	contacts at window edges unresolved		observed
+82	41v	06	y2570	3	950	2570	1150	2710	angle pair cups ring knot	contacts at window edges unresolved		observed
+82	41v	06	y2570	4	1150	2570	1320	2710	ring pair cup twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2570	5	1320	2570	1475	2710	bridge twist angle knot	contacts at window edges unresolved		observed
+82	41v	06	y2570	6	1475	2570	2070	2710	past root ring flags cup ring twist	contacts at window edges unresolved		observed
+82	41v	06	y2570	7	2070	2570	2225	2710	triangle ring pair angle knot	contacts at window edges unresolved		observed
+82	41v	06	y2570	8	2225	2570	2320	2710	ring bend	contacts at window edges unresolved		observed
+82	41v	06	y2570	9	2320	2570	2510	2710	ring flags cup ring twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2575	1	1090	2575	1210	2690	low sweep pair cups	contacts at window edges unresolved		observed
+82	41v	06	y2575	2	1210	2575	1290	2690	twist hook	contacts at window edges unresolved		observed
+82	41v	06	y2575	3	1290	2575	1420	2690	ring pair angle knot	contacts at window edges unresolved		observed
+82	41v	06	y2575	4	1420	2575	1530	2690	ring knot dark twist	interleaved short level		observed

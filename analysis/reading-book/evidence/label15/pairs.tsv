@@ -1,0 +1,383 @@
+mode	family	scan	prefix	choice	fav_n	alt_n	fav_enclosed	alt_enclosed	difference
+exact	secondary	52	G2	G64	1	1	0	1	-1
+exact	cup	61	G1 G87 G3 G296	G296	1	4	1	4	0
+exact	cup	61	G75 G3 G296	G64	1	1	1	0	1
+exact	cup	65	G1 G87 G3 G296	G296	1	1	1	1	0
+exact	secondary	66	G2	G64	4	1	2	1	-0.5
+exact	secondary	67	G2	G64	5	3	0	2	-0.666667
+exact	secondary	68	G2	G64	10	2	5	1	0.0
+exact	cup	68	G1 G87 G3 G296	G296	1	2	1	2	0
+exact	secondary	77	G2	G64	8	1	5	1	-0.375
+exact	cup	77	G63 G2 G296	G296	1	2	0	0	0
+exact	cup	77	G75 G3 G296	G64	1	1	0	1	-1
+exact	secondary	78	G2	G64	4	1	2	0	0.5
+exact	secondary	79	G2	G64	2	3	2	1	0.666667
+exact	secondary	82	G2	G64	1	1	1	1	0
+exact	secondary	86	G2	G64	4	2	3	2	-0.25
+exact	secondary	91	G2	G64	6	1	3	0	0.5
+exact	secondary	92	G2	G64	1	2	0	1	-0.5
+exact	secondary	93	G2	G64	1	2	1	2	0
+exact	secondary	94	G2	G64	1	1	1	0	1
+exact	secondary	95	G87 G3	G296	1	1	1	0	1
+exact	secondary	96	G2	G64	3	2	2	2	-0.333333
+exact	secondary	100	G87 G3 G2	G64	2	1	1	1	-0.5
+exact	secondary	100	G2	G64	2	2	0	1	-0.5
+exact	secondary	109	G2	G64	6	1	1	1	-0.833333
+exact	secondary	110	G2	G64	1	1	0	1	-1
+exact	cup	110	G87 G3 G296 G296	G64	1	1	1	0	1
+exact	secondary	115	G2	G64	1	2	1	0	1
+exact	secondary	119	G2	G64	3	2	2	2	-0.333333
+exact	secondary	126	G2	G64	1	2	1	1	0.5
+exact	secondary	135	G2	G64	4	7	0	4	-0.571429
+exact	cup	135	G1 G87 G3 G296	G296	3	7	3	7	0
+exact	cup	136	G1 G87 G3 G296	G296	5	7	4	7	-0.2
+exact	secondary	136	G2	G64	2	8	0	4	-0.5
+exact	cup	137	G1 G87 G3 G296	G296	8	2	8	2	0
+exact	secondary	137	G2	G64	8	18	4	9	0.0
+exact	cup	138	G75 G3 G296	G64	1	1	0	1	-1
+exact	cup	138	G87 G54 G3 G296 G296	G64	2	2	0	0	0
+exact	secondary	138	G2	G64	3	8	0	8	-1
+exact	cup	138	G1 G87 G3 G296	G296	2	9	2	9	0
+exact	secondary	139	G87 G3 G87 G54 G2	G64	1	1	0	0	0
+exact	secondary	139	G2	G64	1	5	1	5	0
+exact	cup	139	G1 G87 G3 G296	G296	5	6	5	6	0
+exact	cup	140	G1 G87 G3 G296	G296	2	16	2	16	0
+exact	cup	140	G87 G3 G296 G296	G64	5	1	0	0	0
+exact	secondary	140	G2	G64	2	5	1	3	-0.1
+exact	cup	140	G63 G2 G296	G296	2	1	0	0	0
+exact	cup	142	G75 G3 G296	G64	3	1	1	1	-0.666667
+exact	secondary	142	G2	G64	3	4	2	2	0.166667
+exact	secondary	142	G87 G3	G296	3	1	2	0	0.666667
+exact	secondary	143	G2	G64	1	14	0	10	-0.714286
+exact	secondary	143	G87 G3 G2	G64	1	2	0	1	-0.5
+exact	secondary	144	G2	G64	1	6	0	5	-0.833333
+exact	cup	144	G1 G87 G3 G296	G296	10	6	10	6	0
+exact	cup	144	G75 G3 G296	G64	2	6	0	3	-0.5
+exact	cup	144	G87 G3 G296 G296 G296	G64	1	1	1	0	1
+exact	cup	145	G87 G54 G3 G296 G296	G64	1	1	0	1	-1
+exact	cup	145	G1 G87 G3 G296	G296	4	2	4	2	0
+exact	cup	146	G1 G87 G3 G296	G296	2	3	2	3	0
+exact	secondary	146	G2	G64	6	13	2	10	-0.435897
+exact	secondary	146	G75 G3 G2	G64	1	1	0	0	0
+exact	secondary	147	G2	G64	1	4	1	3	0.25
+exact	cup	147	G1 G87 G3 G296	G296	3	5	3	5	0
+exact	secondary	148	G2	G64	5	3	2	3	-0.6
+exact	cup	148	G1 G87 G3 G296	G296	1	6	1	4	0.333333
+exact	cup	149	G63 G2 G296	G296	2	1	0	1	-1
+exact	cup	149	G87 G3 G296 G296	G64	13	2	1	0	0.076923
+exact	cup	149	G1 G87 G3 G296	G296	10	3	10	3	0
+exact	secondary	149	G2	G64	2	9	2	7	0.222222
+exact	cup	150	G87 G3 G296 G296	G64	6	1	2	0	0.333333
+exact	cup	150	G1 G87 G3 G296	G296	2	6	2	6	0
+exact	secondary	150	G2	G64	2	15	1	9	-0.1
+exact	secondary	150	G75 G3 G2	G64	1	1	0	0	0
+exact	secondary	151	G2	G64	3	7	1	5	-0.380952
+exact	cup	151	G1 G87 G3 G296	G296	4	10	4	10	0
+exact	cup	152	G1 G87 G3 G296	G296	3	2	3	2	0
+exact	secondary	152	G2	G64	2	3	0	3	-1
+exact	cup	152	G63 G2 G296	G296	1	1	0	1	-1
+exact	cup	153	G1 G87 G3 G296	G296	4	11	4	11	0
+exact	secondary	153	G2	G64	5	8	2	5	-0.225
+exact	cup	154	G87 G3 G296 G296	G64	8	1	6	0	0.75
+exact	cup	154	G1 G87 G3 G296	G296	4	7	4	7	0
+exact	secondary	154	G2	G64	7	9	2	4	-0.15873
+exact	secondary	155	G87 G3 G2	G64	8	1	3	1	-0.625
+exact	secondary	155	G2	G64	14	3	2	2	-0.52381
+exact	cup	155	G87 G3 G2 G296	G64	3	1	2	1	-0.333333
+exact	cup	155	G1 G87 G3 G296	G296	1	4	1	4	0
+exact	cup	155	G63 G2 G296	G296	1	3	0	0	0
+exact	secondary	157	G87 G3 G2	G64	1	1	0	1	-1
+exact	secondary	157	G2	G64	7	12	1	6	-0.357143
+exact	cup	157	G87 G3 G296 G296	G64	2	3	0	0	0
+exact	cup	157	G75 G3 G296	G64	1	3	1	3	0
+exact	cup	157	G87 G296 G296	G64	1	2	0	1	-0.5
+exact	secondary	157	G75 G3 G2	G64	2	1	1	0	0.5
+exact	secondary	162	G2	G64	2	6	0	3	-0.5
+exact	cup	162	G1 G87 G3 G296	G296	6	1	6	1	0
+exact	secondary	162	G75 G3 G2	G64	1	1	1	1	0
+exact	secondary	169	G2	G64	5	1	2	1	-0.6
+exact	secondary	170	G2	G64	17	1	10	1	-0.411765
+exact	cup	170	G63 G2 G296	G296	1	1	0	0	0
+exact	cup	172	G1 G87 G3 G296	G296	1	1	1	1	0
+exact	cup	183	G87 G3 G296 G296	G64	17	6	7	1	0.245098
+exact	cup	183	G1 G87 G3 G296	G296	22	5	19	5	-0.136364
+exact	secondary	183	G2	G64	2	9	0	7	-0.777778
+exact	cup	183	G87 G54 G3 G296 G296	G64	1	1	0	0	0
+exact	cup	184	G1 G87 G3 G296	G296	8	1	8	1	0
+exact	cup	184	G87 G3 G296 G296	G64	14	4	8	0	0.571429
+exact	cup	184	G63 G2 G296	G296	3	1	0	0	0
+exact	secondary	184	G2	G64	5	10	3	8	-0.2
+exact	cup	184	G75 G3 G296	G64	1	1	0	1	-1
+exact	secondary	185	G2	G64	7	7	0	6	-0.857143
+exact	cup	185	G87 G3 G296 G296	G64	3	1	0	0	0
+exact	cup	185	G1 G87 G3 G296	G296	1	1	1	1	0
+exact	cup	186	G87 G3 G296 G296	G64	7	5	4	2	0.171429
+exact	secondary	186	G2	G64	5	10	2	4	0.0
+exact	cup	186	G63 G2 G296	G296	1	3	0	1	-0.333333
+exact	secondary	186	G87 G3 G2	G64	3	2	0	0	0
+exact	cup	186	G1 G87 G3 G296	G296	5	1	5	0	1
+exact	cup	187	G87 G3 G296 G296	G64	7	3	5	1	0.380952
+exact	secondary	187	G75	G64	1	1	0	1	-1
+exact	secondary	187	G2	G64	3	5	0	2	-0.4
+exact	cup	187	G63 G2 G296	G296	1	1	0	0	0
+exact	cup	187	G75 G3 G296	G64	1	2	1	0	1
+exact	secondary	188	G87	G64	10	1	0	0	0
+exact	cup	188	G87 G3 G296 G296	G64	5	1	3	0	0.6
+exact	secondary	188	G2	G64	3	3	0	1	-0.333333
+exact	secondary	189	G2	G64	6	5	3	2	0.1
+exact	secondary	190	G2	G64	10	9	3	7	-0.477778
+exact	secondary	190	G87 G3 G2	G64	5	1	0	1	-1
+exact	cup	190	G1 G87 G3 G296	G296	4	1	4	1	0
+exact	cup	190	G87 G3 G296 G296	G64	3	1	3	1	0
+exact	secondary	191	G2	G64	3	17	2	10	0.078431
+exact	cup	191	G87 G3 G296 G296	G64	6	3	2	2	-0.333333
+exact	cup	191	G1 G87 G3 G296	G296	2	1	2	1	0
+exact	cup	191	G63 G2 G296	G296	1	1	0	0	0
+exact	secondary	191	G87 G3 G2	G64	1	4	0	1	-0.25
+exact	cup	192	G87 G54 G3 G296 G296	G64	2	1	2	1	0
+exact	secondary	192	G2	G64	3	16	1	10	-0.291667
+exact	cup	192	G1 G87 G3 G296	G296	11	3	9	3	-0.181818
+exact	secondary	192	G87 G3 G2	G64	1	6	1	3	0.5
+exact	cup	193	G75 G3 G296	G64	1	1	0	0	0
+exact	secondary	193	G2	G64	6	12	6	7	0.416667
+exact	cup	193	G1 G87 G3 G296	G296	6	12	6	12	0
+exact	cup	194	G87 G3 G296 G296	G64	21	2	6	0	0.285714
+exact	cup	194	G1 G87 G3 G296	G296	16	3	14	3	-0.125
+exact	cup	194	G75 G3 G296	G64	2	1	0	1	-1
+exact	cup	194	G63 G2 G296	G296	1	1	0	0	0
+exact	cup	195	G1 G87 G3 G296	G296	20	3	20	3	0
+exact	cup	195	G87 G3 G296 G296	G64	19	1	5	0	0.263158
+exact	secondary	195	G2	G64	4	16	1	11	-0.4375
+exact	cup	196	G1 G87 G3 G296	G296	10	2	10	2	0
+exact	cup	196	G87 G3 G296 G296	G64	7	1	4	1	-0.428571
+exact	cup	196	G63 G2 G296	G296	1	2	0	0	0
+exact	cup	197	G1 G87 G3 G296	G296	4	2	4	2	0
+exact	cup	197	G63 G2 G296	G296	2	2	0	0	0
+exact	cup	197	G87 G3 G296 G296	G64	5	3	4	1	0.466667
+exact	cup	197	G75 G3 G296	G64	2	1	1	0	0.5
+exact	cup	197	G87 G3 G2 G296	G64	2	1	1	1	-0.5
+exact	secondary	197	G2	G64	6	6	2	3	-0.166667
+exact	secondary	197	G87 G3 G2	G64	3	1	1	1	-0.666667
+exact	cup	198	G87 G3 G296 G296	G64	9	1	3	1	-0.666667
+exact	secondary	198	G2	G64	4	5	1	2	-0.15
+exact	secondary	198	G87 G3 G2	G64	1	2	0	1	-0.5
+exact	cup	199	G1 G87 G3 G296	G296	2	3	2	3	0
+exact	cup	199	G87 G3 G2 G296	G64	6	2	4	0	0.666667
+exact	secondary	199	G87 G3 G2	G64	2	3	2	0	1
+exact	secondary	199	G2	G64	2	12	0	2	-0.166667
+exact	cup	199	G63 G2 G296	G296	1	3	0	2	-0.666667
+exact	secondary	200	G87 G3 G2	G64	2	6	1	5	-0.333333
+exact	secondary	200	G2	G64	5	13	1	5	-0.184615
+exact	secondary	201	G2	G64	12	5	2	2	-0.233333
+exact	secondary	201	G87 G3a G2	G64	2	1	1	0	0.5
+exact	cup	202	G87 G4 G296	G296	1	2	0	0	0
+exact	cup	202	G1 G87 G3 G296	G296	2	2	2	2	0
+exact	secondary	202	G2	G64	6	6	3	2	0.166667
+exact	secondary	202	G87 G3 G2	G64	1	4	0	2	-0.5
+exact	cup	203	G87 G3 G296 G296	G64	4	1	0	0	0
+exact	secondary	203	G87 G3 G2	G64	1	4	0	2	-0.5
+exact	secondary	203	G2	G64	5	12	3	3	0.35
+exact	cup	203	G1 G87 G3 G296	G296	1	1	1	1	0
+exact	cup	203	G63 G2 G296	G296	2	3	0	0	0
+exact	cup	203	G87 G54 G3 G296 G296	G64	1	1	0	0	0
+exact	secondary	204	G87 G3 G2	G64	4	5	2	0	0.5
+exact	secondary	204	G2	G64	12	10	2	3	-0.133333
+exact	cup	204	G1 G87 G3 G296	G296	4	2	4	2	0
+exact	cup	204	G75 G3 G296	G64	1	1	0	0	0
+exact	cup	204	G63 G2 G296	G296	2	1	2	0	1
+exact	secondary	205	G2	G64	6	18	1	15	-0.666667
+exact	cup	205	G63 G2 G296	G296	3	4	0	0	0
+pooled	secondary	52	G2	G64	1	1	0	1	-1
+pooled	cup	61	G1 G87 G3 G296	G296	1	4	1	4	0
+pooled	cup	61	G75 G3 G296	G64	1	1	1	0	1
+pooled	cup	65	G1 G87 G3 G296	G296	1	1	1	1	0
+pooled	secondary	66	G2	G64	4	1	2	1	-0.5
+pooled	secondary	67	G2	G64	5	3	0	2	-0.666667
+pooled	secondary	68	G2	G64	10	2	5	1	0.0
+pooled	cup	68	G1 G87 G3 G296	G296	1	2	1	2	0
+pooled	secondary	77	G2	G64	8	1	5	1	-0.375
+pooled	cup	77	G63 G2 G296	G296	1	2	0	0	0
+pooled	cup	77	G75 G3 G296	G64	1	1	0	1	-1
+pooled	secondary	78	G2	G64	4	1	2	0	0.5
+pooled	secondary	79	G2	G64	2	3	2	1	0.666667
+pooled	secondary	82	G2	G64	1	1	1	1	0
+pooled	secondary	86	G2	G64	4	2	3	2	-0.25
+pooled	secondary	91	G2	G64	6	1	3	0	0.5
+pooled	secondary	92	G2	G64	1	2	0	1	-0.5
+pooled	secondary	93	G2	G64	1	2	1	2	0
+pooled	secondary	94	G2	G64	1	1	1	0	1
+pooled	secondary	95	G87 G3	G296	1	1	1	0	1
+pooled	secondary	96	G2	G64	3	2	2	2	-0.333333
+pooled	secondary	100	G87 G3 G2	G64	2	1	1	1	-0.5
+pooled	secondary	100	G2	G64	2	2	0	1	-0.5
+pooled	secondary	109	G2	G64	6	1	1	1	-0.833333
+pooled	secondary	110	G2	G64	1	1	0	1	-1
+pooled	cup	110	G87 G3 G296 G296	G64	1	1	1	0	1
+pooled	secondary	115	G2	G64	1	2	1	0	1
+pooled	secondary	119	G2	G64	3	2	2	2	-0.333333
+pooled	secondary	126	G2	G64	1	2	1	1	0.5
+pooled	secondary	135	G2	G64	4	7	0	4	-0.571429
+pooled	cup	135	G1 G87 G3 G296	G296	3	9	3	9	0
+pooled	cup	136	G1 G87 G3 G296	G296	5	8	4	8	-0.2
+pooled	secondary	136	G2	G64	2	8	0	4	-0.5
+pooled	cup	137	G1 G87 G3 G296	G296	8	5	8	5	0
+pooled	secondary	137	G2	G64	8	18	4	9	0.0
+pooled	cup	138	G75 G3 G296	G64	1	1	0	1	-1
+pooled	cup	138	G87 G54 G3 G296 G296	G64	2	2	0	0	0
+pooled	secondary	138	G2	G64	3	8	0	8	-1
+pooled	cup	138	G1 G87 G3 G296	G296	2	11	2	11	0
+pooled	secondary	139	G87 G3 G87 G54 G2	G64	1	1	0	0	0
+pooled	secondary	139	G2	G64	1	5	1	5	0
+pooled	cup	139	G1 G87 G3 G296	G296	5	11	5	11	0
+pooled	cup	140	G1 G87 G3 G296	G296	2	19	2	19	0
+pooled	cup	140	G87 G3 G296 G296	G64	7	1	0	0	0
+pooled	secondary	140	G2	G64	2	5	1	3	-0.1
+pooled	cup	140	G63 G2 G296	G296	2	1	0	0	0
+pooled	cup	141	G1 G87 G3 G296	G296	1	11	1	10	0.090909
+pooled	cup	142	G75 G3 G296	G64	3	1	1	1	-0.666667
+pooled	secondary	142	G2	G64	3	4	2	2	0.166667
+pooled	secondary	142	G87 G3	G296	3	1	2	0	0.666667
+pooled	secondary	143	G2	G64	1	14	0	10	-0.714286
+pooled	secondary	143	G87 G3 G2	G64	1	2	0	1	-0.5
+pooled	secondary	144	G2	G64	1	6	0	5	-0.833333
+pooled	cup	144	G1 G87 G3 G296	G296	10	10	10	10	0
+pooled	cup	144	G75 G3 G296	G64	2	6	0	3	-0.5
+pooled	cup	144	G87 G3 G296 G296 G296	G64	1	1	1	0	1
+pooled	cup	145	G87 G54 G3 G296 G296	G64	1	1	0	1	-1
+pooled	cup	145	G1 G87 G3 G296	G296	4	2	4	2	0
+pooled	cup	146	G1 G87 G3 G296	G296	2	3	2	3	0
+pooled	secondary	146	G2	G64	6	13	2	10	-0.435897
+pooled	secondary	146	G75 G3 G2	G64	1	1	0	0	0
+pooled	secondary	147	G2	G64	1	4	1	3	0.25
+pooled	cup	147	G1 G87 G3 G296	G296	3	6	3	6	0
+pooled	secondary	148	G2	G64	5	3	2	3	-0.6
+pooled	cup	148	G1 G87 G3 G296	G296	1	6	1	4	0.333333
+pooled	cup	149	G63 G2 G296	G296	2	1	0	1	-1
+pooled	cup	149	G87 G3 G296 G296	G64	17	2	1	0	0.058824
+pooled	cup	149	G1 G87 G3 G296	G296	10	7	10	7	0
+pooled	secondary	149	G2	G64	2	9	2	7	0.222222
+pooled	cup	150	G87 G3 G296 G296	G64	8	1	2	0	0.25
+pooled	cup	150	G1 G87 G3 G296	G296	2	8	2	8	0
+pooled	secondary	150	G2	G64	2	15	1	9	-0.1
+pooled	secondary	150	G75 G3 G2	G64	1	1	0	0	0
+pooled	secondary	151	G2	G64	3	7	1	5	-0.380952
+pooled	cup	151	G1 G87 G3 G296	G296	4	14	4	14	0
+pooled	cup	152	G1 G87 G3 G296	G296	3	3	3	3	0
+pooled	secondary	152	G2	G64	2	3	0	3	-1
+pooled	cup	152	G63 G2 G296	G296	1	1	0	1	-1
+pooled	cup	153	G1 G87 G3 G296	G296	4	18	4	18	0
+pooled	secondary	153	G2	G64	5	8	2	5	-0.225
+pooled	cup	154	G87 G3 G296 G296	G64	9	1	6	0	0.666667
+pooled	cup	154	G1 G87 G3 G296	G296	4	8	4	8	0
+pooled	secondary	154	G87 G3 G2	G64	2	1	2	0	1
+pooled	secondary	154	G2	G64	7	9	2	4	-0.15873
+pooled	secondary	155	G87 G3 G2	G64	8	1	3	1	-0.625
+pooled	secondary	155	G2	G64	14	3	2	2	-0.52381
+pooled	cup	155	G87 G3 G2 G296	G64	3	1	2	1	-0.333333
+pooled	cup	155	G1 G87 G3 G296	G296	1	4	1	4	0
+pooled	cup	155	G63 G2 G296	G296	1	3	0	0	0
+pooled	secondary	157	G87 G3 G2	G64	1	1	0	1	-1
+pooled	secondary	157	G2	G64	7	12	1	6	-0.357143
+pooled	cup	157	G87 G3 G296 G296	G64	2	3	0	0	0
+pooled	cup	157	G75 G3 G296	G64	1	3	1	3	0
+pooled	cup	157	G87 G296 G296	G64	1	2	0	1	-0.5
+pooled	secondary	157	G75 G3 G2	G64	2	1	1	0	0.5
+pooled	secondary	162	G2	G64	2	6	0	3	-0.5
+pooled	cup	162	G1 G87 G3 G296	G296	6	1	6	1	0
+pooled	secondary	162	G75 G3 G2	G64	1	1	1	1	0
+pooled	secondary	169	G2	G64	5	1	2	1	-0.6
+pooled	secondary	170	G2	G64	17	1	10	1	-0.411765
+pooled	cup	170	G63 G2 G296	G296	1	1	0	0	0
+pooled	cup	172	G1 G87 G3 G296	G296	1	1	1	1	0
+pooled	cup	183	G87 G3 G296 G296	G64	17	6	7	1	0.245098
+pooled	cup	183	G1 G87 G3 G296	G296	22	5	19	5	-0.136364
+pooled	secondary	183	G2	G64	2	9	0	7	-0.777778
+pooled	cup	183	G87 G54 G3 G296 G296	G64	1	1	0	0	0
+pooled	cup	184	G1 G87 G3 G296	G296	8	1	8	1	0
+pooled	cup	184	G87 G3 G296 G296	G64	14	4	8	0	0.571429
+pooled	cup	184	G63 G2 G296	G296	3	1	0	0	0
+pooled	secondary	184	G2	G64	5	10	3	8	-0.2
+pooled	cup	184	G75 G3 G296	G64	1	1	0	1	-1
+pooled	secondary	185	G2	G64	7	7	0	6	-0.857143
+pooled	cup	185	G87 G3 G296 G296	G64	3	1	0	0	0
+pooled	cup	185	G1 G87 G3 G296	G296	1	1	1	1	0
+pooled	cup	186	G87 G3 G296 G296	G64	7	5	4	2	0.171429
+pooled	secondary	186	G2	G64	5	10	2	4	0.0
+pooled	cup	186	G63 G2 G296	G296	1	3	0	1	-0.333333
+pooled	secondary	186	G87 G3 G2	G64	3	2	0	0	0
+pooled	cup	186	G1 G87 G3 G296	G296	5	1	5	0	1
+pooled	cup	187	G87 G3 G296 G296	G64	8	3	5	1	0.291667
+pooled	secondary	187	G75	G64	1	1	0	1	-1
+pooled	secondary	187	G2	G64	3	5	0	2	-0.4
+pooled	cup	187	G63 G2 G296	G296	1	1	0	0	0
+pooled	cup	187	G75 G3 G296	G64	1	2	1	0	1
+pooled	secondary	188	G87	G64	10	1	0	0	0
+pooled	cup	188	G87 G3 G296 G296	G64	5	1	3	0	0.6
+pooled	secondary	188	G2	G64	3	3	0	1	-0.333333
+pooled	cup	189	G1 G87 G3 G296	G296	3	4	3	4	0
+pooled	secondary	189	G2	G64	6	5	3	2	0.1
+pooled	cup	189	G87 G3 G296 G296	G64	7	1	2	1	-0.714286
+pooled	cup	189	G87 G54 G3 G296 G296	G64	1	1	0	0	0
+pooled	secondary	190	G2	G64	10	9	3	7	-0.477778
+pooled	secondary	190	G87 G3 G2	G64	5	1	0	1	-1
+pooled	cup	190	G1 G87 G3 G296	G296	4	1	4	1	0
+pooled	cup	190	G87 G3 G296 G296	G64	3	1	3	1	0
+pooled	secondary	191	G2	G64	3	17	2	10	0.078431
+pooled	cup	191	G87 G3 G296 G296	G64	6	3	2	2	-0.333333
+pooled	cup	191	G1 G87 G3 G296	G296	2	1	2	1	0
+pooled	cup	191	G63 G2 G296	G296	1	1	0	0	0
+pooled	secondary	191	G87 G3 G2	G64	1	4	0	1	-0.25
+pooled	cup	192	G87 G54 G3 G296 G296	G64	2	1	2	1	0
+pooled	secondary	192	G2	G64	3	16	1	10	-0.291667
+pooled	cup	192	G1 G87 G3 G296	G296	11	3	9	3	-0.181818
+pooled	secondary	192	G87 G3 G2	G64	1	6	1	3	0.5
+pooled	cup	193	G75 G3 G296	G64	1	1	0	0	0
+pooled	secondary	193	G2	G64	6	12	6	7	0.416667
+pooled	cup	193	G1 G87 G3 G296	G296	6	18	6	18	0
+pooled	cup	194	G87 G3 G296 G296	G64	28	2	6	0	0.214286
+pooled	cup	194	G1 G87 G3 G296	G296	16	7	14	5	0.160714
+pooled	cup	194	G75 G3 G296	G64	2	1	0	1	-1
+pooled	cup	194	G63 G2 G296	G296	1	1	0	0	0
+pooled	cup	195	G1 G87 G3 G296	G296	20	4	20	4	0
+pooled	cup	195	G87 G3 G296 G296	G64	21	1	5	0	0.238095
+pooled	secondary	195	G2	G64	4	16	1	11	-0.4375
+pooled	cup	196	G1 G87 G3 G296	G296	10	2	10	2	0
+pooled	cup	196	G87 G3 G296 G296	G64	7	1	4	1	-0.428571
+pooled	cup	196	G63 G2 G296	G296	1	2	0	0	0
+pooled	cup	197	G1 G87 G3 G296	G296	4	2	4	2	0
+pooled	cup	197	G63 G2 G296	G296	2	2	0	0	0
+pooled	cup	197	G87 G3 G296 G296	G64	5	3	4	1	0.466667
+pooled	cup	197	G75 G3 G296	G64	2	1	1	0	0.5
+pooled	cup	197	G87 G3 G2 G296	G64	2	1	1	1	-0.5
+pooled	secondary	197	G2	G64	6	6	2	3	-0.166667
+pooled	secondary	197	G87 G3 G2	G64	3	1	1	1	-0.666667
+pooled	cup	198	G1 G87 G3 G296	G296	1	1	1	1	0
+pooled	cup	198	G87 G3 G296 G296	G64	9	1	3	1	-0.666667
+pooled	secondary	198	G2	G64	4	5	1	2	-0.15
+pooled	secondary	198	G87 G3 G2	G64	1	2	0	1	-0.5
+pooled	cup	199	G1 G87 G3 G296	G296	2	3	2	3	0
+pooled	cup	199	G87 G3 G2 G296	G64	6	2	4	0	0.666667
+pooled	secondary	199	G87 G3 G2	G64	2	3	2	0	1
+pooled	secondary	199	G2	G64	2	12	0	2	-0.166667
+pooled	cup	199	G63 G2 G296	G296	1	3	0	2	-0.666667
+pooled	secondary	200	G87 G3 G2	G64	2	6	1	5	-0.333333
+pooled	secondary	200	G2	G64	5	13	1	5	-0.184615
+pooled	secondary	201	G2	G64	12	5	2	2	-0.233333
+pooled	secondary	201	G87 G3 G2	G64	4	2	2	0	0.5
+pooled	cup	202	G87 G4 G296	G296	1	2	0	0	0
+pooled	cup	202	G1 G87 G3 G296	G296	2	3	2	3	0
+pooled	secondary	202	G2	G64	6	6	3	2	0.166667
+pooled	secondary	202	G87 G3 G2	G64	1	4	0	2	-0.5
+pooled	cup	203	G87 G3 G296 G296	G64	6	1	1	0	0.166667
+pooled	cup	203	G1 G87 G3 G296	G296	1	2	1	2	0
+pooled	secondary	203	G87 G3 G2	G64	1	4	0	2	-0.5
+pooled	secondary	203	G2	G64	5	12	3	3	0.35
+pooled	cup	203	G63 G2 G296	G296	2	3	0	0	0
+pooled	cup	203	G87 G54 G3 G296 G296	G64	1	1	0	0	0
+pooled	secondary	204	G87 G3 G2	G64	4	5	2	0	0.5
+pooled	secondary	204	G2	G64	12	10	2	3	-0.133333
+pooled	cup	204	G1 G87 G3 G296	G296	4	3	4	3	0
+pooled	cup	204	G75 G3 G296	G64	1	1	0	0	0
+pooled	cup	204	G63 G2 G296	G296	2	1	2	0	1
+pooled	secondary	205	G2	G64	6	18	1	15	-0.666667
+pooled	cup	205	G63 G2 G296	G296	3	4	0	0	0

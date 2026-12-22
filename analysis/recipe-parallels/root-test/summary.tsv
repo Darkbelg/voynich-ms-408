@@ -1,0 +1,11 @@
+layout	model	eligible_pairs	leading_hit	either_hit	wider_hit	max_covered	complete
+default	clear	147	1	2	17	1	0
+default	inclusive	138	1	2	17	1	0
+default	all_clear	111	1	2	17	1	0
+default	no_part_filter	132	1	2	17	1	0
+default	distinct	79	1	1	14	2	0
+variants	clear	45	0	1	1	1	0
+variants	inclusive	38	1	1	1	1	0
+variants	all_clear	14	0	0	0	0	0
+variants	no_part_filter	33	0	0	0	0	0
+variants	distinct	28	0	1	4	1	0

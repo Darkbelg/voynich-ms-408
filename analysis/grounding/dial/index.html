@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can the captions find their places? · Beinecke MS 408</title>
+<link rel="stylesheet" href="dial.css"></head>
+<body>
+<header><strong>MS 408 &nbsp; / &nbsp; ZODIAC</strong><nav><a href="../centres/index.html">Zodiac guide</a><a href="#blank">The empty gap</a><a href="README.md">Study notes</a></nav></header>
+<h1>Can the captions find their places?</h1>
+<p class="intro">Keep the captions in order and rotate their lengths around the figures. How often do the longest captions line up with the widest openings? The photograph stays fixed. The dark dots show the assigned lengths.</p>
+<div class="toolbar"><div class="select"><label for="ring">Ring</label><select id="ring"></select></div>
+<div class="select"><label for="unit">Count</label><select id="unit"><option value="n">Indexed shapes</option><option value="inks">Ink numbers</option></select></div>
+<label class="check"><input id="reverse" type="checkbox"> Reverse order</label>
+<label class="check" id="altbox" hidden><input id="alternate" type="checkbox"> One caption per gap</label></div>
+<main id="experiment">
+<div class="plate"><div id="map"><canvas id="page" width="1240" height="1240" aria-label="Photograph of the selected zodiac wheel"></canvas><div id="points"></div></div>
+<div class="platefoot"><span id="credit"></span><a id="raw" href="#">Open full scan ↗</a></div></div>
+<div class="side">
+<div class="panel">
+<div class="flex"><b id="alignment"></b><span id="rank"></span></div>
+<div class="commands"><button id="prev" aria-label="Rotate one step left">←</button><button id="next" aria-label="Rotate one step right">→</button><button id="best">Best fit</button><button id="reset">Original</button></div>
+<div class="legend"><span>Gap width</span><span id="countLabel">Shapes</span><small id="score"></small></div>
+<div id="bars" aria-label="Relative widths and assigned lengths"></div>
+<p class="small">The dashed line marks each series’ average. Click a pair of bars or a numbered dot to inspect a position.</p></div>
+<div class="panel" id="inspector">
+<div class="flex"><b id="selected"></b><a href="#" id="ink"></a></div>
+<canvas id="detail" width="1080" height="424" aria-label="Photographic detail of the assigned caption in its original setting"></canvas>
+<div id="signs"></div><div id="also" class="small"></div><div class="flex small"><span id="at"></span><span id="deg"></span></div>
+<p class="small" id="note"></p>
+</div></div>
+</main>
+<section id="results"><div class="eyebrow">13 rings &nbsp; / &nbsp; 137 intervals</div>
+<h2>How often did the original arrangement win?</h2>
+<p id="verdict"></p>
+<div id="summary"></div>
+<p class="small">Numbers give the rank of the manuscript arrangement among all rotations in the recorded order. The model uses only lengths and angles. Click a result to inspect it. Both sides of f73 were reserved for testing.</p>
+</section>
+<section id="blank">
+<div class="eyebrow">Gemini &nbsp; / &nbsp; f72r2 &nbsp; / &nbsp; middle ring</div>
+<h2>One opening looks empty</h2>
+<div class="split">
+<figure><a href="fold.png"><img src="gap.png" alt="Four figures around the ring turned upright. The two central people have no visible caption between them."></a>
+<figcaption><a href="../../parallel/index.html#130/0/130106001">▲◈✦◈✚</a><span>Open parchment</span><a href="../../parallel/index.html#130/0/130107001">▲■✚★</a></figcaption></figure>
+<div><p>Two independent readers saw short inscriptions in the gaps on either side. Both found the centre empty, with no clear sign of erasure. The hand at the right and the lines above and below are still visible.</p>
+<p>The remaining captions suggested gap 13. The real blank at gap 12 came second. The narrow opening could accommodate a short caption. Whether it ever had one remains open.</p>
+<p>When we removed each of 52 captions in turn on f73, the model found the missing position six times. Guessing would average four. These trials reuse four rings.</p>
+<button id="goBlank">Inspect gap 12 ↑</button> <a href="lost.tsv">All trials</a></div>
+</div></section>
+<section id="examples"><div class="eyebrow">An exception &nbsp; / &nbsp; f72r2</div>
+<h2>Nearly equal spaces, twice as much writing</h2>
+<div class="split" id="comparison">
+<figure><div class="flex"><b>Gemini · 25.78°</b><a href="../../parallel/index.html#130/0/130098001">Ink 130098001</a></div><canvas id="short" width="1000" height="500"></canvas><figcaption>▲ ■ ✦ □</figcaption></figure>
+<figure><div class="flex"><b>Gemini · 26.02°</b><a href="../../parallel/index.html#130/0/130109001">Ink 130109001</a></div><canvas id="long" width="1000" height="500"></canvas><figcaption>▲ ■ ✦ ◈ ✦ □ ★ ✚</figcaption></figure>
+<figure><div class="flex"><b>Red bull · 40.24°</b><a href="../../parallel/index.html#130/0/130051001">Ink 130051001</a></div><canvas id="bull" width="1000" height="500"></canvas><figcaption>▲ ■ ✦ ◈ ✦ □ ★ ✚</figcaption></figure>
+</div><p>The first two inscriptions have about the same room. The long one begins with a tall form that projects on both sides. A similar long sequence recurs beside the red bull. The figures there are much farther apart, yet the writing spans about the same distance. Check the <a href="room-gemini.png">Gemini positions</a> and <a href="../zodiac130/ink-b.md">earlier independent measurements</a> on cards 01, 09 and 02.</p>
+</section>
+<section><div class="eyebrow">A clue to ownership &nbsp; / &nbsp; f73v</div><h2>Look where the circle ends</h2>
+<div class="split"><figure><a href="open-a-134-top.jpg"><img src="heads.jpg" alt="Four figures in a row, with the final inscription extending beyond the last figure."></a><figcaption><a href="../../parallel/index.html#134/0/134029001">Inspect the final inscription</a></figcaption></figure>
+<div><p>In three open rows the writing extends to the right of the last figure, and no comparable caption precedes the first. On a closed ring I would start by pairing each figure with the writing immediately clockwise of it. The associated star or the space itself could be the subject.</p>
+<p>The two readers who classified 90 figures with the writing hidden found too few mixed cases to identify a caption for a hat, bent leg or clothing. Containers followed ring boundaries.</p>
+<a href="open-a.md">Top rows</a> · <a href="consensus.tsv">Figure observations</a> · <a href="previous.md">Earlier studies</a></div></div>
+</section>
+<footer>Yale University Library, Beinecke MS 408. Ordinary colour scans, rotated in the detail views. <a href="../sources.tsv">Sources and checksums</a> · <a href="gaps.tsv">Positions and symbols</a> · <a href="ranks.tsv">Every rotation</a> · <a href="transfer.tsv">Checks on f73</a> · <a href="README.md">Methods</a></footer>
+<script src="data.js"></script><script src="viewer.js"></script>
+</body></html>

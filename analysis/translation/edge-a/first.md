@@ -1,0 +1,7 @@
+# Independent observations at six ends
+
+The [notes](first.tsv) use the supplied starts and [locator boxes](boxes.tsv) only. I opened the definitions, both illustrated sheets and late guide with the full ordinary photographs. I previously saw scan 196 in a study of a different line around y2500 and recall no prior target answer. No report consulted.
+
+* f36v. The short penultimate line is to the right of foliage. The diagonal from above the first ring curves away to the plant. A narrow isolated inverted curl stands above the next low bar. Last ring follows a tall crossed form, oval and eye with descending diagonal. Below are a high hook, ring, two slants and bowl at left. The right end below stops early. The two selected groups differ in the left tip.
+* f104v. Long line with another line below on the left. At the left end the first descending stem abuts the following line. At right the final cups sit below a diagonal tail but clear of it. Two open cups at each end, joined at their bottoms only, and no free slants. Left tip differs between the two tall pairs.
+* f111v. Row below a star on the left, above a second star. Both ends are between lines of writing. A large unfilled eye on the line above the right end has fewer slants before it. In this row I count two free slants in each ending, but the left group is fainter. Both tall pairs have free left points. The returning tips appear open, especially at the left.

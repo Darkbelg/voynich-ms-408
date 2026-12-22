@@ -1,0 +1,78 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+3	300106	90	control	G87	G87	G87	firm match	1
+3	300106	91	target	?	[G63]	[G63]	tentative match	-
+3	300106	92	target	?	[G75]	[G75]	tentative match	-
+3	300107	93	target	?	?	?	both open	-
+3	300107	95	target	?	[G63]	[G63]	tentative match	-
+3	300107	96	target	?	G296	G296	firm match	-
+3	300107	97	target	?	[G63]	[G63]	tentative match	-
+3	300204	116	control	G3	G3	G3	firm match	1
+3	300204	118	target	?	[G8]	[G8]	tentative match	-
+3	300207	127	target	?	G8+[G9]	G8+[G63]	different	-
+3	300208	129	target	?	[G57]	[G57]	tentative match	-
+3	300212	137	target	?	?	?	both open	-
+3	300302	142	target	?	G296	G296	firm match	-
+3	300306	157	target	?	[G75]	[G75]	tentative match	-
+3	300309	166	target	?	[G75]	[G75]	tentative match	-
+3	300401	167	target	?	[G64]	[G64]	tentative match	-
+3	300402	171	target	?	G296+G296	G296+G296	firm match	-
+3	300403	175	target	?	[G296]	[G296]	tentative match	-
+3	300410	195	control	G87	[G87]	G87	tentative match	1
+3	300410	196	control	G3	G3	G3	firm match	1
+3	300410	197	target	?	G57+[G9]	G57+[G8]+[G9a]	different	-
+3	300507	216	target	?	[G87]+G8	[G296]+G8	different	-
+3	300507	217	control	G5	G5	G5	firm match	1
+3	300507	218	control	G75	G75	G75	firm match	1
+3	300606	236	target	?	?	?	both open	-
+3	300606	237	control	G63	[G63]	[G63]	tentative match	1
+3	300701	247	target	?	?	[G57]+?+[G296]+[G87]	different	-
+3	300706	266	target	?	[G87]	[G87]+G296	different	-
+3	300706	267	target	?	[G296]	G296	tentative match	-
+3	300708	272	target	?	?+[G296]	?+[G296]	tentative match	-
+3	300708	274	target	?	?	?	both open	-
+3	300708	275	target	?	[G63]	[G63]	tentative match	-
+3	300806	293	target	?	?	?	both open	-
+3	300904	311	target	?	G296	G296	firm match	-
+3	301001	328	target	?	[G3]	[G3]	tentative match	-
+3	301006	345	target	?	G57+?	G57+[G9a]	different	-
+3	301105	368	target	?	?	?	both open	-
+3	301105	370	control	G57	[G57]	[G57]	tentative match	1
+3	301105	371	target	?	[G8]+G8	[G8]+G8	tentative match	-
+3	301109	383	target	?	[G64]	[G64]	tentative match	-
+3	301208	404	target	?	?	?	both open	-
+3	301211	410	target	?	?	[G64]	different	-
+3	301310	439	target	?	?	?	both open	-
+3	301409	468	target	?	[G799]	[G799]	tentative match	-
+3	301504	481	target	?	[G296]	G296	tentative match	-
+3	301504	482	control	G87	G87	G87	firm match	1
+3	301609	526	target	?	[G296]	[G63]	different	-
+3	301707	547	target	?	[G87]	G296	different	-
+3	301901	577	target	?	[G296]	[G296]	tentative match	-
+3	301901	579	target	?	[G6]	[G7]	different	-
+3	301904	586	target	?	[G296]+G296	[G296]+G296	tentative match	-
+3	301904	587	control	G75	G75	G75	firm match	1
+3	301909	604	target	?	G296+G296	G296+G296	firm match	-
+3	301910	606	target	?	[G296]+[G296]	[G296]+[G296]	tentative match	-
+3	301911	611	target	?	?	?+[G63]	different	-
+3	302002	613	target	?	?	?	both open	-
+3	302007	626	control	G5	G5	G5	firm match	1
+3	302007	627	target	?	[G296]	G296	tentative match	-
+3	302010	636	target	?	[G296]	[G296]	tentative match	-
+3	302107	658	target	?	?	?	both open	-
+3	302201	672	target	?	[G296]+[G296]	G296+[G296]	tentative match	-
+3	302201	673	control	G57	[G57]	[G57]	tentative match	1
+3	302202	676	target	?	?	[G296]+?	different	-
+3	302205	685	target	?	G296	[G296]	tentative match	-
+3	302207	692	target	?	?	[G3]	different	-
+3	302207	694	control	G87	G87	G87	firm match	1
+3	302208	696	target	?	[G3]	[G3]	tentative match	-
+3	302208	697	target	?	?	[G57]+?	different	-
+3	302209	701	target	?	?	?	both open	-
+3	302305	718	target	?	[G296]	G296	tentative match	-
+3	302305	719	control	G75	G75	G75	firm match	1
+3	302306	721	target	?	G296+G296	G296+G296	firm match	-
+3	302307	723	target	?	?	?	both open	-
+3	302307	725	target	?	G296+G296	G296+G296	firm match	-
+3	302307	726	control	G75	[G75]	[G75]	tentative match	1
+3	302403	740	target	?	?	?	both open	-
+3	302403	741	target	?	?	?	both open	-

@@ -1,0 +1,13 @@
+sample	target	training	tested	first	second	both	all
+development	entry	entry	84	8	12	0	0
+development	entry	wrap	84	14	43	1	0
+development	inside	entry	3740	169	729	9	0
+development	inside	wrap	3740	1655	2049	54	0
+development	wrap	entry	911	53	169	2	0
+development	wrap	wrap	911	398	535	20	0
+reserve	entry	entry	8	0	2	0	0
+reserve	entry	wrap	8	0	4	0	0
+reserve	inside	entry	783	37	164	0	0
+reserve	inside	wrap	783	390	474	20	0
+reserve	wrap	entry	185	12	56	0	0
+reserve	wrap	wrap	185	90	129	5	0

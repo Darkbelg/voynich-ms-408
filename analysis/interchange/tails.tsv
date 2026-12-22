@@ -1,0 +1,25 @@
+mode	scope	restriction	X_next	X_count	X_rate	Y_next	Y_count	Y_rate	higher	lower	tie
+book	terminal	other	3146	11120	0.28291	319	4209	0.07579	136	36	14
+book	terminal	same base	11	50	0.22	80	1063	0.07526	9	9	13
+book	terminal	same scan and base	0	4	0.0	1	24	0.04167	0	1	3
+book	terminal	length 7	226	732	0.30874	44	470	0.09362	53	10	24
+book	tail	other	1702	4783	0.35584	206	2579	0.07988	110	25	38
+book	tail	same base	924	2503	0.36916	113	1464	0.07719	88	14	35
+book	tail	same scan and base	27	77	0.35065	9	49	0.18367	14	5	11
+book	tail	length 7	167	482	0.34647	32	308	0.1039	41	7	15
+clear	terminal	other	668	2213	0.30185	79	994	0.07948	75	11	31
+clear	terminal	same base	0	4	0.0	17	231	0.07359	0	0	3
+clear	terminal	same scan and base	0	2	0.0	0	13	0.0	0	0	2
+clear	terminal	length 7	54	200	0.27	16	129	0.12403	13	5	10
+clear	tail	other	350	913	0.38335	54	641	0.08424	51	5	25
+clear	tail	same base	80	205	0.39024	20	211	0.09479	24	3	14
+clear	tail	same scan and base	5	12	0.41667	2	8	0.25	4	1	1
+clear	tail	length 7	38	126	0.30159	11	77	0.14286	11	4	7
+join	terminal	other	1241	4653	0.26671	140	1961	0.07139	106	20	38
+join	terminal	same base	1	6	0.16667	22	306	0.0719	0	0	5
+join	terminal	same scan and base	0	2	0.0	0	13	0.0	0	0	2
+join	terminal	length 7	104	419	0.24821	20	236	0.08475	27	9	26
+join	tail	other	645	1923	0.33541	97	1264	0.07674	77	12	38
+join	tail	same base	114	331	0.34441	27	320	0.08438	35	7	20
+join	tail	same scan and base	5	14	0.35714	3	10	0.3	4	2	2
+join	tail	length 7	69	227	0.30396	14	152	0.09211	20	4	15

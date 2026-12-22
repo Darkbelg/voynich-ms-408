@@ -1,0 +1,340 @@
+I read down the left then down the right. Where the first linked curves are absent I left field 2 unknown. I excluded the low curved foot on the right of the crossed pair from field 6 and counted further open curves. I followed strokes past the red tick levels, including high projections and the ends of falls. Notes flag selected overlaps and ambiguous cases.
+
+- 1.2 Thin faded fall, faint high loops.
+- 1.3 Very faint high right bulge. A low curve touches the preceding foot.
+- 1.5 Low bar pale through the middle.
+- 1.7 A second falling head lies to the right outside the ticks.
+- 1.11, 1.13, 1.16 High heads extend above the ticks.
+- 1.17 Green paint enters from the right, fall obscured.
+- 1.19 Dark packed curves right of the shafts.
+- 1.20 Stroke from above comes down to the opening.
+
+- 2.1 Small detached raised hook. Fall from above touches left shaft.
+- 2.2–7, 2.10–16 High heads above tick line. Several thin falls descend below lower ticks.
+- 2.8 Left foot darkly filled.
+- 2.12 Break in low stroke before left shaft.
+- 2.15 Lower row almost touches right foot.
+- 2.17 Filled, sharply pointed right head.
+- 2.19 Only slight swelling on left.
+- 2.20 Adjacent descending stroke at right head from above.
+
+- 3.1 Detached raised hook.
+- 3.2, 3.4–5, 3.9–20 Ticks cut into high heads or falls.
+- 3.6 Thin strokes appear doubled at right shaft and under final head.
+- 3.7 Fine near-vertical above opening near fall from above.
+- 3.9 Additional angular head with long vertical fall and another oval between first oval and crossed pair.
+- 3.10–11 Falls from above toward high heads or opening.
+- 3.17, 3.20 Left high head nearly joins row above.
+- 3.18 Tiny detached raised hook.
+- 3.19 Fall from above down to low left curve.
+
+- 4.1–20 Most high heads and several ends of falls cross tick levels.
+- 4.3, 4.7 Vertical from above just over leftmost curve.
+- 4.4, 4.6 Small detached raised hook.
+- 4.8 Slight left bump, no clear outward head.
+- 4.11 Faint right edge at ticks, top of lower pair enters from below.
+- 4.13 Large detached arch. Neighbouring low bar extends left almost to ticks.
+- 4.16 Low curve separated from left shaft, faint across middle.
+- 4.19 Drawing cuts across right head and approaches fall.
+
+- 5.1–2, 5.4–10, 5.12–14, 5.16–18, 5.20 High heads above tick level.
+- 5.1 Fall meets scalloped outline.
+- 5.2 Right head filled.
+- 5.3 Fall from above joins left high head. Green outline in window.
+- 5.5, 5.9 Vertical from above toward left high head or low bar.
+- 5.10 Right foot unusually broad and filled.
+- 5.11 Oval then additional marked linked curves then falling head.
+- 5.13–14 Detached marks.
+- 5.15 Two small turns tight against left foot and next row. No clear fall.
+- 5.16 Pointed oval.
+- 5.17 Thin raised loop, shaft from below reaches right foot.
+- 5.19 First fall followed inside window by another raised pair of low curves and a second falling head. High left projection faint.
+
+- 6.1 Right low return appears closed against final head.
+- 6.2, 6.4–6, 6.8–11, 6.13, 6.15, 6.18 Ticks cut into upper heads.
+- 6.3 Oval and isolated rising curl followed by another linked pair of curves before fall.
+- 6.4, 6.6 Heads from below nearly touch shafts.
+- 6.8–9 Low bar fades at right shaft. Very short or faint fall at 6.9.
+- 6.10 Right high head merges with row above. Faint end.
+- 6.13 Fall from above over opening.
+- 6.14 Small detached hook.
+- 6.17 Darkly filled heads and feet. Fall from above almost meets final head.
+- 6.18 Fall reaches pair below.
+- 6.19–20 Low strokes broken among drawing lines and speckling. At 6.19 long line through end may belong to plant.
+
+- 7.1 Fall from above into opening, right high projection touches upper ink. Green paint at right.
+- 7.3–4 Right head reaches ink above.
+- 7.6 Filled right high head.
+- 7.7–8 Greenish ground, faint ends. Lower pair enters from below.
+- 7.9 Heads from below at opening.
+- 7.10 Drawing enters at upper right.
+- 7.12 End head and fall separated by a little space.
+- 7.14–15, 7.17–19 High heads at or above ticks.
+- 7.16 Fall near plant.
+- 7.17 Raised hook above the low strokes to the right of shafts.
+- 7.18 Fall reaches head below.
+- 7.19 Faint low bar, unclear if reaches left curve.
+- 7.20 Tiny detached mark above opening. Very high uneven link.
+
+- 8.1–2, 8.7, 8.17, 8.20 Falls from above over opening.
+- 8.3, 8.8 Small detached marks.
+- 8.4 Fall meets dark spot below.
+- 8.5 Left portion of low bar indistinct, dark patch on right shaft. Drawing enters from right.
+- 8.6 End of fall from above touches high head.
+- 8.7 Vertical through right foot from above.
+- 8.8 Angular oval, descending line near its right edge.
+- 8.9 Diagonal through right head from above.
+- 8.10–12, 8.15–20 Ticks at or below high heads.
+- 8.18 Fall reaches bar below.
+- 8.19 Low horizontal starts near left shaft, slight bump high at left.
+- 8.20 Very faint low horizontal.
+
+- 9.1 Vertical over opening and slanted stroke toward high link from above.
+- 9.2 Left foot looks nearly closed against shaft.
+- 9.3 Small raised hook. Oval open-looking at top, dark contact. Lower head reaches shafts.
+- 9.4 Raised hook, break after right shaft.
+- 9.5 Right high head touches ink above. Tiny slim extra turn.
+- 9.6–8, 9.13–14, 9.17–18 Ticks at or below high heads.
+- 9.7 Two curves share low bar at right.
+- 9.9 Long fall from above across opening.
+- 9.10 Faint thin link and fall nearly meeting fall from above.
+- 9.11 Falls from above around opening.
+- 9.12 Faint opening over lower head.
+- 9.14 Very pale, lower head touches fall.
+- 9.16 Prior oval outside left edge, higher fall inside. Gap before left shaft.
+- 9.17, 9.19 Small curve before shaft nearly detached.
+- 9.20 Both curves under shared bar. Fall at head below.
+
+- 10.1 Dark right high head beside fall from above.
+- 10.2, 10.7, 10.13–14 Falls from above over opening.
+- 10.3 Both feet and right head darkly filled.
+- 10.5 Long crooked raised stroke between first two low turns. Unclear common top. Vertical from above touches high head.
+- 10.6 Very faint raised hook. Fall touches head below.
+- 10.9 Opening and end both faded.
+- 10.10 Right high head touches ink above, fall on head below.
+- 10.11–17, 10.19–20 High heads above tick line.
+- 10.12 Vertical from above through right foot.
+- 10.13 Vertical from above into high bar.
+- 10.15–16 Right high head touches upper oval. At 10.16 fall meets shaft below.
+- 10.18 Head from below near raised opening.
+- 10.19 Tiny raised slash, faded ending, high link against upper row.
+
+- 11.1 Faint arch above opening and pale end.
+- 11.2 Last curve before shafts could be nearly closed. End meets head below.
+- 11.3 Right high loop meets fall from above.
+- 11.4 Near oval has pale gap at top. Faded high right projection.
+- 11.6–7, 11.9–10 High heads above tick level.
+- 11.7 Speck just left of first foot.
+- 11.8 Two compact additional curves each side.
+- 11.9 Fall meets high head below.
+- 11.11 Outline strokes at edges.
+- 11.12 Figure and green paint in left edge.
+- 11.14, 11.20 Vertical from above over opening.
+- 11.15, 11.20 Fall from above touches dark high head.
+- 11.16 Tiny detached short mark.
+- 11.18 Right high loop against upper row.
+- 11.19 Final head near fall from above.
+
+- 12.2 Inside ticks beyond first fall, oblique with raised curl, oval and additional tall descending hook. Vertical from above through high right head.
+- 12.3, 12.19 Fall from above almost meets final fall.
+- 12.4 Vertical from above over extra curve. Dark closure against the left shaft.
+- 12.5 Fall from above joins right high head, vertical over final low head.
+- 12.6–7 Fall from above nearly touches low row.
+- 12.8–9 Vertical from above over left part. Diagonal from above touches high head at 12.8.
+- 12.10, 12.13–15, 12.18, 12.20 Falls reach row below.
+- 12.11 Vertical enters left edge.
+- 12.12 High head meets upper bar, fall reaches high head below.
+- 12.13 Leftmost foot meets fall from above.
+- 12.16 Raised mark faint.
+- 12.17 Upper fall reaches final head.
+- 12.20 Diagonal reaches raised mark. High right head joined to long curl.
+
+- 13.1 Both ends of right shaft region near neighbouring rows.
+- 13.2 Upper fall enters high head.
+- 13.3 Upper vertical above opening. Low stroke ends at right shaft, uncertain whether continues to following curve.
+- 13.4 Dark compressed end touches lower head.
+- 13.5 High heads very close to row above.
+- 13.6 Upper vertical near right head.
+- 13.7 Small dark curve separated from left shaft. Lower head reaches first curve. Fall meets curl below.
+- 13.8–9 Fall reaches high head below.
+- 13.10 Low bar weak just left of shafts, upper fall near right head.
+- 13.12 Upper vertical on high link. Fall reaches head below.
+- 13.13, 13.18–19 Upper fall reaches opening.
+- 13.15 Vertical from above over opening, upper fall joins final head.
+- 13.16 Upper fall through high right head.
+- 13.17, 13.20 Falls reach row below.
+- 13.18 Vertical enters left foot of second pair and fall from above joins end.
+- 13.19 Filled right high head against row above.
+
+- 14.1 Upper fall runs toward final head. End reaches lower head.
+- 14.2 Tall detached loop. Small inward hook on left shaft.
+- 14.3 Upper vertical above first curve and separate small hook.
+- 14.5 Fall reaches oval below.
+- 14.6 Dark high right head.
+- 14.7 Upper vertical left of opening, fall at curl below.
+- 14.8 Diagonal from above to opening.
+- 14.9 Upper fall merges with right head.
+- 14.10 Detached raised hook over two curves. Common top interrupted, left high head open.
+- 14.11–13 Diagonals or falls from above near right head or opening.
+- 14.14 Dark opening. Fall meets oval below.
+- 14.15 Pale low bar. Vertical above between opening feet.
+- 14.16 High heads close to row above, shafts nearly touch lower heads.
+- 14.17 Upper fall reaches mark over opening, another reaches high link.
+- 14.18 Upper fall meets high head. Vertical at right tick. Fall meets lower row.
+- 14.19 High right head joined to upper ink.
+- 14.20 Upper vertical inside left edge.
+
+- 15.1 High left head near upper vertical over shafts, separate vertical above opening.
+- 15.2 Dark left foot. Upper fall near opening.
+- 15.3 Upper vertical into opening. Fall reaches curl below.
+- 15.4 Small dark raised head beside fall from above. Right high head touches upper vertical.
+- 15.5, 15.7 Upper fall touches right head.
+- 15.6 Thin low bar.
+- 15.8 Upper vertical over opening, upper fall near high right head.
+- 15.9 Upper fall almost meets final head.
+- 15.10 Faint open high right loop.
+- 15.11–12, 15.17, 15.19 Vertical from above reaches opening or extra curve. At 15.12 another distinct raised hook at left.
+- 15.13 Detached hook and filled feet. Fall reaches lower pair.
+- 15.14 Upper fall meets final head. Fall touches lower ink.
+- 15.15–16 Diagonal from above near high heads.
+- 15.18 Detached hook, dark right high head.
+- 15.20 High right head joined to upper ink. Long vertical at right inside ticks from higher row.
+
+- 16.1 Upper vertical into right head and fall over opening.
+- 16.2 Light raised hook. Fall reaches oval below.
+- 16.4 Upper fall joins left shaft and vertical reaches right low return from above. Its underside touches pair below.
+- 16.5 Lower head enters from left. Upper vertical reaches extra curve, upper fall joins final head.
+- 16.6 Two open turns running into filled foot.
+- 16.7 Fall reaches lower head.
+- 16.8 Raised mark near upper diagonal. Dark ground near end.
+- 16.9 Both high heads merge into row above. Tight rightward curves.
+- 16.10 Upper fall meets high right head. Pair from below nearly touches opening.
+- 16.11 Detached mark, lower head near low foot.
+- 16.12 Vertical from above at right high head.
+- 16.14 Upper fall into high right head.
+- 16.15 Upper fall joins final head. Pair below touches shafts.
+- 16.16 Vertical above first foot distinct from raised hook. Low bar extends across extra turn.
+- 16.17 Thin high link.
+- 16.18 Dark raised head, upper fall joins end, high head below reaches fall.
+- 16.19 Short dark foot and additional pale curve.
+- 16.20 Break at left shaft.
+
+- 17.1 Fall reaches row below.
+- 17.2 Upper vertical above opening. Upper fall joins high head. Pair from below touches shafts.
+- 17.3 Detached raised mark. Lower head reaches left foot.
+- 17.4 Upper fall touches extra curve, high right head meets curl above. Lower head touches opening.
+- 17.5, 17.6 Faint low bar, short right end.
+- 17.7 Upper fall over opening. Long slant to high link, vertical from above near right head, fall meets ink below.
+- 17.8 Small pale hook, high left side faint.
+- 17.9 End against next row, tight right turns.
+- 17.10 Dark raised patch. Opening and bar faint.
+- 17.11 Upper strokes at high heads. Lower pair at oval, curl at fall.
+- 17.12 Vertical from above over right foot.
+- 17.14–15 Lower heads at left tick level. Upper diagonal at high link, vertical enters right edge at 17.15.
+- 17.17 Detached raised hook. Fall from above touches high head.
+- 17.18 Low line extends left beyond tick. High head close to row above.
+- 17.19 Upper vertical reaches high head.
+- 17.20 Filled right head near coloured drawing.
+
+- 18.1 Oval then extra open curve with raised hook after right shaft. Fall reaches head below.
+- 18.2 Final head against lower loop.
+- 18.3 Two right turns beneath one long stroke.
+- 18.4 Detached raised stroke.
+- 18.5 Filled left foot and high right head.
+- 18.6 Small pale opening and faint fall.
+- 18.7 Very faint possible common top.
+- 18.8 Filled high head touches upper vertical. Lower head reaches opening.
+- 18.9 Upper vertical over opening.
+- 18.10 Faint end and row below in window.
+- 18.11 Low bar runs into fall with small tucked curve below, no distinct separate head. Pair from below inside ticks.
+- 18.12 Raised dark spot. High head touches upper shaft.
+- 18.13 Small dark right projection.
+- 18.14 Left projection meets upper row.
+- 18.16 High right head at upper vertical.
+- 18.17 Oval then extra curve with raised zigzag and speck above. Lower high head at left foot.
+- 18.18 Filled left high head.
+- 18.19 Dark dot inside end head near lower pair.
+- 18.20 Shaft over outline from below, high head near upper low curve.
+
+- 19.2 Right head near upper shaft. Fall from above through end.
+- 19.3 Diagonal from above touches extra turn.
+- 19.4 End faded, final head unclear.
+- 19.5 Upper vertical at first foot. Right high head touches upper row, fall reaches pair below.
+- 19.6 Right head at upper diagonal and end touches lower ink.
+- 19.7 Shafts very close. Two small bumps beneath right bar.
+- 19.8 Detached hook, two feet under right bar. Green drawing at end.
+- 19.9 Long low bar to a further left curve. Only two low curves on left including left foot. Two compact turns at right.
+- 19.10 Dark bulge after open turn, top closure unclear.
+- 19.11 Vertical from above over right foot.
+- 19.12–13 Near oval open beside slant. Dark angled foot. Vertical from above over link at 19.13.
+- 19.14 Fall reaches row below.
+- 19.15, 19.19–20 Upper fall joins right head.
+- 19.17 Upper vertical left of distinct raised mark. Tight curves at left foot.
+- 19.18 Gap at left foot.
+
+- 20.1, 20.3, 20.17, 20.20 Detached raised marks.
+- 20.2 Upper fall near opening.
+- 20.3 Upper fall in right of ticks.
+- 20.4 Upper diagonal to left.
+- 20.5 Small dot above opening near second curve.
+- 20.6 Tight oval after extra curve. Slant from above to right bar.
+- 20.7 Upper vertical over opening, lower head touches it from below, diagonal near right high loop.
+- 20.9 Slant from upper row joins high head. Fall touches next row.
+- 20.10 Vertical from above over opening.
+- 20.11 Broad dark right return beside small additional hook. Lower head reaches opening.
+- 20.12 Tight sequence after shafts, middle curve nearly closed.
+- 20.13 Upper vertical beside raised hook.
+- 20.14 Narrow gap in left section of low bar.
+- 20.15 Upper vertical to opening, fall meets high head below.
+- 20.16 Left foot nearly closed against shaft.
+- 20.19 Pair from below meets low left foot.
+
+- 21.1 Upper fall near right bar, fall reaches row below.
+- 21.2 Diagonal reaches right head.
+- 21.3 Vertical reaches final head.
+- 21.4 Dark filled high left head. Fall almost meets next pair.
+- 21.5 Small spur against high left shaft.
+- 21.7 Filled left foot. Upper fall near right head.
+- 21.8 Vertical reaches opening, upper fall meets final head.
+- 21.9 Upper fall reaches high head. Bar extends over extra short stem at left. Small downward spur under right return.
+- 21.10 Rough ink between opening and shaft.
+- 21.11 Lower pair near opening.
+- 21.12 Small dot near final head.
+- 21.13 Upper vertical at left foot.
+- 21.14 Lower shaft against first foot, upper fall toward raised mark, upper vertical through high head. Fall meets lower bar.
+- 21.15 Filled left foot. Fall meets lower bar.
+- 21.16 Upper vertical above opening, upper fall near final head.
+- 21.17 Lower head at left tick and upper fall near right return.
+- 21.18 Vertical from above at right edge.
+- 21.19 Upper vertical and falling hook near end.
+- 21.20 High heads just below long horizontal across page.
+
+- 22.1 Upper oval touches right head.
+- 22.2 Two compact turns after shaft, upper heads above tick level.
+- 22.3 Vertical inside left ticks, another at final head. Near oval open at top, upper fall to high link.
+- 22.4 Broad filled right foot.
+- 22.5 Upper vertical onto opening and high right head meets curl. Fall meets lower row.
+- 22.6 Upper fall at final head.
+- 22.7 Upper vertical over oval. Tiny left spur, no clear head.
+- 22.8 Upper fall reaches opening.
+- 22.9 Lower head near fall.
+- 22.10 Diagonal at high head.
+- 22.11 Filled final head. Lower heads at both edges.
+- 22.13 Very cramped low right turn, fall reaches row below.
+- 22.14 Upper vertical to opening, heavy blot around right shaft.
+- 22.15 Upper fall near end.
+- 22.16 Faded right edge.
+- 22.17 Vertical from above over final head.
+- 22.18 Detached hook. Lower head reaches tick.
+- 22.20 Upper fall to high link and long diagonal in window.
+
+- 23.1 Vertical over opening and heads from below in ticks.
+- 23.2–3 Appear to show same ink at different tick positions. Diagonal near right head.
+- 23.4 Upper fall reaches end.
+- 23.6 Upper diagonal near high head.
+- 23.7 Fall reaches lower curl.
+- 23.8 Upper fall joins filled raised head.
+- 23.9 Lower curl near opening. Upper fall nearly touches right foot.
+- 23.10 Dark pooled ink under shafts.
+- 23.11 Upper vertical immediately left of opening.
+- 23.12 Upper diagonal joins right head.

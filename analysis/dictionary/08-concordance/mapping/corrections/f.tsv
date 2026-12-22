@@ -1,0 +1,561 @@
+scan	action	x0	y0	x1	y1	turn	visible	caution
+121	remove	106	1369	200	2029	0	False gutter rectangles	Unwritten
+121	remove	4814	1283	4926	1674	0	Black edge outer right	Off page
+121	remove	2649	354	3377	480	0	Striped outer border high left	Guide marks
+121	remove	3414	254	3914	323	0	Striped border top	Guide marks
+121	remove	4009	2503	4174	2623	0	Outer striping	Guide marks
+121	remove	2929	2580	3231	2674	0	Striping below red row	Guide marks
+121	remove	3249	2631	3366	2689	0	Striping below red row	Guide marks
+121	remove	2059	131	2203	231	0	Dark top numeral over left	Draft centre in redrawn area
+121	remove	2136	3487	2297	3608	0	Two dark parts low left panel beside fold	Draft centre in redrawn area
+121	remove	360	1966	449	2143	90	Inner west track turns to southwest	Draft centre in redrawn area
+121	remove	360	1603	429	2046	90	Inner track on west side of left wheel	Draft centre in redrawn area
+121	remove	1543	1117	1686	1303	270	Short tower on ray upper right of left wheel	Draft centre in redrawn area
+121	remove	1849	1414	2020	1594	270	Nearly vertical string beside green smear	Draft centre in redrawn area
+121	remove	4367	159	4418	231	0	Small loop and low curve top right panel	Draft centre in redrawn area
+121	remove	2705	1474	2795	1810	90	Pale outer line of west sector directly left of stain	Draft centre in redrawn area
+121	remove	2769	1477	2851	1785	90	Next pale sector line	Draft centre in redrawn area
+121	remove	2915	1618	2972	1726	90	Trace below stain	Draft centre in redrawn area
+121	remove	3029	1303	3111	1429	90	Inner label west of star	Draft centre in redrawn area
+121	add	2059	131	2203	231	0	Dark top numeral over left	Separate foliation
+121	add	2136	3487	2297	3608	0	Two dark parts low left panel beside fold	Distinct hand possible
+121	add	4367	159	4418	231	0	Small loop and low curve top right panel	Faint possible panel mark
+121	add	2705	1474	2795	1810	90	Pale outer line of west sector directly left of stain	Boundaries unclear
+121	add	2769	1477	2851	1785	90	Next pale sector line	Slight angle
+121	add	2828	1472	2910	1738	90	Line at left of stain	Faint
+121	add	2915	1618	2972	1726	90	Trace below stain	Could be partial
+121	add	360	1603	429	2046	90	Inner track on west side of left wheel	Close to second track
+121	add	360	1966	449	2143	90	Inner west track turns to southwest	Close to second track
+121	add	1543	1117	1686	1303	270	Short tower on ray upper right of left wheel	Part lost by star
+121	add	1849	1414	2020	1594	270	Nearly vertical string beside green smear	Radial orientation uncertain
+121	add	2960	1260	3049	1437	90	Left inner crescent label to right of red patch	Touches ray
+121	add	3029	1303	3111	1429	90	Inner label west of star	Faint
+121	add	3546	1240	3649	1357	270	Inner label east upper	Pale
+121	add	2717	2897	2880	2969	0	Faint first group lowest line at right	Nearly lost
+121	note	2543	289	4840	2991	0	Left dense tracks and spoke labels mostly found. Upper headings and right lower lines covered. Added pale sector and isolated inner marks.	Right red perimeter broken and hatch joins remain. Left crowded tracks overlap at diagonals. Right sector grouping partial near stain and fold.
+122	remove	2603	244	4846	2851	0	Proposed boxes along right diagram	Redrawn between decorative divisions
+122	remove	2538	1964	2628	2118	0	Decorative cross	First frame 
+122	remove	2164	128	2379	208	0	Faint horizontal string above upper right heads of left page	Draft centre in redrawn area
+122	remove	2167	2418	2403	2518	0	Tall looped opening below right of left circle	Draft centre in redrawn area
+122	remove	210	1126	303	1679	90	Faint gutter line outer	Draft centre in redrawn area
+122	remove	287	1044	387	1685	90	Faint gutter line inner	Draft centre in redrawn area
+122	remove	1779	710	2033	982	180	Faint diagonal label upper right of left circle	Draft centre in redrawn area
+122	remove	4951	197	5018	285	0	Small angled loop on next page	Draft centre in redrawn area
+122	add	2164	128	2379	208	0	Faint horizontal string above upper right heads of left page	Near top fold
+122	add	2167	2418	2403	2518	0	Tall looped opening below right of left circle	Adjacent to heads
+122	add	210	1126	303	1679	90	Faint gutter line outer	Wrinkle across strokes
+122	add	287	1044	387	1685	90	Faint gutter line inner	Runs close to circle edge
+122	add	4951	197	5018	285	0	Small angled loop on next page	Possible panel mark
+122	add	1779	710	2033	982	180	Faint diagonal label upper right of left circle	Two draft rectangles coincide
+122	add	2667	1200	2997	1377	0	West ray outer	Break amid curves
+122	add	3015	1318	3246	1464	0	West ray inner	Close to tip
+122	add	2874	838	3177	1103	0	Northwest low ray outer	Oblique
+122	add	3177	1085	3359	1241	0	Northwest low ray inner	Touches tip
+122	add	3256	685	3359	867	270	Northwest short outer	Faint
+122	add	3310	890	3462	1162	270	Northwest short inner	Tall form
+122	add	3513	577	3626	823	270	Near north outer left	Faint
+122	add	3541	849	3644	1087	270	Near north inner left	Faint
+122	add	3841	395	3997	679	90	Near north outer right	Small gap
+122	add	3721	692	3913	1092	90	Near north inner right	Tall lower forms
+122	add	4064	710	4246	936	90	Northeast higher outer	Pale
+122	add	3908	946	4085	1154	90	Northeast higher inner	Pale
+122	add	4326	879	4644	1141	0	Northeast lower outer	Two groups possible
+122	add	4113	1092	4359	1277	0	Northeast lower inner	Crosses ray
+122	add	4103	1426	4290	1536	0	East ray first	Short
+122	add	4290	1423	4526	1544	0	East ray second	Tall
+122	add	4521	1459	4638	1549	0	East ray third	Low arches
+122	add	4633	1469	4795	1554	0	East ray end	Below star
+122	add	4105	1636	4249	1749	0	Southeast top first	Near dot
+122	add	4244	1708	4472	1803	0	Southeast top second	Small forms
+122	add	4479	1744	4751	1918	0	Southeast top last	Raised strokes by star
+122	add	4046	1797	4223	1972	0	Southeast second first	Tall
+122	add	4192	1954	4528	2267	0	Southeast second last	Oblique
+122	add	3890	1913	4041	2062	0	Southeast third first	Near face
+122	add	4000	2062	4126	2244	0	Southeast third second	Tall form
+122	add	4095	2244	4269	2492	0	Southeast third last	Slanted
+122	add	3751	2003	3862	2205	270	South right upper	Pale
+122	add	3782	2197	3918	2654	270	South right lower	Near star
+122	add	3523	1992	3626	2244	270	South left upper	Tall
+122	add	3446	2246	3554	2505	270	South left middle	Tall
+122	add	3387	2497	3497	2656	270	South left lower	Faint
+122	add	3372	1908	3464	2062	270	Southwest first upper	Short
+122	add	3269	2056	3405	2246	270	Southwest first middle	Near green star
+122	add	3138	2236	3295	2408	270	Southwest first lower	Faint
+122	add	3097	1826	3349	2062	180	Southwest second inner	Diagonal
+122	add	2818	2054	3095	2310	180	Southwest second outer	Near compartment
+122	add	3041	1677	3297	1813	180	Southwest third inner	Near star
+122	add	2828	1790	3026	1915	180	Southwest third outer	Faint
+122	add	2897	1554	3244	1700	180	Southwest uppermost	Short
+122	add	4641	821	4792	1069	270	Upper right perimeter compartment	Within box
+122	add	2756	603	2938	818	0	Northwest outer curved compartment	Near diagonal end
+122	add	2992	367	3236	585	0	Next upper compartment	Near upright bars
+122	add	3428	262	3636	379	0	Left of north	Near crossed bracket
+122	add	3862	277	4138	433	0	Right of north	Near crossed bracket
+122	add	4269	433	4503	654	0	Second clockwise compartment	Diagonal
+122	add	4592	2085	4767	2310	180	Southeast perimeter	Near edge
+122	add	4244	2400	4492	2659	180	Second southeast	Slanted
+122	add	3808	2669	4046	2813	180	South right	Outer track
+122	add	3331	2677	3587	2841	180	South left	Tall stroke
+122	add	2903	2456	3159	2659	180	Southwest second	Pale
+122	add	2621	2067	2800	2310	180	Southwest first	Pale
+122	note	2564	233	4823	2846	0	Left stems, peripheral lines, corner and square labels present. Replaced star-heavy radial proposals including perimeter compartments.	Quarter-turns approximate on sloping lines. Compartment divisions excluded as drawings. Some radial endings touch rays.
+123	remove	1017	563	1329	769	0	Face and curled border	Illustration
+123	remove	2237	2323	2343	2423	0	Spot at border	Stray ink
+123	remove	5129	817	5771	1557	0	Northwest mixed star boxes	Replaced
+123	remove	6243	1086	6909	1686	0	Northeast mixed star boxes	Replaced
+123	remove	4857	1923	5671	2420	0	Southwest mixed star boxes	Replaced
+123	remove	5903	2140	6029	2974	0	South stars	Drawing
+123	remove	6037	2260	6457	2814	0	Southeast stars	Drawing
+123	remove	6503	2100	6577	2200	0	Star point by label	Drawing
+123	remove	0	1580	46	1660	270	Few red strokes at edge	Draft centre in redrawn area
+123	remove	0	1114	57	1294	270	Partial red string high at left	Draft centre in redrawn area
+123	remove	26	1317	100	1600	270	Partial pale vertical group at left	Draft centre in redrawn area
+123	remove	0	2754	114	2829	0	Red fragment low at left	Draft centre in redrawn area
+123	remove	294	220	354	306	0	Angled mark above first panel	Draft centre in redrawn area
+123	remove	1294	791	1411	854	0	Short line below by cheek	Draft centre in redrawn area
+123	remove	1331	717	1414	791	0	Short line by first face right temple	Draft centre in redrawn area
+123	remove	2537	234	2597	329	0	Loop with stem above second panel	Draft centre in redrawn area
+123	remove	4551	234	4614	294	0	Loop above right panel	Draft centre in redrawn area
+123	remove	5557	1977	5746	2226	180	Short string above star to left of vertical	Draft centre in redrawn area
+123	add	294	220	354	306	0	Angled mark above first panel	Different medium likely
+123	add	2537	234	2597	329	0	Loop with stem above second panel	Possible modern
+123	add	4551	234	4614	294	0	Loop above right panel	Possible modern
+123	add	0	1114	57	1294	270	Partial red string high at left	Previous page
+123	add	26	1317	100	1600	270	Partial pale vertical group at left	Previous page
+123	add	0	1580	46	1660	270	Few red strokes at edge	Previous page
+123	add	0	2754	114	2829	0	Red fragment low at left	Previous page
+123	add	1331	717	1414	791	0	Short line by first face right temple	Almost joins outer curls
+123	add	1294	791	1411	854	0	Short line below by cheek	Check separate lower line
+123	add	5146	849	5280	1000	0	Near star at top left diagonal	Slanted
+123	add	5254	989	5423	1163	0	Second on upper left diagonal	Slanted
+123	add	5394	1163	5589	1360	0	Third on upper left diagonal	Slanted
+123	add	5554	1354	5717	1531	0	Fourth on upper left diagonal	Approaching ring
+123	add	5351	1331	5526	1446	0	Right of star cluster	Sloping
+123	add	5320	1474	5563	1611	0	Below trailing line from cluster	Sloping
+123	add	6263	1423	6471	1631	180	Inner northeast ray	Before fold
+123	add	6480	1226	6703	1440	180	Outer northeast ray	After fold
+123	add	6691	1091	6906	1271	180	Last northeast group	By rim
+123	add	5497	1949	5643	2071	180	First under star	Slanted
+123	add	5211	2037	5506	2266	180	Diagonal descending southwest	Slanted
+123	add	5091	2211	5229	2357	180	Short upright pair	Below star
+123	add	4897	2297	5091	2480	180	Last diagonal to rim	Faint
+123	add	5557	1977	5746	2226	180	Short string above star to left of vertical	Slant
+123	add	5206	2314	5420	2517	180	Short label before low left star	Slant
+123	add	6203	2211	6329	2369	0	Diagonal near lower right stars	Raised curve
+123	add	6291	2346	6411	2469	0	Next diagonal group	Slanted
+123	add	6383	2457	6489	2580	0	Short trace on fold	Partial
+123	note	4600	503	7226	3097	0	Left two headings, face labels, star labels and four face borders checked. Right rim and spoke writing mostly enclosed. Replaced star-heavy portions.	Tight groups at face rims and diagonal star labels. Partial leaf at left. Right outer arc low left joined.
+124	remove	7893	739	8096	975	0	Binding edge	Dark seam
+124	remove	4525	2307	4614	2543	0	Stars right of downward line	Decoration
+124	remove	4832	2332	4932	2443	0	Lower star	Decoration
+124	remove	5236	1807	5314	1886	0	Green star	Decoration
+124	remove	6243	2043	6350	2171	0	One star lower left of right wheel	Decoration
+124	remove	7493	1893	7575	1964	0	Small lower star	Decoration
+124	remove	1839	1754	2379	1968	0	Very broken centre lines of left spiral	Replaced
+124	remove	869	2029	971	2123	90	Isolated squared form at eight on spiral perimeter	Draft centre in redrawn area
+124	remove	5303	166	5460	254	0	Numerals high above middle	Draft centre in redrawn area
+124	remove	5369	389	5503	451	0	Three marks past end of middle heading first line	Draft centre in redrawn area
+124	remove	8089	1780	8131	1969	270	Sliver at far right	Draft centre in redrawn area
+124	add	5303	166	5460	254	0	Numerals high above middle	Separate foliation
+124	add	5369	389	5503	451	0	Three marks past end of middle heading first line	May be spots
+124	add	869	2029	971	2123	90	Isolated squared form at eight on spiral perimeter	Could be ornament
+124	add	8089	1780	8131	1969	270	Sliver at far right	Other page
+124	add	1854	1775	1964	1854	0	First dark cluster below division	Tall opening
+124	add	1964	1764	2086	1854	0	Second below division	Close to bar
+124	add	2139	1768	2286	1846	0	Third below division	Close to next
+124	add	2289	1764	2393	1843	0	Last below division	Near rim
+124	add	1875	1839	2046	1911	0	Pale second centre row first	Crowded
+124	add	2054	1821	2175	1904	0	Pale second centre row middle	Crowded
+124	add	2164	1821	2386	1904	0	Pale second centre row end	Crowded
+124	add	1900	1875	2039	1957	0	Third centre row first	Tall form
+124	add	2046	1875	2189	1957	0	Third centre row middle	Tall form
+124	add	2179	1871	2357	1950	0	Third centre row end	Crowded
+124	note	1179	561	3300	3036	0	Both headings, perimeter and arms of spiral and all three hubs checked. Replaced fragmented horizontal lines below centre split.	Overlaps at curl tips, near inner rim in spiral, adjacent star points and small portions of right wheel tracks.
+125	remove	53	762	176	913	0	Gutter fold	Spot
+125	remove	447	1129	2058	2382	0	Mixed rays inward	Replace rays and collar
+125	remove	833	907	1682	2596	0	Mixed upper and lower verticals	Replace rays and collar
+125	remove	636	984	1858	1233	0	Upper joins	Replace
+125	remove	1090	2570	1197	2635	0	Paint at tip of lower spoke	Drawing
+125	remove	2224	198	2364	327	0	Numerals at top	Draft centre in redrawn area
+125	remove	0	1416	49	1904	270	Partial vertical writing in gutter	Draft centre in redrawn area
+125	add	2224	198	2364	327	0	Numerals at top	Foliation
+125	add	0	1416	49	1904	270	Partial vertical writing in gutter	Other page
+125	add	1076	1658	1124	1716	0	Isolated arch west of central star	Possible sign
+125	add	1189	1582	1231	1640	0	Short upright above star	Possible sign
+125	add	1291	1600	1333	1656	0	Small hook upper right of star	Possible sign
+125	add	1358	1720	1402	1776	0	Small hook right of star	Possible sign
+125	add	1242	1844	1293	1907	0	Loop below star	Possible sign
+125	add	1102	1789	1178	1869	0	Low loop and tall curved rise lower left of star	Possible sign
+125	add	493	1567	927	1731	0	West upper	Slant
+125	add	484	1751	929	1860	180	West lower	Two short gaps
+125	add	553	1878	933	2038	180	Next down	Pale
+125	add	578	1931	973	2242	180	Lower west diagonal	Pale
+125	add	753	1960	1078	2400	270	Lower left preceding green	Slanted
+125	add	927	2033	1164	2504	270	Lower left following green	Faint
+125	add	1089	2067	1256	2596	270	South left	Very faded near collar
+125	add	1269	2067	1387	2596	90	South right	Short gap
+125	add	1387	2144	1576	2536	90	Next right	Close to pole
+125	add	1373	2000	1787	2418	90	Lower right before green	Pale
+125	add	1453	1893	1876	2211	0	Lower right after green	Slanted
+125	add	1516	1796	2031	2031	0	Southeast below blue	Two clusters
+125	add	1538	1704	2056	1820	0	Between horizontal blues	Several clusters
+125	add	1527	1540	2036	1700	0	Above blue east	Several clusters
+125	add	1476	1222	1867	1584	0	Above patterned ray	Slant
+125	add	1389	1133	1720	1498	90	Next towards north	Pale
+125	add	1296	998	1504	1458	90	Northeast close to blue	Faint middle
+125	add	1184	918	1316	1447	90	North right	Three clusters
+125	add	1020	1029	1133	1442	90	North left	Faint lower
+125	add	822	1022	1073	1464	90	Upper left pale	Slant
+125	add	669	1142	976	1533	270	Upper left above green	Slant
+125	add	573	1333	951	1616	0	Upper left below green	Slant
+125	add	1016	1480	1209	1624	0	Top left collar	Curved
+125	add	1187	1467	1380	1589	0	Top collar	Curved
+125	add	1358	1513	1462	1642	270	Top right collar	Pale
+125	add	1418	1633	1522	1847	270	Right collar	Curved
+125	add	1327	1818	1502	1996	180	Lower right collar	Curved
+125	add	1127	1942	1344	2020	180	Lower collar	Faint
+125	add	973	1816	1140	1989	180	Lower left collar	Angle
+125	add	944	1631	1038	1853	90	West collar	Pale
+125	note	458	871	2100	2624	0	Heading and perimeter present. Replaced fragmented radial track and star collar including isolated interior marks.	Sloping boxes span guide lines and narrow gaps. Barred spoke with dots excluded as possible ornament. Grouping coarse.
+126	remove	7042	3581	7335	3735	0	Bottom page border	No clear text
+126	remove	8438	1242	8531	1488	0	Far edge of paragraph	Faint page grain
+126	remove	2958	1615	3088	1723	0	Vertical crease	False ink
+126	remove	6108	1438	6635	2004	0	Collar merges across face	Split at arcs
+126	remove	509	1003	631	1329	90	Red curved fragment high at left	Draft centre in redrawn area
+126	remove	500	1634	597	1809	90	Lower red fragment left	Draft centre in redrawn area
+126	remove	497	1377	589	1623	90	Red vertical fragment left	Draft centre in redrawn area
+126	remove	1040	1877	1174	2126	90	Ring text running through stain inner of three bands left	Draft centre in redrawn area
+126	remove	3177	280	3231	334	0	Small loop above middle panel	Draft centre in redrawn area
+126	remove	3869	520	4197	597	0	Dots interrupted by hooked figure near middle apex	Draft centre in redrawn area
+126	remove	5489	237	5551	303	0	Stem and loop above right panel	Draft centre in redrawn area
+126	add	3177	280	3231	334	0	Small loop above middle panel	Possible modern
+126	add	5489	237	5551	303	0	Stem and loop above right panel	Possible modern
+126	add	509	1003	631	1329	90	Red curved fragment high at left	Other leaf
+126	add	497	1377	589	1623	90	Red vertical fragment left	Other leaf
+126	add	500	1634	597	1809	90	Lower red fragment left	Other leaf
+126	add	3426	623	3611	751	0	Dots changing to linked looking ovals outside middle top	May be ornamental
+126	add	3583	537	3886	657	0	Ovals and curved fork on perimeter	May be ornamental
+126	add	3869	520	4197	597	0	Dots interrupted by hooked figure near middle apex	May be ornamental
+126	add	1040	1877	1174	2126	90	Ring text running through stain inner of three bands left	Partial
+126	add	6127	1535	6231	1685	90	West rise of face collar	Close to hair
+126	add	6185	1469	6342	1592	0	Northwest face collar	Curved
+126	add	6319	1462	6477	1577	0	North face collar	Curved
+126	add	6431	1512	6592	1685	270	Northeast collar	Curved
+126	add	6477	1665	6615	1846	270	East collar	Curved
+126	add	6362	1788	6542	1946	180	Southeast collar	Curved
+126	add	6246	1854	6396	1969	180	South collar	Curved
+126	add	6146	1665	6285	1885	90	West collar	Touches hair
+126	note	7081	523	8462	1677	0	Three diagrams and paragraph checked. Replaced face collar. Annotated red left edge and middle loop chain.	Close circular rows and right rows overlap, especially paragraph start against fold. Paint abuts radial text.
+127	remove	1613	1532	1723	1774	0	Huge box spanning inner circle left	Striped band runs through drawing
+127	remove	2529	1877	2629	2000	0	Large box spanning fold of band lower right	Mostly drawing
+127	remove	2129	2303	2245	2410	0	Low band right	Striping
+127	remove	1835	2316	1987	2426	0	Low band left	Striping
+127	remove	2274	1142	2371	1281	0	Band upper right	Striping
+127	remove	768	1371	874	1571	0	Star and face	Drawing
+127	remove	1206	1568	1281	1613	0	Tall green stripe	Tub edge
+127	remove	2332	1368	2381	1426	0	Oversized frame northeast of fish	Striped band runs through drawing
+127	remove	1868	605	1955	670	0	Short lower string between tubs	Draft centre in redrawn area
+127	remove	1875	538	1955	605	0	Short upper string between tubs	Draft centre in redrawn area
+127	remove	2070	660	2153	715	0	Short lower string to right of crease	Draft centre in redrawn area
+127	remove	2078	593	2145	660	0	Short upper string to right of crease	Draft centre in redrawn area
+127	remove	1390	1029	1577	1145	0	Short label over fold in second tier	Draft centre in redrawn area
+127	remove	1825	1735	1983	1813	0	Dark angular line between fish	Draft centre in redrawn area
+127	remove	3328	125	3470	193	0	Very pale numeral pair	Draft centre in redrawn area
+127	remove	0	658	85	733	0	Exposed heading fragment left	Draft centre in redrawn area
+127	remove	0	740	60	795	0	Exposed lower line left	Draft centre in redrawn area
+127	remove	65	850	145	913	0	Top circular line fragment left	Draft centre in redrawn area
+127	remove	70	1028	148	1205	270	Short vertical string left	Draft centre in redrawn area
+127	remove	48	2165	143	2323	90	Short vertical string left lower	Draft centre in redrawn area
+127	remove	15	2663	170	2733	180	Lowest line left	Draft centre in redrawn area
+127	remove	0	2585	153	2658	180	Next line left	Draft centre in redrawn area
+127	remove	13	2458	148	2538	180	Low curved line left	Draft centre in redrawn area
+127	remove	3578	858	3693	1005	0	Exposed diagonal string right	Draft centre in redrawn area
+127	remove	3578	1220	3678	1415	90	Faint string right	Draft centre in redrawn area
+127	remove	3578	1728	3673	1975	90	Lower faint string right	Draft centre in redrawn area
+127	add	3328	125	3470	193	0	Very pale numeral pair	Foliation
+127	add	0	658	85	733	0	Exposed heading fragment left	Other leaf
+127	add	0	740	60	795	0	Exposed lower line left	Other leaf
+127	add	65	850	145	913	0	Top circular line fragment left	Other leaf
+127	add	70	1028	148	1205	270	Short vertical string left	Other leaf
+127	add	48	2165	143	2323	90	Short vertical string left lower	Other leaf
+127	add	13	2458	148	2538	180	Low curved line left	Other leaf
+127	add	0	2585	153	2658	180	Next line left	Other leaf
+127	add	15	2663	170	2733	180	Lowest line left	Other leaf
+127	add	3578	858	3693	1005	0	Exposed diagonal string right	Other leaf
+127	add	3578	1220	3678	1415	90	Faint string right	Other leaf
+127	add	3578	1728	3673	1975	90	Lower faint string right	Other leaf
+127	add	1825	1735	1983	1813	0	Dark angular line between fish	Different script possible
+127	add	1875	538	1955	605	0	Short upper string between tubs	Very close to lower
+127	add	1868	605	1955	670	0	Short lower string between tubs	May continue upper
+127	add	2078	593	2145	660	0	Short upper string to right of crease	Near star
+127	add	2070	660	2153	715	0	Short lower string to right of crease	Possibly continuation
+127	add	1426	1629	1503	1784	90	Inner track on crease by fish	Partly lost
+127	add	1390	1029	1577	1145	0	Short label over fold in second tier	Faint
+127	note	1342	1052	2635	2423	0	Perimeter, two figure tiers and inner arc present. Removed broad boxes over fish and striped band.	Gaps where fold crosses western arcs. Repeating patterns on curved band treated as drawing. Adjacent leaf fragments duplicated elsewhere.
+128	remove	1552	1200	1645	1294	0	Figure over tub	Hand
+128	remove	1765	2013	1835	2097	0	Inverted tub rim	Illustration
+128	remove	2903	1200	2977	1297	0	Partial tub in gutter	Illustration
+128	remove	887	1626	1023	1745	0	Large joined ring segment by stain	Replaced
+128	remove	710	1132	955	1381	90	Pale diagonal upper west label	Draft centre in redrawn area
+128	remove	1623	1743	1790	1825	0	Dark string beneath horned animal	Draft centre in redrawn area
+128	remove	2353	3510	2568	3638	0	Two dark parts at bottom right	Draft centre in redrawn area
+128	remove	2898	2078	2978	2268	90	Low diagonal gutter group	Draft centre in redrawn area
+128	remove	2873	1770	2940	2038	90	Longer vertical gutter string	Draft centre in redrawn area
+128	remove	2893	1393	2955	1555	90	Vertical gutter string right	Draft centre in redrawn area
+128	add	2353	3510	2568	3638	0	Two dark parts at bottom right	Likely later hand
+128	add	2893	1393	2955	1555	90	Vertical gutter string right	Other leaf
+128	add	2873	1573	2925	1760	90	Paler gutter string and spot	Other leaf
+128	add	2873	1770	2940	2038	90	Longer vertical gutter string	Other leaf
+128	add	2898	2078	2978	2268	90	Low diagonal gutter group	Other leaf
+128	add	1623	1743	1790	1825	0	Dark string beneath horned animal	Distinct hand possible
+128	add	963	1750	1078	1918	90	Faint inner line disappears into blot	Partial
+128	add	710	1132	955	1381	90	Pale diagonal upper west label	Touched by star
+128	add	971	1394	1081	1568	90	Inner ring above tub	Faint
+128	add	942	1558	1071	1761	90	Inner ring at tub base	Close to band
+128	note	500	1110	1094	2139	0	Two circular rows, interior labels, centre and interfigure labels covered. Split joined segment in west.	Stain in west conceals signs. Barrel lines touch some labels. Right strip repeats next leaf.
+129	remove	161	1074	348	1342	0	Small floating patterned tub at ten	Drawing
+129	remove	490	1400	603	1600	0	Patterned base of striped tub	Drawing
+129	remove	2230	2240	2373	2475	270	Faint succession of curls in stain at four oclock	Draft centre in redrawn area
+129	remove	97	1774	181	2074	90	West outer track below stain	Draft centre in redrawn area
+129	remove	100	1406	200	1577	90	West outer track upper	Draft centre in redrawn area
+129	remove	423	2090	619	2481	90	Second label at lower left	Draft centre in redrawn area
+129	remove	1205	1855	1370	1953	0	Dark strokes below animal	Draft centre in redrawn area
+129	remove	2243	178	2393	273	0	Top numeral	Draft centre in redrawn area
+129	remove	0	1058	40	1193	270	Partial left edge upper	Draft centre in redrawn area
+129	remove	15	1210	80	1355	270	Left edge upper	Draft centre in redrawn area
+129	remove	40	1355	95	1595	270	Left edge by partial face	Draft centre in redrawn area
+129	remove	3	1855	78	2145	270	Left edge below star	Draft centre in redrawn area
+129	add	2243	178	2393	273	0	Top numeral	Foliation
+129	add	0	1058	40	1193	270	Partial left edge upper	Other leaf
+129	add	15	1210	80	1355	270	Left edge upper	Other leaf
+129	add	40	1355	95	1595	270	Left edge by partial face	Other leaf
+129	add	3	1855	78	2145	270	Left edge below star	Other leaf
+129	add	1205	1855	1370	1953	0	Dark strokes below animal	Distinct hand possible
+129	add	2230	2240	2373	2475	270	Faint succession of curls in stain at four oclock	Extent uncertain
+129	add	100	1406	200	1577	90	West outer track upper	Abraded
+129	add	100	1565	171	1765	90	West outer track with stain	Indistinct
+129	add	97	1774	181	2074	90	West outer track below stain	Broken
+129	add	423	2090	619	2481	90	Second label at lower left	Several gaps
+129	note	84	1339	642	2210	0	Three circular tracks, central string and labels checked. Separated stained left margin from exposed sliver.	Dark marks in middle track east. Weak outer right arc approaches loss. Some tub contacts remain.
+130	remove	6136	1379	6250	1493	0	Patterned object at west	Looks like empty tub in scan 129
+130	remove	6864	207	7264	304	0	Rectangles above ink	Page edge
+130	remove	8471	1907	8536	1989	0	Crease right	Stray
+130	remove	2311	1179	2389	1446	90	Second west track upper	Draft centre in redrawn area
+130	remove	511	1518	618	1714	90	Southwest first perimeter	Draft centre in redrawn area
+130	remove	479	1393	582	1525	90	West first perimeter lower	Draft centre in redrawn area
+130	remove	482	1204	564	1389	90	West first perimeter	Draft centre in redrawn area
+130	remove	500	982	636	1196	90	Upper west first perimeter	Draft centre in redrawn area
+130	remove	1296	1082	1454	1218	0	North first collar	Draft centre in redrawn area
+130	remove	1295	1540	1400	1602	0	Dark label below first animal	Draft centre in redrawn area
+130	remove	2543	1829	2700	2036	90	Second lower left label	Draft centre in redrawn area
+130	remove	2329	1461	2421	1696	90	Second west track lower	Draft centre in redrawn area
+130	remove	3072	1479	3163	1558	0	Dark label below second animal	Draft centre in redrawn area
+130	remove	4457	1993	4721	2211	180	Third low left perimeter	Draft centre in redrawn area
+130	remove	4325	1761	4532	1968	90	Third lower left perimeter	Draft centre in redrawn area
+130	remove	4282	1582	4404	1761	90	Third west ring lower	Draft centre in redrawn area
+130	remove	4250	1265	4310	1574	90	Pale outer arc into crease	Draft centre in redrawn area
+130	remove	5468	1000	5596	1089	0	Upper right third inner tier	Draft centre in redrawn area
+130	remove	4445	423	4617	547	0	Faint diagonal near crease first free figure	Draft centre in redrawn area
+130	remove	4780	358	4966	453	0	Second upper label	Draft centre in redrawn area
+130	remove	5076	353	5252	437	0	Third upper label	Draft centre in redrawn area
+130	remove	5376	342	5529	456	0	Fourth upper label	Draft centre in redrawn area
+130	remove	5685	467	5852	581	0	Last free label	Draft centre in redrawn area
+130	remove	5022	1453	5145	1516	0	Dark line under clasped hands	Draft centre in redrawn area
+130	remove	8014	1332	8139	1564	270	Fourth outer east	Draft centre in redrawn area
+130	remove	7971	1561	8111	1886	270	Fourth lower east	Draft centre in redrawn area
+130	remove	7846	1871	8050	2150	270	Fourth outer lower right	Draft centre in redrawn area
+130	remove	7618	2200	7861	2379	180	Fourth outer lower right	Draft centre in redrawn area
+130	remove	7407	2332	7664	2532	180	Fourth outer crossing crease	Draft centre in redrawn area
+130	remove	6900	2550	7136	2639	180	Fourth lower arc left	Draft centre in redrawn area
+130	remove	5925	1454	6007	1629	90	Fourth far west perimeter	Draft centre in redrawn area
+130	remove	7536	521	7725	732	0	Fourth upper right through crease	Draft centre in redrawn area
+130	remove	7615	1107	7669	1186	270	Short trace within vertical fold	Draft centre in redrawn area
+130	remove	6906	1530	7010	1600	0	Dark line at lower creature legs	Draft centre in redrawn area
+130	remove	6014	1482	6114	1650	90	Fourth interior west label	Draft centre in redrawn area
+130	add	1295	1540	1400	1602	0	Dark label below first animal	Near leg
+130	add	3072	1479	3163	1558	0	Dark label below second animal	Near leg
+130	add	2756	1288	2842	1419	90	Dark strokes visible through hole west on second	Underlying leaf only
+130	add	5022	1453	5145	1516	0	Dark line under clasped hands	Central label third
+130	add	6906	1530	7010	1600	0	Dark line at lower creature legs	Central label fourth
+130	add	4445	423	4617	547	0	Faint diagonal near crease first free figure	Possibly interrupted at crease
+130	add	4780	358	4966	453	0	Second upper label	Below star
+130	add	5076	353	5252	437	0	Third upper label	Near foot
+130	add	5376	342	5529	456	0	Fourth upper label	Faint
+130	add	5685	467	5852	581	0	Last free label	Ends near outer arc
+130	add	4250	1265	4310	1574	90	Pale outer arc into crease	Partial
+130	add	7615	1107	7669	1186	270	Short trace within vertical fold	Very uncertain
+130	add	500	982	636	1196	90	Upper west first perimeter	Stain spots
+130	add	482	1204	564	1389	90	West first perimeter	Very pale
+130	add	479	1393	582	1525	90	West first perimeter lower	Nearly lost
+130	add	511	1518	618	1714	90	Southwest first perimeter	Pale
+130	add	557	1729	654	1843	90	Southwest first near star	Pale
+130	add	571	782	689	946	0	Upper left between gap and star	Pale
+130	add	1296	1082	1454	1218	0	North first collar	Under tub
+130	add	2311	1179	2389	1446	90	Second west track upper	Crease
+130	add	2329	1461	2421	1696	90	Second west track lower	Crease
+130	add	2543	1829	2700	2036	90	Second lower left label	Faint
+130	add	4236	1254	4346	1482	90	Third west ring	Crease with head
+130	add	4282	1582	4404	1761	90	Third west ring lower	Faint
+130	add	4325	1761	4532	1968	90	Third lower left perimeter	Broken
+130	add	4457	1993	4721	2211	180	Third low left perimeter	Broken
+130	add	5468	1000	5596	1089	0	Upper right third inner tier	Light
+130	add	5925	1454	6007	1629	90	Fourth far west perimeter	Pale
+130	add	6014	1482	6114	1650	90	Fourth interior west label	Pale
+130	add	6814	304	6961	379	0	Fourth top left of apex	Pale
+130	add	6957	282	7182	375	0	Fourth apex	Close to upper head
+130	add	7182	307	7329	404	0	Fourth top right	Pale
+130	add	7536	521	7725	732	0	Fourth upper right through crease	Faint
+130	add	8014	1332	8139	1564	270	Fourth outer east	Abraded
+130	add	7971	1561	8111	1886	270	Fourth lower east	Faint
+130	add	7846	1871	8050	2150	270	Fourth outer lower right	Faint
+130	add	7618	2200	7861	2379	180	Fourth outer lower right	Interrupted
+130	add	7407	2332	7664	2532	180	Fourth outer crossing crease	Close to legs
+130	add	7136	2543	7339	2625	180	Fourth lower arc right	Nearly lost
+130	add	6900	2550	7136	2639	180	Fourth lower arc left	Abraded
+130	note	5954	286	8143	2632	0	Checked four centres and interleaved rows. Restored weak perimeter entries, fourth top and bottom, free upper labels and small writing seen through hole in second.	Worn fourth and fold at third yield fragmented or uncertain groups. Outer labels meet star stems. Some wide joins near central figures.
+131	remove	1484	1200	1572	1397	0	Stain in fold	Unclear if anything beneath
+131	remove	2425	1050	2506	1131	0	Arm by waist	Drawing
+131	remove	4078	847	4188	959	0	Star above figure	Drawing
+131	remove	4331	2834	4450	2906	0	Inverted head	Drawing
+131	remove	4544	2816	4656	2919	0	Low star	Drawing
+131	remove	4697	2809	4797	2884	0	Inverted head	Drawing
+131	remove	5019	2725	5134	2831	0	Inverted head	Drawing
+131	remove	3572	1791	3719	2031	90	West tier string between figures	Draft centre in redrawn area
+131	remove	1478	633	1593	758	0	Upper left perimeter fragment past fold	Draft centre in redrawn area
+131	remove	1906	1488	2041	1803	90	West collar left diagram	Draft centre in redrawn area
+131	remove	1725	2716	1938	2856	180	Lower outer tier of left diagram	Draft centre in redrawn area
+131	remove	1385	1188	1463	1343	90	Short string just west of fold	Draft centre in redrawn area
+131	remove	1483	860	1600	998	0	Label beside crease on left	Draft centre in redrawn area
+131	remove	2225	2305	2438	2438	180	Faint string between legs below animal wheel	Draft centre in redrawn area
+131	remove	2145	1933	2300	2020	0	Dark line below animal	Draft centre in redrawn area
+131	remove	5556	1213	5666	1375	270	Outer ring on right next	Draft centre in redrawn area
+131	remove	5619	1378	5691	1563	270	Right edge by stain	Draft centre in redrawn area
+131	remove	5638	1706	5716	1913	270	Very weak trace near fold	Draft centre in redrawn area
+131	remove	5606	1925	5713	2138	270	Outer ring below fold	Draft centre in redrawn area
+131	remove	5438	2303	5609	2500	270	Pale diagonal at four	Draft centre in redrawn area
+131	remove	4913	2781	5069	2891	180	Below star	Draft centre in redrawn area
+131	remove	4247	2853	4403	2941	180	Low left portion of right wheel	Draft centre in redrawn area
+131	remove	4441	588	4563	691	0	Perimeter top right wheel	Draft centre in redrawn area
+131	remove	5315	233	5498	323	0	Top numeral pair	Draft centre in redrawn area
+131	remove	5490	1550	5565	1748	270	Pale label in outermost tier at right	Draft centre in redrawn area
+131	remove	5468	1943	5543	2118	270	Next label at right	Draft centre in redrawn area
+131	remove	4363	1828	4538	1933	0	Dark line beside figure	Draft centre in redrawn area
+131	add	5315	233	5498	323	0	Top numeral pair	Foliation
+131	add	2145	1933	2300	2020	0	Dark line below animal	Separate hand possible
+131	add	4363	1828	4538	1933	0	Dark line beside figure	Separate hand possible
+131	add	1478	633	1593	758	0	Upper left perimeter fragment past fold	Much abraded
+131	add	1483	860	1600	998	0	Label beside crease on left	Abraded
+131	add	1385	1188	1463	1343	90	Short string just west of fold	Runs close to crease
+131	add	5490	1550	5565	1748	270	Pale label in outermost tier at right	Weak
+131	add	5468	1943	5543	2118	270	Next label at right	Weak
+131	add	2225	2305	2438	2438	180	Faint string between legs below animal wheel	Nearly lost
+131	add	4247	2853	4403	2941	180	Low left portion of right wheel	At bottom of head
+131	add	4384	2872	4588	2972	180	Continuation under head	Before star
+131	add	4594	2875	4803	2959	180	Faintest bottom of right wheel	Nearly lost
+131	add	4797	2834	4928	2931	180	Under right head	Faint
+131	add	4913	2781	5069	2891	180	Below star	Weak
+131	add	5044	2703	5203	2831	180	Track turning up	Weak
+131	add	5478	1081	5609	1238	270	Outer ring on right	Faint
+131	add	5556	1213	5666	1375	270	Outer ring on right next	Weak
+131	add	5619	1378	5691	1563	270	Right edge by stain	Weak
+131	add	5638	1706	5716	1913	270	Very weak trace near fold	Partial
+131	add	5606	1925	5713	2138	270	Outer ring below fold	Partial
+131	add	5459	2091	5563	2241	270	Label near leg	Faint
+131	add	5438	2303	5609	2500	270	Pale diagonal at four	Leg nearby
+131	add	3963	888	4150	1050	0	Upper left middle track	Near tubless figure
+131	add	4441	588	4563	691	0	Perimeter top right wheel	Touches head
+131	add	3572	1791	3719	2031	90	West tier string between figures	Near fold
+131	add	1906	1488	2041	1803	90	West collar left diagram	Weak near mouth
+131	add	1981	1403	2172	1547	0	Northwest portion left collar	Light
+131	add	1725	2716	1938	2856	180	Lower outer tier of left diagram	Faded
+131	note	966	391	5709	3147	0	Both hubs, three circular tracks and labels checked. Manual recovery on worn perimeter and near creases.	West side of left diagram lost in fold and staining. Pale lower labels both diagrams. Right edge nearly illegible. Broad joins remain.
+132	remove	2244	1588	2338	1719	0	Edge inside hole	No visible writing
+132	remove	1984	1591	2056	1672	0	Wrist near balance	Drawing
+132	remove	2863	1628	2950	1859	0	Large frame towards gutter	Replaced
+132	remove	1965	520	2165	630	0	Overlaid upper perimeter strokes	Draft centre in redrawn area
+132	remove	2775	1641	2863	1813	270	Outer ring east middle	Draft centre in redrawn area
+132	remove	465	1935	568	2138	90	Faint outer line below	Draft centre in redrawn area
+132	remove	428	1573	510	1918	90	Faintest outer line between stars west	Draft centre in redrawn area
+132	remove	1594	2547	1797	2678	180	Lower outer label between feet	Draft centre in redrawn area
+132	remove	947	2353	1206	2559	180	Faded lower outer label	Draft centre in redrawn area
+132	remove	1593	1793	1795	1895	0	Dark crossed strokes below balance	Draft centre in redrawn area
+132	remove	2530	3453	2733	3605	0	Dark strokes low on right	Draft centre in redrawn area
+132	add	2530	3453	2733	3605	0	Dark strokes low on right	Different hand possible
+132	add	1593	1793	1795	1895	0	Dark crossed strokes below balance	Distinct script
+132	add	1965	520	2165	630	0	Overlaid upper perimeter strokes	Ink smudge or correction
+132	add	428	1573	510	1918	90	Faintest outer line between stars west	Partial
+132	add	465	1935	568	2138	90	Faint outer line below	Partial
+132	add	947	2353	1206	2559	180	Faded lower outer label	Multiple fragment boxes
+132	add	1594	2547	1797	2678	180	Lower outer label between feet	Crossed by leg
+132	add	2734	1522	2863	1653	270	Outer ring east upper	Against seam
+132	add	2775	1641	2863	1813	270	Outer ring east middle	Several tall strokes
+132	add	2763	1825	2841	1994	270	Outer ring east lower	Pale
+132	note	422	472	2881	2941	0	Centre, interfigure labels, three tracks and corner writing present. Hole edge removed.	Interruptions to right of balance, worn western track. Several labels touch figures or stars.
+133	remove	2222	78	2444	163	0	Broad curved line beneath edge	Possibly later drawing
+133	remove	475	1859	566	1934	0	Arm	Drawing
+133	remove	1153	1825	1247	1903	0	Painted animal body	Not central string
+133	remove	2193	248	2363	365	0	Numeral at top	Draft centre in redrawn area
+133	remove	1941	103	2094	172	0	Partial numeral-like strokes on underlying leaf at top	Draft centre in redrawn area
+133	remove	0	1308	58	1468	270	Partial left edge	Draft centre in redrawn area
+133	remove	10	1493	80	1673	270	Left edge near dark point	Draft centre in redrawn area
+133	remove	0	1680	70	1853	270	Left edge under dark point	Draft centre in redrawn area
+133	remove	13	1878	70	2000	270	Left edge below	Draft centre in redrawn area
+133	remove	0	2018	53	2168	270	Left edge lowest	Draft centre in redrawn area
+133	remove	873	545	1010	645	0	First label above arc	Draft centre in redrawn area
+133	remove	1145	538	1328	633	0	Second label above arc	Draft centre in redrawn area
+133	remove	1438	555	1555	653	0	Third label above arc	Draft centre in redrawn area
+133	remove	1660	633	1823	763	0	Fourth label above arc	Draft centre in redrawn area
+133	remove	1120	1883	1343	1978	0	Dark line at animal feet	Draft centre in redrawn area
+133	remove	1003	925	1184	1019	0	Pale upper label	Draft centre in redrawn area
+133	remove	1547	1028	1725	1147	0	Pale diagonal upper right	Draft centre in redrawn area
+133	remove	1903	1425	2028	1594	270	Outer right label	Draft centre in redrawn area
+133	remove	1431	1378	1600	1544	0	Short label near inner arm	Draft centre in redrawn area
+133	remove	1588	1834	1713	1991	270	Right collar near animal	Draft centre in redrawn area
+133	add	2193	248	2363	365	0	Numeral at top	Foliation
+133	add	0	1308	58	1468	270	Partial left edge	Other leaf
+133	add	10	1493	80	1673	270	Left edge near dark point	Other leaf
+133	add	0	1680	70	1853	270	Left edge under dark point	Other leaf
+133	add	13	1878	70	2000	270	Left edge below	Other leaf
+133	add	0	2018	53	2168	270	Left edge lowest	Other leaf
+133	add	1120	1883	1343	1978	0	Dark line at animal feet	Touches legs
+133	add	873	545	1010	645	0	First label above arc	Beside figure
+133	add	1145	538	1328	633	0	Second label above arc	Beside figure
+133	add	1438	555	1555	653	0	Third label above arc	Tight under arm
+133	add	1660	633	1823	763	0	Fourth label above arc	Near hip
+133	add	1941	103	2094	172	0	Partial numeral-like strokes on underlying leaf at top	Distinct from foliation here
+133	add	1003	925	1184	1019	0	Pale upper label	Faint
+133	add	1547	1028	1725	1147	0	Pale diagonal upper right	Near hip
+133	add	1903	1425	2028	1594	270	Outer right label	Below hand
+133	add	1431	1378	1600	1544	0	Short label near inner arm	Interrupted
+133	add	1588	1834	1713	1991	270	Right collar near animal	Very faint
+133	note	647	638	2116	2409	0	Free upper labels, three rings and interior rows checked. Left sliver and partial numeral above also visible.	Brown and darker inks intermixed, particularly at animal feet and at right. Upright figures overlap some labels.
+134	remove	1938	72	2044	138	0	Tiny flecks near top	Spot
+134	remove	2422	2588	2513	2684	0	Lower right speckled mark	Looks like stain enlarged
+134	remove	1156	653	1238	731	0	Dark patch by upper legs	Spot
+134	remove	1647	1641	1797	1784	0	Archer torso	Painting
+134	remove	363	1745	427	1929	90	Next group lower	Draft centre in redrawn area
+134	remove	389	1240	447	1510	90	Upper exposed curved string left edge	Draft centre in redrawn area
+134	remove	364	1570	421	1750	90	Outer letters of exposed strip	Draft centre in redrawn area
+134	remove	1043	730	1123	855	0	Isolated large dark loop by left foot	Draft centre in redrawn area
+134	remove	1238	655	1328	763	0	Two broken curves beneath second figure	Draft centre in redrawn area
+134	remove	1185	588	1300	660	0	Pale first label above arc	Draft centre in redrawn area
+134	remove	1443	495	1595	580	0	Second label above arc	Draft centre in redrawn area
+134	remove	1718	485	1883	593	0	Third label above arc	Draft centre in redrawn area
+134	remove	1990	555	2163	673	0	Fourth label above arc	Draft centre in redrawn area
+134	remove	1635	1835	1845	1920	0	Dark line below archer	Draft centre in redrawn area
+134	remove	1188	2233	1338	2370	180	Short label at lower left	Draft centre in redrawn area
+134	remove	1786	1980	1895	2084	180	Inverted short string between limbs	Draft centre in redrawn area
+134	add	1185	588	1300	660	0	Pale first label above arc	Fading by dark blot
+134	add	1443	495	1595	580	0	Second label above arc	Beside figure
+134	add	1718	485	1883	593	0	Third label above arc	Beside figure
+134	add	1990	555	2163	673	0	Fourth label above arc	Diagonal
+134	add	1043	730	1123	855	0	Isolated large dark loop by left foot	Uncertain writing
+134	add	1238	655	1328	763	0	Two broken curves beneath second figure	Uncertain writing
+134	add	1635	1835	1845	1920	0	Dark line below archer	Shoes obscure
+134	add	389	1240	447	1510	90	Upper exposed curved string left edge	Underlying leaf
+134	add	364	1570	421	1750	90	Outer letters of exposed strip	Underlying leaf
+134	add	363	1745	427	1929	90	Next group lower	Underlying leaf
+134	add	384	1928	446	2075	90	Lowest exposed string	Underlying leaf
+134	add	1188	2233	1338	2370	180	Short label at lower left	Pale end by green
+134	add	1786	1980	1895	2084	180	Inverted short string between limbs	Near collar
+134	note	641	516	2728	2781	0	Upper row, perimeter, two interior ranks and archer checked. Left sliver shows faint writing on exposed page.	Dark loops near upper left may be stray marks. Shoes, weapon lines and limbs touch writing in centre. Weak lower right.

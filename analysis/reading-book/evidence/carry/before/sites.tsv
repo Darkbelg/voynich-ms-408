@@ -1,0 +1,24 @@
+scan	row	ink	part	idx	decision	grade	details
+80	19	80019016	0	409	none	joined	Boxes 5 px apart. Same pair in other scans, 208/1104 wide among decisive intervals. Context score 0.33. Keep together provisionally.
+110	4	110004022	0	83	space	tentative	Boxes 6 px apart. Same pair in other scans, 211/1084 wide among decisive intervals. Context score 0.20. Recorded gap. Evidence for a separate word is limited.
+187	9	187009024	0	462	stop	strong	Reviewed entry break. The next opening scores +5.86 bits against ordinary wraps. An entry could contain several statements.
+188	29	188029053	0	1483	none	joined	Boxes overlap by 5 px. Same pair in other scans, 141/659 wide among decisive intervals. Context score 0.19. Keep together provisionally.
+191	30	191030004	0	1361	space	tentative	Boxes 14 px apart. Same pair in other scans, 245/1209 wide among decisive intervals. Context score 0.24. Recorded gap. Evidence for a separate word is limited.
+191	34	191034004	0	1555	none	joined	Boxes overlap by 2 px. Same pair in other scans, 245/1209 wide among decisive intervals. Context score 0.34. Keep together provisionally.
+193	1	193001047	0	46	space	tentative	Boxes 3 px apart. Same pair in other scans, 141/659 wide among decisive intervals. Context score 0.21. Recorded gap. Evidence for a separate word is limited.
+194	32	194032053	0	1710	none	open	Possible entry end. See the alternative in Page notes. Next opening -4.74 bits against wraps.
+194	33	194033054	0	1768	none	open	Possible entry end. See the alternative in Page notes. Next opening +3.07 bits against wraps.
+196	44	196044018	0	2304	stop	strong	Reviewed entry break. The next opening scores +6.38 bits against ordinary wraps. An entry could contain several statements.
+197	30	197031046	0	1185	none	open	Line wrap. The row order needs checking.
+197	31	197032004	0	1189	none	joined	Boxes overlap by 1 px. Same pair in other scans, 141/659 wide among decisive intervals. Context score 0.17. Keep together provisionally.
+197	31	197032036	0	1225	none	open	The interval exceeds the ordinary spacing range. Check the drawing and layout.
+197	32	197033035	0	1272	space	tentative	Line wrap. Both repeated spacing and detached endings favour a division. Continuity remains uncertain.
+197	33	197034033	0	1305	none	open	Possible entry end. See the alternative in Page notes. Next opening +2.12 bits against wraps.
+197	34	197035004	0	1309	none	joined	Boxes overlap by 7 px. Same pair in other scans, 141/659 wide among decisive intervals. Context score 0.26. Keep together provisionally.
+197	36	197037040	0	1450	none	open	Line wrap. The row order needs checking.
+197	37	197038026	0	1480	space	tentative	Line wrap. Both repeated spacing and detached endings favour a division. Continuity remains uncertain.
+198	43	198043051	0	1887	none	open	Possible entry end. See the alternative in Page notes. Next opening -4.19 bits against wraps.
+198	44	198044048	0	1935	none	open	Possible entry end. See the alternative in Page notes. Next opening -3.43 bits against wraps.
+202	29	202029049	0	1354	none	joined	Boxes 0 px apart. Same pair in other scans, 141/659 wide among decisive intervals. Context score 0.31. Keep together provisionally.
+205	36	205037046	0	1715	none	open	Line wrap. The surrounding forms do not give two clear reasons to separate here.
+205	37	205038004	0	1719	none	joined	Boxes 0 px apart. Same pair in other scans, 141/659 wide among decisive intervals. Context score 0.37. Keep together provisionally.

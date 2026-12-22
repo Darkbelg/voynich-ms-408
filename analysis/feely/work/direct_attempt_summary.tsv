@@ -1,0 +1,5 @@
+method	tokens	latin_hits	pct	note
+literal chart key (mechanical_apply.py)	148	2	1.4%	fixed plain values; EST, FECI
+best fixed key from all chart alternatives	148	10	6.8%	assignment in best_fixed_key.tsv; repeated ISTINC/VER/A
+free choice per occurrence	148	15	10.1%	each word independently allowed to pick a Latin match
+working key from Feely labels	148	2	1.4%	▲F ■E ◆MM ●C ★I □N ✚NTR ✦S ◈T ◤UNDU

@@ -1,0 +1,169 @@
+length	split	source	min_witnesses	test	eligible	hits	matched_entries	entry_hits	control_expected
+4	development	entry	1	entry	418	271			
+4	development	entry	2	entry	418	207			
+4	development	wrap	1	entry	418	230			
+4	development	wrap	2	entry	418	146			
+4	development	entry	1	internal	96583	10789	411	268	167.7364
+4	development	entry	2	internal	96583	5974	411	206	133.9336
+4	development	wrap	1	internal	96583	35391	411	229	199.5528
+4	development	wrap	2	internal	96583	26512	411	146	138.6414
+4	development	entry	1	wrap	2570	745	190	110	108.1343
+4	development	entry	2	wrap	2570	409	190	80	78.6176
+4	development	wrap	1	wrap	2570	1990	190	120	131.9922
+4	development	wrap	2	wrap	2570	1734	190	91	108.4316
+4	reserve	entry	1	entry	90	56			
+4	reserve	entry	2	entry	90	46			
+4	reserve	wrap	1	entry	90	40			
+4	reserve	wrap	2	entry	90	17			
+4	reserve	entry	1	internal	18099	1982	90	56	45.1298
+4	reserve	entry	2	internal	18099	970	90	46	37.0964
+4	reserve	wrap	1	internal	18099	6555	90	40	44.0148
+4	reserve	wrap	2	internal	18099	4914	90	17	30.0272
+4	reserve	entry	1	wrap	491	142	49	30	20.75
+4	reserve	entry	2	wrap	491	84	49	23	18.3333
+4	reserve	wrap	1	wrap	491	381	49	26	27.0714
+4	reserve	wrap	2	wrap	491	336	49	17	23.6786
+5	development	entry	1	entry	418	158			
+5	development	entry	2	entry	418	90			
+5	development	wrap	1	entry	418	122			
+5	development	wrap	2	entry	418	68			
+5	development	entry	1	internal	92253	4877	411	156	98.0782
+5	development	entry	2	internal	92253	2246	411	90	67.8538
+5	development	wrap	1	internal	92253	18897	411	122	109.3125
+5	development	wrap	2	internal	92253	11804	411	68	73.1732
+5	development	entry	1	wrap	2538	375	190	61	65.2319
+5	development	entry	2	wrap	2538	152	190	37	37.3425
+5	development	wrap	1	wrap	2538	1397	190	69	88.286
+5	development	wrap	2	wrap	2538	1031	190	44	61.5224
+5	reserve	entry	1	entry	89	33			
+5	reserve	entry	2	entry	89	19			
+5	reserve	wrap	1	entry	89	16			
+5	reserve	wrap	2	entry	89	6			
+5	reserve	entry	1	internal	17357	850	88	32	29.1756
+5	reserve	entry	2	internal	17357	371	88	18	20.6127
+5	reserve	wrap	1	internal	17357	3588	88	16	22.3334
+5	reserve	wrap	2	internal	17357	2089	88	6	15.0494
+5	reserve	entry	1	wrap	483	59	49	19	18.1333
+5	reserve	entry	2	wrap	483	25	49	14	9.2
+5	reserve	wrap	1	wrap	483	275	49	12	24.4286
+5	reserve	wrap	2	wrap	483	199	49	6	11.4524
+6	development	entry	1	entry	416	65			
+6	development	entry	2	entry	416	33			
+6	development	wrap	1	entry	416	58			
+6	development	wrap	2	entry	416	36			
+6	development	entry	1	internal	88080	2055	409	64	48.1103
+6	development	entry	2	internal	88080	627	409	33	10.0501
+6	development	wrap	1	internal	88080	9532	409	58	58.0561
+6	development	wrap	2	internal	88080	5417	409	36	30.3455
+6	development	entry	1	wrap	2495	172	188	27	35.636
+6	development	entry	2	wrap	2495	77	188	16	8.583
+6	development	wrap	1	wrap	2495	817	188	35	51.0279
+6	development	wrap	2	wrap	2495	501	188	28	27.6702
+6	reserve	entry	1	entry	88	19			
+6	reserve	entry	2	entry	88	5			
+6	reserve	wrap	1	entry	88	8			
+6	reserve	wrap	2	entry	88	2			
+6	reserve	entry	1	internal	16639	362	87	18	14.7365
+6	reserve	entry	2	internal	16639	87	87	4	0.4296
+6	reserve	wrap	1	internal	16639	1713	87	8	12.1862
+6	reserve	wrap	2	internal	16639	912	87	2	7.2815
+6	reserve	entry	1	wrap	474	25	39	8	3.0333
+6	reserve	entry	2	wrap	474	9	39	1	0.8333
+6	reserve	wrap	1	wrap	474	155	39	6	4.8143
+6	reserve	wrap	2	wrap	474	92	39	2	3.5762
+7	development	entry	1	entry	413	18			
+7	development	entry	2	entry	413	12			
+7	development	wrap	1	entry	413	35			
+7	development	wrap	2	entry	413	20			
+7	development	entry	1	internal	84035	1019	404	18	22.7493
+7	development	entry	2	internal	84035	345	404	12	3.6244
+7	development	wrap	1	internal	84035	4944	404	35	33.9032
+7	development	wrap	2	internal	84035	2655	404	20	21.9013
+7	development	entry	1	wrap	2468	92	183	11	24.7015
+7	development	entry	2	wrap	2468	39	183	10	4.7
+7	development	wrap	1	wrap	2468	462	183	24	25.2236
+7	development	wrap	2	wrap	2468	234	183	19	14.2175
+7	reserve	entry	1	entry	88	5			
+7	reserve	entry	2	entry	88	1			
+7	reserve	wrap	1	entry	88	4			
+7	reserve	wrap	2	entry	88	1			
+7	reserve	entry	1	internal	15943	164	87	4	8.3678
+7	reserve	entry	2	internal	15943	35	87	1	0.2387
+7	reserve	wrap	1	internal	15943	880	87	4	7.6878
+7	reserve	wrap	2	internal	15943	449	87	1	5.9789
+7	reserve	entry	1	wrap	466	9	39	0	2.8333
+7	reserve	entry	2	wrap	466	5	39	0	0.5
+7	reserve	wrap	1	wrap	466	84	39	3	3.6524
+7	reserve	wrap	2	wrap	466	42	39	1	2.8333
+8	development	entry	1	entry	411	9			
+8	development	entry	2	entry	411	5			
+8	development	wrap	1	entry	411	25			
+8	development	wrap	2	entry	411	15			
+8	development	entry	1	internal	80130	589	400	9	11.7759
+8	development	entry	2	internal	80130	155	400	5	1.3848
+8	development	wrap	1	internal	80130	2809	400	24	21.0572
+8	development	wrap	2	internal	80130	1179	400	15	13.2415
+8	development	entry	1	wrap	2437	52	177	7	9.0205
+8	development	entry	2	wrap	2437	17	177	4	1.0
+8	development	wrap	1	wrap	2437	264	177	19	14.1755
+8	development	wrap	2	wrap	2437	134	177	13	7.8428
+8	reserve	entry	1	entry	88	2			
+8	reserve	entry	2	entry	88	0			
+8	reserve	wrap	1	entry	88	3			
+8	reserve	wrap	2	entry	88	0			
+8	reserve	entry	1	internal	15257	85	87	1	4.073
+8	reserve	entry	2	internal	15257	18	87	0	0.2377
+8	reserve	wrap	1	internal	15257	452	87	3	5.0776
+8	reserve	wrap	2	internal	15257	164	87	0	3.9609
+8	reserve	entry	1	wrap	464	6	39	0	2.5
+8	reserve	entry	2	wrap	464	4	39	0	0.5
+8	reserve	wrap	1	wrap	464	38	39	2	2.6667
+8	reserve	wrap	2	wrap	464	19	39	0	2.5
+9	development	entry	1	entry	409	8			
+9	development	entry	2	entry	409	4			
+9	development	wrap	1	entry	409	14			
+9	development	wrap	2	entry	409	4			
+9	development	entry	1	internal	76367	348	397	8	6.929
+9	development	entry	2	internal	76367	125	397	4	0.6822
+9	development	wrap	1	internal	76367	1548	397	13	9.0697
+9	development	wrap	2	internal	76367	629	397	4	3.6929
+9	development	entry	1	wrap	2399	27	175	7	2.4
+9	development	entry	2	wrap	2399	15	175	4	0.0
+9	development	wrap	1	wrap	2399	146	175	13	8.0483
+9	development	wrap	2	wrap	2399	72	175	4	3.8923
+9	reserve	entry	1	entry	88	0			
+9	reserve	entry	2	entry	88	0			
+9	reserve	wrap	1	entry	88	1			
+9	reserve	wrap	2	entry	88	0			
+9	reserve	entry	1	internal	14589	44	87	0	1.4177
+9	reserve	entry	2	internal	14589	9	87	0	0.0259
+9	reserve	wrap	1	internal	14589	232	87	1	1.4322
+9	reserve	wrap	2	internal	14589	69	87	0	0.0036
+9	reserve	entry	1	wrap	455	3	39	0	0.0
+9	reserve	entry	2	wrap	455	3	39	0	0.0
+9	reserve	wrap	1	wrap	455	24	39	1	0.6667
+9	reserve	wrap	2	wrap	455	10	39	0	0.0
+10	development	entry	1	entry	406	4			
+10	development	entry	2	entry	406	0			
+10	development	wrap	1	entry	406	4			
+10	development	wrap	2	entry	406	3			
+10	development	entry	1	internal	72726	188	394	4	2.6422
+10	development	entry	2	internal	72726	11	394	0	0.2213
+10	development	wrap	1	internal	72726	844	394	4	4.9918
+10	development	wrap	2	internal	72726	333	394	3	2.1986
+10	development	entry	1	wrap	2357	18	174	3	0.4
+10	development	entry	2	wrap	2357	0	174	0	0.0
+10	development	wrap	1	wrap	2357	88	174	4	6.3421
+10	development	wrap	2	wrap	2357	44	174	3	3.4833
+10	reserve	entry	1	entry	88	0			
+10	reserve	entry	2	entry	88	0			
+10	reserve	wrap	1	entry	88	0			
+10	reserve	wrap	2	entry	88	0			
+10	reserve	entry	1	internal	13932	21	87	0	1.3021
+10	reserve	entry	2	internal	13932	1	87	0	0.0266
+10	reserve	wrap	1	internal	13932	102	87	0	0.6605
+10	reserve	wrap	2	internal	13932	27	87	0	0.0
+10	reserve	entry	1	wrap	448	3	39	0	0.0
+10	reserve	entry	2	wrap	448	0	39	0	0.0
+10	reserve	wrap	1	wrap	448	14	39	0	0.0
+10	reserve	wrap	2	wrap	448	9	39	0	0.0

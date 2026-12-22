@@ -1,0 +1,643 @@
+mode	style	body	required	word	length	elsewhere	other	exact	corners	herbs	within
+index	strict	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+index	strict	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	strict	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+index	strict	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+index	strict	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+index	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+index	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+index	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+index	strict	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+index	strict	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+index	strict	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+index	strict	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+index	strict	Mercury	72r2 72v2	G87 G3 G13.2	3	70v1 70v2 71v 72r1 72r3	Moon	0			
+index	strict	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+index	strict	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+index	strict	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+index	strict	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+index	strict	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+index	strict	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+index	strict	Moon	71v 72r1 72r3	G87 G3 G13.2	3	70v1 70v2 72r2 72v2	Mercury	0			
+index	strict	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+index	strict	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+index	strict	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+index	strict	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+index	strict	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+index	strict	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+index	strict	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+index	strict	Saturn	72v1	G2 G7a G2 G75	4			1			
+index	strict	Saturn	72v1	G2 G7a G57 G63 G13.2	5			1			
+index	strict	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+index	strict	Saturn	72v1	G2 G87 G5 G75	4			1			
+index	strict	Saturn	72v1	G2 G87 G75	3			1			
+index	strict	Saturn	72v1	G296 G7a G57 G54 G75	5			1			
+index	strict	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+index	strict	Saturn	72v1	G3 G87 G7a G57 G63	5			1			
+index	strict	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+index	strict	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+index	strict	Saturn	72v1	G5 G87 G3 G75	4			1			
+index	strict	Saturn	72v1	G57 G3 G87 G54 G13.2	5			1			
+index	strict	Saturn	72v1	G57 G54 G13.0	3			1			
+index	strict	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+index	strict	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+index	strict	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+index	strict	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+index	strict	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+index	strict	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+index	strict	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+index	strict	Saturn	72v1	G75 G64 G13.2	3			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+index	strict	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+index	strict	Saturn	72v1	G87 G3 G13.1	3			1	paragraphSun 121Venus	H032	H032
+index	strict	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040
+index	strict	Saturn	72v1	G87 G3 G296 G13.2	4			1			
+index	strict	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+index	strict	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+index	strict	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+index	strict	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+index	strict	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+index	strict	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+index	strict	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	strict	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+index	strict	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+index	strict	Saturn	72v1	G87 G3 G57	3			1	faceMercury face10 121Jupiter		H032 H040 H094 H127 F165
+index	strict	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+index	strict	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+index	strict	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+index	strict	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+index	strict	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+index	strict	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+index	strict	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+index	strict	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+index	strict	Saturn	72v1	G87 G7a G13.2	3	73r 73v		0			
+index	strict	Saturn	72v1	G87 G7a G2 G296 G57 G54 G7a G75	8			1			
+index	strict	Saturn	72v1	G87 G7a G5 G296 G75	5			1			
+index	strict	Saturn	72v1	G87 G7a G57 G54 G57 G63	6			1			
+index	strict	Saturn	72v1	G87 G7a G57 G63	4	73r		0	paragraph4		H127
+index	strict	Saturn	72v1	G87 G7a G57 G63 G57 G54	6			1			
+index	strict	Saturn	72v1	G87 G7a G57 G8 G8 G63 G57 G54 G75	9			1			
+index	strict	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+index	strict	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+index	tips	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+index	tips	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	tips	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+index	tips	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+index	tips	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+index	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+index	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+index	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+index	tips	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+index	tips	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+index	tips	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+index	tips	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+index	tips	Mercury	72r2 72v2	G87 G3 G13.2	3	70v1 70v2 71v 72r1 72r3	Moon	0		H003 H040 H094 F165	H003 H040 H046 H094 H127 F165
+index	tips	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+index	tips	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+index	tips	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+index	tips	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+index	tips	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+index	tips	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+index	tips	Moon	71v 72r1 72r3	G87 G3 G13.2	3	70v1 70v2 72r2 72v2	Mercury	0		H003 H040 H094 F165	H003 H040 H046 H094 H127 F165
+index	tips	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+index	tips	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+index	tips	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+index	tips	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+index	tips	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+index	tips	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+index	tips	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+index	tips	Saturn	72v1	G2 G7a G2 G75	4			1			
+index	tips	Saturn	72v1	G2 G7a G57 G63 G13.2	5			1			
+index	tips	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+index	tips	Saturn	72v1	G2 G87 G5 G75	4			1			
+index	tips	Saturn	72v1	G2 G87 G75	3			1			
+index	tips	Saturn	72v1	G296 G7a G57 G54 G75	5			1			
+index	tips	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+index	tips	Saturn	72v1	G3 G87 G7a G57 G63	5			1			
+index	tips	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+index	tips	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+index	tips	Saturn	72v1	G5 G87 G3 G75	4			1			
+index	tips	Saturn	72v1	G57 G3 G87 G54 G13.2	5			1			
+index	tips	Saturn	72v1	G57 G54 G13.0	3			1			
+index	tips	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+index	tips	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+index	tips	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+index	tips	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+index	tips	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+index	tips	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+index	tips	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+index	tips	Saturn	72v1	G75 G64 G13.2	3			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+index	tips	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+index	tips	Saturn	72v1	G87 G3 G13.1	3			1	paragraphSun 121Venus	H032	H032
+index	tips	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040 H046
+index	tips	Saturn	72v1	G87 G3 G296 G13.2	4			1			
+index	tips	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+index	tips	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+index	tips	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+index	tips	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+index	tips	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+index	tips	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+index	tips	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	tips	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+index	tips	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+index	tips	Saturn	72v1	G87 G3 G57	3			1	faceMercury face10 121Jupiter		H032 H040 H046 H094 H127 F165
+index	tips	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+index	tips	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+index	tips	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+index	tips	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+index	tips	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+index	tips	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+index	tips	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+index	tips	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+index	tips	Saturn	72v1	G87 G7a G13.2	3	73r 73v		0			
+index	tips	Saturn	72v1	G87 G7a G2 G296 G57 G54 G7a G75	8			1			
+index	tips	Saturn	72v1	G87 G7a G5 G296 G75	5			1			
+index	tips	Saturn	72v1	G87 G7a G57 G54 G57 G63	6			1			
+index	tips	Saturn	72v1	G87 G7a G57 G63	4	73r		0	paragraph4		H127
+index	tips	Saturn	72v1	G87 G7a G57 G63 G57 G54	6			1			
+index	tips	Saturn	72v1	G87 G7a G57 G8 G8 G63 G57 G54 G75	9			1			
+index	tips	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+index	tips	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+index	pooled	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+index	pooled	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	pooled	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+index	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+index	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+index	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+index	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+index	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+index	pooled	Venus	70v2 71v 72r1 72v1	G87 G3 G13	3	70v1 72r2 72r3 72v2	Mercury Moon Saturn	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+index	pooled	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+index	pooled	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+index	pooled	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+index	pooled	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+index	pooled	Mercury	72r2 72v2	G87 G3 G13	3	70v1 70v2 71v 72r1 72r3 72v1	Moon Saturn Venus	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+index	pooled	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+index	pooled	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+index	pooled	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+index	pooled	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+index	pooled	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+index	pooled	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+index	pooled	Moon	71v 72r1 72r3	G87 G3 G13	3	70v1 70v2 72r2 72v1 72v2	Mercury Saturn Venus	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+index	pooled	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+index	pooled	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+index	pooled	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+index	pooled	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+index	pooled	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+index	pooled	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+index	pooled	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+index	pooled	Saturn	72v1	G2 G7 G2 G75	4			1			
+index	pooled	Saturn	72v1	G2 G7 G57 G63 G13	5			1			
+index	pooled	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+index	pooled	Saturn	72v1	G2 G87 G5 G75	4			1			
+index	pooled	Saturn	72v1	G2 G87 G75	3			1			
+index	pooled	Saturn	72v1	G296 G7 G57 G54 G75	5			1			
+index	pooled	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+index	pooled	Saturn	72v1	G3 G87 G7 G57 G63	5			1			
+index	pooled	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+index	pooled	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+index	pooled	Saturn	72v1	G5 G87 G3 G75	4			1			
+index	pooled	Saturn	72v1	G57 G3 G87 G54 G13	5			1			
+index	pooled	Saturn	72v1	G57 G54 G13	3	72r1 72r3		0	paragraph4		H127
+index	pooled	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+index	pooled	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+index	pooled	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+index	pooled	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+index	pooled	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+index	pooled	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+index	pooled	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+index	pooled	Saturn	72v1	G75 G64 G13	3			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+index	pooled	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+index	pooled	Saturn	72v1	G87 G3 G13	3	70v1 70v2 71v 72r1 72r2 72r3 72v2	Mercury Moon Venus	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+index	pooled	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040 H046
+index	pooled	Saturn	72v1	G87 G3 G296 G13	4			1			
+index	pooled	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+index	pooled	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+index	pooled	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+index	pooled	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+index	pooled	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+index	pooled	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+index	pooled	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	pooled	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+index	pooled	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+index	pooled	Saturn	72v1	G87 G3 G57	3			1	faceMercury face10 121Jupiter		H032 H040 H046 H094 H127 F165
+index	pooled	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+index	pooled	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+index	pooled	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+index	pooled	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+index	pooled	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+index	pooled	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+index	pooled	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+index	pooled	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+index	pooled	Saturn	72v1	G87 G7 G13	3	73r 73v		0			
+index	pooled	Saturn	72v1	G87 G7 G2 G296 G57 G54 G7 G75	8			1			
+index	pooled	Saturn	72v1	G87 G7 G5 G296 G75	5			1			
+index	pooled	Saturn	72v1	G87 G7 G57 G54 G57 G63	6			1			
+index	pooled	Saturn	72v1	G87 G7 G57 G63	4	73r		0	paragraph4		H127
+index	pooled	Saturn	72v1	G87 G7 G57 G63 G57 G54	6			1			
+index	pooled	Saturn	72v1	G87 G7 G57 G8 G8 G63 G57 G54 G75	9			1			
+index	pooled	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+index	pooled	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+index	expanded	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+index	expanded	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	expanded	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+index	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+index	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+index	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+index	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+index	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+index	expanded	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+index	expanded	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+index	expanded	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+index	expanded	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+index	expanded	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+index	expanded	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+index	expanded	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+index	expanded	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+index	expanded	Mercury	72r2 72v2	G87 G3 G57 G8 G8 G9	6	70v1 70v2 71v 72r1 72r3	Moon	0			
+index	expanded	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+index	expanded	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+index	expanded	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+index	expanded	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+index	expanded	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+index	expanded	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+index	expanded	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+index	expanded	Moon	71v 72r1 72r3	G87 G3 G57 G8 G8 G9	6	70v1 70v2 72r2 72v2	Mercury	0			
+index	expanded	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+index	expanded	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+index	expanded	Saturn	72v1	G2 G7a G2 G75	4			1			
+index	expanded	Saturn	72v1	G2 G7a G57 G63 G57 G8 G8 G9	8			1			
+index	expanded	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+index	expanded	Saturn	72v1	G2 G87 G5 G75	4			1			
+index	expanded	Saturn	72v1	G2 G87 G75	3			1			
+index	expanded	Saturn	72v1	G296 G7a G57 G54 G75	5			1			
+index	expanded	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+index	expanded	Saturn	72v1	G3 G87 G7a G57 G63	5			1			
+index	expanded	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+index	expanded	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+index	expanded	Saturn	72v1	G5 G87 G3 G75	4			1			
+index	expanded	Saturn	72v1	G57 G3 G87 G54 G57 G8 G8 G9	8			1			
+index	expanded	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+index	expanded	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+index	expanded	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+index	expanded	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+index	expanded	Saturn	72v1	G57 G54 G57 G9	4			1			
+index	expanded	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+index	expanded	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+index	expanded	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+index	expanded	Saturn	72v1	G75 G64 G57 G8 G8 G9	6			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+index	expanded	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+index	expanded	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040
+index	expanded	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+index	expanded	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+index	expanded	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+index	expanded	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+index	expanded	Saturn	72v1	G87 G3 G296 G57 G8 G8 G9	7			1			
+index	expanded	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+index	expanded	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+index	expanded	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 H120 F165	H003 H032 H120 F165
+index	expanded	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+index	expanded	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+index	expanded	Saturn	72v1	G87 G3 G57	3			1	paragraphSun faceMercury face10 121Jupiter 121Venus		H032 H040 H094 H127 F165
+index	expanded	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+index	expanded	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+index	expanded	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+index	expanded	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+index	expanded	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+index	expanded	Saturn	72v1	G87 G3 G57 G8 G9	5			1	paragraphSun 121Venus	H032	H032
+index	expanded	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+index	expanded	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+index	expanded	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+index	expanded	Saturn	72v1	G87 G7a G2 G296 G57 G54 G7a G75	8			1			
+index	expanded	Saturn	72v1	G87 G7a G5 G296 G75	5			1			
+index	expanded	Saturn	72v1	G87 G7a G57 G54 G57 G63	6			1			
+index	expanded	Saturn	72v1	G87 G7a G57 G63	4	73r		0	paragraph4		H127
+index	expanded	Saturn	72v1	G87 G7a G57 G63 G57 G54	6			1			
+index	expanded	Saturn	72v1	G87 G7a G57 G8 G8 G63 G57 G54 G75	9			1			
+index	expanded	Saturn	72v1	G87 G7a G57 G8 G8 G9	6	73r 73v		0			
+index	expanded	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+index	expanded	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+trial	strict	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+trial	strict	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	strict	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+trial	strict	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+trial	strict	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+trial	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+trial	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+trial	strict	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+trial	strict	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+trial	strict	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+trial	strict	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+trial	strict	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+trial	strict	Mercury	72r2 72v2	G87 G3 G13.2	3	70v1 70v2 71v 72r1 72r3	Moon	0			
+trial	strict	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+trial	strict	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+trial	strict	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+trial	strict	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+trial	strict	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+trial	strict	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+trial	strict	Moon	71v 72r1 72r3	G87 G3 G13.2	3	70v1 70v2 72r2 72v2	Mercury	0			
+trial	strict	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+trial	strict	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+trial	strict	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+trial	strict	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+trial	strict	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+trial	strict	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+trial	strict	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+trial	strict	Saturn	72v1	G2 G7a G2 G75	4			1			
+trial	strict	Saturn	72v1	G2 G7a G57 G63 G13.2	5			1			
+trial	strict	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+trial	strict	Saturn	72v1	G2 G87 G5 G75	4			1			
+trial	strict	Saturn	72v1	G2 G87 G75	3			1			
+trial	strict	Saturn	72v1	G296 G7a G57 G54 G75	5			1			
+trial	strict	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+trial	strict	Saturn	72v1	G3 G87 G7a G57 G63	5			1			
+trial	strict	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+trial	strict	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+trial	strict	Saturn	72v1	G5 G87 G3 G75	4			1			
+trial	strict	Saturn	72v1	G57 G3 G87 G54 G13.2	5			1			
+trial	strict	Saturn	72v1	G57 G54 G13.0	3			1			
+trial	strict	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+trial	strict	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+trial	strict	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+trial	strict	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+trial	strict	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+trial	strict	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+trial	strict	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+trial	strict	Saturn	72v1	G75 G64 G13.2	3			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+trial	strict	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+trial	strict	Saturn	72v1	G87 G3 G13.1	3			1	paragraphSun 121Venus	H032	H032
+trial	strict	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040
+trial	strict	Saturn	72v1	G87 G3 G296 G13.2	4			1			
+trial	strict	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+trial	strict	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+trial	strict	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+trial	strict	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+trial	strict	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+trial	strict	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+trial	strict	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	strict	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+trial	strict	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+trial	strict	Saturn	72v1	G87 G3 G57	3			1	faceMercury face10 121Jupiter		H032 H040 H094 H127 F165
+trial	strict	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+trial	strict	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+trial	strict	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+trial	strict	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+trial	strict	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+trial	strict	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+trial	strict	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+trial	strict	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+trial	strict	Saturn	72v1	G87 G7a G13.2	3	73r 73v		0			
+trial	strict	Saturn	72v1	G87 G7a G2 G296 G57 G54 G7a G75	8			1			
+trial	strict	Saturn	72v1	G87 G7a G5 G296 G75	5			1			
+trial	strict	Saturn	72v1	G87 G7a G57 G54 G57 G63	6			1			
+trial	strict	Saturn	72v1	G87 G7a G57 G63	4	73r		0	paragraph4		H127
+trial	strict	Saturn	72v1	G87 G7a G57 G63 G57 G54	6			1			
+trial	strict	Saturn	72v1	G87 G7a G57 G8 G8 G63 G57 G54 G75	9			1			
+trial	strict	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+trial	strict	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+trial	tips	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+trial	tips	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	tips	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+trial	tips	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+trial	tips	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+trial	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+trial	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+trial	tips	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+trial	tips	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+trial	tips	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+trial	tips	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+trial	tips	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+trial	tips	Mercury	72r2 72v2	G87 G3 G13.2	3	70v1 70v2 71v 72r1 72r3	Moon	0		H003 H040 H094 F165	H003 H040 H046 H094 H127 F165
+trial	tips	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+trial	tips	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+trial	tips	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+trial	tips	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+trial	tips	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+trial	tips	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+trial	tips	Moon	71v 72r1 72r3	G87 G3 G13.2	3	70v1 70v2 72r2 72v2	Mercury	0		H003 H040 H094 F165	H003 H040 H046 H094 H127 F165
+trial	tips	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+trial	tips	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+trial	tips	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+trial	tips	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+trial	tips	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+trial	tips	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+trial	tips	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+trial	tips	Saturn	72v1	G2 G7a G2 G75	4			1			
+trial	tips	Saturn	72v1	G2 G7a G57 G63 G13.2	5			1			
+trial	tips	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+trial	tips	Saturn	72v1	G2 G87 G5 G75	4			1			
+trial	tips	Saturn	72v1	G2 G87 G75	3			1			
+trial	tips	Saturn	72v1	G296 G7a G57 G54 G75	5			1			
+trial	tips	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+trial	tips	Saturn	72v1	G3 G87 G7a G57 G63	5			1			
+trial	tips	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+trial	tips	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+trial	tips	Saturn	72v1	G5 G87 G3 G75	4			1			
+trial	tips	Saturn	72v1	G57 G3 G87 G54 G13.2	5			1			
+trial	tips	Saturn	72v1	G57 G54 G13.0	3			1			
+trial	tips	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+trial	tips	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+trial	tips	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+trial	tips	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+trial	tips	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+trial	tips	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+trial	tips	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+trial	tips	Saturn	72v1	G75 G64 G13.2	3			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+trial	tips	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+trial	tips	Saturn	72v1	G87 G3 G13.1	3			1	paragraphSun 121Venus	H032	H032
+trial	tips	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040 H046
+trial	tips	Saturn	72v1	G87 G3 G296 G13.2	4			1			
+trial	tips	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+trial	tips	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+trial	tips	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+trial	tips	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+trial	tips	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+trial	tips	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+trial	tips	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	tips	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+trial	tips	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+trial	tips	Saturn	72v1	G87 G3 G57	3			1	faceMercury face10 121Jupiter		H032 H040 H046 H094 H127 F165
+trial	tips	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+trial	tips	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+trial	tips	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+trial	tips	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+trial	tips	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+trial	tips	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+trial	tips	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+trial	tips	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+trial	tips	Saturn	72v1	G87 G7a G13.2	3	73r 73v		0			
+trial	tips	Saturn	72v1	G87 G7a G2 G296 G57 G54 G7a G75	8			1			
+trial	tips	Saturn	72v1	G87 G7a G5 G296 G75	5			1			
+trial	tips	Saturn	72v1	G87 G7a G57 G54 G57 G63	6			1			
+trial	tips	Saturn	72v1	G87 G7a G57 G63	4	73r		0	paragraph4		H127
+trial	tips	Saturn	72v1	G87 G7a G57 G63 G57 G54	6			1			
+trial	tips	Saturn	72v1	G87 G7a G57 G8 G8 G63 G57 G54 G75	9			1			
+trial	tips	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+trial	tips	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+trial	pooled	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+trial	pooled	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	pooled	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+trial	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+trial	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+trial	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+trial	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+trial	pooled	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+trial	pooled	Venus	70v2 71v 72r1 72v1	G87 G3 G13	3	70v1 72r2 72r3 72v2	Mercury Moon Saturn	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+trial	pooled	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+trial	pooled	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+trial	pooled	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+trial	pooled	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+trial	pooled	Mercury	72r2 72v2	G87 G3 G13	3	70v1 70v2 71v 72r1 72r3 72v1	Moon Saturn Venus	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+trial	pooled	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+trial	pooled	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+trial	pooled	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+trial	pooled	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+trial	pooled	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+trial	pooled	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+trial	pooled	Moon	71v 72r1 72r3	G87 G3 G13	3	70v1 70v2 72r2 72v1 72v2	Mercury Saturn Venus	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+trial	pooled	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+trial	pooled	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+trial	pooled	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+trial	pooled	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+trial	pooled	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+trial	pooled	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+trial	pooled	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+trial	pooled	Saturn	72v1	G2 G7 G2 G75	4			1			
+trial	pooled	Saturn	72v1	G2 G7 G57 G63 G13	5			1			
+trial	pooled	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+trial	pooled	Saturn	72v1	G2 G87 G5 G75	4			1			
+trial	pooled	Saturn	72v1	G2 G87 G75	3			1			
+trial	pooled	Saturn	72v1	G296 G7 G57 G54 G75	5			1			
+trial	pooled	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+trial	pooled	Saturn	72v1	G3 G87 G7 G57 G63	5			1			
+trial	pooled	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+trial	pooled	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+trial	pooled	Saturn	72v1	G5 G87 G3 G75	4			1			
+trial	pooled	Saturn	72v1	G57 G3 G87 G54 G13	5			1			
+trial	pooled	Saturn	72v1	G57 G54 G13	3	72r1 72r3		0	paragraph4		H127
+trial	pooled	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+trial	pooled	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+trial	pooled	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+trial	pooled	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+trial	pooled	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+trial	pooled	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+trial	pooled	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+trial	pooled	Saturn	72v1	G75 G64 G13	3			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+trial	pooled	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+trial	pooled	Saturn	72v1	G87 G3 G13	3	70v1 70v2 71v 72r1 72r2 72r3 72v2	Mercury Moon Venus	0	paragraphSun 121Venus	H003 H032 H040 H094 F165	H003 H032 H040 H046 H094 H127 F165
+trial	pooled	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040 H046
+trial	pooled	Saturn	72v1	G87 G3 G296 G13	4			1			
+trial	pooled	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+trial	pooled	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+trial	pooled	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+trial	pooled	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+trial	pooled	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+trial	pooled	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+trial	pooled	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	pooled	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+trial	pooled	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+trial	pooled	Saturn	72v1	G87 G3 G57	3			1	faceMercury face10 121Jupiter		H032 H040 H046 H094 H127 F165
+trial	pooled	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H046 H127 F165	H032 H040 H046 H127 F165
+trial	pooled	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+trial	pooled	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+trial	pooled	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+trial	pooled	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+trial	pooled	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+trial	pooled	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+trial	pooled	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+trial	pooled	Saturn	72v1	G87 G7 G13	3	73r 73v		0			
+trial	pooled	Saturn	72v1	G87 G7 G2 G296 G57 G54 G7 G75	8			1			
+trial	pooled	Saturn	72v1	G87 G7 G5 G296 G75	5			1			
+trial	pooled	Saturn	72v1	G87 G7 G57 G54 G57 G63	6			1			
+trial	pooled	Saturn	72v1	G87 G7 G57 G63	4	73r		0	paragraph4		H127
+trial	pooled	Saturn	72v1	G87 G7 G57 G63 G57 G54	6			1			
+trial	pooled	Saturn	72v1	G87 G7 G57 G8 G8 G63 G57 G54 G75	9			1			
+trial	pooled	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+trial	pooled	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127
+trial	expanded	Mars	70v1 71r 73r	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 72v3	Mercury Moon Sun	0		H004 F165	H004 H094 F165
+trial	expanded	Mars	70v1 71r 73r	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 72v3	Saturn Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	expanded	Mars	70v1 71r 73r	G87 G3 G296 G87 G64 G57 G54	7	72v3	Sun	0			
+trial	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G296 G75	5	70v2 71v 72r1 72r2 72r3 72v2 73r	Mars Mercury Moon	0		H004 F165	H004 H094 F165
+trial	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G75	4	70v2 72r1 72r2 72v1 72v2 73v	Mercury Saturn	0		H120 F165	H120 F165
+trial	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G54	5	72r2 72r3 72v2 73v	Mercury	0		H004 F165	H004 F165
+trial	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G63	5	70v2 72r1 72r3 72v1 72v2 73r	Mars Saturn	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G57 G54	7	73r	Mars	0			
+trial	expanded	Sun	70v1 71r 72v3	G87 G3 G296 G87 G64 G75	6	70v2 72r3 72v1	Saturn	0			
+trial	expanded	Venus	70v2 71v 72r1 72v1	G87 G3 G296 G296 G87 G63	6	72r3	Moon Saturn	0		F165	F165
+trial	expanded	Venus	70v2 71v 72r1 72v1	G87 G3 G57 G63	4	72r2 72r3 73r 73v	Jupiter Moon Saturn	0		H127	H040 H094 H127
+trial	expanded	Mercury	72r2 72v2	G2 G296 G87 G54	4	72r1 72r3		0		H003 H004 F165	H003 H004 H120 F165
+trial	expanded	Mercury	72r2 72v2	G5 G296 G75	3	70v1 70v2 71r 72r3		0		H003 H004 H094 F165	H003 H004 H094 F165
+trial	expanded	Mercury	72r2 72v2	G87 G3 G296 G296 G75	5	70v1 70v2 71r 71v 72r1 72r3 72v3 73r	Mars Moon Sun	0		H004 F165	H004 H094 F165
+trial	expanded	Mercury	72r2 72v2	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72v1 72v3 73v	Saturn Sun	0		H120 F165	H120 F165
+trial	expanded	Mercury	72r2 72v2	G87 G3 G296 G87 G54	5	70v1 71r 72r3 72v3 73v	Sun	0		H004 F165	H004 F165
+trial	expanded	Mercury	72r2 72v2	G87 G3 G57 G54	4	71v 72r1 72r3 72v1	Moon Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+trial	expanded	Mercury	72r2 72v2	G87 G3 G57 G8 G8 G9	6	70v1 70v2 71v 72r1 72r3	Moon	0			
+trial	expanded	Moon	71v 72r1 72r3	G2 G296 G87 G63	4	72v2 72v3 73v		0		H003 H004 H120 F165	H003 H004 H120 F165
+trial	expanded	Moon	71v 72r1 72r3	G64 G57 G63	3	70v2 73r		0	paragraphSun	H003 H032 H120 H127 F165	H003 H004 H032 H120 H127 F165
+trial	expanded	Moon	71v 72r1 72r3	G87 G3 G296 G296 G75	5	70v1 70v2 71r 72r2 72v2 72v3 73r	Mars Mercury Sun	0		H004 F165	H004 H094 F165
+trial	expanded	Moon	71v 72r1 72r3	G87 G3 G296 G296 G87 G63	6	70v2 72v1	Saturn Venus	0		F165	F165
+trial	expanded	Moon	71v 72r1 72r3	G87 G3 G296 G87	4	70v1 71r		0	paragraphVenus		H003 H004 H032 H120 F165
+trial	expanded	Moon	71v 72r1 72r3	G87 G3 G57 G54	4	72r2 72v1 72v2	Mercury Saturn	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+trial	expanded	Moon	71v 72r1 72r3	G87 G3 G57 G63	4	70v2 72r2 72v1 73r 73v	Jupiter Saturn Venus	0		H127	H040 H094 H127
+trial	expanded	Moon	71v 72r1 72r3	G87 G3 G57 G8 G8 G9	6	70v1 70v2 72r2 72v2	Mercury	0			
+trial	expanded	Saturn	72v1	G2 G296 G296 G64 G75	5	72r1		0		H127	H127
+trial	expanded	Saturn	72v1	G2 G296 G57 G8 G3 G296 G75	7			1			
+trial	expanded	Saturn	72v1	G2 G7a G2 G75	4			1			
+trial	expanded	Saturn	72v1	G2 G7a G57 G63 G57 G8 G8 G9	8			1			
+trial	expanded	Saturn	72v1	G2 G87 G3 G57 G63	5			1			
+trial	expanded	Saturn	72v1	G2 G87 G5 G75	4			1			
+trial	expanded	Saturn	72v1	G2 G87 G75	3			1			
+trial	expanded	Saturn	72v1	G296 G7a G57 G54 G75	5			1			
+trial	expanded	Saturn	72v1	G3 G296 G75	3	70v1 72r2 73v		0			H040 H120 F165
+trial	expanded	Saturn	72v1	G3 G87 G7a G57 G63	5			1			
+trial	expanded	Saturn	72v1	G5 G296 G64 G75	4	72v3 73v		0			
+trial	expanded	Saturn	72v1	G5 G57 G54 G64 G75	5			1			
+trial	expanded	Saturn	72v1	G5 G87 G3 G75	4			1			
+trial	expanded	Saturn	72v1	G57 G3 G87 G54 G57 G8 G8 G9	8			1			
+trial	expanded	Saturn	72v1	G57 G54 G2 G87 G54	5			1			H004 H094 H127 F165
+trial	expanded	Saturn	72v1	G57 G54 G5 G296 G75	5	73r		0			
+trial	expanded	Saturn	72v1	G57 G54 G5 G64 G75	5			1			H127
+trial	expanded	Saturn	72v1	G57 G54 G57 G54	4			1	paragraphJupiter paragraphSun 130Mercury		
+trial	expanded	Saturn	72v1	G57 G54 G57 G9	4			1			
+trial	expanded	Saturn	72v1	G64 G57 G54 G57 G54	5			1	paragraphSun		
+trial	expanded	Saturn	72v1	G64 G57 G54 G63	4			1			H004
+trial	expanded	Saturn	72v1	G75 G3 G57 G54	4			1	paragraphVenus paragraphMoon	H127	H032 H127
+trial	expanded	Saturn	72v1	G75 G64 G57 G8 G8 G9	6			1	paragraphSaturn paragraph2	H032 H040	H003 H032 H040 H046 H094 H120 F165
+trial	expanded	Saturn	72v1	G75 G87 G3 G296 G57 G799	6			1			
+trial	expanded	Saturn	72v1	G87 G3 G2 G75	4	70v2 71v		0		H003 H040	H003 H032 H040
+trial	expanded	Saturn	72v1	G87 G3 G296 G296 G63	5	70v2 72r1 72r2 72r3 73r		0	paragraph2		
+trial	expanded	Saturn	72v1	G87 G3 G296 G296 G87 G63	6	70v2 71v 72r1 72r3	Moon Venus	0		F165	F165
+trial	expanded	Saturn	72v1	G87 G3 G296 G57 G54	5	71r		0			
+trial	expanded	Saturn	72v1	G87 G3 G296 G57 G63	5			1			
+trial	expanded	Saturn	72v1	G87 G3 G296 G57 G8 G8 G9	7			1			
+trial	expanded	Saturn	72v1	G87 G3 G296 G75	4	70v1 70v2 71r 72r1 72r2 72v2 72v3 73v	Mercury Sun	0		H120 F165	H120 F165
+trial	expanded	Saturn	72v1	G87 G3 G296 G87 G54 G63	6			1			
+trial	expanded	Saturn	72v1	G87 G3 G296 G87 G63	5	70v1 70v2 71r 72r1 72r3 72v2 72v3 73r	Mars Sun	0	paragraphVenus	H032 F165	H003 H032 H120 F165
+trial	expanded	Saturn	72v1	G87 G3 G296 G87 G64 G75	6	70v1 70v2 71r 72r3 72v3	Sun	0			
+trial	expanded	Saturn	72v1	G87 G3 G5 G296 G64 G75	6			1			
+trial	expanded	Saturn	72v1	G87 G3 G57	3			1	paragraphSun faceMercury face10 121Jupiter 121Venus		H032 H040 H094 H127 F165
+trial	expanded	Saturn	72v1	G87 G3 G57 G54	4	71v 72r1 72r2 72r3 72v2	Mercury Moon	0	faceMercury face10	H032 H127 F165	H032 H040 H127 F165
+trial	expanded	Saturn	72v1	G87 G3 G57 G54 G57 G54	6	72r1		0			
+trial	expanded	Saturn	72v1	G87 G3 G57 G54 G75	5	71v 72r2		0		H127	H127
+trial	expanded	Saturn	72v1	G87 G3 G57 G63	4	70v2 71v 72r1 72r2 72r3 73r 73v	Jupiter Moon Venus	0		H127	H040 H094 H127
+trial	expanded	Saturn	72v1	G87 G3 G57 G63 G296 G8 G63	7			1			
+trial	expanded	Saturn	72v1	G87 G3 G57 G8 G9	5			1	paragraphSun 121Venus	H032	H032
+trial	expanded	Saturn	72v1	G87 G3 G87	3	70v1 71r 71v 72v2 73v		0	paragraphMoon paragraph9 faceSaturn faceMars face12		H004 H040 H046 H094 H120 H127 F165
+trial	expanded	Saturn	72v1	G87 G3 G87 G54	4	71r 71v 72v2 72v3		0		H004 H040 H120 F165	H004 H040 H094 H120 H127 F165
+trial	expanded	Saturn	72v1	G87 G54 G296 G296 G57 G54 G75	7			1			
+trial	expanded	Saturn	72v1	G87 G7a G2 G296 G57 G54 G7a G75	8			1			
+trial	expanded	Saturn	72v1	G87 G7a G5 G296 G75	5			1			
+trial	expanded	Saturn	72v1	G87 G7a G57 G54 G57 G63	6			1			
+trial	expanded	Saturn	72v1	G87 G7a G57 G63	4	73r		0	paragraph4		H127
+trial	expanded	Saturn	72v1	G87 G7a G57 G63 G57 G54	6			1			
+trial	expanded	Saturn	72v1	G87 G7a G57 G8 G8 G63 G57 G54 G75	9			1			
+trial	expanded	Saturn	72v1	G87 G7a G57 G8 G8 G9	6	73r 73v		0			
+trial	expanded	Jupiter	70v2 72r3 73v	G87 G3 G296 G296 G64 G75	6	70v1 72r1		0		H127	H127
+trial	expanded	Jupiter	70v2 72r3 73v	G87 G3 G57 G63	4	71v 72r1 72r2 72v1 73r	Moon Saturn Venus	0		H127	H040 H094 H127

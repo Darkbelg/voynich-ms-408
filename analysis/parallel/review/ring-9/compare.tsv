@@ -1,0 +1,57 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+158	15820404	158204011	target	?	G54	G54	firm match	-
+158	15820406	158204015	target	?	G3	G3	firm match	-
+158	15820501	158205002	control	G2	G2	G2	firm match	1
+158	15820501	158205004	control	G57	G57	G57	firm match	1
+158	15820501	158205005	target	?	G799	G799	firm match	-
+158	15820502	158205008	target	?	G3	G3	firm match	-
+158	15820503	158205012	target	?	G3	G3	firm match	-
+158	15820503	158205014	control	G64	G64	[G64]	tentative match	1
+158	15820601	158206002	target	?	G3	G3	firm match	-
+158	15820603	158206013	target	?	G3	G3	firm match	-
+158	15820604	158206018	target	?	G3	G3	firm match	-
+158	15820704	158207016	target	?	[G3]	[G3]	tentative match	-
+158	15820801	158208005	control	G57	[G57]	[G57]	tentative match	1
+158	15820801	158208007	target	?	[G63]	[G63]	tentative match	-
+158	15820801	158208012	target	?	[G63]	[G63]	tentative match	-
+158	15820801	158208013	target	?	[G75]	[G75]	tentative match	-
+158	15820901	158209002	target	?	G3	G3	firm match	-
+158	15820901	158209007	control	G54	[G64]	G64	tentative match	0
+158	15820903	158209014	target	?	[G3]	[G3]	tentative match	-
+158	15820903	158209015	target	?	[G57]	[G296]	different	-
+158	15820903	158209016	target	?	[G57]	[G8]	different	-
+158	15820903	158209017	target	?	[G8]	[G8]	tentative match	-
+158	15820903	158209018	target	?	?	[G8]+[G9]	different	-
+158	15821002	158210006	target	?	[G87]	[G87]	tentative match	-
+158	15821002	158210009	control	G8	[G63]	[G63]	tentative match	0
+158	15821002	158210010	target	?	[G63]	[G63]	tentative match	-
+158	15821202	158212008	target	?	G3	G3	firm match	-
+158	15821202	158212011	target	?	[G75]	[G75]	tentative match	-
+158	15821301	158213002	target	?	G3	G3	firm match	-
+158	15821301	158213005	target	?	[G799]	G799	tentative match	-
+158	15821402	158214011	control	G87	[G75]	[G87]	different	0
+158	15821402	158214012	target	?	G3	G3	firm match	-
+158	15821801	158218003	target	?	G3	G3	firm match	-
+158	15821801	158218004	target	?	[G75]	[G75]	tentative match	-
+158	15821901	158219001	target	?	?	[G87]	different	-
+158	15821901	158219005	control	G75	[G75]	G75	tentative match	1
+158	15822001	158220005	target	?	?	[G57]	different	-
+158	15822301	158223001	target	?	G3	G3	firm match	-
+158	15822401	158224002	target	?	G3	G3	firm match	-
+158	15822601	158226002	target	?	G2	G2	firm match	-
+158	15822901	158229003	target	?	[G87]	[G87]	tentative match	-
+158	15823104	158231014	target	?	G3	G3	firm match	-
+158	15823201	158232005	target	?	[G64]	[G64]	tentative match	-
+158	15823201	158232006	target	?	[G75]	[G75]	tentative match	-
+158	15823301	158233002	target	?	G3	G3	firm match	-
+158	15823401	158234001	target	?	[G3]	[G3]	tentative match	-
+158	15823601	158236001	target	?	G3	G3	firm match	-
+158	15823601	158236002	control	G87	G87	G87	firm match	1
+158	15823701	158237005	target	?	[G87]	[G63]	different	-
+158	15823701	158237008	target	?	G799	G799	firm match	-
+158	15823801	158238002	target	?	[G7]	[G7]	tentative match	-
+158	15823801	158238005	target	?	?	?	both open	-
+158	15823801	158238006	target	?	?	?	both open	-
+158	15823901	158239001	target	?	[G799]	[G799]	tentative match	-
+158	15823901	158239002	target	?	?	[G63]	different	-
+158	15823901	158239003	target	?	?	[G64]	different	-

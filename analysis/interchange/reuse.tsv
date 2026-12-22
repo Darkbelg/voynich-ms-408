@@ -1,0 +1,17 @@
+mode	restriction	choices	both	mean_both	ge_both	either	mean_either	ge_either	mobile_hits	trials
+book	scan	10	6	2.676	28	28	15.002	1	28	1999
+book	length	10	6	4.055	240	28	19.542	1	26	1999
+book	head	10	6	4.637	512	28	25.063	441	27	1999
+book	boundary	10	6	4.902	611	28	25.287	465	27	1999
+book	three	10	6	4.821	583	28	25.395	514	27	1999
+book	length+head	10	6	4.641	479	28	22.606	10	25	1999
+book	length+boundary	10	6	5.49	1031	28	25.591	166	21	1999
+book	length+three	10	6	5.117	764	28	25.055	111	25	1999
+strict	scan	8	5	2.221	26	24	12.631	0	24	1999
+strict	length	8	5	3.866	562	24	17.66	3	20	1999
+strict	head	8	5	4.011	678	24	21.449	516	23	1999
+strict	boundary	8	5	4.065	731	24	21.179	421	23	1999
+strict	three	8	5	4.046	697	24	21.505	494	23	1999
+strict	length+head	8	5	4.36	921	24	20.581	69	19	1999
+strict	length+boundary	8	5	4.969	1491	24	22.219	369	18	1999
+strict	length+three	8	5	4.769	1290	24	22.529	433	19	1999

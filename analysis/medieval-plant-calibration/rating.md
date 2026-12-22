@@ -1,0 +1,9 @@
+Work from the assigned panel and its card images only. No outside references, earlier work, files, tools for identification or other readers. Use unaided botanical knowledge. Treat each drawing independently. Repeated candidates are possible. No guarantee of any correct option. The task is visual resemblance to the named genus in ordinary wild or historically plausible forms. Disregard availability and novelty of modern cultivars. Ignore writing, numbers and grey blanking, flag any legible name or specific image recognition. Focus on the central plant if neighbours intrude.
+
+For each card in panel order, describe what is visible and unclear before judging. Give each option an independent whole-picture 0–100 integer resemblance score. Several distinctive agreements 80–100, plausible overall structure with significant conflicts 60–79, partial resemblance 40–59, weak analogy below 40. Compare leaf insertion, branching and habit, flower or fruit structure and arrangement, root form and connections. Give hue, size and apparent fleshiness less weight. Missing parts may remain unknown. Do not normalize to 100. Ties allowed.
+
+Also rate each trait separately against each option. Use 2 for distinctive fit, 1 compatible, 0 uninformative or uncertain, -1 tension, -2 clear conflict, x for absent/unassessable organ. Roots include depicted basal swelling. Foliage includes blade and insertion. Reproductive includes flowers or fruits excluding colour. Colour concerns pigment alone. Layout means whole growth habit, branching and spatial arrangement, excluding individual organ shapes. Do not calculate whole score from these ratings.
+
+Output plain TSV with exact tab separated header
+card	option	score	roots	foliage	reproductive	colour	layout	observation	flag
+Three rows per card, option exactly as supplied. Give a brief visible observation including a diagnostic agreement or conflict in each row. Use - for no flag.

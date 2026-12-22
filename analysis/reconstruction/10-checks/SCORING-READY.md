@@ -1,0 +1,9 @@
+# Version 1 validation release · 2026-12-17
+
+**Scoring and reproduction are fixed.** Once [the final manifest](scoring-final.sha256) verifies, the original reader pairs in all six ranges can return to the previously withheld material under separate coordination. This release does not launch them. Subsequent readings are post-validation and must not enter the frozen development files or change the registered tests. Keep all private packets, candidate locations, decisions and scores out of reading assignments.
+
+All three supplied releases and the [scoring manifest](../coordination/scoring-v1.sha256) matched. The [coverage audit](coverage-v1/README.md) remains intact. The masked context test stopped first because none of the 14 required lower faces had an independently authorized, continuous passage with established height. The prior short windows supplied no substitute. No prediction lock or reveal took place. A dated T3 receipt identifies the stop only. The picture study had no eligible prediction and used no reserve evidence.
+
+Both shape contrasts were scored with the fixed exclusions and adverse treatment. Independent calculation agreed on grouping, leaf totals and decisions. This reproduces the calculation from the same visual judgments. It does not show that another observer would resolve the same boundaries. The test covers nominated locations in a fixed strip only. The restricted record preserves uncertainties, disputed links, excluded observations, numerical warnings during the development reproduction and the verifier’s pre-scoring parser correction. No score or private observation is included here.
+
+[Role ledger](ledger.md) · [Instructions](../coordination/scoring-instructions.md). Verify with `shasum -a 256 -c scoring-final.sha256` here. The nested manifest is relative to private/scoring and intended for the validation lead only.

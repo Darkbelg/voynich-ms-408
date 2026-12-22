@@ -1,0 +1,35 @@
+# What a repeated sky name would predict
+
+17 December 2026. Comparison words for the supplied picture order. I used the [design](design.md) and [predictions](lock.md), historical comparison images, and their editions and metadata. No Voynich transcription or image from scans 133–134 supplied a spelling. The last two rows follow the proposed sequence. None of these words has been recovered from the manuscript script.
+
+| Position | Chantilly sign | Walters month | Michael, sign | Michael, month |
+|---|---|---|---|---|
+| 1 | Pisces | Marcius | pisis | marzo |
+| 2 | Aries | Aprilis | ariens | avril |
+| 3 | Aries | Aprilis | ariens | avril |
+| 4 | Taurus | Mayus | tauro | mazo |
+| 5 | Taurus | Mayus | tauro | mazo |
+| 6 | Gemini | Iunius | zeminy | zugno |
+| 7 | Cancer | Iulius | canzer | luyo |
+| 8 | Leo | Augustus | leos | avosto |
+| 9 | Virgo | September | virgo | setenbrio |
+| 10 | Libra | October | libra | octobro |
+| 11, predicted | Scorpius | Nouember | scorpio | novenbro |
+| 12, predicted | Sagittarius | December | sazitario | dezenbro |
+
+The test imposes the duplicates and the March start. None of these sources gives this twelve-row pairing. The two duplicate pairs alone cannot distinguish signs from months. A rival alignment, suggested by Aries near March on the Chantilly page according to the [archived description](../bouchard-overlap/originals/research/2026-11-18-secteurs-rouges/temoin/NOTICE.md), starts Pisces at Februarius, doubles Marcius and Aprilis, and ends October, Nouember.
+
+**A check on a proposed simple alphabet.** Require the same caption position throughout. Within one column lowercase only and use rows 1–10 to determine the signs for each letter. If a single fixed substitution works, every letter of both final sign names is already available in its respective column. Chantilly predicts two names beginning and ending in s, the second with adjacent tt. Michael predicts two beginning in s and ending in o. Both month columns instead allow the full penultimate name and all but initial d of the last, giving `nouember`, `?ecember` or `novenbro`, `?ezenbro`. A question mark has no assigned value. These are constraints on a possible key, conditional on finding captions, boundaries and a consistent mapping. Keep the columns separate. A failed test leaves abbreviations, inflection and other writing systems open.
+
+## Where the spellings come from
+
+* Chantilly, Bibliothèque du château MS 65, f. 14v, [IRHT canvas](https://bvmm.irht.cnrs.fr/iiif/22470/canvas/canvas-2045982) and [offline details](../bouchard-overlap/originals/research/2026-11-18-secteurs-rouges/temoin/chantilly-14v-lectures.jpg). Read left column 12 then 1–9. The scroll for Scorpius is centred at (2612,3486) and Sagittarius at (2982,2969) on the 6584 × 4694 spread. The red month series at right allows Martius or Marcius and Mayus or Maius. I used the clearer independent calendar below to fix month spellings.
+* The Walters Art Museum W.196, Bruges, [calendar](https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W196/) and [offline line beginnings](../bouchard-overlap/originals/research/2026-11-18-secteurs-rouges/temoin/walters196-lectures.jpg), ff. 2v–12v, first name following KL. I followed the [Bouchard archive readings and original image coordinates, URLs and hashes](../bouchard-overlap/originals/research/2026-11-18-secteurs-rouges/temoin/corpus.json) after checking both montages. Capitalization regularized, r and s shapes combined, punctuation omitted. Keep y, initial I, and u in Nouember. Substituting modernized November would introduce a v absent from earlier months. The archive supplies details, not the underlying full Chantilly and Walters photos.
+* Michael of Rhodes, Museo Galileo, p. 130b [page](https://brunelleschi.imss.fi.it/michaelofrhodes/manuscript/page_130b.html), [offline image](../route-hands/sources/michael/images/130b_o.jpg), [offline edition](../route-hands/sources/michael/page_130b.html), first column x50–110, y110–990, entries 2–11. P. 131b [page](https://brunelleschi.imss.fi.it/michaelofrhodes/manuscript/page_131b.html), [offline image](../route-hands/sources/michael/images/131b_o.jpg), [offline edition](../route-hands/sources/michael/page_131b.html), header x82–557, y74–106. Each edition has the joined Italian string on line 91. I separated it by cell following the two tables. These are editorial readings. The small photos do not settle every letter or expansion, especially in September. Even within 130b there are variants such as aries and chanzer. Use the first column consistently.
+
+## A group with a single label
+
+* Al-Ṣūfī, Paris BnF Arabe 5036, f. 118v, c. 1430–1440 per the [archive record](../bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/medieval/NOMS-ARABES.json). [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b104627753), [photo source](https://www.cosmosophie.fr/uploads/medias/abd-al-ra-m-n-ibn-umar-taureau-69064813a537d443850082.jpg), [offline full page](../bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/medieval/bnf-arabe5036-f118v.jpg). The [Pleiades detail](../bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/medieval/bnf-arabe5036-f118v-pleiades.png) at (470,740)–(626,870) has four gold disks beside الثريا. The archive gives الدبران for Aldebaran at the eye (324,624)–(421,713). With article and without reading marks, the first has six base letters, first and last alike, the second seven, with the same initial pair. A match would require independent grounds for locating both features.
+* Later Latin comparators from the [same archive](../bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/etalons/SOURCES.md). Galileo, *Sidereus nuncius* (1610), [ETH 227792](https://www.e-rara.ch/zut/content/zoom/227792), [offline plate](../bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/etalons/galilee1610_pleiades_ETH_227792.jpg), heading PLEIADVM CONSTELLATIO above six large outlined stars. The standalone nominative Pleiades is a reconstruction from that heading. For a different seven-star group Bayer, *Uranometria* (1603), [ETH 77429](https://www.e-rara.ch/zut/content/zoom/77429), [offline table II](../bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/etalons/bayer1603_UMA_table1_ETH_77429.jpg), places Septem Triones beside α–η of the Great Bear. These early modern prints illustrate possible naming choices. A point count cannot establish the group, its name or the language of a label.
+
+All sources were already offline. [Bouchard snapshot](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41/research), [local manifest](../bouchard-overlap/sources.csv) rows 433, 438, 440, 478, 485–486, 2783 and 2785–2787, [Museo Galileo image manifest](../route-hands/pages.csv) rows 48 and 50 and [edition manifest](../route-hands/voyages.csv) rows 32–33 give local paths, retrieval on 17 December 2026, URLs, source and SHA-256. The snapshot date of retrieval does not date the original photography.

@@ -1,0 +1,64 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+155	draw	G1.1 G2.1	320	386	535	509	0	High paired curl and stem down to first row.	Window does not assign sign count.
+155	draw	G8.1 G10.1	299	791	480	908	0	Long bar with curled ends over a continuous row start missed in middle.	Upper loop close to row above.
+155	draw	G9.1 G10.8	1956	884	2185	991	0	Dark high curl continuous with stem below.	Touches next row at bottom.
+155	draw	G14.1 G15.8	1299	1116	1527	1231	0	Looped bar on a rising stem.	Faint left neighbour.
+155	draw	G21.1 G23.1	300	1462	450	1575	0	Long horizontal bar with left stem descends beside baseline loops.	Right tail reaches next row.
+155	draw	G22.1 G22.2 G23.7	1390	1501	1786	1618	0	Two tall loop tops extend from row under them.	Interior gap uncertain.
+155	draw	-	467	1620	632	1721	0	Two tall stems followed by raised hook and low curved run beside M2.	Slight overlap with M2 at left.
+155	draw	G29.1 G31.1	270	1814	493	1933	0	Left-stemmed horizontal curl over first low row cluster.	Upper curl close to preceding row.
+155	draw	G30.1 G31.10	2007	1895	2218	1986	0	Small top box covers bend of terminal descending curve.	Last turn at right edge.
+155	draw	G34.1 G36.1	261	2021	531	2130	0	Extended horizontal bar with low left stem beside first cluster.	Neighbouring upper row intrudes.
+155	draw	G34.2 G36.4	1045	2069	1198	2165	0	Two loop tops on rising stems.	Nearby preceding tail.
+155	draw	G35.1 G36.9	1724	2082	1918	2180	0	Paired curls above low row joined by stem.	Pale horizontal.
+155	draw	G41.1 G44.1	238	2380	451	2501	0	High curled bar extends to low left stem beside first loops.	Lower left bend close to margin.
+155	draw	G42.1 G44.3	673	2412	1014	2513	0	High twin curls on stem of low row.	Interior divisions open.
+155	draw	G43.1 G44.5	1217	2415	1366	2526	0	Tall dark loop joined to low stem.	Left curl faint.
+157	exclude	G51.7	4211	460	4253	525	0	Sloping outline into bird head.	Next row touches outline too.
+157	draw	G52.7	4078	503	4206	588	0	Paired stems and low curves end before bird.	Right tail faint.
+157	exclude	G59.1	2615	3055	2656	3077	90	Thin extended diagonal into drawing.	Near writing.
+157	exclude	G60.1	2651	2978	2714	3037	90	Continuation of diagonal to coloured scales.	No baseline run inside.
+157	exclude	G61.1	2702	2953	2765	3007	90	Returning curve of illustrated plume tip.	Near writing.
+157	exclude	G62.1	2764	3058	2784	3077	90	Small portion of coloured plume.	Edge detail.
+157	exclude	G62.2	2745	2972	2784	3029	90	Tips of pointed scales in illustration.	Edge detail.
+157	exclude	G83.1	3325	1834	3476	1880	0	Single slanting line well beyond box.	May be later mark.
+157	exclude	G84.4	3543	1845	3653	1908	0	Right-angle stroke into same long slant.	Fainter irregular marks below left remain uncertain.
+157	draw	G66.3	4466	1420	4539	1596	270	Paired stems and low curves continue to downturned hook.	Stem extends below baseline.
+157	draw	-	4470	1619	4533	1739	270	Looped stems flanked by low curves.	Rightmost tail drops.
+157	draw	-	4481	1787	4520	1902	270	Small closed loop then low curved strokes.	Raised dark mark belongs near row above.
+157	draw	-	4466	1920	4516	2022	270	Low curls ending in downward tail.	Close to following row.
+157	draw	G67.1	4480	2048	4530	2201	270	Tall open form with low curves on both sides.	Neighbouring upper stem.
+157	draw	G69.1	4440	995	4482	1118	270	Raised arch over low strokes and returning hook.	Lower row touches first curve.
+157	draw	G69.2	4432	1128	4493	1264	270	Two tall looped stems between rounded marks.	First stem touches preceding row.
+157	draw	-	4439	1281	4494	1437	270	High paired curves with low closed forms on both sides.	Fine tail.
+157	draw	G68.2	4426	1678	4483	1811	270	Raised bent stroke followed by three short curves.	Right tail descends.
+157	draw	-	4432	1838	4490	1991	270	Paired loop tops then short slants and terminal bend.	Adjacent upper tail.
+157	draw	G70.1	4430	2040	4487	2190	270	Tall twin loops and adjacent short slants.	First low curl drops.
+157	draw	G71.1	4390	1150	4435	1256	270	Small low slants and returning hook.	Right curve nearly touches row above.
+157	draw	G71.3 G71.4	4382	1415	4451	1594	270	High curls run down to low marks left uncovered between boxes.	No internal boundary inferred.
+156	draw	G3.1 G3.2	1355	857	1508	939	0	Single broad returning arc across two boxes then low angles.	Arc approaches coloured edge.
+156	exclude	G5.1	1361	958	1387	1019	0	Slant of green painted strip.	Next row starts farther right.
+156	exclude	G5.2	1398	957	1430	1021	0	Parallel thin edge of strip.	Nearby stem outside.
+156	draw	G5.3	1438	916	1605	1040	0	Low hook and paired loops including high tips and descending stem.	Stem approaches diagonal strip.
+156	draw	G2.1 G3.6	1842	750	2034	871	0	Two high curls on upright shafts.	Extra dot to right unclear.
+156	draw	G4.1 G5.6	2022	832	2161	951	0	High rising stroke with bent end above low row.	Upper arc fades.
+156	draw	G7.1 G8.2	1838	1018	1980	1127	0	Long rising curl attached to angled lower mark.	Two close rows.
+156	draw	G32.16 G38.1	4014	2757	4216	2856	180	One dark run boxed twice including downward twin loop.	No baseline in between.
+156	draw	G33.16 G36.1	3872	2663	4060	2758	180	Isolated small box sits on dark lower bend inside larger run.	Touches nearby concentric row.
+156	draw	G45.1 G46.1	5504	413	5776	510	0	Tall initial left of low curves and high single return.	Near panel fold.
+156	draw	G45.2 G46.3	5910	410	6016	512	0	Paired curls and high hook above low marks.	Right hook may stand alone.
+156	draw	G44.1 G46.5	6270	402	6346	510	0	Two high loop tops joined to low stems.	Close to preceding row.
+158	exclude	G21.1	5580	4860	5738	5013	0	Slanted illustrated outlines above a dark opening.	Partly lost at the fold.
+158	exclude	G22.1	5573	4935	5643	5006	0	Parallel hatching beside the same opening.	Fold worn.
+158	exclude	G22.2	5611	4973	5680	5043	0	Curved edge of lip above opening.	Fold worn.
+158	exclude	G11.1	5704	3667	5716	3707	90	Crease in unlettered space.	Very faint.
+158	exclude	G11.2	5728	3667	5754	3706	90	Parallel crease on fold.	Very faint.
+158	draw	G9.24 G24.1	5756	3589	5838	3816	90	Small box repeats final curled mark in long run across fold.	Surface split interrupts run.
+158	draw	G10.1 G23.1	5709	3516	5763	3589	90	Same short dash caught twice above writing.	Possibly hatching at fold. Retain one window.
+158	exclude	G7.1	4117	3771	4169	3818	0	Bend of vessel rim joining scallops.	No adjacent writing on rim.
+158	exclude	G7.2	4145	3429	4221	3509	0	Blue portion and outline at narrowing tip.	Adjacent label in M79.
+158	exclude	G8.1	4215	3431	4283	3471	0	Blue paint edge and adjoining contour.	Adjacent label in M78.
+158	exclude	G17.1	5947	6186	6018	6242	0	One star within repeated field.	No row here.
+158	draw	G18.1 G16.2	6253	5160	6366	5239	0	Small loop counted twice at start of rising run.	Distinct dark group at left.
+158	draw	G16.18	5770	6397	5911	6568	180	Faint curved run outside scallops ends with tall pair.	Very pale near crease.
+158	draw	-	5915	6567	5995	6640	180	Low hook and paired bent strokes in gap along diagonal rim.	Neighbouring faded run above.

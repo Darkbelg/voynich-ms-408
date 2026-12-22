@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · Bath comparisons</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+body{font:17px/1.5 system-ui;color:#272620;background:#f8f6f1;margin:2em auto;max-width:980px;padding:0 1em}
+h1{font:2em Georgia,serif;margin:0}a{color:#085957}button,select{font:inherit;background:white;color:#174e4a;padding:.4em;border:1px solid #999;border-radius:4px;max-width:100%}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.55em;margin-bottom:.6em}
+#signs{font:64px "MS 408 Forms";text-rendering:geometricPrecision;white-space:nowrap}
+#meta{overflow-wrap:anywhere}svg{display:block;width:100%;margin-bottom:1em}rect{stroke:#b33d16;stroke-width:1.6;fill:none}small{display:block}#place{max-width:min(100%,36em)}
+</style>
+<h1>Possible readings near the pools</h1>
+<p>Choose a hypothesis to compare all matches. These meanings remain unconfirmed. <a href="README.md">Study</a> · <a href="matches.tsv">Ink register</a> · <a href="trial.tsv">Trial divisions</a></p>
+<nav><select id="idea" aria-label="Hypothesis"><option value="woman water">Woman or water</option><option value="bath">Bath</option><option value="womb">Womb</option></select>
+<select id="type" aria-label="Run"><option value="">All divisions</option><option value="whole">Whole run</option><option value="inside">Within run</option><option value="across">Across runs</option></select>
+<select id="section" aria-label="Section"><option value="">All scans</option><option value="water_plants">Water plants in test</option><option value="water_controls">Plant controls</option><option value="pools_reserved">Reserved pools</option><option value="individual_reserved">Reserved separate figures</option><option value="figures_reserved">Reserved figure circles</option><option value="diagrams">Other circles</option><option value="vessel_pages">Vessel pages</option><option value="stars">Starred pages</option></select></nav>
+<nav><button id="prev">Previous</button><select id="place" aria-label="Location"></select><button id="next">Next</button><span id="num"></span></nav>
+<div id="detail">
+<nav><span id="signs"></span><span id="codes"></span></nav>
+<svg id="photo" aria-label="Location on the Yale photograph" viewBox="0 0 760 305"><image id="plate"/><rect id="mark"/></svg>
+<div id="meta"></div>
+<p><a id="reader">Reading book</a> · <a id="local">Offline Yale TIFF</a> · <a id="source">Yale</a></p>
+<small>The box follows the indexed ink. Compare the strokes and check each apparent gap. “Bounded” means the reading book proposes cuts on both sides only, including tentative cuts. A cut inside counts as “cut”.</small>
+</div>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+let rows=[];
+function filters(ink){
+ rows=data.filter(r=>r[0]===el('idea').value && (!el('type').value||r[4]===el('type').value) && (!el('section').value||r[16].split(' ').includes(el('section').value)));
+ el('place').replaceChildren(...rows.map((r,i)=>new Option(r[1]+' · '+r[2]+' · ink '+r[3].split('|')[0]+' · '+r[4],i)));
+ show(Math.max(0,rows.findIndex(r=>r[3].split('|')[0]===ink)));
+}
+function show(i){
+ el('detail').hidden=!rows.length;
+ el('num').textContent=rows.length?(i+1)+' of '+rows.length:'No matches';
+ el('prev').disabled=!i;el('next').disabled=i+1>=rows.length;
+ if(!rows.length)return;
+ el('place').selectedIndex=i;
+ const r=rows[i], [x,y,a,b]=r[7].split(' ').map(Number);
+ el('signs').textContent=r[10];
+ el('codes').textContent=r[8]+' · '+r[9].split('|').filter(x=>x!=='-').join(' ')+' '+r[2];
+ el('meta').textContent='Ink '+r[3].replaceAll('|',' · ')+'   /   Box '+r[7]+'   /   Trial divisions  '+r[5];
+ for(const [j,id] of ['reader','local','source'].entries())el(id).href=r[13+j];
+ const set=(id,attrs)=>Object.entries(attrs).forEach(([k,v])=>el(id).setAttribute(k,v));
+ set('plate',{href:'../../parallel/plates/'+String(r[1]).padStart(3,'0')+'.jpg',width:r[11],height:r[12]});
+ set('mark',{x:x-5,y:y-5,width:a-x+10,height:b-y+10});
+ set('photo',{viewBox:[x-250,y-125,a-x+500,b-y+250].join(' ')});
+}
+for(const id of ['idea','type','section'])el(id).onchange=()=>filters('');
+el('prev').onclick=()=>show(el('place').selectedIndex-1);
+el('next').onclick=()=>show(el('place').selectedIndex+1);
+el('place').onchange=()=>show(el('place').selectedIndex);
+const wanted=location.hash.slice(1)||'7011017';
+el('idea').value=data.find(r=>r[3].split('|')[0]===wanted)?.[0]||'woman water';
+filters(wanted);
+</script>
+</html>

@@ -1,0 +1,8 @@
+repeat,scan,image_id,panel,x0,y0,x1,y1,ccw,role,check
+R1,168,1006239,93v,200,855,380,3025,270,partial,Only peaks and upper portions exposed
+R1,170,1006241,94v,416,850,606,3040,270,reference,Long left strip with lower curves exposed and further tips below
+R1,172,1006243,95v1,168,860,305,3010,270,partial,Only peaks and upper portions exposed
+R2,168,1006239,93v,2460,245,2680,990,0,reference,Right ends beside upper red and lower green
+R2,169,1006240,94r,0,270,120,1015,0,partial,Clipped beyond left gutter
+R3,170,1006241,94v,2640,450,2890,1360,0,reference,Right ends in left panel
+R3,171,1006242,95v2,0,460,100,1280,0,partial,Clipped beyond left gutter

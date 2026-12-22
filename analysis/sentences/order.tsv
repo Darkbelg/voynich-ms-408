@@ -1,0 +1,7 @@
+rule	first	second	sample	intervals	tested	forward	reverse	both	neither	leaves_hit
+excess	G57 G8 G8 G9	G1 G87 G3 G296	fit	147	106	14	7	2	83	5
+excess	G57 G8 G8 G9	G1 G87 G3 G296	check	109	84	5	9	1	69	3
+excess	G57 G8 G8 G9	G1 G87 G3 G296	pilot	21	16	2	4	0	10	2
+frequency	G57 G8 G8 G9	G75 G1 G87 G3	fit	147	106	12	8	7	79	5
+frequency	G57 G8 G8 G9	G75 G1 G87 G3	check	109	84	9	14	1	60	5
+frequency	G57 G8 G8 G9	G75 G1 G87 G3	pilot	21	16	2	4	0	10	1

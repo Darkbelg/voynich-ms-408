@@ -1,0 +1,109 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+132	13200201	132002001	target	?	[G2]	[G5]	different	-
+132	13200201	132002002	target	?	[G5]	[G5]	tentative match	-
+132	13200201	132002003	target	?	?	?	both open	-
+132	13200603	132006009	target	?	[G75]	[G75]	tentative match	-
+132	13200603	132006010	control	G8	[G75]	[G54]	different	0
+132	13200603	132006011	target	?	[G296]+[G75]	[G75]	different	-
+132	13200701	132007001	target	?	[G57]	[G8]	different	-
+132	13200701	132007002	target	?	[G75]	[G63]	different	-
+132	13200801	132008001	control	G64	[G63]	[G64]	different	0
+132	13200801	132008002	target	?	[G5]	[G57]	different	-
+132	13200801	132008003	target	?	[G5]	[G63]	different	-
+132	13200802	132008008	target	?	[G75]	[G75]	tentative match	-
+132	13201001	132010002	target	?	G2	G87	different	-
+132	13201101	132011004	target	?	[G296]	?	different	-
+132	13201101	132011005	target	?	[G57]	[G57]	tentative match	-
+132	13201102	132011007	target	?	[G2]	[G2]	tentative match	-
+132	13201102	132011008	target	?	[G296]+[G296]	[G296]	different	-
+132	13201102	132011009	target	?	[G3]	[G3]	tentative match	-
+132	13201102	132011010	target	?	[G75]	?	different	-
+132	13201201	132012001	control	G87	G87	[G87]	tentative match	1
+132	13201201	132012002	target	?	[G3]	[G3]	tentative match	-
+132	13201201	132012003	target	?	?	?	both open	-
+132	13201201	132012004	target	?	?	?	both open	-
+132	13201201	132012005	target	?	?	?	both open	-
+132	13201202	132012006	target	?	[G75]	[G75]	tentative match	-
+132	13201202	132012007	target	?	[G2]	[G2]	tentative match	-
+132	13201202	132012008	target	?	?	?	both open	-
+132	13201202	132012009	target	?	?	?	both open	-
+132	13201301	132013002	target	?	[G3]	[G3]	tentative match	-
+132	13201301	132013003	target	?	[G296]	[G296]	tentative match	-
+132	13201301	132013004	target	?	?	?	both open	-
+132	13201302	132013005	target	?	[G3]	[G3]	tentative match	-
+132	13201302	132013006	target	?	[G87]	[G87]	tentative match	-
+132	13201303	132013011	target	?	[G63]	[G63]	tentative match	-
+132	13201402	132014006	target	?	[G799]	[G63]	different	-
+132	13201502	132015008	control	G3	G3	G3	firm match	1
+132	13201502	132015009	control	G2	G2	G2	firm match	1
+132	13201502	132015011	target	?	[G64]	[G64]	tentative match	-
+132	13201802	132018005	target	?	[G75]	?	different	-
+132	13202202	132022007	target	?	[G75]	?	different	-
+132	13203002	132030008	target	?	[G799]	[G64]	different	-
+132	13203701	132037002	control	G7	G7	G7	firm match	1
+132	13203701	132037004	target	?	[G799]	?	different	-
+132	13204001	132040002	control	G3	G3	G3	firm match	1
+132	13204001	132040005	target	?	?	?	both open	-
+132	13204101	132041005	target	?	[G57]	?	different	-
+132	13204401	132044001	control	G87	G87	G87	firm match	1
+132	13204401	132044004	target	?	?	?	both open	-
+132	13204601	132046007	target	?	?	[G75]	different	-
+132	13204701	132047002	target	?	[G64]	[G64]	tentative match	-
+132	13204701	132047003	target	?	?	[G57]	different	-
+132	13205101	132051001	control	G87	[G75]	[G75]	tentative match	0
+132	13205101	132051002	control	G3	G3	G3	firm match	1
+132	13205101	132051005	target	?	?	?	both open	-
+132	13205701	132057001	target	?	[G2]	[G296]	different	-
+132	13205701	132057002	target	?	[G2]	[G87]	different	-
+132	13206001	132060003	target	?	[G2]	[G2]	tentative match	-
+132	13215601	132156001	target	?	[G7]	G7	tentative match	-
+133	13300402	133004003	control	G2	G2	G2	firm match	1
+133	13300402	133004006	target	?	[G63]	[G63]	tentative match	-
+133	13301701	133017002	target	?	[G87]	G87	tentative match	-
+133	13302102	133021011	target	?	[G9a]	[G63]	different	-
+133	13302201	133022006	target	?	?	?	both open	-
+133	13302202	133022009	target	?	[G57]	[G9]	different	-
+133	13302801	133028004	target	?	G64	G64	firm match	-
+133	13302801	133028005	control	G75	G75	G75	firm match	1
+133	13303101	133031005	target	?	[G799]	?	different	-
+133	13303501	133035003	control	G75	[G3]	[G57]	different	0
+133	13303501	133035004	target	?	[G9a]	?	different	-
+133	13303601	133036001	target	?	G296+G296	[G5]	different	-
+133	13303801	133038001	target	?	G3	G3	firm match	-
+133	13303801	133038003	target	?	G8+[G63]	[G63]	different	-
+133	13304101	133041007	target	?	[G54]	?	different	-
+133	13304201	133042004	target	?	[G296]+[G296]	?	different	-
+134	13400404	134004012	target	?	[G63]	[G54]	different	-
+134	13400504	134005014	target	?	[G75]	[G75]	tentative match	-
+134	13400603	134006015	target	?	G296+[G2]	G296	different	-
+134	13400603	134006016	target	?	[G2]	[G2]	tentative match	-
+134	13400902	134009007	target	?	[G87]	[G87]	tentative match	-
+134	13400902	134009008	target	?	[G63]	G63	tentative match	-
+134	13400902	134009009	control	G57	[G57]	G57	tentative match	1
+134	13401301	134013001	target	?	[G9a]	[G87]	different	-
+134	13401301	134013002	control	G3	G3	G3	firm match	1
+134	13401301	134013004	control	G87	G87	G87	firm match	1
+134	13401301	134013005	target	?	G64	G64	firm match	-
+134	13401403	134014010	target	?	[G2]	[G2]	tentative match	-
+134	13401802	134018008	target	?	[G2]	[G2]	tentative match	-
+134	13402002	134020003	control	G296	G296	G296	firm match	1
+134	13402002	134020005	target	?	[G296]	[G63]	different	-
+134	13402601	134026001	target	?	[G87]	[G87]	tentative match	-
+134	13402601	134026002	target	?	[G3]	[G3]	tentative match	-
+134	13402601	134026004	target	?	[G75]	[G75]	tentative match	-
+134	13403201	134032002	control	G8	G8	G8	firm match	1
+134	13403201	134032003	target	?	[G87]	[G57]	different	-
+134	13403201	134032004	target	?	?	?	both open	-
+134	13404101	134041002	target	?	[G2]+[G9a]	[G57]	different	-
+134	13404301	134043002	target	?	[G7]	[G7]	tentative match	-
+134	13404601	134046002	target	?	[G3]	[G3]	tentative match	-
+134	13404702	134047004	target	?	[G57]	[G57]	tentative match	-
+134	13404801	134048004	target	?	[G2]	[G296]	different	-
+134	13404901	134049002	target	?	[G63]	[G63]	tentative match	-
+134	13404901	134049004	target	?	G8	[G8]	tentative match	-
+134	13404901	134049005	target	?	[G8]	[G8]	tentative match	-
+134	13404901	134049006	target	?	[G9a]	[G9]	different	-
+134	13405001	134050001	target	?	[G87]	[G75]	different	-
+134	13405001	134050005	control	G87	G87	G87	firm match	1
+134	13490101	134901001	target	?	?	?	both open	-
+134	13490101	134901002	target	?	?	?	both open	-

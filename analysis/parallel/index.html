@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Voynich · MS 408</title>
+  <link rel="stylesheet" href="../font/forms.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="book.js"></script>
+  <script defer src="parts.js"></script>
+  <script defer src="samples.js"></script>
+  <script defer src="lines/map.js"></script>
+  <script defer src="lines/layout.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="contract" viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="fit" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M2 6v12M22 6v12"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M9.5 14.5a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7L11 6m3.5 3.5a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7L13 18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m3 21 3-13 9-4 5 5-4 9-13 3Zm0 0 7-7m4-11 7 7"/><circle cx="11" cy="13" r="1.7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <header>
+    <div class="brand">
+      <svg class="leaf" viewBox="0 0 38 44" aria-hidden="true">
+        <path d="M17 41q5-13 2-23M19 29Q3 30 3 12q14 4 16 17m0 5q3-14 16-16-3 15-16 16M19 20Q11 10 21 2q6 9-2 18Z" fill="none" stroke-width="1.6"/>
+        <path d="m19 29-10-9m10 14 10-10m-10-4 1-12" stroke-width="1.3"/>
+      </svg>
+      <h1>Voynich</h1><span>MS 408</span>
+    </div>
+    <nav aria-label="Manuscript navigation">
+      <button id="prev" class="square" title="Previous page (←)" aria-label="Previous page"><svg><use href="#left"/></svg></button>
+      <button id="choose" aria-haspopup="dialog"><span id="folio">Choose page</span><svg><use href="#down"/></svg></button>
+      <button id="next" class="square" title="Next page (→)" aria-label="Next page"><svg><use href="#right"/></svg></button>
+    </nav>
+    <div class="tools">
+      <button id="straight" aria-pressed="false" aria-label="Straight lines" title="Align forms by physical line (L)" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 10h13M3 15h18M3 20h10"/></svg><span>Straight lines</span>
+      </button>
+      <button id="rings" hidden aria-haspopup="dialog" aria-controls="ringPicker" aria-label="Choose a ring" title="Choose a ring (1–9)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="4" cy="4" r="2.4"/><circle cx="12" cy="4" r="2.4"/><circle cx="20" cy="4" r="2.4"/>
+          <circle cx="4" cy="12" r="2.4"/><circle cx="12" cy="12" r="3"/><circle cx="20" cy="12" r="2.4"/>
+          <circle cx="4" cy="20" r="2.4"/><circle cx="12" cy="20" r="2.4"/><circle cx="20" cy="20" r="2.4"/>
+        </svg><span>Rings</span>
+      </button>
+      <a id="transcript" hidden aria-label="Read the line transcription" title="Line transcription"><svg><use href="#pen"/></svg><span>Transcription</span></a>
+      <button id="fullscreen" class="square" title="Full screen (F)" aria-label="Full screen"><svg><use href="#expand"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="reading">
+      <div class="caption"><h2 id="reading"><span class="forms-icon" aria-hidden="true">■◆</span>MS 408 Forms</h2>
+        <select id="blocks" aria-label="Inspect a proposed block beside a star" title="Proposed blocks beside margin stars" hidden></select>
+        <span id="counts"></span><button id="variant" hidden></button><button id="separate" title="Highlight marks outside the main script" aria-pressed="false" hidden></button></div>
+      <div class="view" id="symbols"><canvas aria-label="Manuscript with MS 408 Forms in place of indexed ink"></canvas><div class="target" hidden></div></div>
+    </section>
+    <section aria-labelledby="facsimile">
+      <div class="caption"><h2 id="facsimile"><svg><use href="#pen"/></svg>Original</h2><button id="source" aria-haspopup="dialog" title="Photograph details and original TIFF"><span></span><svg><use href="#arrow"/></svg></button></div>
+      <div class="view" id="original"><canvas aria-label="Original Yale colour photograph"></canvas><div class="target" hidden></div></div>
+    </section>
+    <div role="status" id="status">Opening manuscript…</div>
+  </main>
+  <aside id="legend" aria-label="Core forms" hidden>
+    <div id="keylist"></div>
+    <div class="compare">
+      <label for="reading13">G13</label>
+      <select id="reading13" aria-label="How to display G13">
+        <option value="parts">Separate slants</option>
+        <option value="joined">Group the slants</option>
+        <option value="forms">Show whole forms</option>
+      </select>
+      <div id="examples" aria-label="G13 examples"></div>
+      <span id="explain13"></span>
+    </div>
+  </aside>
+  <footer>
+    <div class="order">
+      <span id="counter"></span>
+      <button id="spread" hidden></button>
+    </div>
+    <div class="zoom">
+      <button id="out" class="square" title="Zoom out (−)" aria-label="Zoom out"><svg><use href="#minus"/></svg></button>
+      <button id="amount" title="Reset zoom (0)">100%</button>
+      <button id="in" class="square" title="Zoom in (+)" aria-label="Zoom in"><svg><use href="#plus"/></svg></button>
+      <div class="rule"></div>
+      <button id="reset" title="Fit page (0)" aria-label="Fit page"><svg><use href="#fit"/></svg><span>Fit page</span></button>
+    </div>
+    <div class="hint">
+      <span id="hint">Hover either page to compare</span>
+      <button id="key" aria-controls="legend" aria-expanded="false" title="Show or hide core forms (K)"><span class="forms-icon" aria-hidden="true">■◆</span>Core forms<svg class="chevron"><use href="#down"/></svg></button>
+    </div>
+  </footer>
+  <template id="inkButton">
+    <button type="button" class="copy-ink"><span></span><svg aria-hidden="true"><use href="#copy"/></svg></button>
+  </template>
+  <div id="peek" hidden>
+    <div id="token"></div><canvas id="sample" width="184" height="140"></canvas>
+    <div class="meta">
+      <strong id="group"></strong><span id="construction"></span><span id="ink"></span>
+      <span id="copyStatus" role="status"></span><span id="detail"></span>
+    </div>
+    <figure id="ringLine" hidden>
+      <canvas width="848" height="244" aria-label="Neighbouring ink centred on the selected mark"></canvas>
+      <figcaption><button id="halfTurn" type="button" aria-pressed="false" title="Turn the nearby ink strip upside down">Turn 180°</button><span id="ringAngle" aria-live="polite"></span></figcaption>
+    </figure>
+  </div>
+  <dialog id="ringPicker" aria-labelledby="ring-title">
+    <div class="dialog-top"><h2 id="ring-title">Choose a ring</h2><button class="dismiss square" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+    <div id="ringMap"><canvas width="1000" height="1000" aria-hidden="true"></canvas></div>
+    <button id="allRings">Full spread</button>
+  </dialog>
+  <dialog id="pages" aria-labelledby="list-title">
+    <div class="dialog-top"><h2 id="list-title">Pages and groups</h2><button class="dismiss square" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+    <label class="find"><svg><use href="#search"/></svg><input id="find" autocomplete="off" type="search" placeholder="Folio, scan, group or ink in this view" aria-label="Find a folio, scan, group or ink number in this view"></label>
+    <a class="review-link" id="readingBook" href="../reading-book/index.html">Reading book <span>Read this folio →</span></a>
+    <div id="results"></div>
+    <a class="review-link" href="review/index.html">Review the single gaps <span>112 candidates →</span></a>
+    <a class="review-link" href="../grounding/frequency/index.html">Sky and plant pages <span>Compare 1,296 groups →</span></a>
+    <a class="review-link" href="../grounding/star-search/index.html">Star inscriptions <span>Trace repeats and gaps →</span></a>
+    <a class="review-link" href="../blocks/index.html">Passage openings <span>Compare ink →</span></a>
+    <a class="review-link" href="../cup-audit/index.html#revised">One pair or separate cups? <span>Check <span class="inline-form">◆</span> and <span class="inline-form">●</span> →</span></a>
+    <a class="review-link" href="../cup-audit/findings.html">Repeats after the corrections <span>Test <span class="inline-form">△</span> G7 again →</span></a>
+    <a class="review-link" href="../readings-g7/index.html"><span>What could <span class="inline-form">△</span> G7 mean?</span> <span>Test readings →</span></a>
+    <a class="review-link" href="../alternation/index.html">One shaft or two? <span>Compare <span class="inline-form">△</span> and <span class="inline-form">■</span> →</span></a>
+    <a class="review-link" href="../sign-families/index.html"><span>Compare <span class="inline-form">■</span> G3 and <span class="inline-form">△</span> G7</span> <span>98 study examples →</span></a>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title">
+    <div class="dialog-top"><h2 id="about-title">Original photograph</h2><button class="dismiss square" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+    <p id="provenance"></p>
+    <p>Both views follow the same page outline. On the left, a soft mask covers the indexed writing. Blue digits show the folio number. A dashed underline marks a faint digit read with help from the sequence. Hover to see the dictionary entry.</p>
+    <p>A question mark covers an unresolved location, including uncertain traces and diagram marks. <b>Set aside</b> highlights cover notes, numbering, month labels and other marks outside the main sign counts. The original ink stays visible on both sides. Hover for the reason or open the <a href="review/scope/locations.tsv">list of locations</a>.</p>
+    <p>The key pairs each form with an original dictionary example. The counts apply to the current view. G13 uses the guides for its arch, intervening slants and return. Brown forms mark tentative readings. Use the folio menu to look up a short name such as G9 or the original number 30001014. <a href="../dictionary/10-review/visual/reader-guide/index.html">Illustrated sign guide</a> · <a href="groups.tsv">Download the group key</a>.</p>
+    <p>G9 finds all visible <span class="inline-form">▷</span> returns. G9a selects reviewed open tips and G9b apparently closed tips. On f104r, f107v and f114v choose Separate slants or Group the slants to see these tips within G13. <a href="115r/return-pairs.png">Compare three leaves</a>.</p>
+    <p>Hover either page to compare. Click or tap a mark to pin the card, then choose its ink number to copy the digits. Drag to move both pages. Scroll or pinch to zoom. Use ← and → to turn pages.</p>
+    <div class="links"><a id="local">Local colour TIFF</a><a id="yale" target="_blank" rel="noopener">Yale photograph ↗</a><a href="../dictionary/10-review/corpus/sources.csv">Source records</a></div>
+  </dialog>
+</body>
+</html>

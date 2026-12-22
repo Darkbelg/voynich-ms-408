@@ -1,0 +1,58 @@
+G1	cups	metric	mode	matched	observed	expected	heldLeafCorrect
+1	2	restart	all	20	12	8.616	7
+1	2	restart	tip	19	11	9.231	
+1	2	restart	room	18	11	8.267	
+1	2	restart	previous pocket	20	12	8.073	
+1	2	restart	omit 77 and 108	9	3	3.562	
+1	2	repeat	all	20	2	1.914	18
+1	2	repeat	tip	19	2	1.413	
+1	2	repeat	room	18	2	1.997	
+1	2	repeat	previous pocket	20	2	1.242	
+1	2	repeat	omit 77 and 108	9	0	0.148	
+1	2	related	all	20	5	4.453	15
+1	2	related	tip	19	4	3.386	
+1	2	related	room	18	5	4.128	
+1	2	related	previous pocket	20	5	4.335	
+1	2	related	omit 77 and 108	9	2	0.613	
+1	1	restart	all	15	7	4.718	8
+1	1	restart	tip	14	7	6.735	
+1	1	restart	room	9	4	2.759	
+1	1	restart	previous pocket	15	7	4.989	
+1	1	restart	omit 77 and 108	9	4	2.377	
+1	1	repeat	all	15	3	1.009	12
+1	1	repeat	tip	14	3	2.625	
+1	1	repeat	room	9	3	0.565	
+1	1	repeat	previous pocket	15	3	0.825	
+1	1	repeat	omit 77 and 108	9	2	0.508	
+1	1	related	all	15	4	3.269	11
+1	1	related	tip	14	4	4.808	
+1	1	related	room	9	4	2.434	
+1	1	related	previous pocket	15	4	3.871	
+1	1	related	omit 77 and 108	9	3	2.17	
+0	2	restart	all	2	0	0.0	2
+0	2	restart	tip	2	0	0.0	
+0	2	restart	room	2	0	0.0	
+0	2	restart	previous pocket	2	0	0.0	
+0	2	repeat	all	2	0	0.0	2
+0	2	repeat	tip	2	0	0.0	
+0	2	repeat	room	2	0	0.0	
+0	2	repeat	previous pocket	2	0	0.0	
+0	2	related	all	2	1	0.4	1
+0	2	related	tip	2	1	0.4	
+0	2	related	room	2	1	0.5	
+0	2	related	previous pocket	2	1	0.0	
+0	1	restart	all	9	4	1.593	5
+0	1	restart	tip	9	4	1.593	
+0	1	restart	room	6	4	1.227	
+0	1	restart	previous pocket	9	4	1.714	
+0	1	restart	omit 77 and 108	5	2	0.318	
+0	1	repeat	all	9	3	0.511	6
+0	1	repeat	tip	9	3	0.511	
+0	1	repeat	room	6	3	0.416	
+0	1	repeat	previous pocket	9	3	0.582	
+0	1	repeat	omit 77 and 108	5	2	0.0	
+0	1	related	all	9	4	1.51	3
+0	1	related	tip	9	4	1.51	
+0	1	related	room	6	4	1.136	
+0	1	related	previous pocket	9	4	1.423	
+0	1	related	omit 77 and 108	5	3	0.318	

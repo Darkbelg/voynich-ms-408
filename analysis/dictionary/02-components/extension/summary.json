@@ -1,0 +1,53 @@
+{
+  "f": {
+    "states": {
+      "absent/absent": 1,
+      "present/present": 21,
+      "unclear/unclear": 6,
+      "present/unclear": 4,
+      "absent/unobservable": 1,
+      "unclear/unobservable": 1
+    },
+    "contacts": {
+      "na/na": 2,
+      "touch/touch": 21,
+      "unclear/unclear": 7,
+      "touch/unclear": 3,
+      "na/unclear": 1
+    },
+    "mismatches": {
+      "uncertain": 13,
+      "states": 6,
+      "slants": 7,
+      "contacts": 4,
+      "gaps": 10
+    },
+    "linked_absences": 0
+  },
+  "d": {
+    "states": {
+      "absent/absent": 10,
+      "present/present": 7,
+      "unclear/unclear": 1
+    },
+    "contacts": {
+      "na/na": 10,
+      "separated/separated": 6,
+      "separated/unclear": 1,
+      "unclear/unclear": 1
+    },
+    "mismatches": {
+      "contacts": 1,
+      "uncertain": 2,
+      "slants": 1
+    },
+    "linked_absences": 20
+  },
+  "area_px": {
+    "unexamined": 352122986,
+    "inspected": 627702,
+    "unresolved": 290184
+  },
+  "notes_with_slant_counts": 20,
+  "notes_with_gap_estimates": 11
+}

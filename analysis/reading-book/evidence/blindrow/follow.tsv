@@ -1,0 +1,17 @@
+split	method	subset	kind	scans	n	hits	expected	equal_scan_bits
+development	prev4	matched	turn	40	972	16	14.0699	-0.216753
+development	prev4	matched	stop	40	236	1	0.6845	-0.526066
+development	prev4	known	turn	46	757	23	17.8827	-0.072521
+development	prev4	known	stop	46	78	1	0.8095	0.019998
+development	next4	matched	turn	36	888	27	16.739	0.517739
+development	next4	matched	stop	36	217	1	0.9436	-0.204303
+development	next4	known	turn	46	757	31	21.2467	1.367735
+development	next4	known	stop	46	78	1	1.2769	0.734184
+reserve	prev4	matched	turn	10	243	5	4.9003	0.133366
+reserve	prev4	matched	stop	10	59	0	0.0	0.099706
+reserve	prev4	known	turn	11	198	5	5.0601	0.483562
+reserve	prev4	known	stop	11	30	0	0.0	0.338746
+reserve	next4	matched	turn	7	171	7	3.6468	0.788194
+reserve	next4	matched	stop	7	53	2	0.6667	0.29239
+reserve	next4	known	turn	11	198	10	5.7698	1.822894
+reserve	next4	known	stop	11	30	2	0.8205	0.662296

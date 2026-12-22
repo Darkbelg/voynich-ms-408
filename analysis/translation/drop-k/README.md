@@ -1,0 +1,21 @@
+# f99r, below the striped root
+
+I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and [late examples](../../parallel/review/late-guide/key.png) from the outset. I had seen the page and studied drawings higher up. I recall no previous reading here. Observations from the ordinary photograph alone, in original pixels. G13 is expanded below. I count only independent G8 slants.
+
+## x1260–1740, y3180–3300
+
+- At y3200 the ring, pale G3a, cup, ring and diagonal-tailed G54 at x1280–1425 precede a high open hook with broad low foot, probably G63. About 38 px intervene before x1516–1629. Here G57 ends near x1549, **two** short strokes follow at x1554 and 1572, then the open G9a bowl starts near x1597. The first stroke bends towards the second at its base. Counting this pair as one would lose one upright. After about 30 px come a ring, G54 and another arch with two free slants, this time ending in an angled G63 foot.
+- At y3280 a short-shafted G1, ring, G3a, two pale cups and ring span x1196–1343. Allow about 29 px at body height before a small pocket under an open high return (G64 or G63, x1357–1393). The diagonal approaching it descends from above. At x1394–1427 I lean to G296 and one upturned G8 before G63. A low connection could instead make G57 with zero free slants.
+- About 50 px clear before x1511–1708. Two feet under a bar have a pale raised hook, connection uncertain (G5 or G2). Three more low marks follow, first nearly a wedge. A darker raised hook over the middle one seems detached. I see no secure second shared bar. A pale G3a and descending G75 follow. The dark eye at x1704 y3290 continues down to the next row. After roughly 40 px there are still two pairs before the drawing, a ring with hook and an arch with a diagonal-tailed loop, reaching x1897.
+
+## x355–850, y3280–3480
+
+- The upper edge cuts the **same row** as y3280 above. At x373–558 G1 links to a ring, then G3a with filled right head, two pale cups and a ring. After about 38 px come a ring, G3a, two cups and G75. A diagonal between the shafts and cups comes from the previous row. Another G1 and ring start near x772. The intervening writing continues through x1158. Two cups then a descending curl follow pale shafts near x860. Another ring precedes particularly faded shafts at x1036–1080 crossed by a descent from above. I can make out a cup, a tall hook and a trailing curl before about 40 px clear.
+- On the next row a very pale curl at x386–412 trails left to x344 y3411, likely G75. About 16 px separate it from a dark filled upper lobe with heavy bent foot (G54 uncertain), followed by an open cup. At x496–582 the G57 leg ends near x528. **One** free G8 at x534–551 precedes G9a. A second would take the bowl's continuous left side at x553. About 40 px intervene before the crossing at x622–720, whose left pocket has a descent of its own. Only one extra cup precedes G75. After another 43 px a broken dark arch near x815 could be two opposed pieces.
+- At y3440 pale G75 precedes a bare barred pair, ring and angular G63. About 45 px separate these from a ring, G54 and G63 near x594–690. After about 39 px come another narrow ring and G63, then an arch and two-tiered form. The small isolated dash at x644 y3491 lies below the line.
+
+I then matched [ink coordinates](../../dictionary/10-review/visual/symbols/current/locations.tsv) using scan, ink ID and box only. The first window crosses 175015023–031 (two slants at 175015029) and 175016025–037 (uncertain short mark at 175016030). The second crosses 175016001–013, 175017001–009 (one slant at 175017004) and 175018001–011.
+
+These passages differ in free slant count and have substantial intervening writing. The ink gives no secure meaning for the difference.
+
+[Yale Beinecke MS 408, ordinary TIFF](../../../images/175_99r_1006246.tif) · [Yale original](https://collections.library.yale.edu/download/tiff/1006246) · [index](../../../index.csv) · [archive record, 2026-12-18](../../alternation/sources.tsv#L155). Scan 175, 2702 × 3765. Verified SHA-256 `65a9e79c833c16dc44137ab15424d645833a1b08a6e1e46ae5b63fe12061a065`.

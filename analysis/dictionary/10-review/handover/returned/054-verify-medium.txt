@@ -1,0 +1,39 @@
+FIRST LOOK
+- Text: one block at the top, about x 826–2660, y 417–1167, in 8 lines. There is no other text on the page. The lower part of the page (y 1150–3769) is all drawing: stems, leaves and root.
+- Words per line, by eye: L1 8, L2 11, L3 9. L4 is split by the large flower into 6 + 4. L5 is split by the flower into 4 + 2. L6 is 3 + 1 + 1. L7 is 4 + 1 + 1 + 1, split by two flowers and a stem. L8 has 2. The draft numbers each piece as a separate row (1–15). I checked that its segmentation agrees with these counts.
+- Lines rising above the text: the first sign of L1 has a tall plume up to about y 417, at x 826–947. The plume of the L1 gallows at about 2308–2358 rises to about y 451.
+- Damage: a brown patch or tear at about x 1200–1330, y 710–800 sits over L4 (row 4.3) and hides part of the signs. A faint offset of blue-green paint at about x 1350–1600, y 280–450 is not ink. The hole at about 400,2940 is in the leaves underneath, not this folio.
+- Drawing touching text: flower rays come close to L4/L5 between x 1680 and 2130, and to L6/L7 around x 1560–1700, 2040 and 2240–2360. The stem and rays at about x 1890–1910, y 1000–1045, just right of 12.1, are drawing, not a sign.
+- Ink not in the draft: a small ringed mark at about x 1870–1905, y 3390–3425, inside the root drawing. It may be writing or just a drawn mark. There are tiny dark specks at about 2690,1165, near the right edge of the leaf, and at about 2575,3385. These are probably blemishes. I found no other writing in the margins.
+
+REVIEW
+- 1.3 (1222–1435): there is a slight space at about x 1311–1326 after "cro", so this may be two words. Between the raised hook at about 1340–1365 and the final 87, there may be a short minim that the draft doesn't record. Please check x 1385–1407, y 540–573.
+- 1.8: the two "cr"-like pairs look the same by eye, but the first is coded Bare and the second 296 296 (2466–2511). Please check for a shared bar at 2466,559,2511,585. The closest alternative is Bare.
+- 2.2: by eye, x 1109–1144 is a single bowl with a stem (an "a" shape), not two separate small strokes. I suggest replacing ?36005026 ?36005026 with 57 at 1109,624,1144,650. The alternative is to keep the two-stroke reading.
+- 2.3 and the gallows in general: the 2.3 gallows (1241–1293) seems to show two shafts reaching the base, which would be 3, not 7. It looks much like the gallows at 2.8 (1970–2014), which is coded 3. The same question applies to 1.6 (1815–1894) and 14.1 (2453–2524). Please re-check shafts against the "3 vs 7" rule. I could not settle this at view scale.
+- 2.11: it looks like 2.6 and 3.7 ("8 + pair + 75"), but it is coded 296 296 where they have Bare. Please check for a bar at 891,626,943,647 (my estimate). The alternative is Bare.
+- 3.5: between the Bare (ending at 1765) and the 63 (starting at 1781) there may be a small bowl with a stem, i.e. a missing 57. Please check about 1760,685,1785,717.
+- 5.1 / 5.2: the lone "o" at 2059–2087 is 25 px from 5.2. It is kept as a separate word, but it might be a prefix of 5.2. Keep the doubt.
+- 5.3 / 5.4: the gap between them is only 17 px, smaller than the gaps inside other words. They may be one word, 2308–2591. The second sign of 5.3 looks more like a low "o" or open shape than a cup, so ?87 is reasonable.
+- 6.1: the first sign is clearly the "4" shape. Confirm 1 and drop the "?".
+- 6.2 (1044–1386, 8 signs): this is a long run. There is a gap of about 19 px between 87 (ending at 1246) and 63 (starting at 1265), and a similar gap of about 21 px before 6.3. It may be two words, 1044–1246 and 1265–1386, or 6.2 and 6.3 may join. I lean towards the split.
+- 11.2 / 11.3: the 75 at 1101–1144 overlaps the end of 11.2 (1106), and there is a gap of about 27 px between that 75 and the gallows at 1152. I suggest moving the 75 to the end of 11.2, giving 11.2 = Marked ?87 75 at 1008,987,1144,1087 and 11.3 = 3 Bare 87 at 1152,972,1292,1050. The alternative is that 11.2 and 11.3 are a single word.
+- 12.1: the vertical stroke just to its right (about 1890–1910, y 1000–1045) is the flower stem. Keep it out of the word.
+- 13.1: the last sign looks rather like an "a" shape with a short tail. The 75 code is acceptable, with 57 as the alternative.
+- 14.1, 8.3 and 10.1: all three look like "o + gallows + pair + 64 + 75", with an extra 63 at the start of 10.1. Several references show this same shape: words 4, 8, 31 (= Word 4) and Word 20001307. They differ mainly in gallows type and the bar, so I can't pick one by eye. These links are left out until the 3/7 and Bare/296 questions above are settled.
+- 2.4 / 2.5: they repeat each other clearly ("raised mark + pair + 75"). Word 600802 looks similar, but I'm not sure enough to link it.
+- 4.1 (87 3 Bare 87) looks like Word 8901103. It is a possible link only, because the gallows type is unresolved.
+- Ringed mark in the root at about 1870,3390,1905,3425: an editor should decide whether this is writing or drawing.
+
+LINKS
+LINK 13 6.1
+LINK =2.4 2.5
+LINK =2.6 3.7
+
+LIMITS
+- What I read: VERIFY.md, source.txt, page.png, view1–6, signs.png, words1–9, proof1 and proof2, and draft.txt. I checked every draft row and position: rows 1–15 (1.1–1.8, 2.1–2.11, 3.1–3.9, 4.1–4.6, 5.1–5.4, 6.1–6.4, 7.1–7.2, 8.1–8.3, 9.1, 10.1, 11.1–11.4, 12.1, 13.1, 14.1, 15.1–15.2).
+- Everything was judged by eye. The proof crops and views are too low-resolution to settle shaft counts (3 vs 7), whether a pair has a shared bar (Bare vs 296 296), or how many guides +13 has.
+- No +13(n) or +Crossed case appears in the draft. I did not check the three outlines of the +4 bench at 7.2 beyond seeing that it is plausible.
+- Partly hidden: the signs under the brown patch in 4.3, and the text next to flower rays in rows 5, 7, 9 and 13.
+- I scanned the lower page (y 1150–3769) only for stray ink, at view scale.
+- No files were changed.

@@ -1,0 +1,52 @@
+{
+  "tool": "OpenAI built-in imagegen",
+  "date": "2026-12-22",
+  "shared_prompt": "Use case: sketch-to-render. The input is a reference photograph of a manuscript drawing. Make a photorealistic vertical 2:3 studio specimen photograph of the plant it depicts, freshly lifted and carefully laid out on plain warm off-white matte paper. Top-down macro photography, diffuse natural window light from upper left, subtle contact shadows. Entire plant isolated from top to bottom including root tips, centered with a small margin on every side. True living textures, subtle flaws, fine veins, thin root fibres and a few minute traces of earth. Follow the actual drawing's connected structure, asymmetry, stage and counts. Keep its quirks while translating them into real plant tissue. No lettering, no page, no ink outlines, no ornament, no additional plants or props. ",
+  "specimens": [
+    {
+      "file": "f9v-pansy.png",
+      "reference": "analysis/herbal-index/views/H017.jpg",
+      "append": "A wild pansy. Five small five-petalled flowers on slender branching stems as drawn, three above and two lower on the sides. Slightly unequal rounded petals, inky blue violet above with pale cream lower petals and tiny dark throat lines. Green leaflike appendages higher up are deeply divided into fingers, contrasting with four long undivided narrow lightly toothed leaves low on the plant. A short tan root with slender diagonal side roots."
+    },
+    {
+      "file": "f6v-castor.png",
+      "reference": "analysis/herbal-index/views/H011.jpg",
+      "append": "Castor oil plant. One upright green stem. Five separate deeply palmate star-shaped green leaves in the middle and lower tiers, each with about seven narrow pointed serrated lobes and stalk joining the blade near its centre. Above them two open forked sprays, each with exactly three widely spaced round green bristling spiny seed capsules. A seventh solitary spiny green capsule sits lower down in front of the stem among the leaves just like the drawing. Dull blue green shadowed edges. A fan of long thin tapering interwoven roots."
+    },
+    {
+      "file": "f42v-herb-paris.png",
+      "reference": "analysis/herbal-index/views/H084.jpg",
+      "append": "Herb Paris. Exactly FIVE large broad smooth green oval blades with tapered tips gathered at a single point on one long bare straight stem, slightly overlapping like an upright fan, delicate arched veins. A single slender upright stem continues above this whorl and carries a solitary glossy nearly black small fruit cupped by narrow pointed straw-green star rays. Keep the distance above the leaves. Four long slender tawny root branches splay at the foot. No extra leaves or clusters."
+    },
+    {
+      "file": "f2v-water-lily.png",
+      "reference": "analysis/herbal-index/views/H003.jpg",
+      "append": "A water lily specimen. One large almost round smooth olive-green pad, with a deep narrow open notch at the bottom where the long slightly bent stalk enters. Behind the pad at upper right a single small pale ivory flower in profile, petals forming a flared trumpet with green sepals below it, its stem disappearing behind the pad. Do not spread the flower into a flat rosette. Keep the very long thick knobbly horizontal brown rhizome across the bottom, studded with overlapping round scars."
+    },
+    {
+      "file": "f44v-poppy.png",
+      "reference": "analysis/herbal-index/views/H089.jpg",
+      "append": "Poppy in seed, no petals or blossoms. Two and only two pear-shaped seed capsules on delicate bare stems above the foliage, one upright and one leaning to the right. Each tapers down to its own stalk and has subtle rusty coral vertical ribbing on straw-green skin and a small flat radially scored stigma disc on top. A compact upward fan of seven deeply round-lobed green leaves with short pale old stalk bases. Long thick ochre taproot below, dividing near the bottom into three sweeping lateral tips, keep this unusual root."
+    },
+    {
+      "file": "f87v-daisy.png",
+      "reference": "analysis/herbal-index/views/H119.jpg",
+      "append": "Reconstruct ONLY the small daisy plant on the LEFT. One small flower head with a golden disc and a single row of short rounded white rays on one slender leafless stalk curving left. A dense upright fan of around nine long spoon-shaped green leaves with rounded ends and narrow bases, all meeting low on one short crown. Below, preserve the distinctive stout reddish brown root forking into three curved prongs, one tip curving up on the right. Omit the separate thin root crossing in front from the other plant and omit the lobed leaves at upper right."
+    },
+    {
+      "file": "f1v-deadly-nightshade.png",
+      "reference": "analysis/herbal-index/views/H001.jpg",
+      "append": "Deadly nightshade hypothesis. The central stem rises straight and tall, with two broad symmetrical branches arching outwards and down. Pointed smooth oval blades, some fresh green, others yellowing warm ochre, leaves alternating in colour on those arches. One single small black glossy berry at the very top of the central stem nestled in a pale green flared lobed calyx. No other fruit. Preserve the drawing's broad horizontally spreading mound at the bottom, as a thick earthy woody irregular rough pale brown knotted rootstock with a smaller knobbly hump on the left and tiny side roots."
+    },
+    {
+      "file": "f3r-vervain.png",
+      "reference": "analysis/herbal-index/views/H004.jpg",
+      "append": "A speculative vervain from an unusual old herbal. Match the reference silhouette above all. A small crown of spreading rusty red tapering roots, a long almost bare green stalk bending in a gentle S, a pair of opposed broad green leaves, then a single dense tapered plume formed by a dozen paired tiers of slim curved pointed sprays, gracefully arcing outwards with tips curling up. Alternate muted red and green sweeps as in the drawing, with rows of tiny pale dotted buds along the narrow curved tips. Make these natural organic living structures with slight variations, some leaves turned to show lighter undersides. No extra branches or large flowers."
+    },
+    {
+      "file": "f37v-black-henbane.png",
+      "reference": "analysis/herbal-index/views/H072.jpg",
+      "append": "A speculative black henbane from the drawing. A thick olive brown root divides into five long fleshy irregular tapering fingers. One stout straight pale green hairy central stem carries paired tiers of broad, scallop-edged green leaves arching strongly down, with pale undersides visible as they curl. The lowest two blades are large and nearly round. At top a trident of three short thin stalks each ending in a plump, dark blue-green elongated calyx or seed cup tipped by a tiny cream and russet lobed crown. Exactly three, no extra flowers or seedpods. Keep these unusual proportions."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+123	draw	-	6205	1128	6312	1280	90	Loop pair between small ovals beside pointed star	Sloping label, no direction assumed
+123	draw	G88.18	5680	3010	5852	3076	180	Lower rim, gap-separated run 1 from right	Intervals estimated along curve. Faint ink
+123	draw	G88.18	5493	2950	5670	3048	180	Lower rim, gap-separated run 2 from right	Intervals estimated along curve. Faint ink
+123	draw	G88.18	5290	2880	5470	2983	180	Lower rim, gap-separated run 3 from right	Intervals estimated along curve. Faint ink
+123	draw	G88.18	5030	2695	5278	2895	180	Lower rim, gap-separated run 4 from right	Intervals estimated along curve. Faint ink
+123	draw	-	5694	2780	5819	2978	90	Loop and horizontal return before small rounded marks along radius	Previously inside outer rim rectangle
+123	exclude	G8.1	1315	609	1392	672	0	Crescents repeated along face outline	Illustration retained in original
+123	exclude	G10.1	1500	702	1596	750	0	Star tip or edge only	Illustration retained in original
+123	exclude	G30.1	1300	1662	1318	1706	0	Star tip or edge only	Illustration retained in original
+123	exclude	G93.2	5022	1791	5076	1847	0	Star tip or edge only	Illustration retained in original
+123	exclude	G94.1	5413	2415	5505	2506	0	Star tip or edge only	Illustration retained in original
+123	exclude	G99.1	5834	2861	5909	2996	0	Star tip or edge only	Illustration retained in original
+123	exclude	G99.2	5829	2696	5905	2817	0	Star tip or edge only	Illustration retained in original
+123	exclude	G99.3	5842	2491	5910	2589	0	Star tip or edge only	Illustration retained in original
+123	exclude	G107.1	6953	1805	7064	1837	180	Below inverted line, star rays or empty parchment with marginal overlap of boxed line	Tiny stray ink possible
+123	exclude	G107.2	6779	1805	6818	1853	180	Below inverted line, star rays or empty parchment with marginal overlap of boxed line	Tiny stray ink possible
+123	exclude	G107.3	6571	1805	6680	1855	180	Below inverted line, star rays or empty parchment with marginal overlap of boxed line	Tiny stray ink possible
+123	exclude	G107.4	6494	1805	6550	1855	180	Below inverted line, star rays or empty parchment with marginal overlap of boxed line	Tiny stray ink possible
+123	exclude	G107.5	6267	1805	6437	1855	180	Below inverted line, star rays or empty parchment with marginal overlap of boxed line	Tiny stray ink possible
+123	draw	G24.1 G25.1	1817	1485	1995	1576	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G30.2 G31.1	1312	1662	1464	1748	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G32.2 G33.1	405	1840	515	1934	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G34.1 G35.1	1539	1851	1721	1951	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G40.2 G41.1	430	2165	529	2259	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G43.1 G44.1	1895	2147	2139	2256	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G49.1 G51.1	2737	389	2933	504	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G50.1 G51.3	3342	406	3502	505	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G58.1 G58.2 G59.1	3149	1033	3375	1160	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G65.1 G66.1	3314	1382	3596	1537	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G71.1 G72.1	3090	1620	3256	1744	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G78.1 G79.1	2981	2060	3153	2167	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G84.1 G85.1	3107	2265	3349	2408	0	Upper extension continues into lower line of ink	One crop preserves contact, sign count open
+123	draw	G97.1 G98.3	5730	2041	5863	2362	90	Pair of high loops continuous with vertical run	Star touches loop area
+123	draw	G101.1 G103.1	6485	2318	6709	2481	180	Short box repeats end of sloped star label	Nearby star point
+123	draw	G102.1 G104.1	6365	2039	6558	2165	180	Nested boxes on same paired loops and small marks	Sloped line
+123	draw	G6.1	439	573	614	664	0	Left portion of tall stroke omitted	Faint outer loop
+123	draw	G27.1	449	1604	544	1721	0	High loop above small label	Faint right edge
+124	draw	G1.1 G4.1	604	298	782	401	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G2.1 G4.2	820	303	991	398	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G3.1 G4.9	2685	271	2818	376	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G8.1 G13.35	1569	529	1683	651	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G11.1 G13.1	2290	486	2427	591	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G30.1 G31.31 G31.1	4403	747	4610	821	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G53.36 G53.1	6753	666	6871	728	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G60.1 G61.1	7291	1892	7417	2036	0	Loop or downward extension straddles earlier boxes	Preserve joined ink, no sign count inferred
+124	draw	G8.2	1694	488	1945	619	0	Long downward trail at fold and high loop	Crowded against line above
+124	draw	G13.28 G24.1	862	1673	930	1751	90	Same marks at rim and spoke junction	Association with either line open
+124	draw	G43.1 G44.1	4434	2225	4583	2577	90	High loop crosses crop edge	Adjacent star
+124	draw	G49.1 G50.1	3912	1128	4063	1295	180	High loop on same short star label	Oblique label
+124	draw	G51.1 G52.1	4160	1333	4354	1486	180	Small box repeats loop on sloping label	Oblique label
+124	exclude	G33.1	4326	882	4380	954	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G34.1	4700	873	4774	963	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G55.1	6573	1135	6649	1232	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G58.1	7212	1174	7297	1270	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G62.1	7270	2067	7392	2172	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G67.1	6114	1352	6221	1452	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G69.1	6321	1204	6455	1317	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G70.1	6313	1141	6456	1267	0	Star fragment, paint edge or ray boundary	Illustration only in candidate
+124	exclude	G6.7	1882	451	1965	493	0	Gap, thin guide or colour specks	No distinct writing resolved
+124	exclude	G10.1	2024	540	2076	591	0	Gap, thin guide or colour specks	No distinct writing resolved
+124	exclude	G12.2	1759	583	1787	622	0	Gap, thin guide or colour specks	No distinct writing resolved
+124	exclude	G19.4	2187	1080	2253	1143	0	Gap, thin guide or colour specks	No distinct writing resolved
+124	exclude	G23.1	1314	2644	1354	2690	0	Gap, thin guide or colour specks	No distinct writing resolved
+124	draw	G25.1	3720	402	3920	500	0	Tall loop at head partly cut	Leftmost ink included
+125	draw	G1.1 G2.1	465	373	674	498	0	Tall initial loop continues into lower box	Separate ochre patch retained independently
+125	draw	G2.2	686	406	791	490	0	Arc separated above rounded ink	Possible stray mark
+125	draw	G2.3	834	389	1014	478	0	High loop above lower run	Light upper ink
+125	draw	G2.6	1347	377	1694	470	0	Loop top and projecting left stroke	Possible internal spacing
+125	draw	G2.8	1844	382	1931	470	0	Both upper curves clipped	Short group
+125	draw	G2.9	1948	395	2074	479	0	Upper curves clipped	Close to line below
+125	draw	G3.2	663	490	778	572	0	Light arc above small strokes	Detached
+125	draw	G3.9	1866	468	2003	555	0	Upper curves clipped	Adjacent to line above
+125	draw	G4.2 G4.3	820	532	962	636	0	Horizontal stroke leads directly into raised loop	Touches above run
+125	draw	G5.2	861	652	895	715	0	Descender below small oval	Faint trail
+125	draw	G6.1 G7.28	924	731	1095	827	0	Overlap on last rounded mark of rim run	Close to divider
+125	draw	G6.2 G7.29	1146	708	1284	776	0	Two boxes on same marks at top rim	Light terminal oval
+125	draw	-	1502	1291	1993	1638	0	Narrow radial strip with transverse strokes and intervening dots	Possibly diagram marks only. Overlaps oblique labels M8 and M14
+126	draw	G40.1	3132	733	3435	1095	0	Keep dotted continuation left of M5, removing duplication of M4 M5 and ring below	Dots continue down outer curve. Status open
+126	draw	-	3328	918	3428	1024	0	Compact run including hook below dotted arc before G41.28	Close to ring below
+126	draw	-	3635	667	3880	798	0	Rising run with tall double stroke between G41.28 and G41.29	Top left outer ring below dotted arc
+126	draw	G41.27 G42.27	3446	871	3644	1034	0	Small box contains high loop of inner ring	Overlaps outer ring by geometry
+126	draw	G41.18	3559	2610	3796	2774	180	Lower outer run extends left past old crop	High crossing near lower edge
+126	draw	G41.19	3285	2418	3543	2663	180	Two tall forms along outer curve with intervening small marks	Possible internal gap
+126	draw	G41.23	3065	1665	3140	1846	90	Small round strokes toward fold in outer inscription	Near inner ring descender
+126	draw	G41.24	3083	1462	3168	1617	90	Terminal oval below intersecting strokes	Fold nearby
+126	draw	G44.1	4014	852	4091	1006	270	Raised loop beyond edge of upper vertical label	Two close strokes
+126	draw	G47.1	4667	1694	4906	1776	180	Loop tops above inverted line	Another raised curve adjacent
+126	draw	G60.1	4151	1732	4290	1818	180	Upper return on inverted mark near central star	Dark tip nearby
+126	draw	G6.1 G7.1	1663	1063	1806	1247	270	Upper loop continues to lower pair beside ray tip	Close second label above
+126	draw	G19.1 G19.2	1635	2151	1753	2319	270	Small stroke nearest painted oval aligned with remaining marks	Turn approximate
+126	exclude	G9.1	1572	1245	1645	1317	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G18.1	1616	2129	1669	2187	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G19.3	1714	2127	1758	2156	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G24.1	2211	2085	2276	2150	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G25.2	2240	2085	2298	2146	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G26.1	2265	2039	2315	2094	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G35.1	2265	1315	2321	1373	0	Painted end of ray	Boundary may brush adjacent label
+126	exclude	G46.1	4595	1753	4640	1785	0	Scallop edge or central star arm	No separate writing visible
+126	exclude	G48.1	4403	2116	4482	2195	0	Scallop edge or central star arm	No separate writing visible
+126	exclude	G51.1	4195	2245	4239	2308	0	Scallop edge or central star arm	No separate writing visible
+126	exclude	G54.1	3497	1869	3545	1931	0	Scallop edge or central star arm	No separate writing visible
+126	exclude	G58.1	4145	1631	4228	1714	0	Scallop edge or central star arm	No separate writing visible
+126	exclude	G1.1	621	1961	674	2017	0	Straight fold line beside reddish patch	Very dark near binding
+126	draw	-	505	1915	627	2136	270	Pale repeated bars and small dark dot below red traces	Possibly diagram or show-through. Cut off at fold
+126	draw	G68.1 G69.4	7563	556	7692	652	0	Raised loop continues into right side of run	Fold to left
+126	draw	G69.1	7090	531	7251	623	0	Tall double loop clipped	Near fold
+126	draw	G71.1 G72.3	7316	699	7360	771	0	Hook and base lie on same upright	Line above close
+126	draw	G71.3	7430	637	7623	730	0	High loops extend above crop	Neighbour strokes near fold
+126	draw	G70.1	7098	621	7354	703	0	End of pale line rises into fold side of next box	Faint curve close to separate hook below
+126	draw	G67.5 G83.1	7032	1278	7165	1438	270	Double loop beside blue tip repeated across boxes	Adjacent rings close
+126	draw	G67.6 G85.1	7091	1430	7162	1486	270	Small hook and low stroke repeated at inner ring	Following gap uncertain
+126	draw	G67.7 G86.1	7101	1488	7199	1610	270	Repeated low rounded marks immediately before radial line	Faint. Rim assignment probable
+126	draw	G67.8 G87.1	7131	1595	7210	1722	270	Curves and small strokes beside divider at inner edge	Divide runs at spoke only
+126	draw	G64.15	6325	2731	6505	2818	180	Rounded tops of two tall strokes on lower rim	Possible trace just beyond
+126	draw	G66.14	6199	2570	6377	2678	180	Tall crossed loops extend into row above	Ascender touches neighbouring row

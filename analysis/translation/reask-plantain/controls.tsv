@@ -1,0 +1,85 @@
+mode	form	rank	proposed	frequency	PVM	VPM	distinct_PVM	distinct_VPM	common	across_scans
+index	short	0	G5 G296 G75	254	20	23	16	19	5	4
+index	short	1	G2 G87 G63	254	25	30	21	27	2	1
+index	short	2	G64 G57 G54	239	6	23	6	17	1	1
+index	short	3	G64 G57 G63	286	22	10	20	9	4	2
+index	short	4	G2 G296 G75	350	25	35	23	29	7	6
+index	short	5	G2 G4 G75	183	8	8	6	7	0	0
+index	short	6	G5 G87 G54	183	18	14	13	13	4	4
+index	short	7	G87 G3a G13.2	182	10	12	9	11	0	0
+index	short	8	G87 G3 G75	177	8	17	8	15	1	1
+index	short	9	G2 G87 G54	393	52	62	38	49	13	8
+index	short	10	G1 G87 G54	160	17	11	11	9	2	2
+index	short	11	G87 G3 G13.1	158	6	9	6	7	1	0
+index	short	12	G2 G64 G75	134	9	12	8	11	0	0
+index	short	13	G87 G3b G13.2	121	2	4	2	2	0	0
+index	short	14	G63 G57 G63	102	7	7	7	7	0	0
+index	short	15	G64 G87 G54	102	11	16	10	14	0	0
+index	short	16	G3 G57 G63	97	5	3	5	3	0	0
+index	short	17	G63 G87 G54	92	9	5	9	5	0	0
+index	short	18	G5 G87 G63	91	20	10	16	9	3	3
+index	short	19	G4 G296 G75	85	11	7	9	7	0	0
+index	short	20	G5 G4 G75	75	8	6	6	5	1	1
+index	full	0	G64 G5 G296 G75	12	0	0	0	0	0	0
+index	full	1	G1 G87 G3 G54	12	1	0	1	0	0	0
+index	full	2	G1 G87 G3 G87	12	1	0	1	0	0	0
+index	full	3	G2 G87 G54 G75	12	0	0	0	0	0	0
+index	full	4	G5 G296 G296 G63	12	3	0	3	0	0	0
+index	full	5	G75 G2 G87 G63	12	2	0	2	0	0	0
+index	full	6	G87 G3b G57 G54	12	0	0	0	0	0	0
+index	full	7	G87 G63 G87 G54	12	0	0	0	0	0	0
+index	full	8	G3 G296 G87 G63	13	1	0	1	0	0	0
+index	full	9	G4 G296 G87 G63	13	3	2	3	2	0	0
+index	full	10	G5 G87 G3 G75	13	4	2	4	2	0	0
+index	full	11	G63 G2 G296 G75	13	1	0	1	0	0	0
+index	full	12	G64 G57 G8 G799	13	0	0	0	0	0	0
+index	full	13	G7a G2 G64 G75	13	0	1	0	1	0	0
+index	full	14	G87 G3a G57 G54	13	4	0	4	0	0	0
+index	full	15	G87 G4 G296 G75	13	0	1	0	1	0	0
+index	full	16	G87 G7a G2 G75	13	3	0	3	0	0	0
+index	full	17	G87 G7a G57 G54	13	0	0	0	0	0	0
+index	full	18	G1 G87 G57 G63	11	3	0	3	0	0	0
+index	full	19	G296 G296 G296 G63	11	2	0	1	0	0	0
+index	full	20	G3 G5 G296 G75	11	0	0	0	0	0	0
+trial	short	0	G5 G296 G75	251	20	23	16	19	5	4
+trial	short	1	G2 G87 G63	250	25	31	20	28	2	1
+trial	short	2	G64 G57 G54	234	4	22	4	17	1	1
+trial	short	3	G64 G57 G63	283	22	10	20	9	4	2
+trial	short	4	G5 G87 G54	185	17	14	12	13	4	4
+trial	short	5	G2 G4 G75	183	8	8	6	7	0	0
+trial	short	6	G87 G3a G13.2	182	10	14	9	13	0	0
+trial	short	7	G2 G296 G75	351	25	34	23	28	8	7
+trial	short	8	G87 G3 G75	174	6	17	6	15	1	1
+trial	short	9	G2 G87 G54	390	48	64	34	48	15	11
+trial	short	10	G1 G87 G54	159	17	11	11	9	2	2
+trial	short	11	G87 G3 G13.1	158	6	9	6	7	1	0
+trial	short	12	G2 G64 G75	134	9	12	8	11	0	0
+trial	short	13	G87 G3b G13.2	120	2	5	2	3	0	0
+trial	short	14	G63 G57 G63	101	7	6	7	6	0	0
+trial	short	15	G64 G87 G54	101	11	16	10	14	0	0
+trial	short	16	G3 G57 G63	94	6	3	6	3	1	1
+trial	short	17	G63 G87 G54	91	8	5	8	5	0	0
+trial	short	18	G5 G87 G63	90	22	8	18	8	2	2
+trial	short	19	G4 G296 G75	77	6	6	6	6	0	0
+trial	short	20	G75 G3 G13.2	76	11	10	9	10	1	1
+trial	full	0	G64 G5 G296 G75	12	0	0	0	0	0	0
+trial	full	1	G1 G87 G3 G54	12	1	0	1	0	0	0
+trial	full	2	G2 G87 G54 G75	12	0	0	0	0	0	0
+trial	full	3	G75 G2 G296 G87	12	3	2	3	2	1	0
+trial	full	4	G87 G3b G57 G54	12	0	0	0	0	0	0
+trial	full	5	G87 G4 G296 G75	12	0	1	0	1	0	0
+trial	full	6	G87 G63 G87 G54	12	0	0	0	0	0	0
+trial	full	7	G87 G7a G2 G75	12	3	0	3	0	0	0
+trial	full	8	G87 G7a G57 G54	12	0	0	0	0	0	0
+trial	full	9	G3 G296 G87 G63	13	1	0	1	0	0	0
+trial	full	10	G4 G296 G87 G63	13	3	2	3	2	0	0
+trial	full	11	G5 G296 G296 G63	13	2	0	2	0	0	0
+trial	full	12	G5 G87 G3 G75	13	4	2	4	2	0	0
+trial	full	13	G63 G2 G296 G75	13	1	0	1	0	0	0
+trial	full	14	G64 G2 G296 G75	13	1	0	1	0	0	0
+trial	full	15	G64 G57 G8 G799	13	0	0	0	0	0	0
+trial	full	16	G7a G2 G64 G75	13	0	1	0	1	0	0
+trial	full	17	G87 G3a G57 G54	13	4	0	4	0	0	0
+trial	full	18	G1 G87 G57 G63	11	3	0	3	0	0	0
+trial	full	19	G3 G5 G296 G75	11	0	0	0	0	0	0
+trial	full	20	G5 G296 G87 G64	11	0	0	0	0	0	0

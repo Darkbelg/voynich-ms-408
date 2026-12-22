@@ -1,0 +1,12 @@
+mode	n7	width	n_other	n12	pairs	first	fourth	two_anywhere	repeat	distinct	only_two	reversed	extra_check	same_work	same_distinct	S1_adjacent	S1_adjacent_distinct	expected_random_order
+botanical	31	7	31	8	465	12	11	34	6	5	0	5	0	172	5	1	0	0.2177
+botanical	31	6	30	8	930	13	4	49	0	0	0	0	0	371	0	1	0	0.1619
+botanical_reduced	25	7	25	8	300	5	5	21	1	1	0	0	0	157	1	1	0	0.0454
+whole	33	7	33	11	528	9	4	16	2	2	0	0	0	279	2	1	1	0.0363
+whole	33	6	42	11	1386	9	9	39	3	3	1	0	0	609	3	0	0	0.1444
+whole_reduced	33	7	33	11	528	9	4	16	2	2	0	0	0	279	2	1	1	0.0363
+all_botanical	5	7	5	0	10	3	0	3	0	0	0	0	0	10	0	0	0	0.0091
+all_botanical	5	6	6	0	30	0	1	5	0	0	0	0	0	10	0	0	0	0.0111
+S1_raw	31	7	31	18	465	9	3	13	1	1	0	0	0	465	1	1	1	0.0272
+parts_dropped	31	7	31	8	465	15	16	43	8	7	0	8	0	172	5	1	0	0.5204
+parts_dropped_reduced	25	7	25	8	300	6	5	26	1	1	0	0	0	157	1	1	0	0.0873

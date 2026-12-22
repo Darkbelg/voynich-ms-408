@@ -1,0 +1,25 @@
+# 08 · Can distant ink help predict a hidden stroke? · 2026-12-17
+
+Use the [locked groups](../10-checks/split.csv) and [release rules](../10-checks/protocol.md). No readings seen at registration. The unit is a physical site, irrespective of how either reader divides it. Increasing TIFF x is the primary comparison by convention. Repeat decreasing x on the same sites.
+
+## Locate before scoring
+
+On each original TIFF let w be its width divided by 128, rounded to the nearest even pixel. Tile from the left in complete 14w blocks. Before scaling, enhancement, registration or cropping, blank the central 2w of **every** block for its full height. Score only the central w, leaving half a cell of guard on each side. Use one canonical view per passage. Quarantine other captures, overlapping extracts, bleed-through counterparts and uncertain duplicates. Never reconstruct context from another window.
+
+Within the authorized split, a blinded locator sees only the three adjacent w cells on each flank. Mark the vertical centre of the main body of each clear row at each inner edge. Pair only unambiguous continuations with centre difference ≤ w/2. Interpolate the axis across the mask. Skip crossings, cut rows and uncertain alignments. Use only coarse examined passage limits for coverage. Exclude unexamined areas. Never use span endpoints to place sites. Keep one site per row per block. Take up to 16 per group by ascending SHA-256 of UTF-8 `08-v1|scan|block|y` using decimal Yale order, zero-based block and rounded midpoint row. Freeze a private TIFF-linked coordinate map, exclusions and missing coverage before opening targets. No replacements.
+
+## Outcome
+
+In the central w, does a visible writing stroke enter the band from w/2 to w **above** the interpolated axis? Two independent judges see only randomly coded original centre crops with guards, axis and band marked, extending 1.5w above and below. Record yes for a clear stroke segment inside the band of length ≥ w/8, including detached marks. Clear blank bands count as no, even over a gap. Flag shorter traces, uncertain boundaries, intrusion from other rows or drawings, stains, damage, ambiguous show-through and missing pixels as unresolved. Score only concordant yes/no pairs. Retain both votes, reasons and denominators by group. Separately record the same stroke criterion within w/4 of the axis. Repeat scoring on agreed body-present sites to check whether gains depend on gaps. This measures upper-band ink, without deciding attachment, sign identity or pen order.
+
+## Matched predictions
+
+Export numerical features only. Exclude all prose, TSV fields, names, links, absolute coordinates, reader IDs, thumbnails, crop edges and mask metadata. No whole-image normalization. In each flank cell use proportions darker than 80% of that cell’s 90th percentile grayscale in four half-w bands spanning ±w around its flank centre. Compute the percentile only within that w by 2w patch.
+
+- **Local** uses the nearest three cells on one side. **Layout** adds block centre divided by TIFF width, row centre divided by height, flank slope, successive vertical dark-centroid differences and longest blank column run across these cells, distances in w. Use zero displacement for empty cells. No distance across the hole.
+- **Distant** adds the next three cells on that side to Layout. **Reverse** mirrors all comparisons. **Copy** repeats the nearest cell’s upper-band presence (eight-connected dark component spanning ≥ w/8 vertically or horizontally), with separate add/drop rates estimated on development using one pseudocount per outcome.
+- **Shuffle** replaces only the distant triplet with each other triplet from the same isolation group, side and nearest-cell presence class. Average losses over donors. Compare all models on identical donor-eligible sites and report unmatched coverage separately. Flag repeated flanks before scoring by minimum Euclidean distance to development on all twelve cells’ band proportions. Repeat excluding the closest tenth and shifting the internal cell cuts by w/4 while preserving the local and distant outer limits, separately.
+
+Fit pooled development logistic models with summed log loss plus half the squared coefficients including intercept. Include an intercept-only baseline. Freeze feature code, scales, model fits, development labels, split and manifest hashes. Only an isolated evaluator may locate and process sealed test sites. No test context or derivative reaches development. Lock a hashed register of opaque site ID, direction, model, donor and probability **before** test judging or answer release. Without that separation report development only.
+
+Average squared probability error within group then equally over groups. Publish paired differences and group wins, ties and losses. Require lower mean loss against Layout, Copy and Shuffle and a one-sided exact sign test below .05 against each on non-tied groups for a positive primary result. Report reverse and sensitivity checks separately. Shared hands can link leaves. Even a gain may reflect repeated layout or ink density. It cannot establish language or reading order.

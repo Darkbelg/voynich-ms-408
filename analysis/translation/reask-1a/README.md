@@ -1,0 +1,25 @@
+# Independent reading of set 1, reader A
+
+I inspected the [13 windows selected by earlier work](../reask/set1.tsv) in the ordinary Yale photographs with 280 px on each side and 178 px above and below for context. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [labelled examples](../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../dictionary/10-review/visual/reader-guide/variants.png) from the outset. I saved [read.tsv](read.tsv) before consulting the [current locations](../../dictionary/10-review/visual/symbols/current/locations.tsv) to add the references below.
+
+The tip column records a free left tip (a), a left loop (b), unresolved (u) or no paired shafts (x). I see six free and seven looped. S1-01 and S1-07 have thicker tips and S1-11 is pale. S1-08 has a broken but traceable return. All have two high stems with separate feet and a low pair of cups to the left of the round body. No extra independent short slants stand out. I see no secure raised mark belonging to the cups. In S1-04 a line reaching the bridge can be followed up to a descending form above. The visible difference in the tall tips alone supplies no meaning.
+
+Gap widths are visual estimates in original pixels near the baseline. The location rectangles include margins and can overlap even when the ink is visibly separate. Boxes below follow x0 y0 x1 y1 in scan pixels from top left. The third entry in each window is the tall pair. Aliases count once.
+
+| Window | Scan and photograph | Ink number and box in reading order |
+|---|---|---|
+| S1-01 | 13 [6r](../../../images/013_6r_1006086.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006086) | 13005009 [841 545 907 573]<br>13005010 [906 549 934 570]<br>13005011 [938 503 977 567]<br>13005012 [958 541 999 605] |
+| S1-02 | 15 [7r](../../../images/015_7r_1006088.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006088) | 15013013 [1009 2384 1070 2409]<br>15013014 [1075 2383 1099 2408]<br>15013015 [1095 2331 1160 2408]<br>15013016 [1149 2383 1181 2427] |
+| S1-03 | 15 [7r](../../../images/015_7r_1006088.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006088) | 15018008 [1837 2399 1893 2430]<br>15018009 [1893 2399 1921 2425]<br>15018010 [1920 2360 1986 2427]<br>15018011 [1970 2400 1999 2442] |
+| S1-04 | 23 [11r](../../../images/023_11r_1006096.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006096) | 23003018 [1216 684 1278 712]<br>23003019 [1274 685 1302 713]<br>23003020 [1306 650 1363 713]<br>23003021 [1323 690 1383 770] |
+| S1-05 | 26 [13v](../../../images/026_13v_1006099.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006099) | 26002022 [1925 632 1969 660]<br>26002023 [1976 634 2004 661]<br>26002024 [1997 590 2058 658]<br>26002025 [2046 631 2074 680] |
+| S1-06 | 28 [14v](../../../images/028_14v_1006101.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006101) | 28006005 (alias 28006006) [975 919 1040 955]<br>28006007 [1035 927 1070 960]<br>28006008 [1083 888 1146 966]<br>28006009 [1124 939 1161 993] |
+| S1-07 | 30 [15v](../../../images/030_15v_1006103.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006103) | 30004006 [1039 921 1101 953]<br>30004007 [1100 919 1129 952]<br>30004008 [1129 878 1175 949]<br>30004009 [1171 918 1201 987] |
+| S1-08 | 30 [15v](../../../images/030_15v_1006103.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006103) | 30006007 [1130 1076 1183 1108]<br>30006008 [1185 1076 1215 1109]<br>30006009 [1201 1040 1275 1109]<br>30006010 [1270 1077 1300 1141] |
+| S1-09 | 31 [16r](../../../images/031_16r_1006104.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006104) | 31005021 [1229 679 1289 704]<br>31005022 [1289 681 1318 707]<br>31005023 [1325 640 1372 708]<br>31005024 [1359 679 1393 735] |
+| S1-10 | 31 [16r](../../../images/031_16r_1006104.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006104) | 31013011 [839 1295 895 1321]<br>31013012 [896 1290 926 1324]<br>31013013 [917 1258 983 1325]<br>31013014 [961 1294 999 1343] |
+| S1-11 | 33 [17r](../../../images/033_17r_1006106.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006106) | 33002006 [551 629 608 654]<br>33002007 [609 631 634 655]<br>33002008 [644 588 683 655]<br>33002009 [676 630 710 677] |
+| S1-12 | 39 [20r](../../../images/039_20r_1006112.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006112) | 39010023 [1576 1344 1635 1373]<br>39010024 [1639 1346 1665 1373]<br>39010025 [1670 1310 1714 1368]<br>39010026 [1706 1341 1739 1386] |
+| S1-13 | 42 [21v](../../../images/042_21v_1006115.tif) [Yale original](https://collections.library.yale.edu/download/tiff/1006115) | 42002027 [1973 641 2031 667]<br>42002028 [2032 643 2058 668]<br>42002029 [2057 598 2118 669]<br>42002030 [2108 645 2138 683] |
+
+See the [source index](../../../index.csv) for the Yale image identifiers and checksums.

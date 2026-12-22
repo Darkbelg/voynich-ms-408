@@ -1,0 +1,16 @@
+contrast	outcome	control	controlN	target	targetN	paired	higher	lower	signP	meanDifference
+ring before tall	G54	49	151	89	237	54	25	14	0.10813	0.04312
+ring before tall	G63	49	151	69	237	54	14	19	0.48685	-0.04868
+ring before tall	G64	30	151	34	237	54	16	16	1.0	0.01534
+tall after ring	G54	179	456	89	237	90	37	34	0.81259	0.01351
+tall after ring	G63	113	456	69	237	90	31	28	0.79484	0.03782
+tall after ring	G64	45	456	34	237	90	20	22	0.87761	0.01279
+ring tall	G54	526	1584	89	237	99	45	49	0.75719	0.036
+ring tall	G63	367	1584	69	237	99	38	50	0.24079	0.02821
+ring tall	G64	218	1584	34	237	99	25	46	0.01699	0.02407
+head before long	G54	39	108	35	91	31	10	7	0.62906	0.07204
+head before long	G63	30	108	26	91	31	8	11	0.64761	-0.05645
+head before long	G64	18	108	14	91	31	2	6	0.28906	-0.1371
+return vs free	G54	2	32	2	36	11	1	1	1.0	-0.04545
+return vs free	G63	28	32	29	36	11	2	0	0.5	0.13636
+return vs free	G64	0	32	2	36	11	0	0	1.0	0.0

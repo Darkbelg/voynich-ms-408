@@ -1,0 +1,602 @@
+{
+ "lines": [
+  "203-01.json",
+  "203-02.json",
+  "203-03.json",
+  "194-01.json",
+  "203-04.json",
+  "203-05.json",
+  "194-02.json",
+  "036-01.json",
+  "036-02.json",
+  "036-03.json",
+  "036-04.json"
+ ],
+ "features": {
+  "122039001": "Ring ornament",
+  "122039010": "Ring ornament",
+  "122040001": "Ring ornament",
+  "122040009": "Ring ornament",
+  "122041001": "Ring ornament",
+  "122041009": "Ring ornament",
+  "122042001": "Ring ornament",
+  "122042012": "Ring ornament",
+  "122043001": "Ring ornament",
+  "122043010": "Ring ornament",
+  "122044001": "Ring ornament",
+  "122044010": "Ring ornament",
+  "122045001": "Ring ornament",
+  "122045009": "Ring ornament",
+  "122046001": "Ring ornament",
+  "122046011": "Ring ornament",
+  "122047001": "Ring ornament",
+  "122047010": "Ring ornament",
+  "122048001": "Ring ornament",
+  "122048009": "Ring ornament",
+  "122049001": "Ring ornament",
+  "122049009": "Ring ornament",
+  "122050001": "Ring ornament",
+  "122050007": "Ring ornament",
+  "121005001": "Ring ornament",
+  "156098001": "Striped divider",
+  "156099001": "Striped divider",
+  "176033001": "High link",
+  "177001022": "High link",
+  "180034001": "High link",
+  "156013001": "High link",
+  "178001001": "High link",
+  "178012001": "High link",
+  "17024001": "High link",
+  "60001001": "High link",
+  "69001001": "High link",
+  "111001002": "High link",
+  "18001001": "High link"
+ },
+ "spans": {
+  "176033001": {"left": [686, 2451, 722, 2594], "right": [876, 2460, 948, 2599], "feet": [176033002, 176033008], "marked": [176033008], "words": [17603301, 17603302], "description": "Left stem meets a closed ring. Right stem meets the bar of a low pair in the next run. The high line continues over a possible space."},
+  "177001022": {"left": [1240, 1269, 1297, 1406], "right": [1365, 1269, 1416, 1406], "feet": [177001023, 177001027], "marked": [177001023], "words": [17700105], "description": "Left stem reaches a low pair. The right foot bends towards a ring. The ring may join that foot."},
+  "180034001": {"left": [5531, 2060, 5606, 2234], "right": [5739, 2069, 5826, 2234], "feet": [180034002, 180034006], "marked": [180034002, 180034006], "words": [18003401], "description": "Two low pairs under different stems. Small repeated arches cross the upper link. The lower ring, crossing and stacked loops remain separate."},
+  "156013001": {"left": [5518, 1151, 5575, 1233], "right": [5628, 1149, 5680, 1220], "feet": [156013002, 156013005], "marked": [156013002, 156013005], "words": [15601301], "description": "Each foot reaches a different low pair. Between the feet are a small ring and a crossed return."},
+  "178001001": {"left": [861, 2340, 917, 2499], "right": [979, 2343, 1057, 2509], "feet": [178001901, 178001904], "marked": [178001901, 178001904], "words": [17800101], "description": "There are two low bars with a stack and low bend between them. The left upright is interrupted above its foot. Its continuity remains doubtful."},
+  "178012001": {"left": [3205, 1930, 3233, 2037], "right": [3282, 1930, 3336, 2037], "feet": [178012901, 178012904], "marked": [178012904], "words": [17801201], "description": "The left foot meets a single dark bend. The following ring is separate. The right foot touches a low pair."},
+  "17024001": {"left": [339, 2234, 424, 2401], "right": [496, 2250, 604, 2408], "feet": [17024002, 17024004], "marked": [17024002, 17024004], "words": [1702401, 1702402], "description": "Two low pairs separated by a ring and a space. The second post is very pale above a darker contact at its foot."},
+  "60001001": {"left": [726, 443, 804, 636], "right": [827, 443, 904, 616], "feet": [60001901, 60001903], "marked": [60001901, 60001903], "words": [6000101], "description": "Two low pairs with a distinct raised curl between them. The stem at each end continues across the bar. The middle curl stays open to review."},
+  "69001001": {"left": [472, 361, 565, 655], "right": [881, 362, 962, 635], "feet": [69001002, 69001010], "marked": [69001002, 69001010], "words": [6900101, 6900102, 6900103], "description": "The upper line extends over three provisional runs. Both stems meet low bars. The low pair in the middle run has no upright."},
+  "111001002": {"left": [355, 403, 387, 543], "right": [696, 395, 742, 543], "feet": [null, null], "marked": [], "words": [11100101, 11100102], "description": "Both stems reach the baseline between forms. The separate little ring at the left precedes the upright. A nearby hook on the right may approach it. Neither post clearly meets a low pair."},
+  "18001001": {"left": [486, 341, 580, 560], "right": [752, 351, 839, 560], "feet": [18001002, 18001008], "marked": [18001002, 18001008], "words": [1800101], "description": "Compare saved Board 71. Each end reaches a different low bar. The left upright fades in the middle and paint touches the right end. Both assignments are provisional. The full span remains held open."}
+ },
+ "reviewedForms": {
+  "Group 7": [141032001, 149018001, 153015001, 15001001, 183018001, 183021001, 183048001, 183052001, 76001005, 47001001, 59008002, 184009001, 184020001, 184027001, 184039001, 189004001, 189008001, 189013001, 189015001, 189022034, 189024001, 189032001, 189038001, 190001001, 190020001, 190034001, 190037001, 190042001, 191013001, 191018001, 191024001, 191027001, 191030001, 191034001, 191038001, 191048001, 195036001, 195044001, 195048001, 195051001, 196026001, 196031001, 196034001, 196037001, 196045001, 160001001, 160007007],
+  "Group 169008002": [114017006, 114021006, 114025001, 114027006, 114035001, 114043001, 114049007],
+  "Marked": [17024002, 17024004, 18001002, 18001008, 60001901, 60001903, 69001002, 69001010, 156013002, 156013005, 176033008, 177001023, 178001901, 178001904, 178012904, 180034002, 180034006]
+ },
+ "covers": {
+  "Group 1": 131117,
+  "Group 3": 131149,
+  "Group 7": 131026,
+  "Group 87": 131039,
+  "Group 54": 131203,
+  "Group 64": 131043,
+  "Group 63": 131036,
+  "Group 57": 131305,
+  "Group 75": 131044,
+  "Group 296": 131040,
+  "Bare": 131128,
+  "Marked": 131002,
+  "Group 4": 131222,
+  "Group 13": 131334,
+  "Group 799": 131351,
+  "Group 36005026": 36005026,
+  "Group 30001014": 30001014,
+  "Group 102004001": 102004001,
+  "Group 176033001": 176033001,
+  "Crossed return": 151009007,
+  "Group 124012045": 124012045,
+  "Group 122039001": 122044001,
+  "Group 156098001": 156098001,
+  "Group 165001001": 165001001,
+  "Group 169008002": 169008002,
+  "Group 153015006": 153015006,
+  "Group 27008005": 27008005,
+  "Group 128024001": 128024001,
+  "Group 128024002": 128024002,
+  "Group 128024003": 128024003,
+  "Group 128024004": 128024004,
+  "Group 128024005": 128024005,
+  "Group 128024006": 128024006,
+  "Group 9000": 99901002,
+  "Group 9001": 35901001,
+  "Group 9002": 53901001,
+  "Group 9003": 65901001,
+  "Group 9004": 79901001,
+  "Group 9005": 101901001,
+  "Group 9006": 71901002,
+  "Group 9007": 141901001,
+  "Group 9008": 141901002,
+  "Group 9009": 175901001,
+  "Group 208901005": 208901005,
+  "Group 208901008": 208901008,
+  "Group 208902011": 208902011,
+  "Group 208902002": 208902002,
+  "Group 208903005": 208903005,
+  "Group 208904001": 208904001,
+  "Group 208904002": 208904002,
+  "Group 208905004": 208905004,
+  "Group 208901014": 208901014,
+  "Group 178016027": 178016027,
+  "Group 18901001": 18901001,
+  "Group 18901002": 18901002,
+  "Group 18901003": 18901003,
+  "Group 18901004": 18901004,
+  "Group 18901006": 18901006,
+  "Group 33901001": 33901001,
+  "Group 33901002": 33901002,
+  "Group 33901003": 33901003,
+  "Group 33901004": 33901004,
+  "Group 33901005": 33901005,
+  "Group 33901006": 33901006,
+  "Group 33901007": 33901007,
+  "Group 33901008": 33901008,
+  "Group 33901009": 33901009,
+  "Group 33901010": 33901010,
+  "Group 33901011": 33901011,
+  "Group 33901012": 33901012,
+  "Group 33901013": 33901013,
+  "Group 33901014": 33901014,
+  "Group 33901015": 33901015,
+  "Group 33901016": 33901018,
+  "Group 33901017": 33901019,
+  "Group 33901018": 33901020,
+  "Group 33901019": 33901021,
+  "Group 56901001": 56901001,
+  "Group 56901002": 56901002,
+  "Group 56901003": 56901003,
+  "Group 56901004": 56901004,
+  "Group 56901005": 56901005,
+  "Group 130037001": 130037001,
+  "Group 130037002": 130037002,
+  "Group 130037003": 130037003,
+  "Group 130037004": 130037004,
+  "Group 130037005": 130037005,
+  "Group 130142004": 130142004,
+  "Group 121902001": 121902001,
+  "Group 121902002": 121902002,
+  "Group 112951001": 112951001,
+  "Group 112951002": 112951002,
+  "Group 114016001": 114016001,
+  "Group 114016004": 114016004,
+  "Group 114018001": 114018001,
+  "Group 114018003": 114018003,
+  "Group 114019003": 114019003,
+  "Group 114040003": 114040003,
+  "Group 114044001": 114044001,
+  "Group 96901001": 96901001,
+  "Group 96901002": 96901002
+ },
+ "structures": [
+  131017,
+  131038,
+  131222,
+  131313,
+  131334,
+  131348,
+  131405,
+  131525,
+  131602,
+  131628,
+  131646,
+  131810
+ ],
+ "manualRefs": {
+  "131038": [
+   131334,
+   131036
+  ],
+  "131218": [
+   131043,
+   131351
+  ],
+  "131313": [
+   131348,
+   131305
+  ],
+  "131340": [
+   131302,
+   131114
+  ],
+  "131348": [
+   131313,
+   131350
+  ],
+  "131456": [
+   131524,
+   131453
+  ],
+  "131604": [
+   131313,
+   131305
+  ],
+  "131620": [
+   131602,
+   131646
+  ],
+  "131645": [
+   131648,
+   131301
+  ],
+  "131650": [
+   131351,
+   131319
+  ],
+  "131729": [
+   131351,
+   131057
+  ],
+  "131813": [
+   131225,
+   131036
+  ],
+  "131828": [
+   131225,
+   131040
+  ],
+  "131829": [
+   131351,
+   131043
+  ]
+ },
+ "cases": [
+  {
+   "title": "Where does the second foot begin?",
+   "number": 27008005,
+   "compare": [
+    27008005,
+    153015006,
+    27001001,
+    131026,
+    131149
+   ],
+   "note": "The left stem on f14r continues through a loop reaching to the left. A second leg begins to its right below the loop. At f84r the shorter lower leg is on the left. Compare the single foot on the first row of f14r with the one and two long legs of Groups 7 and 3."
+  },
+  {
+   "title": "A triangle and a ring",
+   "number": 131117,
+   "compare": [
+    131117,
+    131118,
+    131121,
+    131122,
+    131039
+   ],
+   "note": "The first two pairs show a descending shaft and an oval. The last oval stands alone. I kept two numbers in each pair so we can test the join."
+  },
+  {
+   "title": "One shaft or two",
+   "number": 131149,
+   "compare": [
+    131026,
+    131301,
+    131149,
+    131019,
+    131316
+   ],
+   "note": "On the left, the shorter upright turns back across the shaft. On the right, two shafts reach the line. The upper left loop varies."
+  },
+  {
+   "title": "An open arch and a pinched loop",
+   "number": 131036,
+   "compare": [
+    131144,
+    131036,
+    131146,
+    131043,
+    131101
+   ],
+   "note": "In Group 63 the upper curve returns to a foot. Group 64 has two pockets meeting at a narrow waist. Both shapes are clear here."
+  },
+  {
+   "title": "A bar across two low bends",
+   "number": 131128,
+   "compare": [
+    131114,
+    131115,
+    131128,
+    131107,
+    131002
+   ],
+   "note": "The first two bends are separate at the top. The middle example has a shared bar. The final two have a raised hook above the bar."
+  },
+  {
+   "title": "A cup beside an upright loop",
+   "number": 71003011,
+   "compare": [
+    131218,
+    24005014,
+    24005015,
+    71003011,
+    131351
+   ],
+   "note": "The middle two guides are adjacent on f11v. Compare their joint outline with the single wider guide on f36r. The long falling stroke visible in the rightmost example is missing. The number of parts stays open."
+  },
+  {
+   "title": "A broad curve after two slants",
+   "number": 30001014,
+   "compare": [
+    30001012,
+    30001013,
+    30001014,
+    131036,
+    131038
+   ],
+   "note": "On f15v the edge of a broad curve turns around the bottom after two short strokes. Compare the narrow foot under a high arm and the last example with two short strokes inside a single wider guide."
+  },
+  {
+   "title": "Through the opening on f50r",
+   "number": 99011001,
+   "compare": [
+    99011001,
+    101013013,
+    99011002,
+    101013014,
+    101013015
+   ],
+   "note": "The high eye is the right side of the paired stems on f51r. Compare the two low cups and the green stripe. The cropped view is another sight of the same ink."
+  },
+  {
+   "title": "The lower edge of the opening",
+   "number": 99012002,
+   "compare": [
+    99012001,
+    99012002,
+    101014015,
+    101014016
+   ],
+   "note": "The last of three slants and the stack in row 14 on f51r also appear at the bottom of the hole in f50r. Keep these out of the word count on f50r."
+  },
+  {
+   "title": "Open on the left before tall legs",
+   "number": 102004001,
+   "compare": [
+    102004001,
+    106013006,
+    131039,
+    131040,
+    131044
+   ],
+   "note": "A low curve ends in two short leftward tips at the start of these runs. Compare an oval, a right-facing cup and a falling loop. The lower tip does not descend into a long tail. A loosely closed oval is possible."
+  },
+  {
+   "title": "Does the upper line continue below?",
+   "number": 102011010,
+   "compare": [
+    102010009,
+    102011008,
+    102011009,
+    102011010,
+    102011015,
+    102011018
+   ],
+   "note": "Compare the lower end of the angle in row 10 with the third bend after the raised hook in row 11. Its thin right side starts a little farther right. The later loops in row 11 also have a falling right edge."
+  },
+  {
+   "title": "Which surface carries the raised loop?",
+   "number": 192032006,
+   "compare": [
+    192032003,
+    192032004,
+    192032005,
+    192032006,
+    192032007
+   ],
+   "note": "The bend, ring and stacked loops inside the opening repeat f106v, scan 190 at [632,2006,721,2051]. On f107v the dark left-hand stroke breaks at a torn edge. The next split ring on this leaf sits lower, to the right of the rim."
+  },
+  {
+   "title": "Where do the very widely spaced stems meet the writing?",
+   "number": 176033001,
+   "compare": [
+    176033001,
+    176033002,
+    176033005,
+    176033006,
+    176033008,
+    131149
+   ],
+   "note": "Follow the high bar across the low gap. The left upright meets a round, and the right meets the horizontal over two low bends. Several low forms lie between them. The preceding row approaches this bar from above. Its fine descending tail stops just short. The upper link now has separate endpoint guides. Only the low forms enter symbol sequences."
+  },
+  {
+   "title": "Where does the right stem turn?",
+   "number": 177001022,
+   "compare": [
+    177001022,
+    176033001,
+    177005023,
+    131149,
+    131026
+   ],
+   "note": "On f100r row 1 and f99v row 33 a high bar spans several small forms. Both ends descend to the writing. On f100r row 5 the line doubles back well above the smaller forms, leaving just one full stem. The width alone does not distinguish them."
+  },
+  {
+   "title": "How many stems reach the low bars?",
+   "number": 156013001,
+   "compare": [
+    156013001,
+    176033001,
+    156001014,
+    156020001,
+    156030001
+   ],
+   "note": "On scan 156, row 13, a high line spans a ring and a crossed eye. A stem at each end reaches a different low bar. In the stepped opening of 1.4 there are two right eyes, yet only one stem reaches the bottom. On row 30 look for a shorter pair below the span."
+  },
+  {
+   "title": "Which gaps contain a striped block?",
+   "number": 156098001,
+   "compare": [
+    156098001,
+    156099001,
+    156100001,
+    124012045
+   ],
+   "note": "Turn the bands upright. In two broad gaps there are long strokes with several small crosspieces. The two fine radial lines by the sun have no clear crosspieces. The square at 124 is angular. All four are outside whole-word totals. Their function is open."
+  }
+ ],
+ "sequences": [
+  {
+   "title": "What follows the triangle and ring?",
+   "note": "Each strip starts with the same three working forms. The next strokes differ. The outline marks the shared part. Select any number to inspect it.",
+   "examples": [
+    [
+     [
+      131111,
+      131112,
+      131113,
+      131114,
+      131115,
+      131116
+     ],
+     3,
+     "Two low bends, then a ring"
+    ],
+    [
+     [
+      131117,
+      131118,
+      131119,
+      131120
+     ],
+     3,
+     "A loop with a falling tail"
+    ],
+    [
+     [
+      131307,
+      131308,
+      131309,
+      131310,
+      131311,
+      131312
+     ],
+     3,
+     "Two low bends, then stacked loops"
+    ]
+   ]
+  },
+  {
+   "title": "How many bends?",
+   "note": "Look between the tall pair and the ring. At the right, one reader saw two curves. I see one clear bend and the upturned foot of the shaft. I kept the second bend uncertain.",
+   "examples": [
+    [
+     [
+      131121,
+      131122,
+      131123,
+      131124,
+      131125,
+      131126
+     ],
+     3,
+     "Two distinct bends"
+    ],
+    [
+     [
+      131133,
+      131134,
+      131135,
+      131136,
+      131137,
+      131138
+     ],
+     3,
+     "Two low bends again"
+    ],
+    [
+     [
+      131139,
+      131140,
+      131141,
+      131142,
+      131143
+     ],
+     3,
+     "One clear bend, another possible"
+    ]
+   ]
+  },
+  {
+   "title": "A low ring before the two shafts",
+   "note": "The first and last strips have one clear open cup after the pair. The middle example has two. They are separate locations even where the ink touches.",
+   "examples": [
+    [
+     [
+      131018,
+      131019,
+      131020,
+      131021,
+      131022
+     ],
+     2,
+     "One cup"
+    ],
+    [
+     [
+      131045,
+      131046,
+      131047,
+      131048,
+      131049,
+      131050
+     ],
+     2,
+     "Two cups"
+    ],
+    [
+     [
+      131315,
+      131316,
+      131317,
+      131318,
+      131319
+     ],
+     2,
+     "One cup on a second leaf"
+    ]
+   ]
+  }
+ ],
+ "wordReview": {
+  "source": "User review, 2026-12-18",
+  "displayOrder": [
+   87,
+   88,
+   90,
+   83,
+   84,
+   92
+  ],
+  "decision": "The user confirmed 87 and 88 as Word 87, and 90, 83, 84 and 92 as Word 83. These are visual lookup groups.",
+  "sides": [
+   {
+    "title": "Loop immediately after the shafts",
+    "words": [
+     87,
+     88
+    ]
+   },
+   {
+    "title": "Linked bends before the loop",
+    "words": [
+     90,
+     83,
+     84,
+     92
+    ]
+   }
+  ],
+  "note": "87 and 88 are separate from the other four. Among those four, only 90 has a clear raised hook over the bends.",
+  "variants": {
+   "90": "Raised hook",
+   "83": "Bare bar",
+   "84": "Faint bar",
+   "92": "Bare bar"
+  }
+ }
+}

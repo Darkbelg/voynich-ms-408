@@ -1,0 +1,1060 @@
+mode	frame	rule	area	total	distribution
+index	G1 G64 G75	window	stars	1	2=1
+index	G1 G64 G75	window	other	3	2=2 3=1
+index	G1 G64 G75	cross	other	1	2=1
+index	G1 G64 G75	bare	stars	1	2=1
+index	G1 G64 G75	bare	other	3	2=2 3=1
+index	G13 G64 G75	window	other	1	4=1
+index	G2 G64 G75	window	stars	459	1=424 2=35
+index	G2 G64 G75	window	plant	112	1=109 2=3
+index	G2 G64 G75	window	other	692	1=621 2=70 3=1
+index	G2 G64 G75	cross	stars	115	1=107 2=8
+index	G2 G64 G75	cross	plant	18	1=18
+index	G2 G64 G75	cross	other	257	1=227 2=30
+index	G2 G64 G75	bare	stars	161	1=146 2=15
+index	G2 G64 G75	bare	plant	65	1=63 2=2
+index	G2 G64 G75	bare	other	324	1=284 2=40
+index	G2 G64 G75	attached	stars	48	1=44 2=4
+index	G2 G64 G75	attached	plant	2	1=2
+index	G2 G64 G75	attached	other	81	1=73 2=8
+index	G2 G64 G75	separate	stars	1	1=1
+index	G2 G64 G75	separate	other	1	1=1
+index	G2 G64 G75	either	stars	49	1=45 2=4
+index	G2 G64 G75	either	plant	2	1=2
+index	G2 G64 G75	either	other	82	1=74 2=8
+index	G3 G13 G1	window	other	1	1=1
+index	G3 G13 G2	window	stars	4	1=3 2=1
+index	G3 G13 G2	window	plant	3	1=1 2=2
+index	G3 G13 G2	window	other	3	1=3
+index	G3 G13 G2	cross	stars	1	2=1
+index	G3 G13 G5	window	stars	4	1=3 2=1
+index	G3 G13 G5	window	other	1	1=1
+index	G3 G13 G54	window	stars	2	1=2
+index	G3 G13 G54	cross	stars	1	1=1
+index	G3 G13 G57	window	stars	1	2=1
+index	G3 G13 G64	window	plant	3	1=2 2=1
+index	G3 G13 G7	window	stars	1	1=1
+index	G3 G13 G87	window	stars	2	1=2
+index	G3 G13 G87	window	plant	1	1=1
+index	G3 G13 G87	window	other	1	1=1
+index	G3 G13 G87	cross	stars	1	1=1
+index	G3 G2 G296	window	stars	24	1=20 2=4
+index	G3 G2 G296	window	plant	4	1=4
+index	G3 G2 G296	window	other	9	1=8 2=1
+index	G3 G2 G296	cross	stars	8	1=5 2=3
+index	G3 G2 G296	cross	other	1	1=1
+index	G3 G2 G3	window	other	1	3=1
+index	G3 G2 G4	window	other	1	1=1
+index	G3 G2 G5	window	stars	1	1=1
+index	G3 G2 G54	window	other	1	1=1
+index	G3 G2 G57	window	stars	1	1=1
+index	G3 G2 G57	window	plant	1	1=1
+index	G3 G2 G57	window	other	1	1=1
+index	G3 G2 G57	cross	stars	1	1=1
+index	G3 G2 G57	bare	stars	1	1=1
+index	G3 G2 G63	window	stars	1	1=1
+index	G3 G2 G63	bare	stars	1	1=1
+index	G3 G2 G64	window	stars	12	1=10 2=2
+index	G3 G2 G64	window	plant	3	1=3
+index	G3 G2 G64	window	other	4	1=4
+index	G3 G2 G64	cross	stars	5	1=3 2=2
+index	G3 G2 G64	cross	plant	1	1=1
+index	G3 G2 G64	cross	other	1	1=1
+index	G3 G2 G75	window	stars	21	1=9 2=11 3=1
+index	G3 G2 G75	window	plant	9	1=6 2=3
+index	G3 G2 G75	window	other	21	1=16 2=4 3=1
+index	G3 G2 G75	cross	stars	5	1=1 2=4
+index	G3 G2 G75	cross	plant	3	1=2 2=1
+index	G3 G2 G75	cross	other	2	1=2
+index	G3 G2 G75	bare	stars	2	1=1 2=1
+index	G3 G2 G75	bare	plant	4	1=3 2=1
+index	G3 G2 G75	bare	other	1	1=1
+index	G3 G2 G75	attached	other	1	1=1
+index	G3 G2 G75	either	other	1	1=1
+index	G3 G2 G87	window	stars	4	1=4
+index	G3 G2 G87	window	plant	3	1=3
+index	G3 G2 G87	window	other	3	1=2 2=1
+index	G3 G2 G87	cross	stars	1	1=1
+index	G3 G3 G2	window	stars	1	2=1
+index	G3 G3 G57	window	plant	1	2=1
+index	G3 G3 G57	window	other	1	1=1
+index	G3 G3 G57	cross	plant	1	2=1
+index	G3 G3 G57	bare	plant	1	2=1
+index	G3 G4 G296	window	plant	1	1=1
+index	G3 G4 G57	window	other	1	1=1
+index	G3 G4 G63	window	plant	1	1=1
+index	G3 G4 G75	window	plant	1	1=1
+index	G3 G4 G75	window	other	1	5=1
+index	G3 G4 G75	bare	plant	1	1=1
+index	G3 G5 G296	window	stars	7	1=3 2=4
+index	G3 G5 G296	window	plant	2	1=2
+index	G3 G5 G296	window	other	6	1=4 2=2
+index	G3 G5 G296	cross	stars	1	2=1
+index	G3 G5 G296	cross	other	2	1=2
+index	G3 G5 G57	window	other	2	1=2
+index	G3 G5 G57	cross	other	2	1=2
+index	G3 G5 G63	window	plant	1	1=1
+index	G3 G5 G63	window	other	1	1=1
+index	G3 G5 G63	cross	other	1	1=1
+index	G3 G5 G64	window	stars	4	1=3 2=1
+index	G3 G5 G64	window	plant	1	1=1
+index	G3 G5 G64	window	other	2	1=2
+index	G3 G5 G64	cross	stars	2	1=1 2=1
+index	G3 G5 G64	cross	other	1	1=1
+index	G3 G5 G75	window	stars	5	1=2 2=3
+index	G3 G5 G75	window	plant	2	1=2
+index	G3 G5 G75	window	other	8	1=5 2=3
+index	G3 G5 G75	cross	stars	1	2=1
+index	G3 G5 G75	cross	plant	1	1=1
+index	G3 G5 G75	cross	other	1	2=1
+index	G3 G5 G75	bare	other	1	2=1
+index	G3 G5 G87	window	stars	2	2=2
+index	G3 G5 G87	window	other	2	1=2
+index	G3 G5 G87	bare	stars	1	2=1
+index	G3 G54 G13	window	plant	1	1=1
+index	G3 G54 G2	window	plant	1	1=1
+index	G3 G54 G2	window	other	1	1=1
+index	G3 G54 G296	window	plant	1	1=1
+index	G3 G54 G296	window	other	1	1=1
+index	G3 G54 G4	window	stars	1	1=1
+index	G3 G54 G54	window	stars	1	2=1
+index	G3 G54 G54	cross	stars	1	2=1
+index	G3 G54 G63	window	other	2	1=2
+index	G3 G54 G63	cross	other	1	1=1
+index	G3 G54 G75	window	plant	1	1=1
+index	G3 G54 G87	window	other	2	1=1 2=1
+index	G3 G57 G2	window	other	1	2=1
+index	G3 G57 G3	window	stars	1	2=1
+index	G3 G57 G5	window	other	1	2=1
+index	G3 G57 G54	window	stars	33	1=25 2=8
+index	G3 G57 G54	window	plant	7	1=7
+index	G3 G57 G54	window	other	20	1=17 2=3
+index	G3 G57 G54	cross	stars	4	1=2 2=2
+index	G3 G57 G54	cross	other	4	1=3 2=1
+index	G3 G57 G54	bare	stars	1	1=1
+index	G3 G57 G54	bare	other	3	1=3
+index	G3 G57 G54	attached	stars	3	1=1 2=2
+index	G3 G57 G54	attached	other	1	2=1
+index	G3 G57 G54	either	stars	3	1=1 2=2
+index	G3 G57 G54	either	other	1	2=1
+index	G3 G57 G6	window	other	1	2=1
+index	G3 G57 G63	window	stars	28	1=15 2=13
+index	G3 G57 G63	window	plant	10	1=9 2=1
+index	G3 G57 G63	window	other	18	1=11 2=5 3=2
+index	G3 G57 G63	cross	stars	5	1=2 2=3
+index	G3 G57 G63	cross	other	2	2=1 3=1
+index	G3 G57 G63	bare	stars	5	1=1 2=4
+index	G3 G57 G63	bare	plant	2	1=1 2=1
+index	G3 G57 G63	bare	other	1	2=1
+index	G3 G57 G63	attached	stars	2	1=2
+index	G3 G57 G63	either	stars	2	1=2
+index	G3 G57 G64	window	plant	2	1=2
+index	G3 G57 G64	window	other	1	1=1
+index	G3 G57 G75	window	stars	1	1=1
+index	G3 G57 G75	window	other	1	2=1
+index	G3 G57 G799	window	stars	4	1=3 2=1
+index	G3 G57 G799	window	plant	3	1=2 2=1
+index	G3 G57 G799	window	other	2	1=1 2=1
+index	G3 G57 G799	cross	stars	2	1=2
+index	G3 G57 G799	attached	stars	1	1=1
+index	G3 G57 G799	either	stars	1	1=1
+index	G3 G57 G8	window	stars	8	1=7 2=1
+index	G3 G57 G8	window	other	4	1=3 2=1
+index	G3 G57 G8	cross	stars	1	1=1
+index	G3 G57 G8	cross	other	1	1=1
+index	G3 G57 G9	window	plant	1	2=1
+index	G3 G6 G296	window	other	1	2=1
+index	G3 G63 G1	window	other	1	2=1
+index	G3 G63 G13	window	stars	2	1=1 2=1
+index	G3 G63 G13	window	plant	1	2=1
+index	G3 G63 G13	window	other	2	1=1 2=1
+index	G3 G63 G13	bare	other	1	1=1
+index	G3 G63 G2	window	plant	5	2=1 3=3 4=1
+index	G3 G63 G2	window	other	4	1=2 2=2
+index	G3 G63 G2	cross	plant	1	4=1
+index	G3 G63 G5	window	stars	1	2=1
+index	G3 G63 G5	window	plant	3	2=2 3=1
+index	G3 G63 G5	window	other	1	2=1
+index	G3 G63 G5	cross	stars	1	2=1
+index	G3 G63 G5	cross	plant	1	2=1
+index	G3 G63 G54	window	stars	2	1=1 2=1
+index	G3 G63 G57	window	stars	2	2=1 3=1
+index	G3 G63 G57	window	plant	3	1=1 2=2
+index	G3 G63 G57	window	other	2	2=2
+index	G3 G63 G63	window	plant	1	2=1
+index	G3 G63 G64	window	other	2	1=2
+index	G3 G63 G75	window	plant	4	1=1 2=2 3=1
+index	G3 G63 G75	window	other	8	1=4 2=4
+index	G3 G63 G75	cross	plant	1	2=1
+index	G3 G63 G75	bare	plant	1	2=1
+index	G3 G63 G87	window	stars	5	1=1 2=1 3=3
+index	G3 G63 G87	window	plant	6	1=2 2=3 3=1
+index	G3 G63 G87	window	other	11	1=2 2=8 3=1
+index	G3 G63 G87	cross	stars	3	2=1 3=2
+index	G3 G63 G87	cross	other	2	1=1 2=1
+index	G3 G64 G1	window	stars	6	1=1 2=4 3=1
+index	G3 G64 G1	window	plant	1	1=1
+index	G3 G64 G1	window	other	12	1=4 2=8
+index	G3 G64 G1	cross	stars	1	3=1
+index	G3 G64 G1	cross	plant	1	1=1
+index	G3 G64 G1	cross	other	2	2=2
+index	G3 G64 G13	window	stars	35	1=20 2=15
+index	G3 G64 G13	window	plant	7	1=6 3=1
+index	G3 G64 G13	window	other	11	1=8 2=2 3=1
+index	G3 G64 G13	cross	stars	5	1=3 2=2
+index	G3 G64 G13	cross	plant	2	1=2
+index	G3 G64 G13	cross	other	2	1=1 2=1
+index	G3 G64 G13	bare	stars	5	1=4 2=1
+index	G3 G64 G13	bare	plant	5	1=4 3=1
+index	G3 G64 G13	attached	stars	2	1=1 2=1
+index	G3 G64 G13	attached	other	1	2=1
+index	G3 G64 G13	either	stars	2	1=1 2=1
+index	G3 G64 G13	either	other	1	2=1
+index	G3 G64 G2	window	stars	7	1=1 2=3 3=3
+index	G3 G64 G2	window	plant	1	2=1
+index	G3 G64 G2	window	other	4	2=4
+index	G3 G64 G2	cross	stars	1	2=1
+index	G3 G64 G296	window	stars	7	1=3 2=4
+index	G3 G64 G296	window	plant	7	1=2 2=5
+index	G3 G64 G296	window	other	7	1=5 2=2
+index	G3 G64 G296	cross	stars	4	1=1 2=3
+index	G3 G64 G296	cross	plant	1	2=1
+index	G3 G64 G296	bare	plant	1	2=1
+index	G3 G64 G296	attached	stars	1	2=1
+index	G3 G64 G296	either	stars	1	2=1
+index	G3 G64 G3	window	stars	1	2=1
+index	G3 G64 G4	window	stars	1	1=1
+index	G3 G64 G5	window	stars	2	1=2
+index	G3 G64 G5	window	plant	1	1=1
+index	G3 G64 G5	window	other	3	1=2 2=1
+index	G3 G64 G5	cross	stars	1	1=1
+index	G3 G64 G5	cross	other	1	2=1
+index	G3 G64 G54	window	stars	3	1=1 2=2
+index	G3 G64 G54	window	plant	2	1=1 2=1
+index	G3 G64 G54	window	other	1	3=1
+index	G3 G64 G54	cross	other	1	3=1
+index	G3 G64 G57	window	stars	64	1=35 2=29
+index	G3 G64 G57	window	plant	20	1=11 2=8 3=1
+index	G3 G64 G57	window	other	44	1=31 2=10 3=2 4=1
+index	G3 G64 G57	cross	stars	9	1=4 2=5
+index	G3 G64 G57	cross	plant	1	2=1
+index	G3 G64 G57	cross	other	7	1=2 2=3 3=1 4=1
+index	G3 G64 G57	bare	other	1	2=1
+index	G3 G64 G63	window	other	1	2=1
+index	G3 G64 G64	window	stars	2	2=2
+index	G3 G64 G64	window	plant	1	1=1
+index	G3 G64 G64	window	other	1	2=1
+index	G3 G64 G75	window	stars	553	1=197 2=335 3=21
+index	G3 G64 G75	window	plant	239	1=146 2=87 3=5 4=1
+index	G3 G64 G75	window	other	962	1=495 2=444 3=23
+index	G3 G64 G75	cross	stars	121	1=34 2=77 3=10
+index	G3 G64 G75	cross	plant	16	1=9 2=6 3=1
+index	G3 G64 G75	cross	other	151	1=71 2=74 3=6
+index	G3 G64 G75	bare	stars	53	1=16 2=34 3=3
+index	G3 G64 G75	bare	plant	38	1=20 2=17 3=1
+index	G3 G64 G75	bare	other	74	1=45 2=23 3=6
+index	G3 G64 G75	attached	stars	50	1=17 2=28 3=5
+index	G3 G64 G75	attached	plant	4	1=3 2=1
+index	G3 G64 G75	attached	other	31	1=13 2=17 3=1
+index	G3 G64 G75	separate	stars	2	1=1 2=1
+index	G3 G64 G75	separate	plant	1	1=1
+index	G3 G64 G75	either	stars	52	1=18 2=29 3=5
+index	G3 G64 G75	either	plant	5	1=4 2=1
+index	G3 G64 G75	either	other	31	1=13 2=17 3=1
+index	G3 G64 G87	window	stars	10	1=3 2=7
+index	G3 G64 G87	window	plant	8	1=6 2=2
+index	G3 G64 G87	window	other	14	1=8 2=5 3=1
+index	G3 G64 G87	cross	stars	1	1=1
+index	G3 G64 G87	cross	other	1	1=1
+index	G3 G64 G87	bare	stars	1	1=1
+index	G3 G64 G87	separate	stars	1	1=1
+index	G3 G64 G87	either	stars	1	1=1
+index	G3 G7 G2	window	plant	2	1=1 2=1
+index	G3 G7 G2	cross	plant	1	2=1
+index	G3 G7 G75	window	other	1	2=1
+index	G3 G75 G1	window	stars	131	1=22 2=94 3=15
+index	G3 G75 G1	window	plant	30	1=4 2=23 3=3
+index	G3 G75 G1	window	other	160	1=48 2=101 3=9 4=2
+index	G3 G75 G1	cross	stars	14	2=11 3=3
+index	G3 G75 G1	cross	other	19	1=2 2=16 3=1
+index	G3 G75 G13	window	stars	1	2=1
+index	G3 G75 G13	window	other	2	2=2
+index	G3 G75 G2	window	stars	54	1=14 2=34 3=6
+index	G3 G75 G2	window	plant	42	1=14 2=23 3=5
+index	G3 G75 G2	window	other	67	1=23 2=37 3=7
+index	G3 G75 G2	cross	stars	9	1=2 2=6 3=1
+index	G3 G75 G2	cross	plant	2	1=1 2=1
+index	G3 G75 G2	cross	other	6	1=3 2=3
+index	G3 G75 G296	window	stars	1	2=1
+index	G3 G75 G296	window	plant	2	1=1 3=1
+index	G3 G75 G296	window	other	9	1=3 2=6
+index	G3 G75 G296	cross	plant	1	3=1
+index	G3 G75 G3	window	stars	27	1=6 2=18 3=3
+index	G3 G75 G3	window	plant	38	1=13 2=24 3=1
+index	G3 G75 G3	window	other	38	1=15 2=19 3=4
+index	G3 G75 G3	cross	stars	4	1=2 2=2
+index	G3 G75 G3	cross	plant	2	2=2
+index	G3 G75 G3	cross	other	3	1=1 2=2
+index	G3 G75 G4	window	plant	13	1=2 2=10 3=1
+index	G3 G75 G4	window	other	9	1=3 2=5 3=1
+index	G3 G75 G4	cross	other	3	2=3
+index	G3 G75 G5	window	stars	33	1=9 2=21 3=3
+index	G3 G75 G5	window	plant	6	1=3 2=3
+index	G3 G75 G5	window	other	34	1=10 2=21 3=3
+index	G3 G75 G5	cross	stars	2	2=2
+index	G3 G75 G5	cross	other	5	1=1 2=4
+index	G3 G75 G54	window	stars	91	1=9 2=74 3=8
+index	G3 G75 G54	window	plant	2	1=1 2=1
+index	G3 G75 G54	window	other	71	1=17 2=51 3=3
+index	G3 G75 G54	cross	stars	17	1=1 2=13 3=3
+index	G3 G75 G54	cross	plant	1	2=1
+index	G3 G75 G54	cross	other	9	1=2 2=6 3=1
+index	G3 G75 G57	window	stars	1	2=1
+index	G3 G75 G57	window	other	5	1=2 2=2 3=1
+index	G3 G75 G6	window	plant	2	2=2
+index	G3 G75 G63	window	stars	25	1=7 2=16 3=2
+index	G3 G75 G63	window	plant	15	1=5 2=8 3=1 4=1
+index	G3 G75 G63	window	other	56	1=16 2=34 3=6
+index	G3 G75 G63	cross	stars	3	2=2 3=1
+index	G3 G75 G63	cross	other	11	1=1 2=8 3=2
+index	G3 G75 G63	bare	plant	1	2=1
+index	G3 G75 G64	window	stars	11	1=3 2=4 3=4
+index	G3 G75 G64	window	plant	39	1=12 2=25 3=2
+index	G3 G75 G64	window	other	61	1=21 2=32 3=8
+index	G3 G75 G64	cross	stars	2	1=1 2=1
+index	G3 G75 G64	cross	other	7	1=1 2=4 3=2
+index	G3 G75 G7	window	stars	5	1=1 2=2 3=2
+index	G3 G75 G7	window	plant	5	2=5
+index	G3 G75 G7	window	other	2	1=1 2=1
+index	G3 G75 G7	cross	stars	1	2=1
+index	G3 G75 G7	cross	other	1	2=1
+index	G3 G75 G75	window	stars	6	1=1 2=3 3=2
+index	G3 G75 G75	window	plant	7	1=5 2=1 3=1
+index	G3 G75 G75	window	other	15	1=2 2=12 3=1
+index	G3 G75 G87	window	stars	81	1=16 2=52 3=12 4=1
+index	G3 G75 G87	window	plant	32	1=17 2=13 3=2
+index	G3 G75 G87	window	other	149	1=47 2=91 3=10 4=1
+index	G3 G75 G87	cross	stars	17	1=1 2=9 3=6 4=1
+index	G3 G75 G87	cross	plant	3	1=1 2=2
+index	G3 G75 G87	cross	other	24	1=8 2=12 3=4
+index	G3 G799 G57	window	plant	1	1=1
+index	G3 G8 G54	window	stars	7	1=7
+index	G3 G8 G54	window	other	10	1=10
+index	G3 G8 G54	cross	stars	2	1=2
+index	G3 G8 G54	bare	other	1	1=1
+index	G3 G8 G54	attached	stars	2	1=2
+index	G3 G8 G54	either	stars	2	1=2
+index	G3 G8 G57	window	stars	2	1=2
+index	G3 G8 G63	window	stars	13	1=13
+index	G3 G8 G63	window	plant	6	1=6
+index	G3 G8 G63	window	other	17	1=17
+index	G3 G8 G63	cross	stars	2	1=2
+index	G3 G8 G63	cross	other	1	1=1
+index	G3 G8 G63	bare	plant	1	1=1
+index	G3 G8 G63	bare	other	3	1=3
+index	G3 G8 G63	attached	stars	2	1=2
+index	G3 G8 G63	attached	other	1	1=1
+index	G3 G8 G63	either	stars	2	1=2
+index	G3 G8 G63	either	other	1	1=1
+index	G3 G8 G64	window	stars	1	1=1
+index	G3 G8 G64	window	plant	2	1=1 2=1
+index	G3 G8 G75	window	plant	1	1=1
+index	G3 G8 G75	window	other	1	1=1
+index	G3 G8 G799	window	stars	6	1=6
+index	G3 G8 G799	window	plant	1	1=1
+index	G3 G8 G799	window	other	3	1=3
+index	G3 G8 G799	cross	other	1	1=1
+index	G3 G8 G8	window	stars	83	1=83
+index	G3 G8 G8	window	plant	13	1=13
+index	G3 G8 G8	window	other	91	1=90 2=1
+index	G3 G8 G8	cross	stars	12	1=12
+index	G3 G8 G8	cross	plant	4	1=4
+index	G3 G8 G8	cross	other	14	1=13 2=1
+index	G3 G8 G87	window	plant	1	1=1
+index	G3 G8 G9	window	other	1	1=1
+index	G3 G87 G1	window	plant	3	1=1 2=2
+index	G3 G87 G1	window	other	7	1=3 2=4
+index	G3 G87 G13	window	stars	2	2=2
+index	G3 G87 G13	window	plant	2	1=2
+index	G3 G87 G13	cross	stars	1	2=1
+index	G3 G87 G13	attached	stars	1	2=1
+index	G3 G87 G13	either	stars	1	2=1
+index	G3 G87 G2	window	stars	5	1=1 2=4
+index	G3 G87 G2	window	plant	2	1=2
+index	G3 G87 G2	window	other	9	1=6 2=3
+index	G3 G87 G2	cross	stars	1	2=1
+index	G3 G87 G2	cross	other	1	1=1
+index	G3 G87 G296	window	stars	1	1=1
+index	G3 G87 G296	window	plant	2	1=2
+index	G3 G87 G296	window	other	4	1=2 2=1 3=1
+index	G3 G87 G3	window	stars	10	1=4 2=5 3=1
+index	G3 G87 G3	window	plant	9	1=5 2=4
+index	G3 G87 G3	window	other	5	1=2 2=2 3=1
+index	G3 G87 G3	cross	stars	1	3=1
+index	G3 G87 G4	window	stars	1	1=1
+index	G3 G87 G4	window	plant	4	1=4
+index	G3 G87 G4	window	other	4	1=2 2=2
+index	G3 G87 G5	window	stars	1	1=1
+index	G3 G87 G5	window	plant	2	1=2
+index	G3 G87 G5	window	other	1	2=1
+index	G3 G87 G5	cross	plant	1	1=1
+index	G3 G87 G5	cross	other	1	2=1
+index	G3 G87 G54	window	stars	102	1=58 2=43 3=1
+index	G3 G87 G54	window	plant	81	1=62 2=17 3=2
+index	G3 G87 G54	window	other	180	1=135 2=42 3=3
+index	G3 G87 G54	cross	stars	19	1=9 2=10
+index	G3 G87 G54	cross	plant	6	1=4 2=2
+index	G3 G87 G54	cross	other	17	1=12 2=4 3=1
+index	G3 G87 G54	bare	stars	14	1=9 2=4 3=1
+index	G3 G87 G54	bare	plant	18	1=12 2=4 3=2
+index	G3 G87 G54	bare	other	22	1=13 2=7 3=2
+index	G3 G87 G54	attached	stars	6	1=2 2=4
+index	G3 G87 G54	attached	plant	1	1=1
+index	G3 G87 G54	attached	other	2	1=2
+index	G3 G87 G54	either	stars	6	1=2 2=4
+index	G3 G87 G54	either	plant	1	1=1
+index	G3 G87 G54	either	other	2	1=2
+index	G3 G87 G57	window	stars	7	1=2 2=4 3=1
+index	G3 G87 G57	window	plant	2	1=1 2=1
+index	G3 G87 G57	window	other	3	1=1 2=2
+index	G3 G87 G57	cross	stars	3	2=3
+index	G3 G87 G63	window	stars	47	1=15 2=27 3=5
+index	G3 G87 G63	window	plant	66	1=37 2=27 3=2
+index	G3 G87 G63	window	other	87	1=60 2=26 3=1
+index	G3 G87 G63	cross	stars	9	1=1 2=8
+index	G3 G87 G63	cross	plant	1	1=1
+index	G3 G87 G63	cross	other	3	1=1 2=2
+index	G3 G87 G63	bare	stars	7	1=4 2=3
+index	G3 G87 G63	bare	plant	13	1=8 2=5
+index	G3 G87 G63	bare	other	8	1=3 2=5
+index	G3 G87 G63	attached	stars	2	2=2
+index	G3 G87 G63	attached	plant	1	1=1
+index	G3 G87 G63	attached	other	1	2=1
+index	G3 G87 G63	either	stars	2	2=2
+index	G3 G87 G63	either	plant	1	1=1
+index	G3 G87 G63	either	other	1	2=1
+index	G3 G87 G64	window	stars	101	1=53 2=43 3=5
+index	G3 G87 G64	window	plant	109	1=71 2=38
+index	G3 G87 G64	window	other	154	1=98 2=54 3=2
+index	G3 G87 G64	cross	stars	22	1=8 2=12 3=2
+index	G3 G87 G64	cross	plant	6	1=4 2=2
+index	G3 G87 G64	cross	other	13	1=6 2=7
+index	G3 G87 G64	bare	plant	1	2=1
+index	G3 G87 G64	bare	other	4	2=4
+index	G3 G87 G64	separate	other	1	2=1
+index	G3 G87 G64	either	other	1	2=1
+index	G3 G87 G7	window	other	2	1=2
+index	G3 G87 G7	cross	other	1	1=1
+index	G3 G87 G75	window	stars	2	1=1 2=1
+index	G3 G87 G75	window	plant	3	1=3
+index	G3 G87 G75	window	other	7	1=2 2=5
+index	G3 G87 G75	bare	plant	1	1=1
+index	G3 G87 G799	window	stars	2	1=1 2=1
+index	G3 G87 G799	window	plant	6	1=5 2=1
+index	G3 G87 G799	window	other	4	1=4
+index	G3 G87 G799	bare	plant	1	1=1
+index	G3 G87 G8	window	stars	1	1=1
+index	G3 G87 G87	window	stars	4	1=1 2=3
+index	G3 G87 G87	window	other	10	1=4 2=6
+index	G3 G87 G87	cross	stars	1	2=1
+index	G3 G87 G87	cross	other	1	2=1
+index	G3 G9 G2	window	plant	1	3=1
+index	G4 G64 G75	window	stars	26	1=23 2=3
+index	G4 G64 G75	window	plant	14	1=14
+index	G4 G64 G75	window	other	40	1=38 2=2
+index	G4 G64 G75	bare	stars	3	1=3
+index	G4 G64 G75	bare	plant	5	1=5
+index	G4 G64 G75	bare	other	6	1=6
+index	G5 G64 G75	window	stars	169	1=142 2=26 3=1
+index	G5 G64 G75	window	plant	61	1=51 2=10
+index	G5 G64 G75	window	other	507	1=432 2=75
+index	G5 G64 G75	cross	stars	50	1=43 2=7
+index	G5 G64 G75	cross	plant	12	1=12
+index	G5 G64 G75	cross	other	191	1=160 2=31
+index	G5 G64 G75	bare	stars	114	1=93 2=20 3=1
+index	G5 G64 G75	bare	plant	43	1=34 2=9
+index	G5 G64 G75	bare	other	340	1=288 2=52
+index	G5 G64 G75	attached	stars	9	1=9
+index	G5 G64 G75	attached	plant	1	1=1
+index	G5 G64 G75	attached	other	38	1=32 2=6
+index	G5 G64 G75	separate	other	2	1=2
+index	G5 G64 G75	either	stars	9	1=9
+index	G5 G64 G75	either	plant	1	1=1
+index	G5 G64 G75	either	other	40	1=34 2=6
+index	G54 G64 G75	window	stars	6	2=3 3=3
+index	G54 G64 G75	window	other	10	2=3 3=6 4=1
+index	G54 G64 G75	bare	stars	1	2=1
+index	G57 G64 G75	window	other	3	1=2 2=1
+index	G6 G64 G75	window	stars	6	1=6
+index	G6 G64 G75	window	plant	4	1=4
+index	G6 G64 G75	window	other	11	1=11
+index	G6 G64 G75	cross	plant	1	1=1
+index	G6 G64 G75	cross	other	1	1=1
+index	G6 G64 G75	bare	stars	3	1=3
+index	G6 G64 G75	bare	plant	2	1=2
+index	G6 G64 G75	bare	other	3	1=3
+index	G63 G64 G75	window	stars	1	3=1
+index	G63 G64 G75	window	plant	5	1=1 2=2 3=2
+index	G63 G64 G75	window	other	6	1=1 2=1 3=4
+index	G63 G64 G75	bare	plant	1	3=1
+index	G63 G64 G75	bare	other	1	3=1
+index	G64 G64 G75	window	stars	11	1=2 2=7 3=2
+index	G64 G64 G75	window	plant	3	2=2 3=1
+index	G64 G64 G75	window	other	8	1=3 2=3 3=2
+index	G64 G64 G75	bare	stars	3	2=1 3=2
+index	G64 G64 G75	bare	plant	2	2=1 3=1
+index	G64 G64 G75	bare	other	6	1=2 2=2 3=2
+index	G7 G64 G75	window	stars	4	2=2 3=2
+index	G7 G64 G75	window	plant	14	1=3 2=4 3=7
+index	G7 G64 G75	window	other	7	2=4 3=3
+index	G7 G64 G75	cross	plant	1	3=1
+index	G7 G64 G75	bare	stars	1	2=1
+index	G7 G64 G75	bare	plant	3	3=3
+index	G7 G64 G75	bare	other	3	2=1 3=2
+index	G75 G64 G75	window	stars	1	3=1
+index	G75 G64 G75	window	plant	10	2=5 3=4 4=1
+index	G75 G64 G75	window	other	4	2=1 3=3
+index	G75 G64 G75	cross	plant	1	3=1
+index	G75 G64 G75	bare	other	1	3=1
+index	G8 G64 G75	window	other	1	2=1
+index	G87 G64 G75	window	stars	19	1=3 2=14 3=2
+index	G87 G64 G75	window	plant	4	1=1 2=2 3=1
+index	G87 G64 G75	window	other	17	1=4 2=9 3=4
+index	G87 G64 G75	cross	stars	6	1=1 2=4 3=1
+index	G87 G64 G75	cross	plant	1	2=1
+index	G87 G64 G75	cross	other	1	3=1
+index	G87 G64 G75	bare	stars	5	2=5
+index	G87 G64 G75	bare	other	3	1=1 2=1 3=1
+index	G87 G64 G75	attached	stars	1	1=1
+index	G87 G64 G75	either	stars	1	1=1
+index	G9 G64 G75	window	other	1	5=1
+trial	G1 G64 G75	window	stars	1	2=1
+trial	G1 G64 G75	window	other	3	2=2 3=1
+trial	G1 G64 G75	cross	other	1	2=1
+trial	G1 G64 G75	bare	stars	1	2=1
+trial	G1 G64 G75	bare	other	3	2=2 3=1
+trial	G13 G64 G75	window	other	1	4=1
+trial	G2 G64 G75	window	stars	459	1=424 2=35
+trial	G2 G64 G75	window	plant	112	1=109 2=3
+trial	G2 G64 G75	window	other	692	1=621 2=70 3=1
+trial	G2 G64 G75	cross	stars	115	1=107 2=8
+trial	G2 G64 G75	cross	plant	18	1=18
+trial	G2 G64 G75	cross	other	257	1=227 2=30
+trial	G2 G64 G75	bare	stars	161	1=146 2=15
+trial	G2 G64 G75	bare	plant	65	1=63 2=2
+trial	G2 G64 G75	bare	other	327	1=286 2=41
+trial	G2 G64 G75	attached	stars	48	1=44 2=4
+trial	G2 G64 G75	attached	plant	2	1=2
+trial	G2 G64 G75	attached	other	81	1=73 2=8
+trial	G2 G64 G75	separate	stars	1	1=1
+trial	G2 G64 G75	separate	other	1	1=1
+trial	G2 G64 G75	either	stars	49	1=45 2=4
+trial	G2 G64 G75	either	plant	2	1=2
+trial	G2 G64 G75	either	other	82	1=74 2=8
+trial	G3 G13 G1	window	other	1	1=1
+trial	G3 G13 G2	window	stars	4	1=3 2=1
+trial	G3 G13 G2	window	plant	3	1=1 2=2
+trial	G3 G13 G2	window	other	3	1=3
+trial	G3 G13 G2	cross	stars	1	2=1
+trial	G3 G13 G5	window	stars	4	1=3 2=1
+trial	G3 G13 G5	window	other	1	1=1
+trial	G3 G13 G54	window	stars	2	1=2
+trial	G3 G13 G54	cross	stars	1	1=1
+trial	G3 G13 G57	window	stars	1	2=1
+trial	G3 G13 G64	window	plant	3	1=2 2=1
+trial	G3 G13 G7	window	stars	1	1=1
+trial	G3 G13 G87	window	stars	2	1=2
+trial	G3 G13 G87	window	plant	1	1=1
+trial	G3 G13 G87	window	other	1	1=1
+trial	G3 G13 G87	cross	stars	1	1=1
+trial	G3 G2 G296	window	stars	24	1=20 2=4
+trial	G3 G2 G296	window	plant	4	1=4
+trial	G3 G2 G296	window	other	9	1=8 2=1
+trial	G3 G2 G296	cross	stars	8	1=5 2=3
+trial	G3 G2 G296	cross	other	1	1=1
+trial	G3 G2 G3	window	other	1	3=1
+trial	G3 G2 G4	window	other	1	1=1
+trial	G3 G2 G5	window	stars	1	1=1
+trial	G3 G2 G54	window	other	1	1=1
+trial	G3 G2 G57	window	stars	1	1=1
+trial	G3 G2 G57	window	plant	1	1=1
+trial	G3 G2 G57	window	other	1	1=1
+trial	G3 G2 G57	cross	stars	1	1=1
+trial	G3 G2 G57	bare	stars	1	1=1
+trial	G3 G2 G63	window	stars	1	1=1
+trial	G3 G2 G63	bare	stars	1	1=1
+trial	G3 G2 G64	window	stars	12	1=10 2=2
+trial	G3 G2 G64	window	plant	3	1=3
+trial	G3 G2 G64	window	other	4	1=4
+trial	G3 G2 G64	cross	stars	5	1=3 2=2
+trial	G3 G2 G64	cross	plant	1	1=1
+trial	G3 G2 G64	cross	other	1	1=1
+trial	G3 G2 G75	window	stars	21	1=9 2=11 3=1
+trial	G3 G2 G75	window	plant	9	1=6 2=3
+trial	G3 G2 G75	window	other	21	1=16 2=4 3=1
+trial	G3 G2 G75	cross	stars	5	1=1 2=4
+trial	G3 G2 G75	cross	plant	3	1=2 2=1
+trial	G3 G2 G75	cross	other	2	1=2
+trial	G3 G2 G75	bare	stars	2	1=1 2=1
+trial	G3 G2 G75	bare	plant	3	1=2 2=1
+trial	G3 G2 G75	bare	other	1	1=1
+trial	G3 G2 G75	attached	other	1	1=1
+trial	G3 G2 G75	either	other	1	1=1
+trial	G3 G2 G87	window	stars	4	1=4
+trial	G3 G2 G87	window	plant	3	1=3
+trial	G3 G2 G87	window	other	3	1=2 2=1
+trial	G3 G2 G87	cross	stars	1	1=1
+trial	G3 G3 G2	window	stars	1	2=1
+trial	G3 G3 G57	window	plant	1	2=1
+trial	G3 G3 G57	window	other	1	1=1
+trial	G3 G3 G57	cross	plant	1	2=1
+trial	G3 G3 G57	bare	plant	1	2=1
+trial	G3 G4 G296	window	plant	1	1=1
+trial	G3 G4 G57	window	other	1	1=1
+trial	G3 G4 G63	window	plant	1	1=1
+trial	G3 G4 G63	bare	plant	1	1=1
+trial	G3 G4 G75	window	plant	1	1=1
+trial	G3 G4 G75	window	other	1	5=1
+trial	G3 G4 G75	bare	plant	1	1=1
+trial	G3 G5 G296	window	stars	7	1=3 2=4
+trial	G3 G5 G296	window	plant	2	1=2
+trial	G3 G5 G296	window	other	6	1=4 2=2
+trial	G3 G5 G296	cross	stars	1	2=1
+trial	G3 G5 G296	cross	other	2	1=2
+trial	G3 G5 G57	window	other	2	1=2
+trial	G3 G5 G57	cross	other	2	1=2
+trial	G3 G5 G63	window	plant	1	1=1
+trial	G3 G5 G63	window	other	1	1=1
+trial	G3 G5 G63	cross	other	1	1=1
+trial	G3 G5 G64	window	stars	4	1=3 2=1
+trial	G3 G5 G64	window	plant	1	1=1
+trial	G3 G5 G64	window	other	2	1=2
+trial	G3 G5 G64	cross	stars	2	1=1 2=1
+trial	G3 G5 G64	cross	other	1	1=1
+trial	G3 G5 G75	window	stars	5	1=2 2=3
+trial	G3 G5 G75	window	plant	2	1=2
+trial	G3 G5 G75	window	other	8	1=5 2=3
+trial	G3 G5 G75	cross	stars	1	2=1
+trial	G3 G5 G75	cross	plant	1	1=1
+trial	G3 G5 G75	cross	other	1	2=1
+trial	G3 G5 G75	bare	other	1	2=1
+trial	G3 G5 G87	window	stars	2	2=2
+trial	G3 G5 G87	window	other	2	1=2
+trial	G3 G5 G87	bare	stars	1	2=1
+trial	G3 G54 G13	window	plant	1	1=1
+trial	G3 G54 G2	window	plant	1	1=1
+trial	G3 G54 G2	window	other	1	1=1
+trial	G3 G54 G296	window	plant	1	1=1
+trial	G3 G54 G296	window	other	1	1=1
+trial	G3 G54 G4	window	stars	1	1=1
+trial	G3 G54 G54	window	stars	1	2=1
+trial	G3 G54 G54	cross	stars	1	2=1
+trial	G3 G54 G63	window	other	2	1=2
+trial	G3 G54 G63	cross	other	1	1=1
+trial	G3 G54 G75	window	plant	1	1=1
+trial	G3 G54 G87	window	other	2	1=1 2=1
+trial	G3 G57 G2	window	other	1	2=1
+trial	G3 G57 G3	window	stars	1	2=1
+trial	G3 G57 G5	window	other	1	2=1
+trial	G3 G57 G54	window	stars	33	1=25 2=8
+trial	G3 G57 G54	window	plant	7	1=7
+trial	G3 G57 G54	window	other	20	1=17 2=3
+trial	G3 G57 G54	cross	stars	4	1=2 2=2
+trial	G3 G57 G54	cross	other	4	1=3 2=1
+trial	G3 G57 G54	bare	stars	1	1=1
+trial	G3 G57 G54	bare	other	2	1=2
+trial	G3 G57 G54	attached	stars	3	1=1 2=2
+trial	G3 G57 G54	attached	other	1	2=1
+trial	G3 G57 G54	either	stars	3	1=1 2=2
+trial	G3 G57 G54	either	other	1	2=1
+trial	G3 G57 G6	window	other	1	2=1
+trial	G3 G57 G63	window	stars	28	1=15 2=13
+trial	G3 G57 G63	window	plant	10	1=9 2=1
+trial	G3 G57 G63	window	other	18	1=11 2=5 3=2
+trial	G3 G57 G63	cross	stars	5	1=2 2=3
+trial	G3 G57 G63	cross	other	2	2=1 3=1
+trial	G3 G57 G63	bare	stars	5	1=1 2=4
+trial	G3 G57 G63	bare	plant	2	1=1 2=1
+trial	G3 G57 G63	bare	other	1	2=1
+trial	G3 G57 G63	attached	stars	2	1=2
+trial	G3 G57 G63	either	stars	2	1=2
+trial	G3 G57 G64	window	plant	2	1=2
+trial	G3 G57 G64	window	other	1	1=1
+trial	G3 G57 G75	window	stars	1	1=1
+trial	G3 G57 G75	window	other	1	2=1
+trial	G3 G57 G799	window	stars	4	1=3 2=1
+trial	G3 G57 G799	window	plant	3	1=2 2=1
+trial	G3 G57 G799	window	other	2	1=1 2=1
+trial	G3 G57 G799	cross	stars	2	1=2
+trial	G3 G57 G799	attached	stars	1	1=1
+trial	G3 G57 G799	either	stars	1	1=1
+trial	G3 G57 G8	window	stars	8	1=7 2=1
+trial	G3 G57 G8	window	other	4	1=3 2=1
+trial	G3 G57 G8	cross	stars	1	1=1
+trial	G3 G57 G8	cross	other	1	1=1
+trial	G3 G57 G9	window	plant	1	2=1
+trial	G3 G6 G296	window	other	1	2=1
+trial	G3 G63 G1	window	other	1	2=1
+trial	G3 G63 G13	window	stars	2	1=1 2=1
+trial	G3 G63 G13	window	plant	1	2=1
+trial	G3 G63 G13	window	other	2	1=1 2=1
+trial	G3 G63 G13	bare	other	1	1=1
+trial	G3 G63 G2	window	plant	5	2=1 3=3 4=1
+trial	G3 G63 G2	window	other	4	1=2 2=2
+trial	G3 G63 G2	cross	plant	1	4=1
+trial	G3 G63 G5	window	stars	1	2=1
+trial	G3 G63 G5	window	plant	3	2=2 3=1
+trial	G3 G63 G5	window	other	1	2=1
+trial	G3 G63 G5	cross	stars	1	2=1
+trial	G3 G63 G5	cross	plant	1	2=1
+trial	G3 G63 G54	window	stars	2	1=1 2=1
+trial	G3 G63 G57	window	stars	2	2=1 3=1
+trial	G3 G63 G57	window	plant	3	1=1 2=2
+trial	G3 G63 G57	window	other	2	2=2
+trial	G3 G63 G63	window	plant	1	2=1
+trial	G3 G63 G64	window	other	2	1=2
+trial	G3 G63 G75	window	plant	4	1=1 2=2 3=1
+trial	G3 G63 G75	window	other	8	1=4 2=4
+trial	G3 G63 G75	cross	plant	1	2=1
+trial	G3 G63 G75	bare	plant	1	2=1
+trial	G3 G63 G87	window	stars	5	1=1 2=1 3=3
+trial	G3 G63 G87	window	plant	6	1=2 2=3 3=1
+trial	G3 G63 G87	window	other	11	1=2 2=8 3=1
+trial	G3 G63 G87	cross	stars	3	2=1 3=2
+trial	G3 G63 G87	cross	other	2	1=1 2=1
+trial	G3 G64 G1	window	stars	6	1=1 2=4 3=1
+trial	G3 G64 G1	window	plant	1	1=1
+trial	G3 G64 G1	window	other	12	1=4 2=8
+trial	G3 G64 G1	cross	stars	1	3=1
+trial	G3 G64 G1	cross	plant	1	1=1
+trial	G3 G64 G1	cross	other	2	2=2
+trial	G3 G64 G13	window	stars	35	1=20 2=15
+trial	G3 G64 G13	window	plant	7	1=6 3=1
+trial	G3 G64 G13	window	other	11	1=8 2=2 3=1
+trial	G3 G64 G13	cross	stars	5	1=3 2=2
+trial	G3 G64 G13	cross	plant	2	1=2
+trial	G3 G64 G13	cross	other	2	1=1 2=1
+trial	G3 G64 G13	bare	stars	5	1=4 2=1
+trial	G3 G64 G13	bare	plant	4	1=4
+trial	G3 G64 G13	attached	stars	2	1=1 2=1
+trial	G3 G64 G13	attached	other	1	2=1
+trial	G3 G64 G13	either	stars	2	1=1 2=1
+trial	G3 G64 G13	either	other	1	2=1
+trial	G3 G64 G2	window	stars	7	1=1 2=3 3=3
+trial	G3 G64 G2	window	plant	1	2=1
+trial	G3 G64 G2	window	other	4	2=4
+trial	G3 G64 G2	cross	stars	1	2=1
+trial	G3 G64 G296	window	stars	7	1=3 2=4
+trial	G3 G64 G296	window	plant	7	1=2 2=5
+trial	G3 G64 G296	window	other	7	1=5 2=2
+trial	G3 G64 G296	cross	stars	4	1=1 2=3
+trial	G3 G64 G296	cross	plant	1	2=1
+trial	G3 G64 G296	bare	plant	1	2=1
+trial	G3 G64 G296	attached	stars	1	2=1
+trial	G3 G64 G296	either	stars	1	2=1
+trial	G3 G64 G3	window	stars	1	2=1
+trial	G3 G64 G4	window	stars	1	1=1
+trial	G3 G64 G5	window	stars	2	1=2
+trial	G3 G64 G5	window	plant	1	1=1
+trial	G3 G64 G5	window	other	3	1=2 2=1
+trial	G3 G64 G5	cross	stars	1	1=1
+trial	G3 G64 G5	cross	other	1	2=1
+trial	G3 G64 G54	window	stars	3	1=1 2=2
+trial	G3 G64 G54	window	plant	2	1=1 2=1
+trial	G3 G64 G54	window	other	1	3=1
+trial	G3 G64 G54	cross	other	1	3=1
+trial	G3 G64 G57	window	stars	64	1=35 2=29
+trial	G3 G64 G57	window	plant	20	1=11 2=8 3=1
+trial	G3 G64 G57	window	other	44	1=31 2=10 3=2 4=1
+trial	G3 G64 G57	cross	stars	9	1=4 2=5
+trial	G3 G64 G57	cross	plant	1	2=1
+trial	G3 G64 G57	cross	other	7	1=2 2=3 3=1 4=1
+trial	G3 G64 G57	bare	other	1	2=1
+trial	G3 G64 G63	window	other	1	2=1
+trial	G3 G64 G64	window	stars	2	2=2
+trial	G3 G64 G64	window	plant	1	1=1
+trial	G3 G64 G64	window	other	1	2=1
+trial	G3 G64 G75	window	stars	553	1=197 2=335 3=21
+trial	G3 G64 G75	window	plant	239	1=146 2=87 3=5 4=1
+trial	G3 G64 G75	window	other	962	1=495 2=444 3=23
+trial	G3 G64 G75	cross	stars	121	1=34 2=77 3=10
+trial	G3 G64 G75	cross	plant	16	1=9 2=6 3=1
+trial	G3 G64 G75	cross	other	151	1=71 2=74 3=6
+trial	G3 G64 G75	bare	stars	52	1=15 2=34 3=3
+trial	G3 G64 G75	bare	plant	36	1=18 2=17 3=1
+trial	G3 G64 G75	bare	other	70	1=43 2=22 3=5
+trial	G3 G64 G75	attached	stars	50	1=17 2=28 3=5
+trial	G3 G64 G75	attached	plant	3	1=2 2=1
+trial	G3 G64 G75	attached	other	31	1=13 2=17 3=1
+trial	G3 G64 G75	separate	stars	2	1=1 2=1
+trial	G3 G64 G75	separate	plant	1	1=1
+trial	G3 G64 G75	either	stars	52	1=18 2=29 3=5
+trial	G3 G64 G75	either	plant	4	1=3 2=1
+trial	G3 G64 G75	either	other	31	1=13 2=17 3=1
+trial	G3 G64 G87	window	stars	10	1=3 2=7
+trial	G3 G64 G87	window	plant	8	1=6 2=2
+trial	G3 G64 G87	window	other	14	1=8 2=5 3=1
+trial	G3 G64 G87	cross	stars	1	1=1
+trial	G3 G64 G87	cross	other	1	1=1
+trial	G3 G64 G87	bare	stars	1	1=1
+trial	G3 G64 G87	separate	stars	1	1=1
+trial	G3 G64 G87	either	stars	1	1=1
+trial	G3 G7 G2	window	plant	2	1=1 2=1
+trial	G3 G7 G2	cross	plant	1	2=1
+trial	G3 G7 G75	window	other	1	2=1
+trial	G3 G75 G1	window	stars	131	1=22 2=94 3=15
+trial	G3 G75 G1	window	plant	30	1=4 2=23 3=3
+trial	G3 G75 G1	window	other	160	1=48 2=101 3=9 4=2
+trial	G3 G75 G1	cross	stars	14	2=11 3=3
+trial	G3 G75 G1	cross	other	19	1=2 2=16 3=1
+trial	G3 G75 G13	window	stars	1	2=1
+trial	G3 G75 G13	window	other	2	2=2
+trial	G3 G75 G2	window	stars	54	1=14 2=34 3=6
+trial	G3 G75 G2	window	plant	42	1=14 2=23 3=5
+trial	G3 G75 G2	window	other	67	1=23 2=37 3=7
+trial	G3 G75 G2	cross	stars	9	1=2 2=6 3=1
+trial	G3 G75 G2	cross	plant	2	1=1 2=1
+trial	G3 G75 G2	cross	other	6	1=3 2=3
+trial	G3 G75 G296	window	stars	1	2=1
+trial	G3 G75 G296	window	plant	2	1=1 3=1
+trial	G3 G75 G296	window	other	9	1=3 2=6
+trial	G3 G75 G296	cross	plant	1	3=1
+trial	G3 G75 G3	window	stars	27	1=6 2=18 3=3
+trial	G3 G75 G3	window	plant	38	1=13 2=24 3=1
+trial	G3 G75 G3	window	other	38	1=15 2=19 3=4
+trial	G3 G75 G3	cross	stars	4	1=2 2=2
+trial	G3 G75 G3	cross	plant	2	2=2
+trial	G3 G75 G3	cross	other	3	1=1 2=2
+trial	G3 G75 G4	window	plant	13	1=2 2=10 3=1
+trial	G3 G75 G4	window	other	9	1=3 2=5 3=1
+trial	G3 G75 G4	cross	other	3	2=3
+trial	G3 G75 G5	window	stars	33	1=9 2=21 3=3
+trial	G3 G75 G5	window	plant	6	1=3 2=3
+trial	G3 G75 G5	window	other	34	1=10 2=21 3=3
+trial	G3 G75 G5	cross	stars	2	2=2
+trial	G3 G75 G5	cross	other	5	1=1 2=4
+trial	G3 G75 G54	window	stars	91	1=9 2=74 3=8
+trial	G3 G75 G54	window	plant	2	1=1 2=1
+trial	G3 G75 G54	window	other	71	1=17 2=51 3=3
+trial	G3 G75 G54	cross	stars	17	1=1 2=13 3=3
+trial	G3 G75 G54	cross	plant	1	2=1
+trial	G3 G75 G54	cross	other	9	1=2 2=6 3=1
+trial	G3 G75 G57	window	stars	1	2=1
+trial	G3 G75 G57	window	other	5	1=2 2=2 3=1
+trial	G3 G75 G6	window	plant	2	2=2
+trial	G3 G75 G63	window	stars	25	1=7 2=16 3=2
+trial	G3 G75 G63	window	plant	15	1=5 2=8 3=1 4=1
+trial	G3 G75 G63	window	other	56	1=16 2=34 3=6
+trial	G3 G75 G63	cross	stars	3	2=2 3=1
+trial	G3 G75 G63	cross	other	11	1=1 2=8 3=2
+trial	G3 G75 G63	bare	plant	1	2=1
+trial	G3 G75 G64	window	stars	11	1=3 2=4 3=4
+trial	G3 G75 G64	window	plant	39	1=12 2=25 3=2
+trial	G3 G75 G64	window	other	61	1=21 2=32 3=8
+trial	G3 G75 G64	cross	stars	2	1=1 2=1
+trial	G3 G75 G64	cross	other	7	1=1 2=4 3=2
+trial	G3 G75 G7	window	stars	5	1=1 2=2 3=2
+trial	G3 G75 G7	window	plant	5	2=5
+trial	G3 G75 G7	window	other	2	1=1 2=1
+trial	G3 G75 G7	cross	stars	1	2=1
+trial	G3 G75 G7	cross	other	1	2=1
+trial	G3 G75 G75	window	stars	6	1=1 2=3 3=2
+trial	G3 G75 G75	window	plant	7	1=5 2=1 3=1
+trial	G3 G75 G75	window	other	15	1=2 2=12 3=1
+trial	G3 G75 G87	window	stars	81	1=16 2=52 3=12 4=1
+trial	G3 G75 G87	window	plant	32	1=17 2=13 3=2
+trial	G3 G75 G87	window	other	149	1=47 2=91 3=10 4=1
+trial	G3 G75 G87	cross	stars	17	1=1 2=9 3=6 4=1
+trial	G3 G75 G87	cross	plant	3	1=1 2=2
+trial	G3 G75 G87	cross	other	24	1=8 2=12 3=4
+trial	G3 G799 G57	window	plant	1	1=1
+trial	G3 G8 G54	window	stars	7	1=7
+trial	G3 G8 G54	window	other	10	1=10
+trial	G3 G8 G54	cross	stars	2	1=2
+trial	G3 G8 G54	bare	other	1	1=1
+trial	G3 G8 G54	attached	stars	2	1=2
+trial	G3 G8 G54	either	stars	2	1=2
+trial	G3 G8 G57	window	stars	2	1=2
+trial	G3 G8 G63	window	stars	13	1=13
+trial	G3 G8 G63	window	plant	6	1=6
+trial	G3 G8 G63	window	other	17	1=17
+trial	G3 G8 G63	cross	stars	2	1=2
+trial	G3 G8 G63	cross	other	1	1=1
+trial	G3 G8 G63	bare	plant	1	1=1
+trial	G3 G8 G63	bare	other	1	1=1
+trial	G3 G8 G63	attached	stars	2	1=2
+trial	G3 G8 G63	attached	other	1	1=1
+trial	G3 G8 G63	either	stars	2	1=2
+trial	G3 G8 G63	either	other	1	1=1
+trial	G3 G8 G64	window	stars	1	1=1
+trial	G3 G8 G64	window	plant	2	1=1 2=1
+trial	G3 G8 G75	window	plant	1	1=1
+trial	G3 G8 G75	window	other	1	1=1
+trial	G3 G8 G799	window	stars	6	1=6
+trial	G3 G8 G799	window	plant	1	1=1
+trial	G3 G8 G799	window	other	3	1=3
+trial	G3 G8 G799	cross	other	1	1=1
+trial	G3 G8 G8	window	stars	83	1=83
+trial	G3 G8 G8	window	plant	13	1=13
+trial	G3 G8 G8	window	other	91	1=90 2=1
+trial	G3 G8 G8	cross	stars	12	1=12
+trial	G3 G8 G8	cross	plant	4	1=4
+trial	G3 G8 G8	cross	other	14	1=13 2=1
+trial	G3 G8 G87	window	plant	1	1=1
+trial	G3 G8 G9	window	other	1	1=1
+trial	G3 G87 G1	window	plant	3	1=1 2=2
+trial	G3 G87 G1	window	other	7	1=3 2=4
+trial	G3 G87 G13	window	stars	2	2=2
+trial	G3 G87 G13	window	plant	2	1=2
+trial	G3 G87 G13	cross	stars	1	2=1
+trial	G3 G87 G13	attached	stars	1	2=1
+trial	G3 G87 G13	either	stars	1	2=1
+trial	G3 G87 G2	window	stars	5	1=1 2=4
+trial	G3 G87 G2	window	plant	2	1=2
+trial	G3 G87 G2	window	other	9	1=6 2=3
+trial	G3 G87 G2	cross	stars	1	2=1
+trial	G3 G87 G2	cross	other	1	1=1
+trial	G3 G87 G296	window	stars	1	1=1
+trial	G3 G87 G296	window	plant	2	1=2
+trial	G3 G87 G296	window	other	4	1=2 2=1 3=1
+trial	G3 G87 G3	window	stars	10	1=4 2=5 3=1
+trial	G3 G87 G3	window	plant	9	1=5 2=4
+trial	G3 G87 G3	window	other	5	1=2 2=2 3=1
+trial	G3 G87 G3	cross	stars	1	3=1
+trial	G3 G87 G4	window	stars	1	1=1
+trial	G3 G87 G4	window	plant	4	1=4
+trial	G3 G87 G4	window	other	4	1=2 2=2
+trial	G3 G87 G5	window	stars	1	1=1
+trial	G3 G87 G5	window	plant	2	1=2
+trial	G3 G87 G5	window	other	1	2=1
+trial	G3 G87 G5	cross	plant	1	1=1
+trial	G3 G87 G5	cross	other	1	2=1
+trial	G3 G87 G54	window	stars	102	1=58 2=43 3=1
+trial	G3 G87 G54	window	plant	81	1=62 2=17 3=2
+trial	G3 G87 G54	window	other	180	1=135 2=42 3=3
+trial	G3 G87 G54	cross	stars	19	1=9 2=10
+trial	G3 G87 G54	cross	plant	6	1=4 2=2
+trial	G3 G87 G54	cross	other	17	1=12 2=4 3=1
+trial	G3 G87 G54	bare	stars	14	1=9 2=4 3=1
+trial	G3 G87 G54	bare	plant	17	1=12 2=4 3=1
+trial	G3 G87 G54	bare	other	22	1=13 2=7 3=2
+trial	G3 G87 G54	attached	stars	6	1=2 2=4
+trial	G3 G87 G54	attached	plant	1	1=1
+trial	G3 G87 G54	attached	other	2	1=2
+trial	G3 G87 G54	either	stars	6	1=2 2=4
+trial	G3 G87 G54	either	plant	1	1=1
+trial	G3 G87 G54	either	other	2	1=2
+trial	G3 G87 G57	window	stars	7	1=2 2=4 3=1
+trial	G3 G87 G57	window	plant	2	1=1 2=1
+trial	G3 G87 G57	window	other	3	1=1 2=2
+trial	G3 G87 G57	cross	stars	3	2=3
+trial	G3 G87 G63	window	stars	47	1=15 2=27 3=5
+trial	G3 G87 G63	window	plant	66	1=37 2=27 3=2
+trial	G3 G87 G63	window	other	87	1=60 2=26 3=1
+trial	G3 G87 G63	cross	stars	9	1=1 2=8
+trial	G3 G87 G63	cross	plant	1	1=1
+trial	G3 G87 G63	cross	other	3	1=1 2=2
+trial	G3 G87 G63	bare	stars	7	1=4 2=3
+trial	G3 G87 G63	bare	plant	13	1=8 2=5
+trial	G3 G87 G63	bare	other	8	1=3 2=5
+trial	G3 G87 G63	attached	stars	2	2=2
+trial	G3 G87 G63	attached	plant	1	1=1
+trial	G3 G87 G63	attached	other	1	2=1
+trial	G3 G87 G63	either	stars	2	2=2
+trial	G3 G87 G63	either	plant	1	1=1
+trial	G3 G87 G63	either	other	1	2=1
+trial	G3 G87 G64	window	stars	101	1=53 2=43 3=5
+trial	G3 G87 G64	window	plant	109	1=71 2=38
+trial	G3 G87 G64	window	other	154	1=98 2=54 3=2
+trial	G3 G87 G64	cross	stars	22	1=8 2=12 3=2
+trial	G3 G87 G64	cross	plant	6	1=4 2=2
+trial	G3 G87 G64	cross	other	13	1=6 2=7
+trial	G3 G87 G64	bare	plant	1	2=1
+trial	G3 G87 G64	bare	other	3	2=3
+trial	G3 G87 G64	separate	other	1	2=1
+trial	G3 G87 G64	either	other	1	2=1
+trial	G3 G87 G7	window	other	2	1=2
+trial	G3 G87 G7	cross	other	1	1=1
+trial	G3 G87 G75	window	stars	2	1=1 2=1
+trial	G3 G87 G75	window	plant	3	1=3
+trial	G3 G87 G75	window	other	7	1=2 2=5
+trial	G3 G87 G75	bare	plant	1	1=1
+trial	G3 G87 G799	window	stars	2	1=1 2=1
+trial	G3 G87 G799	window	plant	6	1=5 2=1
+trial	G3 G87 G799	window	other	4	1=4
+trial	G3 G87 G799	bare	plant	1	1=1
+trial	G3 G87 G8	window	stars	1	1=1
+trial	G3 G87 G87	window	stars	4	1=1 2=3
+trial	G3 G87 G87	window	other	10	1=4 2=6
+trial	G3 G87 G87	cross	stars	1	2=1
+trial	G3 G87 G87	cross	other	1	2=1
+trial	G3 G9 G2	window	plant	1	3=1
+trial	G4 G64 G75	window	stars	26	1=23 2=3
+trial	G4 G64 G75	window	plant	14	1=14
+trial	G4 G64 G75	window	other	40	1=38 2=2
+trial	G4 G64 G75	bare	stars	3	1=3
+trial	G4 G64 G75	bare	plant	5	1=5
+trial	G4 G64 G75	bare	other	6	1=6
+trial	G5 G64 G75	window	stars	169	1=142 2=26 3=1
+trial	G5 G64 G75	window	plant	61	1=51 2=10
+trial	G5 G64 G75	window	other	507	1=432 2=75
+trial	G5 G64 G75	cross	stars	50	1=43 2=7
+trial	G5 G64 G75	cross	plant	12	1=12
+trial	G5 G64 G75	cross	other	191	1=160 2=31
+trial	G5 G64 G75	bare	stars	113	1=91 2=21 3=1
+trial	G5 G64 G75	bare	plant	43	1=34 2=9
+trial	G5 G64 G75	bare	other	342	1=289 2=53
+trial	G5 G64 G75	attached	stars	9	1=9
+trial	G5 G64 G75	attached	plant	1	1=1
+trial	G5 G64 G75	attached	other	38	1=32 2=6
+trial	G5 G64 G75	separate	other	1	1=1
+trial	G5 G64 G75	either	stars	9	1=9
+trial	G5 G64 G75	either	plant	1	1=1
+trial	G5 G64 G75	either	other	39	1=33 2=6
+trial	G54 G64 G75	window	stars	6	2=3 3=3
+trial	G54 G64 G75	window	other	10	2=3 3=6 4=1
+trial	G54 G64 G75	bare	stars	1	2=1
+trial	G57 G64 G75	window	other	3	1=2 2=1
+trial	G6 G64 G75	window	stars	6	1=6
+trial	G6 G64 G75	window	plant	4	1=4
+trial	G6 G64 G75	window	other	11	1=11
+trial	G6 G64 G75	cross	plant	1	1=1
+trial	G6 G64 G75	cross	other	1	1=1
+trial	G6 G64 G75	bare	stars	3	1=3
+trial	G6 G64 G75	bare	plant	2	1=2
+trial	G6 G64 G75	bare	other	3	1=3
+trial	G63 G64 G75	window	stars	1	3=1
+trial	G63 G64 G75	window	plant	5	1=1 2=2 3=2
+trial	G63 G64 G75	window	other	6	1=1 2=1 3=4
+trial	G63 G64 G75	bare	plant	1	3=1
+trial	G63 G64 G75	bare	other	1	3=1
+trial	G64 G64 G75	window	stars	11	1=2 2=7 3=2
+trial	G64 G64 G75	window	plant	3	2=2 3=1
+trial	G64 G64 G75	window	other	8	1=3 2=3 3=2
+trial	G64 G64 G75	bare	stars	3	2=1 3=2
+trial	G64 G64 G75	bare	plant	2	2=1 3=1
+trial	G64 G64 G75	bare	other	6	1=2 2=2 3=2
+trial	G7 G64 G75	window	stars	4	2=2 3=2
+trial	G7 G64 G75	window	plant	14	1=3 2=4 3=7
+trial	G7 G64 G75	window	other	7	2=4 3=3
+trial	G7 G64 G75	cross	plant	1	3=1
+trial	G7 G64 G75	bare	stars	1	2=1
+trial	G7 G64 G75	bare	plant	3	3=3
+trial	G7 G64 G75	bare	other	3	2=1 3=2
+trial	G75 G64 G75	window	stars	1	3=1
+trial	G75 G64 G75	window	plant	10	2=5 3=4 4=1
+trial	G75 G64 G75	window	other	4	2=1 3=3
+trial	G75 G64 G75	cross	plant	1	3=1
+trial	G75 G64 G75	bare	other	1	3=1
+trial	G8 G64 G75	window	other	1	2=1
+trial	G87 G64 G75	window	stars	19	1=3 2=14 3=2
+trial	G87 G64 G75	window	plant	4	1=1 2=2 3=1
+trial	G87 G64 G75	window	other	17	1=4 2=9 3=4
+trial	G87 G64 G75	cross	stars	6	1=1 2=4 3=1
+trial	G87 G64 G75	cross	plant	1	2=1
+trial	G87 G64 G75	cross	other	1	3=1
+trial	G87 G64 G75	bare	stars	5	2=5
+trial	G87 G64 G75	bare	other	3	1=1 2=1 3=1
+trial	G87 G64 G75	attached	stars	1	1=1
+trial	G87 G64 G75	either	stars	1	1=1
+trial	G9 G64 G75	window	other	1	5=1

@@ -1,0 +1,5 @@
+# First impressions
+
+I used the supplied ink numbers with their box column alone, the definitions and both illustrated sheets, each whole ordinary Yale scan, adjacent rows and enlargements. I recall no previous detailed reading of these targets. No study report or proposed codes consulted. The blue flowers are to the right of these passages. No outline enters the selected ink.
+
+[Observations](first.tsv) and [locator boxes](boxes.tsv) preserve first readings and the supplied position divisions. The number of low open cups after the shafts, before the final curled pocket, is three at 46002020, 111002003 and 111010015. In each the first two share one bar and the third has its own open top. At 46011016 and 111015007 I see a single enclosed low ring before an upper eye with a fine diagonal tail instead. No independent short slants. No low bridge crosses the two high shafts. 111010015 and 111015007 have left eye returns. The low gap after each of those two is wider than in the other three passages. At upper height the loops occupy most of the gap. A word boundary there remains uncertain.

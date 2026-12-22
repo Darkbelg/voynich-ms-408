@@ -1,0 +1,43 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+15	1501303	15013008	control	G296	G296	G296	firm match	1
+15	1501303	15013011	target	?	?	[G63]	different	-
+16	1600705	16007023	control	G2	G2	G2	firm match	1
+16	1600705	16007024	target	?	?	[G87]	different	-
+17	1700203	17002009	target	?	G75	G75	firm match	-
+17	1700204	17002010	control	G6	G6	G6	firm match	1
+17	1700204	17002011	control	G87	G87	G87	firm match	1
+17	1700204	17002012	target	?	G64	G64	firm match	-
+17	1700601	17006001	control	G1	G1	G1	firm match	1
+17	1700601	17006003	target	?	[G3]	[G3]	tentative match	-
+17	1700701	17007001	target	?	G2	G2	firm match	-
+17	1700801	17008001	control	G87	G87	G87	firm match	1
+17	1700801	17008003	control	G2	G2	G2	firm match	1
+17	1700801	17008005	target	?	[G75]	[G75]	tentative match	-
+17	1701104	17011012	target	?	G2	G2	firm match	-
+17	1701902	17019005	target	?	G296	G296	firm match	-
+17	1701902	17019007	control	G64	G64	G64	firm match	1
+17	1702503	17025009	target	?	[G75]	[G87]	different	-
+17	1702601	17026004	target	?	[G75]	[G75]	tentative match	-
+17	1703004	17030014	target	?	G54	G54	firm match	-
+17	1703103	17031007	target	?	G75	G75	firm match	-
+17	1703105	17031011	target	?	G2	G2	firm match	-
+17	1703501	17035003	target	?	G54	G54	firm match	-
+18	1802001	18020001	target	?	[G63]	[G63]	tentative match	-
+18	1802101	18021001	control	G87	G87	G87	firm match	1
+18	1802101	18021002	target	?	G296	G296	firm match	-
+18	1802201	18022001	target	?	[G63]	[G63]	tentative match	-
+18	1802401	18024003	control	G57	[G57]	G57	tentative match	1
+18	1802401	18024004	target	?	[G63]	[G63]	tentative match	-
+19	1900701	19007001	target	?	[G75]	[G75]	tentative match	-
+19	1901201	19012001	target	?	?	?	both open	-
+19	1901201	19012002	control	G75	G75	G75	firm match	1
+19	1901701	19017003	target	?	[G54]	[G54]	tentative match	-
+19	1901902	19019007	target	?	[G87]	[G87]	tentative match	-
+19	1901902	19019009	control	G87	G87	G87	firm match	1
+20	2000101	20001001	target	?	G7	G7	firm match	-
+20	2000101	20001004	control	G87	G87	G87	firm match	1
+21	2100101	21001001	target	?	G7	G7	firm match	-
+21	2100101	21001006	control	G75	G75	G75	firm match	1
+21	2101801	21018001	target	?	[G63]	[G63]	tentative match	-
+22	2200505	22005017	control	G3	G3	G3	firm match	1
+22	2200505	22005018	target	?	[G87]	[G87]	tentative match	-

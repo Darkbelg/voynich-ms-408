@@ -1,0 +1,60 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+7	700505	7005017	control	G87	G87	G87	firm match	1
+7	700505	7005018	target	?	[G54]	[G54]	tentative match	-
+7	700902	7009003	target	?	[G57]	[G57]	tentative match	-
+7	701305	7013026	control	G296	G296	G296	firm match	1
+7	701305	7013028	target	?	[G57]	[G64]	different	-
+8	800304	8003011	target	?	[G63]	[G63]	tentative match	-
+8	800304	8003012	target	?	[G296]	G296	tentative match	-
+8	800304	8003013	target	?	[G296]	G296	tentative match	-
+8	800304	8003014	control	G296	G296	G296	firm match	1
+8	800402	8004006	target	?	[G2]	[G2]	tentative match	-
+8	800505	8005020	target	?	?	[G87]	different	-
+8	800602	8006003	target	?	[G296]+[G296]	G296+G296	tentative match	-
+8	800901	8009001	target	?	G75	[G75]	tentative match	-
+8	800901	8009004	control	G296	[G296]	[G296]	tentative match	1
+8	800901	8009005	control	G296	[G296]	[G296]	tentative match	1
+8	800901	8009006	target	?	?	[G8]	different	-
+8	801102	8011004	target	?	[G5]	[G5]	tentative match	-
+8	801102	8011008	target	?	G296	G296	firm match	-
+8	801305	8013015	control	G4	G4	G4	firm match	1
+8	801305	8013017	target	?	G57+[G54]	[G54]	different	-
+8	801402	8014005	target	?	G5	[G5]	tentative match	-
+8	890201	8902001	target	?	?	?	both open	-
+9	900301	9003001	control	G64	G64	G64	firm match	1
+9	900301	9003002	target	?	[G5]	[G2]	different	-
+9	900301	9003003	control	G87	G87	G87	firm match	1
+9	900307	9003020	target	?	[G57]	[G57]	tentative match	-
+9	901403	9014016	target	?	[G57]	[G57]	tentative match	-
+9	901602	9016009	target	?	[G75]	G75	tentative match	-
+9	990201	9902001	target	?	?	?	both open	-
+9	990201	9902002	target	?	?	?	both open	-
+9	990201	9902003	target	?	?	?	both open	-
+9	990201	9902004	control	G87	[G87]	[G87]	tentative match	1
+9	990201	9902005	target	?	?	?	both open	-
+9	990301	9903001	target	?	?	?	both open	-
+10	1000104	10001016	target	?	G2	G2	firm match	-
+10	1000104	10001020	control	G75	[G75]	G75	tentative match	1
+10	1000501	10005001	target	?	G2	[G2]	tentative match	-
+10	1001207	10012024	target	?	G75	[G75]	tentative match	-
+10	1001301	10013005	control	G296	G296	G296	firm match	1
+10	1001301	10013006	target	?	[G9]	[G9]	tentative match	-
+10	1001406	10014017	control	G5	G5	[G5]	tentative match	1
+10	1001406	10014020	target	?	[G57]	[G57]	tentative match	-
+10	1001701	10017004	target	?	?	?	both open	-
+10	1001705	10017018	target	?	[G5]	G2	different	-
+10	1001806	10018020	target	?	[G1]	[G1]	tentative match	-
+10	1001806	10018023	target	?	[G57]	[G57]	tentative match	-
+10	1001901	10019004	target	?	[G87]	[G87]	tentative match	-
+11	1100208	11002025	control	G3	G3	G3	firm match	1
+11	1100208	11002026	control	G296	[G296]	[G296]	tentative match	1
+11	1100208	11002028	target	?	?	?	both open	-
+11	1100702	11007010	target	?	[G296]	?	different	-
+11	1100702	11007011	target	?	[G75]	[G75]	tentative match	-
+11	1190201	11902001	target	?	?	?	both open	-
+12	1200207	12002017	control	G2	G2	G2	firm match	1
+12	1200207	12002019	control	G3	G3	G3	firm match	1
+12	1200207	12002020	target	?	[G63]	[G63]	tentative match	-
+12	1200307	12003023	target	?	?	?	both open	-
+12	1290101	12901001	target	?	?	?	both open	-
+12	1290201	12902001	target	?	?	?	both open	-

@@ -1,0 +1,68 @@
+Calibration cutoff None
+
+ Sloane 5
+atlas vocabulary 4 4
+open a 4 4
+ranking a {'win': 3, 'loss': 2}
+open b 3 4
+ranking b {'win': 3, 'loss': 2}
+open union 4
+mean rank {'win': 3, 'loss': 2}
+0 {'foil': 1}
+40 {'foil': 1, 'target': 1}
+60 {'foil': 6, 'absent_max': 2, 'loss': 1, 'target': 1}
+80 {'win': 3, 'target': 3, 'foil': 2, 'absent_max': 3, 'loss': 1}
+correct, wrong, absent accepted [(0, (3, 2, 5), (3, 1, 4)), (40, (3, 2, 5), (3, 1, 4)), (60, (3, 2, 5), (3, 1, 4)), (80, (3, 1, 3), (3, 1, 3))]
+equal sum {'win': 2, 'tie': 1, 'loss': 2}
+roots 4 3.0 {'loss': 1, 'tie': 3} omit {'win': 1, 'tie': 1, 'loss': 3}
+foliage 5 4.5 {'loss': 3, 'tie': 2} omit {'win': 2, 'tie': 1, 'loss': 2}
+reproductive 2 3.0 {'win': 1, 'loss': 1} omit {'win': 2, 'tie': 1, 'loss': 2}
+colour 5 6.0 {'tie': 5} omit {'win': 2, 'tie': 1, 'loss': 2}
+layout 5 5.5 {'win': 1, 'tie': 2, 'loss': 2} omit {'win': 2, 'tie': 1, 'loss': 2}
+
+ Auslasser 15
+atlas vocabulary 15 15
+open a 15 15
+ranking a {'win': 13, 'loss': 2}
+open b 15 15
+ranking b {'win': 14, 'loss': 1}
+open union 15
+mean rank {'win': 14, 'loss': 1}
+0 {'foil': 2}
+40 {'foil': 15}
+60 {'absent_max': 8, 'foil': 11, 'target': 1}
+80 {'win': 14, 'target': 14, 'absent_max': 7, 'foil': 2, 'loss': 1}
+correct, wrong, absent accepted [(0, (14, 1, 15), (12, 1, 6)), (40, (14, 1, 15), (12, 1, 6)), (60, (14, 1, 15), (12, 1, 6)), (80, (14, 1, 7), (12, 1, 5))]
+equal sum {'win': 14, 'loss': 1}
+roots 11 16.0 {'tie': 6, 'win': 4, 'loss': 1} omit {'win': 14, 'loss': 1}
+foliage 15 26.5 {'tie': 5, 'win': 10} omit {'win': 14, 'loss': 1}
+reproductive 14 24.0 {'win': 11, 'tie': 2, 'loss': 1} omit {'win': 14, 'loss': 1}
+colour 15 24.5 {'win': 7, 'tie': 8} omit {'win': 14, 'loss': 1}
+layout 15 27.0 {'win': 11, 'tie': 3, 'loss': 1} omit {'win': 14, 'loss': 1}
+
+ Auslasser no shared key 14
+atlas vocabulary 14 14
+open a 14 14
+ranking a {'win': 12, 'loss': 2}
+open b 14 14
+ranking b {'win': 13, 'loss': 1}
+open union 14
+mean rank {'win': 13, 'loss': 1}
+0 {'foil': 2}
+40 {'foil': 14}
+60 {'absent_max': 8, 'foil': 10, 'target': 1}
+80 {'win': 13, 'target': 13, 'absent_max': 6, 'foil': 2, 'loss': 1}
+correct, wrong, absent accepted [(0, (13, 1, 14), (11, 1, 5)), (40, (13, 1, 14), (11, 1, 5)), (60, (13, 1, 14), (11, 1, 5)), (80, (13, 1, 6), (11, 1, 4))]
+equal sum {'win': 13, 'loss': 1}
+roots 10 15.0 {'tie': 5, 'win': 4, 'loss': 1} omit {'win': 13, 'loss': 1}
+foliage 14 24.5 {'tie': 5, 'win': 9} omit {'win': 13, 'loss': 1}
+reproductive 13 22.0 {'win': 10, 'tie': 2, 'loss': 1} omit {'win': 13, 'loss': 1}
+colour 14 23.0 {'win': 7, 'tie': 7} omit {'win': 13, 'loss': 1}
+layout 14 25.5 {'win': 11, 'tie': 2, 'loss': 1} omit {'win': 13, 'loss': 1}
+part base {'tie': 1, 'loss': 2, 'win': 1}
+part rest {'win': 2, 'loss': 2}
+part base {'win': 6, 'loss': 5}
+part rest {'win': 10, 'loss': 1}
+P43 {'Atropa': 56, 'Paeonia': 49.5, 'Solanum': 50.5}
+P44 {'Digitalis': 40.5, 'Aloe': 71.5, 'Phytolacca': 29}
+P45 {'Daucus': 52, 'Dactylorhiza': 31, 'Aconitum': 78.5}

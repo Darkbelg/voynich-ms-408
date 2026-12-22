@@ -1,0 +1,22 @@
+Reader 09. Native coordinates exclusive right and bottom. Spatial order from upper meeting point rightwards then downward then leftward. No fixed start or traversal. Short inside runs inspected top down. Blank gaps unmeasured. Crop names give scan-x-y, full views scan.jpg.
+- 131 72v3 s1G1 2615 478 3434 1159
+- 131 72v3 s1G2 3429 1196 3539 1573
+- 131 72v3 s1GS 3283 1735 3367 1857
+- 131 72v3 s1G3 2517 2202 3483 3099
+- 131 72v2 s1G1 4990 688 5592 1233
+- 131 72v2 s1G2 5601 1260 5678 1443
+- 131 72v2 s1GS 5503 1576 5583 1742
+- 131 72v2 s1G3 4904 2242 5628 2889
+- 132 72v1 s1G1 2127 588 2743 1251
+- 132 72v1 s1GS 2466 1873 2546 2014
+- 132 72v1 s1G2 2395 2306 2687 2640
+- 132 72v1 s1G3 1931 2695 2327 2912
+- 133 73r s1G1 1698 836 2247 1476
+- 133 73r s1GS 1787 1220 1892 1339
+- 133 73r s1G2 2122 1475 2289 2187
+- 133 73r s1G3 1506 2202 2141 2709
+- 134 73v s1G1 2033 779 2600 1372
+- 134 73v s1G2 2489 1375 2689 2209
+- 134 73v s1GS 2314 1822 2416 1968
+- 134 73v s1G3 1909 2221 2503 2686
+131 72v3 x2612 y490 to x2515 y3070, crease tracks uncertain x3480–3540 near y1570–2200. 72v2 x4988 y716 to x4902 y2890, deep edge shadow near x5660 y1443–2242, s1G3 first traces uncertain. 132 x2127 y605 at speckling to previous b4O x2750 y1310, resume below b4O x2700 y2274 to b2L x1929 y2870. Starlight pigment overlaps ink around x2420 y2600. 133 x1698 y850 to x1506 y2685 with interruptions at star tips. 134 x2010 y780 to x1875 y2680, small dark flecks below rim excluded. Prior b3S kept separate. Other tracks remain beyond these outer samples.

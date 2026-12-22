@@ -1,0 +1,45 @@
+scan,status,panel,targets,readers,observations,local_windows,reviewed_target_px,nonrepeat_target_px,short_record_px,beyond_prior_boxes_px,both_readers_px,unboxed_px,long_windows,reports
+61,partial detail,31r,61A,01 02,38,38,124200,124200,122436,4150,113795,1764,0,readers/01/report.md readers/02/report.md
+62,partial detail,31v,62A,01 02,26,26,99000,99000,92475,0,90341,6525,0,readers/01/report.md readers/02/report.md
+63,partial detail,32r,63A,01 02,43,43,333200,333200,312470,121811,161992,20730,0,readers/01/report.md readers/02/report.md
+64,partial detail,32v,64A 64B,01 02,54,54,481300,481300,375186,101514,217951,106114,0,readers/01/report.md readers/02/report.md
+65,partial detail,33r,65A,01 02,20,20,52200,52200,50130,0,45198,2070,0,readers/01/report.md readers/02/report.md
+66,partial detail,33v,66A,01 02,210,207,1864800,1864800,1441877,112183,1215540,422923,0,readers/01/report.md readers/02/report.md
+67,partial detail,34r,67A 67B,01 02,189,189,1025000,1025000,979469,144679,724099,45531,0,readers/01/report.md readers/02/report.md
+68,partial detail,34v,68A,01 02,124,124,997500,997500,880194,13351,866577,117306,0,readers/01/report.md readers/02/report.md
+69,excluded test,,,,,,,,,,,,,
+70,excluded test,,,,,,,,,,,,,
+71,partial detail,36r,71A 71B,03 04,63,63,478050,478050,298616,12968,267438,179434,0,readers/03/report.md readers/04/report.md
+72,partial detail,36v,72A,03 04,37,37,281600,281600,178283,140,162253,103317,0,readers/03/report.md readers/04/report.md
+73,partial detail,37r,73A 73B,03 04,82,82,895425,895425,504104,395,481619,391321,2,readers/03/report.md readers/04/report.md
+74,partial detail,37v,74A,03 04,73,73,800800,800800,644715,3000,628083,156085,1,readers/03/report.md readers/04/report.md
+75,partial detail,38r,75A 75B 75C,03 04,71,42,494500,278700,276580,948,272259,2120,3,readers/03/report.md readers/04/report.md
+76,partial detail,38v,76A 76B,03 04,93,93,885150,885150,651896,14116,623180,233254,2,readers/03/report.md readers/04/report.md
+77,partial detail,39r,77A 77B 77C,03 04,229,227,1904925,1904925,1661824,1778,1593738,243101,19,readers/03/report.md readers/04/report.md
+78,partial detail,39v,78A 78B 78C,03 04,200,200,1337850,1337850,1023955,20641,989626,313895,12,readers/03/report.md readers/04/report.md
+79,excluded test,,,,,,,,,,,,,
+80,excluded test,,,,,,,,,,,,,
+81,partial detail,41r,81A 81B 81C,05 06,116,116,655110,655110,618248,184600,458740,36862,6,readers/05/D.md readers/05/report.md readers/06/D.md readers/06/report.md
+82,partial detail,41v,82A 82B,05 06,55,55,224775,224775,224438,63134,182703,337,2,readers/05/D.md readers/05/report.md readers/06/D.md readers/06/report.md
+83,partial detail,42r,83A 83B,05 06,107,107,895000,895000,747553,20143,679805,147447,1,readers/05/D.md readers/05/report.md readers/06/D.md readers/06/report.md
+84,partial detail,42v,84A 84B 84C,05 06,78,78,886600,886600,723129,126472,567049,163471,3,readers/05/D.md readers/05/report.md readers/06/D.md readers/06/report.md
+85,partial detail,43r,85A,05 06,418,418,2021000,2021000,1755699,27011,1646428,265301,0,readers/05/D.md readers/05/report.md readers/06/D.md readers/06/report.md
+86,partial detail,43v,86A 86B,05 06,121,121,606350,606350,590554,1121,567219,15796,0,readers/05/D.md readers/05/report.md readers/06/D.md readers/06/report.md
+87,excluded test,,,,,,,,,,,,,
+88,excluded test,,,,,,,,,,,,,
+89,partial detail,45r,89A,07 08,9,9,14400,14400,14000,0,12558,400,0,readers/07/report.md readers/08/report.md
+90,partial detail,45v,90A,07 08,11,11,12600,12600,12600,1895,11979,0,0,readers/07/report.md readers/08/report.md
+91,partial detail,46r,91A,07 08,8,8,9000,9000,9000,0,8700,0,0,readers/07/report.md readers/08/report.md
+92,partial detail,46v,92A,07 08,22,0,56440,0,0,0,0,0,0,readers/07/report.md readers/08/report.md
+93,partial detail,47r,93A 93B 93C,07 08,112,112,546440,546440,509043,86070,452975,37397,0,readers/07/report.md readers/08/report.md
+94,partial detail,47v,94A 94B,07 08,154,154,1599600,1599600,1041578,100618,931258,558022,0,readers/07/report.md readers/08/report.md
+95,partial detail,48r,95A,09 10,97,97,985000,985000,821473,7020,449091,163527,1,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+96,partial detail,48v,96A 96B 96C 96D 96E,09 10,161,160,1103170,1103170,964636,15591,802431,138534,8,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+97,partial detail,49r,97A 97B 97C 97D 97E,09 10,190,190,1795500,1795500,1629331,8869,1575581,166169,18,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+98,partial detail,49v,98A 98B 98C 98D 98E 98F,09 10,270,270,2305990,2305990,1822240,25536,1710974,483750,4,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+99,partial detail,50r,99A 99B 99C,09 10,112,91,1099550,1025300,925729,15985,544670,99571,9,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+100,partial detail,50v,100A 100B 100C 100D,09 10,156,136,1441272,1366272,1219613,47037,994566,146659,8,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+101,partial detail,51r,101A,09 10,15,15,38000,38000,38000,0,35773,0,0,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+102,partial detail,51v,102A 102B,09 10,84,78,1183604,1183604,922235,100863,697450,261369,10,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+103,partial detail,52r,103A 103B 103C 103D,09 10,105,105,973458,973458,821182,77483,793371,152276,12,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md
+104,partial detail,52v,104A 104B 104C,09 10,71,71,632075,632075,574460,46263,522044,57615,2,readers/09/D.md readers/09/report.md readers/10/D.md readers/10/report.md

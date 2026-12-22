@@ -1,0 +1,25 @@
+# Does an ending call for the next opening?
+
+**Later check.** [The original star selection depends on the preceding length. See the new count and the three photographic comparisons.](../../../../analysis/reading-book/evidence/succession/README.md)
+
+**Keep both orders searchable. Leave internal sentence ends open.** On [f103r rows 39–40](../../../../analysis/reading-book/index.html#183/183039031/0), the five locations at 183039027–031 recur after an added initial G1 at 183040001–006, across a star turn. On [row 27](../../../../analysis/reading-book/index.html#183/183027012/0) the same pair occurs at 183027008–018 and reverses at 183027046–056. On [f79v row 24](../../../../analysis/reading-book/index.html#144/144024028/0) the longer group, shorter group and longer group occur consecutively at 144024023–039. The middle group belongs to both comparisons. Repetition with a variable beginning explains the parallel well.
+
+Across all eligible interiors the five shorter-first copies have box intervals of 12–20 px. Ten in reverse have 22–48 px. Even after excluding close repetitions, groups of these lengths with the same facing sites have medians of 27 and 36 px respectively. The shape that follows the gap changes too. [Copies and reversals](../../../../analysis/reading-book/evidence/hier15/echo.tsv) · [Width controls](../../../../analysis/reading-book/evidence/hier15/widths.tsv)
+
+## Test longer phrases
+
+If repeated closing and opening formulas help locate an internal sentence end, look for the last two groups before a star and the first two after it together inside another leaf. Among 128 turns with all four groups assigned, **16** have the closing pair elsewhere and **three** the opening pair. No turn has both, even allowing separate witnesses. Of 2,400 ordinary wraps, 54 have both separately. Neither kind has an exact four-group match. The complete census has little power to recognise rare formulas.
+
+Requiring just one group each side gives two matches in 135 star turns. The second, f107v 192010028–031 into 192011001–005, recurs at f95v 172011007–015. Again the second group repeats the first with one added initial, here G3. [Such additions](../../../../analysis/reading-book/evidence/hier15/prefix.tsv) occur at 16 of 2,713 wraps. Excluding open internal divisions and any two groups within one insertion, deletion or substitution leaves no exact pair at 108 stars against 174 at 2,105 wraps.
+
+## Allow differences
+
+The closest four-group star parallel is [f104r 185011033–043 into 185012001–012](../../../../analysis/reading-book/index.html#185/185011043/0) against [f113v 200036011–033](../../../../analysis/reading-book/index.html#200/200036021/0). The groups have four, seven, five and seven sites. They agree at four, five, two and six respectively. The 30 px interval after 200036021 falls between the two least similar groups. An ordinary wrap on f103r, 183014046–053 into 183015001–012, matches 16 of 20 at f77r 139046007–026. The interior copy repeats its last group.
+
+Choose the closest interior copy with all four lengths identical. Compare the fraction of identical sites at a star and an ordinary wrap on the same scan with no shared lines and both line lengths within five sites. Stars win 20 comparisons and lose nine with one tie. With equal weight per star and half for ties this gives 77.3% over 11 stars. Simply picking the shorter preceding line gets 86.3%. Excluding open divisions and close repetitions gives 85.4% versus 82.1% over only eight stars. Five wins come from the single f104r passage. On f103v, 184029039 loses to 184034039 despite identical preceding lengths of 39. The number of available matches varies too. A credible rule would have to survive these controls on new leaves and predict the following group inside a line.
+
+## Reproduce
+
+From `./analysis/reading-book` run `python3 -B -m evidence.hier15.search`. [Code](../../../../analysis/reading-book/evidence/hier15/search.py) · [Totals](../../../../analysis/reading-book/evidence/hier15/totals.tsv) · [Turns](../../../../analysis/reading-book/evidence/hier15/turns.tsv) · [Selected ranges and rectangles](../../../../analysis/reading-book/evidence/hier15/cases.tsv) · [Length comparisons](../../../../analysis/reading-book/evidence/hier15/pairs.tsv)
+
+Exploratory [edition 14](../../../../analysis/reading-book/readings.js) assignments only, without new photograph readings. Use [model rows](../../../../analysis/reading-book/evidence/model.py), scans 3–206 excluding PARTS and 129–130, straight contiguous lines without detached, bad or unsure rows. Keep assigned parts and variants, G13 expanded at one physical location. Use both space grades and assume a group boundary at each turn. Other proposed stops are separate controls. Require an outside space in the same fragment at each outer edge. Compare different folio numbers except in the descriptive reversals and width check. Closed excludes open divisions within groups. Distinct also excludes the close repetitions above. Stars and spaces are layout clues. Neither establishes a sentence.

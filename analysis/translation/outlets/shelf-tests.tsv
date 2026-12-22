@@ -1,0 +1,25 @@
+mode	sample	part	rule	n	blocks	words	ring	raised	short	high	either
+index	all	root	pure	4	V20 V24 V25 V41	154	3	0	0	0	3
+index	all	root	more	12	V01 V08 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	533	6	0	0	0	6
+index	all	root	present	12	V01 V08 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	533	6	0	0	0	6
+index	all	blade	pure	0		0	0	0	0	0	0
+index	all	blade	more	3	V27 V29 V42	174	0	0	0	0	0
+index	all	blade	present	3	V27 V29 V42	174	0	0	0	0	0
+index	outside162	root	pure	4	V20 V24 V25 V41	154	3	0	0	0	3
+index	outside162	root	more	11	V01 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	495	5	0	0	0	5
+index	outside162	root	present	11	V01 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	495	5	0	0	0	5
+index	outside162	blade	pure	0		0	0	0	0	0	0
+index	outside162	blade	more	3	V27 V29 V42	174	0	0	0	0	0
+index	outside162	blade	present	3	V27 V29 V42	174	0	0	0	0	0
+trial	all	root	pure	4	V20 V24 V25 V41	152	3	0	0	0	3
+trial	all	root	more	12	V01 V08 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	526	6	0	0	0	6
+trial	all	root	present	12	V01 V08 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	526	6	0	0	0	6
+trial	all	blade	pure	0		0	0	0	0	0	0
+trial	all	blade	more	3	V27 V29 V42	171	0	0	0	0	0
+trial	all	blade	present	3	V27 V29 V42	171	0	0	0	0	0
+trial	outside162	root	pure	4	V20 V24 V25 V41	152	3	0	0	0	3
+trial	outside162	root	more	11	V01 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	488	5	0	0	0	5
+trial	outside162	root	present	11	V01 V19 V20 V21 V23 V24 V25 V39 V40 V41 V43	488	5	0	0	0	5
+trial	outside162	blade	pure	0		0	0	0	0	0	0
+trial	outside162	blade	more	3	V27 V29 V42	171	0	0	0	0	0
+trial	outside162	blade	present	3	V27 V29 V42	171	0	0	0	0	0

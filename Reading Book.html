@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>MS 408 · Open the reading book</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:12vh auto;max-width:38em;padding:1em;font:18px/1.6 system-ui;color:#242b28;background:#faf9f5}a{color:#075f56}</style>
+<h1>MS 408</h1>
+<p><a href="analysis/reading-book/index.html?divisions">Open the reading book</a></p>
+<p>The book opens locally. See the <a href="README.md">setup instructions</a> to add photographs.</p>
+<script>
+const target=new URL(document.querySelector('a').href)
+if(location.search)target.search=location.search
+target.hash=location.hash
+if(location.protocol==='file:')location.replace(target.href)
+</script>
+</html>

@@ -1,0 +1,11 @@
+reader,agent,effort,fork_turns,model,sequence,extra_scan,status,batch1_raw,batch2_raw,batch3_raw,supplement_raw,gap_convention,measured_scan_line_order,batch1,batch2,batch3,supplement
+01,/root/r01,low,none,inherited,1 2 3 4 5 6 9 10 11 12,11,three batches returned,139,134,185,0,"preceding, increasing x",5/B2-L/2=43 12/B2-L/4=38,r01/notes.md,r01/batch2/notes.md,r01/batch3/notes.md,
+02,/root/r02,low,none,inherited,12 11 10 9 6 5 4 3 2 1,11,three batches returned,87,87,101,0,"preceding, increasing x",all blank,r02/notes.md,r02/batch2/notes.md,r02/batch3/notes.md,
+03,/root/r03,low,none,inherited,13 14 15 16 17 18 19 20 23 24,24,three batches returned,110,108,152,0,"preceding, increasing x",all blank,r03/notes.md,r03/batch2/notes.md,r03/batch3/notes.md,
+04,/root/r04,low,none,inherited,24 23 20 19 18 17 16 15 14 13,24,three batches returned,125,111,161,0,"preceding, increasing x",all blank,r04/notes.md,r04/batch2/notes.md,r04/batch3/notes.md,
+05,/root/r05,low,none,inherited,25 26 27 28 29 30 31 32 35 36,28,three batches and supplement returned,98,104,188,20,"preceding, increasing x",all blank,r05/notes.md,r05/batch2/notes.md,r05/batch3/notes.md,r05/supplement/notes.md
+06,/root/r06,low,none,inherited,36 35 32 31 30 29 28 27 26 25,28,three batches and supplement returned,73,72,131,13,"preceding, increasing x",all blank,r06/notes.md,r06/batch2/notes.md,r06/batch3/notes.md,r06/supplement/notes.md
+07,/root/r07,low,none,inherited,37 38 39 40 41 42 43 44 45 46 47 48,42,three batches returned,82,100,166,0,"preceding, increasing x",all blank,r07/notes.md,r07/batch2/notes.md,r07/batch3/notes.md,
+08,/root/r08,low,none,inherited,48 47 46 45 44 43 42 41 40 39 38 37,42,three batches returned,101,100,126,0,"preceding, increasing x",all blank,r08/notes.md,r08/batch2/notes.md,r08/batch3/notes.md,
+09,/root/r09,low,none,inherited,49 50 51 52 53 54 55 56 57 58,53,three batches returned,74,93,216,0,"preceding, increasing x",all blank,r09/notes.md,r09/batch2/notes.md,r09/batch3/notes.md,
+10,/root/r10,low,none,inherited,58 57 56 55 54 53 52 51 50 49,53,three batches returned,116,102,165,0,"preceding, increasing x",all blank,r10/notes.md,r10/batch2/notes.md,r10/batch3/notes.md,

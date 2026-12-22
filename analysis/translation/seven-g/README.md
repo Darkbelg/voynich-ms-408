@@ -1,0 +1,20 @@
+# Three rows on the right wheel of f67r
+
+The [independent notes](initial.txt) and [checksum](initial.sha256) precede the [book lookup](mapping.tsv). The lead specified these three continuous rows. Earlier work included the short inscriptions closer to the face disks on this wheel, so the surrounding page was familiar. I recalled no readings of these rows. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../dictionary/10-review/visual/reader-guide/variants.png) with the colour photograph from the start. Turns refer to the displayed page. Coordinates below are original pixels from the top left.
+
+## Comparison after lookup
+
+The [book](../../parallel/index.html) divides all three rows into three runs. [Current locations](../../dictionary/10-review/visual/symbols/current/locations.tsv) give the boxes and assignments copied into mapping.tsv. [Current runs](../../dictionary/10-review/visual/symbols/current/words.tsv) call the two gaps in A clear. All four in B and C are possible. I agree on the stronger divisions in A. In C the broad hook reaches back across the possible first division. All gaps are physical observations, with no conclusion about words.
+
+**A, 121090001–012, (4236,753)–(4553,1115), turn 47° left.** Each block opens with a descending pocket and paired stems. The middle ends at the small oval. I would recheck two assignments.
+
+- At 121090005 the book gives one G64. Near (4348,869) I see a second low enclosure beside 121090004, and at (4360,885) a separate projecting foot with a high thin hook. I favour G87 followed by G63. A single G64 requires a neck between its lobes that I cannot follow. Ink loss could hide a link.
+- At 121090011–012 the book gives G57 then G54. The little enclosure near (4504,1071) has a heavy right side, but the next foot at (4519,1084) carries an open leftward hook. I favour G87 then G63 here too. A short right leg on the first is possible. There is no clear closed upright loop or fine down-left tail on the last. Compare the similar open hook in 121091005 immediately below.
+
+**B, 121114001–014, (2775,1823)–(3076,2245), turn 126° right. C, 121115001–010, (2842,1790)–(3140,2143), same turn.** The most secure match is 121114007–010 with 121115003–006. In both, one open cup follows the two feet already under the bar, then an oval, a double lobe and a descending pocket. The high trace above 121114006 supports G5, but its attachment is faint. I see only a bare G2 at 121115002. The two feet of 121115007 share no clear low bar. I agree with the book's split into G296 and G63 at one location.
+
+**The two final returns differ.** B has two independent slants at 121114012–013 and a scoop at 121114014 whose right edge rises but fades. I agree with leaving the tip open to review. C at 121115010 is stored whole as G13 with two slants. My first count also gave two. On enlarging both endings together I now favour **three** in C. The pocket already has a right leg near (2905,1861). Separate dark strokes lie near (2898,1848), (2894,1834) and (2885,1821) before the bottom of the returning bowl around (2877,1806). Its rim bends back above them to a free tip. Two would require assigning the first apparent free stroke to the pocket or the last to the bowl. I would preserve both counts pending a second check. Thus neither the shared cups nor the repeated openings establish an identical row or a meaning.
+
+## Source
+
+Yale University Library, Beinecke MS 408, f67r, scan 121, ordinary colour TIFF 1006194, 4972 × 3738. [Local TIFF](../../../images/121_67r_1006194.tif) and [Yale original](https://collections.library.yale.edu/download/tiff/1006194). [Index](../../../index.csv) and [source record](../../dictionary/10-review/corpus/sources.csv) list archive-01 ms408-032.tar.zst, retrieved 2026-12-18. Verified SHA-256 a4388bedf4a8466b8d7c62130caa93a7ba7ec6b86b021cb3182a8fd8fc8e220b. I used rotated and enlarged views of that file. No book edits.

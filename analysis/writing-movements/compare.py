@@ -1,0 +1,28 @@
+"""Small inspection sheet. The source crops are unmarked Yale pixels."""
+from passages import page,Image,ImageDraw
+def panel():
+ out=Image.new('RGB',(1400,1490),'white');d=ImageDraw.Draw(out)
+ def label(x,y,t,k=19):d.text((x,y),t,'#1c323e',font_size=k)
+ def put(f,b,x,y,k,txt):
+  a=page(f).crop(b);a=a.resize((round(a.width*k),round(a.height*k)),Image.Resampling.NEAREST)
+  label(x,y,txt,19)
+  out.paste(a,(x,y+34))
+  label(x,y+43+a.height,f'{f}    {b[0]}, {b[1]}  to  {b[2]}, {b[3]}',16)
+ label(20,14,'Which parts repeat?',32)
+ label(20,67,'01    Count the short slants between the opening bowl and the stroke that turns back.',22)
+ put('47r',(1010,616,1180,704),24,116,2.52,'Two between')
+ put('47r',(1290,801,1460,889),486,116,2.52,'One between')
+ put('47r',(1522,811,1692,899),948,116,2.52,'Two near the edge of the leaf')
+ label(20,448,'02    A pointed projection, a small ring and a pair of tall stems recur in different surroundings.',22)
+ put('80r',(714,547,908,673),24,492,2.2,'Solid right tip and a tail reaching below')
+ put('80r',(912,537,1106,663),486,492,2.2,'Open tip in the next group')
+ put('81r',(680,736,874,862),948,492,2.2,'Same sequence on the next leaf')
+ label(20,882,'03    Compare the tall pair without the same lead-in, an apparent join across rows and a painted boundary.',22)
+ put('81r',(1255,873,1455,1000),24,930,2.12,'Ring, pair and a rising curl')
+ put('80r',(1198,515,1398,642),486,930,2.12,'Thin descending line meets dark tip')
+ put('47r',(1460,764,1710,923),948,930,1.7,'Two encounters with the leaf')
+ label(22,1339,'The last return could end at the green edge or continue beneath it. The photograph cannot settle that order.',21)
+ label(22,1397,'Beinecke Rare Book & Manuscript Library MS 408    /    Yale TIFF pixels from upper left    /    Enlargements for inspection',17)
+ label(22,1434,'Find the surrounding lines in 47r.png, 80r.png and 81r.png. Sources and full image dimensions are in yale.csv.',17)
+ out.save('compare.png')
+if __name__=='__main__':panel()

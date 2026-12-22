@@ -1,0 +1,961 @@
+style	mode	orientation	domicile	scope	n	hits	ge
+strict	full	Aries+	0	ring	0		24
+strict	full	Aries+	0	sheet	0		24
+strict	full	Aries-	0	ring	0		24
+strict	full	Aries-	0	sheet	1	Virgo	12
+strict	full	Taurus+	0	ring	1	Aries	4
+strict	full	Taurus+	0	sheet	1	Aries	12
+strict	full	Taurus-	0	ring	0		24
+strict	full	Taurus-	0	sheet	0		24
+strict	full	Gemini+	0	ring	0		24
+strict	full	Gemini+	0	sheet	0		24
+strict	full	Gemini-	0	ring	0		24
+strict	full	Gemini-	0	sheet	0		24
+strict	full	Cancer+	0	ring	0		24
+strict	full	Cancer+	0	sheet	0		24
+strict	full	Cancer-	0	ring	1	Virgo	4
+strict	full	Cancer-	0	sheet	1	Virgo	12
+strict	full	Leo+	0	ring	0		24
+strict	full	Leo+	0	sheet	0		24
+strict	full	Leo-	0	ring	0		24
+strict	full	Leo-	0	sheet	1	Pisces	12
+strict	full	Virgo+	0	ring	0		24
+strict	full	Virgo+	0	sheet	0		24
+strict	full	Virgo-	0	ring	0		24
+strict	full	Virgo-	0	sheet	0		24
+strict	full	Libra+	0	ring	0		24
+strict	full	Libra+	0	sheet	1	Pisces	12
+strict	full	Libra-	0	ring	0		24
+strict	full	Libra-	0	sheet	0		24
+strict	full	Scorpio+	0	ring	1	Virgo	4
+strict	full	Scorpio+	0	sheet	1	Virgo	12
+strict	full	Scorpio-	0	ring	0		24
+strict	full	Scorpio-	0	sheet	1	Gemini	12
+strict	full	Sagittarius+	0	ring	0		24
+strict	full	Sagittarius+	0	sheet	0		24
+strict	full	Sagittarius-	0	ring	0		24
+strict	full	Sagittarius-	0	sheet	0		24
+strict	full	Capricorn+	1	ring	0		24
+strict	full	Capricorn+	1	sheet	1	Gemini	12
+strict	full	Capricorn-	0	ring	0		24
+strict	full	Capricorn-	0	sheet	1	Leo	12
+strict	full	Aquarius+	0	ring	0		24
+strict	full	Aquarius+	0	sheet	1	Virgo	12
+strict	full	Aquarius-	1	ring	0		24
+strict	full	Aquarius-	1	sheet	0		24
+strict	full	Pisces+	0	ring	0		24
+strict	full	Pisces+	0	sheet	1	Leo	12
+strict	full	Pisces-	0	ring	1	Aries	4
+strict	full	Pisces-	0	sheet	1	Aries	12
+strict	index	Aries+	0	ring	1	Virgo	20
+strict	index	Aries+	0	sheet	1	Virgo	22
+strict	index	Aries-	0	ring	1	Sagittarius	20
+strict	index	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+strict	index	Taurus+	0	ring	3	Virgo Libra Aries	2
+strict	index	Taurus+	0	sheet	3	Virgo Libra Aries	3
+strict	index	Taurus-	0	ring	1	Sagittarius	20
+strict	index	Taurus-	0	sheet	1	Sagittarius	22
+strict	index	Gemini+	0	ring	0		24
+strict	index	Gemini+	0	sheet	1	Scorpio	22
+strict	index	Gemini-	0	ring	0		24
+strict	index	Gemini-	0	sheet	0		24
+strict	index	Cancer+	0	ring	1	Sagittarius	20
+strict	index	Cancer+	0	sheet	1	Sagittarius	22
+strict	index	Cancer-	0	ring	2	Pisces Virgo	6
+strict	index	Cancer-	0	sheet	2	Pisces Virgo	9
+strict	index	Leo+	0	ring	1	Sagittarius	20
+strict	index	Leo+	0	sheet	1	Sagittarius	22
+strict	index	Leo-	0	ring	2	Aries Pisces	6
+strict	index	Leo-	0	sheet	2	Aries Pisces	9
+strict	index	Virgo+	0	ring	0		24
+strict	index	Virgo+	0	sheet	0		24
+strict	index	Virgo-	0	ring	1	Aries	20
+strict	index	Virgo-	0	sheet	1	Aries	22
+strict	index	Libra+	0	ring	1	Pisces	20
+strict	index	Libra+	0	sheet	1	Pisces	22
+strict	index	Libra-	0	ring	1	Taurus	20
+strict	index	Libra-	0	sheet	1	Taurus	22
+strict	index	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+strict	index	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+strict	index	Scorpio-	0	ring	1	Gemini	20
+strict	index	Scorpio-	0	sheet	1	Gemini	22
+strict	index	Sagittarius+	0	ring	2	Aries Taurus	6
+strict	index	Sagittarius+	0	sheet	2	Aries Taurus	9
+strict	index	Sagittarius-	0	ring	1	Cancer	20
+strict	index	Sagittarius-	0	sheet	1	Cancer	22
+strict	index	Capricorn+	1	ring	1	Gemini	20
+strict	index	Capricorn+	1	sheet	1	Gemini	22
+strict	index	Capricorn-	0	ring	1	Virgo	20
+strict	index	Capricorn-	0	sheet	2	Virgo Leo	9
+strict	index	Aquarius+	0	ring	1	Cancer	20
+strict	index	Aquarius+	0	sheet	2	Cancer Virgo	9
+strict	index	Aquarius-	1	ring	1	Virgo	20
+strict	index	Aquarius-	1	sheet	1	Virgo	22
+strict	index	Pisces+	0	ring	0		24
+strict	index	Pisces+	0	sheet	1	Leo	22
+strict	index	Pisces-	0	ring	2	Libra Aries	6
+strict	index	Pisces-	0	sheet	2	Libra Aries	9
+strict	trial	Aries+	0	ring	1	Virgo	20
+strict	trial	Aries+	0	sheet	1	Virgo	22
+strict	trial	Aries-	0	ring	1	Sagittarius	20
+strict	trial	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+strict	trial	Taurus+	0	ring	3	Virgo Libra Aries	2
+strict	trial	Taurus+	0	sheet	3	Virgo Libra Aries	3
+strict	trial	Taurus-	0	ring	1	Sagittarius	20
+strict	trial	Taurus-	0	sheet	1	Sagittarius	22
+strict	trial	Gemini+	0	ring	0		24
+strict	trial	Gemini+	0	sheet	1	Scorpio	22
+strict	trial	Gemini-	0	ring	0		24
+strict	trial	Gemini-	0	sheet	0		24
+strict	trial	Cancer+	0	ring	1	Sagittarius	20
+strict	trial	Cancer+	0	sheet	1	Sagittarius	22
+strict	trial	Cancer-	0	ring	2	Pisces Virgo	6
+strict	trial	Cancer-	0	sheet	2	Pisces Virgo	9
+strict	trial	Leo+	0	ring	1	Sagittarius	20
+strict	trial	Leo+	0	sheet	1	Sagittarius	22
+strict	trial	Leo-	0	ring	2	Aries Pisces	6
+strict	trial	Leo-	0	sheet	2	Aries Pisces	9
+strict	trial	Virgo+	0	ring	0		24
+strict	trial	Virgo+	0	sheet	0		24
+strict	trial	Virgo-	0	ring	1	Aries	20
+strict	trial	Virgo-	0	sheet	1	Aries	22
+strict	trial	Libra+	0	ring	1	Pisces	20
+strict	trial	Libra+	0	sheet	1	Pisces	22
+strict	trial	Libra-	0	ring	1	Taurus	20
+strict	trial	Libra-	0	sheet	1	Taurus	22
+strict	trial	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+strict	trial	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+strict	trial	Scorpio-	0	ring	1	Gemini	20
+strict	trial	Scorpio-	0	sheet	1	Gemini	22
+strict	trial	Sagittarius+	0	ring	2	Aries Taurus	6
+strict	trial	Sagittarius+	0	sheet	2	Aries Taurus	9
+strict	trial	Sagittarius-	0	ring	1	Cancer	20
+strict	trial	Sagittarius-	0	sheet	1	Cancer	22
+strict	trial	Capricorn+	1	ring	1	Gemini	20
+strict	trial	Capricorn+	1	sheet	1	Gemini	22
+strict	trial	Capricorn-	0	ring	1	Virgo	20
+strict	trial	Capricorn-	0	sheet	2	Virgo Leo	9
+strict	trial	Aquarius+	0	ring	1	Cancer	20
+strict	trial	Aquarius+	0	sheet	2	Cancer Virgo	9
+strict	trial	Aquarius-	1	ring	1	Virgo	20
+strict	trial	Aquarius-	1	sheet	1	Virgo	22
+strict	trial	Pisces+	0	ring	0		24
+strict	trial	Pisces+	0	sheet	1	Leo	22
+strict	trial	Pisces-	0	ring	2	Libra Aries	6
+strict	trial	Pisces-	0	sheet	2	Libra Aries	9
+strict	start	Aries+	0	ring	1	Virgo	20
+strict	start	Aries+	0	sheet	2	Virgo Pisces	17
+strict	start	Aries-	0	ring	1	Virgo	20
+strict	start	Aries-	0	sheet	2	Scorpio Virgo	17
+strict	start	Taurus+	0	ring	3	Libra Sagittarius Aries	2
+strict	start	Taurus+	0	sheet	4	Libra Sagittarius Pisces Aries	1
+strict	start	Taurus-	0	ring	1	Sagittarius	20
+strict	start	Taurus-	0	sheet	1	Sagittarius	22
+strict	start	Gemini+	0	ring	1	Aries	20
+strict	start	Gemini+	0	sheet	2	Scorpio Aries	17
+strict	start	Gemini-	0	ring	0		24
+strict	start	Gemini-	0	sheet	0		24
+strict	start	Cancer+	0	ring	1	Sagittarius	20
+strict	start	Cancer+	0	sheet	2	Libra Sagittarius	17
+strict	start	Cancer-	0	ring	2	Sagittarius Virgo	12
+strict	start	Cancer-	0	sheet	2	Sagittarius Virgo	17
+strict	start	Leo+	0	ring	0		24
+strict	start	Leo+	0	sheet	0		24
+strict	start	Leo-	0	ring	2	Pisces Virgo	12
+strict	start	Leo-	0	sheet	2	Pisces Virgo	17
+strict	start	Virgo+	0	ring	1	Virgo	20
+strict	start	Virgo+	0	sheet	1	Virgo	22
+strict	start	Virgo-	0	ring	2	Virgo Aries	12
+strict	start	Virgo-	0	sheet	2	Virgo Aries	17
+strict	start	Libra+	0	ring	2	Pisces Virgo	12
+strict	start	Libra+	0	sheet	2	Pisces Virgo	17
+strict	start	Libra-	0	ring	2	Taurus Sagittarius	12
+strict	start	Libra-	0	sheet	2	Taurus Sagittarius	17
+strict	start	Scorpio+	0	ring	2	Aries Virgo	12
+strict	start	Scorpio+	0	sheet	2	Aries Virgo	17
+strict	start	Scorpio-	0	ring	2	Gemini Sagittarius	12
+strict	start	Scorpio-	0	sheet	2	Gemini Sagittarius	17
+strict	start	Sagittarius+	0	ring	1	Taurus	20
+strict	start	Sagittarius+	0	sheet	1	Taurus	22
+strict	start	Sagittarius-	0	ring	1	Cancer	20
+strict	start	Sagittarius-	0	sheet	1	Cancer	22
+strict	start	Capricorn+	1	ring	2	Gemini Sagittarius	12
+strict	start	Capricorn+	1	sheet	2	Gemini Sagittarius	17
+strict	start	Capricorn-	0	ring	0		24
+strict	start	Capricorn-	0	sheet	3	Libra Leo Pisces	4
+strict	start	Aquarius+	0	ring	3	Cancer Virgo Sagittarius	2
+strict	start	Aquarius+	0	sheet	3	Cancer Virgo Sagittarius	4
+strict	start	Aquarius-	1	ring	2	Virgo Aries	12
+strict	start	Aquarius-	1	sheet	3	Virgo Aries Pisces	4
+strict	start	Pisces+	0	ring	0		24
+strict	start	Pisces+	0	sheet	1	Leo	22
+strict	start	Pisces-	0	ring	2	Libra Aries	12
+strict	start	Pisces-	0	sheet	2	Libra Aries	17
+strict	end	Aries+	0	ring	4	Taurus Virgo Scorpio Pisces	5
+strict	end	Aries+	0	sheet	4	Taurus Virgo Scorpio Pisces	7
+strict	end	Aries-	0	ring	4	Pisces Cancer Gemini Taurus	5
+strict	end	Aries-	0	sheet	5	Pisces Virgo Cancer Gemini Taurus	1
+strict	end	Taurus+	0	ring	3	Gemini Libra Aries	13
+strict	end	Taurus+	0	sheet	3	Gemini Libra Aries	20
+strict	end	Taurus-	0	ring	2	Aries Gemini	20
+strict	end	Taurus-	0	sheet	3	Aries Leo Gemini	20
+strict	end	Gemini+	0	ring	2	Pisces Taurus	20
+strict	end	Gemini+	0	sheet	2	Pisces Taurus	24
+strict	end	Gemini-	0	ring	3	Taurus Scorpio Virgo	13
+strict	end	Gemini-	0	sheet	3	Taurus Scorpio Virgo	20
+strict	end	Cancer+	0	ring	4	Leo Aries Taurus Gemini	5
+strict	end	Cancer+	0	sheet	4	Leo Aries Taurus Gemini	7
+strict	end	Cancer-	0	ring	4	Gemini Libra Virgo Leo	5
+strict	end	Cancer-	0	sheet	4	Gemini Libra Virgo Leo	7
+strict	end	Leo+	0	ring	3	Virgo Taurus Gemini	13
+strict	end	Leo+	0	sheet	3	Virgo Taurus Gemini	20
+strict	end	Leo-	0	ring	1	Virgo	24
+strict	end	Leo-	0	sheet	3	Pisces Scorpio Virgo	20
+strict	end	Virgo+	0	ring	3	Aries Gemini Leo	13
+strict	end	Virgo+	0	sheet	3	Aries Gemini Leo	20
+strict	end	Virgo-	0	ring	2	Leo Sagittarius	20
+strict	end	Virgo-	0	sheet	3	Leo Aries Sagittarius	20
+strict	end	Libra+	0	ring	3	Scorpio Cancer Virgo	13
+strict	end	Libra+	0	sheet	4	Scorpio Pisces Cancer Virgo	7
+strict	end	Libra-	0	ring	2	Virgo Scorpio	20
+strict	end	Libra-	0	sheet	3	Virgo Taurus Scorpio	20
+strict	end	Scorpio+	0	ring	1	Virgo	24
+strict	end	Scorpio+	0	sheet	3	Aries Leo Virgo	20
+strict	end	Scorpio-	0	ring	1	Aries	24
+strict	end	Scorpio-	0	sheet	2	Gemini Aries	24
+strict	end	Sagittarius+	0	ring	2	Virgo Scorpio	20
+strict	end	Sagittarius+	0	sheet	3	Taurus Virgo Scorpio	20
+strict	end	Sagittarius-	0	ring	3	Scorpio Cancer Pisces	13
+strict	end	Sagittarius-	0	sheet	3	Scorpio Cancer Pisces	20
+strict	end	Capricorn+	1	ring	1	Libra	24
+strict	end	Capricorn+	1	sheet	2	Gemini Libra	24
+strict	end	Capricorn-	0	ring	2	Leo Aries	20
+strict	end	Capricorn-	0	sheet	2	Leo Aries	24
+strict	end	Aquarius+	0	ring	2	Pisces Cancer	20
+strict	end	Aquarius+	0	sheet	4	Pisces Cancer Virgo Scorpio	7
+strict	end	Aquarius-	1	ring	3	Virgo Taurus Pisces	13
+strict	end	Aquarius-	1	sheet	3	Virgo Taurus Pisces	20
+strict	end	Pisces+	0	ring	3	Aries Leo Sagittarius	13
+strict	end	Pisces+	0	sheet	3	Aries Leo Sagittarius	20
+strict	end	Pisces-	0	ring	4	Libra Gemini Taurus Aries	5
+strict	end	Pisces-	0	sheet	4	Libra Gemini Taurus Aries	7
+tips	full	Aries+	0	ring	0		24
+tips	full	Aries+	0	sheet	0		24
+tips	full	Aries-	0	ring	0		24
+tips	full	Aries-	0	sheet	1	Virgo	12
+tips	full	Taurus+	0	ring	1	Aries	4
+tips	full	Taurus+	0	sheet	1	Aries	12
+tips	full	Taurus-	0	ring	0		24
+tips	full	Taurus-	0	sheet	0		24
+tips	full	Gemini+	0	ring	0		24
+tips	full	Gemini+	0	sheet	0		24
+tips	full	Gemini-	0	ring	0		24
+tips	full	Gemini-	0	sheet	0		24
+tips	full	Cancer+	0	ring	0		24
+tips	full	Cancer+	0	sheet	0		24
+tips	full	Cancer-	0	ring	1	Virgo	4
+tips	full	Cancer-	0	sheet	1	Virgo	12
+tips	full	Leo+	0	ring	0		24
+tips	full	Leo+	0	sheet	0		24
+tips	full	Leo-	0	ring	0		24
+tips	full	Leo-	0	sheet	1	Pisces	12
+tips	full	Virgo+	0	ring	0		24
+tips	full	Virgo+	0	sheet	0		24
+tips	full	Virgo-	0	ring	0		24
+tips	full	Virgo-	0	sheet	0		24
+tips	full	Libra+	0	ring	0		24
+tips	full	Libra+	0	sheet	1	Pisces	12
+tips	full	Libra-	0	ring	0		24
+tips	full	Libra-	0	sheet	0		24
+tips	full	Scorpio+	0	ring	1	Virgo	4
+tips	full	Scorpio+	0	sheet	1	Virgo	12
+tips	full	Scorpio-	0	ring	0		24
+tips	full	Scorpio-	0	sheet	1	Gemini	12
+tips	full	Sagittarius+	0	ring	0		24
+tips	full	Sagittarius+	0	sheet	0		24
+tips	full	Sagittarius-	0	ring	0		24
+tips	full	Sagittarius-	0	sheet	0		24
+tips	full	Capricorn+	1	ring	0		24
+tips	full	Capricorn+	1	sheet	1	Gemini	12
+tips	full	Capricorn-	0	ring	0		24
+tips	full	Capricorn-	0	sheet	1	Leo	12
+tips	full	Aquarius+	0	ring	0		24
+tips	full	Aquarius+	0	sheet	1	Virgo	12
+tips	full	Aquarius-	1	ring	0		24
+tips	full	Aquarius-	1	sheet	0		24
+tips	full	Pisces+	0	ring	0		24
+tips	full	Pisces+	0	sheet	1	Leo	12
+tips	full	Pisces-	0	ring	1	Aries	4
+tips	full	Pisces-	0	sheet	1	Aries	12
+tips	index	Aries+	0	ring	1	Virgo	20
+tips	index	Aries+	0	sheet	1	Virgo	22
+tips	index	Aries-	0	ring	1	Sagittarius	20
+tips	index	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+tips	index	Taurus+	0	ring	3	Virgo Libra Aries	2
+tips	index	Taurus+	0	sheet	3	Virgo Libra Aries	3
+tips	index	Taurus-	0	ring	1	Sagittarius	20
+tips	index	Taurus-	0	sheet	1	Sagittarius	22
+tips	index	Gemini+	0	ring	0		24
+tips	index	Gemini+	0	sheet	1	Scorpio	22
+tips	index	Gemini-	0	ring	0		24
+tips	index	Gemini-	0	sheet	0		24
+tips	index	Cancer+	0	ring	1	Sagittarius	20
+tips	index	Cancer+	0	sheet	1	Sagittarius	22
+tips	index	Cancer-	0	ring	2	Pisces Virgo	6
+tips	index	Cancer-	0	sheet	2	Pisces Virgo	9
+tips	index	Leo+	0	ring	1	Sagittarius	20
+tips	index	Leo+	0	sheet	1	Sagittarius	22
+tips	index	Leo-	0	ring	2	Aries Pisces	6
+tips	index	Leo-	0	sheet	2	Aries Pisces	9
+tips	index	Virgo+	0	ring	0		24
+tips	index	Virgo+	0	sheet	0		24
+tips	index	Virgo-	0	ring	1	Aries	20
+tips	index	Virgo-	0	sheet	1	Aries	22
+tips	index	Libra+	0	ring	1	Pisces	20
+tips	index	Libra+	0	sheet	1	Pisces	22
+tips	index	Libra-	0	ring	1	Taurus	20
+tips	index	Libra-	0	sheet	1	Taurus	22
+tips	index	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+tips	index	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+tips	index	Scorpio-	0	ring	1	Gemini	20
+tips	index	Scorpio-	0	sheet	1	Gemini	22
+tips	index	Sagittarius+	0	ring	2	Aries Taurus	6
+tips	index	Sagittarius+	0	sheet	2	Aries Taurus	9
+tips	index	Sagittarius-	0	ring	1	Cancer	20
+tips	index	Sagittarius-	0	sheet	1	Cancer	22
+tips	index	Capricorn+	1	ring	1	Gemini	20
+tips	index	Capricorn+	1	sheet	1	Gemini	22
+tips	index	Capricorn-	0	ring	1	Virgo	20
+tips	index	Capricorn-	0	sheet	2	Virgo Leo	9
+tips	index	Aquarius+	0	ring	1	Cancer	20
+tips	index	Aquarius+	0	sheet	2	Cancer Virgo	9
+tips	index	Aquarius-	1	ring	1	Virgo	20
+tips	index	Aquarius-	1	sheet	1	Virgo	22
+tips	index	Pisces+	0	ring	0		24
+tips	index	Pisces+	0	sheet	1	Leo	22
+tips	index	Pisces-	0	ring	2	Libra Aries	6
+tips	index	Pisces-	0	sheet	2	Libra Aries	9
+tips	trial	Aries+	0	ring	1	Virgo	20
+tips	trial	Aries+	0	sheet	1	Virgo	22
+tips	trial	Aries-	0	ring	1	Sagittarius	20
+tips	trial	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+tips	trial	Taurus+	0	ring	3	Virgo Libra Aries	2
+tips	trial	Taurus+	0	sheet	3	Virgo Libra Aries	3
+tips	trial	Taurus-	0	ring	1	Sagittarius	20
+tips	trial	Taurus-	0	sheet	1	Sagittarius	22
+tips	trial	Gemini+	0	ring	0		24
+tips	trial	Gemini+	0	sheet	1	Scorpio	22
+tips	trial	Gemini-	0	ring	0		24
+tips	trial	Gemini-	0	sheet	0		24
+tips	trial	Cancer+	0	ring	1	Sagittarius	20
+tips	trial	Cancer+	0	sheet	1	Sagittarius	22
+tips	trial	Cancer-	0	ring	2	Pisces Virgo	6
+tips	trial	Cancer-	0	sheet	2	Pisces Virgo	9
+tips	trial	Leo+	0	ring	1	Sagittarius	20
+tips	trial	Leo+	0	sheet	1	Sagittarius	22
+tips	trial	Leo-	0	ring	2	Aries Pisces	6
+tips	trial	Leo-	0	sheet	2	Aries Pisces	9
+tips	trial	Virgo+	0	ring	0		24
+tips	trial	Virgo+	0	sheet	0		24
+tips	trial	Virgo-	0	ring	1	Aries	20
+tips	trial	Virgo-	0	sheet	1	Aries	22
+tips	trial	Libra+	0	ring	1	Pisces	20
+tips	trial	Libra+	0	sheet	1	Pisces	22
+tips	trial	Libra-	0	ring	1	Taurus	20
+tips	trial	Libra-	0	sheet	1	Taurus	22
+tips	trial	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+tips	trial	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+tips	trial	Scorpio-	0	ring	1	Gemini	20
+tips	trial	Scorpio-	0	sheet	1	Gemini	22
+tips	trial	Sagittarius+	0	ring	2	Aries Taurus	6
+tips	trial	Sagittarius+	0	sheet	2	Aries Taurus	9
+tips	trial	Sagittarius-	0	ring	1	Cancer	20
+tips	trial	Sagittarius-	0	sheet	1	Cancer	22
+tips	trial	Capricorn+	1	ring	1	Gemini	20
+tips	trial	Capricorn+	1	sheet	1	Gemini	22
+tips	trial	Capricorn-	0	ring	1	Virgo	20
+tips	trial	Capricorn-	0	sheet	2	Virgo Leo	9
+tips	trial	Aquarius+	0	ring	1	Cancer	20
+tips	trial	Aquarius+	0	sheet	2	Cancer Virgo	9
+tips	trial	Aquarius-	1	ring	1	Virgo	20
+tips	trial	Aquarius-	1	sheet	1	Virgo	22
+tips	trial	Pisces+	0	ring	0		24
+tips	trial	Pisces+	0	sheet	1	Leo	22
+tips	trial	Pisces-	0	ring	2	Libra Aries	6
+tips	trial	Pisces-	0	sheet	2	Libra Aries	9
+tips	start	Aries+	0	ring	1	Virgo	20
+tips	start	Aries+	0	sheet	2	Virgo Pisces	17
+tips	start	Aries-	0	ring	1	Virgo	20
+tips	start	Aries-	0	sheet	2	Scorpio Virgo	17
+tips	start	Taurus+	0	ring	3	Libra Sagittarius Aries	2
+tips	start	Taurus+	0	sheet	4	Libra Sagittarius Pisces Aries	1
+tips	start	Taurus-	0	ring	1	Sagittarius	20
+tips	start	Taurus-	0	sheet	1	Sagittarius	22
+tips	start	Gemini+	0	ring	1	Aries	20
+tips	start	Gemini+	0	sheet	2	Scorpio Aries	17
+tips	start	Gemini-	0	ring	0		24
+tips	start	Gemini-	0	sheet	0		24
+tips	start	Cancer+	0	ring	1	Sagittarius	20
+tips	start	Cancer+	0	sheet	2	Libra Sagittarius	17
+tips	start	Cancer-	0	ring	2	Sagittarius Virgo	12
+tips	start	Cancer-	0	sheet	2	Sagittarius Virgo	17
+tips	start	Leo+	0	ring	0		24
+tips	start	Leo+	0	sheet	0		24
+tips	start	Leo-	0	ring	2	Pisces Virgo	12
+tips	start	Leo-	0	sheet	2	Pisces Virgo	17
+tips	start	Virgo+	0	ring	1	Virgo	20
+tips	start	Virgo+	0	sheet	1	Virgo	22
+tips	start	Virgo-	0	ring	2	Virgo Aries	12
+tips	start	Virgo-	0	sheet	2	Virgo Aries	17
+tips	start	Libra+	0	ring	2	Pisces Virgo	12
+tips	start	Libra+	0	sheet	2	Pisces Virgo	17
+tips	start	Libra-	0	ring	2	Taurus Sagittarius	12
+tips	start	Libra-	0	sheet	2	Taurus Sagittarius	17
+tips	start	Scorpio+	0	ring	2	Aries Virgo	12
+tips	start	Scorpio+	0	sheet	2	Aries Virgo	17
+tips	start	Scorpio-	0	ring	2	Gemini Sagittarius	12
+tips	start	Scorpio-	0	sheet	2	Gemini Sagittarius	17
+tips	start	Sagittarius+	0	ring	1	Taurus	20
+tips	start	Sagittarius+	0	sheet	1	Taurus	22
+tips	start	Sagittarius-	0	ring	1	Cancer	20
+tips	start	Sagittarius-	0	sheet	1	Cancer	22
+tips	start	Capricorn+	1	ring	2	Gemini Sagittarius	12
+tips	start	Capricorn+	1	sheet	2	Gemini Sagittarius	17
+tips	start	Capricorn-	0	ring	0		24
+tips	start	Capricorn-	0	sheet	3	Libra Leo Pisces	4
+tips	start	Aquarius+	0	ring	3	Cancer Virgo Sagittarius	2
+tips	start	Aquarius+	0	sheet	3	Cancer Virgo Sagittarius	4
+tips	start	Aquarius-	1	ring	2	Virgo Aries	12
+tips	start	Aquarius-	1	sheet	3	Virgo Aries Pisces	4
+tips	start	Pisces+	0	ring	0		24
+tips	start	Pisces+	0	sheet	1	Leo	22
+tips	start	Pisces-	0	ring	2	Libra Aries	12
+tips	start	Pisces-	0	sheet	2	Libra Aries	17
+tips	end	Aries+	0	ring	4	Taurus Virgo Scorpio Pisces	5
+tips	end	Aries+	0	sheet	4	Taurus Virgo Scorpio Pisces	7
+tips	end	Aries-	0	ring	4	Pisces Cancer Gemini Taurus	5
+tips	end	Aries-	0	sheet	5	Pisces Virgo Cancer Gemini Taurus	1
+tips	end	Taurus+	0	ring	3	Gemini Libra Aries	13
+tips	end	Taurus+	0	sheet	3	Gemini Libra Aries	20
+tips	end	Taurus-	0	ring	2	Aries Gemini	20
+tips	end	Taurus-	0	sheet	3	Aries Leo Gemini	20
+tips	end	Gemini+	0	ring	2	Pisces Taurus	20
+tips	end	Gemini+	0	sheet	2	Pisces Taurus	24
+tips	end	Gemini-	0	ring	3	Taurus Scorpio Virgo	13
+tips	end	Gemini-	0	sheet	3	Taurus Scorpio Virgo	20
+tips	end	Cancer+	0	ring	4	Leo Aries Taurus Gemini	5
+tips	end	Cancer+	0	sheet	4	Leo Aries Taurus Gemini	7
+tips	end	Cancer-	0	ring	4	Gemini Libra Virgo Leo	5
+tips	end	Cancer-	0	sheet	4	Gemini Libra Virgo Leo	7
+tips	end	Leo+	0	ring	3	Virgo Taurus Gemini	13
+tips	end	Leo+	0	sheet	3	Virgo Taurus Gemini	20
+tips	end	Leo-	0	ring	1	Virgo	24
+tips	end	Leo-	0	sheet	3	Pisces Scorpio Virgo	20
+tips	end	Virgo+	0	ring	3	Aries Gemini Leo	13
+tips	end	Virgo+	0	sheet	3	Aries Gemini Leo	20
+tips	end	Virgo-	0	ring	2	Leo Sagittarius	20
+tips	end	Virgo-	0	sheet	3	Leo Aries Sagittarius	20
+tips	end	Libra+	0	ring	3	Scorpio Cancer Virgo	13
+tips	end	Libra+	0	sheet	4	Scorpio Pisces Cancer Virgo	7
+tips	end	Libra-	0	ring	2	Virgo Scorpio	20
+tips	end	Libra-	0	sheet	3	Virgo Taurus Scorpio	20
+tips	end	Scorpio+	0	ring	1	Virgo	24
+tips	end	Scorpio+	0	sheet	3	Aries Leo Virgo	20
+tips	end	Scorpio-	0	ring	1	Aries	24
+tips	end	Scorpio-	0	sheet	2	Gemini Aries	24
+tips	end	Sagittarius+	0	ring	2	Virgo Scorpio	20
+tips	end	Sagittarius+	0	sheet	3	Taurus Virgo Scorpio	20
+tips	end	Sagittarius-	0	ring	3	Scorpio Cancer Pisces	13
+tips	end	Sagittarius-	0	sheet	3	Scorpio Cancer Pisces	20
+tips	end	Capricorn+	1	ring	1	Libra	24
+tips	end	Capricorn+	1	sheet	2	Gemini Libra	24
+tips	end	Capricorn-	0	ring	2	Leo Aries	20
+tips	end	Capricorn-	0	sheet	2	Leo Aries	24
+tips	end	Aquarius+	0	ring	2	Pisces Cancer	20
+tips	end	Aquarius+	0	sheet	4	Pisces Cancer Virgo Scorpio	7
+tips	end	Aquarius-	1	ring	3	Virgo Taurus Pisces	13
+tips	end	Aquarius-	1	sheet	3	Virgo Taurus Pisces	20
+tips	end	Pisces+	0	ring	3	Aries Leo Sagittarius	13
+tips	end	Pisces+	0	sheet	3	Aries Leo Sagittarius	20
+tips	end	Pisces-	0	ring	4	Libra Gemini Taurus Aries	5
+tips	end	Pisces-	0	sheet	4	Libra Gemini Taurus Aries	7
+pooled	full	Aries+	0	ring	0		24
+pooled	full	Aries+	0	sheet	0		24
+pooled	full	Aries-	0	ring	0		24
+pooled	full	Aries-	0	sheet	1	Virgo	12
+pooled	full	Taurus+	0	ring	1	Aries	4
+pooled	full	Taurus+	0	sheet	1	Aries	12
+pooled	full	Taurus-	0	ring	0		24
+pooled	full	Taurus-	0	sheet	0		24
+pooled	full	Gemini+	0	ring	0		24
+pooled	full	Gemini+	0	sheet	0		24
+pooled	full	Gemini-	0	ring	0		24
+pooled	full	Gemini-	0	sheet	0		24
+pooled	full	Cancer+	0	ring	0		24
+pooled	full	Cancer+	0	sheet	0		24
+pooled	full	Cancer-	0	ring	1	Virgo	4
+pooled	full	Cancer-	0	sheet	1	Virgo	12
+pooled	full	Leo+	0	ring	0		24
+pooled	full	Leo+	0	sheet	0		24
+pooled	full	Leo-	0	ring	0		24
+pooled	full	Leo-	0	sheet	1	Pisces	12
+pooled	full	Virgo+	0	ring	0		24
+pooled	full	Virgo+	0	sheet	0		24
+pooled	full	Virgo-	0	ring	0		24
+pooled	full	Virgo-	0	sheet	0		24
+pooled	full	Libra+	0	ring	0		24
+pooled	full	Libra+	0	sheet	1	Pisces	12
+pooled	full	Libra-	0	ring	0		24
+pooled	full	Libra-	0	sheet	0		24
+pooled	full	Scorpio+	0	ring	1	Virgo	4
+pooled	full	Scorpio+	0	sheet	1	Virgo	12
+pooled	full	Scorpio-	0	ring	0		24
+pooled	full	Scorpio-	0	sheet	1	Gemini	12
+pooled	full	Sagittarius+	0	ring	0		24
+pooled	full	Sagittarius+	0	sheet	0		24
+pooled	full	Sagittarius-	0	ring	0		24
+pooled	full	Sagittarius-	0	sheet	0		24
+pooled	full	Capricorn+	1	ring	0		24
+pooled	full	Capricorn+	1	sheet	1	Gemini	12
+pooled	full	Capricorn-	0	ring	0		24
+pooled	full	Capricorn-	0	sheet	1	Leo	12
+pooled	full	Aquarius+	0	ring	0		24
+pooled	full	Aquarius+	0	sheet	1	Virgo	12
+pooled	full	Aquarius-	1	ring	0		24
+pooled	full	Aquarius-	1	sheet	0		24
+pooled	full	Pisces+	0	ring	0		24
+pooled	full	Pisces+	0	sheet	1	Leo	12
+pooled	full	Pisces-	0	ring	1	Aries	4
+pooled	full	Pisces-	0	sheet	1	Aries	12
+pooled	index	Aries+	0	ring	1	Virgo	20
+pooled	index	Aries+	0	sheet	1	Virgo	22
+pooled	index	Aries-	0	ring	1	Sagittarius	20
+pooled	index	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+pooled	index	Taurus+	0	ring	3	Virgo Libra Aries	2
+pooled	index	Taurus+	0	sheet	3	Virgo Libra Aries	3
+pooled	index	Taurus-	0	ring	1	Sagittarius	20
+pooled	index	Taurus-	0	sheet	1	Sagittarius	22
+pooled	index	Gemini+	0	ring	0		24
+pooled	index	Gemini+	0	sheet	1	Scorpio	22
+pooled	index	Gemini-	0	ring	0		24
+pooled	index	Gemini-	0	sheet	0		24
+pooled	index	Cancer+	0	ring	1	Sagittarius	20
+pooled	index	Cancer+	0	sheet	1	Sagittarius	22
+pooled	index	Cancer-	0	ring	2	Pisces Virgo	6
+pooled	index	Cancer-	0	sheet	2	Pisces Virgo	9
+pooled	index	Leo+	0	ring	1	Sagittarius	20
+pooled	index	Leo+	0	sheet	1	Sagittarius	22
+pooled	index	Leo-	0	ring	2	Aries Pisces	6
+pooled	index	Leo-	0	sheet	2	Aries Pisces	9
+pooled	index	Virgo+	0	ring	0		24
+pooled	index	Virgo+	0	sheet	0		24
+pooled	index	Virgo-	0	ring	1	Aries	20
+pooled	index	Virgo-	0	sheet	1	Aries	22
+pooled	index	Libra+	0	ring	1	Pisces	20
+pooled	index	Libra+	0	sheet	1	Pisces	22
+pooled	index	Libra-	0	ring	1	Taurus	20
+pooled	index	Libra-	0	sheet	1	Taurus	22
+pooled	index	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+pooled	index	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+pooled	index	Scorpio-	0	ring	1	Gemini	20
+pooled	index	Scorpio-	0	sheet	1	Gemini	22
+pooled	index	Sagittarius+	0	ring	2	Aries Taurus	6
+pooled	index	Sagittarius+	0	sheet	2	Aries Taurus	9
+pooled	index	Sagittarius-	0	ring	1	Cancer	20
+pooled	index	Sagittarius-	0	sheet	1	Cancer	22
+pooled	index	Capricorn+	1	ring	1	Gemini	20
+pooled	index	Capricorn+	1	sheet	1	Gemini	22
+pooled	index	Capricorn-	0	ring	1	Virgo	20
+pooled	index	Capricorn-	0	sheet	2	Virgo Leo	9
+pooled	index	Aquarius+	0	ring	1	Cancer	20
+pooled	index	Aquarius+	0	sheet	2	Cancer Virgo	9
+pooled	index	Aquarius-	1	ring	1	Virgo	20
+pooled	index	Aquarius-	1	sheet	1	Virgo	22
+pooled	index	Pisces+	0	ring	0		24
+pooled	index	Pisces+	0	sheet	1	Leo	22
+pooled	index	Pisces-	0	ring	2	Libra Aries	6
+pooled	index	Pisces-	0	sheet	2	Libra Aries	9
+pooled	trial	Aries+	0	ring	1	Virgo	20
+pooled	trial	Aries+	0	sheet	1	Virgo	22
+pooled	trial	Aries-	0	ring	1	Sagittarius	20
+pooled	trial	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+pooled	trial	Taurus+	0	ring	3	Virgo Libra Aries	2
+pooled	trial	Taurus+	0	sheet	3	Virgo Libra Aries	3
+pooled	trial	Taurus-	0	ring	1	Sagittarius	20
+pooled	trial	Taurus-	0	sheet	1	Sagittarius	22
+pooled	trial	Gemini+	0	ring	0		24
+pooled	trial	Gemini+	0	sheet	1	Scorpio	22
+pooled	trial	Gemini-	0	ring	0		24
+pooled	trial	Gemini-	0	sheet	0		24
+pooled	trial	Cancer+	0	ring	1	Sagittarius	20
+pooled	trial	Cancer+	0	sheet	1	Sagittarius	22
+pooled	trial	Cancer-	0	ring	2	Pisces Virgo	6
+pooled	trial	Cancer-	0	sheet	2	Pisces Virgo	9
+pooled	trial	Leo+	0	ring	1	Sagittarius	20
+pooled	trial	Leo+	0	sheet	1	Sagittarius	22
+pooled	trial	Leo-	0	ring	2	Aries Pisces	6
+pooled	trial	Leo-	0	sheet	2	Aries Pisces	9
+pooled	trial	Virgo+	0	ring	0		24
+pooled	trial	Virgo+	0	sheet	0		24
+pooled	trial	Virgo-	0	ring	1	Aries	20
+pooled	trial	Virgo-	0	sheet	1	Aries	22
+pooled	trial	Libra+	0	ring	1	Pisces	20
+pooled	trial	Libra+	0	sheet	1	Pisces	22
+pooled	trial	Libra-	0	ring	1	Taurus	20
+pooled	trial	Libra-	0	sheet	1	Taurus	22
+pooled	trial	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+pooled	trial	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+pooled	trial	Scorpio-	0	ring	1	Gemini	20
+pooled	trial	Scorpio-	0	sheet	1	Gemini	22
+pooled	trial	Sagittarius+	0	ring	2	Aries Taurus	6
+pooled	trial	Sagittarius+	0	sheet	2	Aries Taurus	9
+pooled	trial	Sagittarius-	0	ring	1	Cancer	20
+pooled	trial	Sagittarius-	0	sheet	1	Cancer	22
+pooled	trial	Capricorn+	1	ring	1	Gemini	20
+pooled	trial	Capricorn+	1	sheet	1	Gemini	22
+pooled	trial	Capricorn-	0	ring	1	Virgo	20
+pooled	trial	Capricorn-	0	sheet	2	Virgo Leo	9
+pooled	trial	Aquarius+	0	ring	1	Cancer	20
+pooled	trial	Aquarius+	0	sheet	2	Cancer Virgo	9
+pooled	trial	Aquarius-	1	ring	1	Virgo	20
+pooled	trial	Aquarius-	1	sheet	1	Virgo	22
+pooled	trial	Pisces+	0	ring	0		24
+pooled	trial	Pisces+	0	sheet	1	Leo	22
+pooled	trial	Pisces-	0	ring	2	Libra Aries	6
+pooled	trial	Pisces-	0	sheet	2	Libra Aries	9
+pooled	start	Aries+	0	ring	1	Virgo	20
+pooled	start	Aries+	0	sheet	2	Virgo Pisces	17
+pooled	start	Aries-	0	ring	1	Virgo	20
+pooled	start	Aries-	0	sheet	2	Scorpio Virgo	17
+pooled	start	Taurus+	0	ring	3	Libra Sagittarius Aries	2
+pooled	start	Taurus+	0	sheet	4	Libra Sagittarius Pisces Aries	1
+pooled	start	Taurus-	0	ring	1	Sagittarius	20
+pooled	start	Taurus-	0	sheet	1	Sagittarius	22
+pooled	start	Gemini+	0	ring	1	Aries	20
+pooled	start	Gemini+	0	sheet	2	Scorpio Aries	17
+pooled	start	Gemini-	0	ring	0		24
+pooled	start	Gemini-	0	sheet	0		24
+pooled	start	Cancer+	0	ring	1	Sagittarius	20
+pooled	start	Cancer+	0	sheet	2	Libra Sagittarius	17
+pooled	start	Cancer-	0	ring	2	Sagittarius Virgo	12
+pooled	start	Cancer-	0	sheet	2	Sagittarius Virgo	17
+pooled	start	Leo+	0	ring	0		24
+pooled	start	Leo+	0	sheet	0		24
+pooled	start	Leo-	0	ring	2	Pisces Virgo	12
+pooled	start	Leo-	0	sheet	2	Pisces Virgo	17
+pooled	start	Virgo+	0	ring	1	Virgo	20
+pooled	start	Virgo+	0	sheet	1	Virgo	22
+pooled	start	Virgo-	0	ring	2	Virgo Aries	12
+pooled	start	Virgo-	0	sheet	2	Virgo Aries	17
+pooled	start	Libra+	0	ring	2	Pisces Virgo	12
+pooled	start	Libra+	0	sheet	2	Pisces Virgo	17
+pooled	start	Libra-	0	ring	2	Taurus Sagittarius	12
+pooled	start	Libra-	0	sheet	2	Taurus Sagittarius	17
+pooled	start	Scorpio+	0	ring	2	Aries Virgo	12
+pooled	start	Scorpio+	0	sheet	2	Aries Virgo	17
+pooled	start	Scorpio-	0	ring	2	Gemini Sagittarius	12
+pooled	start	Scorpio-	0	sheet	2	Gemini Sagittarius	17
+pooled	start	Sagittarius+	0	ring	1	Taurus	20
+pooled	start	Sagittarius+	0	sheet	1	Taurus	22
+pooled	start	Sagittarius-	0	ring	1	Cancer	20
+pooled	start	Sagittarius-	0	sheet	1	Cancer	22
+pooled	start	Capricorn+	1	ring	2	Gemini Sagittarius	12
+pooled	start	Capricorn+	1	sheet	2	Gemini Sagittarius	17
+pooled	start	Capricorn-	0	ring	0		24
+pooled	start	Capricorn-	0	sheet	3	Libra Leo Pisces	4
+pooled	start	Aquarius+	0	ring	3	Cancer Virgo Sagittarius	2
+pooled	start	Aquarius+	0	sheet	3	Cancer Virgo Sagittarius	4
+pooled	start	Aquarius-	1	ring	2	Virgo Aries	12
+pooled	start	Aquarius-	1	sheet	3	Virgo Aries Pisces	4
+pooled	start	Pisces+	0	ring	0		24
+pooled	start	Pisces+	0	sheet	1	Leo	22
+pooled	start	Pisces-	0	ring	2	Libra Aries	12
+pooled	start	Pisces-	0	sheet	2	Libra Aries	17
+pooled	end	Aries+	0	ring	4	Taurus Virgo Scorpio Pisces	5
+pooled	end	Aries+	0	sheet	4	Taurus Virgo Scorpio Pisces	7
+pooled	end	Aries-	0	ring	4	Pisces Cancer Gemini Taurus	5
+pooled	end	Aries-	0	sheet	5	Pisces Virgo Cancer Gemini Taurus	1
+pooled	end	Taurus+	0	ring	3	Gemini Libra Aries	13
+pooled	end	Taurus+	0	sheet	3	Gemini Libra Aries	20
+pooled	end	Taurus-	0	ring	2	Aries Gemini	20
+pooled	end	Taurus-	0	sheet	3	Aries Leo Gemini	20
+pooled	end	Gemini+	0	ring	2	Pisces Taurus	20
+pooled	end	Gemini+	0	sheet	2	Pisces Taurus	24
+pooled	end	Gemini-	0	ring	3	Taurus Scorpio Virgo	13
+pooled	end	Gemini-	0	sheet	3	Taurus Scorpio Virgo	20
+pooled	end	Cancer+	0	ring	4	Leo Aries Taurus Gemini	5
+pooled	end	Cancer+	0	sheet	4	Leo Aries Taurus Gemini	7
+pooled	end	Cancer-	0	ring	4	Gemini Libra Virgo Leo	5
+pooled	end	Cancer-	0	sheet	4	Gemini Libra Virgo Leo	7
+pooled	end	Leo+	0	ring	3	Virgo Taurus Gemini	13
+pooled	end	Leo+	0	sheet	3	Virgo Taurus Gemini	20
+pooled	end	Leo-	0	ring	1	Virgo	24
+pooled	end	Leo-	0	sheet	3	Pisces Scorpio Virgo	20
+pooled	end	Virgo+	0	ring	3	Aries Gemini Leo	13
+pooled	end	Virgo+	0	sheet	3	Aries Gemini Leo	20
+pooled	end	Virgo-	0	ring	2	Leo Sagittarius	20
+pooled	end	Virgo-	0	sheet	3	Leo Aries Sagittarius	20
+pooled	end	Libra+	0	ring	3	Scorpio Cancer Virgo	13
+pooled	end	Libra+	0	sheet	4	Scorpio Pisces Cancer Virgo	7
+pooled	end	Libra-	0	ring	2	Virgo Scorpio	20
+pooled	end	Libra-	0	sheet	3	Virgo Taurus Scorpio	20
+pooled	end	Scorpio+	0	ring	1	Virgo	24
+pooled	end	Scorpio+	0	sheet	3	Aries Leo Virgo	20
+pooled	end	Scorpio-	0	ring	1	Aries	24
+pooled	end	Scorpio-	0	sheet	2	Gemini Aries	24
+pooled	end	Sagittarius+	0	ring	2	Virgo Scorpio	20
+pooled	end	Sagittarius+	0	sheet	3	Taurus Virgo Scorpio	20
+pooled	end	Sagittarius-	0	ring	3	Scorpio Cancer Pisces	13
+pooled	end	Sagittarius-	0	sheet	3	Scorpio Cancer Pisces	20
+pooled	end	Capricorn+	1	ring	1	Libra	24
+pooled	end	Capricorn+	1	sheet	2	Gemini Libra	24
+pooled	end	Capricorn-	0	ring	2	Leo Aries	20
+pooled	end	Capricorn-	0	sheet	2	Leo Aries	24
+pooled	end	Aquarius+	0	ring	2	Pisces Cancer	20
+pooled	end	Aquarius+	0	sheet	4	Pisces Cancer Virgo Scorpio	7
+pooled	end	Aquarius-	1	ring	3	Virgo Taurus Pisces	13
+pooled	end	Aquarius-	1	sheet	3	Virgo Taurus Pisces	20
+pooled	end	Pisces+	0	ring	3	Aries Leo Sagittarius	13
+pooled	end	Pisces+	0	sheet	3	Aries Leo Sagittarius	20
+pooled	end	Pisces-	0	ring	4	Libra Gemini Taurus Aries	5
+pooled	end	Pisces-	0	sheet	4	Libra Gemini Taurus Aries	7
+expanded	full	Aries+	0	ring	0		24
+expanded	full	Aries+	0	sheet	0		24
+expanded	full	Aries-	0	ring	0		24
+expanded	full	Aries-	0	sheet	1	Virgo	12
+expanded	full	Taurus+	0	ring	1	Aries	4
+expanded	full	Taurus+	0	sheet	1	Aries	12
+expanded	full	Taurus-	0	ring	0		24
+expanded	full	Taurus-	0	sheet	0		24
+expanded	full	Gemini+	0	ring	0		24
+expanded	full	Gemini+	0	sheet	0		24
+expanded	full	Gemini-	0	ring	0		24
+expanded	full	Gemini-	0	sheet	0		24
+expanded	full	Cancer+	0	ring	0		24
+expanded	full	Cancer+	0	sheet	0		24
+expanded	full	Cancer-	0	ring	1	Virgo	4
+expanded	full	Cancer-	0	sheet	1	Virgo	12
+expanded	full	Leo+	0	ring	0		24
+expanded	full	Leo+	0	sheet	0		24
+expanded	full	Leo-	0	ring	0		24
+expanded	full	Leo-	0	sheet	1	Pisces	12
+expanded	full	Virgo+	0	ring	0		24
+expanded	full	Virgo+	0	sheet	0		24
+expanded	full	Virgo-	0	ring	0		24
+expanded	full	Virgo-	0	sheet	0		24
+expanded	full	Libra+	0	ring	0		24
+expanded	full	Libra+	0	sheet	1	Pisces	12
+expanded	full	Libra-	0	ring	0		24
+expanded	full	Libra-	0	sheet	0		24
+expanded	full	Scorpio+	0	ring	1	Virgo	4
+expanded	full	Scorpio+	0	sheet	1	Virgo	12
+expanded	full	Scorpio-	0	ring	0		24
+expanded	full	Scorpio-	0	sheet	1	Gemini	12
+expanded	full	Sagittarius+	0	ring	0		24
+expanded	full	Sagittarius+	0	sheet	0		24
+expanded	full	Sagittarius-	0	ring	0		24
+expanded	full	Sagittarius-	0	sheet	0		24
+expanded	full	Capricorn+	1	ring	0		24
+expanded	full	Capricorn+	1	sheet	1	Gemini	12
+expanded	full	Capricorn-	0	ring	0		24
+expanded	full	Capricorn-	0	sheet	1	Leo	12
+expanded	full	Aquarius+	0	ring	0		24
+expanded	full	Aquarius+	0	sheet	1	Virgo	12
+expanded	full	Aquarius-	1	ring	0		24
+expanded	full	Aquarius-	1	sheet	0		24
+expanded	full	Pisces+	0	ring	0		24
+expanded	full	Pisces+	0	sheet	1	Leo	12
+expanded	full	Pisces-	0	ring	1	Aries	4
+expanded	full	Pisces-	0	sheet	1	Aries	12
+expanded	index	Aries+	0	ring	1	Virgo	20
+expanded	index	Aries+	0	sheet	1	Virgo	22
+expanded	index	Aries-	0	ring	1	Sagittarius	20
+expanded	index	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+expanded	index	Taurus+	0	ring	3	Virgo Libra Aries	2
+expanded	index	Taurus+	0	sheet	3	Virgo Libra Aries	3
+expanded	index	Taurus-	0	ring	1	Sagittarius	20
+expanded	index	Taurus-	0	sheet	1	Sagittarius	22
+expanded	index	Gemini+	0	ring	0		24
+expanded	index	Gemini+	0	sheet	1	Scorpio	22
+expanded	index	Gemini-	0	ring	0		24
+expanded	index	Gemini-	0	sheet	0		24
+expanded	index	Cancer+	0	ring	1	Sagittarius	20
+expanded	index	Cancer+	0	sheet	1	Sagittarius	22
+expanded	index	Cancer-	0	ring	2	Pisces Virgo	6
+expanded	index	Cancer-	0	sheet	2	Pisces Virgo	9
+expanded	index	Leo+	0	ring	1	Sagittarius	20
+expanded	index	Leo+	0	sheet	1	Sagittarius	22
+expanded	index	Leo-	0	ring	2	Aries Pisces	6
+expanded	index	Leo-	0	sheet	2	Aries Pisces	9
+expanded	index	Virgo+	0	ring	0		24
+expanded	index	Virgo+	0	sheet	0		24
+expanded	index	Virgo-	0	ring	1	Aries	20
+expanded	index	Virgo-	0	sheet	1	Aries	22
+expanded	index	Libra+	0	ring	1	Pisces	20
+expanded	index	Libra+	0	sheet	1	Pisces	22
+expanded	index	Libra-	0	ring	1	Taurus	20
+expanded	index	Libra-	0	sheet	1	Taurus	22
+expanded	index	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+expanded	index	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+expanded	index	Scorpio-	0	ring	1	Gemini	20
+expanded	index	Scorpio-	0	sheet	1	Gemini	22
+expanded	index	Sagittarius+	0	ring	2	Aries Taurus	6
+expanded	index	Sagittarius+	0	sheet	2	Aries Taurus	9
+expanded	index	Sagittarius-	0	ring	1	Cancer	20
+expanded	index	Sagittarius-	0	sheet	1	Cancer	22
+expanded	index	Capricorn+	1	ring	1	Gemini	20
+expanded	index	Capricorn+	1	sheet	1	Gemini	22
+expanded	index	Capricorn-	0	ring	1	Virgo	20
+expanded	index	Capricorn-	0	sheet	2	Virgo Leo	9
+expanded	index	Aquarius+	0	ring	1	Cancer	20
+expanded	index	Aquarius+	0	sheet	2	Cancer Virgo	9
+expanded	index	Aquarius-	1	ring	1	Virgo	20
+expanded	index	Aquarius-	1	sheet	1	Virgo	22
+expanded	index	Pisces+	0	ring	0		24
+expanded	index	Pisces+	0	sheet	1	Leo	22
+expanded	index	Pisces-	0	ring	2	Libra Aries	6
+expanded	index	Pisces-	0	sheet	2	Libra Aries	9
+expanded	trial	Aries+	0	ring	1	Virgo	20
+expanded	trial	Aries+	0	sheet	1	Virgo	22
+expanded	trial	Aries-	0	ring	1	Sagittarius	20
+expanded	trial	Aries-	0	sheet	3	Sagittarius Scorpio Virgo	3
+expanded	trial	Taurus+	0	ring	3	Virgo Libra Aries	2
+expanded	trial	Taurus+	0	sheet	3	Virgo Libra Aries	3
+expanded	trial	Taurus-	0	ring	1	Sagittarius	20
+expanded	trial	Taurus-	0	sheet	1	Sagittarius	22
+expanded	trial	Gemini+	0	ring	0		24
+expanded	trial	Gemini+	0	sheet	1	Scorpio	22
+expanded	trial	Gemini-	0	ring	0		24
+expanded	trial	Gemini-	0	sheet	0		24
+expanded	trial	Cancer+	0	ring	1	Sagittarius	20
+expanded	trial	Cancer+	0	sheet	1	Sagittarius	22
+expanded	trial	Cancer-	0	ring	2	Pisces Virgo	6
+expanded	trial	Cancer-	0	sheet	2	Pisces Virgo	9
+expanded	trial	Leo+	0	ring	1	Sagittarius	20
+expanded	trial	Leo+	0	sheet	1	Sagittarius	22
+expanded	trial	Leo-	0	ring	2	Aries Pisces	6
+expanded	trial	Leo-	0	sheet	2	Aries Pisces	9
+expanded	trial	Virgo+	0	ring	0		24
+expanded	trial	Virgo+	0	sheet	0		24
+expanded	trial	Virgo-	0	ring	1	Aries	20
+expanded	trial	Virgo-	0	sheet	1	Aries	22
+expanded	trial	Libra+	0	ring	1	Pisces	20
+expanded	trial	Libra+	0	sheet	1	Pisces	22
+expanded	trial	Libra-	0	ring	1	Taurus	20
+expanded	trial	Libra-	0	sheet	1	Taurus	22
+expanded	trial	Scorpio+	0	ring	3	Pisces Aries Virgo	2
+expanded	trial	Scorpio+	0	sheet	3	Pisces Aries Virgo	3
+expanded	trial	Scorpio-	0	ring	1	Gemini	20
+expanded	trial	Scorpio-	0	sheet	1	Gemini	22
+expanded	trial	Sagittarius+	0	ring	2	Aries Taurus	6
+expanded	trial	Sagittarius+	0	sheet	2	Aries Taurus	9
+expanded	trial	Sagittarius-	0	ring	1	Cancer	20
+expanded	trial	Sagittarius-	0	sheet	1	Cancer	22
+expanded	trial	Capricorn+	1	ring	1	Gemini	20
+expanded	trial	Capricorn+	1	sheet	1	Gemini	22
+expanded	trial	Capricorn-	0	ring	1	Virgo	20
+expanded	trial	Capricorn-	0	sheet	2	Virgo Leo	9
+expanded	trial	Aquarius+	0	ring	1	Cancer	20
+expanded	trial	Aquarius+	0	sheet	2	Cancer Virgo	9
+expanded	trial	Aquarius-	1	ring	1	Virgo	20
+expanded	trial	Aquarius-	1	sheet	1	Virgo	22
+expanded	trial	Pisces+	0	ring	0		24
+expanded	trial	Pisces+	0	sheet	1	Leo	22
+expanded	trial	Pisces-	0	ring	2	Libra Aries	6
+expanded	trial	Pisces-	0	sheet	2	Libra Aries	9
+expanded	start	Aries+	0	ring	1	Virgo	21
+expanded	start	Aries+	0	sheet	2	Virgo Pisces	17
+expanded	start	Aries-	0	ring	1	Virgo	21
+expanded	start	Aries-	0	sheet	2	Scorpio Virgo	17
+expanded	start	Taurus+	0	ring	3	Libra Sagittarius Aries	2
+expanded	start	Taurus+	0	sheet	4	Libra Sagittarius Pisces Aries	1
+expanded	start	Taurus-	0	ring	1	Sagittarius	21
+expanded	start	Taurus-	0	sheet	1	Sagittarius	23
+expanded	start	Gemini+	0	ring	2	Sagittarius Aries	13
+expanded	start	Gemini+	0	sheet	3	Scorpio Sagittarius Aries	5
+expanded	start	Gemini-	0	ring	1	Sagittarius	21
+expanded	start	Gemini-	0	sheet	1	Sagittarius	23
+expanded	start	Cancer+	0	ring	1	Sagittarius	21
+expanded	start	Cancer+	0	sheet	2	Libra Sagittarius	17
+expanded	start	Cancer-	0	ring	2	Sagittarius Virgo	13
+expanded	start	Cancer-	0	sheet	2	Sagittarius Virgo	17
+expanded	start	Leo+	0	ring	0		24
+expanded	start	Leo+	0	sheet	0		24
+expanded	start	Leo-	0	ring	2	Pisces Virgo	13
+expanded	start	Leo-	0	sheet	2	Pisces Virgo	17
+expanded	start	Virgo+	0	ring	1	Virgo	21
+expanded	start	Virgo+	0	sheet	1	Virgo	23
+expanded	start	Virgo-	0	ring	2	Virgo Aries	13
+expanded	start	Virgo-	0	sheet	2	Virgo Aries	17
+expanded	start	Libra+	0	ring	2	Pisces Virgo	13
+expanded	start	Libra+	0	sheet	2	Pisces Virgo	17
+expanded	start	Libra-	0	ring	2	Taurus Sagittarius	13
+expanded	start	Libra-	0	sheet	2	Taurus Sagittarius	17
+expanded	start	Scorpio+	0	ring	2	Aries Virgo	13
+expanded	start	Scorpio+	0	sheet	2	Aries Virgo	17
+expanded	start	Scorpio-	0	ring	2	Gemini Sagittarius	13
+expanded	start	Scorpio-	0	sheet	2	Gemini Sagittarius	17
+expanded	start	Sagittarius+	0	ring	1	Taurus	21
+expanded	start	Sagittarius+	0	sheet	1	Taurus	23
+expanded	start	Sagittarius-	0	ring	1	Cancer	21
+expanded	start	Sagittarius-	0	sheet	1	Cancer	23
+expanded	start	Capricorn+	1	ring	2	Gemini Sagittarius	13
+expanded	start	Capricorn+	1	sheet	2	Gemini Sagittarius	17
+expanded	start	Capricorn-	0	ring	0		24
+expanded	start	Capricorn-	0	sheet	3	Libra Leo Pisces	5
+expanded	start	Aquarius+	0	ring	3	Cancer Virgo Sagittarius	2
+expanded	start	Aquarius+	0	sheet	3	Cancer Virgo Sagittarius	5
+expanded	start	Aquarius-	1	ring	2	Virgo Aries	13
+expanded	start	Aquarius-	1	sheet	3	Virgo Aries Pisces	5
+expanded	start	Pisces+	0	ring	0		24
+expanded	start	Pisces+	0	sheet	1	Leo	23
+expanded	start	Pisces-	0	ring	2	Libra Aries	13
+expanded	start	Pisces-	0	sheet	2	Libra Aries	17
+expanded	end	Aries+	0	ring	4	Taurus Virgo Scorpio Pisces	5
+expanded	end	Aries+	0	sheet	4	Taurus Virgo Scorpio Pisces	7
+expanded	end	Aries-	0	ring	4	Pisces Cancer Gemini Taurus	5
+expanded	end	Aries-	0	sheet	5	Pisces Virgo Cancer Gemini Taurus	1
+expanded	end	Taurus+	0	ring	3	Gemini Libra Aries	13
+expanded	end	Taurus+	0	sheet	3	Gemini Libra Aries	20
+expanded	end	Taurus-	0	ring	2	Aries Gemini	20
+expanded	end	Taurus-	0	sheet	3	Aries Leo Gemini	20
+expanded	end	Gemini+	0	ring	2	Pisces Taurus	20
+expanded	end	Gemini+	0	sheet	2	Pisces Taurus	24
+expanded	end	Gemini-	0	ring	3	Taurus Scorpio Virgo	13
+expanded	end	Gemini-	0	sheet	3	Taurus Scorpio Virgo	20
+expanded	end	Cancer+	0	ring	4	Leo Aries Taurus Gemini	5
+expanded	end	Cancer+	0	sheet	4	Leo Aries Taurus Gemini	7
+expanded	end	Cancer-	0	ring	4	Gemini Libra Virgo Leo	5
+expanded	end	Cancer-	0	sheet	4	Gemini Libra Virgo Leo	7
+expanded	end	Leo+	0	ring	3	Virgo Taurus Gemini	13
+expanded	end	Leo+	0	sheet	3	Virgo Taurus Gemini	20
+expanded	end	Leo-	0	ring	1	Virgo	24
+expanded	end	Leo-	0	sheet	3	Pisces Scorpio Virgo	20
+expanded	end	Virgo+	0	ring	3	Aries Gemini Leo	13
+expanded	end	Virgo+	0	sheet	3	Aries Gemini Leo	20
+expanded	end	Virgo-	0	ring	2	Leo Sagittarius	20
+expanded	end	Virgo-	0	sheet	3	Leo Aries Sagittarius	20
+expanded	end	Libra+	0	ring	3	Scorpio Cancer Virgo	13
+expanded	end	Libra+	0	sheet	4	Scorpio Pisces Cancer Virgo	7
+expanded	end	Libra-	0	ring	2	Virgo Scorpio	20
+expanded	end	Libra-	0	sheet	3	Virgo Taurus Scorpio	20
+expanded	end	Scorpio+	0	ring	1	Virgo	24
+expanded	end	Scorpio+	0	sheet	3	Aries Leo Virgo	20
+expanded	end	Scorpio-	0	ring	1	Aries	24
+expanded	end	Scorpio-	0	sheet	2	Gemini Aries	24
+expanded	end	Sagittarius+	0	ring	2	Virgo Scorpio	20
+expanded	end	Sagittarius+	0	sheet	3	Taurus Virgo Scorpio	20
+expanded	end	Sagittarius-	0	ring	3	Scorpio Cancer Pisces	13
+expanded	end	Sagittarius-	0	sheet	3	Scorpio Cancer Pisces	20
+expanded	end	Capricorn+	1	ring	1	Libra	24
+expanded	end	Capricorn+	1	sheet	2	Gemini Libra	24
+expanded	end	Capricorn-	0	ring	2	Leo Aries	20
+expanded	end	Capricorn-	0	sheet	2	Leo Aries	24
+expanded	end	Aquarius+	0	ring	2	Pisces Cancer	20
+expanded	end	Aquarius+	0	sheet	4	Pisces Cancer Virgo Scorpio	7
+expanded	end	Aquarius-	1	ring	3	Virgo Taurus Pisces	13
+expanded	end	Aquarius-	1	sheet	3	Virgo Taurus Pisces	20
+expanded	end	Pisces+	0	ring	3	Aries Leo Sagittarius	13
+expanded	end	Pisces+	0	sheet	3	Aries Leo Sagittarius	20
+expanded	end	Pisces-	0	ring	4	Libra Gemini Taurus Aries	5
+expanded	end	Pisces-	0	sheet	4	Libra Gemini Taurus Aries	7

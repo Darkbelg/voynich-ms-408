@@ -1,0 +1,30 @@
+# Uprights, side strokes and adjacent space
+
+Independent visual pass on three assigned areas of the ordinary Yale colour TIFFs. Coordinates in original pixels from top left. The [image index](../../../index.csv) gives sizes and SHA-256 checksums, verified locally for all three. I estimated horizontal clearances by eye to within a few pixels, comparing the edges of the brown strokes at the height of the smaller writing. Upper extensions and strokes rising from the row below can give very different results if projected onto that band. No word boundaries or pen order assumed.
+
+## 026 · f13v · [local TIFF](../../../images/026_13v_1006099.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006099)
+
+In x745–876 y2199–2347, at the left of the first row in the lower block, a near-vertical stroke runs from a pointed thickening near (806,2224) to a taper near (798,2346). Two shallow sagging lines meet it near y2232 and y2265. On the right these meet a shorter upright at x855–858, enclosing a pale four-sided space. Its top curves right and ends free near (869,2206). I see no return closing a loop at that tip. The lower line extends left of the long upright in an arc which bends down near x752 and turns a little to the right near y2297. The end is mottled. There is no clear join back to the upright below the arc.
+
+The left side opens into blank margin. The long upright itself is nearly in line with the starts of the following rows around x780–810. The small closed round outline at x822–846 y2327–2352 is separate, roughly **20 px** from the upright. It sits under the span of the upper lines. In the rest of the same row the next gap after the round outline is about 8–10 px, while x1040–1082 is about 42 px clear. In the row below at y2400–2428, the gaps around x809–819, x911–947 and x974–992 are roughly 10, 36 and 18 px. The space after this upright falls within that range.
+
+## 115 · f58r · [local TIFF](../../../images/115_58r_1006188.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006188)
+
+In x1779–1972 y1207–1325 a long upright at x1808 ends near y1320. A small triangular loop projects left at its top (x1786–1809 y1232–1250). A lower arm crossing the upright at y1259 curls down and right at x1780–1793 y1267–1279 and ends free. Two long, slightly uneven strokes run rightward, the upper near y1245, the lower near y1258. The lower curves up near x1950 into a small loop reaching (1970,1212). The upper grows faint and intermittent toward that end. Its exact contact with the right loop is unclear.
+
+At y1310–1325 the curve on the left reaches x1751, leaving **about 55 px** to the upright. Using the leftmost projection of the high curl reduces the horizontal interval to about 29 px, though the two are at different heights. The paired uprights in this interval at x1763–1816 y1338–1395 extend from the row below. To the right the next small downcurving stroke starts near x1819, only **about 7–9 px** away, with no visible join. Several distinct outlines through x1969 lie below the long upper strokes, with clear parchment between them and the strokes overhead.
+
+The shorter, similarly shaped upright near x1433 in the same row has about 34 px clear on the left (from x1395) and about 6 px on the right (to x1441). Other wide intervals include x1549–1588 and x1969–2011 in this row and approximately x1707–1749 near y1390 below. The narrow right clearance at x1808 has a close local parallel. The left clearance is comparatively wide.
+
+## 119 · f66r · [local TIFF](../../../images/119_66r_1006192.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006192)
+
+In x220–430 y1200–2600 a narrow, slightly right-drifting vertical series lies between short, more widely spaced groups to the left and long, close rows to the right. The series includes rings, hooks, crossed or double loops, a pair of forms with a dark flat top and two spreading legs (y1917–1968 and y2409–2456), and paired downward strokes with a loop at either side of their tops (y1975–2045 and y2280–2343). The last two pairs have two long downstrokes where the assigned outlines on 026 and 115 have one. The series does not keep a fixed one-for-one alignment with the rows to its right.
+
+| Area | Visible detail and separation |
+|---|---|
+| x274–332 y1270–1336 | A single vertical with two short cross strokes enclosing a small space to its right, a loop above the right edge, and a thin tapering extension to the left. About 75 px clear to the dark outline beginning near x408. A similar tall shape at x180–240 y1207–1297 stands up from the end of the outer group, separate from this one. |
+| x274–330 y1340–1416 | The next outline down has a much clearer left arm curling downward and back right, ending short of the upright. An open gap of about 80 px separates the upper right loop from writing near x412. |
+| x295–355 y1704–1761 | Similar short double cross strokes and upright. The upper right curve appears open. A small separate-looking dash at x295–309 is in line with the lower arm. The paired uprights to the right begin near x400. |
+| x296–379 y2475–2605 | Two short horizontal strokes, a small left turn above, a loop to the upper right and a faint interrupted sweep to the lower left. The upright at x340 appears to **touch** the top of a double loop below near (340,2558). I cannot see a clean division there. The outer group ends near x280 and the long rows resume near x410. |
+
+Two useful contrasts occur in the long rows themselves. At x363–482 y1490–1594 a broad left sweep, an upright at x418 and a right loop stand only about 16 px from the next dark low stroke at x435. Farther along at x645–745 y1500–1600 the upright seems to cross the horizontal stroke of the smaller writing. The margin examples show that the short paired arms and single upright can stand well apart from adjacent writing. Their shorter spans and varied returns make exact identity uncertain. Spacing alone does not settle whether the nearby low marks on 026 and 115 belong with the tall outlines.

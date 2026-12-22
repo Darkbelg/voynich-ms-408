@@ -1,0 +1,10 @@
+Visual inventory, ordinary colour photographs. Work only from the images listed in index.csv, or their local JPEG versions in analysis/parallel/plates or analysis/dictionary/10-review/corpus/overview. Do not look at transcriptions, outside identifications, other reports or other readers' results. No need to name plants or interpret writing. Judge each scan independently. Look at the whole page. Use vips thumbnail to /tmp for viewing if useful. Coordinates always refer to the full original image size in index.csv.
+Record a TSV with one row per scan in numerical order, including uncertain or non-plant pages.
+scan	plant	bloom	blue	red	divided	bulb	x	y	note
+plant=1 if there is a substantial botanical drawing on this page, 0 if none. For the next five flags use 1 clearly present, 0 absent, ? genuinely hard to tell. For a nonplant page set the next five to ?. 
+bloom = one or more distinct flower-like heads, petalled or tufted (uncertain if it might just be fruit or cone, plain berries alone do not count).
+blue = conspicuous blue or blue-violet in an apparent head, blossom or fruit, excluding leaves, stems and roots.
+red = conspicuous red or pink in an apparent head, blossom or fruit, excluding leaves, stems and roots.
+divided = mature leaf outlines deeply cut, feathered or branched into separate leaflets along a common leaf axis. Exclude simple toothed edges and clusters of separate entire leaves along a main stalk.
+bulb = one or more conspicuous plump round or egg-like swellings in the root system below the main stem, exclude a thick branching or tapering root alone.
+x,y = approximate original position of one representative flower head or fruit if any, else a distinctive leaf or root. Use "-" for no drawing. note = terse description, include uncertainty. Use English. Write only your assigned path. Don't delegate.

@@ -1,0 +1,258 @@
+plant	column	status	codes	basis
+Juniper	rootform	T	tap fork many horiz	woody branching root, usually with a main root
+Juniper	runner	T	none	no runners; low forms may root where branches touch ground
+Juniper	habit	T	lower upper unb	bushy shrub or small tree; a sprig or seedling can be unbranched
+Juniper	branch	T	alt irr	branching irregular, seldom paired
+Juniper	surface	T	plain	bark smooth to peeling, no hairs or thorns on the stem
+Juniper	where	N	stem	needles sit along the shoots, never as a ground rosette
+Juniper	insert	N	ring unclear	needles always in threes at one level; crowded drawing may be unclear
+Juniper	attach	N	sessile	needles have no stalk
+Juniper	divide	N	undiv	simple needles
+Juniper	ringend	N	on	shoot continues through many successive threes
+Juniper	outline	N	thread narrow	needles many times longer than wide
+Juniper	margin	N	smooth spine	edge entire; the sharp tip might be read as a spine
+Juniper	veins	N	none mid	at most one pale central band or line
+Juniper	change	T	same smaller	all needles alike, youngest shorter
+Juniper	pos	T	axil	cones on minute shoots in the needle angles; may look lined along older wood
+Juniper	form	N	ball dots	berry-like cones or minute scaly bodies, no showy flower
+Juniper	petals	N	x	has no petals
+Juniper	under	T	none	berry sits directly on a minute scaly stalk
+Juniper	form2	N	none round crown bunch	only round berry-like cones; tip can show a three-rayed mark
+Juniper	climb	N	none	no climbing organs
+Juniper	marks	T	none one band	upper face has one pale band, often not visible
+Juniper	special	N	yes	Do three stiff, sharp-pointed blades stand at every level all along the shoots?
+Juniper	special	T	yes	Are small smooth round bodies set close against the shoot between the needles, some with a three-lined mark at the tip?
+Coltsfoot	rootform	T	horiz tuft many	creeping underground stem with fine roots
+Coltsfoot	runner	T	none ext plantlet	spreads by underground side shoots, not always drawn
+Coltsfoot	habit	N	basal unb	leaves and flower stalks rise separately from the ground; scaly stalk can read as unbranched leafy stem
+Coltsfoot	branch	N	none	flower stalks never branch
+Coltsfoot	surface	T	plain hair joint	woolly stalk with scales that may look like joints
+Coltsfoot	where	T	base both stem	true leaves from the ground; flower stalk bears only small scales
+Coltsfoot	insert	T	alt unclear	scales single on the stalk; true leaves all from the base
+Coltsfoot	attach	T	stalk mixed	true leaves long-stalked; stalk scales stalkless
+Coltsfoot	divide	N	undiv lob two	shallowly angled blade; scales and true leaves may both be shown
+Coltsfoot	ringend	T	x	no rings
+Coltsfoot	outline	T	round heart	true leaves as broad as long with a stalk notch; scales on flower stalk are narrow
+Coltsfoot	margin	T	coarse fine scallop	shallow angles with small dark teeth
+Coltsfoot	veins	T	rad side none	main veins spread from the stalk point
+Coltsfoot	pos	N	basal one ends	one head on each unbranched stalk from the ground
+Coltsfoot	form	N	rays brush ball cup	one composite head: rays when open, brush in seed, closed bud
+Coltsfoot	petals	N	x	many narrow rays, not separate broad petals
+Coltsfoot	under	T	tiles collar teeth	narrow bracts, mainly one row
+Coltsfoot	form2	T	none round	seed head may appear beside the flower as a round tuft
+Coltsfoot	climb	N	none	no climbing organs
+Coltsfoot	marks	T	none	green above, pale felt below
+Coltsfoot	special	N	yes	If broad leaves are drawn, does each rise on its own stalk directly from the ground, about as wide as long and notched at the stalk?
+Coltsfoot	special	T	yes	Is the single-headed flower stalk clad in small scales pressed to it, with no broad leaves on it?
+Lily	rootform	N	round lumps horiz tuft	scaly bulb, in some species on a creeping base; roots alone may be shown; never a tapering main root
+Lily	stems	T	1	one stem from each bulb
+Lily	join	T	scales step plain	stem rises out of the bulb scales
+Lily	runner	T	none ext	a few species have bulb-bearing side shoots
+Lily	habit	N	unb upper basal	branching only among the flowers; seedlings have ground leaves only
+Lily	branch	T	none alt ring	only flower stalks branch
+Lily	surface	T	plain	mostly smooth
+Lily	where	T	stem both	leafy stem; a few keep ground leaves
+Lily	insert	N	alt ring mixed unclear	scattered singly or in rings, both possible on one stem; not in regular pairs
+Lily	attach	T	sessile	a few species short-stalked
+Lily	divide	N	undiv	simple blades
+Lily	ringend	T	on x	where rings occur the stem carries on to the flowers
+Lily	outline	N	thread narrow oval	line-like to lance or egg shaped
+Lily	margin	N	smooth	entire edge
+Lily	veins	N	none mid par	lengthwise veins
+Lily	change	T	same smaller	upper leaves shorter
+Lily	pos	T	one ends cluster spike	one flower or a loose group at the stem top
+Lily	count	T	1 3 7 20	usually one to about twenty
+Lily	form	N	petals tube ball cup	six-parted flower: open, trumpet or turned back; bud closed
+Lily	petals	T	6	six equal segments; a side view may show fewer
+Lily	under	T	none collar	no calyx; leaf-like bracts may be near
+Lily	form2	T	none rib pod	six-angled oblong seed capsule
+Lily	climb	N	none	no climbing organs
+Lily	marks	T	none	leaves plain in wild plants
+Lily	special	N	yes	Does the open flower have six similar segments, no separate green cup, and six stamens round one longer central rod?
+Lily	special	N	yes	If the underground body is drawn in detail, is it made of thick overlapping scales, not a smooth ball?
+Oak	rootform	T	tap fork many	strong main root when young, spreading later
+Oak	runner	T	none	a few shrubby species sucker
+Oak	habit	N	unb upper lower fork	woody trunk or twig; seedling unbranched; never leaves from the ground only, never winding
+Oak	branch	T	alt irr	branches single, sometimes crowded
+Oak	surface	T	plain	bark or smooth twig, no thorns
+Oak	where	T	stem top	leaves on twigs, often crowded at the ends
+Oak	insert	N	alt ring unclear	singly placed; crowding at twig ends can look like a ring; not paired
+Oak	attach	N	stalk sessile mixed	short to long stalk, sometimes nearly none
+Oak	divide	N	undiv lob cut	always one blade, entire to deeply lobed
+Oak	outline	T	oval wedge narrow	mostly widest above the middle
+Oak	margin	T	smooth scallop coarse spine	rounded or pointed lobes or teeth, or entire
+Oak	veins	N	none mid side	midline with side veins
+Oak	change	T	same	leaves of one shoot similar
+Oak	pos	T	axil ends cluster	acorns single or few in leaf angles near twig ends
+Oak	count	T	1 3 7 20	acorns usually few per twig
+Oak	form	N	cup ball dots brush	acorn in its cup, young acorn, or hanging male strings; no showy flower
+Oak	petals	N	x	has no petals
+Oak	under	T	tiles none	acorn cup scaled, in some species fringed
+Oak	form2	T	none round	round galls may be present
+Oak	climb	N	none	no climbing organs
+Oak	marks	T	none	leaves plain
+Oak	special	N	yes	Is the ripe fruit a single smooth nut with a small point at the tip, its base held in a separate undivided rough or scaly cup?
+Oak	special	T	yes	Is the leaf widest beyond its middle, with a row of rounded or pointed lobes along each side and a narrow base?
+Peony	rootform	T	lumps many fork tap	thick roots, often swollen, several from a woody crown
+Peony	join	T	step cut scales	shoots rise from a knobbly crown with buds
+Peony	runner	T	none	no runners in most species
+Peony	habit	T	unb upper lower	herbaceous kinds nearly unbranched; shrubby kinds branch
+Peony	surface	T	plain	mostly smooth stems
+Peony	where	T	stem	leaves on the stem; a seedling may have one from the ground
+Peony	insert	N	alt unclear	leaves single, never paired or ringed
+Peony	attach	T	stalk mixed	stalked, the uppermost nearly stalkless
+Peony	divide	T	f3 r3 r7 cut fine	threefold divided, usually twice; upper leaves simpler
+Peony	ringend	T	x	no true rings
+Peony	outline	T	oval narrow	leaflets egg to lance shaped; one species thread-like
+Peony	margin	N	smooth coarse	leaflet edge entire; end lobes could be read as large teeth
+Peony	veins	N	none mid side	midline with side veins
+Peony	change	T	smaller differ	upper leaves less divided
+Peony	pos	T	one ends	large flower at the stem or branch top
+Peony	count	T	1 3	one to a few flowers
+Peony	form	T	petals ball cup	large bowl of broad petals, or round bud; double forms fuller
+Peony	petals	T	5 6 7 8 9 10	variable number, more in doubles
+Peony	under	T	collar teeth none	unequal green sepals grading into leafy bracts
+Peony	form2	T	none pod crown rib	group of thick pointed seed pods
+Peony	climb	N	none	no climbing organs
+Peony	marks	T	none	leaves plain
+Peony	special	N	yes	Is the fruit one or a few separate thick pods sharing one base, each pointed or hooked at the tip and splitting along one side?
+Peony	special	T	yes	Do the thick roots swell into spindles or finger-like bodies along their length?
+Artichoke or cardoon	rootform	T	tap fork many	thick main root, older crowns with several
+Artichoke or cardoon	stems	T	0 1 2 3	leaf rosette alone or one to few stout stems
+Artichoke or cardoon	runner	T	none	side shoots stay at the crown
+Artichoke or cardoon	habit	T	unb upper basal	stout stem branching above, or rosette only
+Artichoke or cardoon	branch	T	none alt irr	branches single
+Artichoke or cardoon	surface	T	hair plain	ribbed, cobwebby stem
+Artichoke or cardoon	where	T	both base	large ground rosette plus stem leaves
+Artichoke or cardoon	insert	N	alt unclear	leaves single, never paired; rosette can be unclear
+Artichoke or cardoon	divide	T	cut lob r3 r7 r8 fine undiv	deeply cut in two rows, segments may look separate; young leaves entire
+Artichoke or cardoon	ringend	T	x	no true rings
+Artichoke or cardoon	outline	T	narrow oval	long large leaf
+Artichoke or cardoon	margin	T	coarse spine smooth	toothed or lobed, spiny in wild and many cardoon forms
+Artichoke or cardoon	veins	N	none mid side	very thick midrib with side veins
+Artichoke or cardoon	change	T	smaller differ	stem leaves smaller and less cut
+Artichoke or cardoon	pos	N	one ends cluster	heads at the tips of stem and branches
+Artichoke or cardoon	count	T	1 3 7	few large heads
+Artichoke or cardoon	form	N	ball brush cup	scaly globe, later with a tuft of threads on top
+Artichoke or cardoon	petals	N	x	thread-like florets, no broad petals
+Artichoke or cardoon	under	N	tiles collar teeth ball	scaled base present at every stage, typically tiles
+Artichoke or cardoon	form2	T	none spiny	heads all of one kind, some closed and some open
+Artichoke or cardoon	climb	N	none	no climbing organs
+Artichoke or cardoon	marks	T	none	green above, white felt below
+Artichoke or cardoon	special	N	yes	Is the head a large globe or egg, far wider than its stalk, covered by broad thick overlapping scales?
+Artichoke or cardoon	special	T	yes	Is the leaf very large with a thick pale ribbed midrib and side lobes that point outward or toward the tip?
+Moss	flower	T	n	has no flowers, though leafy cups or capsules may be read as flowers
+Moss	rootform	N	tuft horiz	no true root, only fine threads or a creeping stem
+Moss	stems	T	6	grows as a cushion or mat of many shoots
+Moss	habit	T	unb lower wind fork	upright and simple, or creeping and branched
+Moss	surface	T	plain hair	stem mostly hidden by leaves
+Moss	where	T	stem	tiny leaves all along the shoot
+Moss	insert	T	alt unclear	set singly in a spiral, usually crowded
+Moss	attach	N	sessile clasp	leaves never have a stalk
+Moss	divide	T	undiv	leaves simple; a feathery branched shoot could be read as a finely divided leaf
+Moss	outline	T	thread narrow oval	tiny pointed leaves, a few kinds nearly round
+Moss	margin	T	smooth fine	teeth, if any, minute
+Moss	veins	T	none mid	no vein or a midline
+Moss	change	T	same smaller differ	leaves alike, or longer round the capsule stalk
+Moss	pos	T	one ends axil side basal	one capsule on each bare stalk, from shoot tips or sides
+Moss	form	T	ball cup tube dots	small capsule, sometimes cup-like shoot tips
+Moss	petals	T	x	has no petals
+Moss	under	T	none	capsule on a bare stalk
+Moss	form2	T	none	only one kind of capsule
+Moss	climb	T	none	no climbing organs beyond root-like threads
+Moss	marks	T	none	leaves too small to show marks
+Moss	special	T	yes	Does a hair-thin bare stalk rise from a leafy shoot and carry one small capsule with a pointed lid or hood?
+Moss	special	T	yes	Is the plant a low cushion or mat of many crowded shoots covered with minute stalkless leaves?
+Campion	rootform	T	tap many tuft	main root or woody stock
+Campion	runner	T	none ext	a few creep
+Campion	habit	T	unb upper lower fork basal	branching mostly among the flowers, very variable
+Campion	branch	T	opp repeat none	paired branches or equal forking
+Campion	surface	T	hair plain joint	joints often swollen
+Campion	where	T	stem both base	paired stem leaves, often a rosette
+Campion	insert	N	opp ring unclear	pairs; a few species in fours, and side tufts can look like rings
+Campion	attach	T	sessile stalk clasp mixed	upper stalkless, sometimes joined round the stem
+Campion	divide	N	undiv	simple blades
+Campion	ringend	T	on x	usually no rings
+Campion	outline	T	narrow oval thread	line-like to egg shaped, few round
+Campion	margin	N	smooth	entire edge
+Campion	veins	T	none mid	midline most visible
+Campion	change	T	same smaller	upper leaves smaller
+Campion	pos	T	one ends cluster spike side	loose forking groups, or one-sided spikes
+Campion	form	T	petals tube ball cup	spreading petals on a tubular or swollen calyx; fringed in a few
+Campion	petals	N	5 10	five petals, which look like ten when deeply split
+Campion	under	T	ball teeth	one-piece toothed calyx, often inflated
+Campion	form2	T	none crown round	capsule opening by teeth at the top
+Campion	climb	T	none	a few species scramble
+Campion	marks	T	none	leaves plain
+Campion	special	N	yes	Do the petals come out of a single joined tube or bladder that ends in five short teeth?
+Campion	special	T	yes	Is each petal notched or split into two at its outer end?
+Yarrow	rootform	T	horiz tuft many	creeping underground stem with fine roots
+Yarrow	runner	T	none ext plantlet	underground side shoots common
+Yarrow	habit	T	unb upper basal	stem simple below the flower cluster
+Yarrow	branch	T	none alt irr	only the flower cluster branches in most plants
+Yarrow	surface	T	hair plain	usually hairy, furrowed
+Yarrow	where	T	both stem base	ground leaves plus stem leaves
+Yarrow	insert	N	alt unclear	leaves single, never paired or ringed
+Yarrow	attach	T	sessile stalk mixed	ground leaves stalked, stem leaves stalkless
+Yarrow	divide	N	fine r8 cut	two to three times cut in fine segments; simplified as many pairs or deep cuts
+Yarrow	ringend	T	x	no rings
+Yarrow	outline	T	narrow oval thread	whole leaf long and narrow, segments thread-like
+Yarrow	veins	T	none mid	midrib only
+Yarrow	change	T	same smaller	upper leaves shorter
+Yarrow	pos	N	cluster	crowded branched cluster at the stem top
+Yarrow	count	T	21 20	many tiny heads
+Yarrow	form	T	petals rays dots ball	tiny heads with about five short broad rays; may be drawn as dots
+Yarrow	petals	T	5 4 6	about five rays look like petals
+Yarrow	under	T	tiles none	tiny scaled cup, hard to see
+Yarrow	form2	T	none	one kind of head
+Yarrow	climb	N	none	no climbing organs
+Yarrow	marks	T	none	leaves plain
+Yarrow	special	N	yes	Do many tiny heads on branching stalks of unequal starting height reach about one level, making a flat or slightly domed top?
+Yarrow	special	T	yes	Is the leaf a long narrow feather whose many short segments are themselves cut into fine points?
+Knapweed or cornflower	rootform	T	tap many horiz fork	main root in annuals, woody stock in perennials
+Knapweed or cornflower	runner	T	none ext	a few species creep
+Knapweed or cornflower	habit	T	unb upper lower	stem usually branched, one head per branch; a few nearly stemless
+Knapweed or cornflower	branch	T	none alt irr	branches single
+Knapweed or cornflower	surface	T	hair plain	ribbed or woolly, sometimes edged by leaf bases
+Knapweed or cornflower	where	T	stem both	stem leaves with or without a rosette
+Knapweed or cornflower	insert	N	alt unclear	leaves single, never paired
+Knapweed or cornflower	attach	T	sessile stalk mixed	lower stalked, upper stalkless or running down the stem
+Knapweed or cornflower	ringend	T	x	no true rings
+Knapweed or cornflower	outline	T	narrow oval	line-like to lance shaped
+Knapweed or cornflower	margin	T	smooth coarse fine	entire or toothed
+Knapweed or cornflower	veins	T	none mid side	midline most visible
+Knapweed or cornflower	change	T	smaller differ same	upper leaves narrower and simpler
+Knapweed or cornflower	pos	T	one ends	one head at each branch end; a few crowd or sit in leaf angles
+Knapweed or cornflower	form	N	brush ball cup rays petals	tuft of florets on a scaly base; large outer florets can look like rays or petals
+Knapweed or cornflower	petals	T	x	florets, not true petals
+Knapweed or cornflower	under	N	tiles ball collar teeth	scaled swollen base present at every stage, typically tiles
+Knapweed or cornflower	form2	T	none spiny	closed heads; spiny in some species
+Knapweed or cornflower	climb	N	none	no climbing organs
+Knapweed or cornflower	marks	T	none	leaves plain
+Knapweed or cornflower	special	N	yes	Is there under the flower a swollen egg-shaped or round body of overlapping scales whose tips carry a fringe, dark or papery edge, or spine?
+Knapweed or cornflower	special	T	yes	Are the outer flower parts larger than the inner, each a spreading funnel with a toothed end?
+Vervain	rootform	T	tap fork many tuft horiz	woody main root or short stock
+Vervain	stems	T	1 2 3 6	one to several stiff stems
+Vervain	runner	T	none	no runners
+Vervain	habit	T	upper lower unb	stiff upright stem, branched above
+Vervain	branch	T	opp none	branches in pairs from leaf angles, some failing
+Vervain	surface	T	plain hair	four-angled, with sparse stiff hairs
+Vervain	where	T	stem both	stem leaves, ground leaves soon withering
+Vervain	insert	N	opp unclear	leaves in pairs; young rosette may be unclear
+Vervain	attach	T	sessile stalk mixed	lower narrowed to a stalk, upper stalkless
+Vervain	divide	T	cut lob undiv r3 two	middle leaves deeply cut, upper simple
+Vervain	ringend	T	x	no rings
+Vervain	outline	T	oval narrow	oblong to lance shaped
+Vervain	margin	T	coarse scallop smooth	coarsely toothed, upper almost entire
+Vervain	veins	N	none mid side	midline with side veins
+Vervain	change	T	differ smaller	upper leaves smaller and less cut
+Vervain	pos	N	spike ends	flowers along long slender spikes ending the branches
+Vervain	count	T	21 20	many minute flowers
+Vervain	form	T	dots petals tube lip ball	minute five-lobed slightly uneven flowers
+Vervain	petals	T	5 4	five small lobes, one slightly different
+Vervain	under	T	none teeth	minute toothed calyx
+Vervain	form2	T	none	tiny dry fruits stay hidden in the calyx
+Vervain	climb	N	none	no climbing organs
+Vervain	marks	T	none	leaves plain
+Vervain	special	N	yes	Are the flowers minute and stalkless, set one by one along leafless wand-like spikes that are much longer than wide?
+Vervain	special	T	yes	Do pairs of thin spikes spread left and right below a central upright one, like a branched candlestick?

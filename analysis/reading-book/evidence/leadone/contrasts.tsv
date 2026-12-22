@@ -1,0 +1,13 @@
+split	control	scans	sites	pairs	switches	scans_with_switch	expected
+development	same prior	53	719	2815	1077	42	
+development	both sides	37	413	555	204	26	
+development	both sides wide	30	176	190	63	17	
+development	three each side	21	118	113	42	13	
+development	adjacent	25	159	87	35	16	
+development	adjacent after G75	22	100	55	24	13	19.206
+reserve	same prior	9	59	94	36	7	
+reserve	both sides	5	20	17	6	3	
+reserve	both sides wide	4	13	8	5	3	
+reserve	three each side	0	0	0	0	0	
+reserve	adjacent	3	6	3	2	2	
+reserve	adjacent after G75	1	2	1	0	0	0.476

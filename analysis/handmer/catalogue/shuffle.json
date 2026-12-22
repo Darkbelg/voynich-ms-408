@@ -1,0 +1,70 @@
+[
+  {
+    "edition": "ZL",
+    "mode": "join",
+    "paragraph": "P0",
+    "n": 189,
+    "seen": 48,
+    "exact_mean": 38.23175435675436,
+    "ratio": 1.2555008475963358,
+    "other_than_site": [],
+    "draws": 19999,
+    "upper": 0.00865
+  },
+  {
+    "edition": "ZL",
+    "mode": "join",
+    "paragraph": "P",
+    "n": 189,
+    "seen": 48,
+    "exact_mean": 38.544885669885666,
+    "ratio": 1.2453013977286596,
+    "other_than_site": []
+  },
+  {
+    "edition": "IT",
+    "mode": "join",
+    "paragraph": "P0",
+    "n": 177,
+    "seen": 53,
+    "exact_mean": 47.474736946060474,
+    "ratio": 1.1163832263087035,
+    "other_than_site": [],
+    "draws": 19999,
+    "upper": 0.0943
+  },
+  {
+    "edition": "IT",
+    "mode": "join",
+    "paragraph": "P",
+    "n": 177,
+    "seen": 54,
+    "exact_mean": 48.36689380880557,
+    "ratio": 1.1164661558267956,
+    "other_than_site": [
+      "73r.4"
+    ]
+  },
+  {
+    "edition": "ZL",
+    "mode": "split",
+    "paragraph": "P0",
+    "n": 180,
+    "seen": 56,
+    "exact_mean": 48.474577709871824,
+    "ratio": 1.155244720958046,
+    "other_than_site": [],
+    "draws": 19999,
+    "upper": 0.0312
+  },
+  {
+    "edition": "ZL",
+    "mode": "split",
+    "paragraph": "P",
+    "n": 180,
+    "seen": 56,
+    "exact_mean": 48.69679993209405,
+    "ratio": 1.149972895099678,
+    "other_than_site": []
+  }
+]

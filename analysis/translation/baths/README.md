@@ -1,0 +1,50 @@
+# Does a repeated expression name a bath, water, a woman or the womb?
+
+[Compare the ink](index.html#7011017) · [Photographic observations](ink.md) · [Predictions before counting](prediction.md) · [Tests](tests.tsv) · [Every match](matches.tsv)
+
+**None of the four readings is secure.** I would drop the proposed bath word. The best remaining lead is a group at the end of longer runs on the proposed wormwood page. The same group also occurs by itself. We can test that distinction, but it does not yet let us translate any of the passage.
+
+## The bath test ran backwards
+
+[Look above the pool rim on f78r](index.html#141017035). The four positions there recur as a complete run on all four early shared-pool pages, against one of five showing people separately. In the reserved passages the run occurs twice in 1,154 comparable runs on the four pool pages and **16 times in 1,755** on the five comparison pages. The latter include nine on [f80v](index.html#146029005), with two consecutive copies alongside a person in a small vessel. Even removing f80v leaves seven against two. Allowing matches within or across runs adds thirteen to the comparison pages and none to the pools.
+
+The figures in the comparison pages also appear with coloured liquid, narrow vessels or outlets. This result undercuts the particular association with communal immersion. Individual bathing or something else shared by the pages remains possible. The run is concentrated in these leaves, with four complete occurrences on starred pages and one on scan 156 elsewhere. Several repetitions on one leaf may reflect a local formula or writing habit.
+
+## Two different clues selected the same three positions
+
+A search starting from the [water lily](index.html#6009002) and pools picked the same run as a search starting from people in pools, at single outlets and around zodiac signs. Both were selecting something common.
+
+* **Woman** passed the separate-figure and pool checks, but reached only one of four reserved figure-circle scans. There was one complete hit in 425 runs against six in 1,647 on other diagrams, including [two successive lines on f69r](index.html#125001007). The direction also reverses when each scan gets equal weight. The text-only comparison f76r has eight.
+* **Water** met the minimum transfer criteria with [vervain on f3r](index.html#7011017) and [cranesbill on f57r](index.html#113002036). The latter is very faint. The seven paired controls had zero. Yet two of seven is weak evidence, with 32 of 128 pair swaps at least as favourable. The rate on the target leaves, 3.31 per thousand with equal page weights, is almost identical to the 3.33 on 108 other single-plant pages, including controls. There are fourteen occurrences on six of eight vessel section scans and 79 on the starred pages. These are page associations. They do not establish vessel contents or identify inscriptions.
+* **After relaxing the boundaries**, there are twelve hits against one control. Seven are on [f95v1 alone](index.html#172004017), six at the end and one at the start of longer runs. All seven have at least one joined side under the [reading book’s trial divisions](trial.tsv). Two or more independent ingredients would have been more persuasive than repetition on this one page. The [exploratory sensitivity check](sensitivity.tsv) gives 8 of 128 swaps, or 8 of 64 omitting that pair. Requiring strong proposed boundaries on both sides leaves zero hits in both sets. The [unmarked counterpart](raised.tsv) gives two whole matches on the seven plants against four controls. Pooling the marked and unmarked forms would erase the original numerical advantage.
+
+## What period instructions predict
+
+The readings below are of the Latin in Monica H. Green’s edition of *The Trotula* (2001), with her identifications as leads. [Offline edition and checksum record](../../figures/fertility/comparison/sources.csv) · [Original](https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content). They concern different instructions preserved in a collection. Counting them as independent witnesses would overstate the evidence.
+
+| Passage | Meaning and test |
+|---|---|
+| [§§65–66, pp. 90–91](../../figures/fertility/comparison/originals/green.pdf#page=109) | For a hot cause of uterine lesions, bloodletting is followed by a drink for cooling. *Morelle*, *semperuiue* and *cassillaginis* point through Green’s rendering to nightshade, houseleek and henbane, among other examples. I used the project’s fixed species where specified. The passage itself does not establish a black variety or require these three together. |
+| [§§91–96, pp. 100–101](../../figures/fertility/comparison/originals/green.pdf#page=119) | Difficult delivery brings bathing, rubbing and anointing. In §94 a preparation for a dead child can be given with water in which lupins have been cooked. §96 associates vervain with expulsion and allows *cum uino uel aqua uel aceto*, with wine, water or vinegar. Water is optional here. [§213](../../figures/fertility/comparison/originals/green.pdf#page=171) instead has vervain with rue and bacon for bringing on menses. |
+| [§142, pp. 120–121](../../figures/fertility/comparison/originals/green.pdf#page=139) and [§157, pp. 130–131](../../figures/fertility/comparison/originals/green.pdf#page=149) | Preparing for conception includes a bath with seawater and rainwater and a later fumigation. The urinary treatment calls for a steam bath for both sexes. The [previous comparison](../../reproductive-tests/01-plants/report.md) found five shared herb names in order. The updated [working list](../../../PLANTS.md) now puts wormwood on f95v1 at group level. It fits both lists. A repeated water or herb term would still leave the purpose open. |
+| [§214, pp. 152–153](../../figures/fertility/comparison/originals/green.pdf#page=171) and [§227, pp. 158–159](../../figures/fertility/comparison/originals/green.pdf#page=177) | Pain of the womb and prolapse after birth both prompt boiling herbs in water and sitting in it up to the breasts. §214 has *cretam marinam* and *radicem sparagi*, which Green renders as sea holly and root of dove’s-foot cranesbill. These are uncertain bridges to eryngo and cranesbill. The apparatus gives *concham* or omission for *cretam*. §227 has wormwood in the edited text, omitted by two witnesses. |
+
+**Womb** picked a run occurring on all three §66 pages. It transferred to f5v and f16v in the §214 comparison and missed both f57r and the §227 candidate f95v1. It also occurs on 69 of 108 other single-plant pages and [three times in succession on f47r](index.html#93007012). A common grammatical or formulaic group explains that distribution at least as well. A later test could distinguish the baths by what follows leaving the water, a warm inserted preparation in §214 versus lying in bed suspended by the feet in §227. First require a recognizable illustration or independently supported phrase for one of those actions. Reusing the same people or herb list cannot distinguish conception from more general care.
+
+The [earlier Falcucci comparison](../../recipe-reverse/v38/controls/README.md) supplies a further specificity check. His 1507 print names black henbane in discussing male infertility on [f. 34r, right column, lines 4–9](../../recipe-parallels/targeted/originals/falcucci_1507.pdf#page=72) ([original](https://hcmc.uvic.ca/project/perfecta/textes_m/pdf/falcucci_1507.pdf#page=72)). It names henbane with no such variety specified in a discussion of preventing conception on [f. 36v, right column, lines 13–22](../../recipe-parallels/targeted/originals/falcucci_1507.pdf#page=77) ([original](https://hcmc.uvic.ca/project/perfecta/textes_m/pdf/falcucci_1507.pdf#page=77), [source register](../../recipe-parallels/targeted/sources.tsv)). A reference to the same plant would still leave open whether the writer intended or feared that outcome.
+
+## Reproduce
+
+Run from the repository root with Python 3.11 or later and Pillow for crops.
+
+```sh
+python3 analysis/translation/baths/test.py --select
+python3 analysis/translation/baths/test.py
+python3 analysis/translation/baths/reuse.py
+python3 analysis/translation/baths/photos.py
+(cd analysis/translation/baths && sha256sum --check outputs.sha256)
+```
+
+[Selection ranks](selection.tsv) · [Matched leaves](matched.tsv) · [Counts by scan](all_counts.tsv) · [Summary](summary.tsv) · [Source checksums and Yale links](scans.tsv) · [Photograph coordinates](photos.tsv). The existing Yale University Library ordinary TIFFs have no recorded original retrieval date in the [index](../../../index.csv). I used them on 21 December 2026. All [figure](overview135.jpg), [reserved figure](overview145.jpg) and [sky](sky.jpg) overviews use those scans. The [earlier picture study](../../reproductive-tests/02-illustrations/report.md) already noted the related layouts on f78r and f84v. No independent replication is implied by similar layouts.
+
+The [visual book](../../parallel/index.html) supplies the [current locations](../../dictionary/10-review/visual/symbols/current/locations.tsv) and [runs](../../dictionary/10-review/visual/symbols/current/words.tsv). Each joined position counts once. G13 stays whole with its slant count. For the trial division audit the [reading book](../../reading-book/index.html) expands G13. Matching collapses same-group variants and preserves their records. Whole means a comparable indexed run. Other matches stay within a run or span consecutive comparable runs in one segment. Held, unresolved and excluded runs interrupt searches. The background plants are single whole drawings excluding training and test plants, including the seven controls. Pairing minimizes absolute log run-count ratio plus absolute differences in relative sign frequencies summed over groups. This approximates writing style without attributing hands. The four one-sided primary contrasts use equal scan weights. All four adjusted tail fractions reach one. These small, related samples give limited power. The results reject no broader model of the subject matter.

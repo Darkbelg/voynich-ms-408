@@ -1,0 +1,17 @@
+# Local comparisons
+
+In [this crop](yale.png) of [Yale image 158](../../../../images/158_85v_and_86r_foldout_1006231.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006231), [register](../../../../index.csv#L159)), the small double circle bears eight spaced groups of short cross-strokes. Three much smaller open shapes lie inside. The one left and below centre appears joined by a dark line upwards and a much fainter line to the right, each ending at one of the other shapes. No closing diagonal or clear continuation to the rim is visible. The crop spans original pixels (550,5850) to (2040,7268), exclusive at right and bottom.
+
+## A dated example in Padua
+
+[Vat. lat. 4082, f. 222v](../../../medieval-reference/cases/padua/originals/p0456.jpg) ([Vatican Library](https://digi.vatlib.it/view/MSS_Vat.lat.4082/0456), [image register](../../../medieval-reference/cases/padua/sources.tsv#L460)) contains a [table](table.png) of fifteen stars with stones, herbs and figures. The closing line below the names, x235–675 y740–772, gives Padua, 12 March 1401, and Petrus de Fita. [David Juste’s catalogue, lines 103, 106–107](../../../medieval-reference/cases/padua/originals/vat.html#L103) ([online](https://ptolemaeus.badw.de/ms/596), [register](../../../medieval-reference/cases/padua/sources.tsv#L2)) assigns ff. 47–246 to the University of Padua and lists the *Liber de quindecim stellis* attributed to Hermes. The date belongs to the text's subscription. The drawing has no separate date.
+
+Three comparisons from the [full column](signs.png), numbered by the figures with their descriptions on the right. The lists on the left end much higher. Coordinates refer to the archived 1050 × 1375 image.
+
+* [Figure 10](tenth.png), (829,735)–(951,786), comes closest in outline. The upright turns right at a curled elbow. The upper end bends again, and the longer horizontal carries a solid block and a crossing stroke near its curled end. It is hard to tell which curls close.
+* [Figure 3](third.png), (827,386)–(951,437), shows the clearest ringed elbow. The short left upright has a ring at either end. A third ring tops another upright, away from the end of the horizontal. Three small strokes stand on the bar. There are also two solid blocks.
+* [Figure 15](last.png), (830,984)–(946,1037), has successive ringed bends at the right. The whole figure also contains a square and crossing diagonals.
+
+A different use of small rings appears in the planetary theory in this same manuscript. On [f. 62r](../../../medieval-reference/cases/padua/originals/p0129.jpg) ([Vatican Library](https://digi.vatlib.it/view/MSS_Vat.lat.4082/0129), [register](../../../medieval-reference/cases/padua/sources.tsv#L133)), x140–500 y450–814, five little rings lie on subsidiary circles in a construction with long straight lines. This is a useful check against taking every ring in a circular diagram for a star sign.
+
+I selected these passages from the catalogue by subject and reviewed thumbnails of canvases 99–138 and 437–456 before comparing details, with the exception of canvases 455–456 which I examined first. The comparison establishes a dated regional use of small rings at bends and ends in stellar figures. None of the fifteen supplies the whole isolated three-point angle inside an eight-part rim. It gives no geographical attribution or star name for MS 408. A recurring set of distinct figures in the Paduan order would be a more specific test than one similar elbow.

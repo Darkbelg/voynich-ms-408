@@ -1,0 +1,109 @@
+sample	n	before	known	median	wide10	wide15	wide20
+all	2239	-3	1663	0	426	355	315
+all	2239	-2	1774	0.0	324	262	230
+all	2239	-1	1900	-2.0	281	196	139
+all	2239	0	2110	21.0	1285	1192	1098
+all	2239	1	2239	0	37	7	5
+all	2239	2	2234	0.0	316	152	93
+all	2239	3	2176	7.0	1025	899	746
+all	2239	4	2081	0	465	387	337
+all	2239	5	1955	0	474	400	342
+short	714	-3	560	0.0	163	149	134
+short	714	-2	593	0	96	75	65
+short	714	-1	634	-3.0	90	63	46
+short	714	0	683	22	429	401	361
+short	714	1	714	0.0	11	2	2
+short	714	2	714	-11.0	15	9	4
+short	714	3	698	20.0	518	454	361
+short	714	4	686	-1.0	43	29	23
+short	714	5	644	0.0	135	112	105
+long	241	-3	163	8	78	76	70
+long	241	-2	204	1.0	78	73	70
+long	241	-1	241	0	41	21	10
+long	241	0	241	-11	2	2	1
+long	241	1	241	0	4	1	1
+long	241	2	239	1	45	27	20
+long	241	3	231	19	146	131	111
+long	241	4	221	0	42	27	25
+long	241	5	203	2	52	37	32
+long hook	69	-3	38	0.5	12	12	11
+long hook	69	-2	57	2	23	21	19
+long hook	69	-1	69	0	10	4	2
+long hook	69	0	69	-11	0	0	0
+long hook	69	1	69	1	0	0	0
+long hook	69	2	69	3	10	3	0
+long hook	69	3	66	23.5	56	53	45
+long hook	69	4	65	0	7	2	2
+long hook	69	5	58	0.5	14	11	10
+long loop	89	-3	63	21	36	36	34
+long loop	89	-2	74	0.0	26	24	24
+long loop	89	-1	89	-1	13	5	2
+long loop	89	0	89	-10	1	1	1
+long loop	89	1	89	0	2	0	0
+long loop	89	2	89	-9	4	2	1
+long loop	89	3	87	24	76	66	55
+long loop	89	4	86	0.0	5	1	0
+long loop	89	5	83	3	18	11	10
+other tall loop	49	-3	41	-1	3	2	2
+other tall loop	49	-2	42	1.0	12	10	9
+other tall loop	49	-1	49	10	25	20	16
+other tall loop	49	0	49	-12	0	0	0
+other tall loop	49	1	49	0	1	1	1
+other tall loop	49	2	49	-13	1	1	1
+other tall loop	49	3	47	22	37	33	27
+other tall loop	49	4	46	-3.0	3	3	3
+other tall loop	49	5	43	-4	5	5	5
+other loop	525	-3	446	0.0	123	110	97
+other loop	525	-2	467	0	56	40	31
+other loop	525	-1	485	-5	50	36	26
+other loop	525	0	525	29	421	394	355
+other loop	525	1	525	0	8	1	1
+other loop	525	2	525	-11	9	6	2
+other loop	525	3	515	19	365	320	254
+other loop	525	4	505	-1	34	25	20
+other loop	525	5	473	0	100	86	82
+head long loop	35	-3	31	26	31	31	29
+head long loop	35	-2	35	-2	0	0	0
+head long loop	35	-1	35	0	3	1	0
+head long loop	35	0	35	-9	0	0	0
+head long loop	35	1	35	0	2	0	0
+head long loop	35	2	35	-8	0	0	0
+head long loop	35	3	34	25.0	32	29	23
+head long loop	35	4	33	0	1	0	0
+head long loop	35	5	32	0.5	4	2	2
+other long loop	39	-3	32	-4.0	5	5	5
+other long loop	39	-2	39	31	26	24	24
+other long loop	39	-1	39	-2	8	4	2
+other long loop	39	0	39	-11	1	1	1
+other long loop	39	1	39	0	0	0	0
+other long loop	39	2	39	-10	4	2	1
+other long loop	39	3	38	23.0	30	27	24
+other long loop	39	4	38	0.0	3	0	0
+other long loop	39	5	37	3	10	7	7
+forward	44	-3	37	0	9	9	9
+forward	44	-2	41	1	9	6	5
+forward	44	-1	43	0	6	4	3
+forward	44	0	43	28	32	31	29
+forward	44	1	44	0.0	2	0	0
+forward	44	2	44	-10.5	0	0	0
+forward	44	3	44	25.5	41	37	29
+forward	44	4	44	1.0	3	1	0
+forward	44	5	29	34	28	28	27
+reverse	14	-3	10	4.5	4	1	1
+reverse	14	-2	10	9.0	5	4	4
+reverse	14	-1	14	-0.5	3	0	0
+reverse	14	0	14	35.5	14	14	14
+reverse	14	1	14	0.5	0	0	0
+reverse	14	2	14	-11.0	0	0	0
+reverse	14	3	14	17.0	9	8	6
+reverse	14	4	13	-2	3	3	2
+reverse	14	5	12	0.0	3	3	3
+long forward	5	-3	3	-14	1	1	1
+long forward	5	-2	4	11.0	2	2	2
+long forward	5	-1	5	-8	0	0	0
+long forward	5	0	5	-10	0	0	0
+long forward	5	1	5	-1	0	0	0
+long forward	5	2	5	-8	0	0	0
+long forward	5	3	5	27	5	5	5
+long forward	5	4	5	8	1	1	0
+long forward	5	5	5	47	5	5	5

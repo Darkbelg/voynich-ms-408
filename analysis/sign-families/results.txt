@@ -1,0 +1,41 @@
+all n 98 34 scans 22 blocks Counter({'■': 62, '△': 36})
+regions Counter({('stars', '■'): 47, ('stars', '△'): 23, ('figures', '■'): 10, ('figures', '△'): 9, ('foldout', '■'): 3, ('foldout', '△'): 2, ('early', '△'): 2, ('transition', '■'): 1, ('plants-and-jars', '■'): 1})
+pre Counter({('■', '-'): 36, ('△', '-'): 24, ('■', '■'): 22, ('△', '■'): 7, ('△', '△'): 5, ('■', '△'): 4}) post Counter({('■', '■'): 31, ('■', '-'): 29, ('△', '-'): 21, ('△', '△'): 8, ('△', '■'): 7, ('■', '△'): 2})
+rightPred [[31, 62], [29, 36]] 60 / 98 balanced 0.653
+gapPred [[37, 62], [19, 36]] 56 / 98 balanced 0.562
+development n 37 18 scans 11 blocks Counter({'■': 21, '△': 16})
+regions Counter({('stars', '△'): 10, ('stars', '■'): 9, ('figures', '■'): 7, ('figures', '△'): 4, ('foldout', '■'): 3, ('foldout', '△'): 2, ('transition', '■'): 1, ('plants-and-jars', '■'): 1})
+pre Counter({('■', '-'): 11, ('△', '-'): 11, ('■', '■'): 8, ('△', '△'): 4, ('■', '△'): 2, ('△', '■'): 1}) post Counter({('■', '■'): 13, ('△', '-'): 11, ('■', '-'): 6, ('△', '△'): 5, ('■', '△'): 2})
+rightPred [[13, 21], [16, 16]] 29 / 37 balanced 0.81
+gapPred [[15, 21], [10, 16]] 25 / 37 balanced 0.67
+test n 42 14 scans 10 blocks Counter({'■': 24, '△': 18})
+regions Counter({('stars', '■'): 21, ('stars', '△'): 11, ('figures', '△'): 5, ('figures', '■'): 3, ('early', '△'): 2})
+pre Counter({('■', '-'): 12, ('△', '-'): 11, ('■', '■'): 11, ('△', '■'): 6, ('■', '△'): 1, ('△', '△'): 1}) post Counter({('■', '-'): 13, ('■', '■'): 11, ('△', '-'): 9, ('△', '■'): 7, ('△', '△'): 2})
+rightPred [[11, 24], [11, 18]] 22 / 42 balanced 0.535
+gapPred [[15, 24], [8, 18]] 23 / 42 balanced 0.535
+by block [('30', '△', '△'), ('38', '△', '△'), ('66', '△△', '■△'), ('68', '△△■', '■■△'), ('74', '■■△', '△■△'), ('84', '△△△■■■■■■■■', '△△△■■△■■■■△'), ('86', '■△■△', '△■△△'), ('88', '■△△', '△■■'), ('90', '■△△', '△■△'), ('92', '■△■■■■△■■■■', '△△△■■■△△△■△')]
+firm only
+rightPred [[3, 8], [4, 7]] 7 / 15 balanced 0.473
+gapPred [[1, 8], [7, 7]] 8 / 15 balanced 0.562
+no adjacent target
+rightPred [[11, 24], [11, 18]] 22 / 42 balanced 0.535
+gapPred [[15, 24], [8, 18]] 23 / 42 balanced 0.535
+anchor n 19 2 scans 1 blocks Counter({'■': 17, '△': 2})
+regions Counter({('stars', '■'): 17, ('stars', '△'): 2})
+pre Counter({('■', '-'): 13, ('■', '■'): 3, ('△', '-'): 2, ('■', '△'): 1}) post Counter({('■', '-'): 10, ('■', '■'): 7, ('△', '-'): 1, ('△', '△'): 1})
+rightPred [[7, 17], [2, 2]] 9 / 19 balanced 0.706
+gapPred [[7, 17], [1, 2]] 8 / 19 balanced 0.456
+both on same scan ['f104r', 'f105v', 'f106v', 'f107v', 'f108r', 'f111r', 'f113r', 'f113v', 'f114r', 'f114v', 'f115r', 'f78r', 'f81r', 'f84r', 'f85r (part) (part of 85-86 foldout)']
+Both 357 distinct leaves possible 354 same scan 92
+all both 357 two blocks each 137
+firm both 158 two blocks each 46
+clear both 92 two blocks each 24
+development both 224 two blocks each 80
+test both 164 two blocks each 46
+both in both packets 83
+development any gaps without/with ◆, (■,△) [[288, 3], [137, 85]]
+development firm without/with ◆, (■,△) [[70, 1], [33, 23]]
+test any gaps without/with ◆, (■,△) [[364, 0], [118, 49]]
+test firm without/with ◆, (■,△) [[83, 0], [37, 14]]
+anchor any gaps without/with ◆, (■,△) [[5, 0], [16, 2]]
+anchor firm without/with ◆, (■,△) [[1, 0], [3, 0]]

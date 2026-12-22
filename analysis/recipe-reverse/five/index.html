@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five roots · Beinecke MS 408</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e29;--muted:#58645e;--accent:#8d3e2f;--line:#cfcfc3;--green:#205646;--pale:#e7ede5;--paper:#f8f7f2;--white:#fffefa}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{width:min(96%,1620px);margin:auto;padding:21px 0}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+button,.tabs a{cursor:pointer;background:var(--white);font:inherit;color:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:5px;text-decoration:none}
+button:hover,.tabs a:hover{background:var(--pale);border-color:var(--green)}
+:focus-visible{outline:3px solid #b05d23;outline-offset:3px}
+[aria-pressed=true]:not(.thumb),.tabs a[aria-current]{background:var(--green);border-color:var(--green);color:white}
+h1,h2,h3{font:normal 30px/1.16 Georgia,serif;margin:0}
+h1{font-size:clamp(29px,3vw,47px);letter-spacing:-.03em}
+h2{font-size:25px}h3{font-size:24px}
+header{display:flex;align-items:center;gap:4%;padding:0 0 17px;border-bottom:1px solid var(--ink)}
+header div{flex:0 0 39%}header p{max-width:81ch;font-size:15px}
+p{margin:0}
+.tag{color:var(--accent);font-weight:700;font-size:11px;letter-spacing:.13em;text-transform:uppercase;display:block;margin:0 0 5px}
+.muted,figcaption,.refs{font-size:13px;color:var(--muted)}
+.spread{display:grid;grid-template-columns:minmax(0,39fr) minmax(0,61fr);gap:24px;margin-top:18px}
+section{min-width:0}
+.sectionhead{display:flex;gap:9px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+#shelf,.keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.thumb{padding:4px 3px 6px;font-size:clamp(11px,.94vw,14px);line-height:1.22;display:flex;flex-direction:column;align-items:center;gap:4px;overflow-wrap:anywhere;min-width:0}
+.thumb[aria-pressed=true]{background:var(--pale);border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.thumb img{width:100%;height:clamp(90px,9vw,145px);object-fit:contain}
+.thumb span{font-size:.92em;color:var(--muted);margin-top:auto}
+.detail{display:grid;grid-template-columns:46% minmax(0,1fr);align-items:center;gap:16px;margin-top:15px}
+.image{display:block;width:100%;background:#ebe9df;padding:0;border:0;border-radius:4px;position:relative;cursor:zoom-in;overflow:hidden}
+.image:hover{background:#e2e1d6}
+.image img{display:block;width:100%;object-fit:contain}
+.image::after{content:'⤢';font:23px/1.3 system-ui,sans-serif;position:absolute;top:7px;right:7px;background:#fffefaea;border-radius:4px;width:32px;color:#23483f;box-shadow:0 1px 5px #132a241b}
+#botany{height:clamp(265px,36vh,446px)}
+.detail p{margin-block:9px;font-size:14px}
+.latin{font:italic 17px Georgia,serif}
+.refs{display:flex;flex-wrap:wrap;gap:5px 15px}
+#aside{font-size:13px;margin-top:12px;color:var(--muted)}
+.tabs,.switch,footer,.bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-bottom:10px;gap:5px}
+.tabs a{text-align:center;font-size:14px;font-weight:650;padding:7px 1px}
+.switch button,.bar button{font-size:13px;padding:6px 11px}
+figure{margin:0}
+#strip{height:clamp(266px,45vh,610px);max-height:44vw}
+.keys{margin:8px 0}
+.keys button{font-size:13px;line-height:1.3;padding:6px 2px;font-variant-numeric:tabular-nums}
+.keys small{display:inline-block;font-size:12px;color:var(--muted);margin-left:4px}
+#caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:7px}
+#note{margin:8px 0;font-size:14px}
+footer{padding:13px 0;border-top:1px solid var(--line);margin-top:19px;gap:9px 19px;font-size:13px}
+footer b{font-weight:650}footer .tag{margin:0}
+details{margin-top:15px;background:#eeeee6;border-left:3px solid var(--green);padding:11px 15px}
+summary{cursor:pointer;font-size:14px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center;margin-top:12px;font-size:14px}
+.comparison p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line)}
+td[data-mark="1"]{color:var(--green);font-weight:650}
+td[data-mark="0"]{color:var(--accent)}
+@media(max-width:810px){.comparison{grid-template-columns:1fr}td,th{padding:4px}table{font-size:12px}}
+dialog{border:none;background:var(--paper);padding:0;width:min(96vw,2000px);max-width:96vw;height:94dvh;max-height:94dvh;color:inherit;border-radius:7px}
+dialog::backdrop{background:#172820d9}
+dialog[open]{display:flex;flex-direction:column}
+.bar{padding:10px;justify-content:center}
+.bar b{margin-right:auto}.bar .exit{background:var(--green);color:white}
+#viewport{flex:1;overflow:auto;background:#292d28;overscroll-behavior:contain}
+#full{display:block;margin:auto;max-width:none;cursor:zoom-in}
+@media(min-width:1650px){#strip{max-height:550px}}
+@media(max-width:1050px){
+.spread{gap:16px;grid-template-columns:minmax(0,44fr) minmax(0,56fr)}
+main{width:96%}.detail{grid-template-columns:43% minmax(0,1fr);gap:10px}
+h2{font-size:22px}.keys small{display:block;margin:0}
+}
+@media(max-width:810px){
+header,.spread{display:block}header p{margin-top:10px}
+main{width:94%;padding-top:16px}.spread{margin-top:13px}
+#botany{height:204px}.detail{grid-template-columns:36% minmax(0,1fr)}
+.thumb{font-size:13px}.thumb img{height:clamp(77px,18vw,135px)}
+#voynich{margin-top:19px;border-top:1px solid var(--line);padding-top:14px}
+#strip{max-height:none;height:auto;max-height:65vw}.sectionhead{margin-bottom:8px}
+}
+@media(max-width:440px){
+body,header p{font-size:14px}h2,h3{font-size:20px}.detail p{font-size:13px;margin:6px 0}
+.thumb{font-size:11px;hyphens:auto}.tabs a{font-size:13px}
+#shelf,.keys,.tabs{gap:3px}.refs{gap:4px 12px}
+.bar b{width:100%;font-size:13px}.bar{padding:8px 6px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span class="tag">Beinecke MS 408 &nbsp; / &nbsp; Illustration study</span><h1>Five roots, seven groups</h1></div>
+<p>The <a href="../../recipe-parallels/roots/originals/florence.pdf#page=96" target="_blank">Florentine recipe of 1499, f. 43v B</a> names five root barks, then seeds from two of the same plants. Could one Voynich group depict all five plants in any order? Position alone tells us nothing about identity.</p>
+</header>
+<div class="spread">
+<section aria-labelledby="herbal">
+<div class="sectionhead"><div><span class="tag">Biblioteca Casanatense · MS 459</span><h2 id="herbal">Five herbal illustrations</h2></div></div>
+<div id="shelf" aria-label="Select a reference plant"></div>
+<div class="detail">
+<button class="image" id="zoomref" aria-label="Enlarge selected historical illustration"><img id="botany" alt=""></button>
+<div aria-live="polite">
+<span class="tag" id="italian"></span><h3 id="name"></h3>
+<p class="latin" id="heading"></p>
+<p id="obs"></p>
+<div class="muted" id="ref"></div><div class="refs"><a id="pdf" target="_blank">Full page</a><a id="loc" target="_blank">Library of Congress ↗</a></div>
+</div></div>
+<p id="aside">These pictures come from separate entries in the late 14th-century <i>Historia plantarum</i>. The English names are tentative. The link between <i>Brusti</i> and butcher’s broom is especially uncertain.</p>
+</section>
+<section id="voynich" aria-labelledby="folio">
+<div class="sectionhead">
+<div aria-live="polite"><span class="tag">Yale · Voynich manuscript</span><h2 id="folio"></h2></div>
+<div class="switch"><button id="row">Drawings</button><button id="wide">With vessel</button></div>
+</div>
+<nav class="tabs" aria-label="Select vessel group"></nav>
+<figure>
+<button class="image" id="zoomstrip" aria-label="Enlarge the selected panel"><img id="strip" alt=""></button>
+<div class="keys" id="keys" aria-label="Enlarge a numbered drawing"></div>
+<figcaption>
+<div id="caption"><span id="bounds"></span><span class="refs"><a id="tiff" download>Local TIFF</a><a id="yale" target="_blank">Yale original ↗</a></span></div>
+<p id="note"></p>
+</figcaption>
+</figure>
+<p class="muted">Select a number to enlarge the drawing within its row. D codes identify drawings in the independent review. The seven groups include every working set of five. Grouping and species remain open.</p>
+</section>
+</div>
+<details>
+<summary><b id="maximum"></b> &nbsp; See both readers’ judgments for <span id="focusname"></span></summary>
+<div class="comparison">
+<div><span class="tag" id="profile"></span>
+<p id="prediction"></p>
+<p>Readers compared the Voynich drawings with anonymous botanical descriptions. The herbal images are separate visual references. Choose another plant above to change the table.</p>
+<p class="muted">Neither reader found a distinctive fit. The maximum counts the most partial resemblances both could accept together, using each plant and drawing once. <a href="../scoring/README.md">Scoring method</a></p>
+</div>
+<table><thead><tr><th>Drawing</th><th>Reader A</th><th>Reader B</th></tr></thead><tbody id="ratings"></tbody></table>
+</div>
+</details>
+<footer><span class="tag">Study notes</span><a href="../index.html">Study overview</a><a href="../README.md">Full report</a><a href="../../recipe-parallels/roots/README.md">Source text</a><a href="../references/README.md">Herbal entries</a><a href="../predictions/README.md">Botanical evidence</a><a href="../protocol.md">Selection rules</a><a href="../panels/README.md">Panel key</a><a href="../panels/crosswalk.tsv">Drawing coordinates</a><a href="../reader-a/README.md">Reader A</a><a href="../reader-b/README.md">Reader B</a><a href="../scoring/README.md">Scores</a><a href="https://www.pluteus.it/wp-content/uploads/2014/01/nuovo%20ricettario.pdf#page=96" target="_blank">Florentine edition ↗</a></footer>
+</main>
+<dialog id="viewer" aria-labelledby="title">
+<div class="bar"><b id="title"></b><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="file" target="_blank">Open image</a><button class="exit" id="close">Close</button></div>
+<div id="viewport"><img id="full" alt=""></div>
+</dialog>
+<script>
+'use strict';
+const plants=[{"gloss": "Celery", "name": "appio", "heading": "Apium comune", "image": "../references/crops/apium.png", "obs": "Many long bare stalks with lobed ends. Fine parallel strands bend and separate beneath a narrow crown.", "fol": "18v", "column": "left", "pdf": "../../recipe-parallels/simples/originals/rome.pdf#page=37", "remote": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/11/56/0/wdl_11560/wdl_11560.pdf#page=37", "key": "P", "prediction": "No distinctive outline required. A shallow root system is compatible. Lower leaves usually divided once, with a few broad wedge-shaped leaflets, each often three-lobed with scalloped or toothed edges."}, {"gloss": "Fennel", "name": "finocchio", "heading": "Feniculus domesticus", "image": "../references/crops/feniculus.png", "obs": "Fine leaves and many little radial heads. Single taper below stem, with no branches clearly drawn.", "fol": "104r", "column": "left", "pdf": "../../recipe-parallels/simples/originals/rome.pdf#page=208", "remote": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/11/56/0/wdl_11560/wdl_11560.pdf#page=208", "key": "M", "prediction": "A substantial main root tapering downward. Fine, feathery leaves with repeated branching into many long threadlike tips."}, {"gloss": "Parsley", "name": "prezzemolo", "heading": "Petrosilinum", "image": "../references/crops/petrosilinum.png", "obs": "Red collar, long pale taper with lateral hairs and drawn-out tips. Much divided foliage.", "fol": "200v", "column": "right", "pdf": "../../recipe-parallels/simples/originals/rome.pdf#page=401", "remote": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/11/56/0/wdl_11560/wdl_11560.pdf#page=401", "key": "L", "prediction": "A principal root, possibly slender or thickened, with finer branches. Lower leaves repeatedly divided, often in threes, ending in broad wedge-shaped pieces with lobes or scalloped edges."}, {"gloss": "Asparagus", "name": "sparagi", "heading": "Sparagus", "image": "../references/crops/sparagus.png", "obs": "Two spears and a feathery branch. Thick high crown over long horizontal strands to both sides, a few short strands down.", "fol": "246r", "column": "left", "pdf": "../../recipe-parallels/simples/originals/rome.pdf#page=492", "remote": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/11/56/0/wdl_11560/wdl_11560.pdf#page=492", "key": "K", "prediction": "Several cord-like roots from one compact crown. Repeated small tufts of slender needles of unequal length emerging together at separate joints along a branching spray."}, {"gloss": "Butcher’s broom?", "name": "brusci", "heading": "Brusti (?)", "image": "../references/crops/brusti.png", "obs": "Pointed blue-green leaves. Red dots along stems. Several thin wavy roots splay from the green base.", "fol": "41r", "column": "upper right", "pdf": "../../recipe-parallels/simples/originals/rome.pdf#page=82", "remote": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/11/56/0/wdl_11560/wdl_11560.pdf#page=82", "key": "N", "prediction": "A spreading underground stem with shoots arising along it. Branches bearing repeated simple, flat, oval to narrow blades ending in sharp points."}], groups={"V1": {"panel": "f88r", "sheet": "P710", "note": "The green blades at right share one crown.", "scan": "161", "image": "../panels/blind/P710.png", "context": "../panels/blind/context/P710.png", "pdf": "../../../images/161_88r_1037112.tif", "remote": "https://collections.library.yale.edu/download/tiff/1037112", "status": "working", "bounds": [630, 129, 2390, 922], "wide": [0, 0, 2714, 1492], "drawings": [{"code": "D429", "drawing": "1", "x": 807, "box": [681, 153, 1058, 818], "readers": {"K": ["?", "1"], "L": ["1", "1"], "M": ["1", "1"], "N": ["?", "?"], "P": ["?", "?"]}}, {"code": "D194", "drawing": "2", "x": 1088, "box": [912, 146, 1224, 810], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["1", "1"], "N": ["0", "0"], "P": ["?", "?"]}}, {"code": "D925", "drawing": "3", "x": 1324, "box": [1110, 220, 1463, 833], "readers": {"K": ["1", "1"], "L": ["0", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["?", "?"]}}, {"code": "D582", "drawing": "4", "x": 1603, "box": [1449, 205, 1740, 803], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["1", "1"], "N": ["0", "0"], "P": ["?", "?"]}}, {"code": "D418", "drawing": "5", "x": 1958, "box": [1664, 176, 2356, 896], "readers": {"K": ["0", "0"], "L": ["0", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["0", "0"]}}], "maximum": "4"}, "V14": {"panel": "f89v2", "sheet": "P514", "note": "Three red bulbs in #52 count as one cluster. Splitting gives 7.", "scan": "163", "image": "../panels/blind/P514.png", "context": "../panels/blind/context/P514.png", "pdf": "../../../images/163_89v_part_1006234.tif", "remote": "https://collections.library.yale.edu/download/tiff/1006234", "status": "uncertain", "bounds": [584, 138, 3942, 1368], "wide": [0, 0, 4204, 1938], "drawings": [{"code": "D469", "drawing": "50", "x": 965, "box": [727, 255, 1257, 1112], "readers": {"K": ["1", "0"], "L": ["?", "0"], "M": ["?", "0"], "N": ["1", "1"], "P": ["?", "?"]}}, {"code": "D679", "drawing": "51", "x": 1540, "box": [1186, 232, 1871, 983], "readers": {"K": ["?", "1"], "L": ["1", "?"], "M": ["1", "?"], "N": ["1", "?"], "P": ["?", "?"]}}, {"code": "D135", "drawing": "52", "x": 2284, "box": [2098, 168, 2464, 876], "readers": {"K": ["0", "?"], "L": ["1", "1"], "M": ["1", "1"], "N": ["1", "?"], "P": ["?", "?"]}}, {"code": "D689", "drawing": "53", "x": 2720, "box": [2489, 179, 3090, 922], "readers": {"K": ["1", "1"], "L": ["0", "0"], "M": ["0", "0"], "N": ["?", "?"], "P": ["?", "?"]}}, {"code": "D984", "drawing": "54", "x": 3350, "box": [3048, 293, 3918, 1356], "readers": {"K": ["0", "0"], "L": ["0", "1"], "M": ["0", "0"], "N": ["0", "0"], "P": ["1", "1"]}}], "maximum": "4"}, "V25": {"panel": "f99v", "sheet": "P564", "note": "Crossing strands beneath a shared bar count once.", "scan": "176", "image": "../panels/blind/P564.png", "context": "../panels/blind/context/P564.png", "pdf": "../../../images/176_99v_1006247.tif", "remote": "https://collections.library.yale.edu/download/tiff/1006247", "status": "working", "bounds": [720, 1514, 2690, 2310], "wide": [50, 994, 2802, 2880], "drawings": [{"code": "D790", "drawing": "109", "x": 920, "box": [741, 1620, 1117, 2161], "readers": {"K": ["1", "1"], "L": ["1", "1"], "M": ["1", "1"], "N": ["0", "0"], "P": ["?", "?"]}}, {"code": "D300", "drawing": "110", "x": 1164, "box": [1025, 1608, 1453, 2169], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["?", "0"], "N": ["1", "1"], "P": ["?", "?"]}}, {"code": "D425", "drawing": "111", "x": 1636, "box": [1393, 1620, 1821, 2181], "readers": {"K": ["?", "?"], "L": ["0", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["?", "?"]}}, {"code": "D436", "drawing": "112", "x": 2051, "box": [1813, 1528, 2242, 2257], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["1", "1"], "N": ["0", "0"], "P": ["?", "?"]}}, {"code": "D889", "drawing": "113", "x": 2445, "box": [2218, 1528, 2674, 2289], "readers": {"K": ["?", "1"], "L": ["0", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["?", "?"]}}], "maximum": "4"}, "V28": {"panel": "f100r", "sheet": "P463", "note": "The tallest right stem rises beside earlier text.", "scan": "177", "image": "../panels/blind/P463.png", "context": "../panels/blind/context/P463.png", "pdf": "../../../images/177_100r_1006248.tif", "remote": "https://collections.library.yale.edu/download/tiff/1006248", "status": "working", "bounds": [497, 1306, 2550, 2418], "wide": [0, 786, 2676, 2988], "drawings": [{"code": "D739", "drawing": "126", "x": 598, "box": [501, 1601, 971, 2403], "readers": {"K": ["0", "0"], "L": ["1", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["1", "1"]}}, {"code": "D497", "drawing": "127", "x": 1033, "box": [742, 1670, 1262, 2350], "readers": {"K": ["0", "?"], "L": ["1", "1"], "M": ["1", "1"], "N": ["0", "0"], "P": ["1", "1"]}}, {"code": "D379", "drawing": "128", "x": 1350, "box": [1051, 1712, 1560, 2354], "readers": {"K": ["0", "0"], "L": ["0", "0"], "M": ["0", "0"], "N": ["0", "1"], "P": ["1", "0"]}}, {"code": "D551", "drawing": "129", "x": 1670, "box": [1483, 1632, 1908, 2304], "readers": {"K": ["0", "0"], "L": ["0", "0"], "M": ["0", "0"], "N": ["0", "0"], "P": ["1", "0"]}}, {"code": "D385", "drawing": "130", "x": 2040, "box": [1694, 1318, 2535, 2365], "readers": {"K": ["0", "0"], "L": ["0", "1"], "M": ["0", "0"], "N": ["1", "1"], "P": ["1", "1"]}}], "maximum": "3"}, "V40": {"panel": "f102r2", "sheet": "P928", "note": "The fourth crown meets a stroke from above but has its own base.", "scan": "180", "image": "../panels/blind/P928.png", "context": "../panels/blind/context/P928.png", "pdf": "../../../images/180_101v_part_and_102r_1006251.tif", "remote": "https://collections.library.yale.edu/download/tiff/1006251", "status": "working", "bounds": [5467, 1076, 8108, 1930], "wide": [4797, 556, 8176, 2500], "drawings": [{"code": "D504", "drawing": "207", "x": 5830, "box": [5471, 1244, 6401, 1690], "readers": {"K": ["0", "0"], "L": ["0", "1"], "M": ["0", "0"], "N": ["0", "0"], "P": ["1", "1"]}}, {"code": "D803", "drawing": "208", "x": 6420, "box": [6127, 1248, 6654, 1747], "readers": {"K": ["0", "0"], "L": ["0", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["0", "0"]}}, {"code": "D783", "drawing": "209", "x": 6760, "box": [6501, 1240, 7061, 1695], "readers": {"K": ["0", "0"], "L": ["1", "0"], "M": ["0", "0"], "N": ["1", "1"], "P": ["1", "0"]}}, {"code": "D548", "drawing": "210", "x": 7200, "box": [6980, 1244, 7431, 1775], "readers": {"K": ["1", "1"], "L": ["0", "?"], "M": ["0", "?"], "N": ["?", "?"], "P": ["?", "?"]}}, {"code": "D251", "drawing": "211", "x": 7590, "box": [7351, 1079, 8108, 1924], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["0", "0"], "N": ["1", "1"], "P": ["1", "1"]}}], "maximum": "4"}, "V43": {"panel": "f102v2", "sheet": "P334", "note": "Overlapping foliage above separate bases at left.", "scan": "181", "image": "../panels/blind/P334.png", "context": "../panels/blind/context/P334.png", "pdf": "../../../images/181_102v_part_1006252.tif", "remote": "https://collections.library.yale.edu/download/tiff/1006252", "status": "working", "bounds": [495, 1422, 2798, 2430], "wide": [0, 902, 2981, 3000], "drawings": [{"code": "D462", "drawing": "229", "x": 686, "box": [511, 1423, 903, 2300], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["0", "0"], "N": ["0", "0"], "P": ["1", "1"]}}, {"code": "D603", "drawing": "230", "x": 884, "box": [677, 1508, 1312, 2411], "readers": {"K": ["?", "0"], "L": ["?", "1"], "M": ["?", "1"], "N": ["1", "0"], "P": ["?", "?"]}}, {"code": "D108", "drawing": "231", "x": 1440, "box": [975, 1495, 2036, 2343], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["0", "0"], "N": ["0", "0"], "P": ["1", "1"]}}, {"code": "D675", "drawing": "232", "x": 2130, "box": [1588, 1529, 2355, 2347], "readers": {"K": ["0", "0"], "L": ["0", "0"], "M": ["0", "0"], "N": ["0", "0"], "P": ["0", "0"]}}, {"code": "D467", "drawing": "233", "x": 2530, "box": [2202, 1512, 2785, 2326], "readers": {"K": ["0", "0"], "L": ["0", "0"], "M": ["0", "0"], "N": ["0", "0"], "P": ["0", "0"]}}], "maximum": "2"}, "V44": {"panel": "f102v1", "sheet": "P813", "note": "Stain at left. Splitting the linked pair in #236 gives 6.", "scan": "182", "image": "../panels/blind/P813.png", "context": "../panels/blind/context/P813.png", "pdf": "../../../images/182_102v_part_1006253.tif", "remote": "https://collections.library.yale.edu/download/tiff/1006253", "status": "uncertain", "bounds": [549, 83, 2705, 1374], "wide": [0, 0, 2838, 1944], "drawings": [{"code": "D815", "drawing": "234", "x": 749, "box": [588, 349, 949, 1346], "readers": {"K": ["1", "1"], "L": ["1", "1"], "M": ["1", "1"], "N": ["?", "?"], "P": ["?", "?"]}}, {"code": "D153", "drawing": "235", "x": 1030, "box": [673, 150, 1289, 1074], "readers": {"K": ["1", "1"], "L": ["0", "0"], "M": ["0", "0"], "N": ["?", "?"], "P": ["?", "?"]}}, {"code": "D466", "drawing": "236", "x": 1370, "box": [827, 138, 1670, 1236], "readers": {"K": ["1", "1"], "L": ["0", "1"], "M": ["0", "?"], "N": ["0", "0"], "P": ["?", "?"]}}, {"code": "D845", "drawing": "237", "x": 1880, "box": [1545, 93, 2311, 1127], "readers": {"K": ["0", "0"], "L": ["1", "1"], "M": ["0", "0"], "N": ["0", "0"], "P": ["1", "1"]}}, {"code": "D806", "drawing": "238", "x": 2350, "box": [1889, 97, 2692, 1115], "readers": {"K": ["0", "0"], "L": ["0", "1"], "M": ["0", "0"], "N": ["0", "0"], "P": ["0", "1"]}}], "maximum": "3"}};
+const $=id=>document.getElementById(id);
+let selected=0, current, wide=false;
+for(const [i,p] of plants.entries()){
+ const b=document.createElement('button');b.className='thumb';
+ const img=new Image();img.src=p.image;img.alt='';
+ const f=document.createElement('span'); f.textContent='f. '+p.fol;
+ b.append(img,p.gloss,f); b.onclick=()=>plant(i);$('shelf').append(b);
+}
+function plant(i){
+ selected=i;
+ const p=plants[i];
+ Array.from($('shelf').children).forEach((el,k)=>el.setAttribute('aria-pressed',String(k===i)));
+ $('name').textContent=p.gloss;
+ $('italian').textContent='Florence · '+p.name;
+ $('heading').textContent=p.heading;
+ $('obs').textContent=p.obs;
+ $('ref').textContent='MS 459 · f. '+p.fol+' · '+p.column;
+ $('pdf').href=p.pdf; $('loc').href=p.remote;
+ $('botany').src=p.image; $('botany').alt=p.heading+', f. '+p.fol;
+ if(current)review();
+}
+function review(){
+ const g=groups[current],p=plants[selected];
+ $('maximum').textContent=current+' · At most '+g.maximum+' of 5 shared partial fits.';
+ $('focusname').textContent=p.gloss;
+ $('profile').textContent='Description '+p.key+' · '+p.gloss;
+ $('prediction').textContent=p.prediction;
+ const labels={'0':'Conflict','1':'Partial','2':'Distinctive','?':'Unclear'};
+ $('ratings').replaceChildren();
+ for(const d of g.drawings){
+  const tr=document.createElement('tr');
+  const th=document.createElement('th');th.scope='row';th.textContent='#'+d.drawing+' · '+d.code;tr.append(th);
+  for(const score of d.readers[p.key]){
+   const td=document.createElement('td');td.textContent=labels[score];td.dataset.mark=score;tr.append(td);
+  }
+  $('ratings').append(tr);
+ }
+}
+const tabs=document.querySelector('.tabs');
+for(const [k,g] of Object.entries(groups)){
+ const link=document.createElement('a'); link.href='#'+k; link.textContent=k;
+ link.title='Vessel '+k.slice(1)+' · '+g.panel;
+ tabs.append(link);
+}
+function show(){
+ const key=location.hash.slice(1).toUpperCase();
+ current=Object.hasOwn(groups,key)?key:'V1';
+ const g=groups[current];
+ for(const a of tabs.children){
+  if(a.hash==='#'+current)a.setAttribute('aria-current','page');
+  else a.removeAttribute('aria-current');
+ }
+ $('folio').textContent=current+' · '+g.panel+' · '+g.sheet;
+ $('row').setAttribute('aria-pressed',String(!wide));
+ $('wide').setAttribute('aria-pressed',String(wide));
+ $('strip').src=wide?g.context:g.image;
+ $('strip').alt='Five drawings by vessel '+current.slice(1)+' on '+g.panel+(wide?' with surrounding ink':'');
+ $('keys').replaceChildren();
+ for(const d of g.drawings){
+  const b=document.createElement('button'),code=document.createElement('small');
+  code.textContent=d.code;b.append('#'+d.drawing,' ',code);
+  b.title='Enlarge #'+d.drawing+' · '+d.box.join(', ')+' px';
+  b.onclick=()=>zoom(g.image,current+' · '+g.panel+' · #'+d.drawing+' · '+d.code, d);
+  $('keys').append(b);
+ }
+ $('bounds').textContent='Scan '+g.scan+' · '+(wide?g.wide:g.bounds).join(', ')+' px';
+ $('note').textContent=(g.status==='uncertain'?'Uncertain group. ':'')+g.note;
+ $('tiff').href=g.pdf;$('yale').href=g.remote;
+ review();
+}
+$('wide').onclick=()=>{wide=true;show()};
+$('row').onclick=()=>{wide=false;show()};
+addEventListener('hashchange',show);
+plant(0);show();
+
+const dialog=$('viewer'),vp=$('viewport'),image=$('full');
+let ratio=1;
+function scale(n,x=.5,y=.5){
+ ratio=Math.max(1,Math.min(10,n));
+ const base=Math.min(vp.clientWidth/image.naturalWidth,vp.clientHeight/image.naturalHeight);
+ const width=base*ratio*image.naturalWidth, height=base*ratio*image.naturalHeight;
+ image.style.width=width+'px';
+ image.style.marginTop=Math.max(0,(vp.clientHeight-height)/2)+'px';
+ vp.scrollTo(width*x-vp.clientWidth/2,height*y-vp.clientHeight/2);
+}
+function change(n){
+ const x=image.width>vp.clientWidth?(vp.scrollLeft+vp.clientWidth/2)/image.width:.5;
+ const y=image.height>vp.clientHeight?(vp.scrollTop+vp.clientHeight/2)/image.height:.5;
+ scale(n,x,y);
+}
+function zoom(url,label,d){
+ $('title').textContent=label;$('file').href=url;image.alt=label;
+ image.onload=()=>{
+  if(!d)return scale(1);
+  const [x0,y0]=groups[current].bounds;
+  const [l,t,r,b]=d.box;
+  const base=Math.min(vp.clientWidth/image.naturalWidth,vp.clientHeight/image.naturalHeight);
+  const magnify=.92*Math.min(vp.clientWidth/(r-l),vp.clientHeight/(b-t))/base;
+  scale(Math.max(1.25,magnify),((l+r)/2-x0)/image.naturalWidth,((t+b)/2-y0)/image.naturalHeight);
+ };
+ dialog.showModal();
+ image.src=url;
+}
+image.onclick=e=>{
+ const rect=image.getBoundingClientRect();
+ scale(ratio>=8?1:ratio*1.6,(e.clientX-rect.x)/rect.width,(e.clientY-rect.y)/rect.height);
+};
+$('plus').onclick=()=>change(ratio*1.5);
+$('minus').onclick=()=>change(ratio/1.5);
+$('fit').onclick=()=>scale(1);
+$('close').onclick=()=>dialog.close();
+$('zoomref').onclick=()=>zoom(plants[selected].image,$('botany').alt);
+$('zoomstrip').onclick=()=>zoom($('strip').src,$('folio').textContent);
+addEventListener('resize',()=>{if(dialog.open&&image.naturalWidth)change(ratio)});
+</script>
+</body></html>

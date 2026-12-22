@@ -1,0 +1,25 @@
+# Reader A · Vessels beside plant drawings
+
+I examined the assigned pairs of whole Yale colour photographs in order, then the columns at original scale. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png) and [comparisons](../../dictionary/10-review/visual/reader-guide/variants.png) from the start to distinguish writing from decoration. No transcription or word readings. I counted complete drawings on the exposed page, excluding slivers of leaves behind it.
+
+## What repeats
+
+All 16 could belong to one pictorial family. Each has a narrower cylinder above a projecting ring, an oval at the top, writing somewhere within the outline and a base wider than the lowest cylinder. The strongest evidence against one physical design is the narrow stem between **two** inscribed sections on f102v. On f99r even the relatively plain red examples alternate between a continuous base ring and distinct curling projections beneath it. The shapes alone do not establish material, scale or use.
+
+The following are inspection rectangles in original pixels (left, top, right, bottom) from the top left. The [Yale image index](../../../index.csv) gives file details and SHA-256 values, checked against all four existing local originals.
+
+| Scan and source | Rectangles from top to bottom | Visible differences |
+|---|---|---|
+| 175 f99r [local](../../../images/175_99r_1006246.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006246) | (260,250,565,855) · (285,1060,550,1600) · (235,1650,575,2235) · (235,2390,540,2980) | Four red bodies, greenish oval tops. The uppermost has writing inside the top oval and a plain red front. The next three have short groups on the front, with pale areas in the paint around the strokes. Only the third has three clusters of curling feet. |
+| 176 f99v [local](../../../images/176_99v_1006247.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006247) | (365,225,665,945) · (390,945,700,1550) · (445,1540,730,2210) · (445,2320,700,2880) | Blue centres above red fronts bearing writing. The top example adds many pale bands of repeated teeth, loops and bars between two blue stripes, and a scalloped base. Three projecting feet on the second. Continuous lower rings on the last two. |
+| 180 f101v (part) and f102r [local](../../../images/180_101v_part_and_102r_1006251.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006251) | Middle panel (2860,205,3080,860) · (2870,1040,3140,1690) · (2895,1820,3160,2520) | Red lower bodies with writing and continuous ring bases. The upper cylinders change from solid red to vertical red stripes to scattered red dots. |
+| 180 same photograph | Right panel (5250,310,5500,965) · (5220,1150,5540,1820) · (5235,1880,5530,2720) | The striped upper cylinder over a red body recurs. Then two green lower bodies with red above, one on three pointed feet, the taller on a ring. Several short lines of writing on the taller green front. The fold obscures parts of the green paint. |
+| 181 f102v (part) [local](../../../images/181_102v_part_1006252.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006252) | (265,440,600,1490) · (275,1480,730,2490) | Both tall, blue and pale with splayed feet. The top example has a narrow blue stem at (375,1080,490,1205) separating broad pale sections with writing at (305,795,540,925) and (340,1260,535,1360). The lower example has blue vertical streaks on two cylinders, a broad projecting collar and writing on the pale lower section above curling feet. |
+
+## Is there a lid?
+
+Scan 180 at (2930,1820,3120,1945) shows a green oval set low within a larger ellipse. Short lines run down from the rear arc toward the green. The striped example immediately above at (2905,1050,3080,1185) shows much the same arrangement. I favour an opening with a visible inner wall here. A recessed insert or patterned cover could produce the same outline. In contrast, the green oval bearing writing on scan 175 at (265,255,560,400) looks like a surface available to write on. That could be a lid, or the artist could simply have placed a label there. None shows a clearly detached cover, hinge or lifting knob. The coloured centres alone do not identify contents.
+
+## What can be associated with the writing?
+
+The columns lie along the left edge of plant and text blocks. Scan 175 pairs the first three with rows of several roots and the last with one large plant. On scan 180 the leftmost panel has multiple plant drawings and lines of writing without a corresponding column. The third object in the middle panel borders running text above the large plant as well as the plant's upper edge. Alignment alone cannot assign each inscription to a single plant. The most useful next comparison is to keep the writing on the two levels of the upper f102v object separate and check each against the neighbouring plant labels and running lines. This identifies places to compare. It does not yet yield a reading.

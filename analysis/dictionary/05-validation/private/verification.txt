@@ -1,0 +1,5 @@
+Full-frame tile footprint and two page records per scan 32 scans 136 tiles
+Verified source, orientation and selection references. All source identity checks passed.
+Regions 329 Counter({'inspected': 233, 'unresolved': 89, 'obscured': 7})
+Geometry {'round trips': 1645, 'orthogonal samples': 990, 'ring samples': 30, 'seams': 6, 'clipped arc round trips': 6}
+Selected by stratum, rule, quarantine Counter({('ordinary', 'secondary', False): 20, ('ordinary', 'first', False): 19, ('layout', 'first', False): 10, ('layout', 'secondary', False): 8, ('ordinary', 'first', True): 5, ('layout', 'curve', False): 2})

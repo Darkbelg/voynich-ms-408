@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testing the f8v forecast · MS 408</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;padding:24px;margin:auto;background:#faf9f4;color:#1b3337;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}a{color:#155b63;text-underline-offset:3px}
+nav,.controls,.line,.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{justify-content:space-between;font-size:14px}h1{font:normal clamp(27px,4.2vw,43px)/1.1 Georgia,serif;margin:18px 0 8px}p{margin:8px 0 16px}button,input{color:inherit;font:inherit}button{background:white;border:1px solid #aebdb9;border-radius:4px;padding:6px 11px;cursor:pointer}button[aria-pressed=true]{background:#164f57;color:white;border-color:#164f57}button:hover{border-color:#164f57}
+.controls{font-size:14px}.line{margin:12px 0 18px;font-size:14px}input{width:7em;padding:4px 6px;border:1px solid #aebdb9;border-radius:4px}output{color:#15494e;font-weight:650;font-size:20px;margin-left:auto}
+.legend{font-size:13px;border-top:1px solid #c9d1ca;padding:10px 0;gap:16px}.legend i{display:inline-block;width:12px;height:10px;margin-right:5px}.axis,.year{display:grid;grid-template-columns:58px 1fr 54px;align-items:center;font-size:13px}.axis{color:#526367;margin-bottom:4px}.axis div{display:flex;justify-content:space-between}.axis span:last-child{text-align:right}.year{width:100%;padding:0 0 0 0;height:22px;border:none;gap:0;border-radius:0;text-align:left;background:none}
+.year:hover,.year[aria-pressed=true]{background:#dee7e2;color:#132b2c}.year[aria-pressed=true] b{text-decoration:underline;text-underline-offset:2px}.year svg{width:100%;height:100%;display:block}.year span{text-align:right;padding-right:2px}
+.miss{color:#9e3719;font-weight:bold}.batch{margin-top:5px}#detail{border-top:1px solid #c9d1ca;margin-top:12px;padding-top:12px;font-size:14px}#detail p{margin:4px 0}details{font-size:14px;margin-top:12px}summary{cursor:pointer}table{border-collapse:collapse;width:100%;margin-top:8px}td,th{text-align:left;border-bottom:1px solid #d6d6c6;padding:4px}tr.hit{background:#ffebcb}footer{margin-top:20px;color:#516469;font-size:13px}
+@media(max-width:670px){body{padding:14px}.axis div span:nth-child(even){display:none}.axis,.year{grid-template-columns:42px 1fr 40px}.year{height:25px}output{width:100%;font-size:17px}.controls button{font-size:13px}.legend{gap:7px}nav{font-size:12px}}
+</style>
+<nav><strong>MS 408 &nbsp; / &nbsp; Folio 8v</strong><span><a href="README.md">Research note</a> &nbsp; <a href="years.csv">Year totals</a> &nbsp; <a href="sources.csv">Sources</a></span></nav>
+<h1>Which years fit the forecast?</h1>
+<p>Each row shows the eligible start dates in one of Christine Blackburn’s 19 test years. A year passes if the Sun falls in the chosen range on at least one of those dates.</p>
+<div class="controls">
+<button data-band="0,40">Forecast &nbsp; 0°–40°</button>
+<button data-band="19,38">Reported &nbsp; 19°–38°</button>
+<button data-band="19.07,38.29">Tightest fit &nbsp; 19.07°–38.29°</button>
+<button data-band="270,310">Second choice &nbsp; 270°–310°</button>
+</div>
+<div class="line"><label>From <input type="number" step="0.01" min="0" max="359.99" id="a" value="0"> °</label><label>to <input type="number" step="0.01" min="0" max="360" id="b" value="40"> °</label><output id="result" aria-live="polite"></output></div>
+<div class="legend"><span><i style="background:#b8491b"></i>In range</span><span><i style="background:#55939a"></i>Other eligible dates</span><span><i style="background:#f9dfb9"></i>Selected range</span><span>Sun’s longitude, starting at the March equinox</span></div>
+<div class="axis"><span>Year</span><div id="ticks"></div><span>Hits</span></div>
+<div id="chart"></div>
+<div id="detail"></div>
+<details><summary id="summary"></summary><table><thead><tr><th>Julian date</th><th>Sun</th><th>Row</th><th>In range</th></tr></thead><tbody id="records"></tbody></table></details>
+<footer>Select a year to inspect the dates in the source workbook. Both endpoints count. If the second value is lower, the range wraps through 0°. Each tick represents one day and may overlap its neighbour. Only the solar longitude test is shown. <a href="originals/mTA4UUxk5LA.webm#t=1237">Watch the forecast offline</a> or <a href="https://youtu.be/mTA4UUxk5LA?t=1237">on YouTube</a>.</footer>
+<script src="dates.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+let focusYear=1416;
+const deg=x=>(x/100).toFixed(2)+'°';
+const presets=document.querySelectorAll('[data-band]');
+for(let i=0;i<=360;i+=45)$('ticks').innerHTML+='<span>'+i+'°</span>';
+function draw(){
+ const a=Math.round(100*$('a').valueAsNumber),b=Math.round(100*$('b').valueAsNumber);
+ if(!Number.isFinite(a+b)||!$('a').checkValidity()||!$('b').checkValidity()){
+  $('result').textContent='Use 0° to 360° and up to two decimals.';return;
+ }
+ const match=x=>a<=b?x>=a&&x<=b:x>=a||x<=b;
+ presets.forEach(p=>p.setAttribute('aria-pressed',p.dataset.band===[a/100,b/100].join(',')));
+ let years=0,hits=0,prev=0;
+ const shade=(l,r)=>'<rect x="'+l+'" width="'+Math.max(1,r-l)+'" height="22" fill="#f9dfb9"/>';
+ const range=a<=b?shade(a,b):shade(a,36000)+shade(0,b);
+ const grid=Array.from({length:9},(_,i)=>'M'+4500*i+' 0v22').join('');
+ const rows=[];
+ for(const [year,[file,dates]] of Object.entries(runs)){
+  const inside=dates.filter(([x])=>match(x));
+  years+=+(inside.length>0);hits+=inside.length;
+  const row=document.createElement('button');
+  row.className='year'+(prev&&year-prev>1?' batch':'');prev=+year;
+  row.dataset.year=year;
+  row.setAttribute('aria-pressed',+year===focusYear);
+  const marks=ok=>dates.filter(([x])=>match(x)===ok).map(([x])=>'M'+x+' 4v14').join('');
+  row.innerHTML='<b>'+year+'</b><svg aria-hidden="true" viewBox="0 0 36000 22" preserveAspectRatio="none">'+range+'<path stroke="#d7ddda" stroke-width="42" d="'+grid+'"/><path stroke="#55939a" stroke-width="108" d="'+marks(false)+'"/><path stroke="#b8491b" stroke-width="108" d="'+marks(true)+'"/></svg><span class="'+(inside.length?'':'miss')+'">'+inside.length+'</span>';
+  row.setAttribute('aria-label',year+', '+inside.length+' matching dates out of '+dates.length);
+  row.onclick=()=>{focusYear=+year;draw();document.querySelector('[data-year="'+year+'"]').focus({preventScroll:true})};
+  rows.push(row);
+ }
+ $('chart').replaceChildren(...rows);
+ $('result').textContent=years+' of 19 years · '+hits.toLocaleString('en-US')+' of 3,327 dates';
+ const [file,dates]=runs[focusYear];
+ const inside=dates.filter(([x])=>match(x));
+ const sorted=dates.slice().sort((x,y)=>Math.min((a-x[0]+36000)%36000,(x[0]-b+36000)%36000)-Math.min((a-y[0]+36000)%36000,(y[0]-b+36000)%36000));
+ const [lon,row,day]=inside.length?inside[0]:sorted[0];
+ $('detail').innerHTML='<b>'+focusYear+'</b> &nbsp; '+inside.length+' of '+dates.length+' eligible dates in range. '+(inside.length?'First match':'Nearest date')+' on '+day+' at <strong>'+deg(lon)+'</strong>. See <a href="originals/'+file+'">Window Dates, row '+row+'</a>.';
+ $('summary').textContent='Inspect all '+dates.length+' eligible dates in '+focusYear;
+ $('records').innerHTML=dates.map(([x,r,d])=>'<tr class="'+(match(x)?'hit':'')+'"><td>'+d+'</td><td>'+deg(x)+'</td><td>'+r+'</td><td>'+(match(x)?'Yes':'')+'</td></tr>').join('');
+}
+presets.forEach(p=>p.onclick=()=>{[$('a').value,$('b').value]=p.dataset.band.split(',');draw()});
+$('a').oninput=$('b').oninput=draw;draw();
+</script>
+</html>

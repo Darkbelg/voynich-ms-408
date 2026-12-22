@@ -1,0 +1,5 @@
+# Can the interval recover an open reading?
+
+Holding back all 36 scans used in the three new photographic samples, apply two guesses to the site immediately following two cups. If its right interval measures at least 20 px, try G75. If that interval measures at most 6 px and the next site is G75, try G64. Leave other cases alone. Count only complete firm examples to score guesses, regardless of earlier editorial divisions. Compare the next sign alone and the interval alone, and group different book variants under the same base. Retain the usual reserve separately. We looked at the list of open sites and intervals before specifying these guesses. None of their disputed readings is a training answer.
+
+Check predicted open sites against the photograph with independent readers. Do not use the apparent height of the hidden form to classify it. The interval still uses the assigned box, so the test cannot establish missing signs on a completely blank area. An accurate guess could capture letter order, shape or spelling without adding a word boundary. Check whether a spaced alternative improves reading the next group.

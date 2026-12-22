@@ -1,0 +1,19 @@
+card,key,base,base_result,rest,rest_result
+P01,Borago,Anchusa=41 Borago=41 Symphytum=38,tie,Borago=89 Anchusa=70 Symphytum=56,win
+P04,Papaver,Papaver=67 Adonis=52 Anemone=46,win,Papaver=95 Adonis=55 Anemone=48,win
+P07,Aloe,Sempervivum=62 Aloe=61 Agave=58,loss,Aloe=91 Agave=79 Sempervivum=38,win
+P08,Convallaria,Convallaria=71 Polygonatum=68 Leucojum=32,win,Convallaria=92 Polygonatum=56 Leucojum=49,win
+P12,Mentha,Mentha=76 Urtica=73 Melissa=53,win,Urtica=78 Melissa=76 Mentha=74,loss
+P19,Alchemilla,Alchemilla=66 Sanicula=61 Geranium=55,win,Alchemilla=86 Sanicula=77 Geranium=55,win
+P26,Achillea,Conium=68 Daucus=66 Achillea=36,loss,Achillea=86 Daucus=74 Conium=66,win
+P27,Symphytum,Symphytum=78 Borago=54 Digitalis=36,win,Symphytum=95 Borago=60 Digitalis=47,win
+P32,Bryonia,Bryonia=83 Dioscorea=79 Cucumis=17,win,Cucumis=85 Bryonia=72 Dioscorea=52,loss
+P33,Chelidonium,Chelidonium=74 Ranunculus=65 Brassica=43,win,Chelidonium=92 Brassica=76 Ranunculus=43,win
+P34,Fragaria,Potentilla=65 Fragaria=61 Rubus=50,loss,Fragaria=89 Rubus=78 Potentilla=65,win
+P36,Calendula,Bellis=73 Hieracium=66 Calendula=42,loss,Hieracium=80 Calendula=74 Bellis=52,loss
+P38,Calendula,Leontodon=65 Hieracium=64 Calendula=41,loss,Calendula=89 Hieracium=71 Leontodon=39,win
+P40,Sempervivum,Cynara=59 Sedum=54 Sempervivum=46,loss,Sempervivum=86 Sedum=69 Cynara=60,win
+P42,Centaurea,Cichorium=77 Centaurea=70 Nigella=64,loss,Centaurea=97 Cichorium=58 Nigella=20,win
+P43,,Paeonia=43 Solanum=42 Atropa=36,,Atropa=73 Solanum=57 Paeonia=56,
+P44,,Aloe=64 Digitalis=48 Phytolacca=41,,Aloe=63 Digitalis=40 Phytolacca=29,
+P45,,Aconitum=72 Dactylorhiza=53 Daucus=32,,Aconitum=73 Daucus=47 Dactylorhiza=17,

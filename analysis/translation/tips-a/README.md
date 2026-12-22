@@ -1,0 +1,26 @@
+# Four spoke ends on f69v
+
+[Inspect all four photographs](index.html) · [Independent observations before lookup](first-pass.md) · [All 22 ink locations, original boxes and alternatives](locations.tsv)
+
+**The flanking inscriptions 28 and 2 have closely similar openings. Their endings are different in the photograph.** The open hook is on 28, the clearer high eye on 2. Using the book's current assignments to count identical endings elsewhere would risk reversing this distinction. Neither similarity nor position gives us a meaning yet.
+
+I had read radial writing on the right panel of scan 124 and other passages elsewhere. This was my first reading of the left wheel of 126. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [labelled examples](../../dictionary/10-review/visual/reader-guide/key.png) and [close comparisons](../../dictionary/10-review/visual/reader-guide/variants.png) from the start. Only [photo coordinates](../../sky/scan-126/crops/coordinates.csv) from the earlier spoke work were used. I saved my observations before opening the book or consulting its locations.
+
+## What changes on comparison
+
+| Spoke and book link | What I would retain for the next comparison |
+|---|---|
+| [28 · 126078001–005](../../parallel/index.html#126/1/126078004) | The tall sign at 002 has a light left eye and an apparently closed right oval. At 004 I prefer G63 to the book’s G64. The fine rise meets the side of a projecting foot and the high tip turns left. I see no convincing lower lobe. The pocket at 005 is distinct. |
+| [1 · 126051001–005](../../parallel/index.html#126/1/126051005) | The book places G5 after three G296. The third low patch is also inside the G5 box. I cannot identify two more cups joined under a bar. A curl above the gap could mark a pair including 004, or rise from that third patch. The angle of the last downward stroke suggests G75 but is too faint to settle. Leave both grouping and attachment open. |
+| [2 · 126052001–005](../../parallel/index.html#126/1/126052004) | The tall sign again has a left eye, but I cannot see the right arch close at its base. The book has G57 then G63 at 004–005. The upper eye is above 004 with an apparent neck to the rounded patch below. A separate pocket at 005 descends on the right. I favour G64 touching G75. The low lobe may be open, which weakens that identification. A rise from the final foot that could be traced back to the eye would change it. |
+| [15 · 126065001–007](../../parallel/index.html#126/1/126065002) | At 001–003 I see two bodies, one with an extension up to the right, the next an arch. The book has two cups and a ring. The middle box covers the first extension and the left edge of the arch. A distinct foot under the extension would support a separate cup. I see no secure example here. The eye at 006 is a useful local comparison for 2, especially the weak closure below. The final pocket at 007 could be G57 or G75. |
+
+No assigned variant for either G3 in the book here. I would compare both as G3b on the left-tip criterion and preserve the difference on the right. The next test is to take further examples with clear right tails and ask whether the raised mark joins the preceding body or the tail itself. A shared opening on 28 and 2 remains usable even if these endings stay open. No word boundaries, translations or book changes follow.
+
+## Sources and checks
+
+Yale University Library, Beinecke MS 408, item 1006199, ordinary colour [TIFF in the project](../../../images/126_69v_and_70r_1006199.tif) and [Yale original](https://collections.library.yale.edu/download/tiff/1006199). [Scan index](../../../index.csv) entry 126, [source register](../../dictionary/10-review/corpus/sources.csv) entry 126, retrieved and checked 2026-12-18, archive-01 ms408-033.tar.zst. Source SHA-256 `b2b8d89abc9175743a74f265eb06f36210e3c610e4adf733cb13083b13cc369c`. [Checksums](checksums.sha256) include the guide, source, book inputs, first observations and generated files.
+
+All coordinates are original pixels from upper left. The four unrotated PNG extracts are 560 by 560, from (1458,955), (1554,835), (1670,915) and (1813,2008) respectively. The viewer turns each extract for the close view. The original book boxes remain axis-aligned in the source photograph. In the location table, initial comparisons describe the nearest visible forms. They do not imply a one-to-one mapping.
+
+Run `python3 analysis/translation/tips-a/compare.py` from the repository root with vips and Node available. The [script](compare.py) checks the source, frozen notes and the [book inventory](../../parallel/inventory.cjs) against current [locations](../../dictionary/10-review/visual/symbols/current/locations.tsv), [runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv), [held cases](../../dictionary/10-review/visual/symbols/current/held.tsv) and [outside positions](../../parallel/outside.csv). G13 is whole. None of the 22 has a recorded alias, split, variant, tentative assignment or open status. The display uses [MS 408 Forms](../../font/forms.css). From this directory use `sha256sum --check checksums.sha256` for the recorded snapshot.

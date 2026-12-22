@@ -1,0 +1,17 @@
+mode	attachment	rarity	labels	pairs	bands	scans	pairs_both_recur_anywhere	pairs_both_in_mapped_prose	own	own_reverse	same_panel_other	other_panels	any_reverse
+strict	clear	scarce	76	83	20	9	19	1	0	0	0	0	0
+strict	clear	all	84	104	22	10	25	1	0	0	0	0	0
+strict	wider	scarce	123	170	33	10	31	3	0	0	0	0	0
+strict	wider	all	139	224	34	10	52	7	0	0	0	1	2
+window	clear	scarce	53	39	16	9	7	1	0	0	0	0	0
+window	clear	all	84	104	22	10	52	11	1	1	0	1	1
+window	wider	scarce	89	82	29	10	16	2	0	0	0	0	0
+window	wider	all	139	224	34	10	112	36	2	1	0	6	6
+stem	clear	scarce	38	18	9	6	5	0	0	0	0	0	0
+stem	clear	all	70	73	17	8	45	6	0	1	1	0	3
+stem	wider	scarce	59	38	18	9	9	0	0	0	0	0	0
+stem	wider	all	118	166	30	9	113	36	2	3	1	13	19
+G3_pooled	clear	scarce	70	66	20	9	14	1	0	0	0	0	0
+G3_pooled	clear	all	84	104	22	10	33	2	0	0	0	0	0
+G3_pooled	wider	scarce	115	143	33	10	30	5	0	0	0	0	0
+G3_pooled	wider	all	139	224	34	10	71	12	1	0	0	1	3

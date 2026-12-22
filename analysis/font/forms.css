@@ -1,0 +1,9 @@
+/* Only dictionary keys and their left-tip modifiers use this face. */
+@font-face {
+  font-family: "MS 408 Forms";
+  src: url("MS408Forms.ttf") format("truetype");
+  font-display: block;
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+2081-2082,U+2227,U+2295,U+2297,U+229E,U+22A0,U+25A0-25A1,U+25A3,U+25A5,U+25A8-25A9,U+25B2-25B3,U+25B7,U+25BC-25BD,U+25C6-25C9,U+25CC-25D0,U+25E2-25E4,U+25E9,U+25EB-25EC,U+2605,U+2680-2682,U+271A,U+2726-2727;
+}

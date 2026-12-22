@@ -1,0 +1,229 @@
+term	slot	rule	bands	scope	expect	found	predicted	hits	missing	extra	errors	locations
+May	B	primary	all	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+May	B	primary	inner	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+May	B	primary	firm	all nine	Taurus		0	0			0	
+May	B	primary	both rams	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+May	B	primary	captions too	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+May	B	primary	embedded	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+May	A	primary	all	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+May	A	primary	inner	all nine	Taurus	Pisces Taurus Gemini Virgo	0	0		Pisces Gemini Virgo	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+May	A	primary	firm	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+May	A	primary	both rams	all nine	Taurus	Pisces Taurus Gemini Cancer Virgo	0	0		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+May	A	primary	captions too	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+May	A	primary	embedded	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+neck	B	primary	all	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+neck	B	cupping too	all	all nine	Aries Taurus	Taurus	1	0	Aries		1	13003501 13007703
+neck	B	primary	inner	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+neck	B	cupping too	inner	all nine	Aries Taurus	Taurus	1	0	Aries		1	13003501 13007703
+neck	B	primary	firm	all nine	Taurus		0	0			0	
+neck	B	cupping too	firm	all nine	Aries Taurus		1	0	Aries		1	
+neck	B	primary	both rams	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+neck	B	cupping too	both rams	all nine	Aries Taurus	Taurus	1	0	Aries		1	13003501 13007703
+neck	B	primary	captions too	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+neck	B	cupping too	captions too	all nine	Aries Taurus	Taurus	1	0	Aries		1	13003501 13007703
+neck	B	primary	embedded	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+neck	B	cupping too	embedded	all nine	Aries Taurus	Taurus	1	0	Aries		1	13003501 13007703
+neck	A	primary	all	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+neck	A	cupping too	all	all nine	Aries Taurus	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+neck	A	primary	inner	all nine	Taurus	Pisces Taurus Gemini Virgo	0	0		Pisces Gemini Virgo	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+neck	A	cupping too	inner	all nine	Aries Taurus	Pisces Taurus Gemini Virgo	1	0	Aries	Pisces Gemini Virgo	4	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+neck	A	primary	firm	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+neck	A	cupping too	firm	all nine	Aries Taurus	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Gemini Cancer Virgo	4	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+neck	A	primary	both rams	all nine	Taurus	Pisces Taurus Gemini Cancer Virgo	0	0		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+neck	A	cupping too	both rams	all nine	Aries Taurus	Pisces Taurus Gemini Cancer Virgo	1	0	Aries	Pisces Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+neck	A	primary	captions too	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+neck	A	cupping too	captions too	all nine	Aries Taurus	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+neck	A	primary	embedded	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+neck	A	cupping too	embedded	all nine	Aries Taurus	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+throat	B	primary	all	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+throat	B	primary	inner	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+throat	B	primary	firm	all nine	Taurus		0	0			0	
+throat	B	primary	both rams	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+throat	B	primary	captions too	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+throat	B	primary	embedded	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+throat	A	primary	all	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+throat	A	primary	inner	all nine	Taurus	Pisces Taurus Gemini Virgo	0	0		Pisces Gemini Virgo	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+throat	A	primary	firm	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+throat	A	primary	both rams	all nine	Taurus	Pisces Taurus Gemini Cancer Virgo	0	0		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+throat	A	primary	captions too	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+throat	A	primary	embedded	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+planting	B	primary	all	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+planting	B	sowing too	all	all nine	Taurus Virgo	Taurus	1	0	Virgo		1	13003501 13007703
+planting	B	primary	inner	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+planting	B	sowing too	inner	all nine	Taurus Virgo	Taurus	1	0	Virgo		1	13003501 13007703
+planting	B	primary	firm	all nine	Taurus		0	0			0	
+planting	B	sowing too	firm	all nine	Taurus Virgo		1	0	Virgo		1	
+planting	B	primary	both rams	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+planting	B	sowing too	both rams	all nine	Taurus Virgo	Taurus	1	0	Virgo		1	13003501 13007703
+planting	B	primary	captions too	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+planting	B	sowing too	captions too	all nine	Taurus Virgo	Taurus	1	0	Virgo		1	13003501 13007703
+planting	B	primary	embedded	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+planting	B	sowing too	embedded	all nine	Taurus Virgo	Taurus	1	0	Virgo		1	13003501 13007703
+planting	A	primary	all	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+planting	A	sowing too	all	all nine	Taurus Virgo	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Aries Gemini Cancer	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+planting	A	primary	inner	all nine	Taurus	Pisces Taurus Gemini Virgo	0	0		Pisces Gemini Virgo	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+planting	A	sowing too	inner	all nine	Taurus Virgo	Pisces Taurus Gemini Virgo	1	1		Pisces Gemini	2	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+planting	A	primary	firm	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+planting	A	sowing too	firm	all nine	Taurus Virgo	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Aries Gemini Cancer	4	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+planting	A	primary	both rams	all nine	Taurus	Pisces Taurus Gemini Cancer Virgo	0	0		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+planting	A	sowing too	both rams	all nine	Taurus Virgo	Pisces Taurus Gemini Cancer Virgo	1	1		Pisces Gemini Cancer	3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+planting	A	primary	captions too	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+planting	A	sowing too	captions too	all nine	Taurus Virgo	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Aries Gemini Cancer	4	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+planting	A	primary	embedded	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+planting	A	sowing too	embedded	all nine	Taurus Virgo	Pisces Aries Taurus Gemini Cancer Virgo	1	1		Pisces Aries Gemini Cancer	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Moon	B	primary	all	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Taurus	9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	13003501 13007703
+Moon	B	literal Luna in either paragraph	all	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Taurus	8	0	Pisces Aries Gemini Cancer Leo Virgo Scorpio Sagittarius		8	13003501 13007703
+Moon	B	literal Luna in body list	all	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Taurus	7	0	Pisces Aries Gemini Cancer Virgo Scorpio Sagittarius		7	13003501 13007703
+Moon	B	literal Luna in advice	all	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Taurus	5	0	Cancer Leo Virgo Scorpio Sagittarius		5	13003501 13007703
+Moon	B	house, exaltation, fall	all	all nine	Taurus Cancer Scorpio	Taurus	2	0	Cancer Scorpio		2	13003501 13007703
+Moon	B	primary	inner	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Taurus	9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	13003501 13007703
+Moon	B	literal Luna in either paragraph	inner	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Taurus	8	0	Pisces Aries Gemini Cancer Leo Virgo Scorpio Sagittarius		8	13003501 13007703
+Moon	B	literal Luna in body list	inner	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Taurus	7	0	Pisces Aries Gemini Cancer Virgo Scorpio Sagittarius		7	13003501 13007703
+Moon	B	literal Luna in advice	inner	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Taurus	5	0	Cancer Leo Virgo Scorpio Sagittarius		5	13003501 13007703
+Moon	B	house, exaltation, fall	inner	all nine	Taurus Cancer Scorpio	Taurus	2	0	Cancer Scorpio		2	13003501 13007703
+Moon	B	primary	firm	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	
+Moon	B	literal Luna in either paragraph	firm	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius		8	0	Pisces Aries Gemini Cancer Leo Virgo Scorpio Sagittarius		8	
+Moon	B	literal Luna in body list	firm	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius		7	0	Pisces Aries Gemini Cancer Virgo Scorpio Sagittarius		7	
+Moon	B	literal Luna in advice	firm	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius		5	0	Cancer Leo Virgo Scorpio Sagittarius		5	
+Moon	B	house, exaltation, fall	firm	all nine	Taurus Cancer Scorpio		2	0	Cancer Scorpio		2	
+Moon	B	primary	both rams	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Taurus	9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	13003501 13007703
+Moon	B	literal Luna in either paragraph	both rams	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Taurus	8	0	Pisces Aries Gemini Cancer Leo Virgo Scorpio Sagittarius		8	13003501 13007703
+Moon	B	literal Luna in body list	both rams	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Taurus	7	0	Pisces Aries Gemini Cancer Virgo Scorpio Sagittarius		7	13003501 13007703
+Moon	B	literal Luna in advice	both rams	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Taurus	5	0	Cancer Leo Virgo Scorpio Sagittarius		5	13003501 13007703
+Moon	B	house, exaltation, fall	both rams	all nine	Taurus Cancer Scorpio	Taurus	2	0	Cancer Scorpio		2	13003501 13007703
+Moon	B	primary	captions too	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Taurus	9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	13003501 13007703
+Moon	B	literal Luna in either paragraph	captions too	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Taurus	8	0	Pisces Aries Gemini Cancer Leo Virgo Scorpio Sagittarius		8	13003501 13007703
+Moon	B	literal Luna in body list	captions too	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Taurus	7	0	Pisces Aries Gemini Cancer Virgo Scorpio Sagittarius		7	13003501 13007703
+Moon	B	literal Luna in advice	captions too	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Taurus	5	0	Cancer Leo Virgo Scorpio Sagittarius		5	13003501 13007703
+Moon	B	house, exaltation, fall	captions too	all nine	Taurus Cancer Scorpio	Taurus	2	0	Cancer Scorpio		2	13003501 13007703
+Moon	B	primary	embedded	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Taurus	9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9	13003501 13007703
+Moon	B	literal Luna in either paragraph	embedded	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Taurus	8	0	Pisces Aries Gemini Cancer Leo Virgo Scorpio Sagittarius		8	13003501 13007703
+Moon	B	literal Luna in body list	embedded	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Taurus	7	0	Pisces Aries Gemini Cancer Virgo Scorpio Sagittarius		7	13003501 13007703
+Moon	B	literal Luna in advice	embedded	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Taurus	5	0	Cancer Leo Virgo Scorpio Sagittarius		5	13003501 13007703
+Moon	B	house, exaltation, fall	embedded	all nine	Taurus Cancer Scorpio	Taurus	2	0	Cancer Scorpio		2	13003501 13007703
+Moon	A	primary	all	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	9	5	Leo Libra Scorpio Sagittarius		4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in either paragraph	all	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	8	5	Leo Scorpio Sagittarius		3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in body list	all	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	7	5	Scorpio Sagittarius		2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in advice	all	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	2	Leo Scorpio Sagittarius	Pisces Aries Gemini	6	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	house, exaltation, fall	all	all nine	Taurus Cancer Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	2	1	Scorpio	Pisces Aries Gemini Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	primary	inner	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Pisces Taurus Gemini Virgo	9	3	Aries Cancer Leo Libra Scorpio Sagittarius		6	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Moon	A	literal Luna in either paragraph	inner	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Pisces Taurus Gemini Virgo	8	3	Aries Cancer Leo Scorpio Sagittarius		5	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Moon	A	literal Luna in body list	inner	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Pisces Taurus Gemini Virgo	7	3	Aries Cancer Scorpio Sagittarius		4	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Moon	A	literal Luna in advice	inner	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Pisces Taurus Gemini Virgo	5	1	Cancer Leo Scorpio Sagittarius	Pisces Gemini	6	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Moon	A	house, exaltation, fall	inner	all nine	Taurus Cancer Scorpio	Pisces Taurus Gemini Virgo	2	0	Cancer Scorpio	Pisces Gemini Virgo	5	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Moon	A	primary	firm	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	9	5	Leo Libra Scorpio Sagittarius		4	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in either paragraph	firm	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	8	5	Leo Scorpio Sagittarius		3	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in body list	firm	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	7	5	Scorpio Sagittarius		2	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in advice	firm	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	2	Leo Scorpio Sagittarius	Pisces Aries Gemini	6	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Moon	A	house, exaltation, fall	firm	all nine	Taurus Cancer Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	2	1	Scorpio	Pisces Aries Gemini Virgo	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Moon	A	primary	both rams	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Pisces Taurus Gemini Cancer Virgo	9	4	Aries Leo Libra Scorpio Sagittarius		5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in either paragraph	both rams	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Pisces Taurus Gemini Cancer Virgo	8	4	Aries Leo Scorpio Sagittarius		4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in body list	both rams	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Pisces Taurus Gemini Cancer Virgo	7	4	Aries Scorpio Sagittarius		3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in advice	both rams	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Pisces Taurus Gemini Cancer Virgo	5	2	Leo Scorpio Sagittarius	Pisces Gemini	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	house, exaltation, fall	both rams	all nine	Taurus Cancer Scorpio	Pisces Taurus Gemini Cancer Virgo	2	1	Scorpio	Pisces Gemini Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Moon	A	primary	captions too	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	9	5	Leo Libra Scorpio Sagittarius		4	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Moon	A	literal Luna in either paragraph	captions too	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	8	5	Leo Scorpio Sagittarius		3	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Moon	A	literal Luna in body list	captions too	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	7	5	Scorpio Sagittarius		2	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Moon	A	literal Luna in advice	captions too	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	2	Leo Scorpio Sagittarius	Pisces Aries Gemini	6	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Moon	A	house, exaltation, fall	captions too	all nine	Taurus Cancer Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	2	1	Scorpio	Pisces Aries Gemini Virgo	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Moon	A	primary	embedded	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	9	5	Leo Libra Scorpio Sagittarius		4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in either paragraph	embedded	all nine	Pisces Aries Taurus Gemini Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	8	5	Leo Scorpio Sagittarius		3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in body list	embedded	all nine	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	7	5	Scorpio Sagittarius		2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Moon	A	literal Luna in advice	embedded	all nine	Taurus Cancer Leo Virgo Scorpio Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	2	Leo Scorpio Sagittarius	Pisces Aries Gemini	6	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Moon	A	house, exaltation, fall	embedded	all nine	Taurus Cancer Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	2	1	Scorpio	Pisces Aries Gemini Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+favourable	B	primary	all	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	primary	all	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	without corrected Aries	all	all nine	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	without corrected Aries	all	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	primary	inner	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	primary	inner	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	without corrected Aries	inner	all nine	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	without corrected Aries	inner	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	primary	firm	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius		5	0	Pisces Aries Cancer Virgo Sagittarius		5	
+favourable	B	primary	firm	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius		5	0	Pisces Aries Cancer Virgo Sagittarius		5	
+favourable	B	without corrected Aries	firm	all nine	Pisces Taurus Cancer Virgo Sagittarius		4	0	Pisces Cancer Virgo Sagittarius		4	
+favourable	B	without corrected Aries	firm	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius		4	0	Pisces Cancer Virgo Sagittarius		4	
+favourable	B	primary	both rams	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	primary	both rams	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	without corrected Aries	both rams	all nine	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	without corrected Aries	both rams	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	primary	captions too	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	primary	captions too	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	without corrected Aries	captions too	all nine	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	without corrected Aries	captions too	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	primary	embedded	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	primary	embedded	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Taurus	5	0	Pisces Aries Cancer Virgo Sagittarius		5	13003501 13007703
+favourable	B	without corrected Aries	embedded	all nine	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	B	without corrected Aries	embedded	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Taurus	4	0	Pisces Cancer Virgo Sagittarius		4	13003501 13007703
+favourable	A	primary	all	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius	Gemini	2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	primary	all	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius		1	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	all	all nine	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries Gemini	3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	all	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries	2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	primary	inner	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Virgo	5	2	Aries Cancer Sagittarius	Gemini	4	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+favourable	A	primary	inner	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Virgo	5	2	Aries Cancer Sagittarius		3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+favourable	A	without corrected Aries	inner	all nine	Pisces Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Virgo	4	2	Cancer Sagittarius	Gemini	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+favourable	A	without corrected Aries	inner	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Virgo	4	2	Cancer Sagittarius		2	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+favourable	A	primary	firm	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius	Gemini	2	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+favourable	A	primary	firm	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius		1	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	firm	all nine	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries Gemini	3	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	firm	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries	2	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+favourable	A	primary	both rams	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Cancer Virgo	5	3	Aries Sagittarius	Gemini	3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	primary	both rams	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Cancer Virgo	5	3	Aries Sagittarius		2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	both rams	all nine	Pisces Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Cancer Virgo	4	3	Sagittarius	Gemini	2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	both rams	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Pisces Taurus Gemini Cancer Virgo	4	3	Sagittarius		1	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+favourable	A	primary	captions too	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius	Gemini	2	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+favourable	A	primary	captions too	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius		1	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+favourable	A	without corrected Aries	captions too	all nine	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries Gemini	3	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+favourable	A	without corrected Aries	captions too	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries	2	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+favourable	A	primary	embedded	all nine	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius	Gemini	2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+favourable	A	primary	embedded	omit silent Gemini and Libra	Pisces Aries Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	5	4	Sagittarius		1	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	embedded	all nine	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries Gemini	3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+favourable	A	without corrected Aries	embedded	omit silent Gemini and Libra	Pisces Taurus Cancer Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Sagittarius	Aries	2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Venus	B	primary	all	all nine	Taurus Libra	Taurus	1	0	Libra		1	13003501 13007703
+Venus	B	primary	inner	all nine	Taurus Libra	Taurus	1	0	Libra		1	13003501 13007703
+Venus	B	primary	firm	all nine	Taurus Libra		1	0	Libra		1	
+Venus	B	primary	both rams	all nine	Taurus Libra	Taurus	1	0	Libra		1	13003501 13007703
+Venus	B	primary	captions too	all nine	Taurus Libra	Taurus	1	0	Libra		1	13003501 13007703
+Venus	B	primary	embedded	all nine	Taurus Libra	Taurus	1	0	Libra		1	13003501 13007703
+Venus	A	primary	all	all nine	Taurus Libra	Pisces Aries Taurus Gemini Cancer Virgo	1	0	Libra	Pisces Aries Gemini Cancer Virgo	6	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Venus	A	primary	inner	all nine	Taurus Libra	Pisces Taurus Gemini Virgo	1	0	Libra	Pisces Gemini Virgo	4	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Venus	A	primary	firm	all nine	Taurus Libra	Pisces Aries Taurus Gemini Cancer Virgo	1	0	Libra	Pisces Aries Gemini Cancer Virgo	6	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Venus	A	primary	both rams	all nine	Taurus Libra	Pisces Taurus Gemini Cancer Virgo	1	0	Libra	Pisces Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Venus	A	primary	captions too	all nine	Taurus Libra	Pisces Aries Taurus Gemini Cancer Virgo	1	0	Libra	Pisces Aries Gemini Cancer Virgo	6	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Venus	A	primary	embedded	all nine	Taurus Libra	Pisces Aries Taurus Gemini Cancer Virgo	1	0	Libra	Pisces Aries Gemini Cancer Virgo	6	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+cold	B	primary	all	all nine	Pisces Taurus Cancer Virgo Scorpio	Taurus	4	0	Pisces Cancer Virgo Scorpio		4	13003501 13007703
+cold	B	primary	inner	all nine	Pisces Taurus Cancer Virgo Scorpio	Taurus	4	0	Pisces Cancer Virgo Scorpio		4	13003501 13007703
+cold	B	primary	firm	all nine	Pisces Taurus Cancer Virgo Scorpio		4	0	Pisces Cancer Virgo Scorpio		4	
+cold	B	primary	both rams	all nine	Pisces Taurus Cancer Virgo Scorpio	Taurus	4	0	Pisces Cancer Virgo Scorpio		4	13003501 13007703
+cold	B	primary	captions too	all nine	Pisces Taurus Cancer Virgo Scorpio	Taurus	4	0	Pisces Cancer Virgo Scorpio		4	13003501 13007703
+cold	B	primary	embedded	all nine	Pisces Taurus Cancer Virgo Scorpio	Taurus	4	0	Pisces Cancer Virgo Scorpio		4	13003501 13007703
+cold	A	primary	all	all nine	Pisces Taurus Cancer Virgo Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Scorpio	Aries Gemini	3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+cold	A	primary	inner	all nine	Pisces Taurus Cancer Virgo Scorpio	Pisces Taurus Gemini Virgo	4	2	Cancer Scorpio	Gemini	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+cold	A	primary	firm	all nine	Pisces Taurus Cancer Virgo Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Scorpio	Aries Gemini	3	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+cold	A	primary	both rams	all nine	Pisces Taurus Cancer Virgo Scorpio	Pisces Taurus Gemini Cancer Virgo	4	3	Scorpio	Gemini	2	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+cold	A	primary	captions too	all nine	Pisces Taurus Cancer Virgo Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Scorpio	Aries Gemini	3	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+cold	A	primary	embedded	all nine	Pisces Taurus Cancer Virgo Scorpio	Pisces Aries Taurus Gemini Cancer Virgo	4	3	Scorpio	Aries Gemini	3	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+dry	B	primary	all	all nine	Aries Taurus Leo Virgo Sagittarius	Taurus	4	0	Aries Leo Virgo Sagittarius		4	13003501 13007703
+dry	B	primary	inner	all nine	Aries Taurus Leo Virgo Sagittarius	Taurus	4	0	Aries Leo Virgo Sagittarius		4	13003501 13007703
+dry	B	primary	firm	all nine	Aries Taurus Leo Virgo Sagittarius		4	0	Aries Leo Virgo Sagittarius		4	
+dry	B	primary	both rams	all nine	Aries Taurus Leo Virgo Sagittarius	Taurus	4	0	Aries Leo Virgo Sagittarius		4	13003501 13007703
+dry	B	primary	captions too	all nine	Aries Taurus Leo Virgo Sagittarius	Taurus	4	0	Aries Leo Virgo Sagittarius		4	13003501 13007703
+dry	B	primary	embedded	all nine	Aries Taurus Leo Virgo Sagittarius	Taurus	4	0	Aries Leo Virgo Sagittarius		4	13003501 13007703
+dry	A	primary	all	all nine	Aries Taurus Leo Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	2	Leo Sagittarius	Pisces Gemini Cancer	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+dry	A	primary	inner	all nine	Aries Taurus Leo Virgo Sagittarius	Pisces Taurus Gemini Virgo	4	1	Aries Leo Sagittarius	Pisces Gemini	5	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+dry	A	primary	firm	all nine	Aries Taurus Leo Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	2	Leo Sagittarius	Pisces Gemini Cancer	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+dry	A	primary	both rams	all nine	Aries Taurus Leo Virgo Sagittarius	Pisces Taurus Gemini Cancer Virgo	4	1	Aries Leo Sagittarius	Pisces Gemini Cancer	6	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+dry	A	primary	captions too	all nine	Aries Taurus Leo Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	2	Leo Sagittarius	Pisces Gemini Cancer	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+dry	A	primary	embedded	all nine	Aries Taurus Leo Virgo Sagittarius	Pisces Aries Taurus Gemini Cancer Virgo	4	2	Leo Sagittarius	Pisces Gemini Cancer	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401
+Taurus	B	primary	all	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+Taurus	B	primary	inner	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+Taurus	B	primary	firm	all nine	Taurus		0	0			0	
+Taurus	B	primary	both rams	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+Taurus	B	primary	captions too	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+Taurus	B	primary	embedded	all nine	Taurus	Taurus	0	0			0	13003501 13007703
+Taurus	A	primary	all	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Taurus	A	primary	inner	all nine	Taurus	Pisces Taurus Gemini Virgo	0	0		Pisces Gemini Virgo	3	12702401 12702602 13003301 13003402 13007702 13013901 13115401
+Taurus	A	primary	firm	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702602 12800902 13003301 13004506 13005901 13006102 13011602 13013901 13018002 13115401
+Taurus	A	primary	both rams	all nine	Taurus	Pisces Taurus Gemini Cancer Virgo	0	0		Pisces Gemini Cancer Virgo	4	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13018002 13115401
+Taurus	A	primary	captions too	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13001301 13003301 13003402 13004506 13005201 13005801 13005901 13006102 13007702 13009101 13011602 13013901 13016801 13018002 13115401
+Taurus	A	primary	embedded	all nine	Taurus	Pisces Aries Taurus Gemini Cancer Virgo	0	0		Pisces Aries Gemini Cancer Virgo	5	12702401 12702602 12800902 13003301 13003402 13004506 13005801 13005901 13006101 13006102 13007702 13008903 13009101 13011602 13013901 13018002 13115401

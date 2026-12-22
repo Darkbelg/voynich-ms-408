@@ -1,0 +1,9 @@
+# Do the two endings go together?
+
+17 December 2026. Recorded before the separate check. This tests the suggestion from [f80r](../../line-context/repetition/index.html#upper) that a change in one group may accompany a change in its neighbour. On two adjacent rows the two endings turn up together or both have a narrow crossing. On [f104v](../../line-context/repetition/index.html#switch) the outside openings changed while the order of the endings persisted.
+
+If neighbouring groups that share a beginning also share their finish, after a point, small oval, tall pair and rising foot I predict another rising foot on the next such beginning. After open cups ending down I predict cups ending down, after a round and a narrow crossing I predict a round and crossing. A stacked loop before a curl matters. A simple downcurl does not satisfy a prediction of a stack followed by a curl. Preserve variations in caps, closures and slants.
+
+On Yale scans 41, 85, 140, 153, 191 and 202, look within the first eight lines of the first main block. Stop at a new block. Take the first consecutive pair of point–oval–paired upright constructions on a single row with no intervening ink or illustration, scanning visually from top to bottom and left to right. Keep doubtful cases and record absence. No substitution of later examples or other leaves. Paired uprights must be adjacent to their small oval, with no low bridge cutting across the pair. Ask two readers separately to record endings, without supplying the prediction. The pages were examined in the older survey. This is a new selection rule on known material, not a held-out manuscript.
+
+A counterexample defeats a compulsory pairing. A shared finish alone cannot tell whether there is grammatical agreement, repeated content, neighbouring imitation or a common way of writing an ending. A small visual check cannot establish a tendency from the proportion of matches.

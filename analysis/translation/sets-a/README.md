@@ -1,0 +1,32 @@
+# Which counts can be paired with short passages?
+
+**Start with the eight radial inscriptions on the right of f68v.** Their divisions continue into the drawing. The outside of f69r gives the best repeated contrast of two against three. Neither observation establishes that a passage mentions the count. The repeated objects could simply fill available space.
+
+I examined ordinary colour scans 121–126 in order, opening the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../dictionary/10-review/visual/reader-guide/variants.png) from the start. I selected by placement alone, without consulting target readings, transcribing or assigning meanings. The specific request to count the f69r ends followed the initial survey. Coordinates are approximate original pixels from upper left. All angles run clockwise from the top of the image. Numbering is for inspection only.
+
+## Three usable arrangements
+
+* **124 right, f68v.** On the [panel](right124.jpg), follow an outer separator to a point on the scalloped outline. Dots continue inward beside the blue. Between this dotted line and the next, count the **tiny** stars on the clockwise side of blue. Check [north](top124.jpg), [southeast](se124.jpg) and [west](west124.jpg). The 16 spaces alternate large stars and writing. Starting at the first inscription clockwise from the top, the eight counts are **4, 5, 6, 7, 5–6, 5, 4, 4**. At [6713, 1914](bottom124.jpg), short arms meet dark ink under the curved tip. I lean toward a sixth star. The eight intervening large-star spaces start at the top and have **7, 7, 8, 9, 9, 8, 7, 8** large stars and **3, 4, 6, 6, 7, 5, 5, 4** tiny ones respectively. The scalloped line separates each outer field from the inner row, so a connection is an inference. See [field centres and tips](wedges124.tsv) and [tiny stars](small124.tsv), about (6854, 1698). Compare the two widely separated fives in spaces 4 and 12 with the three fours. The six and seven have few replicates.
+* **125, f69r.** [Sixteen divisions of the perimeter](whole125.jpg) meet **45 oval ends**. Starting just left of top, the first five spans give **3, 2, 3, 2, 2**. Span 3 fits three ends in a narrower angle than either neighbouring two. Among the 12 spans with a preferred single count there are four twos and eight threes. [End 15](se125.jpg) belongs to 6 or 7, giving 3+3 or 2+4. [End 39](nw125.jpg) belongs to 14 or 15, giving 4+3 or 3+4. Count each once. Divider 15 also meets writing and may cross an inscription. Divider 1 meets the far edge of 45, which I keep in 16. Some strokes fade at the writing. See [spans](arcs125.tsv), [dividers](dividers125.tsv) and [ends](ends125.tsv), about (1230, 1750). Check the overlapping strips [N–E](125-q0.png), [E–S](125-q1.png), [S–W](125-q2.png), [W–N](125-q3.png).
+* **126 middle.** [Six rays](middle126.jpg) enclose six short passages. I count 58 alternating dotted and plain [arches](inner126.jpg). Reserving one arch at each tip, clockwise from the tip at (4114, 1474), gives **8, 11, 8, 8, 6, 11** intervening arches, including **4, 6, 4, 4, 3, 5** dotted ones. Tip 4 appears to reach a seam and [tip 6](tip126.jpg) is also close. If both fall on seams, restore arch 33 to space 3 and 49 to space 5, giving **8, 11, 9, 8, 7, 11**. Tip 5 approaches an edge of plain arch 42. The number of arches tracks arc length closely. See [tips and counts](wedges126.tsv), [arch positions](arches126.tsv), about (4067, 1723).
+
+## Side of the writing unresolved
+
+* **122 right, f67v.** [17 radial lines](right122.jpg) separate 39 stars. From the line just left of top, each space clockwise to the next has **2, 2, 2, 3, 2, 1, 2, 2, 2, 2, 3, 4, 2, 2, 3, 3, 2**. Check [one](east.jpg) and [four](sw.jpg). The [spot near the northwest frame](speck.jpg) lacks clear arms. Either bordering line could go with a count. Keep the choice of side fixed across all 17. There are only 12 [outer frames](boxes122.tsv). Projecting the frame ends inward about (3690, 1500) splits groups and leaves large gaps. The table flags stars within 3° of either edge as a sensitivity check. Frames 4 and 9 face the one and four clearly. See [line endpoints with both flanks](rays122.tsv) and [star centres](stars122.tsv).
+* **121.** [Left](left121.jpg), three single large stars near the top and nine pairs elsewhere alternate with writing. The triangular small-star fields extend toward the large stars. [Right](right121.jpg), one face per sector. I cannot delimit matching groups of outer hatching securely.
+* **123.** On the [right](right123.jpg), about (5930, 1800), I count 16 in the upper cluster, roughly 18 across the fold at right, 14 below and 11 at left. Writing flanks each cluster. [124 middle](middle124.jpg), about (4540, 1700), similarly has 9, 8, 9, 9 from the top. Individual stars with adjacent writing complicate both. Elsewhere I found no clearer varied series.
+
+## Sources and reproduction
+
+[Yale University Library, Beinecke MS 408](../../../index.csv). The [source register](sources.tsv) records verified SHA-256 checksums, image dimensions, inspection date and original URLs. Retrieval dates were absent from the source index.
+
+| Scan and overview | Local original | Yale TIFF |
+| --- | --- | --- |
+| [121](121.jpg) | [67r](../../../images/121_67r_1006194.tif) | [1006194](https://collections.library.yale.edu/download/tiff/1006194) |
+| [122](122.jpg) | [67v](../../../images/122_67v_1006195.tif) | [1006195](https://collections.library.yale.edu/download/tiff/1006195) |
+| [123](123.jpg) | [68r](../../../images/123_68r_1006196.tif) | [1006196](https://collections.library.yale.edu/download/tiff/1006196) |
+| [124](124.jpg) | [68v](../../../images/124_68v_1006197.tif) | [1006197](https://collections.library.yale.edu/download/tiff/1006197) |
+| [125](125.jpg) | [69r](../../../images/125_69r_1006198.tif) | [1006198](https://collections.library.yale.edu/download/tiff/1006198) |
+| [126](126.jpg) | [69v and 70r](../../../images/126_69v_and_70r_1006199.tif) | [1006199](https://collections.library.yale.edu/download/tiff/1006199) |
+
+Run `python3 evidence.py`, `python3 crops.py`, `python3 ring.py`, then each `map*.py` here with Python 3 and Pillow. The strips use nearest pixels for navigation. The maps convert hand observations to original coordinates. Printed precision does not imply exact stroke boundaries.

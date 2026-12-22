@@ -1,0 +1,7 @@
+mode	variants	shared	B	C	D	reserve_B	reserve_C	reserve_D	near_triples	partitions	three_roles	at_least_observed
+index	strict	9	0	1	0	0	0	0	0	90	0	90
+trial	strict	9	0	1	0	0	0	0	0	90	0	90
+line	strict	122	4	9	3	0	5	1	0	90	40	80
+index	pooled	9	0	1	0	0	0	0	0	90	0	90
+trial	pooled	9	0	1	0	0	0	0	0	90	0	90
+line	pooled	142	7	13	3	3	8	1	0	90	48	48

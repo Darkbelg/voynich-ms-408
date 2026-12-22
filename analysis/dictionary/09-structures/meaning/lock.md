@@ -1,0 +1,11 @@
+# Development comparison · 18 December 2026
+
+[Seed observations](seed.md) precede this choice. No readable comparison detail on 136 opened yet. Single reader, aware of source and prediction. No claim of blind confirmation.
+
+Try the narrow reading that the repeated pair of figure captions on 134 is a portable sequence in a table of stages. An explicit calendar of gestation using that sequence at pictured bodies would make it useful to find the repeated pair in the crowded upper band on 136, and find the sequence cited beside it. A general astrological list might instead share a way of forming captions without repeating a particular ordered series. Treat the stages reading as a testable special case only. A positive match alone would not identify pregnancy or a lunar interval.
+
+Target every detached run in the upper illustrated band of 136, plus both nearest continuous lines above and both below. Keep ambiguous gaps and figure assignments open. Score left-to-right physical neighbours only for description, permit mirrored order of runs in the test. Record each row separately.
+
+* Strict source pattern A from 134 middle two. Small oval then paired tall strokes with left head and right return and no clear crossbar, one low open arc, distinct oval, two-storey loop (upper bend may be open, note state), then a hanging return. No intervening strokes. Allow as substring in continuous lines, require full detached stretch for caption.
+* Look for adjacent A A and nearby third B (three low open arcs, oval, two-storey form, hanging return) on either side as stronger fingerprint. A single isolated A is weaker. Before counting infer no word divisions in the lines.
+* Compare the less specific ending E (at least one low open arc, distinct oval, two-storey form, hanging return), and the broadest rival D (a two-storey form directly alongside a hanging return, regardless of preceding shapes). Count by final hook in each continuous row and by matching right edge of detached stretches. Also record left-side small oval with adjacent pair of tall strokes in captions and anywhere in lines, irrespective of upper links. Common parts without A do not score as A. Record uncertainties apart. Unequal area and writing size make raw counts a check of specificity only.

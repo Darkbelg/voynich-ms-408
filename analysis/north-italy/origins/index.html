@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H 277 · Montpellier</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#23372f;background:#f7f4ec;font:16px/1.48 system-ui,sans-serif}
+main{display:grid;grid-template-columns:clamp(290px,26vw,395px) minmax(0,1fr);height:100vh;height:100dvh}
+aside{padding:1.55rem;overflow:auto}
+h1{font:normal 2.45rem/1.2 Georgia,serif;margin:.15em 0}
+h2,b{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;color:#865039}
+h2{margin:1.4rem 0 .4rem}
+p{margin:.5rem 0 1rem}
+a{color:#1b5948;text-decoration-thickness:1px;text-underline-offset:.19em}
+nav a{display:block;text-decoration:none;padding:.38em .6em;border-bottom:1px solid #d5dacd;font-size:.92em}
+nav a:hover,button:hover{background:#e2e8dd}
+nav a[aria-current]{background:#205642;color:white}
+footer{padding-top:.7rem;font-size:.78rem;color:#59665f}
+section{min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr);background:#243931}
+header{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;align-items:center;padding:.7rem;color:white}
+button,select{cursor:pointer;background:#fbfaf4;border:1px solid #938e76;color:#23372f;border-radius:.28rem;padding:.45rem .72rem;font:inherit}
+button:disabled{opacity:.55;cursor:default}
+header a{color:white;font-size:.85em;margin-left:.5rem}
+figure{margin:0;overflow:auto;overscroll-behavior:contain}
+img{display:block;max-height:100%;max-width:100%;margin:auto}
+img.zoom{width:var(--width);max-width:none;max-height:none}
+@media(max-width:760px){main{display:flex;flex-direction:column;height:auto}
+section{order:-1;height:78vh;height:78dvh;min-height:320px}
+aside{padding:1.1rem}header{font-size:.9em;padding:.6rem;gap:.34rem}button,select{padding:.37rem .53rem}}
+</style>
+<main>
+<aside>
+<b>Université de Montpellier</b>
+<h1>H 277</h1>
+<p>Herbs, planets and remedies in a physician’s collection. Follow <i>columbina</i> from the herbal to Taurus and Venus.</p>
+<nav aria-label="Selected passages">
+<h2>Compare one name</h2>
+<a href="#040">17v · Herbal synonyms</a>
+<a href="#069">32r · Aries and Taurus</a>
+<a href="#078">36v · Venus, seventh herb</a>
+<h2>Trace the sequence</h2>
+<a href="#009">2r · Betony and remedies</a>
+<a href="#029">12r · Two centauries</a>
+<a href="#066">30v · Lists of herbs</a>
+<a href="#067">31r · Letter of Thessalus</a>
+<a href="#068">31v · Hemlock</a>
+<a href="#070">32v · Gemini to Virgo</a>
+<a href="#071">33r · Scorpio and the Moon</a>
+<a href="#072">33v · Sagittarius to Aquarius</a>
+<a href="#073">34r · Pisces to the Sun</a>
+<a href="#074">34v · Peony and the Moon</a>
+<a href="#075">35r · Mars and Venus</a>
+<a href="#076">35v · Mercury and the ending</a>
+<a href="#077">36r · Seven herbs restart</a>
+<h2>Check other uses</h2>
+<a href="#130">62v · Conception</a>
+<a href="#132">63v · Bloodletting</a>
+<a href="#327">161r · Birth records</a>
+<a href="#329">162r · Fetal positions</a>
+<a href="#331">163r · Twins</a>
+</nav>
+<footer>
+<p><a href="findings.md">Research notes</a> · <a href="images.tsv">Image register</a> · <a href="https://folia.scdi-montpellier.fr/recherche-folia/583">Foli@</a></p>
+Public domain. Fourni par les Bibliothèques des Universités de Montpellier – Service de coopération documentaire interuniversitaire.
+</footer>
+</aside>
+<section aria-label="Manuscript viewer">
+<header>
+<button id="prev" title="Previous scan" aria-label="Previous scan">←</button>
+<select id="choose" aria-label="Select folio"></select>
+<button id="next" title="Next scan" aria-label="Next scan">→</button>
+<button id="out" aria-label="Zoom out">−</button>
+<button id="fit">Fit</button>
+<button id="plus" aria-label="Zoom in">+</button>
+<a id="file">Local JPG</a>
+<a id="remote">Original online</a>
+</header>
+<figure tabindex="0"><img id="photo" alt="Manuscript folio"></figure>
+</section>
+</main>
+<script src="pages.js"></script>
+<script>
+const byId=id=>document.getElementById(id);
+const select=byId('choose'),pic=byId('photo'),stage=pic.parentElement;
+const tag=n=>String(n).padStart(3,'0');
+let current=69,scale=0;
+pages.forEach(([folio],i)=>select.add(new Option((folio==='NP'?'Unnumbered':'f. '+folio)+' · '+tag(i+1),i+1)));
+function move(n){
+  if(n>=1&&n<=pages.length)location.hash=tag(n);
+}
+function zoom(step){
+  if(!step){scale=0;pic.classList.remove('zoom');return}
+  if(!pic.naturalWidth)return;
+  const x=(stage.scrollLeft+stage.clientWidth/2-pic.offsetLeft+stage.offsetLeft)/pic.clientWidth;
+  const y=(stage.scrollTop+stage.clientHeight/2)/pic.clientHeight;
+  scale=Math.max(.35,Math.min(4,(scale||pic.clientWidth/pic.naturalWidth)*step));
+  pic.style.setProperty('--width',Math.round(pic.naturalWidth*scale)+'px');
+  pic.classList.add('zoom');
+  stage.scrollLeft=x*pic.clientWidth-stage.clientWidth/2;
+  stage.scrollTop=y*pic.clientHeight-stage.clientHeight/2;
+}
+function show(){
+  const n=Number(location.hash.slice(1));
+  current=Number.isInteger(n)&&n>=1&&n<=pages.length?n:69;
+  const [folio,url]=pages[current-1],num=tag(current);
+  select.value=current;
+  byId('prev').disabled=current===1;
+  byId('next').disabled=current===pages.length;
+  byId('file').href='originals/h277/'+num+'.jpg';
+  byId('remote').href=url;
+  pic.alt=document.title='Montpellier H 277 · '+(folio==='NP'?'scan '+num:'f. '+folio);
+  pic.src=byId('file').href;
+  document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.hash==='#'+num));
+  stage.scrollTop=stage.scrollLeft=0;
+}
+byId('out').onclick=()=>zoom(.75);
+byId('plus').onclick=()=>zoom(4/3);
+byId('fit').onclick=()=>zoom(0);
+select.onchange=()=>move(+select.value);
+byId('prev').onclick=()=>move(current-1);
+byId('next').onclick=()=>move(current+1);
+window.addEventListener('keydown',e=>{
+  if(e.target===select||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+    e.preventDefault();move(current+(e.key==='ArrowRight'?1:-1));
+  }
+});
+window.addEventListener('hashchange',show);
+show();
+</script>
+</html>

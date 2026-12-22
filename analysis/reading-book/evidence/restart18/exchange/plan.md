@@ -1,0 +1,10 @@
+# Do two groups exchange places in the same surroundings?
+
+The lead on f15r was selected from book output. Test all available pairs across the manuscript using edition 17 book divisions and 15 px divisions separately. Preserve the full sign keys including expanded slants inside G13 at one site, tip variants and original positions. Count every pair of different rows on the same scan with assigned matching physical left and right neighbours, group lengths reversed and at least two sites in each group. Record the subset whose two groups are different and reverse exactly. Check single-site groups separately. Report separate results requiring agreement on cuts, clear gap at both centres, absence of earlier reading packets or masks, or no turns and interruptions. Record source roles, distances, boxes, exposures and locations.
+
+Two comparisons while holding the outer frame fixed for each question.
+
+1. Independently permute the first groups within a page by first length and the second groups by second length. Repeat restricting first draws to their own left neighbour, second draws to their own right neighbour. This tests the contribution of the actual pairings, retaining local frequency and one immediate outside transition in the restricted case.
+2. Keep the actual pairs together and exchange them among questions of the same scan and ordered length pair. This asks if actual pair reversals are specially concentrated in identical frames. Report how often the lead comparison can move. A frozen example gives no evidence either way.
+
+Compute expectations by enumerating the four donor pools for each exchangeable comparison, accounting for draws without replacement in the same pool. The units are questions about fixed intervals. These exchanges are controls for individual questions, not coherent rewritten pages. Counts are dependent through overlapping contexts. For frame-free results identify same-page alternatives without requiring the same neighbours. Compare repeated orders as a diagnostic. Check whether the wider neighbour groups really match or the lead is just one sign on either side.

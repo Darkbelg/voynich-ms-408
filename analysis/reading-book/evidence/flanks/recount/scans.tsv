@@ -1,0 +1,1505 @@
+sample	scan	widths	windows	pairs	win	tie	loss	all_unseen	score
+development	3	NNN	130	113	73	3	37	1	0.6592920353982301
+development	3	NNW	69	105	49	2	54	2	0.47619047619047616
+development	3	NWN	80	39	20	5	14	4	0.5769230769230769
+development	3	NWW	0	0	0	0	0	0	
+development	3	WNN	70	85	38	3	44	2	0.4647058823529412
+development	3	WNW	13	6	5	0	1	0	0.8333333333333334
+development	3	WWN	1	0	0	0	0	0	
+development	3	WWW	0	0	0	0	0	0	
+development	4	NNN	79	43	24	0	19	0	0.5581395348837209
+development	4	NNW	42	73	42	0	31	0	0.5753424657534246
+development	4	NWN	51	16	5	0	11	0	0.3125
+development	4	NWW	0	0	0	0	0	0	
+development	4	WNN	43	30	15	0	15	0	0.5
+development	4	WNW	5	0	0	0	0	0	
+development	4	WWN	0	0	0	0	0	0	
+development	4	WWW	0	0	0	0	0	0	
+development	5	NNN	81	37	26	1	10	0	0.7162162162162162
+development	5	NNW	37	37	35	0	2	0	0.9459459459459459
+development	5	NWN	45	23	9	1	13	1	0.41304347826086957
+development	5	NWW	1	0	0	0	0	0	
+development	5	WNN	32	8	4	0	4	0	0.5
+development	5	WNW	8	0	0	0	0	0	
+development	5	WWN	1	0	0	0	0	0	
+development	5	WWW	0	0	0	0	0	0	
+development	6	NNN	59	22	13	0	9	0	0.5909090909090909
+development	6	NNW	29	17	9	0	8	0	0.5294117647058824
+development	6	NWN	35	13	5	0	8	0	0.38461538461538464
+development	6	NWW	0	0	0	0	0	0	
+development	6	WNN	27	50	31	1	18	0	0.63
+development	6	WNW	5	0	0	0	0	0	
+development	6	WWN	0	0	0	0	0	0	
+development	6	WWW	0	0	0	0	0	0	
+development	7	NNN	156	209	129	1	79	0	0.6196172248803827
+development	7	NNW	62	107	37	3	67	0	0.3598130841121495
+development	7	NWN	62	10	4	1	5	0	0.45
+development	7	NWW	3	0	0	0	0	0	
+development	7	WNN	58	80	37	1	42	0	0.46875
+development	7	WNW	2	0	0	0	0	0	
+development	7	WWN	3	1	1	0	0	0	1.0
+development	7	WWW	0	0	0	0	0	0	
+development	8	NNN	103	81	52	0	29	0	0.6419753086419753
+development	8	NNW	46	57	27	1	29	0	0.4824561403508772
+development	8	NWN	48	11	5	0	6	0	0.45454545454545453
+development	8	NWW	0	0	0	0	0	0	
+development	8	WNN	45	46	10	2	34	0	0.2391304347826087
+development	8	WNW	3	0	0	0	0	0	
+development	8	WWN	1	0	0	0	0	0	
+development	8	WWW	0	0	0	0	0	0	
+development	9	NNN	90	43	19	2	22	1	0.46511627906976744
+development	9	NNW	25	12	10	0	2	0	0.8333333333333334
+development	9	NWN	29	3	1	0	2	0	0.3333333333333333
+development	9	NWW	0	0	0	0	0	0	
+development	9	WNN	24	5	2	0	3	0	0.4
+development	9	WNW	2	1	0	0	1	0	0.0
+development	9	WWN	0	0	0	0	0	0	
+development	9	WWW	0	0	0	0	0	0	
+development	10	NNN	114	113	71	0	42	0	0.6283185840707964
+development	10	NNW	37	32	18	1	13	0	0.578125
+development	10	NWN	48	21	7	1	13	1	0.35714285714285715
+development	10	NWW	0	0	0	0	0	0	
+development	10	WNN	41	17	11	0	6	0	0.6470588235294118
+development	10	WNW	8	2	2	0	0	0	1.0
+development	10	WWN	0	0	0	0	0	0	
+development	10	WWW	0	0	0	0	0	0	
+development	11	NNN	73	40	19	1	20	0	0.4875
+development	11	NNW	28	11	2	1	8	1	0.22727272727272727
+development	11	NWN	36	12	7	0	5	0	0.5833333333333334
+development	11	NWW	0	0	0	0	0	0	
+development	11	WNN	27	11	6	0	5	0	0.5454545454545454
+development	11	WNW	7	1	0	1	0	0	0.5
+development	11	WWN	0	0	0	0	0	0	
+development	11	WWW	0	0	0	0	0	0	
+extra	12	NNN	60	35	24	0	11	0	0.6857142857142857
+extra	12	NNW	24	25	9	0	16	0	0.36
+extra	12	NWN	28	3	0	0	3	0	0.0
+extra	12	NWW	1	0	0	0	0	0	
+extra	12	WNN	23	15	7	0	8	0	0.4666666666666667
+extra	12	WNW	5	3	3	0	0	0	1.0
+extra	12	WWN	1	0	0	0	0	0	
+extra	12	WWW	0	0	0	0	0	0	
+development	13	NNN	46	15	8	0	7	0	0.5333333333333333
+development	13	NNW	25	17	5	1	11	0	0.3235294117647059
+development	13	NWN	31	2	2	0	0	0	1.0
+development	13	NWW	3	0	0	0	0	0	
+development	13	WNN	25	19	5	0	14	0	0.2631578947368421
+development	13	WNW	4	0	0	0	0	0	
+development	13	WWN	4	0	0	0	0	0	
+development	13	WWW	0	0	0	0	0	0	
+development	14	NNN	114	95	44	2	49	0	0.47368421052631576
+development	14	NNW	45	52	26	1	25	0	0.5096153846153846
+development	14	NWN	49	22	18	0	4	0	0.8181818181818182
+development	14	NWW	2	1	0	1	0	1	0.5
+development	14	WNN	37	26	7	2	17	1	0.3076923076923077
+development	14	WNW	6	0	0	0	0	0	
+development	14	WWN	2	0	0	0	0	0	
+development	14	WWW	0	0	0	0	0	0	
+extra	15	NNN	79	60	44	2	14	0	0.75
+extra	15	NNW	36	30	25	0	5	0	0.8333333333333334
+extra	15	NWN	38	9	2	0	7	0	0.2222222222222222
+extra	15	NWW	1	0	0	0	0	0	
+extra	15	WNN	36	42	8	0	34	0	0.19047619047619047
+extra	15	WNW	3	0	0	0	0	0	
+extra	15	WWN	1	0	0	0	0	0	
+extra	15	WWW	0	0	0	0	0	0	
+development	16	NNN	124	152	87	0	65	0	0.5723684210526315
+development	16	NNW	32	13	6	0	7	0	0.46153846153846156
+development	16	NWN	39	14	4	0	10	0	0.2857142857142857
+development	16	NWW	0	0	0	0	0	0	
+development	16	WNN	33	11	5	0	6	0	0.45454545454545453
+development	16	WNW	5	0	0	0	0	0	
+development	16	WWN	0	0	0	0	0	0	
+development	16	WWW	0	0	0	0	0	0	
+development	17	NNN	100	85	51	0	34	0	0.6
+development	17	NNW	52	52	26	1	25	0	0.5096153846153846
+development	17	NWN	71	35	14	1	20	1	0.4142857142857143
+development	17	NWW	2	0	0	0	0	0	
+development	17	WNN	50	63	35	1	27	1	0.5634920634920635
+development	17	WNW	10	1	0	1	0	0	0.5
+development	17	WWN	2	0	0	0	0	0	
+development	17	WWW	0	0	0	0	0	0	
+extra	18	NNN	88	47	14	1	32	0	0.30851063829787234
+extra	18	NNW	52	68	47	0	21	0	0.6911764705882353
+extra	18	NWN	63	18	9	0	9	0	0.5
+extra	18	NWW	0	0	0	0	0	0	
+extra	18	WNN	48	41	15	0	26	0	0.36585365853658536
+extra	18	WNW	7	0	0	0	0	0	
+extra	18	WWN	0	0	0	0	0	0	
+extra	18	WWW	0	0	0	0	0	0	
+development	19	NNN	86	53	29	0	24	0	0.5471698113207547
+development	19	NNW	28	4	3	0	1	0	0.75
+development	19	NWN	35	4	2	1	1	0	0.625
+development	19	NWW	0	0	0	0	0	0	
+development	19	WNN	30	22	12	0	10	0	0.5454545454545454
+development	19	WNW	3	0	0	0	0	0	
+development	19	WWN	0	0	0	0	0	0	
+development	19	WWW	0	0	0	0	0	0	
+development	20	NNN	96	58	31	0	27	0	0.5344827586206896
+development	20	NNW	29	19	8	2	9	0	0.47368421052631576
+development	20	NWN	33	6	3	0	3	0	0.5
+development	20	NWW	0	0	0	0	0	0	
+development	20	WNN	27	15	4	0	11	0	0.26666666666666666
+development	20	WNW	3	0	0	0	0	0	
+development	20	WWN	0	0	0	0	0	0	
+development	20	WWW	0	0	0	0	0	0	
+development	21	NNN	110	64	39	0	25	0	0.609375
+development	21	NNW	41	77	38	1	38	0	0.5
+development	21	NWN	51	10	7	0	3	0	0.7
+development	21	NWW	0	0	0	0	0	0	
+development	21	WNN	37	32	12	0	20	0	0.375
+development	21	WNW	10	1	1	0	0	0	1.0
+development	21	WWN	0	0	0	0	0	0	
+development	21	WWW	0	0	0	0	0	0	
+development	22	NNN	77	27	21	0	6	0	0.7777777777777778
+development	22	NNW	21	14	3	0	11	0	0.21428571428571427
+development	22	NWN	30	1	1	0	0	0	1.0
+development	22	NWW	0	0	0	0	0	0	
+development	22	WNN	20	5	3	0	2	0	0.6
+development	22	WNW	8	8	4	2	2	0	0.625
+development	22	WWN	0	0	0	0	0	0	
+development	22	WWW	0	0	0	0	0	0	
+development	23	NNN	56	30	12	0	18	0	0.4
+development	23	NNW	25	11	4	0	7	0	0.36363636363636365
+development	23	NWN	33	9	4	1	4	0	0.5
+development	23	NWW	0	0	0	0	0	0	
+development	23	WNN	24	2	2	0	0	0	1.0
+development	23	WNW	9	2	1	1	0	1	0.75
+development	23	WWN	0	0	0	0	0	0	
+development	23	WWW	0	0	0	0	0	0	
+development	24	NNN	74	33	17	2	14	1	0.5454545454545454
+development	24	NNW	20	15	6	1	8	0	0.43333333333333335
+development	24	NWN	21	9	1	0	8	0	0.1111111111111111
+development	24	NWW	0	0	0	0	0	0	
+development	24	WNN	20	1	1	0	0	0	1.0
+development	24	WNW	1	0	0	0	0	0	
+development	24	WWN	0	0	0	0	0	0	
+development	24	WWW	0	0	0	0	0	0	
+development	25	NNN	97	71	26	0	45	0	0.36619718309859156
+development	25	NNW	40	51	34	0	17	0	0.6666666666666666
+development	25	NWN	44	3	2	0	1	0	0.6666666666666666
+development	25	NWW	0	0	0	0	0	0	
+development	25	WNN	40	16	14	0	2	0	0.875
+development	25	WNW	4	0	0	0	0	0	
+development	25	WWN	0	0	0	0	0	0	
+development	25	WWW	0	0	0	0	0	0	
+development	26	NNN	54	21	6	0	15	0	0.2857142857142857
+development	26	NNW	26	13	10	0	3	0	0.7692307692307693
+development	26	NWN	33	2	0	0	2	0	0.0
+development	26	NWW	0	0	0	0	0	0	
+development	26	WNN	28	25	8	0	17	0	0.32
+development	26	WNW	5	0	0	0	0	0	
+development	26	WWN	0	0	0	0	0	0	
+development	26	WWW	0	0	0	0	0	0	
+development	27	NNN	86	61	31	0	30	0	0.5081967213114754
+development	27	NNW	36	21	15	0	6	0	0.7142857142857143
+development	27	NWN	43	7	4	0	3	0	0.5714285714285714
+development	27	NWW	1	0	0	0	0	0	
+development	27	WNN	33	9	7	0	2	0	0.7777777777777778
+development	27	WNW	8	2	0	0	2	0	0.0
+development	27	WWN	2	0	0	0	0	0	
+development	27	WWW	0	0	0	0	0	0	
+development	28	NNN	104	84	41	10	33	7	0.5476190476190477
+development	28	NNW	26	13	5	3	5	0	0.5
+development	28	NWN	32	21	13	0	8	0	0.6190476190476191
+development	28	NWW	1	0	0	0	0	0	
+development	28	WNN	27	9	5	0	4	0	0.5555555555555556
+development	28	WNW	7	0	0	0	0	0	
+development	28	WWN	1	0	0	0	0	0	
+development	28	WWW	0	0	0	0	0	0	
+development	29	NNN	88	64	23	2	39	0	0.375
+development	29	NNW	30	31	21	1	9	0	0.6935483870967742
+development	29	NWN	41	10	7	1	2	0	0.75
+development	29	NWW	0	0	0	0	0	0	
+development	29	WNN	32	7	3	0	4	0	0.42857142857142855
+development	29	WNW	4	0	0	0	0	0	
+development	29	WWN	0	0	0	0	0	0	
+development	29	WWW	0	0	0	0	0	0	
+development	30	NNN	94	67	44	0	23	0	0.6567164179104478
+development	30	NNW	23	20	14	0	6	0	0.7
+development	30	NWN	28	1	0	1	0	0	0.5
+development	30	NWW	0	0	0	0	0	0	
+development	30	WNN	22	24	14	0	10	0	0.5833333333333334
+development	30	WNW	4	0	0	0	0	0	
+development	30	WWN	0	0	0	0	0	0	
+development	30	WWW	0	0	0	0	0	0	
+development	31	NNN	113	94	53	4	37	0	0.5851063829787234
+development	31	NNW	35	31	14	0	17	0	0.45161290322580644
+development	31	NWN	38	17	8	3	6	0	0.5588235294117647
+development	31	NWW	0	0	0	0	0	0	
+development	31	WNN	33	9	5	0	4	0	0.5555555555555556
+development	31	WNW	4	0	0	0	0	0	
+development	31	WWN	0	0	0	0	0	0	
+development	31	WWW	0	0	0	0	0	0	
+development	32	NNN	71	42	15	0	27	0	0.35714285714285715
+development	32	NNW	32	9	2	0	7	0	0.2222222222222222
+development	32	NWN	33	18	12	0	6	0	0.6666666666666666
+development	32	NWW	1	0	0	0	0	0	
+development	32	WNN	33	27	11	0	16	0	0.4074074074074074
+development	32	WNW	1	0	0	0	0	0	
+development	32	WWN	1	0	0	0	0	0	
+development	32	WWW	0	0	0	0	0	0	
+development	33	NNN	67	34	16	1	17	0	0.4852941176470588
+development	33	NNW	43	49	24	2	23	1	0.5102040816326531
+development	33	NWN	43	6	5	0	1	0	0.8333333333333334
+development	33	NWW	0	0	0	0	0	0	
+development	33	WNN	34	21	8	0	13	0	0.38095238095238093
+development	33	WNW	3	0	0	0	0	0	
+development	33	WWN	0	0	0	0	0	0	
+development	33	WWW	0	0	0	0	0	0	
+development	34	NNN	136	143	98	0	45	0	0.6853146853146853
+development	34	NNW	73	256	126	2	128	0	0.49609375
+development	34	NWN	84	57	38	1	18	1	0.6754385964912281
+development	34	NWW	1	0	0	0	0	0	
+development	34	WNN	71	110	54	0	56	0	0.4909090909090909
+development	34	WNW	9	0	0	0	0	0	
+development	34	WWN	1	0	0	0	0	0	
+development	34	WWW	0	0	0	0	0	0	
+development	35	NNN	128	93	48	0	45	0	0.5161290322580645
+development	35	NNW	33	30	15	1	14	0	0.5166666666666667
+development	35	NWN	40	15	7	1	7	1	0.5
+development	35	NWW	0	0	0	0	0	0	
+development	35	WNN	35	15	6	0	9	0	0.4
+development	35	WNW	5	0	0	0	0	0	
+development	35	WWN	0	0	0	0	0	0	
+development	35	WWW	0	0	0	0	0	0	
+development	36	NNN	100	64	44	0	20	0	0.6875
+development	36	NNW	37	18	11	0	7	0	0.6111111111111112
+development	36	NWN	39	13	8	0	5	0	0.6153846153846154
+development	36	NWW	1	0	0	0	0	0	
+development	36	WNN	37	13	8	0	5	0	0.6153846153846154
+development	36	WNW	2	0	0	0	0	0	
+development	36	WWN	1	0	0	0	0	0	
+development	36	WWW	0	0	0	0	0	0	
+reserve	37	NNN	88	58	36	1	21	0	0.6293103448275862
+reserve	37	NNW	36	29	25	0	4	0	0.8620689655172413
+reserve	37	NWN	43	25	17	0	8	0	0.68
+reserve	37	NWW	0	0	0	0	0	0	
+reserve	37	WNN	34	20	14	0	6	0	0.7
+reserve	37	WNW	7	3	0	0	3	0	0.0
+reserve	37	WWN	0	0	0	0	0	0	
+reserve	37	WWW	0	0	0	0	0	0	
+reserve	38	NNN	90	87	45	1	41	0	0.5229885057471264
+reserve	38	NNW	28	18	8	2	8	2	0.5
+reserve	38	NWN	34	3	2	0	1	0	0.6666666666666666
+reserve	38	NWW	0	0	0	0	0	0	
+reserve	38	WNN	25	8	3	0	5	0	0.375
+reserve	38	WNW	5	7	5	0	2	0	0.7142857142857143
+reserve	38	WWN	0	0	0	0	0	0	
+reserve	38	WWW	0	0	0	0	0	0	
+reserve	39	NNN	136	209	126	0	83	0	0.6028708133971292
+reserve	39	NNW	52	63	29	0	34	0	0.4603174603174603
+reserve	39	NWN	55	14	6	0	8	0	0.42857142857142855
+reserve	39	NWW	0	0	0	0	0	0	
+reserve	39	WNN	51	72	38	0	34	0	0.5277777777777778
+reserve	39	WNW	5	2	2	0	0	0	1.0
+reserve	39	WWN	0	0	0	0	0	0	
+reserve	39	WWW	0	0	0	0	0	0	
+reserve	40	NNN	91	27	12	0	15	0	0.4444444444444444
+reserve	40	NNW	40	30	10	0	20	0	0.3333333333333333
+reserve	40	NWN	51	23	9	1	13	1	0.41304347826086957
+reserve	40	NWW	0	0	0	0	0	0	
+reserve	40	WNN	38	30	22	1	7	0	0.75
+reserve	40	WNW	11	3	1	0	2	0	0.3333333333333333
+reserve	40	WWN	0	0	0	0	0	0	
+reserve	40	WWW	0	0	0	0	0	0	
+development	41	NNN	130	162	81	0	81	0	0.5
+development	41	NNW	49	66	28	0	38	0	0.42424242424242425
+development	41	NWN	52	13	10	0	3	0	0.7692307692307693
+development	41	NWW	0	0	0	0	0	0	
+development	41	WNN	49	55	14	1	40	1	0.2636363636363636
+development	41	WNW	3	0	0	0	0	0	
+development	41	WWN	0	0	0	0	0	0	
+development	41	WWW	0	0	0	0	0	0	
+development	42	NNN	62	40	27	0	13	0	0.675
+development	42	NNW	29	21	10	0	11	0	0.47619047619047616
+development	42	NWN	36	0	0	0	0	0	
+development	42	NWW	0	0	0	0	0	0	
+development	42	WNN	28	16	9	0	7	0	0.5625
+development	42	WNW	4	2	0	0	2	0	0.0
+development	42	WWN	0	0	0	0	0	0	
+development	42	WWW	0	0	0	0	0	0	
+development	43	NNN	108	117	51	1	65	0	0.44017094017094016
+development	43	NNW	49	28	12	2	14	1	0.4642857142857143
+development	43	NWN	63	31	12	0	19	0	0.3870967741935484
+development	43	NWW	0	0	0	0	0	0	
+development	43	WNN	50	25	13	0	12	0	0.52
+development	43	WNW	11	14	3	1	10	1	0.25
+development	43	WWN	0	0	0	0	0	0	
+development	43	WWW	0	0	0	0	0	0	
+development	44	NNN	102	108	44	1	63	0	0.41203703703703703
+development	44	NNW	29	18	10	0	8	0	0.5555555555555556
+development	44	NWN	34	3	0	0	3	0	0.0
+development	44	NWW	0	0	0	0	0	0	
+development	44	WNN	27	17	5	1	11	0	0.3235294117647059
+development	44	WNW	4	1	0	0	1	0	0.0
+development	44	WWN	0	0	0	0	0	0	
+development	44	WWW	0	0	0	0	0	0	
+development	45	NNN	177	239	138	2	99	0	0.5815899581589958
+development	45	NNW	41	15	7	0	8	0	0.4666666666666667
+development	45	NWN	44	16	13	0	3	0	0.8125
+development	45	NWW	1	0	0	0	0	0	
+development	45	WNN	40	27	8	0	19	0	0.2962962962962963
+development	45	WNW	4	0	0	0	0	0	
+development	45	WWN	1	0	0	0	0	0	
+development	45	WWW	0	0	0	0	0	0	
+development	46	NNN	137	122	77	1	44	0	0.6352459016393442
+development	46	NNW	41	49	37	0	12	0	0.7551020408163265
+development	46	NWN	43	11	2	0	9	0	0.18181818181818182
+development	46	NWW	0	0	0	0	0	0	
+development	46	WNN	37	28	10	0	18	0	0.35714285714285715
+development	46	WNW	3	0	0	0	0	0	
+development	46	WWN	0	0	0	0	0	0	
+development	46	WWW	0	0	0	0	0	0	
+development	47	NNN	86	52	27	0	25	0	0.5192307692307693
+development	47	NNW	56	116	37	4	75	3	0.33620689655172414
+development	47	NWN	61	25	9	0	16	0	0.36
+development	47	NWW	3	1	0	1	0	0	0.5
+development	47	WNN	56	58	33	0	25	0	0.5689655172413793
+development	47	WNW	9	1	1	0	0	0	1.0
+development	47	WWN	3	0	0	0	0	0	
+development	47	WWW	0	0	0	0	0	0	
+development	48	NNN	86	55	26	0	29	0	0.4727272727272727
+development	48	NNW	47	39	17	0	22	0	0.4358974358974359
+development	48	NWN	48	18	5	4	9	1	0.3888888888888889
+development	48	NWW	0	0	0	0	0	0	
+development	48	WNN	40	29	22	1	6	0	0.7758620689655172
+development	48	WNW	6	3	0	2	1	2	0.3333333333333333
+development	48	WWN	0	0	0	0	0	0	
+development	48	WWW	0	0	0	0	0	0	
+development	49	NNN	43	9	1	0	8	0	0.1111111111111111
+development	49	NNW	23	3	2	0	1	0	0.6666666666666666
+development	49	NWN	30	3	0	0	3	0	0.0
+development	49	NWW	1	0	0	0	0	0	
+development	49	WNN	22	4	4	0	0	0	1.0
+development	49	WNW	10	3	0	0	3	0	0.0
+development	49	WWN	1	0	0	0	0	0	
+development	49	WWW	0	0	0	0	0	0	
+development	50	NNN	54	12	6	0	6	0	0.5
+development	50	NNW	27	19	11	0	8	0	0.5789473684210527
+development	50	NWN	40	7	6	0	1	0	0.8571428571428571
+development	50	NWW	1	0	0	0	0	0	
+development	50	WNN	26	5	0	0	5	0	0.0
+development	50	WNW	11	20	13	0	7	0	0.65
+development	50	WWN	1	0	0	0	0	0	
+development	50	WWW	1	0	0	0	0	0	
+development	51	NNN	118	204	146	1	57	0	0.7181372549019608
+development	51	NNW	34	16	7	0	9	0	0.4375
+development	51	NWN	36	8	8	0	0	0	1.0
+development	51	NWW	0	0	0	0	0	0	
+development	51	WNN	35	5	3	0	2	0	0.6
+development	51	WNW	2	0	0	0	0	0	
+development	51	WWN	0	0	0	0	0	0	
+development	51	WWW	0	0	0	0	0	0	
+development	52	NNN	134	213	122	1	90	0	0.5751173708920188
+development	52	NNW	49	74	16	0	58	0	0.21621621621621623
+development	52	NWN	45	3	3	0	0	0	1.0
+development	52	NWW	0	0	0	0	0	0	
+development	52	WNN	48	23	12	0	11	0	0.5217391304347826
+development	52	WNW	0	0	0	0	0	0	
+development	52	WWN	0	0	0	0	0	0	
+development	52	WWW	0	0	0	0	0	0	
+development	53	NNN	67	35	21	0	14	0	0.6
+development	53	NNW	40	45	38	0	7	0	0.8444444444444444
+development	53	NWN	50	40	14	1	25	0	0.3625
+development	53	NWW	0	0	0	0	0	0	
+development	53	WNN	38	21	8	0	13	0	0.38095238095238093
+development	53	WNW	7	1	1	0	0	0	1.0
+development	53	WWN	0	0	0	0	0	0	
+development	53	WWW	0	0	0	0	0	0	
+development	54	NNN	64	44	29	2	13	0	0.6818181818181818
+development	54	NNW	27	6	3	0	3	0	0.5
+development	54	NWN	30	10	4	0	6	0	0.4
+development	54	NWW	0	0	0	0	0	0	
+development	54	WNN	30	11	9	0	2	0	0.8181818181818182
+development	54	WNW	2	0	0	0	0	0	
+development	54	WWN	0	0	0	0	0	0	
+development	54	WWW	0	0	0	0	0	0	
+extra	55	NNN	102	78	45	0	33	0	0.5769230769230769
+extra	55	NNW	33	49	27	0	22	0	0.5510204081632653
+extra	55	NWN	35	3	0	0	3	0	0.0
+extra	55	NWW	0	0	0	0	0	0	
+extra	55	WNN	31	27	9	0	18	0	0.3333333333333333
+extra	55	WNW	1	0	0	0	0	0	
+extra	55	WWN	0	0	0	0	0	0	
+extra	55	WWW	0	0	0	0	0	0	
+development	56	NNN	73	26	20	0	6	0	0.7692307692307693
+development	56	NNW	31	27	15	0	12	0	0.5555555555555556
+development	56	NWN	40	14	5	0	9	0	0.35714285714285715
+development	56	NWW	0	0	0	0	0	0	
+development	56	WNN	33	14	7	0	7	0	0.5
+development	56	WNW	6	0	0	0	0	0	
+development	56	WWN	0	0	0	0	0	0	
+development	56	WWW	0	0	0	0	0	0	
+development	57	NNN	65	64	42	0	22	0	0.65625
+development	57	NNW	37	44	20	1	23	1	0.4659090909090909
+development	57	NWN	40	8	3	0	5	0	0.375
+development	57	NWW	1	0	0	0	0	0	
+development	57	WNN	35	29	21	0	8	0	0.7241379310344828
+development	57	WNW	3	0	0	0	0	0	
+development	57	WWN	1	0	0	0	0	0	
+development	57	WWW	0	0	0	0	0	0	
+extra	58	NNN	63	35	23	0	12	0	0.6571428571428571
+extra	58	NNW	35	24	15	0	9	0	0.625
+extra	58	NWN	46	7	3	0	4	0	0.42857142857142855
+extra	58	NWW	0	0	0	0	0	0	
+extra	58	WNN	34	20	9	1	10	0	0.475
+extra	58	WNW	7	1	1	0	0	0	1.0
+extra	58	WWN	0	0	0	0	0	0	
+extra	58	WWW	0	0	0	0	0	0	
+development	59	NNN	102	105	61	1	43	0	0.5857142857142857
+development	59	NNW	48	58	15	0	43	0	0.25862068965517243
+development	59	NWN	55	22	8	2	12	1	0.4090909090909091
+development	59	NWW	0	0	0	0	0	0	
+development	59	WNN	42	36	18	0	18	0	0.5
+development	59	WNW	9	0	0	0	0	0	
+development	59	WWN	0	0	0	0	0	0	
+development	59	WWW	0	0	0	0	0	0	
+development	60	NNN	74	52	32	0	20	0	0.6153846153846154
+development	60	NNW	32	30	14	0	16	0	0.4666666666666667
+development	60	NWN	46	11	9	0	2	0	0.8181818181818182
+development	60	NWW	0	0	0	0	0	0	
+development	60	WNN	34	22	15	0	7	0	0.6818181818181818
+development	60	WNW	10	4	2	0	2	0	0.5
+development	60	WWN	0	0	0	0	0	0	
+development	60	WWW	0	0	0	0	0	0	
+development	61	NNN	179	390	214	0	176	0	0.5487179487179488
+development	61	NNW	56	69	28	0	41	0	0.4057971014492754
+development	61	NWN	62	16	7	0	9	0	0.4375
+development	61	NWW	0	0	0	0	0	0	
+development	61	WNN	54	58	21	0	37	0	0.3620689655172414
+development	61	WNW	5	0	0	0	0	0	
+development	61	WWN	0	0	0	0	0	0	
+development	61	WWW	0	0	0	0	0	0	
+development	62	NNN	180	421	268	1	152	0	0.6377672209026128
+development	62	NNW	53	60	35	0	25	0	0.5833333333333334
+development	62	NWN	60	16	4	0	12	0	0.25
+development	62	NWW	2	0	0	0	0	0	
+development	62	WNN	54	96	62	0	34	0	0.6458333333333334
+development	62	WNW	5	1	0	0	1	0	0.0
+development	62	WWN	2	0	0	0	0	0	
+development	62	WWW	0	0	0	0	0	0	
+development	63	NNN	91	90	46	1	43	0	0.5166666666666667
+development	63	NNW	36	37	24	0	13	0	0.6486486486486487
+development	63	NWN	39	10	5	0	5	0	0.5
+development	63	NWW	0	0	0	0	0	0	
+development	63	WNN	27	7	4	0	3	0	0.5714285714285714
+development	63	WNW	4	0	0	0	0	0	
+development	63	WWN	0	0	0	0	0	0	
+development	63	WWW	0	0	0	0	0	0	
+extra	64	NNN	53	17	7	0	10	0	0.4117647058823529
+extra	64	NNW	31	14	7	0	7	0	0.5
+extra	64	NWN	47	15	5	1	9	0	0.36666666666666664
+extra	64	NWW	1	0	0	0	0	0	
+extra	64	WNN	29	15	3	1	11	1	0.23333333333333334
+extra	64	WNW	14	15	6	0	9	0	0.4
+extra	64	WWN	1	0	0	0	0	0	
+extra	64	WWW	0	0	0	0	0	0	
+development	65	NNN	115	87	55	2	30	0	0.6436781609195402
+development	65	NNW	40	68	41	1	26	1	0.6102941176470589
+development	65	NWN	43	9	5	0	4	0	0.5555555555555556
+development	65	NWW	1	0	0	0	0	0	
+development	65	WNN	41	33	19	0	14	0	0.5757575757575758
+development	65	WNW	3	0	0	0	0	0	
+development	65	WWN	1	0	0	0	0	0	
+development	65	WWW	0	0	0	0	0	0	
+development	66	NNN	128	108	64	2	42	0	0.6018518518518519
+development	66	NNW	42	101	49	0	52	0	0.48514851485148514
+development	66	NWN	42	25	9	0	16	0	0.36
+development	66	NWW	0	0	0	0	0	0	
+development	66	WNN	41	21	12	0	9	0	0.5714285714285714
+development	66	WNW	0	0	0	0	0	0	
+development	66	WWN	0	0	0	0	0	0	
+development	66	WWW	0	0	0	0	0	0	
+development	67	NNN	220	297	192	0	105	0	0.6464646464646465
+development	67	NNW	66	203	86	1	116	0	0.42610837438423643
+development	67	NWN	66	44	30	1	13	0	0.6931818181818182
+development	67	NWW	3	0	0	0	0	0	
+development	67	WNN	61	49	22	2	25	0	0.46938775510204084
+development	67	WNW	3	1	1	0	0	0	1.0
+development	67	WWN	3	0	0	0	0	0	
+development	67	WWW	0	0	0	0	0	0	
+development	68	NNN	195	235	129	0	106	0	0.548936170212766
+development	68	NNW	66	228	158	0	70	0	0.6929824561403509
+development	68	NWN	69	48	18	0	30	0	0.375
+development	68	NWW	1	0	0	0	0	0	
+development	68	WNN	64	73	36	0	37	0	0.4931506849315068
+development	68	WNW	4	0	0	0	0	0	
+development	68	WWN	1	0	0	0	0	0	
+development	68	WWW	1	0	0	0	0	0	
+development	69	NNN	89	68	45	1	22	0	0.6691176470588235
+development	69	NNW	35	14	8	2	4	1	0.6428571428571429
+development	69	NWN	42	10	4	5	1	0	0.65
+development	69	NWW	2	0	0	0	0	0	
+development	69	WNN	32	11	7	2	2	2	0.7272727272727273
+development	69	WNW	8	1	1	0	0	0	1.0
+development	69	WWN	2	0	0	0	0	0	
+development	69	WWW	0	0	0	0	0	0	
+development	70	NNN	96	89	63	1	25	1	0.7134831460674157
+development	70	NNW	32	15	11	0	4	0	0.7333333333333333
+development	70	NWN	39	14	9	0	5	0	0.6428571428571429
+development	70	NWW	1	0	0	0	0	0	
+development	70	WNN	31	16	11	0	5	0	0.6875
+development	70	WNW	7	3	2	0	1	0	0.6666666666666666
+development	70	WWN	1	0	0	0	0	0	
+development	70	WWW	1	0	0	0	0	0	
+development	71	NNN	88	55	28	1	26	0	0.5181818181818182
+development	71	NNW	18	2	1	0	1	0	0.5
+development	71	NWN	21	2	2	0	0	0	1.0
+development	71	NWW	0	0	0	0	0	0	
+development	71	WNN	19	7	4	0	3	0	0.5714285714285714
+development	71	WNW	2	0	0	0	0	0	
+development	71	WWN	0	0	0	0	0	0	
+development	71	WWW	0	0	0	0	0	0	
+extra	72	NNN	123	103	54	2	47	0	0.5339805825242718
+extra	72	NNW	20	4	3	0	1	0	0.75
+extra	72	NWN	27	3	2	0	1	0	0.6666666666666666
+extra	72	NWW	0	0	0	0	0	0	
+extra	72	WNN	21	11	6	0	5	0	0.5454545454545454
+extra	72	WNW	5	2	2	0	0	0	1.0
+extra	72	WWN	1	0	0	0	0	0	
+extra	72	WWW	0	0	0	0	0	0	
+reserve	73	NNN	84	62	43	0	19	0	0.6935483870967742
+reserve	73	NNW	34	43	25	0	18	0	0.5813953488372093
+reserve	73	NWN	39	5	3	0	2	0	0.6
+reserve	73	NWW	0	0	0	0	0	0	
+reserve	73	WNN	29	7	3	0	4	0	0.42857142857142855
+reserve	73	WNW	7	2	0	0	2	0	0.0
+reserve	73	WWN	0	0	0	0	0	0	
+reserve	73	WWW	0	0	0	0	0	0	
+reserve	74	NNN	150	127	60	1	66	0	0.4763779527559055
+reserve	74	NNW	24	28	12	0	16	0	0.42857142857142855
+reserve	74	NWN	31	2	0	0	2	0	0.0
+reserve	74	NWW	0	0	0	0	0	0	
+reserve	74	WNN	21	13	8	0	5	0	0.6153846153846154
+reserve	74	WNW	5	1	0	0	1	0	0.0
+reserve	74	WWN	0	0	0	0	0	0	
+reserve	74	WWW	0	0	0	0	0	0	
+reserve	75	NNN	26	8	4	0	4	0	0.5
+reserve	75	NNW	14	2	2	0	0	0	1.0
+reserve	75	NWN	17	0	0	0	0	0	
+reserve	75	NWW	1	0	0	0	0	0	
+reserve	75	WNN	14	12	6	0	6	0	0.5
+reserve	75	WNW	1	0	0	0	0	0	
+reserve	75	WWN	0	0	0	0	0	0	
+reserve	75	WWW	1	0	0	0	0	0	
+reserve	76	NNN	38	9	3	0	6	0	0.3333333333333333
+reserve	76	NNW	20	13	5	0	8	0	0.38461538461538464
+reserve	76	NWN	25	3	0	0	3	0	0.0
+reserve	76	NWW	3	0	0	0	0	0	
+reserve	76	WNN	20	6	4	0	2	0	0.6666666666666666
+reserve	76	WNW	3	0	0	0	0	0	
+reserve	76	WWN	4	0	0	0	0	0	
+reserve	76	WWW	1	0	0	0	0	0	
+development	77	NNN	250	331	199	5	127	1	0.6087613293051359
+development	77	NNW	83	242	128	7	107	0	0.5433884297520661
+development	77	NWN	91	62	34	1	27	0	0.5564516129032258
+development	77	NWW	2	0	0	0	0	0	
+development	77	WNN	84	87	45	0	42	0	0.5172413793103449
+development	77	WNW	7	1	1	0	0	0	1.0
+development	77	WWN	1	0	0	0	0	0	
+development	77	WWW	0	0	0	0	0	0	
+development	78	NNN	167	158	81	1	76	0	0.5158227848101266
+development	78	NNW	58	71	48	0	23	0	0.676056338028169
+development	78	NWN	58	29	12	0	17	0	0.41379310344827586
+development	78	NWW	6	3	2	0	1	0	0.6666666666666666
+development	78	WNN	60	85	45	0	40	0	0.5294117647058824
+development	78	WNW	4	1	0	1	0	1	0.5
+development	78	WWN	6	0	0	0	0	0	
+development	78	WWW	0	0	0	0	0	0	
+development	79	NNN	146	126	81	0	45	0	0.6428571428571429
+development	79	NNW	41	51	38	0	13	0	0.7450980392156863
+development	79	NWN	47	17	12	0	5	0	0.7058823529411765
+development	79	NWW	0	0	0	0	0	0	
+development	79	WNN	43	73	39	0	34	0	0.5342465753424658
+development	79	WNW	2	1	1	0	0	0	1.0
+development	79	WWN	0	0	0	0	0	0	
+development	79	WWW	0	0	0	0	0	0	
+development	80	NNN	176	208	126	0	82	0	0.6057692307692307
+development	80	NNW	45	15	9	0	6	0	0.6
+development	80	NWN	48	28	9	1	18	0	0.3392857142857143
+development	80	NWW	1	0	0	0	0	0	
+development	80	WNN	43	57	31	1	25	0	0.5526315789473685
+development	80	WNW	4	0	0	0	0	0	
+development	80	WWN	1	0	0	0	0	0	
+development	80	WWW	0	0	0	0	0	0	
+development	81	NNN	132	278	122	0	156	0	0.43884892086330934
+development	81	NNW	28	35	12	0	23	0	0.34285714285714286
+development	81	NWN	28	4	3	0	1	0	0.75
+development	81	NWW	0	0	0	0	0	0	
+development	81	WNN	28	6	1	0	5	0	0.16666666666666666
+development	81	WNW	0	0	0	0	0	0	
+development	81	WWN	0	0	0	0	0	0	
+development	81	WWW	0	0	0	0	0	0	
+development	82	NNN	133	154	109	0	45	0	0.7077922077922078
+development	82	NNW	31	53	21	0	32	0	0.39622641509433965
+development	82	NWN	36	12	3	0	9	0	0.25
+development	82	NWW	0	0	0	0	0	0	
+development	82	WNN	34	22	5	0	17	0	0.22727272727272727
+development	82	WNW	4	0	0	0	0	0	
+development	82	WWN	0	0	0	0	0	0	
+development	82	WWW	0	0	0	0	0	0	
+development	83	NNN	106	95	53	0	42	0	0.5578947368421052
+development	83	NNW	73	157	68	3	86	0	0.4426751592356688
+development	83	NWN	91	49	30	0	19	0	0.6122448979591837
+development	83	NWW	0	0	0	0	0	0	
+development	83	WNN	75	154	86	2	66	0	0.564935064935065
+development	83	WNW	15	3	3	0	0	0	1.0
+development	83	WWN	0	0	0	0	0	0	
+development	83	WWW	0	0	0	0	0	0	
+development	84	NNN	127	111	79	0	32	0	0.7117117117117117
+development	84	NNW	39	65	30	3	32	0	0.4846153846153846
+development	84	NWN	50	20	8	0	12	0	0.4
+development	84	NWW	1	0	0	0	0	0	
+development	84	WNN	43	43	24	0	19	0	0.5581395348837209
+development	84	WNW	5	0	0	0	0	0	
+development	84	WWN	1	0	0	0	0	0	
+development	84	WWW	0	0	0	0	0	0	
+development	85	NNN	319	595	322	0	273	0	0.5411764705882353
+development	85	NNW	57	419	147	1	271	0	0.3520286396181384
+development	85	NWN	60	43	22	1	20	0	0.5232558139534884
+development	85	NWW	0	0	0	0	0	0	
+development	85	WNN	68	42	18	0	24	0	0.42857142857142855
+development	85	WNW	3	0	0	0	0	0	
+development	85	WWN	0	0	0	0	0	0	
+development	85	WWW	0	0	0	0	0	0	
+development	86	NNN	307	779	507	1	271	0	0.6514762516046213
+development	86	NNW	66	250	118	0	132	0	0.472
+development	86	NWN	68	69	16	0	53	0	0.2318840579710145
+development	86	NWW	2	0	0	0	0	0	
+development	86	WNN	78	77	37	0	40	0	0.4805194805194805
+development	86	WNW	3	1	0	0	1	0	0.0
+development	86	WWN	2	0	0	0	0	0	
+development	86	WWW	0	0	0	0	0	0	
+extra	87	NNN	121	122	63	1	58	0	0.5204918032786885
+extra	87	NNW	36	21	12	0	9	0	0.5714285714285714
+extra	87	NWN	36	15	5	0	10	0	0.3333333333333333
+extra	87	NWW	0	0	0	0	0	0	
+extra	87	WNN	37	21	16	0	5	0	0.7619047619047619
+extra	87	WNW	1	0	0	0	0	0	
+extra	87	WWN	0	0	0	0	0	0	
+extra	87	WWW	0	0	0	0	0	0	
+development	88	NNN	109	111	68	2	41	0	0.6216216216216216
+development	88	NNW	46	44	26	0	18	0	0.5909090909090909
+development	88	NWN	58	18	11	1	6	0	0.6388888888888888
+development	88	NWW	0	0	0	0	0	0	
+development	88	WNN	39	11	6	0	5	0	0.5454545454545454
+development	88	WNW	11	0	0	0	0	0	
+development	88	WWN	0	0	0	0	0	0	
+development	88	WWW	0	0	0	0	0	0	
+development	89	NNN	84	33	21	1	11	0	0.6515151515151515
+development	89	NNW	50	55	35	1	19	0	0.6454545454545455
+development	89	NWN	62	18	8	0	10	0	0.4444444444444444
+development	89	NWW	1	0	0	0	0	0	
+development	89	WNN	50	61	29	0	32	0	0.47540983606557374
+development	89	WNW	12	5	2	1	2	0	0.5
+development	89	WWN	0	0	0	0	0	0	
+development	89	WWW	0	0	0	0	0	0	
+development	90	NNN	122	83	47	1	35	0	0.572289156626506
+development	90	NNW	17	2	2	0	0	0	1.0
+development	90	NWN	20	3	0	0	3	0	0.0
+development	90	NWW	0	0	0	0	0	0	
+development	90	WNN	17	9	4	0	5	0	0.4444444444444444
+development	90	WNW	4	1	1	0	0	0	1.0
+development	90	WWN	0	0	0	0	0	0	
+development	90	WWW	0	0	0	0	0	0	
+development	91	NNN	254	384	223	1	160	0	0.58203125
+development	91	NNW	88	306	130	3	173	1	0.4297385620915033
+development	91	NWN	97	118	83	0	35	0	0.7033898305084746
+development	91	NWW	0	0	0	0	0	0	
+development	91	WNN	83	70	35	0	35	0	0.5
+development	91	WNW	10	1	0	0	1	0	0.0
+development	91	WWN	0	0	0	0	0	0	
+development	91	WWW	0	0	0	0	0	0	
+development	92	NNN	193	242	161	0	81	0	0.6652892561983471
+development	92	NNW	49	110	66	0	44	0	0.6
+development	92	NWN	52	23	10	0	13	0	0.43478260869565216
+development	92	NWW	0	0	0	0	0	0	
+development	92	WNN	50	27	15	0	12	0	0.5555555555555556
+development	92	WNW	2	0	0	0	0	0	
+development	92	WWN	0	0	0	0	0	0	
+development	92	WWW	0	0	0	0	0	0	
+development	93	NNN	48	11	6	0	5	0	0.5454545454545454
+development	93	NNW	37	25	15	0	10	0	0.6
+development	93	NWN	50	19	10	1	8	0	0.5526315789473685
+development	93	NWW	1	0	0	0	0	0	
+development	93	WNN	39	32	21	0	11	0	0.65625
+development	93	WNW	9	2	1	0	1	0	0.5
+development	93	WWN	1	0	0	0	0	0	
+development	93	WWW	0	0	0	0	0	0	
+development	94	NNN	74	40	22	0	18	0	0.55
+development	94	NNW	39	35	24	0	11	0	0.6857142857142857
+development	94	NWN	49	38	21	0	17	0	0.5526315789473685
+development	94	NWW	0	0	0	0	0	0	
+development	94	WNN	33	21	10	0	11	0	0.47619047619047616
+development	94	WNW	8	0	0	0	0	0	
+development	94	WWN	0	0	0	0	0	0	
+development	94	WWW	0	0	0	0	0	0	
+development	95	NNN	179	352	160	1	191	0	0.4559659090909091
+development	95	NNW	53	83	43	0	40	0	0.5180722891566265
+development	95	NWN	52	18	6	0	12	0	0.3333333333333333
+development	95	NWW	1	0	0	0	0	0	
+development	95	WNN	49	62	40	0	22	0	0.6451612903225806
+development	95	WNW	2	0	0	0	0	0	
+development	95	WWN	1	0	0	0	0	0	
+development	95	WWW	0	0	0	0	0	0	
+development	96	NNN	235	522	348	2	172	0	0.6685823754789272
+development	96	NNW	42	71	53	0	18	0	0.7464788732394366
+development	96	NWN	40	15	10	0	5	0	0.6666666666666666
+development	96	NWW	1	0	0	0	0	0	
+development	96	WNN	40	47	29	0	18	0	0.6170212765957447
+development	96	WNW	0	0	0	0	0	0	
+development	96	WWN	1	0	0	0	0	0	
+development	96	WWW	0	0	0	0	0	0	
+development	97	NNN	126	182	124	1	57	0	0.6840659340659341
+development	97	NNW	55	95	59	0	36	0	0.6210526315789474
+development	97	NWN	64	16	7	1	8	0	0.46875
+development	97	NWW	2	0	0	0	0	0	
+development	97	WNN	55	113	67	5	41	1	0.6150442477876106
+development	97	WNW	10	2	1	0	1	0	0.5
+development	97	WWN	2	0	0	0	0	0	
+development	97	WWW	0	0	0	0	0	0	
+development	98	NNN	180	430	253	1	176	1	0.5895348837209302
+development	98	NNW	68	100	51	2	47	2	0.52
+development	98	NWN	84	48	24	1	23	1	0.5104166666666666
+development	98	NWW	2	0	0	0	0	0	
+development	98	WNN	65	102	44	0	58	0	0.43137254901960786
+development	98	WNW	17	10	6	0	4	0	0.6
+development	98	WWN	3	0	0	0	0	0	
+development	98	WWW	0	0	0	0	0	0	
+development	99	NNN	155	133	81	0	52	0	0.6090225563909775
+development	99	NNW	38	53	27	0	26	0	0.5094339622641509
+development	99	NWN	40	18	9	0	9	0	0.5
+development	99	NWW	0	0	0	0	0	0	
+development	99	WNN	33	10	5	0	5	0	0.5
+development	99	WNW	2	0	0	0	0	0	
+development	99	WWN	0	0	0	0	0	0	
+development	99	WWW	0	0	0	0	0	0	
+development	100	NNN	112	105	71	0	34	0	0.6761904761904762
+development	100	NNW	60	64	40	0	24	0	0.625
+development	100	NWN	62	40	23	0	17	0	0.575
+development	100	NWW	1	0	0	0	0	0	
+development	100	WNN	64	100	62	0	38	0	0.62
+development	100	WNW	2	0	0	0	0	0	
+development	100	WWN	1	0	0	0	0	0	
+development	100	WWW	0	0	0	0	0	0	
+extra	101	NNN	159	191	112	1	78	0	0.5890052356020943
+extra	101	NNW	45	54	43	0	11	0	0.7962962962962963
+extra	101	NWN	44	5	1	0	4	0	0.2
+extra	101	NWW	0	0	0	0	0	0	
+extra	101	WNN	42	25	6	0	19	0	0.24
+extra	101	WNW	0	0	0	0	0	0	
+extra	101	WWN	0	0	0	0	0	0	
+extra	101	WWW	0	0	0	0	0	0	
+reserve	102	NNN	153	192	123	1	68	0	0.6432291666666666
+reserve	102	NNW	19	4	0	1	3	0	0.125
+reserve	102	NWN	23	2	1	0	1	0	0.5
+reserve	102	NWW	0	0	0	0	0	0	
+reserve	102	WNN	21	11	5	1	5	0	0.5
+reserve	102	WNW	2	0	0	0	0	0	
+reserve	102	WWN	0	0	0	0	0	0	
+reserve	102	WWW	0	0	0	0	0	0	
+reserve	103	NNN	96	59	18	0	41	0	0.3050847457627119
+reserve	103	NNW	37	10	6	0	4	0	0.6
+reserve	103	NWN	37	9	4	0	5	0	0.4444444444444444
+reserve	103	NWW	1	0	0	0	0	0	
+reserve	103	WNN	38	21	10	0	11	0	0.47619047619047616
+reserve	103	WNW	0	0	0	0	0	0	
+reserve	103	WWN	1	0	0	0	0	0	
+reserve	103	WWW	0	0	0	0	0	0	
+reserve	104	NNN	133	161	98	3	60	0	0.6180124223602484
+reserve	104	NNW	25	22	9	0	13	0	0.4090909090909091
+reserve	104	NWN	28	8	5	3	0	0	0.8125
+reserve	104	NWW	0	0	0	0	0	0	
+reserve	104	WNN	25	15	11	0	4	0	0.7333333333333333
+reserve	104	WNW	1	0	0	0	0	0	
+reserve	104	WWN	0	0	0	0	0	0	
+reserve	104	WWW	0	0	0	0	0	0	
+development	105	NNN	74	57	26	2	29	1	0.47368421052631576
+development	105	NNW	25	9	2	0	7	0	0.2222222222222222
+development	105	NWN	29	11	2	1	8	0	0.22727272727272727
+development	105	NWW	0	0	0	0	0	0	
+development	105	WNN	29	18	10	0	8	0	0.5555555555555556
+development	105	WNW	2	0	0	0	0	0	
+development	105	WWN	0	0	0	0	0	0	
+development	105	WWW	0	0	0	0	0	0	
+development	106	NNN	118	150	112	1	37	0	0.75
+development	106	NNW	27	14	9	0	5	0	0.6428571428571429
+development	106	NWN	29	6	1	1	4	0	0.25
+development	106	NWW	0	0	0	0	0	0	
+development	106	WNN	28	10	7	0	3	0	0.7
+development	106	WNW	1	0	0	0	0	0	
+development	106	WWN	0	0	0	0	0	0	
+development	106	WWW	0	0	0	0	0	0	
+development	107	NNN	85	70	32	1	37	0	0.4642857142857143
+development	107	NNW	50	86	48	1	37	1	0.563953488372093
+development	107	NWN	57	9	4	1	4	0	0.5
+development	107	NWW	4	0	0	0	0	0	
+development	107	WNN	51	57	25	1	31	0	0.4473684210526316
+development	107	WNW	11	7	0	4	3	0	0.2857142857142857
+development	107	WWN	5	0	0	0	0	0	
+development	107	WWW	1	0	0	0	0	0	
+development	108	NNN	132	140	99	0	41	0	0.7071428571428572
+development	108	NNW	39	27	11	0	16	0	0.4074074074074074
+development	108	NWN	43	7	2	0	5	0	0.2857142857142857
+development	108	NWW	0	0	0	0	0	0	
+development	108	WNN	41	44	15	0	29	0	0.3409090909090909
+development	108	WNW	1	0	0	0	0	0	
+development	108	WWN	0	0	0	0	0	0	
+development	108	WWW	0	0	0	0	0	0	
+development	109	NNN	158	139	99	0	40	0	0.7122302158273381
+development	109	NNW	66	93	44	0	49	0	0.4731182795698925
+development	109	NWN	73	35	12	0	23	0	0.34285714285714286
+development	109	NWW	1	0	0	0	0	0	
+development	109	WNN	66	67	18	0	49	0	0.26865671641791045
+development	109	WNW	8	0	0	0	0	0	
+development	109	WWN	1	0	0	0	0	0	
+development	109	WWW	0	0	0	0	0	0	
+development	110	NNN	145	131	84	1	46	0	0.6450381679389313
+development	110	NNW	39	41	23	0	18	0	0.5609756097560976
+development	110	NWN	44	31	8	0	23	0	0.25806451612903225
+development	110	NWW	1	0	0	0	0	0	
+development	110	WNN	42	45	25	0	20	0	0.5555555555555556
+development	110	WNW	4	0	0	0	0	0	
+development	110	WWN	1	0	0	0	0	0	
+development	110	WWW	1	0	0	0	0	0	
+development	111	NNN	154	336	210	0	126	0	0.625
+development	111	NNW	48	65	51	0	14	0	0.7846153846153846
+development	111	NWN	52	48	31	0	17	0	0.6458333333333334
+development	111	NWW	0	0	0	0	0	0	
+development	111	WNN	48	106	62	0	44	0	0.5849056603773585
+development	111	WNW	4	0	0	0	0	0	
+development	111	WWN	0	0	0	0	0	0	
+development	111	WWW	0	0	0	0	0	0	
+development	112	NNN	146	270	183	0	87	0	0.6777777777777778
+development	112	NNW	43	81	52	0	29	0	0.6419753086419753
+development	112	NWN	48	5	3	0	2	0	0.6
+development	112	NWW	1	0	0	0	0	0	
+development	112	WNN	40	50	25	1	24	0	0.51
+development	112	WNW	6	2	0	0	2	0	0.0
+development	112	WWN	1	0	0	0	0	0	
+development	112	WWW	0	0	0	0	0	0	
+development	113	NNN	156	348	237	0	111	0	0.6810344827586207
+development	113	NNW	34	61	32	0	29	0	0.5245901639344263
+development	113	NWN	35	6	3	0	3	0	0.5
+development	113	NWW	1	0	0	0	0	0	
+development	113	WNN	36	19	12	0	7	0	0.631578947368421
+development	113	WNW	2	0	0	0	0	0	
+development	113	WWN	1	0	0	0	0	0	
+development	113	WWW	0	0	0	0	0	0	
+development	115	NNN	802	6070	3386	37	2647	6	0.5608731466227348
+development	115	NNW	208	781	436	15	330	4	0.5678617157490397
+development	115	NWN	206	298	169	3	126	1	0.5721476510067114
+development	115	NWW	0	0	0	0	0	0	
+development	115	WNN	210	726	410	5	311	3	0.5681818181818182
+development	115	WNW	1	0	0	0	0	0	
+development	115	WWN	0	0	0	0	0	0	
+development	115	WWW	0	0	0	0	0	0	
+development	116	NNN	615	3031	1873	18	1140	3	0.6209171890465193
+development	116	NNW	204	881	542	6	333	4	0.6186152099886493
+development	116	NWN	213	234	94	3	137	0	0.4081196581196581
+development	116	NWW	1	0	0	0	0	0	
+development	116	WNN	216	761	384	4	373	0	0.507227332457293
+development	116	WNW	6	0	0	0	0	0	
+development	116	WWN	1	0	0	0	0	0	
+development	116	WWW	0	0	0	0	0	0	
+development	118	NNN	50	23	13	0	10	0	0.5652173913043478
+development	118	NNW	15	9	3	0	6	0	0.3333333333333333
+development	118	NWN	16	2	2	0	0	0	1.0
+development	118	NWW	1	0	0	0	0	0	
+development	118	WNN	20	8	5	0	3	0	0.625
+development	118	WNW	0	0	0	0	0	0	
+development	118	WWN	1	0	0	0	0	0	
+development	118	WWW	0	0	0	0	0	0	
+reserve	119	NNN	625	3094	1917	4	1173	1	0.6202327084680026
+reserve	119	NNW	188	1463	860	17	586	1	0.5936431989063568
+reserve	119	NWN	193	198	115	1	82	0	0.5833333333333334
+reserve	119	NWW	1	0	0	0	0	0	
+reserve	119	WNN	186	450	274	0	176	0	0.6088888888888889
+reserve	119	WNW	5	2	2	0	0	0	1.0
+reserve	119	WWN	1	0	0	0	0	0	
+reserve	119	WWW	0	0	0	0	0	0	
+reserve	120	NNN	181	274	151	5	118	5	0.5602189781021898
+reserve	120	NNW	65	72	42	2	28	1	0.5972222222222222
+reserve	120	NWN	66	9	2	1	6	0	0.2777777777777778
+reserve	120	NWW	2	0	0	0	0	0	
+reserve	120	WNN	63	61	27	0	34	0	0.4426229508196721
+reserve	120	WNW	3	0	0	0	0	0	
+reserve	120	WWN	2	0	0	0	0	0	
+reserve	120	WWW	0	0	0	0	0	0	
+development	121	NNN	99	110	72	0	38	0	0.6545454545454545
+development	121	NNW	40	41	21	2	18	1	0.5365853658536586
+development	121	NWN	37	7	6	0	1	0	0.8571428571428571
+development	121	NWW	3	0	0	0	0	0	
+development	121	WNN	39	12	9	1	2	1	0.7916666666666666
+development	121	WNW	0	0	0	0	0	0	
+development	121	WWN	3	0	0	0	0	0	
+development	121	WWW	0	0	0	0	0	0	
+development	122	NNN	16	2	2	0	0	0	1.0
+development	122	NNW	2	0	0	0	0	0	
+development	122	NWN	3	0	0	0	0	0	
+development	122	NWW	0	0	0	0	0	0	
+development	122	WNN	3	0	0	0	0	0	
+development	122	WNW	0	0	0	0	0	0	
+development	122	WWN	0	0	0	0	0	0	
+development	122	WWW	0	0	0	0	0	0	
+development	123	NNN	158	313	186	3	124	0	0.5990415335463258
+development	123	NNW	47	59	25	0	34	0	0.423728813559322
+development	123	NWN	48	18	5	1	12	0	0.3055555555555556
+development	123	NWW	0	0	0	0	0	0	
+development	123	WNN	47	38	22	0	16	0	0.5789473684210527
+development	123	WNW	1	0	0	0	0	0	
+development	123	WWN	0	0	0	0	0	0	
+development	123	WWW	0	0	0	0	0	0	
+extra	124	NNN	179	292	172	0	120	0	0.589041095890411
+extra	124	NNW	49	74	33	0	41	0	0.44594594594594594
+extra	124	NWN	49	43	13	0	30	0	0.3023255813953488
+extra	124	NWW	1	0	0	0	0	0	
+extra	124	WNN	52	14	13	0	1	0	0.9285714285714286
+extra	124	WNW	1	0	0	0	0	0	
+extra	124	WWN	1	0	0	0	0	0	
+extra	124	WWW	0	0	0	0	0	0	
+development	125	NNN	47	19	12	0	7	0	0.631578947368421
+development	125	NNW	19	12	7	0	5	0	0.5833333333333334
+development	125	NWN	25	6	2	0	4	0	0.3333333333333333
+development	125	NWW	0	0	0	0	0	0	
+development	125	WNN	22	9	4	0	5	0	0.4444444444444444
+development	125	WNW	4	0	0	0	0	0	
+development	125	WWN	0	0	0	0	0	0	
+development	125	WWW	0	0	0	0	0	0	
+development	126	NNN	105	71	54	2	15	0	0.7746478873239436
+development	126	NNW	37	42	25	1	16	0	0.6071428571428571
+development	126	NWN	45	16	15	0	1	0	0.9375
+development	126	NWW	0	0	0	0	0	0	
+development	126	WNN	44	12	6	0	6	0	0.5
+development	126	WNW	2	0	0	0	0	0	
+development	126	WWN	0	0	0	0	0	0	
+development	126	WWW	0	0	0	0	0	0	
+development	135	NNN	1046	4328	2535	18	1775	2	0.5878003696857671
+development	135	NNW	103	403	257	4	142	0	0.6426799007444168
+development	135	NWN	108	79	27	0	52	0	0.34177215189873417
+development	135	NWW	0	0	0	0	0	0	
+development	135	WNN	100	120	44	2	74	0	0.375
+development	135	WNW	2	0	0	0	0	0	
+development	135	WWN	0	0	0	0	0	0	
+development	135	WWW	0	0	0	0	0	0	
+development	136	NNN	695	2116	1113	7	996	2	0.5276465028355387
+development	136	NNW	120	336	207	0	129	0	0.6160714285714286
+development	136	NWN	121	80	45	0	35	0	0.5625
+development	136	NWW	0	0	0	0	0	0	
+development	136	WNN	114	253	131	2	120	0	0.5217391304347826
+development	136	WNW	6	2	1	0	1	0	0.5
+development	136	WWN	0	0	0	0	0	0	
+development	136	WWW	0	0	0	0	0	0	
+development	137	NNN	1188	6827	3953	52	2822	9	0.5828328694887945
+development	137	NNW	241	1280	785	4	491	1	0.61484375
+development	137	NWN	250	502	338	2	162	0	0.6752988047808764
+development	137	NWW	2	0	0	0	0	0	
+development	137	WNN	232	1151	585	6	560	1	0.5108601216333623
+development	137	WNW	12	3	2	0	1	0	0.6666666666666666
+development	137	WWN	2	0	0	0	0	0	
+development	137	WWW	0	0	0	0	0	0	
+development	138	NNN	851	6093	3859	14	2220	1	0.6344986049565075
+development	138	NNW	218	788	460	0	328	0	0.583756345177665
+development	138	NWN	225	323	130	0	193	0	0.4024767801857585
+development	138	NWW	3	0	0	0	0	0	
+development	138	WNN	226	1049	603	1	445	0	0.5753098188751191
+development	138	WNW	7	4	4	0	0	0	1.0
+development	138	WWN	3	0	0	0	0	0	
+development	138	WWW	1	0	0	0	0	0	
+development	139	NNN	613	2761	1869	5	887	0	0.6778341180731619
+development	139	NNW	199	329	182	3	144	0	0.5577507598784195
+development	139	NWN	206	220	159	1	60	1	0.725
+development	139	NWW	1	0	0	0	0	0	
+development	139	WNN	199	737	464	3	270	1	0.6316146540027137
+development	139	WNW	5	1	0	0	1	0	0.0
+development	139	WWN	1	0	0	0	0	0	
+development	139	WWW	0	0	0	0	0	0	
+development	140	NNN	608	2044	1263	9	772	1	0.6201076320939335
+development	140	NNW	213	550	267	4	279	0	0.4890909090909091
+development	140	NWN	227	201	119	0	82	0	0.5920398009950248
+development	140	NWW	0	0	0	0	0	0	
+development	140	WNN	208	490	286	2	202	0	0.5857142857142857
+development	140	WNW	16	9	3	1	5	1	0.3888888888888889
+development	140	WWN	0	0	0	0	0	0	
+development	140	WWW	0	0	0	0	0	0	
+development	141	NNN	557	1755	891	5	859	1	0.5091168091168091
+development	141	NNW	109	207	89	0	118	0	0.42995169082125606
+development	141	NWN	114	97	52	2	43	0	0.5463917525773195
+development	141	NWW	1	0	0	0	0	0	
+development	141	WNN	116	126	58	0	68	0	0.4603174603174603
+development	141	WNW	8	5	0	1	4	1	0.1
+development	141	WWN	1	0	0	0	0	0	
+development	141	WWW	1	0	0	0	0	0	
+development	142	NNN	440	1011	697	0	314	0	0.6894164193867458
+development	142	NNW	171	869	516	1	352	0	0.594361334867664
+development	142	NWN	186	248	146	2	100	0	0.592741935483871
+development	142	NWW	1	0	0	0	0	0	
+development	142	WNN	170	470	287	3	180	0	0.6138297872340426
+development	142	WNW	20	40	10	9	21	0	0.3625
+development	142	WWN	1	0	0	0	0	0	
+development	142	WWW	0	0	0	0	0	0	
+development	143	NNN	572	2002	1177	6	819	0	0.5894105894105894
+development	143	NNW	223	1290	737	2	551	0	0.5720930232558139
+development	143	NWN	244	494	281	1	212	0	0.569838056680162
+development	143	NWW	2	0	0	0	0	0	
+development	143	WNN	235	1202	577	6	619	0	0.4825291181364393
+development	143	WNW	15	7	2	0	5	0	0.2857142857142857
+development	143	WWN	2	0	0	0	0	0	
+development	143	WWW	0	0	0	0	0	0	
+development	144	NNN	816	4518	2621	5	1892	0	0.5806772908366534
+development	144	NNW	186	1027	628	1	398	0	0.6119766309639727
+development	144	NWN	192	338	199	0	139	0	0.5887573964497042
+development	144	NWW	2	0	0	0	0	0	
+development	144	WNN	184	614	323	1	290	0	0.5268729641693811
+development	144	WNW	8	1	0	0	1	0	0.0
+development	144	WWN	2	0	0	0	0	0	
+development	144	WWW	1	0	0	0	0	0	
+reserve	145	NNN	810	3706	2385	3	1318	0	0.6439557474365893
+reserve	145	NNW	275	1112	687	11	414	0	0.622751798561151
+reserve	145	NWN	279	324	167	1	156	0	0.5169753086419753
+reserve	145	NWW	0	0	0	0	0	0	
+reserve	145	WNN	263	1279	760	2	517	0	0.5949960906958561
+reserve	145	WNW	10	5	3	2	0	0	0.8
+reserve	145	WWN	0	0	0	0	0	0	
+reserve	145	WWW	0	0	0	0	0	0	
+reserve	146	NNN	533	1214	769	2	443	1	0.6342668863261944
+reserve	146	NNW	223	923	515	3	405	0	0.5595882990249187
+reserve	146	NWN	244	397	254	1	142	0	0.6410579345088161
+reserve	146	NWW	4	0	0	0	0	0	
+reserve	146	WNN	219	758	446	4	308	0	0.5910290237467019
+reserve	146	WNW	23	28	21	2	5	2	0.7857142857142857
+reserve	146	WWN	4	0	0	0	0	0	
+reserve	146	WWW	0	0	0	0	0	0	
+reserve	147	NNN	302	431	256	0	175	0	0.5939675174013921
+reserve	147	NNW	117	295	204	0	91	0	0.6915254237288135
+reserve	147	NWN	129	200	86	0	114	0	0.43
+reserve	147	NWW	0	0	0	0	0	0	
+reserve	147	WNN	108	261	138	1	122	0	0.5306513409961686
+reserve	147	WNW	16	35	12	1	22	0	0.35714285714285715
+reserve	147	WWN	0	0	0	0	0	0	
+reserve	147	WWW	0	0	0	0	0	0	
+reserve	148	NNN	437	1046	526	4	516	1	0.5047801147227533
+reserve	148	NNW	137	482	256	2	224	2	0.533195020746888
+reserve	148	NWN	156	168	88	2	78	0	0.5297619047619048
+reserve	148	NWW	0	0	0	0	0	0	
+reserve	148	WNN	137	297	163	1	133	0	0.5505050505050505
+reserve	148	WNW	18	13	13	0	0	0	1.0
+reserve	148	WWN	0	0	0	0	0	0	
+reserve	148	WWW	0	0	0	0	0	0	
+development	149	NNN	628	2530	1657	6	867	0	0.6561264822134387
+development	149	NNW	163	438	197	1	240	0	0.4509132420091324
+development	149	NWN	175	112	47	0	65	0	0.41964285714285715
+development	149	NWW	1	0	0	0	0	0	
+development	149	WNN	164	402	217	1	184	0	0.5410447761194029
+development	149	WNW	10	2	2	0	0	0	1.0
+development	149	WWN	1	0	0	0	0	0	
+development	149	WWW	0	0	0	0	0	0	
+development	150	NNN	637	1999	1369	12	618	0	0.6878439219609805
+development	150	NNW	183	609	379	5	225	1	0.6264367816091954
+development	150	NWN	187	152	101	0	51	0	0.6644736842105263
+development	150	NWW	1	0	0	0	0	0	
+development	150	WNN	184	542	313	5	224	0	0.5821033210332104
+development	150	WNW	4	0	0	0	0	0	
+development	150	WWN	1	0	0	0	0	0	
+development	150	WWW	0	0	0	0	0	0	
+development	151	NNN	697	2881	1764	10	1107	2	0.6140229087122527
+development	151	NNW	168	540	437	2	101	2	0.8111111111111111
+development	151	NWN	177	138	57	3	78	0	0.42391304347826086
+development	151	NWW	0	0	0	0	0	0	
+development	151	WNN	169	551	291	5	255	0	0.5326678765880217
+development	151	WNW	8	0	0	0	0	0	
+development	151	WWN	0	0	0	0	0	0	
+development	151	WWW	0	0	0	0	0	0	
+development	152	NNN	510	1345	760	10	575	1	0.5687732342007435
+development	152	NNW	152	385	205	0	180	0	0.5324675324675324
+development	152	NWN	155	51	35	0	16	0	0.6862745098039216
+development	152	NWW	0	0	0	0	0	0	
+development	152	WNN	159	738	476	5	257	0	0.6483739837398373
+development	152	WNW	2	0	0	0	0	0	
+development	152	WWN	0	0	0	0	0	0	
+development	152	WWW	0	0	0	0	0	0	
+development	153	NNN	751	2653	1628	6	1019	0	0.6147757255936676
+development	153	NNW	196	715	321	0	394	0	0.4489510489510489
+development	153	NWN	203	533	300	2	231	1	0.5647279549718575
+development	153	NWW	0	0	0	0	0	0	
+development	153	WNN	193	379	153	0	226	0	0.40369393139841686
+development	153	WNW	11	2	0	2	0	0	0.5
+development	153	WWN	0	0	0	0	0	0	
+development	153	WWW	0	0	0	0	0	0	
+development	154	NNN	581	2163	1130	5	1028	0	0.5235783633841886
+development	154	NNW	147	733	423	0	310	0	0.5770804911323328
+development	154	NWN	156	388	253	0	135	0	0.6520618556701031
+development	154	NWW	1	0	0	0	0	0	
+development	154	WNN	161	458	267	0	191	0	0.5829694323144105
+development	154	WNW	11	3	0	0	3	0	0.0
+development	154	WWN	1	0	0	0	0	0	
+development	154	WWW	0	0	0	0	0	0	
+development	155	NNN	547	2308	1492	5	811	0	0.6475303292894281
+development	155	NNW	213	1930	983	5	942	2	0.5106217616580311
+development	155	NWN	217	324	187	2	135	0	0.5802469135802469
+development	155	NWW	4	2	2	0	0	0	1.0
+development	155	WNN	202	850	422	1	427	0	0.4970588235294118
+development	155	WNW	13	4	1	0	3	0	0.25
+development	155	WWN	3	0	0	0	0	0	
+development	155	WWW	1	0	0	0	0	0	
+development	157	NNN	909	5116	2865	34	2217	5	0.5633307271305708
+development	157	NNW	227	1503	828	10	665	1	0.5542248835662009
+development	157	NWN	234	395	199	4	192	0	0.5088607594936709
+development	157	NWW	5	3	0	0	3	0	0.0
+development	157	WNN	220	1355	573	45	737	2	0.4394833948339483
+development	157	WNW	10	1	0	0	1	0	0.0
+development	157	WWN	5	0	0	0	0	0	
+development	157	WWW	0	0	0	0	0	0	
+development	158	NNN	18	7	1	0	6	0	0.14285714285714285
+development	158	NNW	0	0	0	0	0	0	
+development	158	NWN	0	0	0	0	0	0	
+development	158	NWW	0	0	0	0	0	0	
+development	158	WNN	0	0	0	0	0	0	
+development	158	WNW	0	0	0	0	0	0	
+development	158	WWN	0	0	0	0	0	0	
+development	158	WWW	0	0	0	0	0	0	
+development	159	NNN	173	451	250	0	201	0	0.5543237250554324
+development	159	NNW	61	136	64	0	72	0	0.47058823529411764
+development	159	NWN	64	22	5	0	17	0	0.22727272727272727
+development	159	NWW	1	0	0	0	0	0	
+development	159	WNN	63	43	26	1	16	0	0.6162790697674418
+development	159	WNW	1	0	0	0	0	0	
+development	159	WWN	1	0	0	0	0	0	
+development	159	WWW	0	0	0	0	0	0	
+development	160	NNN	160	295	195	3	97	2	0.6661016949152543
+development	160	NNW	37	15	7	0	8	0	0.4666666666666667
+development	160	NWN	38	7	3	0	4	0	0.42857142857142855
+development	160	NWW	0	0	0	0	0	0	
+development	160	WNN	37	21	11	1	9	0	0.5476190476190477
+development	160	WNW	1	0	0	0	0	0	
+development	160	WWN	1	0	0	0	0	0	
+development	160	WWW	0	0	0	0	0	0	
+development	161	NNN	168	280	165	0	115	0	0.5892857142857143
+development	161	NNW	53	93	55	1	37	0	0.5967741935483871
+development	161	NWN	60	26	13	0	13	0	0.5
+development	161	NWW	1	0	0	0	0	0	
+development	161	WNN	59	83	52	1	30	0	0.6325301204819277
+development	161	WNW	9	3	0	0	3	0	0.0
+development	161	WWN	1	0	0	0	0	0	
+development	161	WWW	0	0	0	0	0	0	
+development	162	NNN	811	8102	4225	12	3865	2	0.5222167366082449
+development	162	NNW	237	1205	587	5	613	1	0.4892116182572614
+development	162	NWN	276	285	143	1	141	0	0.5035087719298246
+development	162	NWW	2	0	0	0	0	0	
+development	162	WNN	251	1309	772	12	525	1	0.5943468296409473
+development	162	WNW	33	95	33	3	59	1	0.3631578947368421
+development	162	WWN	2	0	0	0	0	0	
+development	162	WWW	0	0	0	0	0	0	
+development	163	NNN	203	480	281	1	198	1	0.5864583333333333
+development	163	NNW	91	157	82	5	70	0	0.5382165605095541
+development	163	NWN	96	66	32	0	34	0	0.48484848484848486
+development	163	NWW	4	0	0	0	0	0	
+development	163	WNN	92	174	87	6	81	0	0.5172413793103449
+development	163	WNW	11	12	0	0	12	0	0.0
+development	163	WWN	4	0	0	0	0	0	
+development	163	WWW	1	0	0	0	0	0	
+development	166	NNN	176	481	305	0	176	0	0.6340956340956341
+development	166	NNW	39	37	19	0	18	0	0.5135135135135135
+development	166	NWN	38	7	4	0	3	0	0.5714285714285714
+development	166	NWW	1	0	0	0	0	0	
+development	166	WNN	35	14	8	0	6	0	0.5714285714285714
+development	166	WNW	1	0	0	0	0	0	
+development	166	WWN	1	0	0	0	0	0	
+development	166	WWW	0	0	0	0	0	0	
+reserve	167	NNN	217	692	358	4	330	2	0.5202312138728323
+reserve	167	NNW	77	210	108	0	102	0	0.5142857142857142
+reserve	167	NWN	79	18	7	0	11	0	0.3888888888888889
+reserve	167	NWW	2	0	0	0	0	0	
+reserve	167	WNN	79	102	62	0	40	0	0.6078431372549019
+reserve	167	WNW	4	0	0	0	0	0	
+reserve	167	WWN	2	0	0	0	0	0	
+reserve	167	WWW	0	0	0	0	0	0	
+reserve	168	NNN	160	250	129	1	120	1	0.518
+reserve	168	NNW	37	38	19	0	19	0	0.5
+reserve	168	NWN	38	4	3	1	0	1	0.875
+reserve	168	NWW	0	0	0	0	0	0	
+reserve	168	WNN	37	25	22	0	3	0	0.88
+reserve	168	WNW	2	0	0	0	0	0	
+reserve	168	WWN	0	0	0	0	0	0	
+reserve	168	WWW	0	0	0	0	0	0	
+development	169	NNN	137	124	81	0	43	0	0.6532258064516129
+development	169	NNW	46	52	25	0	27	0	0.4807692307692308
+development	169	NWN	48	18	14	0	4	0	0.7777777777777778
+development	169	NWW	0	0	0	0	0	0	
+development	169	WNN	45	27	14	0	13	0	0.5185185185185185
+development	169	WNW	2	0	0	0	0	0	
+development	169	WWN	0	0	0	0	0	0	
+development	169	WWW	0	0	0	0	0	0	
+development	170	NNN	484	1314	805	2	507	1	0.6133942161339422
+development	170	NNW	130	598	373	0	225	0	0.6237458193979933
+development	170	NWN	139	154	96	0	58	0	0.6233766233766234
+development	170	NWW	0	0	0	0	0	0	
+development	170	WNN	132	331	188	1	142	0	0.5694864048338368
+development	170	WNW	6	1	1	0	0	0	1.0
+development	170	WWN	0	0	0	0	0	0	
+development	170	WWW	0	0	0	0	0	0	
+development	172	NNN	229	269	128	1	140	0	0.47769516728624534
+development	172	NNW	60	90	56	0	34	0	0.6222222222222222
+development	172	NWN	61	19	11	0	8	0	0.5789473684210527
+development	172	NWW	1	0	0	0	0	0	
+development	172	WNN	59	87	56	0	31	0	0.6436781609195402
+development	172	WNW	2	0	0	0	0	0	
+development	172	WWN	1	0	0	0	0	0	
+development	172	WWW	0	0	0	0	0	0	
+development	173	NNN	161	366	247	0	119	0	0.674863387978142
+development	173	NNW	35	31	15	0	16	0	0.4838709677419355
+development	173	NWN	38	4	3	0	1	0	0.75
+development	173	NWW	1	0	0	0	0	0	
+development	173	WNN	35	13	8	0	5	0	0.6153846153846154
+development	173	WNW	2	0	0	0	0	0	
+development	173	WWN	1	0	0	0	0	0	
+development	173	WWW	0	0	0	0	0	0	
+development	174	NNN	102	159	91	0	68	0	0.5723270440251572
+development	174	NNW	28	28	9	1	18	0	0.3392857142857143
+development	174	NWN	26	1	0	0	1	0	0.0
+development	174	NWW	0	0	0	0	0	0	
+development	174	WNN	23	6	1	0	5	0	0.16666666666666666
+development	174	WNW	1	0	0	0	0	0	
+development	174	WWN	0	0	0	0	0	0	
+development	174	WWW	0	0	0	0	0	0	
+reserve	175	NNN	235	525	299	2	224	1	0.5714285714285714
+reserve	175	NNW	64	228	128	0	100	0	0.5614035087719298
+reserve	175	NWN	68	32	13	0	19	0	0.40625
+reserve	175	NWW	0	0	0	0	0	0	
+reserve	175	WNN	64	27	7	0	20	0	0.25925925925925924
+reserve	175	WNW	6	1	0	0	1	0	0.0
+reserve	175	WWN	0	0	0	0	0	0	
+reserve	175	WWW	0	0	0	0	0	0	
+reserve	176	NNN	255	530	310	3	217	1	0.5877358490566038
+reserve	176	NNW	71	251	99	1	151	0	0.39641434262948205
+reserve	176	NWN	74	19	12	0	7	0	0.631578947368421
+reserve	176	NWW	2	0	0	0	0	0	
+reserve	176	WNN	71	164	51	0	113	0	0.31097560975609756
+reserve	176	WNW	1	0	0	0	0	0	
+reserve	176	WWN	2	0	0	0	0	0	
+reserve	176	WWW	0	0	0	0	0	0	
+development	177	NNN	190	353	216	3	134	1	0.6161473087818697
+development	177	NNW	60	113	67	0	46	0	0.5929203539823009
+development	177	NWN	63	15	4	0	11	0	0.26666666666666666
+development	177	NWW	0	0	0	0	0	0	
+development	177	WNN	60	50	33	1	16	0	0.67
+development	177	WNW	2	0	0	0	0	0	
+development	177	WWN	0	0	0	0	0	0	
+development	177	WWW	0	0	0	0	0	0	
+development	178	NNN	440	2872	1567	3	1302	3	0.5461350974930362
+development	178	NNW	188	1322	667	16	639	3	0.510590015128593
+development	178	NWN	207	160	74	2	84	1	0.46875
+development	178	NWW	4	0	0	0	0	0	
+development	178	WNN	192	633	269	1	363	0	0.42575039494470773
+development	178	WNW	18	13	1	2	10	0	0.15384615384615385
+development	178	WWN	4	0	0	0	0	0	
+development	178	WWW	1	0	0	0	0	0	
+development	180	NNN	596	4082	2191	20	1871	9	0.5391964723174915
+development	180	NNW	187	840	489	7	344	1	0.5863095238095238
+development	180	NWN	200	204	77	3	124	0	0.38480392156862747
+development	180	NWW	3	0	0	0	0	0	
+development	180	WNN	195	470	261	10	199	2	0.5659574468085107
+development	180	WNW	8	1	0	0	1	0	0.0
+development	180	WWN	3	0	0	0	0	0	
+development	180	WWW	0	0	0	0	0	0	
+development	182	NNN	184	408	223	0	185	0	0.5465686274509803
+development	182	NNW	75	177	95	1	81	0	0.53954802259887
+development	182	NWN	82	19	9	0	10	0	0.47368421052631576
+development	182	NWW	1	0	0	0	0	0	
+development	182	WNN	80	127	48	0	79	0	0.3779527559055118
+development	182	WNW	9	3	2	0	1	0	0.6666666666666666
+development	182	WWN	1	0	0	0	0	0	
+development	182	WWW	0	0	0	0	0	0	
+development	183	NNN	1220	10996	6539	35	4422	11	0.5962622771917061
+development	183	NNW	301	2849	1517	6	1326	2	0.5335205335205335
+development	183	NWN	306	768	469	3	296	0	0.6126302083333334
+development	183	NWW	1	0	0	0	0	0	
+development	183	WNN	302	1534	712	10	812	2	0.46740547588005216
+development	183	WNW	5	0	0	0	0	0	
+development	183	WWN	1	0	0	0	0	0	
+development	183	WWW	0	0	0	0	0	0	
+development	184	NNN	970	5903	3582	47	2274	21	0.6107911231577164
+development	184	NNW	230	1838	1039	5	794	1	0.5666485310119695
+development	184	NWN	245	577	325	10	242	2	0.5719237435008665
+development	184	NWW	2	0	0	0	0	0	
+development	184	WNN	234	1071	674	9	388	2	0.6335200746965453
+development	184	WNW	8	3	2	0	1	0	0.6666666666666666
+development	184	WWN	2	0	0	0	0	0	
+development	184	WWW	0	0	0	0	0	0	
+development	185	NNN	959	6830	4086	27	2717	0	0.6002196193265007
+development	185	NNW	264	1457	673	2	782	0	0.4625943719972546
+development	185	NWN	282	446	248	3	195	2	0.5594170403587444
+development	185	NWW	2	0	0	0	0	0	
+development	185	WNN	260	1774	960	21	793	1	0.5470687711386697
+development	185	WNW	17	5	2	0	3	0	0.4
+development	185	WWN	2	0	0	0	0	0	
+development	185	WWW	0	0	0	0	0	0	
+development	186	NNN	1051	9322	5677	49	3596	8	0.6116176786097404
+development	186	NNW	248	1093	583	10	500	3	0.5379688929551693
+development	186	NWN	248	280	147	2	131	0	0.5285714285714286
+development	186	NWW	1	0	0	0	0	0	
+development	186	WNN	254	1324	648	20	656	2	0.49697885196374625
+development	186	WNW	2	0	0	0	0	0	
+development	186	WWN	0	0	0	0	0	0	
+development	186	WWW	0	0	0	0	0	0	
+development	187	NNN	741	5254	3413	13	1828	1	0.6508374571754854
+development	187	NNW	162	947	529	3	415	1	0.5601900739176346
+development	187	NWN	167	274	125	4	145	2	0.4635036496350365
+development	187	NWW	5	0	0	0	0	0	
+development	187	WNN	168	431	254	8	169	3	0.5986078886310905
+development	187	WNW	11	4	1	1	2	1	0.375
+development	187	WWN	5	0	0	0	0	0	
+development	187	WWW	0	0	0	0	0	0	
+development	188	NNN	654	3423	2038	23	1362	4	0.5987437919953258
+development	188	NNW	189	689	297	17	375	3	0.44339622641509435
+development	188	NWN	179	240	89	2	149	0	0.375
+development	188	NWW	9	2	0	2	0	0	0.5
+development	188	WNN	174	1020	510	13	497	0	0.5063725490196078
+development	188	WNW	12	4	0	0	4	0	0.0
+development	188	WWN	9	2	0	0	2	0	0.0
+development	188	WWW	0	0	0	0	0	0	
+development	189	NNN	922	6165	3793	14	2358	2	0.616382806163828
+development	189	NNW	246	1099	512	1	586	0	0.46633303002729753
+development	189	NWN	252	319	163	5	151	1	0.5188087774294671
+development	189	NWW	5	1	0	1	0	0	0.5
+development	189	WNN	246	1300	643	9	648	1	0.4980769230769231
+development	189	WNW	14	8	6	1	1	1	0.8125
+development	189	WWN	5	1	0	0	1	0	0.0
+development	189	WWW	0	0	0	0	0	0	
+development	190	NNN	960	5323	3075	31	2217	7	0.5805936501972572
+development	190	NNW	229	1172	551	0	621	0	0.47013651877133106
+development	190	NWN	229	287	129	2	156	0	0.4529616724738676
+development	190	NWW	1	0	0	0	0	0	
+development	190	WNN	228	1179	669	14	496	1	0.5733672603901612
+development	190	WNW	5	0	0	0	0	0	
+development	190	WWN	1	0	0	0	0	0	
+development	190	WWW	0	0	0	0	0	0	
+reserve	191	NNN	966	6229	3841	17	2371	6	0.6179964681329266
+reserve	191	NNW	263	1059	557	10	492	0	0.5306893295561851
+reserve	191	NWN	279	295	171	2	122	1	0.5830508474576271
+reserve	191	NWW	2	0	0	0	0	0	
+reserve	191	WNN	268	2241	1341	6	894	2	0.5997322623828648
+reserve	191	WNW	17	10	1	2	7	0	0.2
+reserve	191	WWN	2	0	0	0	0	0	
+reserve	191	WWW	0	0	0	0	0	0	
+reserve	192	NNN	921	6001	3345	15	2641	1	0.558656890518247
+reserve	192	NNW	248	1046	629	0	417	0	0.6013384321223709
+reserve	192	NWN	259	517	296	2	219	1	0.574468085106383
+reserve	192	NWW	5	0	0	0	0	0	
+reserve	192	WNN	249	1635	791	2	842	1	0.48440366972477067
+reserve	192	WNW	10	1	1	0	0	0	1.0
+reserve	192	WWN	5	0	0	0	0	0	
+reserve	192	WWW	0	0	0	0	0	0	
+development	193	NNN	1196	11195	6482	18	4695	3	0.5798124162572577
+development	193	NNW	232	1171	711	4	456	2	0.6088812980358668
+development	193	NWN	243	453	185	0	268	0	0.4083885209713024
+development	193	NWW	0	0	0	0	0	0	
+development	193	WNN	251	1245	515	14	716	0	0.41927710843373495
+development	193	WNW	6	0	0	0	0	0	
+development	193	WWN	0	0	0	0	0	0	
+development	193	WWW	0	0	0	0	0	0	
+development	194	NNN	1682	19785	11537	101	8147	19	0.5856709628506445
+development	194	NNW	143	291	116	1	174	0	0.40034364261168387
+development	194	NWN	139	123	54	0	69	0	0.43902439024390244
+development	194	NWW	2	0	0	0	0	0	
+development	194	WNN	133	348	216	2	130	0	0.6235632183908046
+development	194	WNW	0	0	0	0	0	0	
+development	194	WWN	2	0	0	0	0	0	
+development	194	WWW	0	0	0	0	0	0	
+development	195	NNN	1762	21327	12287	134	8906	27	0.5792657195104797
+development	195	NNW	215	1256	588	10	658	0	0.4721337579617834
+development	195	NWN	230	463	289	1	173	0	0.6252699784017278
+development	195	NWW	2	0	0	0	0	0	
+development	195	WNN	230	734	434	6	294	1	0.5953678474114441
+development	195	WNW	10	3	3	0	0	0	1.0
+development	195	WWN	2	0	0	0	0	0	
+development	195	WWW	0	0	0	0	0	0	
+development	196	NNN	1240	9768	5651	203	3914	69	0.5889127764127764
+development	196	NNW	247	1208	795	5	408	2	0.660182119205298
+development	196	NWN	259	377	211	7	159	0	0.5689655172413793
+development	196	NWW	1	0	0	0	0	0	
+development	196	WNN	249	1927	1069	23	835	0	0.5607161390762844
+development	196	WNW	7	0	0	0	0	0	
+development	196	WWN	1	0	0	0	0	0	
+development	196	WWW	1	0	0	0	0	0	
+development	197	NNN	665	2732	1441	25	1266	4	0.5320278184480234
+development	197	NNW	179	829	459	6	364	4	0.5572979493365501
+development	197	NWN	187	354	177	0	177	0	0.5
+development	197	NWW	4	0	0	0	0	0	
+development	197	WNN	186	1295	662	36	597	9	0.525096525096525
+development	197	WNW	5	0	0	0	0	0	
+development	197	WWN	4	0	0	0	0	0	
+development	197	WWW	0	0	0	0	0	0	
+development	198	NNN	833	5193	3000	46	2147	10	0.5821297901020605
+development	198	NNW	185	962	362	8	592	4	0.3804573804573805
+development	198	NWN	195	320	182	4	134	3	0.575
+development	198	NWW	2	0	0	0	0	0	
+development	198	WNN	184	1040	487	8	545	0	0.4721153846153846
+development	198	WNW	11	0	0	0	0	0	
+development	198	WWN	2	0	0	0	0	0	
+development	198	WWW	0	0	0	0	0	0	
+reserve	199	NNN	1173	9743	5624	45	4074	7	0.5795442882069178
+reserve	199	NNW	257	1327	716	6	605	0	0.5418236623963828
+reserve	199	NWN	260	499	335	3	161	1	0.6743486973947895
+reserve	199	NWW	3	0	0	0	0	0	
+reserve	199	WNN	255	1468	679	10	779	0	0.4659400544959128
+reserve	199	WNW	6	0	0	0	0	0	
+reserve	199	WWN	3	0	0	0	0	0	
+reserve	199	WWW	0	0	0	0	0	0	
+reserve	200	NNN	1095	7721	5072	23	2626	3	0.6583991710918274
+reserve	200	NNW	252	1103	647	3	453	0	0.5879419764279239
+reserve	200	NWN	250	409	246	3	160	0	0.6051344743276283
+reserve	200	NWW	4	0	0	0	0	0	
+reserve	200	WNN	247	2919	1663	6	1250	2	0.5707434052757794
+reserve	200	WNW	4	1	0	1	0	0	0.5
+reserve	200	WWN	4	2	0	0	2	0	0.0
+reserve	200	WWW	0	0	0	0	0	0	
+development	201	NNN	855	6456	3664	89	2703	5	0.5744268897149938
+development	201	NNW	237	1444	862	4	578	2	0.5983379501385041
+development	201	NWN	246	310	136	1	173	1	0.4403225806451613
+development	201	NWW	6	0	0	0	0	0	
+development	201	WNN	234	1344	659	15	670	4	0.4959077380952381
+development	201	WNW	25	18	2	1	15	1	0.1388888888888889
+development	201	WWN	6	0	0	0	0	0	
+development	201	WWW	0	0	0	0	0	0	
+development	202	NNN	628	3851	1895	18	1938	2	0.49441703453648406
+development	202	NNW	223	1007	528	5	474	3	0.5268123138033763
+development	202	NWN	225	263	85	10	168	0	0.34220532319391633
+development	202	NWW	5	1	1	0	0	0	1.0
+development	202	WNN	220	1317	751	17	549	1	0.5766894457099468
+development	202	WNW	13	3	0	0	3	0	0.0
+development	202	WWN	4	1	0	1	0	1	0.5
+development	202	WWW	0	0	0	0	0	0	
+development	203	NNN	1070	7983	4363	39	3581	8	0.5489790805461606
+development	203	NNW	162	517	202	3	312	0	0.39361702127659576
+development	203	NWN	173	223	112	1	110	1	0.5044843049327354
+development	203	NWW	3	0	0	0	0	0	
+development	203	WNN	181	740	347	9	384	0	0.475
+development	203	WNW	10	1	1	0	0	0	1.0
+development	203	WWN	3	0	0	0	0	0	
+development	203	WWW	0	0	0	0	0	0	
+development	204	NNN	782	5814	3521	11	2282	0	0.6065531475748194
+development	204	NNW	262	1855	1001	5	849	0	0.5409703504043126
+development	204	NWN	268	394	191	16	187	12	0.5050761421319797
+development	204	NWW	4	0	0	0	0	0	
+development	204	WNN	256	708	319	37	352	28	0.4766949152542373
+development	204	WNW	13	4	0	2	2	1	0.25
+development	204	WWN	4	0	0	0	0	0	
+development	204	WWW	2	0	0	0	0	0	
+development	205	NNN	1156	6736	4283	124	2329	23	0.645041567695962
+development	205	NNW	276	2111	1148	4	959	0	0.5447655139744197
+development	205	NWN	287	825	464	8	353	3	0.5672727272727273
+development	205	NWW	3	0	0	0	0	0	
+development	205	WNN	286	1440	743	7	690	1	0.5184027777777778
+development	205	WNW	6	0	0	0	0	0	
+development	205	WWN	3	0	0	0	0	0	
+development	205	WWW	0	0	0	0	0	0	
+development	206	NNN	1	0	0	0	0	0	
+development	206	NNW	0	0	0	0	0	0	
+development	206	NWN	1	0	0	0	0	0	
+development	206	NWW	0	0	0	0	0	0	
+development	206	WNN	1	0	0	0	0	0	
+development	206	WNW	0	0	0	0	0	0	
+development	206	WWN	0	0	0	0	0	0	
+development	206	WWW	0	0	0	0	0	0	

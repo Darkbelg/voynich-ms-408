@@ -1,0 +1,31 @@
+training scores at steps 1-8 [46 35 17 71 92 47 26 40] training best vs refitted shuffles (92.0, 104.45169, 0.713193)
+training counts [('OD', 64), ('AO', 52), ('EH', 32), ('EF', 28), ('FA', 26), ('EK', 23), ('KA', 23), ('AE', 18), ('EG', 13), ('AD', 11), ('DK', 9), ('EO', 7), ('AF', 7), ('HD', 6), ('OE', 6), ('EC', 5), ('HO', 3), ('HF', 3), ('OA', 3), ('HG', 2), ('DF', 2), ('AK', 2), ('GE', 2), ('FE', 2), ('EA', 2), ('CD', 1), ('KD', 1), ('GD', 1), ('HA', 1), ('CA', 1)]
+A band ['D', 'M'] base ['D', 'O'] conditional ['O', 'E'] skip ['G', 'K']
+C band ['J', 'Q'] base ['D', 'O'] conditional ['D', 'A'] skip ['B', 'G']
+D band ['A', 'B'] base ['O', 'A'] conditional ['K', 'F'] skip ['J', 'O']
+E band ['H', 'M'] base ['D', 'O'] conditional ['H', 'F'] skip ['L', 'P']
+F band ['P', 'Q'] base ['D', 'O'] conditional ['A', 'E'] skip ['G', 'H']
+G band ['K', 'L', 'N', 'O'] base ['D', 'O'] conditional ['E', 'D'] skip ['A', 'C', 'F', 'M']
+H band ['E', 'O'] base ['D', 'O'] conditional ['D', 'O'] skip ['B', 'F']
+K band ['G', 'J'] base ['D', 'O'] conditional ['A', 'D'] skip ['A', 'P']
+O band ['G', 'H'] base ['D', 'A'] conditional ['D', 'E'] skip ['D', 'Q']
+reading 1 Counter({'?': 208, 'A': 168, '/': 121, 'E': 78, 'D': 42, 'G': 34, 'F': 31, 'H': 28, 'O': 23, 'K': 18, 'C': 3}) matched 425
+19v [('KA', 4), ('AD', 3), ('EK', 3), ('AK', 2), ('AE', 2), ('OE', 1), ('KD', 1), ('FA', 1), ('EA', 1)]
+106v [('AE', 6), ('OD', 6), ('AO', 5), ('AD', 3), ('CA', 3), ('EO', 3), ('EK', 2), ('KA', 2), ('EF', 2), ('FA', 2), ('DA', 1), ('KE', 1), ('AK', 1), ('DC', 1), ('EC', 1), ('EH', 1), ('HF', 1)]
+40r [('EF', 4), ('EG', 3), ('FE', 2), ('AF', 1)]
+113r [('AE', 4), ('OD', 4), ('EG', 3), ('EK', 3), ('FA', 2), ('AO', 2), ('EO', 2), ('EF', 2), ('AF', 2), ('KA', 2), ('FE', 1), ('AD', 1)]
+79r [('AD', 11), ('EH', 6), ('FA', 5), ('EF', 5), ('AE', 2), ('KA', 1), ('EK', 1), ('AF', 1), ('AO', 1), ('OD', 1), ('EG', 1), ('HF', 1)]
+99r [('AE', 11), ('EH', 8), ('EG', 5), ('FA', 5), ('AD', 3), ('EF', 3), ('EA', 2), ('FE', 2), ('AF', 2), ('GE', 1), ('GA', 1), ('OA', 1), ('AG', 1), ('DA', 1), ('DF', 1), ('EO', 1), ('OD', 1)]
+neighbours (38.0, 24.55799, 0.196168) fit step (28.0, 39.03579, 0.782452) fixed step (28.0, 24.55052, 0.409816)
+hits trained skip Counter({'OD': 12, 'KA': 9, 'AK': 3, 'HF': 2, 'GA': 1, 'AG': 1})
+hits neighbours Counter({'AD': 21, 'EH': 15, 'DA': 2})
+reading 2 Counter({'?': 227, 'A': 128, '/': 125, 'E': 80, 'D': 41, 'G': 39, 'F': 29, 'H': 28, 'O': 23, 'K': 18, 'C': 3}) matched 389
+19v [('KA', 5), ('EK', 4), ('AK', 3), ('AD', 2), ('DK', 1), ('KE', 1), ('OE', 1), ('ED', 1), ('FA', 1), ('EH', 1), ('EA', 1)]
+106v [('OD', 6), ('AE', 3), ('CA', 3), ('AO', 3), ('EO', 3), ('EK', 2), ('KA', 2), ('EF', 2), ('DA', 1), ('KE', 1), ('AK', 1), ('AD', 1), ('EA', 1), ('DC', 1), ('EC', 1), ('FA', 1), ('EH', 1), ('HF', 1)]
+40r [('EF', 4), ('EG', 3), ('FE', 2), ('AF', 1), ('AE', 1)]
+113r [('AE', 7), ('FA', 5), ('EG', 4), ('OD', 4), ('AF', 3), ('EK', 3), ('AO', 2), ('EO', 2), ('EF', 2), ('DA', 1), ('GE', 1), ('AD', 1), ('KA', 1), ('AG', 1), ('AH', 1)]
+79r [('AD', 11), ('EH', 6), ('FA', 5), ('EF', 5), ('KA', 1), ('AF', 1), ('AO', 1), ('OD', 1), ('EG', 1), ('AE', 1), ('HF', 1)]
+99r [('EH', 8), ('EG', 5), ('AE', 5), ('EF', 3), ('FA', 3), ('FE', 2), ('AD', 2), ('GE', 1), ('EA', 1), ('DF', 1), ('EO', 1)]
+neighbours (35.0, 23.16236, 0.220408) fit step (27.0, 36.60718, 0.799912) fixed step (27.0, 23.16495, 0.385146)
+hits trained skip Counter({'OD': 11, 'KA': 9, 'AK': 4, 'HF': 2, 'AG': 1})
+hits neighbours Counter({'AD': 17, 'EH': 16, 'DA': 2})

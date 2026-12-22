@@ -1,0 +1,17 @@
+source,groups,edge,unit,rank,at_edge,total,share
+service,441,first,m,1,76,122,0.62295
+service,441,first,p,2,52,58,0.89655
+service,441,last,o,1,169,338,0.5
+other_A,468,first,p,1,66,70,0.94286
+other_A,468,first,f,7,28,30,0.93333
+other_A,468,first,q,10,23,23,1.0
+other_A,468,last,a,1,133,321,0.41433
+other_B,525,first,p,1,95,103,0.92233
+other_B,525,first,m,4,44,55,0.8
+other_B,525,first,q,8,27,30,0.9
+other_B,525,first,f,12,19,22,0.86364
+other_B,525,last,a,1,142,335,0.42388
+all_other,993,first,p,1,161,173,0.93064
+all_other,993,first,q,8,50,53,0.9434
+all_other,993,first,f,9,47,52,0.90385
+all_other,993,last,a,1,275,656,0.41921

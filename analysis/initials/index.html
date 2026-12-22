@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decorated and extended initials · MS 408</title>
+<link rel="stylesheet" href="../font/forms.css">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="view.js" defer></script>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="bar"><span>Beinecke MS 408 <b> / </b> Photographic index</span>
+<nav><a href="selection.jpg">Comparison sheet</a><a href="catalogue.tsv">Full table</a><a href="../parallel/index.html">Visual book ↗</a></nav></div>
+<h1>Decorated and extended initials</h1>
+<p>Compare the dots on f14v with the stripes on both sides of f78. Open a photograph to see the surrounding lines.</p>
+<div id="sections" class="switch" aria-label="Collection"></div>
+</div>
+</header>
+<main class="wrap">
+<section class="controls" aria-label="Filters">
+<div class="filterrow">
+<div id="filters"></div>
+<div class="query"><input id="find" type="search" placeholder="Folio, ink or G number" aria-label="Search">
+<select id="order" aria-label="Sort photographs"><option value="feature">Highlights first</option><option value="page">In book order</option><option value="width">Widest first</option><option value="height">Tallest first</option></select></div>
+</div>
+<div class="status"><span id="status" aria-live="polite"></span><button id="reset">Reset</button><button id="how">How I counted</button></div>
+</section>
+<div id="gallery"></div>
+<noscript>Enable JavaScript to filter photographs or open the <a href="selection.jpg">comparison sheet</a>.</noscript>
+<footer>
+<p>Ordinary colour photographs · Yale University Library, Beinecke MS 408</p>
+<nav><a href="sources.tsv">Sources</a><a href="survey.tsv">All screened locations</a><a href="README.md">Study notes</a><a href="../dictionary/10-review/visual/reader-guide/index.html">Illustrated key</a></nav>
+</footer>
+</main>
+<dialog id="detail" aria-labelledby="heading">
+<div class="top"><strong id="counter"></strong><button id="prev" title="Previous photograph (left arrow)">← Previous</button><button id="next" title="Next photograph (right arrow)">Next →</button><button class="close" aria-label="Close">×</button></div>
+<div class="scroll"><div id="item"></div></div>
+</dialog>
+<dialog id="method" aria-labelledby="methodheading">
+<div class="top"><strong>MS 408</strong><button class="close" aria-label="Close">×</button></div>
+<div class="scroll prose">
+<h2 id="methodheading">What counts as an initial?</h2>
+<p id="coverage"></p>
+<p>The first indexed location on a mapped line counts as an opening. A line can continue a paragraph. A single outline may cover several signs. A label beside a star, a ring inscription or a large form after a smaller one appears separately when it has no first position on a mapped line.</p>
+<h3>What to compare</h3>
+<p>On f14v the marks sit inside a band. On f78r and f78v groups of three strokes cross it. On f102r small arches sit between two long posts. On f105r hooks rise above a line and dots hang below. The base shapes differ. The strokes at f107v fall between a star and the writing, so I left them in the uncertain set.</p>
+<p>The long arms include every G7b in the current visual book. Some are modest. The separate height screen uses at least 120 pixels for G3 or 135 for G7. I also checked opening G63 and G75 curves at least 90 pixels wide. These are comparison thresholds. The measurements cover the sign or linked detail, including its loops. They cannot establish that the writer intended emphasis.</p>
+<p>Each linked flourish appears once. For example, on f42r two index boxes share a loop. The gallery keeps both numbers on one card. G13 stays whole. An open reading can have clearly visible decoration.</p>
+<p>The extra candidates include intermediate arms, isolated points, contacts, and possible damage. Reader observations and book decisions are separate. A stroke can be clear while its interpretation remains uncertain. This collection gives us shapes to compare when testing whether different openings can be read alike. It supplies no sound or meaning.</p>
+<p><a href="README.md">Methods and limits</a> · <a href="notes.tsv">Individual observations</a> · <a href="sources.tsv">Local and Yale sources</a></p>
+</div>
+</dialog>
+</body>
+</html>

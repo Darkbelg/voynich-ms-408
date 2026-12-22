@@ -1,0 +1,94 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+43	4300102	43001005	target	?	[G54]	[G54]	tentative match	-
+43	4300103	43001010	control	G87	G87	G87	firm match	1
+43	4300103	43001011	target	?	G54	G54	firm match	-
+43	4300104	43001015	target	?	G54	G54	firm match	-
+43	4300105	43001016	target	?	G64	G64	firm match	-
+43	4300105	43001017	target	?	G7	G7	firm match	-
+43	4300105	43001018	target	?	G2	[G2]	tentative match	-
+43	4300109	43001031	target	?	[G7]	[G7]	tentative match	-
+43	4300109	43001033	control	G75	G75	G75	firm match	1
+43	4300111	43001037	target	?	G75	[G75]	tentative match	-
+43	4300201	43002001	target	?	G87	G87	firm match	-
+43	4300201	43002002	target	?	G54	G54	firm match	-
+43	4300203	43002004	control	G5	G5	G5	firm match	1
+43	4300203	43002005	control	G87	G87	G87	firm match	1
+43	4300203	43002006	target	?	G54	G54	firm match	-
+43	4300206	43002016	target	?	G54	G54	firm match	-
+43	4300212	43002033	target	?	[G799]	[G799]	tentative match	-
+43	4300301	43003005	target	?	G54	G54	firm match	-
+43	4300306	43003018	target	?	[G54]	[G54]	tentative match	-
+43	4300405	43004014	target	?	G63	G63	firm match	-
+43	4300406	43004020	target	?	G54	G54	firm match	-
+43	4300607	43006020	target	?	G54	G54	firm match	-
+43	4300607	43006021	target	?	G64	G64	firm match	-
+43	4300701	43007004	target	?	G54	G54	firm match	-
+43	4300701	43007007	control	G75	G75	G75	firm match	1
+43	4300803	43008010	target	?	G296	G296	firm match	-
+43	4300803	43008011	target	?	[G9]	[G9a]	different	-
+43	4300902	43009007	target	?	[G54]	G54	tentative match	-
+43	4300904	43009013	target	?	[G296]+?	[G296]	different	-
+43	4300904	43009014	target	?	G3+[G87]	G3	different	-
+43	4301106	43011019	target	?	[G87]	[G87]	tentative match	-
+43	4301201	43012003	target	?	?	?	both open	-
+43	4301202	43012009	control	G87	G87	G87	firm match	1
+43	4301202	43012010	target	?	[G63]	[G63]	tentative match	-
+43	4301301	43013001	target	?	[G87]	[G87]	tentative match	-
+43	4301407	43014024	target	?	G3	G3	firm match	-
+43	4301407	43014026	target	?	G54	G54	firm match	-
+43	4301501	43015005	target	?	G54	G54	firm match	-
+43	4301502	43015007	target	?	G54	G54	firm match	-
+43	4301503	43015010	target	?	?	[G799]	different	-
+43	4301605	43016016	target	?	G87	G87	firm match	-
+43	4301605	43016018	target	?	G75	[G75]	tentative match	-
+43	4301609	43016029	control	G87	G87	G87	firm match	1
+43	4301609	43016030	target	?	G54	G54	firm match	-
+43	4301702	43017006	target	?	G64	G64	firm match	-
+43	4301702	43017010	target	?	[G9a]	[G9a]	tentative match	-
+43	4301805	43018017	target	?	G54	G54	firm match	-
+43	4302005	43020015	control	G87	G87	G87	firm match	1
+43	4302005	43020016	target	?	G54	G54	firm match	-
+44	4400101	44001003	target	?	[G63]	[G63]	tentative match	-
+44	4400102	44001008	target	?	G7	G7	firm match	-
+44	4400201	44002003	target	?	[G63]	G63	tentative match	-
+44	4400403	44004006	target	?	G2	G2	firm match	-
+44	4400502	44005009	target	?	G54	G54	firm match	-
+44	4400506	44005021	target	?	G75	G75	firm match	-
+44	4400703	44007012	target	?	[G75]	[G75]	tentative match	-
+44	4400801	44008001	target	?	?	?	both open	-
+44	4401004	44010010	control	G64	G64	G64	firm match	1
+44	4401004	44010011	target	?	G296	G296	firm match	-
+44	4401004	44010013	control	G8	G8	G8	firm match	1
+44	4401004	44010014	target	?	[G8]	[G8]	tentative match	-
+44	4401004	44010015	target	?	[G9a]	[G9a]	tentative match	-
+44	4401004	44010016	target	?	?	?	both open	-
+44	4401102	44011006	control	G75	G75	G75	firm match	1
+44	4401102	44011010	target	?	G63	G63	firm match	-
+44	4401202	44012007	target	?	[G63]	[G63]	tentative match	-
+44	4401203	44012008	target	?	G1	G1	firm match	-
+44	4401203	44012013	target	?	[G54]	[G54]	tentative match	-
+44	4401305	44013017	target	?	G799	G799	firm match	-
+44	4401404	44014016	target	?	[G54]	[G54]	tentative match	-
+44	4401503	44015008	target	?	[G63]	[G63]	tentative match	-
+44	4401701	44017001	target	?	?	?	both open	-
+44	4401702	44017007	target	?	[G87]	[G75]	different	-
+44	4401903	44019009	target	?	G64	G64	firm match	-
+44	4401903	44019010	control	G75	G75	G75	firm match	1
+44	4401904	44019015	target	?	G54	G54	firm match	-
+44	4401904	44019016	control	G75	G75	G75	firm match	1
+44	4402003	44020009	target	?	G54	G54	firm match	-
+44	4402101	44021002	target	?	[G87]	[G87]	tentative match	-
+44	4402201	44022001	target	?	?	?	both open	-
+44	4402204	44022008	control	G64	G64	G64	firm match	1
+44	4402204	44022010	target	?	G54	G54	firm match	-
+44	4402204	44022012	target	?	G54	G54	firm match	-
+45	4500306	45003020	target	?	[G64]	[G799]	different	-
+45	4500806	45008026	target	?	?	?	both open	-
+45	4500806	45008027	control	G87	[G87]	[G87]	tentative match	1
+46	4601303	46013011	target	?	[G63]	[G63]	tentative match	-
+46	4601305	46013017	control	G64	G64	G64	firm match	1
+46	4601305	46013018	control	G57	[G57]	[G57]	tentative match	1
+46	4601305	46013019	target	?	?	[G799]	different	-
+46	4601601	46016004	target	?	[G87]	[G87]	tentative match	-
+46	4690101	46901001	target	?	?	?	both open	-
+46	4690101	46901002	target	?	?	?	both open	-

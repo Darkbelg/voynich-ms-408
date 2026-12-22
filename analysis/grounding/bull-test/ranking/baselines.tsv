@@ -1,0 +1,5 @@
+slot	reference	predicted	hits	missing	extra	errors
+B	unlabelled	0	0			0
+B	universal	9	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		9
+A	unlabelled	0	0		Pisces Aries Gemini Cancer Virgo	5
+A	universal	9	5	Leo Libra Scorpio Sagittarius		4

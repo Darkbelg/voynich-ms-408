@@ -1,0 +1,16 @@
+division	G13	tips	f3r_reversals	f3r_with_cue	f22r_reversals	f22r_with_cue	same_reversal	split_opposite_pairs	controls_with_reversal	controls_with_cue	shared_ordered_pairs	plantain_repeated_first	controls_repeated_first	controls_at_least_target	n_controls
+run	parts	separate	3	0	4	0	0	2	65	12	67	1	78	78	110
+run	parts	pool3	3	0	4	0	0	2	67	12	67	1	78	78	110
+run	parts	pool	3	0	6	0	0	2	67	12	67	1	78	78	110
+run	whole	separate	3	0	4	0	0	2	65	12	67	1	78	78	110
+run	whole	pool3	3	0	4	0	0	2	67	12	67	1	78	78	110
+run	whole	pool	3	0	4	0	0	2	67	12	67	1	78	78	110
+trial	parts	separate	3	0	2	0	0	1	63	8	63	2	75	54	110
+trial	parts	pool3	3	0	2	0	0	1	66	10	63	2	75	54	110
+trial	parts	pool	3	0	4	0	0	1	66	10	63	2	75	54	110
+trial	whole	separate	3	0	2	0	0	1	63	8	63	2	75	54	110
+trial	whole	pool3	3	0	2	0	0	1	66	10	63	2	75	54	110
+trial	whole	pool	3	0	2	0	0	1	66	10	63	2	75	54	110
+four	parts	separate	55	0	113	15	0	114	106	85	1203	65	105	26	110
+four	parts	pool3	58	0	113	15	0	115	106	87	1264	74	106	32	110
+four	parts	pool	58	0	115	15	0	116	106	88	1270	74	106	33	110

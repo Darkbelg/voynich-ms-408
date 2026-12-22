@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where does a passage start? · Beinecke MS 408</title>
+<link rel="stylesheet" href="style.css"><script defer src="examples.js"></script><script defer src="view.js"></script></head>
+<body>
+<header><a href="../parallel/index.html#200">← Visual book</a><nav aria-label="Comparisons"><a href="#pair/1">Openings</a><a href="#stars">Star colours</a><a href="#history">Medieval texts</a></nav><a href="README.md">Study notes ↗</a></header>
+<main>
+<section id="pair">
+<div class="intro"><h1>Where does a passage start?</h1><div class="select"><button id="back" aria-label="Previous pair">←</button><select id="choose" aria-label="Choose a comparison"></select><button id="next" aria-label="Next pair">→</button></div></div>
+<p class="lead" id="lead"></p>
+<div id="cards" class="grid"></div>
+<div class="caption"><span>Orange pointers mark the row. Hover or focus a sign to locate it. Click to open its ink in the book. Brown marks uncertainty.</span><button id="all">Show complete rows</button></div>
+<h2>Do entries begin with the same expression?</h2>
+<p><a href="../readings-g7/index.html">Compare possible G7 readings with illustrated labels</a> · <a href="../readings-g7/index.html#test">Try different allowances for misclassification</a></p>
+<p>On nine test pages we compared rows near stars with other rows. We chose the patterns on twelve earlier pages. A star can fall between rows, so the assignments are approximate.</p>
+<div class="results">
+<table><thead><tr><th>At the start</th><th>Near a star</th><th>Other rows</th></tr></thead>
+<tbody><tr><td>△ &nbsp; G7</td><td>47 / 119</td><td>17 / 303</td></tr>
+<tr><td>△ ◆ ●</td><td>9 / 119</td><td>2 / 303</td></tr>
+<tr><td>◆ ● in places 2–3</td><td>19 / 119</td><td>42 / 303</td></tr></tbody></table>
+<p><strong>The single sign carries most of the clue.</strong> The shapes following it vary. A repeated instruction like the one in the <a href="#history">German monthly regimen</a> would leave a longer shared opening. We found no such common formula in these tests. <a href="tests/results.tsv">See all patterns</a></p>
+</div>
+<h2>How often does △ G7 open a row?</h2>
+<p>A row counts as wider when it extends past the previous row by at least 15% of its own span. The left edges must be within 120 pixels. <a href="design/transfer.md">Read the criteria</a></p>
+<div class="results">
+<table><thead><tr><th>Section</th><th>Wider rows</th><th>Other rows</th></tr></thead>
+<tbody><tr><td>Starred test pages</td><td>50 / 80 · 63%</td><td>13 / 314 · 4%</td></tr>
+<tr><td>f75r–84v</td><td>24 / 39 · 62%</td><td>18 / 613 · 3%</td></tr>
+<tr><td>f1r–57r</td><td>9 / 65 · 14%</td><td>8 / 839 · 1%</td></tr></tbody></table>
+<p>The wider rows often open with △ G7. It also recurs <a href="#pair/7">inside lines</a>. In the early section ■ G3 is more frequent at these openings. Neither shape has an established translation. This second test uses line widths alone, so the rows counted here differ from the first test. <a href="tests/all-rows.tsv">Inspect the counted rows</a></p>
+</div>
+</section>
+<section id="stars" hidden>
+<h1>Do the colours alternate?</h1>
+<p class="lead">All 119 neighbouring pairs on the nine test pages change colour. On the earlier pages 141 of 155 clear pairs do. We count pairs within each page and skip pairs with a disputed colour. Select a star to inspect its location in the book.</p>
+<div class="select"><label for="phase">Pages</label><select id="phase"><option value="held">Nine test faces</option><option value="fit">Twelve earlier faces</option></select><button id="colour">Reveal classifications</button></div>
+<div id="strips"></div>
+<p>Each strip follows the original margin from top to bottom. A star can lie between two rows. Links use its approximate row. <a href="tests/stars.tsv">Coordinates</a> · <a href="panel1.png">Shuffled set 1</a> · <a href="panel2.png">Set 2</a> · <a href="tests/blind.tsv">Independent judgements</a></p>
+</section>
+<section id="history" hidden>
+<h1>What can we recognise in readable manuscripts?</h1>
+<p class="lead">The same page feature can serve different purposes. These comparisons test what the layout can tell us before we assign meanings.</p>
+<div class="grid">
+<article><h2>A clause after a changing heading</h2><p>Heidelberg · Cod. Pal. germ. 5 · f17r</p><a href="../medieval-reference/cases/german/originals/17r.jpg"><img src="details/month.jpg" alt="Six red month headings, each followed by a large red initial and a repeated dark phrase"></a>
+<p>The six month names differ, but each body opens <i>In dem monat soltu</i>, “In this month you should …”. The match continues beyond the large red initial. No comparable fixed opening reached our threshold in MS 408.</p>
+<p><a href="../medieval-reference/index.html#german/january">Read the text</a> · <a href="readers/calendar.md">Calendar and lunary</a> · <a href="https://digi.ub.uni-heidelberg.de/diglitData/image/cpg5/4/17r.jpg">Heidelberg ↗</a></p></article>
+<article><h2>Another remedy within a line</h2><p>Cambridge · University Library Add. 9309 · f4r</p><a href="../medieval-reference/cases/english/derived/passage.png"><img src="details/cam.jpg" alt="Middle English writing with inset headings followed by Take"></a>
+<p>Two headings in lines 4–19 lead into instructions beginning <i>Take</i>. At the right of line 12, <i>Anoþ(er) take</i> appears to introduce a third preparation. The divisions in the writing and the instructions do not correspond one for one.</p>
+<p><a href="../medieval-reference/index.html#english/four-r">Read the text</a> · <a href="readers/remedies.md">English and Occitan</a> · <a href="https://cudl.lib.cam.ac.uk/view/MS-ADD-09309/10">Cambridge ↗</a></p>
+<h2>Where else can a formula occur?</h2><p>Four recurrent fields in a Latin health manual often begin partway along a line. In French prose a phrase divides across line breaks twice and also occurs intact. <a href="readers/reference.md">See the visual tests and counterexamples</a></p></article></div>
+</section>
+</main><footer>Beinecke MS 408 · Ordinary colour photographs, Yale University Library · <a href="sources.tsv">Sources and checksums</a> · <a href="readers/critic.md">Independent critique</a></footer>
+</body></html>

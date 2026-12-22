@@ -1,0 +1,3 @@
+# Independent reading of the New York page
+
+The reader examined only the supplied photograph after the illustrated guide. The upper opening appears to read [C]ichuta (4200,1470–6710,1895 including the initial), supported by “la cicuta” on the fourth line (6380,1860–6810,1985). The lower opening looks like [C]amepiteos (1360,6135–2160,6555), with an uncertain letter between t and o. A small brown x lies between the lower roots (5838,9534–5886,9597). No unambiguous folio number was found. The gutter is on the right. The upper plant has umbrella-shaped heads and fine foliage. The lower has paired leaves and three dark spikes.

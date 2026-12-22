@@ -1,0 +1,7 @@
+split	role	edges	left	right	both	expected
+development	gap	240	28	7	2	1.1333333333333333
+development	wrap	70	12	2	0	1.1666666666666665
+development	end	58	13	7	3	2.5
+reserve	gap	45	7	1	1	0.6666666666666666
+reserve	wrap	18	1	0	0	0.0
+reserve	end	9	2	2	1	1.0

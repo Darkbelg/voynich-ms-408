@@ -1,0 +1,193 @@
+unit	style	mode	area	orientation	scope	names	score	passed	trials	ge	best
+caption	strict	index	ring	Capricorn+	direct	3	0		6	6	0
+caption	strict	index	ring	Capricorn+	broader	5	0		120	120	0
+caption	strict	index	ring	Aquarius-	direct	3	0		6	6	0
+caption	strict	index	ring	Aquarius-	broader	5	0		120	120	1
+caption	strict	index	sheet	Capricorn+	direct	3	0		6	6	0
+caption	strict	index	sheet	Capricorn+	broader	5	0		120	120	0
+caption	strict	index	sheet	Aquarius-	direct	3	0		6	6	0
+caption	strict	index	sheet	Aquarius-	broader	5	0		120	120	1
+panel	strict	index	ring	Capricorn+	direct	3	0		6	6	0
+panel	strict	index	ring	Capricorn+	broader	5	0		120	120	0
+panel	strict	index	ring	Aquarius-	direct	3	0		6	6	0
+panel	strict	index	ring	Aquarius-	broader	5	0		120	120	1
+panel	strict	index	sheet	Capricorn+	direct	3	0		6	6	0
+panel	strict	index	sheet	Capricorn+	broader	5	0		120	120	0
+panel	strict	index	sheet	Aquarius-	direct	3	0		6	6	0
+panel	strict	index	sheet	Aquarius-	broader	5	0		120	120	1
+caption	strict	trial	ring	Capricorn+	direct	3	0		6	6	0
+caption	strict	trial	ring	Capricorn+	broader	5	0		120	120	0
+caption	strict	trial	ring	Aquarius-	direct	3	0		6	6	0
+caption	strict	trial	ring	Aquarius-	broader	5	0		120	120	1
+caption	strict	trial	sheet	Capricorn+	direct	3	0		6	6	0
+caption	strict	trial	sheet	Capricorn+	broader	5	0		120	120	0
+caption	strict	trial	sheet	Aquarius-	direct	3	0		6	6	0
+caption	strict	trial	sheet	Aquarius-	broader	5	0		120	120	1
+panel	strict	trial	ring	Capricorn+	direct	3	0		6	6	0
+panel	strict	trial	ring	Capricorn+	broader	5	0		120	120	0
+panel	strict	trial	ring	Aquarius-	direct	3	0		6	6	0
+panel	strict	trial	ring	Aquarius-	broader	5	0		120	120	1
+panel	strict	trial	sheet	Capricorn+	direct	3	0		6	6	0
+panel	strict	trial	sheet	Capricorn+	broader	5	0		120	120	0
+panel	strict	trial	sheet	Aquarius-	direct	3	0		6	6	0
+panel	strict	trial	sheet	Aquarius-	broader	5	0		120	120	1
+caption	strict	window	ring	Capricorn+	direct	3	1	Cancer	6	6	1
+caption	strict	window	ring	Capricorn+	broader	5	2	Cancer Scorpio	120	54	2
+caption	strict	window	ring	Aquarius-	direct	3	1	Cancer	6	2	1
+caption	strict	window	ring	Aquarius-	broader	5	1	Cancer	120	108	2
+caption	strict	window	sheet	Capricorn+	direct	3	1	Cancer	6	6	1
+caption	strict	window	sheet	Capricorn+	broader	5	2	Cancer Scorpio	120	54	2
+caption	strict	window	sheet	Aquarius-	direct	3	1	Cancer	6	2	1
+caption	strict	window	sheet	Aquarius-	broader	5	1	Cancer	120	108	2
+panel	strict	window	ring	Capricorn+	direct	3	2	Cancer Leo	6	4	2
+panel	strict	window	ring	Capricorn+	broader	5	3	Cancer Leo Scorpio	120	52	4
+panel	strict	window	ring	Aquarius-	direct	3	1	Cancer	6	4	1
+panel	strict	window	ring	Aquarius-	broader	5	2	Cancer Libra	120	112	4
+panel	strict	window	sheet	Capricorn+	direct	3	2	Cancer Leo	6	4	2
+panel	strict	window	sheet	Capricorn+	broader	5	3	Cancer Leo Scorpio	120	52	4
+panel	strict	window	sheet	Aquarius-	direct	3	1	Cancer	6	4	1
+panel	strict	window	sheet	Aquarius-	broader	5	2	Cancer Libra	120	112	4
+caption	tips	index	ring	Capricorn+	direct	3	0		6	6	0
+caption	tips	index	ring	Capricorn+	broader	5	0		120	120	0
+caption	tips	index	ring	Aquarius-	direct	3	0		6	6	0
+caption	tips	index	ring	Aquarius-	broader	5	0		120	120	1
+caption	tips	index	sheet	Capricorn+	direct	3	0		6	6	0
+caption	tips	index	sheet	Capricorn+	broader	5	0		120	120	0
+caption	tips	index	sheet	Aquarius-	direct	3	0		6	6	0
+caption	tips	index	sheet	Aquarius-	broader	5	0		120	120	1
+panel	tips	index	ring	Capricorn+	direct	3	0		6	6	0
+panel	tips	index	ring	Capricorn+	broader	5	0		120	120	0
+panel	tips	index	ring	Aquarius-	direct	3	0		6	6	0
+panel	tips	index	ring	Aquarius-	broader	5	0		120	120	1
+panel	tips	index	sheet	Capricorn+	direct	3	0		6	6	0
+panel	tips	index	sheet	Capricorn+	broader	5	0		120	120	0
+panel	tips	index	sheet	Aquarius-	direct	3	0		6	6	0
+panel	tips	index	sheet	Aquarius-	broader	5	0		120	120	1
+caption	tips	trial	ring	Capricorn+	direct	3	0		6	6	0
+caption	tips	trial	ring	Capricorn+	broader	5	0		120	120	0
+caption	tips	trial	ring	Aquarius-	direct	3	0		6	6	0
+caption	tips	trial	ring	Aquarius-	broader	5	0		120	120	1
+caption	tips	trial	sheet	Capricorn+	direct	3	0		6	6	0
+caption	tips	trial	sheet	Capricorn+	broader	5	0		120	120	0
+caption	tips	trial	sheet	Aquarius-	direct	3	0		6	6	0
+caption	tips	trial	sheet	Aquarius-	broader	5	0		120	120	1
+panel	tips	trial	ring	Capricorn+	direct	3	0		6	6	0
+panel	tips	trial	ring	Capricorn+	broader	5	0		120	120	0
+panel	tips	trial	ring	Aquarius-	direct	3	0		6	6	0
+panel	tips	trial	ring	Aquarius-	broader	5	0		120	120	1
+panel	tips	trial	sheet	Capricorn+	direct	3	0		6	6	0
+panel	tips	trial	sheet	Capricorn+	broader	5	0		120	120	0
+panel	tips	trial	sheet	Aquarius-	direct	3	0		6	6	0
+panel	tips	trial	sheet	Aquarius-	broader	5	0		120	120	1
+caption	tips	window	ring	Capricorn+	direct	3	1	Cancer	6	6	1
+caption	tips	window	ring	Capricorn+	broader	5	2	Cancer Scorpio	120	54	2
+caption	tips	window	ring	Aquarius-	direct	3	1	Cancer	6	2	1
+caption	tips	window	ring	Aquarius-	broader	5	1	Cancer	120	108	2
+caption	tips	window	sheet	Capricorn+	direct	3	1	Cancer	6	6	1
+caption	tips	window	sheet	Capricorn+	broader	5	2	Cancer Scorpio	120	54	2
+caption	tips	window	sheet	Aquarius-	direct	3	1	Cancer	6	2	1
+caption	tips	window	sheet	Aquarius-	broader	5	1	Cancer	120	108	2
+panel	tips	window	ring	Capricorn+	direct	3	2	Cancer Leo	6	4	2
+panel	tips	window	ring	Capricorn+	broader	5	3	Cancer Leo Scorpio	120	52	4
+panel	tips	window	ring	Aquarius-	direct	3	1	Cancer	6	4	1
+panel	tips	window	ring	Aquarius-	broader	5	2	Cancer Libra	120	112	4
+panel	tips	window	sheet	Capricorn+	direct	3	2	Cancer Leo	6	4	2
+panel	tips	window	sheet	Capricorn+	broader	5	3	Cancer Leo Scorpio	120	52	4
+panel	tips	window	sheet	Aquarius-	direct	3	1	Cancer	6	4	1
+panel	tips	window	sheet	Aquarius-	broader	5	2	Cancer Libra	120	112	4
+caption	pooled	index	ring	Capricorn+	direct	3	0		6	6	0
+caption	pooled	index	ring	Capricorn+	broader	5	0		120	120	0
+caption	pooled	index	ring	Aquarius-	direct	3	0		6	6	0
+caption	pooled	index	ring	Aquarius-	broader	5	0		120	120	1
+caption	pooled	index	sheet	Capricorn+	direct	3	0		6	6	0
+caption	pooled	index	sheet	Capricorn+	broader	5	0		120	120	0
+caption	pooled	index	sheet	Aquarius-	direct	3	0		6	6	0
+caption	pooled	index	sheet	Aquarius-	broader	5	0		120	120	1
+panel	pooled	index	ring	Capricorn+	direct	3	0		6	6	0
+panel	pooled	index	ring	Capricorn+	broader	5	0		120	120	0
+panel	pooled	index	ring	Aquarius-	direct	3	0		6	6	0
+panel	pooled	index	ring	Aquarius-	broader	5	0		120	120	1
+panel	pooled	index	sheet	Capricorn+	direct	3	0		6	6	0
+panel	pooled	index	sheet	Capricorn+	broader	5	0		120	120	0
+panel	pooled	index	sheet	Aquarius-	direct	3	0		6	6	0
+panel	pooled	index	sheet	Aquarius-	broader	5	0		120	120	1
+caption	pooled	trial	ring	Capricorn+	direct	3	0		6	6	0
+caption	pooled	trial	ring	Capricorn+	broader	5	0		120	120	0
+caption	pooled	trial	ring	Aquarius-	direct	3	0		6	6	0
+caption	pooled	trial	ring	Aquarius-	broader	5	0		120	120	1
+caption	pooled	trial	sheet	Capricorn+	direct	3	0		6	6	0
+caption	pooled	trial	sheet	Capricorn+	broader	5	0		120	120	0
+caption	pooled	trial	sheet	Aquarius-	direct	3	0		6	6	0
+caption	pooled	trial	sheet	Aquarius-	broader	5	0		120	120	1
+panel	pooled	trial	ring	Capricorn+	direct	3	0		6	6	0
+panel	pooled	trial	ring	Capricorn+	broader	5	0		120	120	0
+panel	pooled	trial	ring	Aquarius-	direct	3	0		6	6	0
+panel	pooled	trial	ring	Aquarius-	broader	5	0		120	120	1
+panel	pooled	trial	sheet	Capricorn+	direct	3	0		6	6	0
+panel	pooled	trial	sheet	Capricorn+	broader	5	0		120	120	0
+panel	pooled	trial	sheet	Aquarius-	direct	3	0		6	6	0
+panel	pooled	trial	sheet	Aquarius-	broader	5	0		120	120	1
+caption	pooled	window	ring	Capricorn+	direct	3	1	Cancer	6	6	1
+caption	pooled	window	ring	Capricorn+	broader	5	2	Cancer Scorpio	120	54	2
+caption	pooled	window	ring	Aquarius-	direct	3	1	Cancer	6	2	1
+caption	pooled	window	ring	Aquarius-	broader	5	1	Cancer	120	108	2
+caption	pooled	window	sheet	Capricorn+	direct	3	1	Cancer	6	6	1
+caption	pooled	window	sheet	Capricorn+	broader	5	2	Cancer Scorpio	120	54	2
+caption	pooled	window	sheet	Aquarius-	direct	3	1	Cancer	6	2	1
+caption	pooled	window	sheet	Aquarius-	broader	5	1	Cancer	120	108	2
+panel	pooled	window	ring	Capricorn+	direct	3	2	Cancer Leo	6	4	2
+panel	pooled	window	ring	Capricorn+	broader	5	3	Cancer Leo Scorpio	120	52	4
+panel	pooled	window	ring	Aquarius-	direct	3	1	Cancer	6	4	1
+panel	pooled	window	ring	Aquarius-	broader	5	2	Cancer Libra	120	112	4
+panel	pooled	window	sheet	Capricorn+	direct	3	2	Cancer Leo	6	4	2
+panel	pooled	window	sheet	Capricorn+	broader	5	3	Cancer Leo Scorpio	120	52	4
+panel	pooled	window	sheet	Aquarius-	direct	3	1	Cancer	6	4	1
+panel	pooled	window	sheet	Aquarius-	broader	5	2	Cancer Libra	120	112	4
+caption	expanded	index	ring	Capricorn+	direct	3	0		6	6	0
+caption	expanded	index	ring	Capricorn+	broader	5	0		120	120	0
+caption	expanded	index	ring	Aquarius-	direct	3	0		6	6	0
+caption	expanded	index	ring	Aquarius-	broader	5	0		120	120	1
+caption	expanded	index	sheet	Capricorn+	direct	3	0		6	6	0
+caption	expanded	index	sheet	Capricorn+	broader	5	0		120	120	0
+caption	expanded	index	sheet	Aquarius-	direct	3	0		6	6	0
+caption	expanded	index	sheet	Aquarius-	broader	5	0		120	120	1
+panel	expanded	index	ring	Capricorn+	direct	3	0		6	6	0
+panel	expanded	index	ring	Capricorn+	broader	5	0		120	120	0
+panel	expanded	index	ring	Aquarius-	direct	3	0		6	6	0
+panel	expanded	index	ring	Aquarius-	broader	5	0		120	120	1
+panel	expanded	index	sheet	Capricorn+	direct	3	0		6	6	0
+panel	expanded	index	sheet	Capricorn+	broader	5	0		120	120	0
+panel	expanded	index	sheet	Aquarius-	direct	3	0		6	6	0
+panel	expanded	index	sheet	Aquarius-	broader	5	0		120	120	1
+caption	expanded	trial	ring	Capricorn+	direct	3	0		6	6	0
+caption	expanded	trial	ring	Capricorn+	broader	5	0		120	120	0
+caption	expanded	trial	ring	Aquarius-	direct	3	0		6	6	0
+caption	expanded	trial	ring	Aquarius-	broader	5	0		120	120	1
+caption	expanded	trial	sheet	Capricorn+	direct	3	0		6	6	0
+caption	expanded	trial	sheet	Capricorn+	broader	5	0		120	120	0
+caption	expanded	trial	sheet	Aquarius-	direct	3	0		6	6	0
+caption	expanded	trial	sheet	Aquarius-	broader	5	0		120	120	1
+panel	expanded	trial	ring	Capricorn+	direct	3	0		6	6	0
+panel	expanded	trial	ring	Capricorn+	broader	5	0		120	120	0
+panel	expanded	trial	ring	Aquarius-	direct	3	0		6	6	0
+panel	expanded	trial	ring	Aquarius-	broader	5	0		120	120	1
+panel	expanded	trial	sheet	Capricorn+	direct	3	0		6	6	0
+panel	expanded	trial	sheet	Capricorn+	broader	5	0		120	120	0
+panel	expanded	trial	sheet	Aquarius-	direct	3	0		6	6	0
+panel	expanded	trial	sheet	Aquarius-	broader	5	0		120	120	1
+caption	expanded	window	ring	Capricorn+	direct	3	2	Taurus Cancer	6	6	2
+caption	expanded	window	ring	Capricorn+	broader	5	3	Taurus Gemini Cancer Scorpio Sagittarius	120	120	4
+caption	expanded	window	ring	Aquarius-	direct	3	2	Taurus Cancer	6	6	2
+caption	expanded	window	ring	Aquarius-	broader	5	3	Taurus Gemini Cancer Libra	120	96	4
+caption	expanded	window	sheet	Capricorn+	direct	3	2	Taurus Cancer	6	6	2
+caption	expanded	window	sheet	Capricorn+	broader	5	3	Taurus Gemini Cancer Scorpio Sagittarius	120	120	4
+caption	expanded	window	sheet	Aquarius-	direct	3	2	Taurus Cancer	6	6	2
+caption	expanded	window	sheet	Aquarius-	broader	5	3	Taurus Gemini Cancer Libra	120	96	4
+panel	expanded	window	ring	Capricorn+	direct	3	3	Taurus Cancer Leo	6	6	3
+panel	expanded	window	ring	Capricorn+	broader	5	5	Taurus Gemini Cancer Leo Libra Scorpio Sagittarius	120	120	5
+panel	expanded	window	ring	Aquarius-	direct	3	3	Taurus Cancer Leo	6	6	3
+panel	expanded	window	ring	Aquarius-	broader	5	4	Taurus Gemini Cancer Leo Libra	120	120	5
+panel	expanded	window	sheet	Capricorn+	direct	3	3	Taurus Cancer Leo	6	6	3
+panel	expanded	window	sheet	Capricorn+	broader	5	5	Taurus Gemini Cancer Leo Libra Scorpio Sagittarius	120	120	5
+panel	expanded	window	sheet	Aquarius-	direct	3	3	Taurus Cancer Leo	6	6	3
+panel	expanded	window	sheet	Aquarius-	broader	5	4	Taurus Gemini Cancer Leo Libra	120	120	5

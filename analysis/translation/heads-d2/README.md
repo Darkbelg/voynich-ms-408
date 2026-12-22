@@ -1,0 +1,21 @@
+# Two strips on scan 178
+
+Both passages cross a brown fold between rows of plants. [Full page](page.jpg) · [neighbouring lines and roots](context.jpg) · [upper strip](upper.png) x4580–5340 y1750–2130 · [lower strip](lower.png) x4650–5430 y2290–2530. These views extend beyond the requested windows.
+
+## Lower strip
+
+[178017032–034 and 178017035–037](4650-fine.png) at x4681–4943 y2378–2440 both show two cups under a **bare bridge**, a separate ring and an angled crossing. The estimated body gaps before, between and after them are 41, 30 and 51 pixels. The book treats all three as clear. I favour G54 at both ends. At 037 a narrow light eye meets a long down-left diagonal. At 034 the upper edge is broken and the diagonal is only a short spur, leaving G63 possible. Compare the projecting hook of [178017046](5160-fine.png).
+
+* [178017038–041](4930-fine.png), x4988–5118 y2354–2456. A pointed head has a pale downward trace and a link to a dark ring. Two full shafts follow with a free short left tip and a clear right loop, favouring G3a. A curled pocket has a right fall. A finer adjacent line runs along the crease. At [042–043](5139-2320-zoom.png) I initially missed the oval preceding an arch with two free slants and an open returning bowl. On enlargement I favour the book’s separate oval.
+* [178018048–051](5170-2400-zoom.png), x5179–5309 y2427–2493. I would check for **one extra G296** between the tall form and oval. At x5240–5256 y2454–2478 a curved upper edge turns down to a low foot beside the ring at x5257–5277. The lighter foot could be an extension from the tall shaft, but it has a distinct curved back. The tall left tip remains uncertain. At 051 a pale eye and spur suggest G54. The trace below overlaps the fold, so I agree with keeping it open.
+* [178018043–047](5010-2432-zoom.png). The pale top trace I first took for a possible bridge is interrupted. Three individual cups before a ring and crossed eye now look better. At [178016027](lower-4470-close.png) the book’s G25 captures the two heavy knobs under a high eye on the broad return I initially compared to G7.
+
+## Upper strip
+
+[178013048–050](5170-1998-zoom.png) and [178014044–046](5050-fine.png) resemble the two lower runs. Each has a probable bare pair, ring and crossed eye, with weaker bridges on the fold. A vertical trace over 178014044 continues through several lines. The book marks the gaps beside 178013048–050 possible and those beside 178014044–046 clear. Contrast [178010038–041](upper-4470-close.png), which has **one further cup** before the ring and a clear high hook off the last foot. In [178011037–040](4625-fine.png) I first read 039 as a ring. Its weak bottom edge leaves G57, the book’s choice, possible. At 178014048 I also hesitate between a low ring and the book’s G75. The end of the right side is faint.
+
+## Records
+
+I previously read x3970–4610 y2320–2550, overlapping the left neighbour of the lower passage. [First observations](first.tsv), [scope](first.md) and [checksums](first.sha256) preceded lookup. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and [late key](../../parallel/review/late-guide/key.png) from the start. [Paired records](paired.tsv) link each initial group to book positions by extent. Group lengths and divisions sometimes differ. G13 stays whole, with free slants counted separately. [Context](context.tsv) uses current [locations](../../dictionary/10-review/visual/symbols/current/locations.tsv), [runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv) and [held cases](../../dictionary/10-review/visual/symbols/current/held.tsv). No book edits.
+
+Yale University Library, Beinecke MS 408, f100v and f101r, image 1006249, retrieved 2026-12-18. [Ordinary local TIFF](../../../images/178_100v_and_101r_1006249.tif) · [Yale original](https://collections.library.yale.edu/download/tiff/1006249) · [verified SHA-256](source.tsv) from the [index](../../../index.csv) and [archive record](../../dictionary/10-review/corpus/sources.csv). [Photo commands](photos.sh) · [lookup script](record.py).

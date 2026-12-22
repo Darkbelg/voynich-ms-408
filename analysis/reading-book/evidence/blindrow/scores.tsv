@@ -1,0 +1,505 @@
+mode	split	method	check	kind	subset	scans	n	known	correct	expected	bits	equal_scan_bits
+base	development	prior	all	turn	eligible	159	2259	1522	106			
+base	development	prior	all	turn	controlled	156	2253	1517	105	105.0	0.0	0.0
+base	development	prior	all	turn	common	57	1383	915	68	68.0	0.0	0.0
+base	development	prior	all	stop	eligible	108	387	99	0			
+base	development	prior	all	stop	controlled	57	336	78	0	0.0	-0.0	-0.0
+base	development	prior	all	stop	common	57	336	78	0	0.0	-0.0	-0.0
+base	development	prior	unique	turn	eligible	156	2169	1435	97			
+base	development	prior	unique	turn	controlled	156	2169	1435	97	97.0	0.0	0.0
+base	development	prior	unique	turn	common	57	1335	869	67	67.0	0.0	0.0
+base	development	prior	unique	stop	eligible	57	334	78	0			
+base	development	prior	unique	stop	controlled	57	334	78	0	0.0	-0.0	-0.0
+base	development	prior	unique	stop	common	57	334	78	0	0.0	-0.0	-0.0
+base	development	prev1	all	turn	eligible	159	2259	1522	92			
+base	development	prev1	all	turn	controlled	156	2253	1517	91	91.2335	0.009456	0.027088
+base	development	prev1	all	turn	common	57	1383	915	56	58.0709	-0.010872	-0.056896
+base	development	prev1	all	stop	eligible	108	387	99	2			
+base	development	prev1	all	stop	controlled	57	336	78	2	0.6667	0.039422	0.030246
+base	development	prev1	all	stop	common	57	336	78	2	0.6667	0.039422	0.030246
+base	development	prev1	unique	turn	eligible	156	2169	1435	83			
+base	development	prev1	unique	turn	controlled	156	2169	1435	83	83.4179	0.015836	0.026614
+base	development	prev1	unique	turn	common	57	1335	869	53	55.916	-0.005592	-0.044871
+base	development	prev1	unique	stop	eligible	57	334	78	2			
+base	development	prev1	unique	stop	controlled	57	334	78	2	0.6667	0.037792	0.02835
+base	development	prev1	unique	stop	common	57	334	78	2	0.6667	0.037792	0.02835
+base	development	prev4	all	turn	eligible	159	2259	1522	44			
+base	development	prev4	all	turn	controlled	156	2253	1517	43	32.0556	-0.058564	-0.064439
+base	development	prev4	all	turn	common	57	1383	915	28	20.4883	-0.075284	-0.129559
+base	development	prev4	all	stop	eligible	108	387	99	1			
+base	development	prev4	all	stop	controlled	57	336	78	1	0.8095	0.069161	0.012916
+base	development	prev4	all	stop	common	57	336	78	1	0.8095	0.069161	0.012916
+base	development	prev4	unique	turn	eligible	156	2169	1435	36			
+base	development	prev4	unique	turn	controlled	156	2169	1435	36	28.4832	-0.054288	-0.091977
+base	development	prev4	unique	turn	common	57	1335	869	26	18.5432	-0.064062	-0.105326
+base	development	prev4	unique	stop	eligible	57	334	78	1			
+base	development	prev4	unique	stop	controlled	57	334	78	1	0.8095	0.066001	-0.00904
+base	development	prev4	unique	stop	common	57	334	78	1	0.8095	0.066001	-0.00904
+base	development	next1	all	turn	eligible	159	2259	1522	95			
+base	development	next1	all	turn	controlled	156	2253	1517	94	70.969	0.430081	0.373256
+base	development	next1	all	turn	common	57	1383	915	63	44.5265	0.512169	0.505772
+base	development	next1	all	stop	eligible	108	387	99	2			
+base	development	next1	all	stop	controlled	57	336	78	2	2.5678	0.067897	0.060507
+base	development	next1	all	stop	common	57	336	78	2	2.5678	0.067897	0.060507
+base	development	next1	unique	turn	eligible	156	2169	1435	87			
+base	development	next1	unique	turn	controlled	156	2169	1435	87	62.8197	0.415636	0.346389
+base	development	next1	unique	turn	common	57	1335	869	62	43.1272	0.504869	0.495771
+base	development	next1	unique	stop	eligible	57	334	78	2			
+base	development	next1	unique	stop	controlled	57	334	78	2	2.5678	0.073917	0.106446
+base	development	next1	unique	stop	common	57	334	78	2	2.5678	0.073917	0.106446
+base	development	next4	all	turn	eligible	159	2259	1522	62			
+base	development	next4	all	turn	controlled	156	2253	1517	59	37.0204	0.746731	0.692667
+base	development	next4	all	turn	common	57	1383	915	35	22.9536	0.846213	0.855011
+base	development	next4	all	stop	eligible	108	387	99	1			
+base	development	next4	all	stop	controlled	57	336	78	1	1.2769	0.093144	0.045762
+base	development	next4	all	stop	common	57	336	78	1	1.2769	0.093144	0.045762
+base	development	next4	matched	turn	eligible	142	1770	1198	48			
+base	development	next4	matched	turn	controlled	142	1770	1198	48	45.4751	0.006256	0.050365
+base	development	next4	matched	turn	common	36	888	579	27	25.9738	-0.058241	-0.065197
+base	development	next4	matched	stop	eligible	36	217	45	1			
+base	development	next4	matched	stop	controlled	36	217	45	1	1.0	-0.029078	-0.065293
+base	development	next4	matched	stop	common	36	217	45	1	1.0	-0.029078	-0.065293
+base	development	next4	unique	turn	eligible	156	2169	1435	55			
+base	development	next4	unique	turn	controlled	156	2169	1435	55	32.8643	0.71802	0.656698
+base	development	next4	unique	turn	common	57	1335	869	33	21.9198	0.824914	0.843152
+base	development	next4	unique	stop	eligible	57	334	78	1			
+base	development	next4	unique	stop	controlled	57	334	78	1	1.2769	0.106766	0.134071
+base	development	next4	unique	stop	common	57	334	78	1	1.2769	0.106766	0.134071
+base	development	both	all	turn	eligible	159	2259	1522	64			
+base	development	both	all	turn	controlled	156	2253	1517	63	45.0381	0.343556	0.290676
+base	development	both	all	turn	common	57	1383	915	35	26.6582	0.372714	0.34937
+base	development	both	all	stop	eligible	108	387	99	1			
+base	development	both	all	stop	controlled	57	336	78	1	1.1038	0.051062	-0.023678
+base	development	both	all	stop	common	57	336	78	1	1.1038	0.051062	-0.023678
+base	development	both	unique	turn	eligible	156	2169	1435	60			
+base	development	both	unique	turn	controlled	156	2169	1435	60	40.9513	0.351296	0.272062
+base	development	both	unique	turn	common	57	1335	869	34	25.4924	0.393153	0.382885
+base	development	both	unique	stop	eligible	57	334	78	1			
+base	development	both	unique	stop	controlled	57	334	78	1	1.1038	0.056534	0.007128
+base	development	both	unique	stop	common	57	334	78	1	1.1038	0.056534	0.007128
+base	development	prev4	matched	turn	eligible	150	1834	1231	34			
+base	development	prev4	matched	turn	controlled	150	1834	1231	34	23.7315	-0.035644	-0.030812
+base	development	prev4	matched	turn	common	40	972	637	16	13.6807	-0.029975	0.012839
+base	development	prev4	matched	stop	eligible	40	236	54	1			
+base	development	prev4	matched	stop	controlled	40	236	54	1	0.8429	0.020848	-0.000258
+base	development	prev4	matched	stop	common	40	236	54	1	0.8429	0.020848	-0.000258
+base	reserve	prior	all	turn	eligible	25	428	315	22			
+base	reserve	prior	all	turn	controlled	24	427	314	22	22.0	-0.0	-0.0
+base	reserve	prior	all	turn	common	13	305	222	15	15.0	0.0	-0.0
+base	reserve	prior	all	stop	eligible	18	87	34	8			
+base	reserve	prior	all	stop	controlled	14	83	30	7	7.0	0.0	0.0
+base	reserve	prior	all	stop	common	13	81	30	7	7.0	0.0	0.0
+base	reserve	prior	unique	turn	eligible	24	398	286	19			
+base	reserve	prior	unique	turn	controlled	24	398	286	19	19.0	-0.0	-0.0
+base	reserve	prior	unique	turn	common	13	287	204	15	15.0	0.0	-0.0
+base	reserve	prior	unique	stop	eligible	14	83	30	7			
+base	reserve	prior	unique	stop	controlled	14	83	30	7	7.0	0.0	0.0
+base	reserve	prior	unique	stop	common	13	81	30	7	7.0	0.0	0.0
+base	reserve	prev1	all	turn	eligible	25	428	315	21			
+base	reserve	prev1	all	turn	controlled	24	427	314	21	20.9177	-0.016423	-0.073677
+base	reserve	prev1	all	turn	common	13	305	222	15	14.2589	0.072915	0.079612
+base	reserve	prev1	all	stop	eligible	18	87	34	1			
+base	reserve	prev1	all	stop	controlled	14	83	30	1	2.3333	0.043219	0.125183
+base	reserve	prev1	all	stop	common	13	81	30	1	2.3333	0.044287	0.134812
+base	reserve	prev1	unique	turn	eligible	24	398	286	19			
+base	reserve	prev1	unique	turn	controlled	24	398	286	19	17.9177	0.01682	0.073152
+base	reserve	prev1	unique	turn	common	13	287	204	15	14.2589	0.072401	0.096748
+base	reserve	prev1	unique	stop	eligible	14	83	30	1			
+base	reserve	prev1	unique	stop	controlled	14	83	30	1	2.3333	0.041264	0.124291
+base	reserve	prev1	unique	stop	common	13	81	30	1	2.3333	0.042283	0.133852
+base	reserve	prev4	all	turn	eligible	25	428	315	7			
+base	reserve	prev4	all	turn	controlled	24	427	314	7	8.6104	0.059246	-0.029634
+base	reserve	prev4	all	turn	common	13	305	222	5	5.5711	0.154198	0.109784
+base	reserve	prev4	all	stop	eligible	18	87	34	0			
+base	reserve	prev4	all	stop	controlled	14	83	30	0	0.0	0.118063	0.206928
+base	reserve	prev4	all	stop	common	13	81	30	0	0.0	0.120978	0.222845
+base	reserve	prev4	matched	turn	eligible	24	368	272	6			
+base	reserve	prev4	matched	turn	controlled	24	368	272	6	7.2524	0.043446	-0.062551
+base	reserve	prev4	matched	turn	common	10	243	182	5	5.569	0.104352	0.025927
+base	reserve	prev4	matched	stop	eligible	10	59	26	0			
+base	reserve	prev4	matched	stop	controlled	10	59	26	0	0.0	0.095113	0.042319
+base	reserve	prev4	matched	stop	common	10	59	26	0	0.0	0.095113	0.042319
+base	reserve	prev4	unique	turn	eligible	24	398	286	5			
+base	reserve	prev4	unique	turn	controlled	24	398	286	5	6.8378	0.120316	0.212559
+base	reserve	prev4	unique	turn	common	13	287	204	5	5.12	0.146681	0.137123
+base	reserve	prev4	unique	stop	eligible	14	83	30	0			
+base	reserve	prev4	unique	stop	controlled	14	83	30	0	0.0	0.115542	0.205778
+base	reserve	prev4	unique	stop	common	13	81	30	0	0.0	0.118395	0.221607
+base	reserve	next1	all	turn	eligible	25	428	315	25			
+base	reserve	next1	all	turn	controlled	24	427	314	25	15.1359	0.605452	0.464763
+base	reserve	next1	all	turn	common	13	305	222	19	9.414	0.687496	0.60074
+base	reserve	next1	all	stop	eligible	18	87	34	1			
+base	reserve	next1	all	stop	controlled	14	83	30	1	0.6474	0.076534	0.054185
+base	reserve	next1	all	stop	common	13	81	30	1	0.6474	0.078424	0.058353
+base	reserve	next1	unique	turn	eligible	24	398	286	23			
+base	reserve	next1	unique	turn	controlled	24	398	286	23	12.7446	0.560759	0.410958
+base	reserve	next1	unique	turn	common	13	287	204	19	9.375	0.634139	0.537315
+base	reserve	next1	unique	stop	eligible	14	83	30	1			
+base	reserve	next1	unique	stop	controlled	14	83	30	1	0.655	0.077882	0.054799
+base	reserve	next1	unique	stop	common	13	81	30	1	0.655	0.079805	0.059015
+base	reserve	next4	all	turn	eligible	25	428	315	12			
+base	reserve	next4	all	turn	controlled	24	427	314	12	8.9769	0.993247	0.756572
+base	reserve	next4	all	turn	common	13	305	222	10	6.3577	1.185002	1.018174
+base	reserve	next4	all	stop	eligible	18	87	34	3			
+base	reserve	next4	all	stop	controlled	14	83	30	2	0.8205	0.167929	0.115746
+base	reserve	next4	all	stop	common	13	81	30	2	0.8205	0.172076	0.12465
+base	reserve	next4	matched	turn	eligible	23	362	266	10			
+base	reserve	next4	matched	turn	controlled	23	362	266	10	16.3377	-0.040663	0.053472
+base	reserve	next4	matched	turn	common	7	171	121	7	8.8306	-0.186973	-0.072322
+base	reserve	next4	matched	stop	eligible	7	53	19	2			
+base	reserve	next4	matched	stop	controlled	7	53	19	2	2.0	0.006606	0.050392
+base	reserve	next4	matched	stop	common	7	53	19	2	2.0	0.006606	0.050392
+base	reserve	next4	unique	turn	eligible	24	398	286	10			
+base	reserve	next4	unique	turn	controlled	24	398	286	10	8.0041	0.873448	0.606424
+base	reserve	next4	unique	turn	common	13	287	204	9	6.1739	1.003187	0.747087
+base	reserve	next4	unique	stop	eligible	14	83	30	2			
+base	reserve	next4	unique	stop	controlled	14	83	30	2	0.8205	0.172028	0.117615
+base	reserve	next4	unique	stop	common	13	81	30	2	0.8205	0.176275	0.126663
+base	reserve	both	all	turn	eligible	25	428	315	13			
+base	reserve	both	all	turn	controlled	24	427	314	13	11.2322	0.336095	0.251233
+base	reserve	both	all	turn	common	13	305	222	10	7.6508	0.368858	0.306274
+base	reserve	both	all	stop	eligible	18	87	34	0			
+base	reserve	both	all	stop	controlled	14	83	30	0	0.2372	0.060972	0.005653
+base	reserve	both	all	stop	common	13	81	30	0	0.2372	0.062477	0.006088
+base	reserve	both	unique	turn	eligible	24	398	286	11			
+base	reserve	both	unique	turn	controlled	24	398	286	11	9.8013	0.335712	0.300719
+base	reserve	both	unique	turn	common	13	287	204	9	7.3915	0.330519	0.268792
+base	reserve	both	unique	stop	eligible	14	83	30	0			
+base	reserve	both	unique	stop	controlled	14	83	30	0	0.2372	0.06069	0.005524
+base	reserve	both	unique	stop	common	13	81	30	0	0.2372	0.062188	0.005949
+tags	development	prior	all	turn	eligible	159	2259	1471	106			
+tags	development	prior	all	turn	controlled	156	2253	1466	105	105.0	0.0	0.0
+tags	development	prior	all	turn	common	57	1383	888	68	68.0	0.0	0.0
+tags	development	prior	all	stop	eligible	108	387	71	0			
+tags	development	prior	all	stop	controlled	57	336	55	0	0.0	-0.0	-0.0
+tags	development	prior	all	stop	common	57	336	55	0	0.0	-0.0	-0.0
+tags	development	prior	unique	turn	eligible	156	2170	1385	97			
+tags	development	prior	unique	turn	controlled	156	2170	1385	97	97.0	0.0	0.0
+tags	development	prior	unique	turn	common	57	1335	842	67	67.0	0.0	0.0
+tags	development	prior	unique	stop	eligible	57	334	55	0			
+tags	development	prior	unique	stop	controlled	57	334	55	0	0.0	-0.0	-0.0
+tags	development	prior	unique	stop	common	57	334	55	0	0.0	-0.0	-0.0
+tags	development	prev1	all	turn	eligible	159	2259	1471	95			
+tags	development	prev1	all	turn	controlled	156	2253	1466	94	92.1173	0.023963	0.036472
+tags	development	prev1	all	turn	common	57	1383	888	59	58.7547	0.000255	-0.025308
+tags	development	prev1	all	stop	eligible	108	387	71	2			
+tags	development	prev1	all	stop	controlled	57	336	55	2	1.25	0.021688	0.026628
+tags	development	prev1	all	stop	common	57	336	55	2	1.25	0.021688	0.026628
+tags	development	prev1	unique	turn	eligible	156	2170	1385	86			
+tags	development	prev1	unique	turn	controlled	156	2170	1385	86	84.2661	0.031162	0.036901
+tags	development	prev1	unique	turn	common	57	1335	842	56	56.5642	0.005862	-0.010188
+tags	development	prev1	unique	stop	eligible	57	334	55	2			
+tags	development	prev1	unique	stop	controlled	57	334	55	2	1.25	0.020132	0.024848
+tags	development	prev1	unique	stop	common	57	334	55	2	1.25	0.020132	0.024848
+tags	development	prev4	all	turn	eligible	159	2259	1471	42			
+tags	development	prev4	all	turn	controlled	156	2253	1466	41	32.9359	-0.019685	-0.017202
+tags	development	prev4	all	turn	common	57	1383	888	27	21.2001	-0.045153	-0.080455
+tags	development	prev4	all	stop	eligible	108	387	71	0			
+tags	development	prev4	all	stop	controlled	57	336	55	0	0.2576	0.018493	0.041794
+tags	development	prev4	all	stop	common	57	336	55	0	0.2576	0.018493	0.041794
+tags	development	prev4	unique	turn	eligible	156	2170	1385	36			
+tags	development	prev4	unique	turn	controlled	156	2170	1385	36	29.2194	-0.012162	-0.039883
+tags	development	prev4	unique	turn	common	57	1335	842	26	19.3714	-0.033322	-0.048091
+tags	development	prev4	unique	stop	eligible	57	334	55	0			
+tags	development	prev4	unique	stop	controlled	57	334	55	0	0.2576	0.012447	0.015876
+tags	development	prev4	unique	stop	common	57	334	55	0	0.2576	0.012447	0.015876
+tags	development	next1	all	turn	eligible	159	2259	1471	101			
+tags	development	next1	all	turn	controlled	156	2253	1466	100	71.3394	0.427893	0.375743
+tags	development	next1	all	turn	common	57	1383	888	68	44.9108	0.504596	0.499958
+tags	development	next1	all	stop	eligible	108	387	71	2			
+tags	development	next1	all	stop	controlled	57	336	55	2	2.2345	0.071503	0.117148
+tags	development	next1	all	stop	common	57	336	55	2	2.2345	0.071503	0.117148
+tags	development	next1	unique	turn	eligible	156	2170	1385	93			
+tags	development	next1	unique	turn	controlled	156	2170	1385	93	63.1786	0.414597	0.352439
+tags	development	next1	unique	turn	common	57	1335	842	67	43.4999	0.497036	0.490488
+tags	development	next1	unique	stop	eligible	57	334	55	2			
+tags	development	next1	unique	stop	controlled	57	334	55	2	2.2345	0.077292	0.162748
+tags	development	next1	unique	stop	common	57	334	55	2	2.2345	0.077292	0.162748
+tags	development	next4	all	turn	eligible	159	2259	1471	58			
+tags	development	next4	all	turn	controlled	156	2253	1466	55	37.5303	0.703053	0.648554
+tags	development	next4	all	turn	common	57	1383	888	33	23.2577	0.786183	0.787022
+tags	development	next4	all	stop	eligible	108	387	71	1			
+tags	development	next4	all	stop	controlled	57	336	55	1	0.6769	0.1168	0.164966
+tags	development	next4	all	stop	common	57	336	55	1	0.6769	0.1168	0.164966
+tags	development	next4	matched	turn	eligible	142	1767	1155	45			
+tags	development	next4	matched	turn	controlled	142	1767	1155	45	47.2622	-0.005216	0.023074
+tags	development	next4	matched	turn	common	36	888	560	25	27.5288	-0.064761	-0.061105
+tags	development	next4	matched	stop	eligible	36	217	31	1			
+tags	development	next4	matched	stop	controlled	36	217	31	1	1.0	-0.007678	-0.03733
+tags	development	next4	matched	stop	common	36	217	31	1	1.0	-0.007678	-0.03733
+tags	development	next4	unique	turn	eligible	156	2170	1385	52			
+tags	development	next4	unique	turn	controlled	156	2170	1385	52	33.2677	0.676625	0.621827
+tags	development	next4	unique	turn	common	57	1335	842	31	22.0731	0.763971	0.769819
+tags	development	next4	unique	stop	eligible	57	334	55	1			
+tags	development	next4	unique	stop	controlled	57	334	55	1	0.6769	0.128121	0.249361
+tags	development	next4	unique	stop	common	57	334	55	1	0.6769	0.128121	0.249361
+tags	development	both	all	turn	eligible	159	2259	1471	66			
+tags	development	both	all	turn	controlled	156	2253	1466	65	44.9268	0.337269	0.300977
+tags	development	both	all	turn	common	57	1383	888	36	27.1946	0.354003	0.329799
+tags	development	both	all	stop	eligible	108	387	71	1			
+tags	development	both	all	stop	controlled	57	336	55	1	0.5538	0.063478	0.102794
+tags	development	both	all	stop	common	57	336	55	1	0.5538	0.063478	0.102794
+tags	development	both	unique	turn	eligible	156	2170	1385	62			
+tags	development	both	unique	turn	controlled	156	2170	1385	62	40.4662	0.346187	0.286964
+tags	development	both	unique	turn	common	57	1335	842	35	26.0342	0.373718	0.363583
+tags	development	both	unique	stop	eligible	57	334	55	1			
+tags	development	both	unique	stop	controlled	57	334	55	1	0.5538	0.066629	0.129733
+tags	development	both	unique	stop	common	57	334	55	1	0.5538	0.066629	0.129733
+tags	development	prev4	matched	turn	eligible	150	1832	1191	32			
+tags	development	prev4	matched	turn	controlled	150	1832	1191	32	24.4343	-0.020384	0.005535
+tags	development	prev4	matched	turn	common	40	970	619	15	14.5402	-0.021924	0.02084
+tags	development	prev4	matched	stop	eligible	40	236	32	0			
+tags	development	prev4	matched	stop	controlled	40	236	32	0	0.25	-0.004318	0.029122
+tags	development	prev4	matched	stop	common	40	236	32	0	0.25	-0.004318	0.029122
+tags	reserve	prior	all	turn	eligible	25	428	304	22			
+tags	reserve	prior	all	turn	controlled	24	427	303	22	22.0	-0.0	-0.0
+tags	reserve	prior	all	turn	common	13	305	212	15	15.0	-0.0	-0.0
+tags	reserve	prior	all	stop	eligible	18	87	29	6			
+tags	reserve	prior	all	stop	controlled	14	83	26	6	6.0	0.0	0.0
+tags	reserve	prior	all	stop	common	13	81	26	6	6.0	0.0	0.0
+tags	reserve	prior	unique	turn	eligible	24	399	276	19			
+tags	reserve	prior	unique	turn	controlled	24	399	276	19	19.0	-0.0	-0.0
+tags	reserve	prior	unique	turn	common	13	288	195	15	15.0	-0.0	-0.0
+tags	reserve	prior	unique	stop	eligible	14	83	26	6			
+tags	reserve	prior	unique	stop	controlled	14	83	26	6	6.0	0.0	0.0
+tags	reserve	prior	unique	stop	common	13	81	26	6	6.0	0.0	0.0
+tags	reserve	prev1	all	turn	eligible	25	428	304	21			
+tags	reserve	prev1	all	turn	controlled	24	427	303	21	20.9177	-0.027875	-0.058939
+tags	reserve	prev1	all	turn	common	13	305	212	15	14.2589	0.044227	0.067026
+tags	reserve	prev1	all	stop	eligible	18	87	29	1			
+tags	reserve	prev1	all	stop	controlled	14	83	26	1	2.0833	-0.028078	0.065751
+tags	reserve	prev1	all	stop	common	13	81	26	1	2.0833	-0.028771	0.070809
+tags	reserve	prev1	unique	turn	eligible	24	399	276	19			
+tags	reserve	prev1	unique	turn	controlled	24	399	276	19	17.9177	0.009957	0.093653
+tags	reserve	prev1	unique	turn	common	13	288	195	15	14.2589	0.049264	0.090255
+tags	reserve	prev1	unique	stop	eligible	14	83	26	1			
+tags	reserve	prev1	unique	stop	controlled	14	83	26	1	2.0833	-0.030033	0.064859
+tags	reserve	prev1	unique	stop	common	13	81	26	1	2.0833	-0.030774	0.069848
+tags	reserve	prev4	all	turn	eligible	25	428	304	7			
+tags	reserve	prev4	all	turn	controlled	24	427	303	7	9.4006	0.096415	0.048083
+tags	reserve	prev4	all	turn	common	13	305	212	5	6.2364	0.173814	0.170679
+tags	reserve	prev4	all	stop	eligible	18	87	29	0			
+tags	reserve	prev4	all	stop	controlled	14	83	26	0	0.3333	-0.009931	0.055235
+tags	reserve	prev4	all	stop	common	13	81	26	0	0.3333	-0.010176	0.059484
+tags	reserve	prev4	matched	turn	eligible	24	368	263	6			
+tags	reserve	prev4	matched	turn	controlled	24	368	263	6	7.1968	0.094421	0.029748
+tags	reserve	prev4	matched	turn	common	10	243	176	5	5.5968	0.113423	0.044041
+tags	reserve	prev4	matched	stop	eligible	10	59	22	0			
+tags	reserve	prev4	matched	stop	controlled	10	59	22	0	0.6667	0.0206	-0.125445
+tags	reserve	prev4	matched	stop	common	10	59	22	0	0.6667	0.0206	-0.125445
+tags	reserve	prev4	unique	turn	eligible	24	399	276	5			
+tags	reserve	prev4	unique	turn	controlled	24	399	276	5	7.8272	0.175338	0.309737
+tags	reserve	prev4	unique	turn	common	13	288	195	5	5.9427	0.187782	0.224624
+tags	reserve	prev4	unique	stop	eligible	14	83	26	0			
+tags	reserve	prev4	unique	stop	controlled	14	83	26	0	0.3333	-0.012007	0.054288
+tags	reserve	prev4	unique	stop	common	13	81	26	0	0.3333	-0.012304	0.058464
+tags	reserve	next1	all	turn	eligible	25	428	304	24			
+tags	reserve	next1	all	turn	controlled	24	427	303	24	14.7968	0.577647	0.428512
+tags	reserve	next1	all	turn	common	13	305	212	18	8.8985	0.684031	0.595436
+tags	reserve	next1	all	stop	eligible	18	87	29	1			
+tags	reserve	next1	all	stop	controlled	14	83	26	1	3.0	0.063749	0.03852
+tags	reserve	next1	all	stop	common	13	81	26	1	3.0	0.065323	0.041483
+tags	reserve	next1	unique	turn	eligible	24	399	276	22			
+tags	reserve	next1	unique	turn	controlled	24	399	276	22	12.4056	0.535772	0.373456
+tags	reserve	next1	unique	turn	common	13	288	195	18	8.8595	0.636585	0.538694
+tags	reserve	next1	unique	stop	eligible	14	83	26	1			
+tags	reserve	next1	unique	stop	controlled	14	83	26	1	3.0076	0.06516	0.039163
+tags	reserve	next1	unique	stop	common	13	81	26	1	3.0076	0.066769	0.042176
+tags	reserve	next4	all	turn	eligible	25	428	304	12			
+tags	reserve	next4	all	turn	controlled	24	427	303	12	8.5625	0.906913	0.699744
+tags	reserve	next4	all	turn	common	13	305	212	10	5.8475	1.145802	1.025779
+tags	reserve	next4	all	stop	eligible	18	87	29	2			
+tags	reserve	next4	all	stop	controlled	14	83	26	1	0.75	0.152798	0.088031
+tags	reserve	next4	all	stop	common	13	81	26	1	0.75	0.156571	0.094803
+tags	reserve	next4	matched	turn	eligible	23	362	257	10			
+tags	reserve	next4	matched	turn	controlled	23	362	257	10	16.8663	-0.075744	0.03871
+tags	reserve	next4	matched	turn	common	7	171	119	7	9.5806	-0.218716	-0.102452
+tags	reserve	next4	matched	stop	eligible	7	53	17	1			
+tags	reserve	next4	matched	stop	controlled	7	53	17	1	2.2	-0.00859	0.012556
+tags	reserve	next4	matched	stop	common	7	53	17	1	2.2	-0.00859	0.012556
+tags	reserve	next4	unique	turn	eligible	24	399	276	11			
+tags	reserve	next4	unique	turn	controlled	24	399	276	11	7.5898	0.830207	0.589715
+tags	reserve	next4	unique	turn	common	13	288	195	10	5.6637	1.029338	0.840603
+tags	reserve	next4	unique	stop	eligible	14	83	26	1			
+tags	reserve	next4	unique	stop	controlled	14	83	26	1	0.75	0.156814	0.089863
+tags	reserve	next4	unique	stop	common	13	81	26	1	0.75	0.160686	0.096776
+tags	reserve	both	all	turn	eligible	25	428	304	13			
+tags	reserve	both	all	turn	controlled	24	427	303	13	11.2668	0.292861	0.241208
+tags	reserve	both	all	turn	common	13	305	212	10	7.8854	0.333864	0.311444
+tags	reserve	both	all	stop	eligible	18	87	29	0			
+tags	reserve	both	all	stop	controlled	14	83	26	0	0.0833	-0.007531	-0.057282
+tags	reserve	both	all	stop	common	13	81	26	0	0.0833	-0.007717	-0.061688
+tags	reserve	both	unique	turn	eligible	24	399	276	11			
+tags	reserve	both	unique	turn	controlled	24	399	276	11	9.8537	0.313784	0.306559
+tags	reserve	both	unique	turn	common	13	288	195	9	7.6439	0.327183	0.306289
+tags	reserve	both	unique	stop	eligible	14	83	26	0			
+tags	reserve	both	unique	stop	controlled	14	83	26	0	0.0833	-0.007748	-0.057381
+tags	reserve	both	unique	stop	common	13	81	26	0	0.0833	-0.00794	-0.061795
+trial	development	prior	all	turn	eligible	159	1970	1398	106			
+trial	development	prior	all	turn	controlled	155	1962	1392	105	105.0	0.0	-0.0
+trial	development	prior	all	turn	common	52	1064	755	67	67.0	0.0	0.0
+trial	development	prior	all	stop	eligible	100	354	93	0			
+trial	development	prior	all	stop	controlled	52	306	76	0	0.0	0.0	0.0
+trial	development	prior	all	stop	common	52	306	76	0	0.0	0.0	0.0
+trial	development	prior	unique	turn	eligible	155	1846	1278	97			
+trial	development	prior	unique	turn	controlled	155	1846	1278	97	97.0	0.0	-0.0
+trial	development	prior	unique	turn	common	52	994	686	66	66.0	0.0	0.0
+trial	development	prior	unique	stop	eligible	52	304	76	0			
+trial	development	prior	unique	stop	controlled	52	304	76	0	0.0	0.0	0.0
+trial	development	prior	unique	stop	common	52	304	76	0	0.0	0.0	0.0
+trial	development	prev1	all	turn	eligible	159	1970	1398	99			
+trial	development	prev1	all	turn	controlled	155	1962	1392	98	93.943	0.007899	0.000893
+trial	development	prev1	all	turn	common	52	1064	755	64	62.6928	-0.005322	-0.029041
+trial	development	prev1	all	stop	eligible	100	354	93	2			
+trial	development	prev1	all	stop	controlled	52	306	76	2	0.7556	0.042932	0.030798
+trial	development	prev1	all	stop	common	52	306	76	2	0.7556	0.042932	0.030798
+trial	development	prev1	unique	turn	eligible	155	1846	1278	82			
+trial	development	prev1	unique	turn	controlled	155	1846	1278	82	75.5863	0.012737	-0.005684
+trial	development	prev1	unique	turn	common	52	994	686	55	52.6813	0.005864	-0.019205
+trial	development	prev1	unique	stop	eligible	52	304	76	2			
+trial	development	prev1	unique	stop	controlled	52	304	76	2	0.7556	0.041451	0.028808
+trial	development	prev1	unique	stop	common	52	304	76	2	0.7556	0.041451	0.028808
+trial	development	prev4	all	turn	eligible	159	1970	1398	44			
+trial	development	prev4	all	turn	controlled	155	1962	1392	43	38.752	-0.089989	-0.135832
+trial	development	prev4	all	turn	common	52	1064	755	28	23.6679	-0.112057	-0.133013
+trial	development	prev4	all	stop	eligible	100	354	93	2			
+trial	development	prev4	all	stop	controlled	52	306	76	2	0.8604	0.07134	0.009379
+trial	development	prev4	all	stop	common	52	306	76	2	0.8604	0.07134	0.009379
+trial	development	prev4	unique	turn	eligible	155	1846	1278	36			
+trial	development	prev4	unique	turn	controlled	155	1846	1278	36	28.3088	-0.103484	-0.189854
+trial	development	prev4	unique	turn	common	52	994	686	25	17.8271	-0.116391	-0.14501
+trial	development	prev4	unique	stop	eligible	52	304	76	2			
+trial	development	prev4	unique	stop	controlled	52	304	76	2	0.8604	0.068652	-0.012364
+trial	development	prev4	unique	stop	common	52	304	76	2	0.8604	0.068652	-0.012364
+trial	development	next1	all	turn	eligible	159	1970	1398	87			
+trial	development	next1	all	turn	controlled	155	1962	1392	85	63.4562	0.403964	0.342472
+trial	development	next1	all	turn	common	52	1064	755	59	44.5579	0.525742	0.541232
+trial	development	next1	all	stop	eligible	100	354	93	2			
+trial	development	next1	all	stop	controlled	52	306	76	2	2.7123	0.06587	0.061866
+trial	development	next1	all	stop	common	52	306	76	2	2.7123	0.06587	0.061866
+trial	development	next1	unique	turn	eligible	155	1846	1278	65			
+trial	development	next1	unique	turn	controlled	155	1846	1278	65	47.7953	0.376245	0.302501
+trial	development	next1	unique	turn	common	52	994	686	49	34.7683	0.505584	0.510236
+trial	development	next1	unique	stop	eligible	52	304	76	2			
+trial	development	next1	unique	stop	controlled	52	304	76	2	2.7123	0.072038	0.110289
+trial	development	next1	unique	stop	common	52	304	76	2	2.7123	0.072038	0.110289
+trial	development	next4	all	turn	eligible	159	1970	1398	65			
+trial	development	next4	all	turn	controlled	155	1962	1392	62	42.8865	0.757254	0.674011
+trial	development	next4	all	turn	common	52	1064	755	38	26.9062	0.946419	1.001105
+trial	development	next4	all	stop	eligible	100	354	93	1			
+trial	development	next4	all	stop	controlled	52	306	76	1	1.3424	0.092995	0.050168
+trial	development	next4	all	stop	common	52	306	76	1	1.3424	0.092995	0.050168
+trial	development	next4	matched	turn	eligible	136	1499	1077	52			
+trial	development	next4	matched	turn	controlled	136	1499	1077	52	52.0972	0.022714	0.044174
+trial	development	next4	matched	turn	common	36	739	519	32	31.7229	-0.06231	-0.084361
+trial	development	next4	matched	stop	eligible	36	202	45	1			
+trial	development	next4	matched	stop	controlled	36	202	45	1	1.0	-0.022699	-0.063799
+trial	development	next4	matched	stop	common	36	202	45	1	1.0	-0.022699	-0.063799
+trial	development	next4	unique	turn	eligible	155	1846	1278	50			
+trial	development	next4	unique	turn	controlled	155	1846	1278	50	32.1029	0.690911	0.604046
+trial	development	next4	unique	turn	common	52	994	686	30	21.1205	0.884865	0.934637
+trial	development	next4	unique	stop	eligible	52	304	76	1			
+trial	development	next4	unique	stop	controlled	52	304	76	1	1.3424	0.10738	0.143775
+trial	development	next4	unique	stop	common	52	304	76	1	1.3424	0.10738	0.143775
+trial	development	both	all	turn	eligible	159	1970	1398	76			
+trial	development	both	all	turn	controlled	155	1962	1392	74	52.7411	0.303911	0.210683
+trial	development	both	all	turn	common	52	1064	755	47	32.1931	0.36551	0.380688
+trial	development	both	all	stop	eligible	100	354	93	2			
+trial	development	both	all	stop	controlled	52	306	76	2	1.3618	0.05866	-0.005165
+trial	development	both	all	stop	common	52	306	76	2	1.3618	0.05866	-0.005165
+trial	development	both	unique	turn	eligible	155	1846	1278	56			
+trial	development	both	unique	turn	controlled	155	1846	1278	56	38.3925	0.29822	0.180668
+trial	development	both	unique	turn	common	52	994	686	35	23.6163	0.366221	0.381732
+trial	development	both	unique	stop	eligible	52	304	76	2			
+trial	development	both	unique	stop	controlled	52	304	76	2	1.3618	0.064616	0.027227
+trial	development	both	unique	stop	common	52	304	76	2	1.3618	0.064616	0.027227
+trial	development	prev4	matched	turn	eligible	145	1543	1103	34			
+trial	development	prev4	matched	turn	controlled	145	1543	1103	34	28.0398	-0.069934	-0.090539
+trial	development	prev4	matched	turn	common	35	726	512	17	15.1483	-0.097189	-0.122527
+trial	development	prev4	matched	stop	eligible	36	214	53	2			
+trial	development	prev4	matched	stop	controlled	36	214	53	2	0.9762	0.005925	-0.032596
+trial	development	prev4	matched	stop	common	35	212	53	2	0.9762	0.005981	-0.033528
+trial	reserve	prior	all	turn	eligible	25	380	290	22			
+trial	reserve	prior	all	turn	controlled	24	379	289	22	22.0	-0.0	-0.0
+trial	reserve	prior	all	turn	common	12	263	199	15	15.0	-0.0	-0.0
+trial	reserve	prior	all	stop	eligible	18	79	33	8			
+trial	reserve	prior	all	stop	controlled	13	74	29	7	7.0	0.0	0.0
+trial	reserve	prior	all	stop	common	12	72	29	7	7.0	0.0	0.0
+trial	reserve	prior	unique	turn	eligible	24	346	257	19			
+trial	reserve	prior	unique	turn	controlled	24	346	257	19	19.0	-0.0	-0.0
+trial	reserve	prior	unique	turn	common	12	244	180	15	15.0	0.0	-0.0
+trial	reserve	prior	unique	stop	eligible	13	74	29	7			
+trial	reserve	prior	unique	stop	controlled	13	74	29	7	7.0	0.0	0.0
+trial	reserve	prior	unique	stop	common	12	72	29	7	7.0	0.0	0.0
+trial	reserve	prev1	all	turn	eligible	25	380	290	17			
+trial	reserve	prev1	all	turn	controlled	24	379	289	17	19.3404	-0.023343	-0.047365
+trial	reserve	prev1	all	turn	common	12	263	199	12	13.269	0.037769	0.030041
+trial	reserve	prev1	all	stop	eligible	18	79	33	1			
+trial	reserve	prev1	all	stop	controlled	13	74	29	1	2.0455	0.04573	0.126889
+trial	reserve	prev1	all	stop	common	12	72	29	1	2.0455	0.047	0.137463
+trial	reserve	prev1	unique	turn	eligible	24	346	257	15			
+trial	reserve	prev1	unique	turn	controlled	24	346	257	15	14.2422	0.015552	0.104783
+trial	reserve	prev1	unique	turn	common	12	244	180	11	11.8131	0.045264	0.042179
+trial	reserve	prev1	unique	stop	eligible	13	74	29	1			
+trial	reserve	prev1	unique	stop	controlled	13	74	29	1	2.0455	0.043176	0.125677
+trial	reserve	prev1	unique	stop	common	12	72	29	1	2.0455	0.044375	0.13615
+trial	reserve	prev4	all	turn	eligible	25	380	290	12			
+trial	reserve	prev4	all	turn	controlled	24	379	289	12	10.1947	0.083248	-0.064988
+trial	reserve	prev4	all	turn	common	12	263	199	10	6.7599	0.189514	0.132294
+trial	reserve	prev4	all	stop	eligible	18	79	33	0			
+trial	reserve	prev4	all	stop	controlled	13	74	29	0	0.0	0.122847	0.210914
+trial	reserve	prev4	all	stop	common	12	72	29	0	0.0	0.126259	0.22849
+trial	reserve	prev4	matched	turn	eligible	23	325	248	11			
+trial	reserve	prev4	matched	turn	controlled	23	325	248	11	10.7586	0.0843	-0.073814
+trial	reserve	prev4	matched	turn	common	9	209	161	10	7.717	0.20651	0.196707
+trial	reserve	prev4	matched	stop	eligible	9	52	25	0			
+trial	reserve	prev4	matched	stop	controlled	9	52	25	0	0.0	0.10653	0.046583
+trial	reserve	prev4	matched	stop	common	9	52	25	0	0.0	0.10653	0.046583
+trial	reserve	prev4	unique	turn	eligible	24	346	257	6			
+trial	reserve	prev4	unique	turn	controlled	24	346	257	6	6.5223	0.178641	0.191124
+trial	reserve	prev4	unique	turn	common	12	244	180	6	4.1112	0.213685	0.169154
+trial	reserve	prev4	unique	stop	eligible	13	74	29	0			
+trial	reserve	prev4	unique	stop	controlled	13	74	29	0	0.0	0.11957	0.20936
+trial	reserve	prev4	unique	stop	common	12	72	29	0	0.0	0.122892	0.226806
+trial	reserve	next1	all	turn	eligible	25	380	290	32			
+trial	reserve	next1	all	turn	controlled	24	379	289	32	14.0406	0.525515	0.349172
+trial	reserve	next1	all	turn	common	12	263	199	24	8.9759	0.611911	0.506899
+trial	reserve	next1	all	stop	eligible	18	79	33	1			
+trial	reserve	next1	all	stop	controlled	13	74	29	1	0.2909	0.085864	0.060448
+trial	reserve	next1	all	stop	common	12	72	29	1	0.2909	0.088249	0.065485
+trial	reserve	next1	unique	turn	eligible	24	346	257	18			
+trial	reserve	next1	unique	turn	controlled	24	346	257	18	8.5247	0.467259	0.271912
+trial	reserve	next1	unique	turn	common	12	244	180	15	6.2456	0.549464	0.453777
+trial	reserve	next1	unique	stop	eligible	13	74	29	1			
+trial	reserve	next1	unique	stop	controlled	13	74	29	1	0.3	0.087675	0.061307
+trial	reserve	next1	unique	stop	common	12	72	29	1	0.3	0.09011	0.066416
+trial	reserve	next4	all	turn	eligible	25	380	290	19			
+trial	reserve	next4	all	turn	controlled	24	379	289	19	9.2171	0.852585	0.591712
+trial	reserve	next4	all	turn	common	12	263	199	17	6.5191	1.080239	0.94546
+trial	reserve	next4	all	stop	eligible	18	79	33	3			
+trial	reserve	next4	all	stop	controlled	13	74	29	2	0.8045	0.180689	0.123817
+trial	reserve	next4	all	stop	common	12	72	29	2	0.8045	0.185708	0.134135
+trial	reserve	next4	matched	turn	eligible	23	314	244	17			
+trial	reserve	next4	matched	turn	controlled	23	314	244	17	17.3421	-0.021465	0.130156
+trial	reserve	next4	matched	turn	common	7	141	107	13	10.7944	-0.179951	0.002382
+trial	reserve	next4	matched	stop	eligible	7	48	19	2			
+trial	reserve	next4	matched	stop	controlled	7	48	19	2	2.0	0.009518	0.048416
+trial	reserve	next4	matched	stop	common	7	48	19	2	2.0	0.009518	0.048416
+trial	reserve	next4	unique	turn	eligible	24	346	257	9			
+trial	reserve	next4	unique	turn	controlled	24	346	257	9	6.1102	0.698481	0.407785
+trial	reserve	next4	unique	turn	common	12	244	180	8	4.1972	0.873483	0.76592
+trial	reserve	next4	unique	stop	eligible	13	74	29	2			
+trial	reserve	next4	unique	stop	controlled	13	74	29	2	0.8045	0.185877	0.126278
+trial	reserve	next4	unique	stop	common	12	72	29	2	0.8045	0.19104	0.136802
+trial	reserve	both	all	turn	eligible	25	380	290	19			
+trial	reserve	both	all	turn	controlled	24	379	289	19	12.7671	0.303618	0.17003
+trial	reserve	both	all	turn	common	12	263	199	16	8.3358	0.403067	0.35576
+trial	reserve	both	all	stop	eligible	18	79	33	1			
+trial	reserve	both	all	stop	controlled	13	74	29	1	0.1909	0.073524	0.031119
+trial	reserve	both	all	stop	common	12	72	29	1	0.1909	0.075567	0.033713
+trial	reserve	both	unique	turn	eligible	24	346	257	9			
+trial	reserve	both	unique	turn	controlled	24	346	257	9	8.8067	0.308153	0.221032
+trial	reserve	both	unique	turn	common	12	244	180	8	5.7895	0.356208	0.331973
+trial	reserve	both	unique	stop	eligible	13	74	29	1			
+trial	reserve	both	unique	stop	controlled	13	74	29	1	0.1909	0.073077	0.030907
+trial	reserve	both	unique	stop	common	12	72	29	1	0.1909	0.075107	0.033483

@@ -1,0 +1,466 @@
+mode	reading	codes	expected	fit	found	miss	extra	correct	whole	clear	unspaced
+whole	Sun	G296 G296 G296 G64 G75	Libra	Aries Leo		Libra		0	Aries Leo	Aries	Aries Leo
+whole	Sun	G3 G296 G87 G64 G75	Libra	Aries Leo		Libra		0	Aries Leo	Leo	Pisces Aries Cancer Leo Libra Sagittarius
+whole	Sun	G87 G3 G296 G87 G64 G57 G54	Libra	Aries Leo	Scorpio	Libra	Scorpio	0	Aries Leo Scorpio	Aries Leo Scorpio	Aries Taurus Gemini Leo Scorpio
+whole	Moon	G5 G87	Scorpio	Taurus Cancer		Scorpio		0	Taurus Cancer	Taurus	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra
+whole	Moon	G57 G54 G57 G8 G8 G9	Scorpio	Taurus Cancer		Scorpio		0	Taurus Cancer	Cancer	Taurus Gemini Cancer Libra Scorpio Sagittarius
+whole	Venus	G2 G57 G54	Virgo Libra	Pisces Taurus		Virgo Libra		0	Pisces Taurus	Pisces Taurus	Pisces Taurus Gemini Virgo
+whole	Venus	G5 G296 G296 G87 G63	Virgo Libra	Pisces Taurus		Virgo Libra		0	Pisces Taurus		Pisces Taurus
+whole	Venus	G75 G3 G296 G296 G75	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0	Pisces Taurus Scorpio	Scorpio	Pisces Taurus Gemini Scorpio
+whole	Venus	G87 G3 G2 G75	Virgo Libra	Pisces Taurus	Libra	Virgo		0	Pisces Taurus Libra	Libra	Pisces Taurus Libra
+whole	Jupiter	G2 G296 G64 G57 G8 G8 G9	Sagittarius	Pisces Cancer		Sagittarius		0	Pisces Cancer		Pisces Cancer
+whole	Jupiter	G63 G57 G63	Sagittarius	Pisces Cancer	Virgo	Sagittarius	Virgo	0	Pisces Cancer Virgo	Pisces Virgo	Pisces Aries Taurus Cancer Leo Virgo Scorpio Sagittarius
+whole	Mars	G2 G296 G296 G75	Scorpio	Aries Cancer	Virgo Scorpio		Virgo	0	Aries Cancer Virgo Scorpio	Aries Cancer Virgo	Aries Taurus Cancer Virgo Scorpio
+whole	Mars	G5 G296 G57 G54	Scorpio	Aries Cancer		Scorpio		0	Aries Cancer	Aries	Aries Cancer
+whole	Mars	G5 G296 G63	Scorpio	Aries Cancer		Scorpio		0	Aries Cancer	Aries	Aries Cancer
+whole	15 degrees	G2 G296 G64 G57 G8 G8 G9	Virgo	Pisces Cancer		Virgo		0	Pisces Cancer		Pisces Cancer
+whole	15 degrees	G63 G57 G63	Virgo	Pisces Cancer	Virgo			1	Pisces Cancer Virgo	Pisces Virgo	Pisces Aries Taurus Cancer Leo Virgo Scorpio Sagittarius
+whole	death and expulsion	G2 G296 G296 G75	Libra	Aries Cancer	Virgo Scorpio	Libra	Virgo Scorpio	0	Aries Cancer Virgo Scorpio	Aries Cancer Virgo	Aries Taurus Cancer Virgo Scorpio
+whole	death and expulsion	G5 G296 G57 G54	Libra	Aries Cancer		Libra		0	Aries Cancer	Aries	Aries Cancer
+whole	death and expulsion	G5 G296 G63	Libra	Aries Cancer		Libra		0	Aries Cancer	Aries	Aries Cancer
+whole	embryo	G5 G296 G75	Virgo Libra Sagittarius	Pisces Aries Gemini Cancer	Virgo	Libra Sagittarius		0	Pisces Aries Gemini Cancer Virgo	Pisces Aries Gemini Cancer	Pisces Aries Taurus Gemini Cancer Virgo Libra Scorpio
+whole	hot and dry	G296 G296 G296 G64 G75	Sagittarius	Aries Leo		Sagittarius		0	Aries Leo	Aries	Aries Leo
+whole	hot and dry	G3 G296 G87 G64 G75	Sagittarius	Aries Leo		Sagittarius		0	Aries Leo	Leo	Pisces Aries Cancer Leo Libra Sagittarius
+whole	hot and dry	G87 G3 G296 G87 G64 G57 G54	Sagittarius	Aries Leo	Scorpio	Sagittarius	Scorpio	0	Aries Leo Scorpio	Aries Leo Scorpio	Aries Taurus Gemini Leo Scorpio
+whole	cold and moist	G2 G296 G64 G57 G8 G8 G9	Scorpio	Pisces Cancer		Scorpio		0	Pisces Cancer		Pisces Cancer
+whole	cold and moist	G63 G57 G63	Scorpio	Pisces Cancer	Virgo	Scorpio	Virgo	0	Pisces Cancer Virgo	Pisces Virgo	Pisces Aries Taurus Cancer Leo Virgo Scorpio Sagittarius
+whole	hot	G57 G54 G75	Libra Sagittarius	Aries Gemini Leo		Libra Sagittarius		0	Aries Gemini Leo	Aries	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius
+whole	cold	G64 G57 G63	Virgo Scorpio	Pisces Taurus Cancer	Scorpio	Virgo		0	Pisces Taurus Cancer Scorpio	Scorpio	Pisces Aries Taurus Cancer Scorpio Sagittarius
+whole	cold	G87 G3 G296 G296 G87 G63	Virgo Scorpio	Pisces Taurus Cancer	Libra	Virgo Scorpio	Libra	0	Pisces Taurus Cancer Libra	Pisces Taurus Cancer	Pisces Taurus Cancer Libra
+whole	dry	G87 G3 G87 G54	Virgo Sagittarius	Aries Taurus Leo	Virgo Libra	Sagittarius	Libra	0	Aries Taurus Leo Virgo Libra	Aries	Pisces Aries Taurus Leo Virgo Libra Sagittarius
+window	Sun	G2 G296 G296 G63	Libra	Aries Leo	Scorpio	Libra	Scorpio	0	Aries Scorpio	Scorpio	Aries Leo Scorpio
+window	Sun	G296 G296 G296 G64	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G296 G296 G296 G64 G75	Libra	Aries Leo		Libra		0	Aries Leo	Aries	Aries Leo
+window	Sun	G296 G296 G296 G64 G75 G87	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G296 G296 G87 G54 G87	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G296 G296 G87 G54 G87 G3	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G296 G87 G54 G87 G3	Libra	Aries Leo	Virgo	Libra	Virgo	0			Aries Leo Virgo
+window	Sun	G296 G87 G64 G57 G54 G87	Libra	Aries Leo	Scorpio	Libra	Scorpio	0			Aries Leo Scorpio
+window	Sun	G3 G296 G2	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G3 G296 G87 G64 G75 G87	Libra	Aries Leo	Libra Sagittarius		Sagittarius	0			Aries Leo Libra Sagittarius
+window	Sun	G5 G75 G87 G3 G296 G296	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G54 G75 G5	Libra	Aries Leo	Virgo	Libra	Virgo	0			Aries Leo Virgo
+window	Sun	G54 G87 G3 G296 G87 G63	Libra	Aries Leo	Scorpio	Libra	Scorpio	0			Aries Leo Scorpio
+window	Sun	G57 G54 G75 G5	Libra	Aries Leo	Virgo	Libra	Virgo	0			Aries Leo Virgo
+window	Sun	G64 G57 G8 G63 G87	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G64 G57 G8 G63 G87 G3	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G64 G75 G2 G296 G87	Libra	Aries Leo	Sagittarius	Libra	Sagittarius	0			Aries Leo Sagittarius
+window	Sun	G64 G75 G2 G296 G87 G3	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G75 G5 G296 G87 G64	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G87 G3 G296 G2	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G87 G64 G57 G54 G87	Libra	Aries Leo	Scorpio	Libra	Scorpio	0			Aries Leo Scorpio
+window	Sun	G87 G64 G57 G54 G87 G3	Libra	Aries Leo		Libra		0			Aries Leo
+window	Sun	G87 G64 G75 G2 G296 G87	Libra	Aries Leo	Sagittarius	Libra	Sagittarius	0			Aries Leo Sagittarius
+window	Moon	G2 G296 G57	Scorpio	Taurus Cancer	Libra	Scorpio	Libra	0			Taurus Cancer Libra
+window	Moon	G2 G3 G296	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G296 G296 G54	Scorpio	Taurus Cancer	Virgo	Scorpio	Virgo	0			Taurus Cancer Virgo
+window	Moon	G296 G296 G75 G2 G296 G64	Scorpio	Taurus Cancer	Scorpio			1			Taurus Cancer Scorpio
+window	Moon	G296 G296 G87 G63 G2	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G296 G57 G54 G87 G3 G57	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G296 G57 G63 G57	Scorpio	Taurus Cancer	Libra	Scorpio	Libra	0			Taurus Cancer Libra
+window	Moon	G296 G64 G75 G5 G296 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G296 G75 G2 G296 G64	Scorpio	Taurus Cancer	Scorpio			1			Taurus Cancer Scorpio
+window	Moon	G296 G87 G54 G87 G63	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G296 G87 G63 G2 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G296 G87 G64 G57 G63 G75	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G3 G296 G296 G64 G75 G87	Scorpio	Taurus Cancer	Virgo Sagittarius	Scorpio	Virgo Sagittarius	0			Taurus Cancer Virgo Sagittarius
+window	Moon	G3 G57 G63 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G3 G57 G63 G87 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G3 G57 G63 G87 G3 G296	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G3 G57 G63 G87 G3 G57	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G5 G296 G75 G5	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G5 G296 G87 G54	Scorpio	Taurus Cancer		Scorpio		0	Cancer	Cancer	Taurus Cancer
+window	Moon	G5 G87 G54 G2	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G5 G87 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G5 G87 G87 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G54 G5 G296 G75 G5	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G54 G87 G3 G296 G296 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G57 G63 G75 G3 G296	Scorpio	Taurus Cancer	Sagittarius	Scorpio	Sagittarius	0			Taurus Cancer Sagittarius
+window	Moon	G57 G63 G87 G3 G57	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G57 G63 G87 G54	Scorpio	Taurus Cancer		Scorpio		0	Taurus	Taurus	Taurus Cancer
+window	Moon	G63 G2 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G63 G87 G3 G57	Scorpio	Taurus Cancer	Libra Scorpio		Libra	0			Taurus Cancer Libra Scorpio
+window	Moon	G64 G57 G63 G75	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G64 G57 G63 G75 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G64 G57 G63 G75 G3 G296	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G64 G75 G5 G296 G87 G54	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G64 G75 G87 G3 G57 G54	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G75 G2 G296 G87 G54	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G75 G2 G296 G87 G63	Scorpio	Taurus Cancer	Virgo Sagittarius	Scorpio	Virgo Sagittarius	0			Taurus Cancer Virgo Sagittarius
+window	Moon	G75 G5 G296 G87 G54	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G75 G5 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G75 G5 G87 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G75 G5 G87 G87 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G75 G57 G63 G57	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G7a G2 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G7a G2 G87 G54	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G3 G57 G63 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G3 G57 G63 G87 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G54 G2 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G54 G2 G87 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G54 G87 G63	Scorpio	Taurus Cancer	Scorpio			1	Scorpio		Taurus Cancer Scorpio
+window	Moon	G87 G63 G2 G296	Scorpio	Taurus Cancer	Virgo	Scorpio	Virgo	0			Taurus Cancer Virgo
+window	Moon	G87 G63 G2 G296 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G63 G2 G87	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G64 G57 G63 G75	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Moon	G87 G64 G57 G63 G75 G3	Scorpio	Taurus Cancer		Scorpio		0			Taurus Cancer
+window	Mercury	G2 G75 G64	Virgo	Pisces Gemini		Virgo		0			Pisces Gemini
+window	Mercury	G57 G8 G63 G57	Virgo	Pisces Gemini	Scorpio	Virgo	Scorpio	0			Pisces Gemini Scorpio
+window	Mercury	G57 G8 G63 G57 G54	Virgo	Pisces Gemini		Virgo		0			Pisces Gemini
+window	Mercury	G57 G8 G63 G57 G54 G87	Virgo	Pisces Gemini		Virgo		0			Pisces Gemini
+window	Mercury	G63 G2 G2	Virgo	Pisces Gemini		Virgo		0			Pisces Gemini
+window	Mercury	G75 G3 G296 G296 G75 G3	Virgo	Pisces Gemini		Virgo		0			Pisces Gemini
+window	Mercury	G75 G64 G57 G8 G8 G9	Virgo	Pisces Gemini	Libra Scorpio	Virgo	Libra Scorpio	0	Libra	Libra	Pisces Gemini Libra Scorpio
+window	Mercury	G8 G63 G57 G54 G87	Virgo	Pisces Gemini		Virgo		0			Pisces Gemini
+window	Venus	G2 G296 G296 G64	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G2 G57 G54 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G2 G75 G3	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G2 G87 G3 G296 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G2 G87 G63	Virgo Libra	Pisces Taurus	Virgo	Libra		0	Pisces Virgo	Pisces	Pisces Taurus Virgo
+window	Venus	G296 G296 G57	Virgo Libra	Pisces Taurus	Virgo Libra			1			Pisces Taurus Virgo Libra
+window	Venus	G296 G296 G57 G54	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G296 G296 G75 G3 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G296 G75 G63	Virgo Libra	Pisces Taurus	Virgo Scorpio	Libra	Scorpio	0			Pisces Taurus Virgo Scorpio
+window	Venus	G296 G296 G75 G64	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G296 G296 G75 G64 G57	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G296 G296 G8	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G296 G8 G63	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G75 G3 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G8 G63	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G296 G87 G54 G3	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G87 G63 G5	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G87 G63 G5 G296	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G296 G87 G63 G57 G63	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G296 G87 G64 G57 G54 G75	Virgo Libra	Pisces Taurus	Virgo	Libra		0			Pisces Taurus Virgo
+window	Venus	G3 G2 G75	Virgo Libra	Pisces Taurus	Libra Scorpio Sagittarius	Virgo	Scorpio Sagittarius	0	Pisces		Pisces Taurus Libra Scorpio Sagittarius
+window	Venus	G3 G2 G75 G3	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G3 G296 G296 G57	Virgo Libra	Pisces Taurus	Virgo	Libra		0			Pisces Taurus Virgo
+window	Venus	G3 G296 G296 G57 G54	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G3 G296 G296 G64 G75 G5	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G3 G296 G296 G75 G3 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G3 G296 G296 G75 G63	Virgo Libra	Pisces Taurus	Virgo	Libra		0			Pisces Taurus Virgo
+window	Venus	G3 G296 G296 G75 G64	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G3 G296 G296 G75 G64 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G3 G296 G296 G8	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G3 G296 G296 G8 G63	Virgo Libra	Pisces Taurus		Virgo Libra		0	Taurus	Taurus	Pisces Taurus
+window	Venus	G3 G296 G87 G63 G57 G63	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G3 G5 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0	Pisces		Pisces Taurus
+window	Venus	G3 G57 G8 G8 G9 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G5 G296 G296 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G5 G296 G296 G87 G63	Virgo Libra	Pisces Taurus		Virgo Libra		0	Pisces Taurus		Pisces Taurus
+window	Venus	G54 G5 G296 G296 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G54 G5 G296 G296 G87 G63	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G57 G3 G296 G296 G75	Virgo Libra	Pisces Taurus		Virgo Libra		0	Taurus	Taurus	Pisces Taurus
+window	Venus	G57 G54 G57 G63	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G57 G54 G57 G63 G57	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G57 G63 G57 G8 G9	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G57 G8 G8 G63	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G57 G8 G8 G63 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G57 G8 G8 G63 G87 G3	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G57 G8 G8 G9 G2 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G57 G8 G9 G87 G3 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G63 G57 G63 G57 G8 G9	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G63 G64 G57	Virgo Libra	Pisces Taurus	Sagittarius	Virgo Libra	Sagittarius	0			Pisces Taurus Sagittarius
+window	Venus	G75 G64 G75 G87	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G75 G64 G75 G87 G3	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G75 G87 G3 G296 G296 G63	Virgo Libra	Pisces Taurus	Libra Scorpio	Virgo	Scorpio	0			Pisces Taurus Libra Scorpio
+window	Venus	G8 G63 G87 G3 G296 G296	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G8 G8 G63	Virgo Libra	Pisces Taurus	Libra	Virgo		0			Pisces Taurus Libra
+window	Venus	G8 G8 G63 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G8 G8 G63 G87 G3	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G8 G8 G63 G87 G3 G296	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G87 G3 G2 G75	Virgo Libra	Pisces Taurus	Libra	Virgo		0	Pisces Taurus Libra	Libra	Pisces Taurus Libra
+window	Venus	G87 G3 G2 G75 G3	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G87 G3 G5 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G87 G54 G5 G296 G296 G87	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G87 G63 G5	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G87 G63 G5 G296	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G87 G63 G64	Virgo Libra	Pisces Taurus	Scorpio	Virgo Libra	Scorpio	0			Pisces Taurus Scorpio
+window	Venus	G87 G63 G64 G57	Virgo Libra	Pisces Taurus		Virgo Libra		0			Pisces Taurus
+window	Venus	G87 G64 G57 G54 G75	Virgo Libra	Pisces Taurus	Virgo	Libra		0			Pisces Taurus Virgo
+window	Jupiter	G296 G296 G75 G2 G87	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G296 G87 G63 G57	Sagittarius	Pisces Cancer	Libra	Sagittarius	Libra	0			Pisces Cancer Libra
+window	Jupiter	G296 G54 G75	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G54 G75 G87	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G54 G75 G87 G3	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G54 G75 G87 G3 G296	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G64 G57 G63	Sagittarius	Pisces Cancer	Scorpio Sagittarius		Scorpio	0			Pisces Cancer Scorpio Sagittarius
+window	Jupiter	G296 G64 G57 G63 G87	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G64 G57 G8 G8 G9	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G296 G75 G2 G87 G54	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G3 G2 G296	Sagittarius	Pisces Cancer	Libra Scorpio	Sagittarius	Libra Scorpio	0			Pisces Cancer Libra Scorpio
+window	Jupiter	G3 G296 G296 G63 G2	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G3 G296 G87 G64 G75 G2	Sagittarius	Pisces Cancer	Sagittarius			1			Pisces Cancer Sagittarius
+window	Jupiter	G3 G57 G63 G2	Sagittarius	Pisces Cancer	Scorpio	Sagittarius	Scorpio	0			Pisces Cancer Scorpio
+window	Jupiter	G54 G87 G54 G75	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G57 G63 G57 G799	Sagittarius	Pisces Cancer	Scorpio Sagittarius		Scorpio	0	Scorpio		Pisces Cancer Scorpio Sagittarius
+window	Jupiter	G57 G799 G87	Sagittarius	Pisces Cancer	Libra Scorpio Sagittarius		Libra Scorpio	0			Pisces Cancer Libra Scorpio Sagittarius
+window	Jupiter	G63 G57 G799	Sagittarius	Pisces Cancer	Scorpio Sagittarius		Scorpio	0			Pisces Cancer Scorpio Sagittarius
+window	Jupiter	G63 G87 G3 G296 G87 G63	Sagittarius	Pisces Cancer	Virgo Libra Scorpio	Sagittarius	Virgo Libra Scorpio	0			Pisces Cancer Virgo Libra Scorpio
+window	Jupiter	G75 G2 G57	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G75 G2 G87 G3 G296	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G75 G5 G296 G296	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G799 G87 G3	Sagittarius	Pisces Cancer	Libra Scorpio Sagittarius		Libra Scorpio	0			Pisces Cancer Libra Scorpio Sagittarius
+window	Jupiter	G7a G2 G296	Sagittarius	Pisces Cancer	Libra Scorpio Sagittarius		Libra Scorpio	0			Pisces Cancer Libra Scorpio Sagittarius
+window	Jupiter	G87 G3 G2 G296	Sagittarius	Pisces Cancer	Libra Scorpio	Sagittarius	Libra Scorpio	0			Pisces Cancer Libra Scorpio
+window	Jupiter	G87 G3 G296 G296 G63 G2	Sagittarius	Pisces Cancer		Sagittarius		0			Pisces Cancer
+window	Jupiter	G87 G3 G57 G63 G2	Sagittarius	Pisces Cancer	Scorpio	Sagittarius	Scorpio	0			Pisces Cancer Scorpio
+window	Mars	G2 G296 G3 G5	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G2 G296 G3 G57	Scorpio	Aries Cancer	Virgo	Scorpio	Virgo	0			Aries Cancer Virgo
+window	Mars	G296 G296 G64 G75 G2	Scorpio	Aries Cancer	Sagittarius	Scorpio	Sagittarius	0			Aries Cancer Sagittarius
+window	Mars	G296 G296 G64 G75 G2 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G296 G75 G2 G296 G3	Scorpio	Aries Cancer	Scorpio			1			Aries Cancer Scorpio
+window	Mars	G296 G296 G75 G57	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G296 G75 G57 G63	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G3 G5	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G3 G57	Scorpio	Aries Cancer	Virgo	Scorpio	Virgo	0			Aries Cancer Virgo
+window	Mars	G296 G57 G54 G64	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G57 G63 G87	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G57 G63 G87 G3	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G57 G63 G87 G3 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G64 G75 G2 G296 G3	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G75 G2 G296 G3	Scorpio	Aries Cancer	Scorpio			1			Aries Cancer Scorpio
+window	Mars	G296 G75 G57 G63	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G296 G87 G1	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G3 G296 G296 G64 G75 G2	Scorpio	Aries Cancer	Sagittarius	Scorpio	Sagittarius	0			Aries Cancer Sagittarius
+window	Mars	G3 G296 G296 G75 G57	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G3 G296 G296 G75 G57 G63	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G3 G296 G57	Scorpio	Aries Cancer	Virgo Libra Sagittarius	Scorpio	Virgo Libra Sagittarius	0			Aries Cancer Virgo Libra Sagittarius
+window	Mars	G3 G296 G57 G63	Scorpio	Aries Cancer	Libra	Scorpio	Libra	0			Aries Cancer Libra
+window	Mars	G3 G296 G57 G63 G87	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G3 G296 G57 G63 G87 G3	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G3 G296 G87 G64 G75 G5	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G3 G57 G54 G87 G3 G87	Scorpio	Aries Cancer	Libra	Scorpio	Libra	0			Aries Cancer Libra
+window	Mars	G3 G75 G87 G3 G296	Scorpio	Aries Cancer	Virgo Libra Sagittarius	Scorpio	Virgo Libra Sagittarius	0			Aries Cancer Virgo Libra Sagittarius
+window	Mars	G3 G75 G87 G3 G296 G87	Scorpio	Aries Cancer	Virgo	Scorpio	Virgo	0			Aries Cancer Virgo
+window	Mars	G5 G296 G57 G54	Scorpio	Aries Cancer		Scorpio		0	Aries Cancer	Aries	Aries Cancer
+window	Mars	G5 G296 G63	Scorpio	Aries Cancer		Scorpio		0	Aries Cancer	Aries	Aries Cancer
+window	Mars	G5 G87 G3 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G5 G87 G3 G296 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G54 G5 G87	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G54 G5 G87 G54	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G54 G57 G54 G57	Scorpio	Aries Cancer	Virgo	Scorpio	Virgo	0			Aries Cancer Virgo
+window	Mars	G54 G57 G54 G57 G54	Scorpio	Aries Cancer	Virgo	Scorpio	Virgo	0			Aries Cancer Virgo
+window	Mars	G57 G63 G57 G8 G8 G9	Scorpio	Aries Cancer	Virgo Libra	Scorpio	Virgo Libra	0			Aries Cancer Virgo Libra
+window	Mars	G57 G8 G8 G9 G75 G3	Scorpio	Aries Cancer	Sagittarius	Scorpio	Sagittarius	0			Aries Cancer Sagittarius
+window	Mars	G64 G75 G2 G296 G3	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G64 G75 G2 G296 G3 G57	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G75 G2 G296 G296 G75	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G75 G2 G296 G3	Scorpio	Aries Cancer	Scorpio			1			Aries Cancer Scorpio
+window	Mars	G75 G2 G296 G3 G57	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G75 G296 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G75 G296 G296 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G75 G87 G3 G57 G54 G87	Scorpio	Aries Cancer	Libra	Scorpio	Libra	0			Aries Cancer Libra
+window	Mars	G87 G296 G3 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G87 G296 G3 G296 G296	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G87 G3 G296 G296 G75 G57	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G87 G3 G296 G57	Scorpio	Aries Cancer	Virgo Libra Sagittarius	Scorpio	Virgo Libra Sagittarius	0	Sagittarius		Aries Cancer Virgo Libra Sagittarius
+window	Mars	G87 G54 G57 G54 G57	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G87 G54 G57 G54 G57 G54	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	Mars	G87 G64 G75 G5 G296 G87	Scorpio	Aries Cancer		Scorpio		0			Aries Cancer
+window	15 degrees	G296 G296 G75 G2 G87	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G296 G87 G63 G57	Virgo	Pisces Cancer	Libra	Virgo	Libra	0			Pisces Cancer Libra
+window	15 degrees	G296 G54 G75	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G54 G75 G87	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G54 G75 G87 G3	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G54 G75 G87 G3 G296	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G64 G57 G63	Virgo	Pisces Cancer	Scorpio Sagittarius	Virgo	Scorpio Sagittarius	0			Pisces Cancer Scorpio Sagittarius
+window	15 degrees	G296 G64 G57 G63 G87	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G64 G57 G8 G8 G9	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G296 G75 G2 G87 G54	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G3 G2 G296	Virgo	Pisces Cancer	Libra Scorpio	Virgo	Libra Scorpio	0			Pisces Cancer Libra Scorpio
+window	15 degrees	G3 G296 G296 G63 G2	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G3 G296 G87 G64 G75 G2	Virgo	Pisces Cancer	Sagittarius	Virgo	Sagittarius	0			Pisces Cancer Sagittarius
+window	15 degrees	G3 G57 G63 G2	Virgo	Pisces Cancer	Scorpio	Virgo	Scorpio	0			Pisces Cancer Scorpio
+window	15 degrees	G54 G87 G54 G75	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G57 G63 G57 G799	Virgo	Pisces Cancer	Scorpio Sagittarius	Virgo	Scorpio Sagittarius	0	Scorpio		Pisces Cancer Scorpio Sagittarius
+window	15 degrees	G57 G799 G87	Virgo	Pisces Cancer	Libra Scorpio Sagittarius	Virgo	Libra Scorpio Sagittarius	0			Pisces Cancer Libra Scorpio Sagittarius
+window	15 degrees	G63 G57 G799	Virgo	Pisces Cancer	Scorpio Sagittarius	Virgo	Scorpio Sagittarius	0			Pisces Cancer Scorpio Sagittarius
+window	15 degrees	G63 G87 G3 G296 G87 G63	Virgo	Pisces Cancer	Virgo Libra Scorpio		Libra Scorpio	0			Pisces Cancer Virgo Libra Scorpio
+window	15 degrees	G75 G2 G57	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G75 G2 G87 G3 G296	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G75 G5 G296 G296	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G799 G87 G3	Virgo	Pisces Cancer	Libra Scorpio Sagittarius	Virgo	Libra Scorpio Sagittarius	0			Pisces Cancer Libra Scorpio Sagittarius
+window	15 degrees	G7a G2 G296	Virgo	Pisces Cancer	Libra Scorpio Sagittarius	Virgo	Libra Scorpio Sagittarius	0			Pisces Cancer Libra Scorpio Sagittarius
+window	15 degrees	G87 G3 G2 G296	Virgo	Pisces Cancer	Libra Scorpio	Virgo	Libra Scorpio	0			Pisces Cancer Libra Scorpio
+window	15 degrees	G87 G3 G296 G296 G63 G2	Virgo	Pisces Cancer		Virgo		0			Pisces Cancer
+window	15 degrees	G87 G3 G57 G63 G2	Virgo	Pisces Cancer	Scorpio	Virgo	Scorpio	0			Pisces Cancer Scorpio
+window	two embryos	G2 G75 G64	Virgo Sagittarius	Pisces Gemini		Virgo Sagittarius		0			Pisces Gemini
+window	two embryos	G57 G8 G63 G57	Virgo Sagittarius	Pisces Gemini	Scorpio	Virgo Sagittarius	Scorpio	0			Pisces Gemini Scorpio
+window	two embryos	G57 G8 G63 G57 G54	Virgo Sagittarius	Pisces Gemini		Virgo Sagittarius		0			Pisces Gemini
+window	two embryos	G57 G8 G63 G57 G54 G87	Virgo Sagittarius	Pisces Gemini		Virgo Sagittarius		0			Pisces Gemini
+window	two embryos	G63 G2 G2	Virgo Sagittarius	Pisces Gemini		Virgo Sagittarius		0			Pisces Gemini
+window	two embryos	G75 G3 G296 G296 G75 G3	Virgo Sagittarius	Pisces Gemini		Virgo Sagittarius		0			Pisces Gemini
+window	two embryos	G75 G64 G57 G8 G8 G9	Virgo Sagittarius	Pisces Gemini	Libra Scorpio	Virgo Sagittarius	Libra Scorpio	0	Libra	Libra	Pisces Gemini Libra Scorpio
+window	two embryos	G8 G63 G57 G54 G87	Virgo Sagittarius	Pisces Gemini		Virgo Sagittarius		0			Pisces Gemini
+window	death and expulsion	G2 G296 G3 G5	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G2 G296 G3 G57	Libra	Aries Cancer	Virgo	Libra	Virgo	0			Aries Cancer Virgo
+window	death and expulsion	G296 G296 G64 G75 G2	Libra	Aries Cancer	Sagittarius	Libra	Sagittarius	0			Aries Cancer Sagittarius
+window	death and expulsion	G296 G296 G64 G75 G2 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G296 G75 G2 G296 G3	Libra	Aries Cancer	Scorpio	Libra	Scorpio	0			Aries Cancer Scorpio
+window	death and expulsion	G296 G296 G75 G57	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G296 G75 G57 G63	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G3 G5	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G3 G57	Libra	Aries Cancer	Virgo	Libra	Virgo	0			Aries Cancer Virgo
+window	death and expulsion	G296 G57 G54 G64	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G57 G63 G87	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G57 G63 G87 G3	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G57 G63 G87 G3 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G64 G75 G2 G296 G3	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G75 G2 G296 G3	Libra	Aries Cancer	Scorpio	Libra	Scorpio	0			Aries Cancer Scorpio
+window	death and expulsion	G296 G75 G57 G63	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G296 G87 G1	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G3 G296 G296 G64 G75 G2	Libra	Aries Cancer	Sagittarius	Libra	Sagittarius	0			Aries Cancer Sagittarius
+window	death and expulsion	G3 G296 G296 G75 G57	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G3 G296 G296 G75 G57 G63	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G3 G296 G57	Libra	Aries Cancer	Virgo Libra Sagittarius		Virgo Sagittarius	0			Aries Cancer Virgo Libra Sagittarius
+window	death and expulsion	G3 G296 G57 G63	Libra	Aries Cancer	Libra			1			Aries Cancer Libra
+window	death and expulsion	G3 G296 G57 G63 G87	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G3 G296 G57 G63 G87 G3	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G3 G296 G87 G64 G75 G5	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G3 G57 G54 G87 G3 G87	Libra	Aries Cancer	Libra			1			Aries Cancer Libra
+window	death and expulsion	G3 G75 G87 G3 G296	Libra	Aries Cancer	Virgo Libra Sagittarius		Virgo Sagittarius	0			Aries Cancer Virgo Libra Sagittarius
+window	death and expulsion	G3 G75 G87 G3 G296 G87	Libra	Aries Cancer	Virgo	Libra	Virgo	0			Aries Cancer Virgo
+window	death and expulsion	G5 G296 G57 G54	Libra	Aries Cancer		Libra		0	Aries Cancer	Aries	Aries Cancer
+window	death and expulsion	G5 G296 G63	Libra	Aries Cancer		Libra		0	Aries Cancer	Aries	Aries Cancer
+window	death and expulsion	G5 G87 G3 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G5 G87 G3 G296 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G54 G5 G87	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G54 G5 G87 G54	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G54 G57 G54 G57	Libra	Aries Cancer	Virgo	Libra	Virgo	0			Aries Cancer Virgo
+window	death and expulsion	G54 G57 G54 G57 G54	Libra	Aries Cancer	Virgo	Libra	Virgo	0			Aries Cancer Virgo
+window	death and expulsion	G57 G63 G57 G8 G8 G9	Libra	Aries Cancer	Virgo Libra		Virgo	0			Aries Cancer Virgo Libra
+window	death and expulsion	G57 G8 G8 G9 G75 G3	Libra	Aries Cancer	Sagittarius	Libra	Sagittarius	0			Aries Cancer Sagittarius
+window	death and expulsion	G64 G75 G2 G296 G3	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G64 G75 G2 G296 G3 G57	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G75 G2 G296 G296 G75	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G75 G2 G296 G3	Libra	Aries Cancer	Scorpio	Libra	Scorpio	0			Aries Cancer Scorpio
+window	death and expulsion	G75 G2 G296 G3 G57	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G75 G296 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G75 G296 G296 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G75 G87 G3 G57 G54 G87	Libra	Aries Cancer	Libra			1			Aries Cancer Libra
+window	death and expulsion	G87 G296 G3 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G87 G296 G3 G296 G296	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G87 G3 G296 G296 G75 G57	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G87 G3 G296 G57	Libra	Aries Cancer	Virgo Libra Sagittarius		Virgo Sagittarius	0	Sagittarius		Aries Cancer Virgo Libra Sagittarius
+window	death and expulsion	G87 G54 G57 G54 G57	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G87 G54 G57 G54 G57 G54	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	death and expulsion	G87 G64 G75 G5 G296 G87	Libra	Aries Cancer		Libra		0			Aries Cancer
+window	no miscarriage	G296 G57 G3	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G296 G57 G3 G296	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G296 G57 G3 G296 G296	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G296 G64 G57 G54	Scorpio	Taurus Leo	Scorpio Sagittarius		Sagittarius	0			Taurus Leo Scorpio Sagittarius
+window	no miscarriage	G54 G57 G63 G57 G63	Scorpio	Taurus Leo		Scorpio		0	Leo		Taurus Leo
+window	no miscarriage	G54 G57 G63 G57 G63 G87	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G54 G57 G8 G8 G9 G2	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G57 G63 G57 G63 G87	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G63 G2 G296 G87 G63	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G64 G57 G54 G75 G2	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	no miscarriage	G64 G57 G54 G87 G3 G296	Scorpio	Taurus Leo	Sagittarius	Scorpio	Sagittarius	0			Taurus Leo Sagittarius
+window	no miscarriage	G75 G87 G3 G296 G75 G5	Scorpio	Taurus Leo		Scorpio		0			Taurus Leo
+window	hot and dry	G2 G296 G296 G63	Sagittarius	Aries Leo	Scorpio	Sagittarius	Scorpio	0	Aries Scorpio	Scorpio	Aries Leo Scorpio
+window	hot and dry	G296 G296 G296 G64	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G296 G296 G296 G64 G75	Sagittarius	Aries Leo		Sagittarius		0	Aries Leo	Aries	Aries Leo
+window	hot and dry	G296 G296 G296 G64 G75 G87	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G296 G296 G87 G54 G87	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G296 G296 G87 G54 G87 G3	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G296 G87 G54 G87 G3	Sagittarius	Aries Leo	Virgo	Sagittarius	Virgo	0			Aries Leo Virgo
+window	hot and dry	G296 G87 G64 G57 G54 G87	Sagittarius	Aries Leo	Scorpio	Sagittarius	Scorpio	0			Aries Leo Scorpio
+window	hot and dry	G3 G296 G2	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G3 G296 G87 G64 G75 G87	Sagittarius	Aries Leo	Libra Sagittarius		Libra	0			Aries Leo Libra Sagittarius
+window	hot and dry	G5 G75 G87 G3 G296 G296	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G54 G75 G5	Sagittarius	Aries Leo	Virgo	Sagittarius	Virgo	0			Aries Leo Virgo
+window	hot and dry	G54 G87 G3 G296 G87 G63	Sagittarius	Aries Leo	Scorpio	Sagittarius	Scorpio	0			Aries Leo Scorpio
+window	hot and dry	G57 G54 G75 G5	Sagittarius	Aries Leo	Virgo	Sagittarius	Virgo	0			Aries Leo Virgo
+window	hot and dry	G64 G57 G8 G63 G87	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G64 G57 G8 G63 G87 G3	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G64 G75 G2 G296 G87	Sagittarius	Aries Leo	Sagittarius			1			Aries Leo Sagittarius
+window	hot and dry	G64 G75 G2 G296 G87 G3	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G75 G5 G296 G87 G64	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G87 G3 G296 G2	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G87 G64 G57 G54 G87	Sagittarius	Aries Leo	Scorpio	Sagittarius	Scorpio	0			Aries Leo Scorpio
+window	hot and dry	G87 G64 G57 G54 G87 G3	Sagittarius	Aries Leo		Sagittarius		0			Aries Leo
+window	hot and dry	G87 G64 G75 G2 G296 G87	Sagittarius	Aries Leo	Sagittarius			1			Aries Leo Sagittarius
+window	cold and moist	G296 G296 G75 G2 G87	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G296 G87 G63 G57	Scorpio	Pisces Cancer	Libra	Scorpio	Libra	0			Pisces Cancer Libra
+window	cold and moist	G296 G54 G75	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G54 G75 G87	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G54 G75 G87 G3	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G54 G75 G87 G3 G296	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G64 G57 G63	Scorpio	Pisces Cancer	Scorpio Sagittarius		Sagittarius	0			Pisces Cancer Scorpio Sagittarius
+window	cold and moist	G296 G64 G57 G63 G87	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G64 G57 G8 G8 G9	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G296 G75 G2 G87 G54	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G3 G2 G296	Scorpio	Pisces Cancer	Libra Scorpio		Libra	0			Pisces Cancer Libra Scorpio
+window	cold and moist	G3 G296 G296 G63 G2	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G3 G296 G87 G64 G75 G2	Scorpio	Pisces Cancer	Sagittarius	Scorpio	Sagittarius	0			Pisces Cancer Sagittarius
+window	cold and moist	G3 G57 G63 G2	Scorpio	Pisces Cancer	Scorpio			1			Pisces Cancer Scorpio
+window	cold and moist	G54 G87 G54 G75	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G57 G63 G57 G799	Scorpio	Pisces Cancer	Scorpio Sagittarius		Sagittarius	0	Scorpio		Pisces Cancer Scorpio Sagittarius
+window	cold and moist	G57 G799 G87	Scorpio	Pisces Cancer	Libra Scorpio Sagittarius		Libra Sagittarius	0			Pisces Cancer Libra Scorpio Sagittarius
+window	cold and moist	G63 G57 G799	Scorpio	Pisces Cancer	Scorpio Sagittarius		Sagittarius	0			Pisces Cancer Scorpio Sagittarius
+window	cold and moist	G63 G87 G3 G296 G87 G63	Scorpio	Pisces Cancer	Virgo Libra Scorpio		Virgo Libra	0			Pisces Cancer Virgo Libra Scorpio
+window	cold and moist	G75 G2 G57	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G75 G2 G87 G3 G296	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G75 G5 G296 G296	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G799 G87 G3	Scorpio	Pisces Cancer	Libra Scorpio Sagittarius		Libra Sagittarius	0			Pisces Cancer Libra Scorpio Sagittarius
+window	cold and moist	G7a G2 G296	Scorpio	Pisces Cancer	Libra Scorpio Sagittarius		Libra Sagittarius	0			Pisces Cancer Libra Scorpio Sagittarius
+window	cold and moist	G87 G3 G2 G296	Scorpio	Pisces Cancer	Libra Scorpio		Libra	0			Pisces Cancer Libra Scorpio
+window	cold and moist	G87 G3 G296 G296 G63 G2	Scorpio	Pisces Cancer		Scorpio		0			Pisces Cancer
+window	cold and moist	G87 G3 G57 G63 G2	Scorpio	Pisces Cancer	Scorpio			1			Pisces Cancer Scorpio
+window	hot	G75 G2 G296 G87 G3	Libra Sagittarius	Aries Gemini Leo		Libra Sagittarius		0			Aries Gemini Leo
+window	hot	G75 G87 G54	Libra Sagittarius	Aries Gemini Leo	Libra	Sagittarius		0	Leo		Aries Gemini Leo Libra
+window	cold	G296 G296 G64 G75 G5	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G296 G296 G64 G75 G5 G296	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G296 G296 G87 G63	Virgo Scorpio	Pisces Taurus Cancer	Libra Scorpio	Virgo	Libra	0			Pisces Taurus Cancer Libra Scorpio
+window	cold	G296 G64 G75 G5	Virgo Scorpio	Pisces Taurus Cancer	Sagittarius	Virgo Scorpio	Sagittarius	0			Pisces Taurus Cancer Sagittarius
+window	cold	G296 G64 G75 G5 G296	Virgo Scorpio	Pisces Taurus Cancer	Sagittarius	Virgo Scorpio	Sagittarius	0			Pisces Taurus Cancer Sagittarius
+window	cold	G3 G296 G296 G87 G63	Virgo Scorpio	Pisces Taurus Cancer	Libra	Virgo Scorpio	Libra	0			Pisces Taurus Cancer Libra
+window	cold	G3 G57 G75	Virgo Scorpio	Pisces Taurus Cancer	Scorpio	Virgo		0	Pisces	Pisces	Pisces Taurus Cancer Scorpio
+window	cold	G3 G57 G75 G87	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G3 G57 G75 G87 G3	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G5 G296 G296	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G54 G5 G296 G296	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G54 G75 G87 G3	Virgo Scorpio	Pisces Taurus Cancer	Virgo Libra Scorpio Sagittarius		Libra Sagittarius	0			Pisces Taurus Cancer Virgo Libra Scorpio Sagittarius
+window	cold	G54 G75 G87 G3 G296	Virgo Scorpio	Pisces Taurus Cancer	Libra Scorpio Sagittarius	Virgo	Libra Sagittarius	0			Pisces Taurus Cancer Libra Scorpio Sagittarius
+window	cold	G54 G75 G87 G3 G296 G87	Virgo Scorpio	Pisces Taurus Cancer	Libra Scorpio Sagittarius	Virgo	Libra Sagittarius	0			Pisces Taurus Cancer Libra Scorpio Sagittarius
+window	cold	G54 G87 G63	Virgo Scorpio	Pisces Taurus Cancer	Scorpio Sagittarius	Virgo	Sagittarius	0			Pisces Taurus Cancer Scorpio Sagittarius
+window	cold	G57 G75 G87	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G57 G75 G87 G3	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G63 G2 G87	Virgo Scorpio	Pisces Taurus Cancer	Virgo Scorpio			1			Pisces Taurus Cancer Virgo Scorpio
+window	cold	G63 G87 G3 G296 G296 G64	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G64 G75 G87 G3 G57	Virgo Scorpio	Pisces Taurus Cancer	Virgo	Scorpio		0			Pisces Taurus Cancer Virgo
+window	cold	G75 G64 G75	Virgo Scorpio	Pisces Taurus Cancer	Libra Sagittarius	Virgo Scorpio	Libra Sagittarius	0	Pisces		Pisces Taurus Cancer Libra Sagittarius
+window	cold	G87 G3 G296 G296 G87 G63	Virgo Scorpio	Pisces Taurus Cancer	Libra	Virgo Scorpio	Libra	0	Pisces Taurus Cancer Libra	Pisces Taurus Cancer	Pisces Taurus Cancer Libra
+window	cold	G87 G54 G5	Virgo Scorpio	Pisces Taurus Cancer	Virgo	Scorpio		0			Pisces Taurus Cancer Virgo
+window	cold	G87 G54 G5 G296	Virgo Scorpio	Pisces Taurus Cancer	Virgo	Scorpio		0			Pisces Taurus Cancer Virgo
+window	cold	G87 G54 G5 G296 G296	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G87 G54 G75 G87 G3	Virgo Scorpio	Pisces Taurus Cancer	Virgo	Scorpio		0			Pisces Taurus Cancer Virgo
+window	cold	G87 G54 G75 G87 G3 G296	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0			Pisces Taurus Cancer
+window	cold	G87 G7a G2	Virgo Scorpio	Pisces Taurus Cancer	Libra Scorpio Sagittarius	Virgo	Libra Sagittarius	0			Pisces Taurus Cancer Libra Scorpio Sagittarius
+window	dry	G57 G54 G87 G3 G296 G87	Virgo Sagittarius	Aries Taurus Leo	Libra	Virgo Sagittarius	Libra	0			Aries Taurus Leo Libra
+window	dry	G63 G57 G54 G75	Virgo Sagittarius	Aries Taurus Leo	Libra Scorpio Sagittarius	Virgo	Libra Scorpio	0	Sagittarius	Sagittarius	Aries Taurus Leo Libra Scorpio Sagittarius
+window	dry	G64 G75 G2 G296 G296	Virgo Sagittarius	Aries Taurus Leo		Virgo Sagittarius		0			Aries Taurus Leo
+window	moist	G296 G296 G63 G2	Libra Scorpio	Pisces Gemini Cancer		Libra Scorpio		0			Pisces Gemini Cancer
+window	moist	G87 G3 G296 G75 G2	Libra Scorpio	Pisces Gemini Cancer	Sagittarius	Libra Scorpio	Sagittarius	0			Pisces Gemini Cancer Sagittarius
+window	moist	G87 G3 G296 G75 G2 G87	Libra Scorpio	Pisces Gemini Cancer	Sagittarius	Libra Scorpio	Sagittarius	0			Pisces Gemini Cancer Sagittarius
+both_clear	Sun	G5 G87 G54	Libra	Aries Leo	Virgo	Libra	Virgo	0	Aries Taurus Cancer Leo Virgo	Aries Leo Virgo	Aries Taurus Cancer Leo Virgo
+both_clear	Sun	G87 G3 G296 G87 G64 G57 G54	Libra	Aries Leo	Scorpio	Libra	Scorpio	0	Aries Leo Scorpio	Aries Leo Scorpio	Aries Taurus Gemini Leo Scorpio
+both_clear	Venus	G2 G57 G54	Virgo Libra	Pisces Taurus		Virgo Libra		0	Pisces Taurus	Pisces Taurus	Pisces Taurus Gemini Virgo
+both_clear	Jupiter	G2 G296 G64 G75	Sagittarius	Pisces Cancer		Sagittarius		0	Pisces Cancer Leo	Pisces Cancer	Pisces Cancer Leo Virgo Scorpio
+both_clear	Jupiter	G64 G75	Sagittarius	Pisces Cancer		Sagittarius		0	Pisces Aries Taurus Cancer Leo Libra Sagittarius	Pisces Cancer	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius
+both_clear	Jupiter	G87 G3 G296 G296 G87	Sagittarius	Pisces Cancer		Sagittarius		0	Pisces Aries Cancer	Pisces Cancer	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra
+both_clear	Mars	G2 G296 G296 G75	Scorpio	Aries Cancer	Virgo	Scorpio	Virgo	0	Aries Cancer Virgo Scorpio	Aries Cancer Virgo	Aries Taurus Cancer Virgo Scorpio
+both_clear	Mars	G87 G54 G57 G8 G8 G9	Scorpio	Aries Cancer		Scorpio		0	Aries Gemini Cancer	Aries Cancer	Pisces Aries Taurus Gemini Cancer Leo Libra
+both_clear	15 degrees	G2 G296 G64 G75	Virgo	Pisces Cancer		Virgo		0	Pisces Cancer Leo	Pisces Cancer	Pisces Cancer Leo Virgo Scorpio
+both_clear	15 degrees	G64 G75	Virgo	Pisces Cancer		Virgo		0	Pisces Aries Taurus Cancer Leo Libra Sagittarius	Pisces Cancer	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius
+both_clear	15 degrees	G87 G3 G296 G296 G87	Virgo	Pisces Cancer		Virgo		0	Pisces Aries Cancer	Pisces Cancer	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra
+both_clear	death and expulsion	G2 G296 G296 G75	Libra	Aries Cancer	Virgo	Libra	Virgo	0	Aries Cancer Virgo Scorpio	Aries Cancer Virgo	Aries Taurus Cancer Virgo Scorpio
+both_clear	death and expulsion	G87 G54 G57 G8 G8 G9	Libra	Aries Cancer		Libra		0	Aries Gemini Cancer	Aries Cancer	Pisces Aries Taurus Gemini Cancer Leo Libra
+both_clear	embryo	G5 G296 G75	Virgo Libra Sagittarius	Pisces Aries Gemini Cancer		Virgo Libra Sagittarius		0	Pisces Aries Gemini Cancer Virgo	Pisces Aries Gemini Cancer	Pisces Aries Taurus Gemini Cancer Virgo Libra Scorpio
+both_clear	hot and dry	G5 G87 G54	Sagittarius	Aries Leo	Virgo	Sagittarius	Virgo	0	Aries Taurus Cancer Leo Virgo	Aries Leo Virgo	Aries Taurus Cancer Leo Virgo
+both_clear	hot and dry	G87 G3 G296 G87 G64 G57 G54	Sagittarius	Aries Leo	Scorpio	Sagittarius	Scorpio	0	Aries Leo Scorpio	Aries Leo Scorpio	Aries Taurus Gemini Leo Scorpio
+both_clear	cold and moist	G2 G296 G64 G75	Scorpio	Pisces Cancer		Scorpio		0	Pisces Cancer Leo	Pisces Cancer	Pisces Cancer Leo Virgo Scorpio
+both_clear	cold and moist	G64 G75	Scorpio	Pisces Cancer		Scorpio		0	Pisces Aries Taurus Cancer Leo Libra Sagittarius	Pisces Cancer	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius
+both_clear	cold and moist	G87 G3 G296 G296 G87	Scorpio	Pisces Cancer		Scorpio		0	Pisces Aries Cancer	Pisces Cancer	Pisces Aries Taurus Gemini Cancer Leo Virgo Libra
+both_clear	cold	G87 G3 G296 G296 G87 G63	Virgo Scorpio	Pisces Taurus Cancer		Virgo Scorpio		0	Pisces Taurus Cancer Libra	Pisces Taurus Cancer	Pisces Taurus Cancer Libra

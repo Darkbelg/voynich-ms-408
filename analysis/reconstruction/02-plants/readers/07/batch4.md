@@ -1,0 +1,7 @@
+# Reader 07 coordinate correction
+
+Replace only scan 94 (47v) batch2.tsv RB4, RB5, RB7 and RB8 by matching line and order in batch4.tsv. These 20 records are corrections, not additional observations. The upper and lower crops both begin at x 700. I used the upper crop y origin 610 for lower crop rows. The correct y origin is 2340. Added 1730 to y0 and y1 only. Bounds remain half open.
+
+Reinspected native scan 94 at (700,2340)–(2550,3170). RB4 has a dark filled left end on the horizontal at about (1150,2745), then another near (1415,2730), with a separate run right of the stem. RB5 has two pale verticals below opposed loops near (820,2800) and cups on the right near (2350,2750). RB7 includes the green fleck over a small oval near (1320,2980) and the filled stacked bend near (2380,2895). RB8 has a high loop above dark linked cups near (1110,3100), left of the roots. These landmarks support the same offset for all four rows. Alignment across the stem remains provisional.
+
+Checked the other scan and row ranges in spans.tsv, batch2.tsv and batch3.tsv against the previously inspected native crop origins and levels. Scans 89–93 each used one continuous crop for the noninitial bands, including both blocks on 93. The scan 94 batch3 lower rows already use 2340 and the upper rows use 610. Found no other crop origin mismatch. This check addresses whole crop offsets only, not the precision of every contour boundary.

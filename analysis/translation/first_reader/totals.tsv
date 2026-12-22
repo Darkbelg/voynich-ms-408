@@ -1,0 +1,20 @@
+test	groups	whole_run	within_run	within_segment	whole_opening_segment_1
+current full	G3 G296 G57 G54 G64 G57 G63 G87 G64	0	0	0	0
+first full	G3 G87 G54 G64 G57 G63 G9 G64	0	0	0	0
+first with ring	G3 G87 G54 G64 G57 G63 G87 G64	0	0	0	0
+no extra cup with projecting leg	G3 G57 G54 G64 G57 G63 G87 G64	0	0	0	0
+extra cup with plain ring	G3 G296 G87 G54 G64 G57 G63 G87 G64	0	0	0	0
+current with scoop	G3 G296 G57 G54 G64 G57 G63 G9 G64	0	0	0	0
+no extra cup with projecting leg and scoop	G3 G57 G54 G64 G57 G63 G9 G64	0	0	0	0
+extra cup with plain ring and scoop	G3 G296 G87 G54 G64 G57 G63 G9 G64	0	0	0	0
+current to crossing	G3 G296 G57 G54	0	7	7	0
+first to crossing	G3 G87 G54	36	246	247	0
+current plus double loop	G3 G296 G57 G54 G64	0	0	1	0
+first plus double loop	G3 G87 G54 G64	2	27	68	2
+current to hook	G3 G296 G57 G54 G64 G57 G63	0	0	0	0
+first to hook	G3 G87 G54 G64 G57 G63	0	0	3	0
+no extra cup with projecting leg to hook	G3 G57 G54 G64 G57 G63	0	1	7	0
+extra cup with plain ring to hook	G3 G296 G87 G54 G64 G57 G63	0	0	0	0
+current final five	G64 G57 G63 G87 G64	0	3	3	0
+first final five	G64 G57 G63 G9 G64	0	0	0	0
+double loop to hook	G64 G57 G63	117	242	246	0

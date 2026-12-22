@@ -1,0 +1,10 @@
+file	input	method	x	y	width	height	sha256
+details/top.png	../../../images/175_99r_1006246.tif	vips crop, pixels from top left	240	235	345	645	5b048ec39afe486f4f10d1991dc597e79210b5da62ed038bd71abffed755914a
+details/second.png	../../../images/175_99r_1006246.tif	vips crop, pixels from top left	245	1050	340	560	e86269713be890ca345c8238a832400a94e844eed6e43258da1ff45731e58e05
+details/feet.png	../../../images/175_99r_1006246.tif	vips crop, pixels from top left	220	1650	370	600	9324554d5c2dde283146819a838e5ba84dceae13b8b92b2667d15ebd0586e98c
+details/last.png	../../../images/175_99r_1006246.tif	vips crop, pixels from top left	215	2390	350	600	12a57c2547ef3fd3fb61317b75144e7ddb6d971316e4d68fd9c8bad2ec4392c4
+details/blue.png	../../../images/164_89v_part_and_90r_1006235.tif	vips crop, pixels from top left	575	1330	715	1640	4e63b9d12f9e4086dfd769443329aec38a134adc1f45145214655169cf7acfc9
+details/tiers.png	../../../images/181_102v_part_1006252.tif	vips crop, pixels from top left	244	409	390	1090	f98a617cdf78731d7e99bf14ffc90a6ce026b15be2335221b2fad3b7c95802b4
+details/sheba.png	witz/originals/sheba.jpg	vips crop, pixels from top left	1810	1100	490	1190	0f235615dcde38ad17bf4009ac6564eb6c94c8fa8318cfe7f6d3f94ab2086f45
+details/david.png	witz/originals/david.jpg	vips crop, pixels from top left	3090	1930	670	1700	2d29310130e8ee72762646f146689442f6b8f56c30af34a860bdd09dded1df3b
+details/sloane-000.jpg	originals/apothecary.pdf	pdfimages -j, p.5 object 38, embedded JPEG	0	0	500	367	691645ad4e53897ff419ed3d8ab47d023a7a1a0548f6d93aa8f353f767305faf

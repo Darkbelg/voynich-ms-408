@@ -1,0 +1,31 @@
+sample	matching	panelsA	panelsB	observed	expected	upper
+all	any	50	23	15	8.9147	0.004539
+all	region+length	50	23	15	9.269	0.003527
+all	opening	50	23	15	8.6123	0.00208
+all	region+opening	50	23	15	10.1107	0.005497
+all	length+opening	50	23	15	9.081	0.003884
+all	full	50	23	15	10.9083	0.01157
+firm	any	23	10	3	1.7829	0.253048
+firm	region+length	23	10	3	1.1263	0.065359
+firm	opening	23	10	3	1.5033	0.173539
+firm	region+opening	23	10	3	1.4702	0.134247
+firm	length+opening	23	10	3	1.7111	0.229486
+firm	full	23	10	3	1.2833	0.085714
+clear	any	17	5	1	0.6589	0.512584
+clear	region+length	17	5	1	0.2222	0.209877
+clear	opening	17	5	1	0.3941	0.349206
+clear	region+opening	17	5	1	0.2857	0.285714
+clear	length+opening	17	5	1	0.5556	0.473251
+clear	full	17	5	1	0.3333	0.333333
+not initial	any	46	15	10	5.3488	0.009816
+not initial	region+length	46	15	10	6.0089	0.018563
+not initial	opening	46	15	10	5.1501	0.005293
+not initial	region+opening	46	15	10	5.8214	0.006036
+not initial	length+opening	46	15	10	5.6561	0.01176
+not initial	full	46	15	10	6.7583	0.023572
+firm non-initial	any	19	6	1	0.8837	0.623456
+firm non-initial	region+length	19	6	1	0.4444	0.389978
+firm non-initial	opening	19	6	1	0.6183	0.489989
+firm non-initial	region+opening	19	6	1	0.4107	0.375
+firm non-initial	length+opening	19	6	1	0.781	0.587283
+firm non-initial	full	19	6	1	0.4583	0.416667

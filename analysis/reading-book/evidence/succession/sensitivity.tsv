@@ -1,0 +1,28 @@
+study	version	feature	wins	losses	ties
+following 15	book	bowl	30	8	60
+following 15	book	sites	56	29	13
+following 15	book	parts	42	42	14
+following 15	book	next_width	51	47	0
+following 15	omit	bowl	30	7	60
+following 15	omit	sites	55	29	13
+following 15	omit	parts	41	42	14
+following 15	omit	next_width	50	47	0
+following 20	book	bowl	12	4	32
+following 20	book	sites	29	13	6
+following 20	book	parts	24	17	7
+following 20	book	next_width	29	19	0
+following 20	omit	bowl	12	3	32
+following 20	omit	sites	28	13	6
+following 20	omit	parts	23	17	7
+following 20	omit	next_width	28	19	0
+following book	book	bowl	64	28	164
+following book	book	sites	130	82	44
+following book	book	parts	108	102	46
+following book	book	next_width	119	134	3
+following book	omit	bowl	62	27	163
+following book	omit	sites	127	82	43
+following book	omit	parts	107	101	44
+following book	omit	next_width	118	131	3
+labels	book	enclosed	20	21	58
+labels	omit	enclosed	18	17	25
+labels	loop	enclosed	22	19	58

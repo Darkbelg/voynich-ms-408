@@ -1,0 +1,5 @@
+mode	sample	body	next	short1	long1	short2	long2	predicted	contrary
+index	all	G87 G3 G75	G87 G13.2	1	0	0	1	1	0
+index	unused	G87 G3 G75	G87 G13.2	0	0	0	0	0	0
+trial	all	G87 G3 G75	G87 G13.2	1	0	0	1	1	0
+trial	unused	G87 G3 G75	G87 G13.2	0	0	0	0	0	0

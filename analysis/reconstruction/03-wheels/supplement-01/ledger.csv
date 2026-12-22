@@ -1,0 +1,69 @@
+reader,agent,effort,context,model,batch,assigned_order,scans_with_new_spans,spans,report,records,earlier_row_spans,status,brief
+01,r01,low,resumed,inherited,A,105 106,105 106,113,01/A.md,01/A.tsv,0,returned,brief.md
+01,r01,low,resumed,inherited,B,106 107,106 107,84,01/B.md,01/B.tsv,0,returned,B.md
+01,r01,low,resumed,inherited,C,107 108,107 108,98,01/C.md,01/C.tsv,0,returned,C.md
+01,r01,low,resumed,inherited,D,105 106 107 108,108 105 107,58,01/D.md,01/D.tsv,0,returned,D.md
+02,r02,low,resumed,inherited,A,106 105,106 105,110,02/A.md,02/A.tsv,0,returned,brief.md
+02,r02,low,resumed,inherited,B,107 106,107 106,54,02/B.md,02/B.tsv,0,returned,B.md
+02,r02,low,resumed,inherited,C,108 107,107 108,87,02/C.md,02/C.tsv,0,returned,C.md
+02,r02,low,resumed,inherited,D,108 107 106 105,108 107 105,53,02/D.md,02/D.tsv,0,returned,D.md
+03,r03,low,resumed,inherited,A,113 114,113 114,105,03/A.md,03/A.tsv,0,returned,brief.md
+03,r03,low,resumed,inherited,B,114 115,114 115,115,03/B.md,03/B.tsv,0,returned,B.md
+03,r03,low,resumed,inherited,C,115 116,115 116,229,03/C.md,03/C.tsv,0,returned,C.md
+03,r03,low,resumed,inherited,D,115 116,115 116,231,03/D.md,03/D.tsv,0,returned,D.md
+03,r03,low,resumed,inherited,E,115 116,115 116,234,03/E.md,03/E.tsv,0,returned,E.md
+03,r03,low,resumed,inherited,F,115 116,115 116,235,03/F.md,03/F.tsv,0,returned,F.md
+03,r03,low,resumed,inherited,G,115 116,115 116,171,03/G.md,03/G.tsv,0,returned,G.md
+03,r03,low,resumed,inherited,H,114,114,143,03/H.md,03/H.tsv,0,returned,H.md
+04,r04,low,resumed,inherited,A,114 113,114 113,118,04/A.md,04/A.tsv,0,returned,brief.md
+04,r04,low,resumed,inherited,B,115 114,115 114,86,04/B.md,04/B.tsv,10,returned,B.md
+04,r04,low,resumed,inherited,C,116 115,116 115,108,04/C.md,04/C.tsv,0,returned,C.md
+04,r04,low,resumed,inherited,D,116 115,116 115,126,04/D.md,04/D.tsv,0,returned,D.md
+04,r04,low,resumed,inherited,E,116 115,116 115,131,04/E.md,04/E.tsv,0,returned,E.md
+04,r04,low,resumed,inherited,F,116 115,116 115,124,04/F.md,04/F.tsv,0,returned,F.md
+04,r04,low,resumed,inherited,G,116 115,116 115,101,04/G.md,04/G.tsv,0,returned,G.md
+04,r04,low,resumed,inherited,H,114,114,137,04/H.md,04/H.tsv,0,returned,H.md
+05,r05,low,resumed,inherited,A,118 119 121,118 119 121,127,05/A.md,05/A.tsv,0,returned,brief.md
+05,r05,low,resumed,inherited,B,119 120,119 120,159,05/B.md,05/B.tsv,0,returned,B.md
+05,r05,low,resumed,inherited,C,119 120,119 120,154,05/C.md,05/C.tsv,0,returned,C.md
+05,r05,low,resumed,inherited,D,119 121,119 121,161,05/D.md,05/D.tsv,0,returned,D.md
+05,r05,low,resumed,inherited,E,119 122,119 122,87,05/E.md,05/E.tsv,0,returned,E.md
+05,r05,low,resumed,inherited,F,121 122,121 122,136,05/F.md,05/F.tsv,0,returned,F.md
+06,r06,low,resumed,inherited,A,121 119 118,121 119 118,87,06/A.md,06/A.tsv,0,returned,brief.md
+06,r06,low,resumed,inherited,B,120 119,120 119,130,06/B.md,06/B.tsv,0,returned,B.md
+06,r06,low,resumed,inherited,C,120 119,120 119,126,06/C.md,06/C.tsv,0,returned,C.md
+06,r06,low,resumed,inherited,D,121 119,121 119,159,06/D.md,06/D.tsv,0,returned,D.md
+06,r06,low,resumed,inherited,E,122 119,122 119,83,06/E.md,06/E.tsv,0,returned,E.md
+06,r06,low,resumed,inherited,F,122 121,122 121,124,06/F.md,06/F.tsv,0,returned,F.md
+07,r07,low,resumed,inherited,A,123 124 125,123 124 125,194,07/A.md,07/A.tsv,0,returned,brief.md
+07,r07,low,resumed,inherited,B,123 126,126 123,112,07/B.md,07/B.tsv,0,returned,B.md
+07,r07,low,resumed,inherited,C,123,123,149,07/C.md,07/C.tsv,0,returned,C.md
+07,r07,low,resumed,inherited,D,124 125,124 125,94,07/D.md,07/D.tsv,0,returned,D.md
+07,r07,low,resumed,inherited,E,125 126,126 125,88,07/E.md,07/E.tsv,0,returned,E.md
+07,r07,low,resumed,inherited,F,123 124,124 123,139,07/F.md,07/F.tsv,0,returned,F.md
+07,r07,low,resumed,inherited,G,125 126,125 126,117,07/G.md,07/G.tsv,0,returned,G.md
+07,r07,low,resumed,inherited,H,124,124,53,07/H.md,07/H.tsv,0,returned,coils.md
+08,r08,low,resumed,inherited,A,125 124 123,125 124 123,196,08/A.md,08/A.tsv,0,returned,brief.md
+08,r08,low,resumed,inherited,B,126 123,126 123,121,08/B.md,08/B.tsv,0,returned,B.md
+08,r08,low,resumed,inherited,C,123,123,133,08/C.md,08/C.tsv,0,returned,C.md
+08,r08,low,resumed,inherited,D,125 124,125 124,94,08/D.md,08/D.tsv,0,returned,D.md
+08,r08,low,resumed,inherited,E,126 125,126 125,100,08/E.md,08/E.tsv,0,returned,E.md
+08,r08,low,resumed,inherited,F,124 123,124 123,145,08/F.md,08/F.tsv,0,returned,F.md
+08,r08,low,resumed,inherited,G,126 125,126 125,111,08/G.md,08/G.tsv,0,returned,G.md
+08,r08,low,resumed,inherited,H,124,124,50,08/H.md,08/H.tsv,0,returned,coils.md
+09,r09,low,resumed,inherited,A,127 128 129,127 128 129,113,09/A.md,09/A.tsv,0,returned,brief.md
+09,r09,low,resumed,inherited,B,130,130,92,09/B.md,09/B.tsv,0,returned,B.md
+09,r09,low,resumed,inherited,C,131 132,131 132,78,09/C.md,09/C.tsv,0,returned,C.md
+09,r09,low,resumed,inherited,D,133 134,133 134,66,09/D.md,09/D.tsv,0,returned,D.md
+09,r09,low,resumed,inherited,E,127 128 129,127 128 129,80,09/E.md,09/E.tsv,0,returned,E.md
+09,r09,low,resumed,inherited,F,130,130,76,09/F.md,09/F.tsv,0,returned,F.md
+09,r09,low,resumed,inherited,G,131 132 133 134,131 132 133 134,89,09/G.md,09/G.tsv,0,returned,G.md
+09,r09,low,resumed,inherited,H,128 129,128 129,127,09/H.md,09/H.tsv,0,returned,inner.md
+10,r10,low,resumed,inherited,A,129 128 127,129 128 127,187,10/A.md,10/A.tsv,0,returned,brief.md
+10,r10,low,resumed,inherited,B,130,130,135,10/B.md,10/B.tsv,0,returned,B.md
+10,r10,low,resumed,inherited,C,132 131,132 131,116,10/C.md,10/C.tsv,0,returned,C.md
+10,r10,low,resumed,inherited,D,134 133,134 133,121,10/D.md,10/D.tsv,0,returned,D.md
+10,r10,low,resumed,inherited,E,129 128 127,129 128 127,152,10/E.md,10/E.tsv,0,returned,E.md
+10,r10,low,resumed,inherited,F,130,130,136,10/F.md,10/F.tsv,0,returned,F.md
+10,r10,low,resumed,inherited,G,134 133 132 131,134 133 132 131,172,10/G.md,10/G.tsv,0,returned,G.md
+10,r10,low,resumed,inherited,H,129 128,129 128,205,10/H.md,10/H.tsv,0,returned,inner.md

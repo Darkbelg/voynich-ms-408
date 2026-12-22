@@ -1,0 +1,50 @@
+scan,region,side,level,near_x,low_y,opposite_possibilities
+69,lower,left,1,1520,2265,paint
+69,lower,left,2,1660,2340,outline
+69,lower,left,3,1650,2418,R1
+69,lower,right,1,1860,2430,L3
+69,lower,left,4,1670,2505,R2
+69,lower,right,2,1850,2510,L4
+69,lower,left,5,1610,2590,R3
+69,lower,right,3,1870,2580,L5
+69,lower,left,6,1620,2660,R4
+69,lower,right,4,1850,2656,L6
+69,lower,left,7,1300,2720,short
+79,band,left,1,810,870,R1
+79,band,right,1,1200,880,L1
+79,band,left,2,900,945,R2
+79,band,right,2,1210,950,L2
+79,band,left,3,865,1000,R3
+79,band,right,3,1230,1020,L3
+79,band,left,4,835,1060,R4
+79,band,right,4,1250,1085,L4 or L5
+79,band,left,5,790,1120,R4 or R5
+79,band,right,5,1260,1140,L5 or L6
+79,band,left,6,810,1188,R5 or R6
+79,band,right,6,1270,1207,L6 or L7
+79,band,left,7,790,1238,R6 or R7
+79,band,right,7,1280,1260,L7 or L8 or separate
+79,band,left,8,830,1318,R7 or R8
+79,band,right,8,1260,1340,L8 or L9
+79,band,left,9,835,1367,R8 or R9
+79,band,right,9,1240,1405,L9 or L10
+79,band,left,10,845,1418,R9
+79,band,right,10,1240,1460,L10 or L11
+79,band,left,11,890,1472,R10
+80,lower,left,12,1130,1260,R1 or separate
+80,lower,right,1,2340,1310,L12 or L13
+80,lower,left,13,1500,1345,R1 or R2
+80,lower,right,2,2310,1370,L13 or L14
+80,lower,left,14,1580,1405,R2 or R3
+80,lower,right,3,2300,1440,L14 or L15
+80,lower,left,15,1570,1470,R3 or R4
+80,lower,right,4,2280,1505,L15 or L16
+80,lower,left,16,1550,1530,R4 or R5
+80,lower,right,5,2270,1565,L16 or L17
+80,lower,left,17,1610,1590,R5 or R6
+80,lower,right,6,2250,1625,L17 or L18
+80,lower,left,18,1640,1640,R6 or separate
+80,lower,left,19,1660,1725,short inset
+88,lower,left,8,2010,995,R1
+88,lower,right,1,2240,995,L8 or separate
+88,lower,outer,1,2470,980,possible extension of R1

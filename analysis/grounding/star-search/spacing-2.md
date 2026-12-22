@@ -1,0 +1,31 @@
+# Spacing, independent reading 2
+
+I used the illustrated definitions, both keys and the comparisons, then the ordinary colour TIFFs in [these windows](spacing.tsv) and wider views. [Yale image records and checksums](../sources.tsv). Coordinates are original (left, top)–(right, bottom). I describe positions from left to right with the page upright. This gives neither pen order nor word boundaries. Gaps are approximate horizontal distances in original pixels between visible outlines, independent of the window margins.
+
+## f68r1 [local](../../../images/123_68r_1006196.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006196)
+
+Each run stands immediately right of a star, with the tall parts above and the tails below the low forms. No ray clearly joins the writing.
+
+- **123023001–123023004** (467,1613)–(538,1716). Slopes down right. Small narrow oval (G87?), then high paired eyes on a thick crosspiece. One clear shaft and a much fainter parallel stroke reaching the low row, probably G3, though I cannot trace the pale one continuously. No clear transverse return. The stronger foot meets a small pocket with a descending right edge turning left (short G75, possibly G57). A few pixels separate it from a dark angled base with a narrow rise curling left (G63). A little dark fleck almost touches its lower right. I would not confidently count another slant there. No shared low bar.
+- **123030001–123030003** (629,2050)–(767,2105). Almost level. A tall narrow pointed arch with left curl and thin right leg, then **two** short down-right slants touching low, then a scoop whose outer right edge rises to a pale open left hook. I lean G57 + 2 G8 + G9a, but the first arch could be a narrow G87 with a weak bottom closure. Its right edge is about 5 px from the first slant. After about 8 px comes a broader low pocket with joined projecting right leg (G57), then about 4–5 px to an angled foot with a fine high left return (G63). No slant between these last two or bar across the run. The two high returns differ at their bases.
+- **123037001–123037003** (1722,2482)–(1793,2554). Rises a little right. Two lobes at a waist (G64), small angular enclosure (G87), upright loop with thick right spur and fine diagonal trailing down left (G54). About 4–6 px between low forms. The enclosure has no clear projecting leg.
+- **123037004–123037007** (1800,2467)–(1942,2542). About 11–13 px after G54, two open feet with a continuous bare bar (G2), **one** further unbridged cup (G296), two offset loops (G64), inward curl with right descent (G75). The extra cup nearly touches both neighbours at foot level. About 12 px before G75 too. The first gap alone is weak evidence of a division after G54.
+
+## f78r [local](../../../images/141_78r_1006214.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006214)
+
+- **141005010–141005012** (808,613)–(891,670). Level on a running line under the pipes. G64, open-bottom arch with an inward left curl and distinct short right leg (G57 more likely than a partly open G87), then G54. Gaps about 3–8 px. The last fine diagonal falls left toward a separate curl on the row below.
+- **141005013–141005016** (911,619)–(1040,686). About 25 px after G54 on the same baseline. The first two feet have a thin, uneven but apparently connected top bar (G2, less certainly two G296). The diagonal above ends short and comes from the previous row. One additional unbarred cup (G296), almost touching G64 at the base, then G75 with a long tail sweeping down left. All three feet open right. A larger break here than within either side.
+
+## f79r [local](../../../images/143_79r_1006216.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006216)
+
+- **143040021–143040023** (1284,2776)–(1385,2853). Level. Near-ring with a small top-left break (G87?, not an obvious right-opening cup), G3 with two eyes, high link and two separate full stems, then a low pocket with right edge trailing down and left (short G75, G57 less likely). About 5 px before the stems and 15 px after. No low crossing.
+- **143040024** (1398,2788)–(1431,2852). About 15 px after the pocket. Angled foot with a pale, partly interrupted rise off the upper side and a high left hook (G63). Lower tip appears to touch the eye of a taller form on the next line. I assign the eye below to that line. No intervening slant. Roughly 22 px to a lighter round form on the right. The spacing before the hook is comparable to that before the pocket.
+
+## f106r [local](../../../images/189_106r_1006260.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006260)
+
+- **189014014–189014020** (950,1080)–(1132,1139). Slight rise to right in running text. G64, low angular ring (G87, no definite projecting leg), G54 whose upper loop touches a descent from above and whose fine diagonal runs down left. Its thick right spur merges with the first of two bare barred cups (G2). No visible space there. About 8 px to **one** unbarred cup (G296), almost touching a second G64, then a close curled pocket with a long faint right descent (G75). The merged foot leaves the precise junction uncertain, but the top bar and two feet are visible. Wide spaces on either side of the whole run.
+
+## f108r [local](../../../images/193_108r_1006264.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006264)
+
+- **193013007** (570,927)–(677,965). Downward-sloping line to the right of a marginal star. Pocket and top-linked short leg (G57), two further separate pointed slants (2 G8), then a scoop rising around the far right and curling almost back to the left rim (G9a, tiny opening, closure uncertain). Spaces of about 3–6 px between the parts.
+- **193013008–193013009** (708,936)–(783,984). About 37 px farther right and lower, with a thin tail from the row above cutting diagonally through the interval. No visible link to the scoop. An inward left curl joins a heavy slant across the top (G57, not two barred cups), then a few pixels to a separate angled foot with a fine rise from its upper side ending in a dark left curl (G63). No free slant between. The gap here is appreciably wider than in the comparable f68r1 run at (629,2050), and coincides with intervening ink from another line.

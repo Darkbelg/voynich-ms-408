@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canisters and inscriptions · MS 408</title>
+<style>
+/*FONT*/
+*{box-sizing:border-box}body{background:#f6f3eb;color:#213639;font:16px/1.45 system-ui;margin:0 auto;padding:24px;max-width:1450px}h1,h2{font:normal 40px/1.12 Georgia,serif;margin:8px 0}h2{font-size:23px;margin:12px 0}a{color:#126463}nav{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}button,select{background:white;border:1px solid #ccc6b6;border-radius:6px;color:inherit;padding:9px 12px;font:inherit;cursor:pointer}button.active{background:#204748;color:white}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,405px),1fr));gap:16px;align-items:start}article{background:#fffefa;border:1px solid #dad4c6;border-radius:8px;padding:17px;break-inside:avoid}header{display:flex;align-items:center;gap:10px;font-size:14px}header a{font-weight:bold;font-size:17px}b{margin-left:auto;color:#8b4926}.inside b{color:#10604e}.none b{color:#666}section{display:grid;grid-template-columns:35% 1fr;gap:14px;align-items:center}.pot{max-height:350px;width:100%;object-fit:contain}.line{display:block;width:auto;max-width:100%;max-height:135px;margin:5px auto}.label{text-align:center}.right{min-width:0}small{color:#6c4a31;font-weight:600}.forms{display:block;font:normal clamp(31px,3vw,42px)/1.35 "MS 408 Forms",Georgia,serif;text-rendering:geometricPrecision;color:#192f34;overflow-wrap:anywhere}i{font:normal .62em Georgia;color:#ad4819}.unknown{color:#8b4926;font-size:14px}.right p{font-size:14px;margin:10px 0}details{border-top:1px solid #e6dece;margin-top:12px;padding-top:10px;font-size:14px;overflow-wrap:anywhere}summary{cursor:pointer;color:#126463}.context{width:100%;margin:12px 0}img{cursor:zoom-in}dialog{border:none;background:#fffefa;padding:9px;max-width:97vw}dialog img{max-height:88vh;max-width:90vw;cursor:zoom-out;display:block}dialog::backdrop{background:#111c}footer{margin-top:24px;font-size:14px}article:target{outline:2px solid #b77530}p{max-width:850px}input{font:inherit;width:110px;padding:6px} @media(max-width:540px){body{padding:9px}article{padding:12px}h1{font-size:31px}section{gap:9px;grid-template-columns:31% 1fr}}@media print{nav,details{display:none}body{padding:0}main{grid-template-columns:1fr 1fr}}
+.places{font-size:14px;margin-top:12px;border-top:1px solid #d8d1c2;padding:10px 0 0}.origin{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}.places details{border:0;margin:3px 0 0;padding:0}.places summary{font-weight:600;background:#eff3ef;padding:7px 9px;border-radius:4px}.links{max-height:300px;overflow:auto;overscroll-behavior:contain}.links a{display:block;text-decoration:none;padding:7px 10px;border-bottom:1px solid #e6dece}.links a:hover,.links a:focus{background:#f3eee1}.links a:visited{color:#75472d}.links span{display:block;color:#546364;font-size:12px}.places:target{outline:2px solid #b77530;outline-offset:3px}
+.botany>summary{font-weight:600}.plants{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(103px,100%),1fr));gap:7px}.plants.pair{grid-template-columns:1fr 1fr}.plants figure{margin:0;text-align:center;background:#f7f3e9;padding:5px}.plants img{width:100%;height:130px;object-fit:contain}.pair img{height:205px}.plants figcaption{font-size:13px}.botany p{margin:9px 0}
+.plantzero{color:#485653;font-size:14px;margin:9px 0}.wordplants>summary{color:white;background:#23615a;padding:9px 11px;border-radius:4px;font-weight:600}.maybeplant .wordplants>summary,.endplant .wordplants>summary{background:#85502e}.plantlist{max-height:490px;overflow:auto;overscroll-behavior:contain}.passage{display:grid;grid-template-columns:37% 1fr;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #dedacc}.passage .plants{grid-template-columns:repeat(auto-fit,minmax(min(55px,100%),1fr))}.passage .plants img{height:110px}.snippet{display:block;width:100%;max-height:135px;object-fit:contain;margin:6px 0}.passage a{font-weight:600}.wordplants:target{outline:2px solid #b77530;outline-offset:3px}
+.overlaps{background:white;border:1px solid #ccc6b6;border-radius:8px;padding:12px 16px}.overlaps summary{cursor:pointer;color:#126463;font-weight:600}.overlaps table{border-collapse:collapse;max-width:100%;font-size:clamp(12px,2vw,16px)}.overlaps th,.overlaps td{padding:6px clamp(2px,1vw,16px);text-align:center;border-bottom:1px solid #ddd}.overlaps div{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:8px;padding:8px;border-top:1px solid #eee}.overlaps a{font-size:14px;text-decoration:none}.overlaps a:hover{text-decoration:underline}.overlaps .forms{display:block;font:normal 30px "MS 408 Forms",sans-serif;color:#314445}.overlaps mark{background:#ffdf92;color:#182a2c}.overlaps details{margin:12px 0}
+.overlaps>input{width:auto;accent-color:#204748;margin:0 6px 0 0}
+.overlaps>label{display:inline-flex;gap:8px;align-items:center;vertical-align:middle;border:1px solid #ccc6b6;border-radius:6px;padding:5px 10px;margin:4px 14px 4px 0;cursor:pointer;min-height:48px}
+.overlaps>input:checked+label{background:#e4f1ed;border-color:#126463;color:#174e46;font-weight:600}
+.overlaps .results{display:none}
+#mode-A:checked~#results-A,#mode-B:checked~#results-B,#mode-book:checked~#results-book{display:block}
+@media(max-width:740px){.overlaps>label{width:calc(100% - 24px);margin-right:0}}
+</style>
+<body><small>BEINECKE MS 408 &nbsp; / &nbsp; YALE UNIVERSITY LIBRARY</small>
+<h1>Canisters and inscriptions</h1>
+<p>Counts cover the surviving, searchable text. Missing leaves and unreadable ink can hide repetitions. A zero count leaves the original number of occurrences open.</p>
+<p>Each drawing sits beside the photographed writing and its working reading. <strong>?</strong> marks an unresolved position. The headings describe the drawings. No name has been translated. Select any image to enlarge it.</p>
+<p>Choose <strong>Same signs on plant pages</strong> to compare the writing with the original ink on 129 plant panels. The locations follow the book’s working divisions. Open <strong>Plant drawings</strong> to see which pictures may belong together. Nine drawings across seven canister groups match plants or parts on full pages. These are picture comparisons. The contents and species remain open.</p>
+<details><summary>How to read the occurrence lists</summary><p>Open a count to see the folios. Each link opens the reading book at the first matching sign. Repeats on the same scan come first. Counts exclude the original. A whole run follows the visual book’s current spacing. A repeated sequence need not have the same meaning.</p>
+<p>The search compares G groups across the manuscript, pooling variants. Hover over a link for its recorded forms. G13 appears whole on the cards and expands into its recorded components in the search. Each unresolved position can stand for one classified group. For incomplete inscriptions only whole runs fitting the known signs are listed. Targets with unresolved or tentative positions are excluded.</p></details>
+<!--OVERLAPS-->
+<nav><button class="active" data-filter="all">All 45</button><button data-filter="textplant">Same signs on plant pages 4</button><button data-filter="maybeplant">Possible sign matches 4</button><button data-filter="linked">Picture matches 7</button><button data-filter="inside">Inside 16</button><button data-filter="complete">All signs classified inside 3</button><button data-filter="beside">Nearby 19</button><button data-filter="assigned">V44 · Assigned name</button><button data-filter="none">No clear label 9</button><select aria-label="Jump to canister"><option value="">Jump to…</option></select></nav>
+<main><!--CARDS--></main>
+<footer><p>V41 has three lines. V42 has two. The four fully classified enclosed lines are on V19, V42 and V43. A line may describe a vessel, an ingredient or a preparation. Writing outside the outline can belong to a plant. Coordinates give left, top, right and bottom in the original Yale photograph.</p>
+<a href="plant-words.tsv">Plant passages</a> · <a href="plant-words.md">Reading notes</a> · <a href="../../recipe-parallels/formulas/README.md">Drawing groups</a> · <a href="../../herbal-index/voynich.tsv">Plant sources</a> · <a href="../../claim-review/REPORT.html">Picture review</a> · <a href="../../parallel/index.html">Visual book</a> · <a href="../../translation/vessels/inscriptions.tsv">Ink register</a> · <a href="../../font/index.html">MS 408 Forms</a> · <a href="../../../HYPOTHESES.md#ranked-assumptions">I11 and I14</a></footer>
+<dialog aria-label="Enlarged photograph"><img alt="Enlarged detail"><button>Close</button></dialog>
+<script>
+const cards=[...document.querySelectorAll('article')],jump=document.querySelector('select'),modal=document.querySelector('dialog')
+const filters=[...document.querySelectorAll('nav button')]
+for(const c of cards)jump.add(new Option(c.id+' · '+c.querySelector('header span').textContent,c.id))
+for(const b of filters)b.onclick=()=>{for(const t of filters)t.classList.toggle('active',t===b)
+for(const c of cards){
+ c.hidden=b.dataset.filter!='all'&&!c.classList.contains(b.dataset.filter)
+ if(['textplant','maybeplant'].includes(b.dataset.filter)&&!c.hidden)c.querySelector('.wordplants').open=true
+ if(b.dataset.filter==='linked'&&!c.hidden)c.querySelector('.botany').open=true
+}
+jump.value=''}
+jump.onchange=()=>{const id=jump.value;if(id){filters[0].click();location.hash=id;document.getElementById(id).scrollIntoView()}}
+for(const img of document.querySelectorAll('article img'))img.onclick=()=>{const photo=modal.querySelector('img');photo.onerror=()=>{photo.onerror=null;photo.src=img.src};photo.src=img.dataset.large||img.src;photo.alt=img.alt;modal.showModal()}
+modal.onclick=()=>modal.close()
+function showWords(){
+ const target=document.getElementById(location.hash.slice(1))
+ if(target?.id==='overlaps')target.open=true
+ if(target?.matches('article[hidden]')){filters[0].click();target.scrollIntoView()}
+ if(target?.classList.contains('wordplants')){
+   if(target.closest('article').hidden)filters[0].click()
+   target.open=true
+   target.scrollIntoView()
+ }
+}
+window.addEventListener('load',showWords)
+window.addEventListener('hashchange',showWords)
+</script></body></html>

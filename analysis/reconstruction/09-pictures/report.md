@@ -1,0 +1,44 @@
+# Can the writing distinguish similar drawings on another leaf?
+
+17 December 2026 · Team 09 · [Decision for validation](predictions.md) · [Advance protocol](protocol.md) · [Ten role records](ledger.md) · [Offline sources](sources.md)
+
+**We cannot tell from these rows.** Some writing appears regularly placed beside drawings. It remains unclear which detail, if any, the writing distinguishes. No two positions survived the controls for pairing and layout. The [locked decision](predictions.md) leaves the reserve untouched. This study supplies no translation or evidence against meaningful writing.
+
+## The strongest apparent correspondence
+
+On [100v, scan 178](../../../images/178_100v_and_101r_1006249.tif), [Yale original](https://collections.library.yale.edu/download/tiff/1006249), inspect the [low row on the left panel](private/e.jpg) at x660–2890, y1500–2460. Four short stretches sit low and to the right of four upper forms. Matching in horizontal order puts their centres 159, 189, 160 and 139 original pixels to the right of the respective picture patch centres. All four are also nearest by straight-line distance. **I favour this alignment for the row.** The third stretch, x2068–2294, y2150–2270, lies beside the foot of the narrow branching form. It could also precede the dense spray farther right. The first three stretches each admit that shift to the next picture if omissions are allowed. The endpoints depend on which parts of the drawings we enclosed.
+
+Even accepting the orderly alignment does not supply a prediction. Both readers saw deep gaps between projections on the two rightmost forms. Three of the four text boxes retained a neighbour or uncertain edge and were withheld. The [remaining ink](private/e1-6.png) has two close uprights and a dark thickening at their top. The returned opening is unclear. In the [released table](../05-labels/spans.tsv) r07 line 2275 covers this area once and r08 lines 2693–2694 divide it. They differ over the dark end. The [blind short reader](roles/06.md) left the tall-loop call open. The drawing arrangement looks more secure than a claim about what the strokes denote.
+
+## What repeats and what fails
+
+- Compare [99v](../../../images/176_99v_1006247.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006247)), [x1674–1904, y1652–1768](private/c3-8.png), with [100r](../../../images/177_100r_1006248.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006248)), [x650–828, y2012–2120](private/d1-5.png). Both show a small isolated oval, a high joined pair and an open return farther right. The first has an additional stacked curve and dark intervening ring. Role 06 grouped them loosely. On [99v](private/c.jpg) the patch sits between two broad divided forms, whereas the [100r patch](private/d.jpg) lies by a fork with an arm running out of the picture mask. Neither supplies an agreed contrasting target. The 99v box has no corresponding v1 span. The lead located it in the TIFF.
+- The same coarse three calls also cover two [88r stretches](private/f.jpg), [x596–828, y314–426](private/f1-5.png) and [x1716–1860, y380–496](private/f1-9.png), [original](../../../images/161_88r_1037112.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1037112)). The first has a pale second high structure. Two earlier readers used two boxes and one respectively (05 export lines 31–32 and 531). The code discards multiplicity, spacing and many low curves. It cannot certify identical inscriptions.
+- [103r](../../../images/183_103r_1006254.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006254)), [x1330–2246, y1952–2106](private/k1-1.png), shows related high pairs in running writing. Look near the left, centre and right of the upper row. [Role 07](roles/07.md) surveyed three strips on this one face. Recurrence of a component elsewhere weakens its use alone as a distinctive label. The strip and 100r/100v share isolation group G177.
+- On [75v](../../../images/136_75v_1006209.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006209)), [x300–2400, y1200–2000](private/a.jpg), a row of ten heads provides a clear visual contrast. The third, sixth and seventh heads from the left have repeated raised lobes. The two-line stacks and descending rules above them could reveal their position. All ten stacks stayed out of the writing packet. The heads alone cannot decide which side of a rule goes with which figure.
+
+## Extent and separation
+
+The lead used the [verified release](sources.md), checked 24,429 export rows for development membership and retained the [gap conventions](gap-audit.csv). The targeted screen covered 135–136, 159–162, 175–178 and 183. These blocks sample figures, repeated rows and a passage. The choice of windows within them was visual and purposive. The lead saw the context and chose the rectangles. These are partial observations, with no inference to other rows or layouts. Of 26 short cards, 14 intersect boxes from two original readers, six from one and six from neither. The original, sometimes cued observations remain audit trails. No transcribed feature, gap or supplied cut was used to code the cards.
+
+[Preparation](prepare.py) used [fixed inspection rectangles](private/regions.csv), discarded all pixels outside, converted to luminance and suppressed the local light field below a darkness difference of 26 from the 91st percentile. The remaining difference was multiplied by 2.65 and clipped. This can erase faint joins and merge dark contacts. Each patch was scaled proportionally and padded on white with an unrelated ID. [Audit exclusions](decisions.json) removed 14 picture candidates and 41 writing candidates. Some pictures retain only a local detail. Do not infer missing tips. The [mixed check](roles/05.md) saw the same pixels under different IDs. The readers provide separate judgements of the same evidence. Cropping, contrast, surviving vertical strokes and the general project context could cue recognition. Role 03 flagged grouping by scale. No reader reported identifying a particular folio. Role 06 flagged a cut ring on 4F33B0 ([original edge](private/c3-6.png)). It stays unresolved. No physical illustration was counted twice, and similarity alone cannot prove reuse. Exposed margins and folded repeats did not supply comparison slots.
+
+[Criteria](criteria.md) were specified after the lead's image screen, before reader calls. The [position reader](roles/08.md) saw only centres and width bands, chose a conservative tolerance after viewing those maps and froze [all candidates](roles/08.csv) before the join. The design is exploratory. The chance and prediction roles saw no unmasked objects. The [comparison code](compare.py) checks the graph against all ten maps. The [key](private/key.json) and context views must stay outside any blind packet.
+
+## Why no comparison qualifies
+
+[Picture calls](picture-calls.csv) give agreed presence / agreed absence / unresolved counts of 2 / 1 / 5 for upper projections, 12 / 0 / 19 for lower tips, 1 / 5 / 1 for vessel tops and 3 / 7 / 0 for head lobes. Vessel tops were descriptive controls without isolated external writing slots. Internal ornament or writing was not paired. The [short calls](roles/06.csv) give 13 complete vectors and 13 unresolved. Only the detached oval reaches the common-detail threshold, on 15 of 26 cards. Common and uncommon details are retained in the [locked lookup](roles/10.md).
+
+[Position alternatives](edges.csv) cover 67 possible writing centres and 61 picture centres. Sixteen writing centres have just one candidate. Each candidate appears again beside another stretch. The table counts competing edges, never independent trials. Clear requires both a complete vector and an agreed picture state.
+
+| Position assumption | Links | Clear on both sides | Matched pairs |
+|---|---:|---:|---:|
+| Reciprocal unique, primary | 0 | 0 | 0 |
+| Narrower proximity tolerance, 5/4 | 2 | 0 | 0 |
+| Mutual nearest centres | 47 | 5 | 0 |
+| Equal horizontal ranks where admitted | 55 | 3 | 0 |
+| Every plausible edge, upper bound | 123 | 8 | 0 |
+
+[Map counts](comparisons.csv) require same relation, spacing, crowding, width band and edge status. Even allowing every candidate simultaneously, the eight clear links are all lower parts with tips present. Omitting links or requiring one-to-one assignments cannot add a contrasting pair. This bound holds for the recorded clear calls. It does not settle unresolved ink. A wider sample with separately attached runs beside both smooth and divided forms in comparable positions on different leaves would change the evidential position.
+
+The [chance calculator](roles/chance.py) passed a synthetic check. The [development result](roles/09-result.json) has no assignments. Neither a gain nor a tail probability exists. No fitting, reserved selection, permutation of manuscript records or leave-one-out scoring took place.

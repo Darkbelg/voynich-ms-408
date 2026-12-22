@@ -1,0 +1,18 @@
+# Independent tests for mint and wormwood
+
+I found **no single wine powder with the pair and a secure third numbered plant** in the passages checked. The [forecasts](forecast.tsv) keep two tests separate.
+
+1. **The closest consecutive order** is vervain 2, plantain 25, water mint 70, then juice of wormwood 52 in Tadhg Ó Cuinn’s *Stipica* (§256). The next juices are knotgrass and red rose. Predict a recurring juice expression starting with wormwood, with no such expression on the first three herbs. This is a list of styptics. It gives no instruction to mix them.
+2. **The clearest compound** is *Leechbook* III.63. Fen mint is followed immediately by dill and lily 66. Wormwood is followed immediately by strawberry leaves 56 and *consolida*. Ale and holy water follow. Both the intervening names and the liquids contradict a short adjacent mint and wormwood powder. I checked the facing Old English and English pages. The numbered comparisons use Cockayne’s English identifications. The two mints in these tests are qualified names within the [mint group](../../../PLANTS.md), and species identity remains open.
+
+The best powder comparison is Green §91. It predicts *oxizaccara* before mint and wormwood, then a second powder for the nostrils. Green identifies Basel as her base. The Wrocław witness W, formerly R 291, is one of several witnesses and the apparatus gives a different quantity for V and W. The wine in §94 belongs to another instruction. In Ó Cuinn §65, a new *Item* likewise separates maidenhair spleenwort from mint and wormwood. The latter are boiled and applied hot. Joining those two lists would give a misleading match.
+
+I used local editions only. The table marks omissions with ellipses and gives ordered selections, with plant numbers as comparisons. Irish excerpts preserve edition spelling, strip HTML and collapse whitespace. This defines tests for order and preparation without assigning any writing in MS 408.
+
+## Sources
+
+[Verified SHA-256 values and retrieval records](sources.tsv) accompany the following files.
+
+- [I local](../../recipe-parallels/targeted/originals/G600005.html) ([original](https://celt.ucc.ie/published/G600005.html), [ledger](../../recipe-parallels/targeted/sources.tsv#L3)) — Ó Cuinn, October 1415, ed. Ó Conchubhair, CELT G600005. See file lines 19–24 and 51 for provenance. The two lists are in the Irish text. The English and glossary are editorial aids.
+- [C local](../../reproductive-tests/05-recipes/second/originals/leechdomswortcun02cock.pdf) ([original](https://archive.org/download/leechdomswortcun02cock/leechdomswortcun02cock.pdf), [ledger](../../reproductive-tests/05-recipes/second/sources.tsv#L2)) and [O local](../../reproductive-tests/05-recipes/second/originals/leechdomswortcun02cock_djvu.txt) ([original](https://archive.org/download/leechdomswortcun02cock/leechdomswortcun02cock_djvu.txt), [ledger](../../reproductive-tests/05-recipes/second/sources.tsv#L3)) — T. O. Cockayne, *Leechdoms*, II (1865). Use the bottom of [pp. 350–351](../../reproductive-tests/05-recipes/second/originals/leechdomswortcun02cock.pdf#page=402) for the printed text.
+- [T local](../../figures/fertility/comparison/originals/green.pdf) ([original](https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content), [ledger](../../reproductive-tests/05-recipes/sources.csv#L377)) — Monica H. Green, *The Trotula* (2001), [§91 and apparatus](../../figures/fertility/comparison/originals/green.pdf#page=119), [Basel](../../figures/fertility/comparison/originals/green.pdf#page=82) and [Wrocław](../../figures/fertility/comparison/originals/green.pdf#page=84).

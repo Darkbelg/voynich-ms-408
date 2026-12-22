@@ -1,0 +1,15 @@
+fold	sample	variants	gaps	both	expected	movable	same_entry	same_wrap
+1	development	0	587	5	4.416667	12	0	0
+1	development	1	587	5	4.416667	12	0	0
+2	development	0	680	5	4.666667	10	1	1
+2	development	1	680	5	4.666667	10	0	1
+3	development	0	781	9	8.22619	30	0	0
+3	development	1	781	9	8.22619	30	0	0
+4	development	0	1609	41	39.155896	380	0	0
+4	development	1	1609	33	29.662689	373	0	0
+5	development	0	698	1	1.249242	56	0	0
+5	development	1	698	1	1.249242	56	0	0
+6	development	0	1869	7	5.515576	189	0	0
+6	development	1	1869	3	2.226692	83	0	0
+0	reserve	0	1271	15	13.730267	177	0	1
+0	reserve	1	1271	15	13.730267	177	0	1

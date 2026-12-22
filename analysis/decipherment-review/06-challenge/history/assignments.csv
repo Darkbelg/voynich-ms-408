@@ -1,0 +1,649 @@
+edition,window,rule,id,list_line,target,locus,source_line,raw,joined,key,target_line,destinations,first_hits
+Latin,all,full,51,,51,Senecion,1875,Senecion,senecion,senecion,1877,1,51:1877
+Latin,all,full,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chelidonia,1907,1,52:1907
+Latin,all,full,53,,53,Centaurea,1928,Centaurea,centaurea,centaurea,1930,2,5:206 53:1930
+Latin,all,full,54,,54,Colubrina,1951,Colubrina,colubrina,colubrina,1954,1,54:1954
+Latin,all,full,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gaisdo,1995,1,55:1995
+Latin,all,full,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elleborusalbus,,0,
+Latin,all,full,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elleborusniger,,0,
+Latin,all,full,58,,58,Verbena,2098,Verbena,verbena,verbena,2100,1,58:2100
+Latin,all,full,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,chamaedrys,,0,
+Latin,all,full,60,,60,Maurella,2165,Maurella,maurella,maurella,2168,1,60:2168
+Latin,all,full,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusquiamus,,0,
+Latin,all,full,62,,62,Malva,2217,Malva,malva,malva,2219,2,9:411 62:2219
+Latin,all,full,63,,63,Paratella,2252,Paratella,paratella,paratella,2254,1,63:2254
+Latin,all,full,64,,64,Lolium,2278,Lolium,lolium,lolium,2280,1,64:2280
+Latin,all,full,65,,65,Cicuta,2296,Cicuta,cicuta,cicuta,2298,2,3:98 65:2298
+Latin,all,full,66,,66,Piper,2327,Piper,piper,piper,2332,8,3:88 4:169 7:360 11:511 23:965 41:1578 66:2332 68:2390
+Latin,all,full,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyrethrum,2363,1,67:2363
+Latin,all,full,68,,68,Gingiber,2388,Gingiber,gingiber,gingiber,2390,1,68:2390
+Latin,all,drop2,51,,51,Senecion,1875,Senecion,senecion,seneci,1877,1,51:1877
+Latin,all,drop2,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chelidon,1907,1,52:1907
+Latin,all,drop2,53,,53,Centaurea,1928,Centaurea,centaurea,centaur,1930,2,5:206 53:1930
+Latin,all,drop2,54,,54,Colubrina,1951,Colubrina,colubrina,colubri,1954,1,54:1954
+Latin,all,drop2,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gais,1995,1,55:1995
+Latin,all,drop2,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elleborusalb,,0,
+Latin,all,drop2,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elleborusnig,,0,
+Latin,all,drop2,58,,58,Verbena,2098,Verbena,verbena,verbe,2100,3,11:538 31:1161 58:2100
+Latin,all,drop2,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,chamaedr,2148,1,59:2148
+Latin,all,drop2,60,,60,Maurella,2165,Maurella,maurella,maurel,2168,1,60:2168
+Latin,all,drop2,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusquiam,2186,1,61:2186
+Latin,all,drop2,62,,62,Malva,2217,Malva,malva,mal,2219,17,2:62 7:331 9:411 13:592 15:675 16:726 23:968 30:1128 35:1303 36:1407 38:1472 39:1496 41:1587 53:1943 58:2124 62:2219 77:2561
+Latin,all,drop2,63,,63,Paratella,2252,Paratella,paratella,paratel,2254,1,63:2254
+Latin,all,drop2,64,,64,Lolium,2278,Lolium,lolium,loli,2280,2,22:921 64:2280
+Latin,all,drop2,65,,65,Cicuta,2296,Cicuta,cicuta,cicu,2298,2,3:98 65:2298
+Latin,all,drop2,66,,66,Piper,2327,Piper,piper,pip,2332,9,3:88 4:169 7:360 11:511 23:965 41:1578 65:2310 66:2332 68:2390
+Latin,all,drop2,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyrethr,2363,1,67:2363
+Latin,all,drop2,68,,68,Gingiber,2388,Gingiber,gingiber,gingib,2390,1,68:2390
+Latin,all,first4,51,,51,Senecion,1875,Senecion,senecion,sene,1877,2,15:680 51:1877
+Latin,all,first4,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chel,1907,1,52:1907
+Latin,all,first4,53,,53,Centaurea,1928,Centaurea,centaurea,cent,1930,18,3:105 4:155 5:206 7:348 10:464 11:496 16:729 30:1118 36:1357 40:1542 46:1751 49:1836 53:1930 54:1972 64:2282 72:2442 76:2521 77:2570
+Latin,all,first4,54,,54,Colubrina,1951,Colubrina,colubrina,colu,1954,3,46:1755 54:1954 64:2285
+Latin,all,first4,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gais,1995,1,55:1995
+Latin,all,first4,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elle,2007,55,3:100 4:145 5:194 6:238 7:323 9:433 10:447 11:485 12:551 13:581 14:635 15:670 16:717 17:761 21:879 22:927 23:948 26:1028 27:1046 28:1074 29:1084 30:1135 31:1153 33:1241 36:1407 37:1439 38:1458 40:1526 41:1594 42:1626 43:1660 44:1684 45:1702 46:1732 47:1769 48:1789 49:1837 50:1872 52:1916 53:1945 54:1968 55:2000 56:2007 57:2070 59:2158 62:2239 63:2259 65:2313 66:2339 67:2370 69:2398 71:2431 74:2481 75:2499 77:2570
+Latin,all,first4,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elle,2070,55,3:100 4:145 5:194 6:238 7:323 9:433 10:447 11:485 12:551 13:581 14:635 15:670 16:717 17:761 21:879 22:927 23:948 26:1028 27:1046 28:1074 29:1084 30:1135 31:1153 33:1241 36:1407 37:1439 38:1458 40:1526 41:1594 42:1626 43:1660 44:1684 45:1702 46:1732 47:1769 48:1789 49:1837 50:1872 52:1916 53:1945 54:1968 55:2000 56:2007 57:2070 59:2158 62:2239 63:2259 65:2313 66:2339 67:2370 69:2398 71:2431 74:2481 75:2499 77:2570
+Latin,all,first4,58,,58,Verbena,2098,Verbena,verbena,verb,2100,3,11:538 31:1161 58:2100
+Latin,all,first4,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,cham,2148,3,14:615 59:2148 62:2220
+Latin,all,first4,60,,60,Maurella,2165,Maurella,maurella,maur,2168,1,60:2168
+Latin,all,first4,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusq,2186,2,36:1380 61:2186
+Latin,all,first4,62,,62,Malva,2217,Malva,malva,malv,2219,2,9:411 62:2219
+Latin,all,first4,63,,63,Paratella,2252,Paratella,paratella,para,2254,8,6:244 8:397 29:1112 33:1262 41:1593 57:2076 63:2254 67:2377
+Latin,all,first4,64,,64,Lolium,2278,Lolium,lolium,loli,2280,2,22:921 64:2280
+Latin,all,first4,65,,65,Cicuta,2296,Cicuta,cicuta,cicu,2298,2,3:98 65:2298
+Latin,all,first4,66,,66,Piper,2327,Piper,piper,pipe,2332,8,3:88 4:169 7:360 11:511 23:965 41:1578 66:2332 68:2390
+Latin,all,first4,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyre,2363,1,67:2363
+Latin,all,first4,68,,68,Gingiber,2388,Gingiber,gingiber,ging,2390,5,6:260 16:730 41:1585 68:2390 77:2569
+Latin,all,last4,51,,51,Senecion,1875,Senecion,senecion,cion,1877,1,51:1877
+Latin,all,last4,52,,52,Chelidonia,1905,Chelidonia,chelidonia,onia,1907,7,2:62 18:821 21:894 35:1313 49:1810 52:1907 54:1983
+Latin,all,last4,53,,53,Centaurea,1928,Centaurea,centaurea,urea,1930,6,1:22 5:206 10:453 40:1514 53:1930 75:2508
+Latin,all,last4,54,,54,Colubrina,1951,Colubrina,colubrina,rina,1954,28,1:27 2:55 3:81 8:389 10:452 11:483 13:573 14:630 16:707 17:774 23:946 25:999 27:1053 29:1101 31:1151 35:1295 36:1366 38:1479 39:1501 44:1679 46:1728 48:1788 52:1916 54:1954 57:2084 74:2474 75:2495 76:2531
+Latin,all,last4,55,,55,Gaisdo,1993,Gaisdo,gaisdo,isdo,1995,2,32:1216 55:1995
+Latin,all,last4,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,lbus,,2,22:909 32:1175
+Latin,all,last4,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,iger,,7,7:368 11:534 31:1150 36:1415 51:1877 62:2220 73:2452
+Latin,all,last4,58,,58,Verbena,2098,Verbena,verbena,bena,2100,1,58:2100
+Latin,all,last4,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,drys,,0,
+Latin,all,last4,60,,60,Maurella,2165,Maurella,maurella,ella,2168,9,13:580 29:1096 32:1183 40:1531 57:2088 58:2101 60:2168 63:2254 64:2281
+Latin,all,last4,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,amus,,2,15:661 51:1877
+Latin,all,last4,62,,62,Malva,2217,Malva,malva,alva,2219,2,9:411 62:2219
+Latin,all,last4,63,,63,Paratella,2252,Paratella,paratella,ella,2254,9,13:580 29:1096 32:1183 40:1531 57:2088 58:2101 60:2168 63:2254 64:2281
+Latin,all,last4,64,,64,Lolium,2278,Lolium,lolium,lium,2280,5,4:161 50:1857 64:2280 71:2425 73:2457
+Latin,all,last4,65,,65,Cicuta,2296,Cicuta,cicuta,cuta,2298,3,3:98 13:588 65:2298
+Latin,all,last4,66,,66,Piper,2327,Piper,piper,iper,2332,13,3:88 4:169 7:360 11:511 16:724 23:965 37:1434 41:1578 54:1986 56:2051 65:2300 66:2332 68:2390
+Latin,all,last4,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,hrum,2363,3,17:756 33:1234 67:2363
+Latin,all,last4,68,,68,Gingiber,2388,Gingiber,gingiber,iber,2390,9,3:102 6:288 11:505 19:842 66:2354 68:2390 69:2401 73:2460 75:2507
+Latin,first2,full,51,,51,Senecion,1875,Senecion,senecion,senecion,1877,1,51:1877
+Latin,first2,full,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chelidonia,1907,1,52:1907
+Latin,first2,full,53,,53,Centaurea,1928,Centaurea,centaurea,centaurea,1930,1,53:1930
+Latin,first2,full,54,,54,Colubrina,1951,Colubrina,colubrina,colubrina,1954,1,54:1954
+Latin,first2,full,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gaisdo,1995,1,55:1995
+Latin,first2,full,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elleborusalbus,,0,
+Latin,first2,full,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elleborusniger,,0,
+Latin,first2,full,58,,58,Verbena,2098,Verbena,verbena,verbena,2100,1,58:2100
+Latin,first2,full,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,chamaedrys,,0,
+Latin,first2,full,60,,60,Maurella,2165,Maurella,maurella,maurella,2168,1,60:2168
+Latin,first2,full,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusquiamus,,0,
+Latin,first2,full,62,,62,Malva,2217,Malva,malva,malva,2219,2,9:411 62:2219
+Latin,first2,full,63,,63,Paratella,2252,Paratella,paratella,paratella,2254,1,63:2254
+Latin,first2,full,64,,64,Lolium,2278,Lolium,lolium,lolium,2280,1,64:2280
+Latin,first2,full,65,,65,Cicuta,2296,Cicuta,cicuta,cicuta,2298,1,65:2298
+Latin,first2,full,66,,66,Piper,2327,Piper,piper,piper,,1,68:2390
+Latin,first2,full,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyrethrum,2363,1,67:2363
+Latin,first2,full,68,,68,Gingiber,2388,Gingiber,gingiber,gingiber,2390,1,68:2390
+Latin,first2,drop2,51,,51,Senecion,1875,Senecion,senecion,seneci,1877,1,51:1877
+Latin,first2,drop2,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chelidon,1907,1,52:1907
+Latin,first2,drop2,53,,53,Centaurea,1928,Centaurea,centaurea,centaur,1930,1,53:1930
+Latin,first2,drop2,54,,54,Colubrina,1951,Colubrina,colubrina,colubri,1954,1,54:1954
+Latin,first2,drop2,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gais,1995,1,55:1995
+Latin,first2,drop2,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elleborusalb,,0,
+Latin,first2,drop2,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elleborusnig,,0,
+Latin,first2,drop2,58,,58,Verbena,2098,Verbena,verbena,verbe,2100,1,58:2100
+Latin,first2,drop2,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,chamaedr,2148,1,59:2148
+Latin,first2,drop2,60,,60,Maurella,2165,Maurella,maurella,maurel,2168,1,60:2168
+Latin,first2,drop2,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusquiam,2186,1,61:2186
+Latin,first2,drop2,62,,62,Malva,2217,Malva,malva,mal,2219,2,9:411 62:2219
+Latin,first2,drop2,63,,63,Paratella,2252,Paratella,paratella,paratel,2254,1,63:2254
+Latin,first2,drop2,64,,64,Lolium,2278,Lolium,lolium,loli,2280,1,64:2280
+Latin,first2,drop2,65,,65,Cicuta,2296,Cicuta,cicuta,cicu,2298,1,65:2298
+Latin,first2,drop2,66,,66,Piper,2327,Piper,piper,pip,,1,68:2390
+Latin,first2,drop2,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyrethr,2363,1,67:2363
+Latin,first2,drop2,68,,68,Gingiber,2388,Gingiber,gingiber,gingib,2390,1,68:2390
+Latin,first2,first4,51,,51,Senecion,1875,Senecion,senecion,sene,1877,1,51:1877
+Latin,first2,first4,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chel,1907,1,52:1907
+Latin,first2,first4,53,,53,Centaurea,1928,Centaurea,centaurea,cent,1930,2,30:1118 53:1930
+Latin,first2,first4,54,,54,Colubrina,1951,Colubrina,colubrina,colu,1954,1,54:1954
+Latin,first2,first4,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gais,1995,1,55:1995
+Latin,first2,first4,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elle,2007,3,27:1046 56:2007 57:2070
+Latin,first2,first4,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elle,2070,3,27:1046 56:2007 57:2070
+Latin,first2,first4,58,,58,Verbena,2098,Verbena,verbena,verb,2100,1,58:2100
+Latin,first2,first4,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,cham,2148,3,14:615 59:2148 62:2220
+Latin,first2,first4,60,,60,Maurella,2165,Maurella,maurella,maur,2168,1,60:2168
+Latin,first2,first4,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusq,2186,1,61:2186
+Latin,first2,first4,62,,62,Malva,2217,Malva,malva,malv,2219,2,9:411 62:2219
+Latin,first2,first4,63,,63,Paratella,2252,Paratella,paratella,para,2254,1,63:2254
+Latin,first2,first4,64,,64,Lolium,2278,Lolium,lolium,loli,2280,1,64:2280
+Latin,first2,first4,65,,65,Cicuta,2296,Cicuta,cicuta,cicu,2298,1,65:2298
+Latin,first2,first4,66,,66,Piper,2327,Piper,piper,pipe,,1,68:2390
+Latin,first2,first4,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyre,2363,1,67:2363
+Latin,first2,first4,68,,68,Gingiber,2388,Gingiber,gingiber,ging,2390,1,68:2390
+Latin,first2,last4,51,,51,Senecion,1875,Senecion,senecion,cion,1877,1,51:1877
+Latin,first2,last4,52,,52,Chelidonia,1905,Chelidonia,chelidonia,onia,1907,2,49:1810 52:1907
+Latin,first2,last4,53,,53,Centaurea,1928,Centaurea,centaurea,urea,1930,1,53:1930
+Latin,first2,last4,54,,54,Colubrina,1951,Colubrina,colubrina,rina,1954,2,11:483 54:1954
+Latin,first2,last4,55,,55,Gaisdo,1993,Gaisdo,gaisdo,isdo,1995,1,55:1995
+Latin,first2,last4,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,lbus,,1,32:1175
+Latin,first2,last4,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,iger,,3,31:1150 51:1877 62:2220
+Latin,first2,last4,58,,58,Verbena,2098,Verbena,verbena,bena,2100,1,58:2100
+Latin,first2,last4,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,drys,,0,
+Latin,first2,last4,60,,60,Maurella,2165,Maurella,maurella,ella,2168,4,58:2101 60:2168 63:2254 64:2281
+Latin,first2,last4,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,amus,,2,15:661 51:1877
+Latin,first2,last4,62,,62,Malva,2217,Malva,malva,alva,2219,2,9:411 62:2219
+Latin,first2,last4,63,,63,Paratella,2252,Paratella,paratella,ella,2254,4,58:2101 60:2168 63:2254 64:2281
+Latin,first2,last4,64,,64,Lolium,2278,Lolium,lolium,lium,2280,2,64:2280 71:2425
+Latin,first2,last4,65,,65,Cicuta,2296,Cicuta,cicuta,cuta,2298,1,65:2298
+Latin,first2,last4,66,,66,Piper,2327,Piper,piper,iper,,1,68:2390
+Latin,first2,last4,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,hrum,2363,2,17:756 67:2363
+Latin,first2,last4,68,,68,Gingiber,2388,Gingiber,gingiber,iber,2390,1,68:2390
+Latin,later,full,51,,51,Senecion,1875,Senecion,senecion,senecion,,0,
+Latin,later,full,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chelidonia,1914,1,52:1914
+Latin,later,full,53,,53,Centaurea,1928,Centaurea,centaurea,centaurea,,1,5:206
+Latin,later,full,54,,54,Colubrina,1951,Colubrina,colubrina,colubrina,1957,1,54:1957
+Latin,later,full,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gaisdo,,0,
+Latin,later,full,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elleborusalbus,,0,
+Latin,later,full,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elleborusniger,,0,
+Latin,later,full,58,,58,Verbena,2098,Verbena,verbena,verbena,2134,1,58:2134
+Latin,later,full,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,chamaedrys,,0,
+Latin,later,full,60,,60,Maurella,2165,Maurella,maurella,maurella,,0,
+Latin,later,full,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusquiamus,,0,
+Latin,later,full,62,,62,Malva,2217,Malva,malva,malva,2225,2,9:415 62:2225
+Latin,later,full,63,,63,Paratella,2252,Paratella,paratella,paratella,,0,
+Latin,later,full,64,,64,Lolium,2278,Lolium,lolium,lolium,2286,1,64:2286
+Latin,later,full,65,,65,Cicuta,2296,Cicuta,cicuta,cicuta,2324,2,3:98 65:2324
+Latin,later,full,66,,66,Piper,2327,Piper,piper,piper,2332,7,3:88 4:169 7:360 11:511 23:965 41:1578 66:2332
+Latin,later,full,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyrethrum,,0,
+Latin,later,full,68,,68,Gingiber,2388,Gingiber,gingiber,gingiber,,0,
+Latin,later,drop2,51,,51,Senecion,1875,Senecion,senecion,seneci,,0,
+Latin,later,drop2,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chelidon,1914,1,52:1914
+Latin,later,drop2,53,,53,Centaurea,1928,Centaurea,centaurea,centaur,,1,5:206
+Latin,later,drop2,54,,54,Colubrina,1951,Colubrina,colubrina,colubri,1957,1,54:1957
+Latin,later,drop2,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gais,,0,
+Latin,later,drop2,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elleborusalb,,0,
+Latin,later,drop2,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elleborusnig,,0,
+Latin,later,drop2,58,,58,Verbena,2098,Verbena,verbena,verbe,2134,3,11:538 31:1161 58:2134
+Latin,later,drop2,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,chamaedr,2159,1,59:2159
+Latin,later,drop2,60,,60,Maurella,2165,Maurella,maurella,maurel,,0,
+Latin,later,drop2,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusquiam,2193,1,61:2193
+Latin,later,drop2,62,,62,Malva,2217,Malva,malva,mal,2225,17,2:62 7:331 9:415 13:592 15:675 16:726 23:968 30:1128 35:1303 36:1407 38:1472 39:1496 41:1587 53:1943 58:2124 62:2225 77:2561
+Latin,later,drop2,63,,63,Paratella,2252,Paratella,paratella,paratel,,0,
+Latin,later,drop2,64,,64,Lolium,2278,Lolium,lolium,loli,2286,2,22:921 64:2286
+Latin,later,drop2,65,,65,Cicuta,2296,Cicuta,cicuta,cicu,2324,2,3:98 65:2324
+Latin,later,drop2,66,,66,Piper,2327,Piper,piper,pip,2332,8,3:88 4:169 7:360 11:511 23:965 41:1578 65:2310 66:2332
+Latin,later,drop2,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyrethr,,0,
+Latin,later,drop2,68,,68,Gingiber,2388,Gingiber,gingiber,gingib,,0,
+Latin,later,first4,51,,51,Senecion,1875,Senecion,senecion,sene,,1,15:680
+Latin,later,first4,52,,52,Chelidonia,1905,Chelidonia,chelidonia,chel,1914,1,52:1914
+Latin,later,first4,53,,53,Centaurea,1928,Centaurea,centaurea,cent,1936,18,3:105 4:155 5:206 7:348 10:464 11:496 16:729 30:1139 36:1357 40:1542 46:1751 49:1836 53:1936 54:1972 64:2282 72:2442 76:2521 77:2570
+Latin,later,first4,54,,54,Colubrina,1951,Colubrina,colubrina,colu,1955,3,46:1755 54:1955 64:2285
+Latin,later,first4,55,,55,Gaisdo,1993,Gaisdo,gaisdo,gais,,0,
+Latin,later,first4,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,elle,2014,54,3:100 4:145 5:194 6:238 7:323 9:433 10:447 11:485 12:551 13:581 14:635 15:670 16:717 17:761 21:879 22:927 23:948 26:1028 28:1074 29:1084 30:1135 31:1153 33:1241 36:1407 37:1439 38:1458 40:1526 41:1594 42:1626 43:1660 44:1684 45:1702 46:1732 47:1769 48:1789 49:1837 50:1872 52:1916 53:1945 54:1968 55:2000 56:2014 57:2093 59:2158 62:2239 63:2259 65:2313 66:2339 67:2370 69:2398 71:2431 74:2481 75:2499 77:2570
+Latin,later,first4,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,elle,2093,54,3:100 4:145 5:194 6:238 7:323 9:433 10:447 11:485 12:551 13:581 14:635 15:670 16:717 17:761 21:879 22:927 23:948 26:1028 28:1074 29:1084 30:1135 31:1153 33:1241 36:1407 37:1439 38:1458 40:1526 41:1594 42:1626 43:1660 44:1684 45:1702 46:1732 47:1769 48:1789 49:1837 50:1872 52:1916 53:1945 54:1968 55:2000 56:2014 57:2093 59:2158 62:2239 63:2259 65:2313 66:2339 67:2370 69:2398 71:2431 74:2481 75:2499 77:2570
+Latin,later,first4,58,,58,Verbena,2098,Verbena,verbena,verb,2134,3,11:538 31:1161 58:2134
+Latin,later,first4,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,cham,2159,2,14:654 59:2159
+Latin,later,first4,60,,60,Maurella,2165,Maurella,maurella,maur,,0,
+Latin,later,first4,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,jusq,2193,2,36:1380 61:2193
+Latin,later,first4,62,,62,Malva,2217,Malva,malva,malv,2225,2,9:415 62:2225
+Latin,later,first4,63,,63,Paratella,2252,Paratella,paratella,para,,7,6:244 8:397 29:1112 33:1262 41:1593 57:2076 67:2377
+Latin,later,first4,64,,64,Lolium,2278,Lolium,lolium,loli,2286,2,22:921 64:2286
+Latin,later,first4,65,,65,Cicuta,2296,Cicuta,cicuta,cicu,2324,2,3:98 65:2324
+Latin,later,first4,66,,66,Piper,2327,Piper,piper,pipe,2332,7,3:88 4:169 7:360 11:511 23:965 41:1578 66:2332
+Latin,later,first4,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,pyre,,0,
+Latin,later,first4,68,,68,Gingiber,2388,Gingiber,gingiber,ging,,4,6:260 16:730 41:1585 77:2569
+Latin,later,last4,51,,51,Senecion,1875,Senecion,senecion,cion,,0,
+Latin,later,last4,52,,52,Chelidonia,1905,Chelidonia,chelidonia,onia,1914,7,2:62 18:821 21:894 35:1313 49:1821 52:1914 54:1983
+Latin,later,last4,53,,53,Centaurea,1928,Centaurea,centaurea,urea,,5,1:22 5:206 10:453 40:1514 75:2508
+Latin,later,last4,54,,54,Colubrina,1951,Colubrina,colubrina,rina,1957,27,1:27 2:55 3:81 8:389 10:452 13:573 14:630 16:707 17:774 23:946 25:999 27:1053 29:1101 31:1151 35:1295 36:1366 38:1479 39:1501 44:1679 46:1728 48:1788 52:1916 54:1957 57:2084 74:2474 75:2495 76:2531
+Latin,later,last4,55,,55,Gaisdo,1993,Gaisdo,gaisdo,isdo,,1,32:1216
+Latin,later,last4,56,,56,Elleborus albus,2005,Elleborus albus,elleborusalbus,lbus,,2,22:909 32:1178
+Latin,later,last4,57,,57,Elleborus niger,2068,Elleborus niger,elleborusniger,iger,,4,7:368 11:534 36:1415 73:2452
+Latin,later,last4,58,,58,Verbena,2098,Verbena,verbena,bena,2134,1,58:2134
+Latin,later,last4,59,,59,Chamaedrys,2146,Chamaedrys,chamaedrys,drys,,0,
+Latin,later,last4,60,,60,Maurella,2165,Maurella,maurella,ella,,5,13:580 29:1096 32:1183 40:1531 57:2088
+Latin,later,last4,61,,61,Jusquiamus,2184,Jusquiamus,jusquiamus,amus,,0,
+Latin,later,last4,62,,62,Malva,2217,Malva,malva,alva,2225,2,9:415 62:2225
+Latin,later,last4,63,,63,Paratella,2252,Paratella,paratella,ella,,5,13:580 29:1096 32:1183 40:1531 57:2088
+Latin,later,last4,64,,64,Lolium,2278,Lolium,lolium,lium,2286,4,4:161 50:1857 64:2286 73:2457
+Latin,later,last4,65,,65,Cicuta,2296,Cicuta,cicuta,cuta,2324,3,3:98 13:588 65:2324
+Latin,later,last4,66,,66,Piper,2327,Piper,piper,iper,2332,12,3:88 4:169 7:360 11:511 16:724 23:965 37:1434 41:1578 54:1986 56:2051 65:2300 66:2332
+Latin,later,last4,67,,67,Pyrethrum,2361,Pyrethrum,pyrethrum,hrum,,1,33:1234
+Latin,later,last4,68,,68,Gingiber,2388,Gingiber,gingiber,iber,,8,3:102 6:288 11:505 19:842 66:2354 69:2401 73:2460 75:2507
+ZL3b,all,full,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,koldarod,,0,
+ZL3b,all,full,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odalydary,,0,
+ZL3b,all,full,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opchdard,,0,
+ZL3b,all,full,P11,111,f48v,f89v2.6,5879,chokam,chokam,chokam,,0,
+ZL3b,all,full,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,chokaro,,0,
+ZL3b,all,full,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otoldy,,6,f22r:928 f28r:1167 f37v:1575 f44v:1904 f48v:2087 f53v:2342
+ZL3b,all,full,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,saloiinsheol,,0,
+ZL3b,all,full,P23,115,f87v,f89r2.16,5843,korainy,korainy,korainy,,0,
+ZL3b,all,full,P24,116,f87r,f89r2.16,5843,korainy,korainy,korainy,,0,
+ZL3b,all,full,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,4,f3r:145 f5r:232 f33v:1399 f55r:2405
+ZL3b,all,full,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tolsasy,,0,
+ZL3b,all,full,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otoldy,,6,f22r:928 f28r:1167 f37v:1575 f44v:1904 f48v:2087 f53v:2342
+ZL3b,all,full,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolekor,,0,
+ZL3b,all,full,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolekor,,0,
+ZL3b,all,full,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,sochorcfhy,,0,
+ZL3b,all,full,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opchor,,9,f2v:111 f3r:149 f13r:532 f15v:633 f17r:707 f27v:1145 f36v:1532 f45r:1931 f49r:2099
+ZL3b,all,full,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykchochdy,,0,
+ZL3b,all,full,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,sarol,,1,f39v:1675
+ZL3b,all,drop2,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,koldar,783,2,f18v:783 f43v:1874
+ZL3b,all,drop2,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odalyda,,2,f36r:1521 f56r:2444
+ZL3b,all,drop2,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opchda,,1,f66v:2798
+ZL3b,all,drop2,P11,111,f48v,f89v2.6,5879,chokam,chokam,chok,,61,f1v:69 f2r:89 f2v:112 f4v:215 f6r:266 f7v:348 f8r:380 f8v:400 f9r:422 f11r:499 f14r:571 f14v:597 f15r:622 f15v:636 f16r:655 f16v:677 f17r:700 f18r:765 f19r:801 f19v:827 f20r:843 f21r:886 f22r:921 f25v:1074 f27v:1147 f28r:1164 f29r:1196 f29v:1219 f30r:1239 f30v:1259 f31v:1310 f32r:1340 f32v:1358 f35r:1459 f35v:1487 f38r:1609 f38v:1628 f42r:1788 f42v:1813 f43r:1849 f44r:1895 f44v:1916 f45v:1955 f46r:1982 f47r:2017 f47v:2049 f49r:2119 f49v:2144 f50v:2219 f51r:2237 f53r:2316 f54r:2355 f56r:2441 f56v:2473 f65v:2672 f66v:2802 f87r:5649 f90r1:5956 f93r:6052 f94r:6083 f96r:6194
+ZL3b,all,drop2,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,choka,,14,f2r:89 f6r:274 f8v:405 f35r:1459 f38v:1628 f42r:1788 f47r:2019 f49r:2119 f49v:2156 f51r:2237 f53r:2316 f56v:2477 f66v:2802 f93r:6052
+ZL3b,all,drop2,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otol,,55,f3r:149 f4v:219 f5r:233 f5v:252 f6r:265 f8r:371 f8v:392 f9r:426 f9v:443 f10r:469 f11r:504 f13v:551 f14r:574 f16r:661 f16v:679 f19v:817 f20r:839 f20v:861 f21r:881 f21v:902 f22r:928 f22v:951 f23v:983 f24v:1033 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f31v:1302 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1575 f38v:1621 f42r:1786 f42v:1810 f43r:1846 f44r:1884 f44v:1904 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f55v:2417 f56r:2454 f87v:5676 f90v1:5998 f93r:6021
+ZL3b,all,drop2,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,saloiinshe,,0,
+ZL3b,all,drop2,P23,115,f87v,f89r2.16,5843,korainy,korainy,korai,,5,f4r:194 f9r:427 f33r:1377 f43r:1849 f56v:2481
+ZL3b,all,drop2,P24,116,f87r,f89r2.16,5843,korainy,korainy,korai,,5,f4r:194 f9r:427 f33r:1377 f43r:1849 f56v:2481
+ZL3b,all,drop2,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oa,2244,60,f1v:71 f3r:145 f3v:161 f4v:210 f5r:232 f6r:264 f6v:288 f7r:323 f8r:363 f9r:425 f9v:441 f11r:498 f13r:539 f13v:551 f16r:659 f16v:689 f17v:740 f18r:754 f18v:778 f20r:843 f20v:867 f21r:884 f23r:964 f23v:983 f24v:1044 f26r:1090 f29v:1221 f30v:1264 f31r:1289 f31v:1312 f32r:1331 f32v:1354 f33v:1399 f35r:1468 f35v:1483 f36v:1530 f38v:1628 f40r:1698 f41r:1738 f41v:1764 f42v:1820 f43v:1875 f44r:1884 f44v:1909 f45r:1928 f45v:1956 f49v:2167 f50v:2216 f51r:2244 f54r:2360 f54v:2382 f55r:2405 f55v:2418 f56r:2458 f87r:5643 f87v:5681 f90v2:5985 f93r:6021 f94r:6078 f96r:6193
+ZL3b,all,drop2,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tolsa,,0,
+ZL3b,all,drop2,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otol,1884,55,f3r:149 f4v:219 f5r:233 f5v:252 f6r:265 f8r:371 f8v:392 f9r:426 f9v:443 f10r:469 f11r:504 f13v:551 f14r:574 f16r:661 f16v:679 f19v:817 f20r:839 f20v:861 f21r:881 f21v:902 f22r:928 f22v:951 f23v:983 f24v:1033 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f31v:1302 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1575 f38v:1621 f42r:1786 f42v:1810 f43r:1846 f44r:1884 f44v:1904 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f55v:2417 f56r:2454 f87v:5676 f90v1:5998 f93r:6021
+ZL3b,all,drop2,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolek,,0,
+ZL3b,all,drop2,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolek,,0,
+ZL3b,all,drop2,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,sochorcf,,0,
+ZL3b,all,drop2,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opch,,59,f2v:111 f3r:149 f4v:208 f6r:264 f7r:319 f7v:339 f8r:368 f8v:392 f9v:440 f10r:461 f10v:482 f13r:532 f15v:633 f16r:653 f17r:707 f17v:740 f19v:815 f20r:843 f20v:860 f21r:879 f22r:915 f23v:983 f24r:1003 f25v:1072 f26v:1111 f27v:1145 f28r:1161 f30r:1238 f31v:1308 f34v:1438 f36v:1532 f38v:1621 f39r:1644 f40r:1687 f43r:1841 f44r:1893 f44v:1908 f45r:1926 f45v:1948 f46r:1974 f46v:1995 f47v:2037 f48r:2060 f49r:2099 f49v:2161 f50r:2195 f50v:2213 f51r:2232 f52r:2279 f53v:2330 f54r:2351 f57r:2498 f66v:2798 f87v:5678 f93v:6060 f94r:6078 f94v:6094 f95r2:6139 f96r:6199
+ZL3b,all,drop2,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykchoch,,0,
+ZL3b,all,drop2,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,sar,,34,f6v:288 f8v:393 f9r:419 f18v:782 f20v:860 f23v:989 f24r:1013 f24v:1038 f26r:1095 f26v:1108 f31v:1302 f33v:1398 f34r:1418 f35v:1492 f39v:1675 f40r:1687 f40v:1714 f42v:1812 f43r:1837 f46r:1975 f46v:1999 f47v:2037 f51r:2238 f52v:2295 f54r:2352 f54v:2373 f55r:2395 f57r:2501 f87r:5651 f87v:5681 f90r1:5951 f90r2:5967 f93v:6068 f96v:6214
+ZL3b,all,first4,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,kold,783,30,f1v:73 f3r:146 f6v:308 f7r:325 f15r:623 f17v:733 f18v:783 f20r:848 f22r:917 f22v:946 f23r:967 f23v:989 f28r:1168 f35r:1470 f35v:1489 f36r:1519 f37r:1565 f37v:1596 f40r:1690 f41r:1746 f42v:1812 f43v:1874 f45r:1936 f51v:2256 f52r:2277 f53v:2333 f54r:2361 f54v:2374 f93v:6066 f95r1:6124
+ZL3b,all,first4,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odal,974,39,f3r:147 f3v:166 f4r:185 f6v:297 f13v:552 f14r:582 f17v:724 f20r:840 f23r:974 f24v:1045 f34r:1422 f35r:1471 f36r:1521 f39r:1647 f39v:1667 f42v:1816 f45v:1956 f47v:2045 f48r:2062 f48v:2085 f49v:2161 f50r:2201 f51r:2240 f51v:2258 f52r:2281 f53v:2338 f54r:2351 f54v:2380 f56r:2444 f57r:2498 f66v:2799 f87r:5643 f87v:5679 f90v1:6005 f93r:6021 f94r:6080 f95r2:6140 f96r:6193 f96v:6220
+ZL3b,all,first4,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opch,,59,f2v:111 f3r:149 f4v:208 f6r:264 f7r:319 f7v:339 f8r:368 f8v:392 f9v:440 f10r:461 f10v:482 f13r:532 f15v:633 f16r:653 f17r:707 f17v:740 f19v:815 f20r:843 f20v:860 f21r:879 f22r:915 f23v:983 f24r:1003 f25v:1072 f26v:1111 f27v:1145 f28r:1161 f30r:1238 f31v:1308 f34v:1438 f36v:1532 f38v:1621 f39r:1644 f40r:1687 f43r:1841 f44r:1893 f44v:1908 f45r:1926 f45v:1948 f46r:1974 f46v:1995 f47v:2037 f48r:2060 f49r:2099 f49v:2161 f50r:2195 f50v:2213 f51r:2232 f52r:2279 f53v:2330 f54r:2351 f57r:2498 f66v:2798 f87v:5678 f93v:6060 f94r:6078 f94v:6094 f95r2:6139 f96r:6199
+ZL3b,all,first4,P11,111,f48v,f89v2.6,5879,chokam,chokam,chok,,61,f1v:69 f2r:89 f2v:112 f4v:215 f6r:266 f7v:348 f8r:380 f8v:400 f9r:422 f11r:499 f14r:571 f14v:597 f15r:622 f15v:636 f16r:655 f16v:677 f17r:700 f18r:765 f19r:801 f19v:827 f20r:843 f21r:886 f22r:921 f25v:1074 f27v:1147 f28r:1164 f29r:1196 f29v:1219 f30r:1239 f30v:1259 f31v:1310 f32r:1340 f32v:1358 f35r:1459 f35v:1487 f38r:1609 f38v:1628 f42r:1788 f42v:1813 f43r:1849 f44r:1895 f44v:1916 f45v:1955 f46r:1982 f47r:2017 f47v:2049 f49r:2119 f49v:2144 f50v:2219 f51r:2237 f53r:2316 f54r:2355 f56r:2441 f56v:2473 f65v:2672 f66v:2802 f87r:5649 f90r1:5956 f93r:6052 f94r:6083 f96r:6194
+ZL3b,all,first4,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,chok,,61,f1v:69 f2r:89 f2v:112 f4v:215 f6r:266 f7v:348 f8r:380 f8v:400 f9r:422 f11r:499 f14r:571 f14v:597 f15r:622 f15v:636 f16r:655 f16v:677 f17r:700 f18r:765 f19r:801 f19v:827 f20r:843 f21r:886 f22r:921 f25v:1074 f27v:1147 f28r:1164 f29r:1196 f29v:1219 f30r:1239 f30v:1259 f31v:1310 f32r:1340 f32v:1358 f35r:1459 f35v:1487 f38r:1609 f38v:1628 f42r:1788 f42v:1813 f43r:1849 f44r:1895 f44v:1916 f45v:1955 f46r:1982 f47r:2017 f47v:2049 f49r:2119 f49v:2144 f50v:2219 f51r:2237 f53r:2316 f54r:2355 f56r:2441 f56v:2473 f65v:2672 f66v:2802 f87r:5649 f90r1:5956 f93r:6052 f94r:6083 f96r:6194
+ZL3b,all,first4,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otol,,55,f3r:149 f4v:219 f5r:233 f5v:252 f6r:265 f8r:371 f8v:392 f9r:426 f9v:443 f10r:469 f11r:504 f13v:551 f14r:574 f16r:661 f16v:679 f19v:817 f20r:839 f20v:861 f21r:881 f21v:902 f22r:928 f22v:951 f23v:983 f24v:1033 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f31v:1302 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1575 f38v:1621 f42r:1786 f42v:1810 f43r:1846 f44r:1884 f44v:1904 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f55v:2417 f56r:2454 f87v:5676 f90v1:5998 f93r:6021
+ZL3b,all,first4,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,salo,,2,f50r:2196 f95v2:6158
+ZL3b,all,first4,P23,115,f87v,f89r2.16,5843,korainy,korainy,kora,,11,f4r:194 f9r:427 f19r:798 f31v:1309 f33r:1377 f34r:1426 f40r:1692 f43r:1849 f49v:2184 f54r:2357 f56v:2481
+ZL3b,all,first4,P24,116,f87r,f89r2.16,5843,korainy,korainy,kora,,11,f4r:194 f9r:427 f19r:798 f31v:1309 f33r:1377 f34r:1426 f40r:1692 f43r:1849 f49v:2184 f54r:2357 f56v:2481
+ZL3b,all,first4,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,4,f3r:145 f5r:232 f33v:1399 f55r:2405
+ZL3b,all,first4,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tols,,15,f6r:265 f15r:609 f20v:862 f21r:881 f28v:1181 f29v:1220 f31r:1287 f42r:1794 f44v:1904 f47v:2040 f52v:2293 f90v2:5987 f90v1:5998 f93r:6021 f96r:6195
+ZL3b,all,first4,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otol,1884,55,f3r:149 f4v:219 f5r:233 f5v:252 f6r:265 f8r:371 f8v:392 f9r:426 f9v:443 f10r:469 f11r:504 f13v:551 f14r:574 f16r:661 f16v:679 f19v:817 f20r:839 f20v:861 f21r:881 f21v:902 f22r:928 f22v:951 f23v:983 f24v:1033 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f31v:1302 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1575 f38v:1621 f42r:1786 f42v:1810 f43r:1846 f44r:1884 f44v:1904 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f55v:2417 f56r:2454 f87v:5676 f90v1:5998 f93r:6021
+ZL3b,all,first4,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chor,1446,100,f1v:75 f2r:87 f2v:111 f3r:130 f3v:165 f4r:185 f4v:209 f5v:249 f6r:264 f6v:289 f7r:325 f7v:345 f8r:359 f8v:393 f9r:423 f9v:440 f10r:461 f10v:488 f11r:504 f11v:517 f13r:532 f13v:558 f14r:572 f14v:592 f15r:610 f15v:633 f16r:653 f16v:676 f17r:701 f17v:724 f18r:756 f18v:782 f19r:795 f19v:820 f20r:838 f20v:868 f21r:879 f21v:902 f22r:919 f22v:940 f23r:964 f23v:986 f24r:1003 f24v:1038 f25r:1058 f25v:1072 f27r:1127 f27v:1145 f28r:1162 f28v:1178 f29r:1197 f29v:1213 f30r:1237 f30v:1258 f32r:1324 f32v:1357 f33v:1398 f34r:1427 f34v:1446 f35r:1462 f35v:1483 f36r:1520 f36v:1531 f37r:1554 f37v:1576 f38r:1611 f38v:1621 f39r:1652 f39v:1666 f42r:1785 f42v:1809 f43v:1869 f44r:1887 f44v:1904 f45r:1926 f45v:1949 f47r:2023 f47v:2038 f49r:2099 f49v:2150 f51v:2261 f52r:2280 f52v:2291 f53v:2333 f54r:2360 f54v:2375 f56r:2440 f56v:2468 f66v:2804 f87r:5645 f87v:5679 f90r1:5950 f90r2:5969 f90v1:6006 f93r:6039 f94v:6099 f95r1:6124 f95r2:6136 f96r:6194 f96v:6220
+ZL3b,all,first4,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chor,6006,100,f1v:75 f2r:87 f2v:111 f3r:130 f3v:165 f4r:185 f4v:209 f5v:249 f6r:264 f6v:289 f7r:325 f7v:345 f8r:359 f8v:393 f9r:423 f9v:440 f10r:461 f10v:488 f11r:504 f11v:517 f13r:532 f13v:558 f14r:572 f14v:592 f15r:610 f15v:633 f16r:653 f16v:676 f17r:701 f17v:724 f18r:756 f18v:782 f19r:795 f19v:820 f20r:838 f20v:868 f21r:879 f21v:902 f22r:919 f22v:940 f23r:964 f23v:986 f24r:1003 f24v:1038 f25r:1058 f25v:1072 f27r:1127 f27v:1145 f28r:1162 f28v:1178 f29r:1197 f29v:1213 f30r:1237 f30v:1258 f32r:1324 f32v:1357 f33v:1398 f34r:1427 f34v:1446 f35r:1462 f35v:1483 f36r:1520 f36v:1531 f37r:1554 f37v:1576 f38r:1611 f38v:1621 f39r:1652 f39v:1666 f42r:1785 f42v:1809 f43v:1869 f44r:1887 f44v:1904 f45r:1926 f45v:1949 f47r:2023 f47v:2038 f49r:2099 f49v:2150 f51v:2261 f52r:2280 f52v:2291 f53v:2333 f54r:2360 f54v:2375 f56r:2440 f56v:2468 f66v:2804 f87r:5645 f87v:5679 f90r1:5950 f90r2:5969 f90v1:6006 f93r:6039 f94v:6099 f95r1:6124 f95r2:6136 f96r:6194 f96v:6220
+ZL3b,all,first4,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,soch,,4,f1v:69 f43v:1866 f47r:2022 f90r1:5954
+ZL3b,all,first4,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opch,,59,f2v:111 f3r:149 f4v:208 f6r:264 f7r:319 f7v:339 f8r:368 f8v:392 f9v:440 f10r:461 f10v:482 f13r:532 f15v:633 f16r:653 f17r:707 f17v:740 f19v:815 f20r:843 f20v:860 f21r:879 f22r:915 f23v:983 f24r:1003 f25v:1072 f26v:1111 f27v:1145 f28r:1161 f30r:1238 f31v:1308 f34v:1438 f36v:1532 f38v:1621 f39r:1644 f40r:1687 f43r:1841 f44r:1893 f44v:1908 f45r:1926 f45v:1948 f46r:1974 f46v:1995 f47v:2037 f48r:2060 f49r:2099 f49v:2161 f50r:2195 f50v:2213 f51r:2232 f52r:2279 f53v:2330 f54r:2351 f57r:2498 f66v:2798 f87v:5678 f93v:6060 f94r:6078 f94v:6094 f95r2:6139 f96r:6199
+ZL3b,all,first4,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykch,,73,f3v:164 f6v:307 f7r:320 f7v:341 f8r:376 f8v:393 f9r:428 f9v:450 f10r:468 f10v:484 f11r:499 f11v:516 f13r:533 f13v:551 f14r:572 f14v:600 f16r:654 f16v:678 f17r:708 f17v:731 f18r:754 f18v:780 f19r:798 f19v:815 f20v:869 f21v:906 f22r:929 f22v:939 f23r:972 f24v:1047 f25r:1058 f27r:1129 f27v:1145 f28r:1165 f28v:1178 f29r:1196 f31r:1288 f33r:1378 f34r:1411 f34v:1447 f35v:1484 f37r:1564 f37v:1579 f39r:1644 f39v:1665 f40r:1688 f40v:1722 f41r:1739 f42v:1810 f43v:1859 f44r:1885 f44v:1909 f45r:1928 f45v:1948 f46v:1995 f47r:2023 f49r:2117 f49v:2176 f50r:2197 f50v:2220 f51r:2237 f52v:2296 f53r:2319 f53v:2335 f56r:2445 f56v:2476 f65v:2673 f66v:2808 f87r:5650 f93r:6033 f93v:6063 f95r1:6122 f95v1:6174
+ZL3b,all,first4,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,saro,,7,f20v:860 f33v:1398 f39v:1675 f40r:1687 f40v:1725 f55r:2395 f96v:6214
+ZL3b,all,last4,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,arod,,10,f4v:220 f14v:595 f18r:754 f24r:1004 f35v:1495 f43r:1834 f43v:1858 f48r:2064 f55r:2395 f95r2:6140
+ZL3b,all,last4,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,dary,974,14,f9v:449 f18r:762 f23r:974 f23v:987 f26v:1107 f29v:1213 f32r:1332 f34r:1410 f43v:1860 f45r:1932 f51v:2259 f52r:2276 f55v:2425 f95r1:6126
+ZL3b,all,last4,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,dard,,8,f14r:574 f14v:598 f18r:760 f18v:783 f22r:920 f34r:1422 f46r:1978 f52v:2295
+ZL3b,all,last4,P11,111,f48v,f89v2.6,5879,chokam,chokam,okam,,20,f6v:300 f18v:779 f24v:1034 f28r:1166 f31v:1310 f34v:1448 f39r:1646 f39v:1666 f40r:1689 f40v:1710 f43v:1861 f46r:1985 f48r:2066 f50r:2196 f51r:2241 f52r:2281 f54v:2382 f57r:2498 f93v:6065 f95r2:6135
+ZL3b,all,last4,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,karo,1712,24,f16v:689 f17v:733 f23r:971 f27v:1146 f31v:1309 f33r:1377 f33v:1397 f34r:1428 f39v:1664 f40r:1688 f40v:1712 f46v:1997 f48v:2082 f50r:2196 f50v:2218 f54v:2374 f55r:2396 f55v:2428 f66v:2811 f94r:6079 f95r1:6126 f95r2:6135 f95v2:6154 f95v1:6174
+ZL3b,all,last4,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,oldy,,53,f2r:91 f4r:193 f4v:209 f7r:325 f7v:339 f8r:364 f9r:423 f9v:441 f10v:484 f11v:516 f13r:532 f13v:557 f14r:580 f17v:731 f18r:756 f19r:796 f20r:848 f20v:860 f22r:917 f22v:951 f23r:963 f25r:1057 f27r:1132 f28r:1161 f30v:1258 f33r:1373 f33v:1394 f34r:1410 f35r:1470 f36r:1513 f37r:1556 f37v:1575 f38r:1611 f40r:1690 f40v:1708 f44v:1904 f45r:1936 f45v:1959 f46r:1979 f46v:1996 f47r:2017 f48v:2086 f49r:2099 f50r:2196 f51r:2244 f51v:2256 f52r:2277 f53v:2342 f54r:2361 f54v:2375 f55v:2429 f93v:6066 f95r1:6124
+ZL3b,all,last4,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,heol,1497,47,f1v:73 f2v:119 f3r:137 f3v:164 f4r:185 f6r:272 f7v:341 f17v:727 f20v:861 f21r:884 f24r:1003 f24v:1039 f27r:1131 f28r:1162 f28v:1181 f29r:1200 f30r:1239 f30v:1261 f31r:1283 f31v:1311 f33v:1396 f34r:1429 f34v:1444 f35v:1497 f39r:1650 f41v:1761 f43r:1839 f44v:1905 f45r:1937 f45v:1950 f46r:1976 f49r:2110 f49v:2170 f51v:2267 f52v:2293 f54r:2351 f54v:2374 f56v:2468 f87r:5655 f87v:5675 f90r1:5956 f90v2:5985 f90v1:6003 f93r:6030 f93v:6067 f95r2:6142 f96r:6191
+ZL3b,all,last4,P23,115,f87v,f89r2.16,5843,korainy,korainy,ainy,5682,11,f2r:86 f13v:559 f16r:661 f17r:710 f23r:967 f43r:1838 f45r:1936 f46r:1983 f55v:2421 f87v:5682 f95v2:6157
+ZL3b,all,last4,P24,116,f87r,f89r2.16,5843,korainy,korainy,ainy,,11,f2r:86 f13v:559 f16r:661 f17r:710 f23r:967 f43r:1838 f45r:1936 f46r:1983 f55v:2421 f87v:5682 f95v2:6157
+ZL3b,all,last4,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,4,f3r:145 f5r:232 f33v:1399 f55r:2405
+ZL3b,all,last4,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,sasy,,0,
+ZL3b,all,last4,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,oldy,,53,f2r:91 f4r:193 f4v:209 f7r:325 f7v:339 f8r:364 f9r:423 f9v:441 f10v:484 f11v:516 f13r:532 f13v:557 f14r:580 f17v:731 f18r:756 f19r:796 f20r:848 f20v:860 f22r:917 f22v:951 f23r:963 f25r:1057 f27r:1132 f28r:1161 f30v:1258 f33r:1373 f33v:1394 f34r:1410 f35r:1470 f36r:1513 f37r:1556 f37v:1575 f38r:1611 f40r:1690 f40v:1708 f44v:1904 f45r:1936 f45v:1959 f46r:1979 f46v:1996 f47r:2017 f48v:2086 f49r:2099 f50r:2196 f51r:2244 f51v:2256 f52r:2277 f53v:2342 f54r:2361 f54v:2375 f55v:2429 f93v:6066 f95r1:6124
+ZL3b,all,last4,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,ekor,,1,f17v:729
+ZL3b,all,last4,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,ekor,,1,f17v:729
+ZL3b,all,last4,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,cfhy,,10,f10r:471 f11r:498 f22r:919 f31v:1308 f32v:1363 f52r:2276 f53r:2318 f57r:2502 f65v:2667 f96r:6199
+ZL3b,all,last4,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,chor,558,100,f1v:75 f2r:87 f2v:111 f3r:130 f3v:165 f4r:185 f4v:209 f5v:249 f6r:264 f6v:289 f7r:325 f7v:345 f8r:359 f8v:393 f9r:423 f9v:440 f10r:461 f10v:488 f11r:504 f11v:517 f13r:532 f13v:558 f14r:572 f14v:592 f15r:610 f15v:633 f16r:653 f16v:676 f17r:701 f17v:724 f18r:756 f18v:782 f19r:795 f19v:820 f20r:838 f20v:868 f21r:879 f21v:902 f22r:919 f22v:940 f23r:964 f23v:986 f24r:1003 f24v:1038 f25r:1058 f25v:1072 f27r:1127 f27v:1145 f28r:1162 f28v:1178 f29r:1197 f29v:1213 f30r:1237 f30v:1258 f32r:1324 f32v:1357 f33v:1398 f34r:1427 f34v:1446 f35r:1462 f35v:1483 f36r:1520 f36v:1531 f37r:1554 f37v:1576 f38r:1611 f38v:1621 f39r:1652 f39v:1666 f42r:1785 f42v:1809 f43v:1869 f44r:1887 f44v:1904 f45r:1926 f45v:1949 f47r:2023 f47v:2038 f49r:2099 f49v:2150 f51v:2261 f52r:2280 f52v:2291 f53v:2333 f54r:2360 f54v:2375 f56r:2440 f56v:2468 f66v:2804 f87r:5645 f87v:5679 f90r1:5950 f90r2:5969 f90v1:6006 f93r:6039 f94v:6099 f95r1:6124 f95r2:6136 f96r:6194 f96v:6220
+ZL3b,all,last4,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,chdy,,40,f6v:298 f9r:425 f15r:614 f24v:1047 f26r:1097 f26v:1107 f27v:1150 f33r:1373 f33v:1390 f34r:1420 f34v:1438 f39r:1639 f39v:1664 f40r:1689 f40v:1716 f41r:1739 f41v:1759 f43r:1835 f43v:1859 f45v:1954 f46r:1972 f46v:1995 f47r:2016 f47v:2048 f48r:2060 f48v:2078 f50r:2195 f50v:2213 f53r:2319 f55r:2395 f55v:2417 f56r:2443 f57r:2498 f66v:2800 f94r:6081 f94v:6096 f95r1:6115 f95r2:6134 f95v2:6152 f95v1:6168
+ZL3b,all,last4,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,arol,,23,f5r:232 f6r:274 f17v:731 f23r:968 f23v:992 f24v:1039 f33v:1394 f34r:1428 f39r:1654 f39v:1665 f40v:1712 f46r:1983 f46v:1996 f50r:2200 f55r:2396 f55v:2428 f87v:5683 f90v1:5998 f94r:6079 f95r1:6126 f95r2:6136 f95v2:6156 f95v1:6174
+ZL3b,first2,full,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,koldarod,,0,
+ZL3b,first2,full,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odalydary,,0,
+ZL3b,first2,full,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opchdard,,0,
+ZL3b,first2,full,P11,111,f48v,f89v2.6,5879,chokam,chokam,chokam,,0,
+ZL3b,first2,full,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,chokaro,,0,
+ZL3b,first2,full,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otoldy,,2,f37v:1575 f44v:1904
+ZL3b,first2,full,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,saloiinsheol,,0,
+ZL3b,first2,full,P23,115,f87v,f89r2.16,5843,korainy,korainy,korainy,,0,
+ZL3b,first2,full,P24,116,f87r,f89r2.16,5843,korainy,korainy,korainy,,0,
+ZL3b,first2,full,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,1,f5r:232
+ZL3b,first2,full,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tolsasy,,0,
+ZL3b,first2,full,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otoldy,,2,f37v:1575 f44v:1904
+ZL3b,first2,full,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolekor,,0,
+ZL3b,first2,full,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolekor,,0,
+ZL3b,first2,full,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,sochorcfhy,,0,
+ZL3b,first2,full,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opchor,,5,f2v:111 f13r:532 f15v:633 f27v:1145 f49r:2099
+ZL3b,first2,full,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykchochdy,,0,
+ZL3b,first2,full,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,sarol,,0,
+ZL3b,first2,drop2,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,koldar,,0,
+ZL3b,first2,drop2,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odalyda,,0,
+ZL3b,first2,drop2,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opchda,,1,f66v:2798
+ZL3b,first2,drop2,P11,111,f48v,f89v2.6,5879,chokam,chokam,chok,,9,f2v:112 f11r:499 f14r:571 f16v:677 f17r:700 f29r:1196 f35r:1459 f47r:2017 f56r:2441
+ZL3b,first2,drop2,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,choka,,1,f35r:1459
+ZL3b,first2,drop2,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otol,,17,f5r:233 f6r:265 f8v:392 f13v:551 f20r:839 f20v:861 f23v:983 f24v:1033 f31v:1302 f37v:1575 f38v:1621 f42v:1810 f44r:1884 f44v:1904 f55v:2417 f90v1:5998 f93r:6021
+ZL3b,first2,drop2,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,saloiinshe,,0,
+ZL3b,first2,drop2,P23,115,f87v,f89r2.16,5843,korainy,korainy,korai,,0,
+ZL3b,first2,drop2,P24,116,f87r,f89r2.16,5843,korainy,korainy,korai,,0,
+ZL3b,first2,drop2,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oa,,20,f3v:161 f5r:232 f6r:264 f6v:288 f9v:441 f11r:498 f13v:551 f18r:754 f18v:778 f23r:964 f23v:983 f32v:1354 f35v:1483 f36v:1530 f41r:1738 f44r:1884 f55v:2418 f87r:5643 f93r:6021 f94r:6078
+ZL3b,first2,drop2,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tolsa,,0,
+ZL3b,first2,drop2,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otol,1884,17,f5r:233 f6r:265 f8v:392 f13v:551 f20r:839 f20v:861 f23v:983 f24v:1033 f31v:1302 f37v:1575 f38v:1621 f42v:1810 f44r:1884 f44v:1904 f55v:2417 f90v1:5998 f93r:6021
+ZL3b,first2,drop2,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolek,,0,
+ZL3b,first2,drop2,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolek,,0,
+ZL3b,first2,drop2,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,sochorcf,,0,
+ZL3b,first2,drop2,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opch,,39,f2v:111 f4v:208 f6r:264 f7r:319 f7v:339 f8v:392 f9v:440 f10r:461 f10v:482 f13r:532 f15v:633 f16r:653 f19v:815 f20v:860 f21r:879 f22r:915 f23v:983 f24r:1003 f25v:1072 f27v:1145 f28r:1161 f34v:1438 f38v:1621 f40r:1687 f45r:1926 f45v:1948 f46v:1995 f47v:2037 f48r:2060 f49r:2099 f50r:2195 f50v:2213 f51r:2232 f53v:2330 f54r:2351 f66v:2798 f93v:6060 f94r:6078 f94v:6094
+ZL3b,first2,drop2,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykchoch,,0,
+ZL3b,first2,drop2,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,sar,,12,f6v:288 f8v:393 f9r:419 f20v:860 f26v:1108 f31v:1302 f40r:1687 f47v:2037 f54r:2352 f54v:2373 f55r:2395 f96v:6214
+ZL3b,first2,first4,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,kold,,2,f51v:2256 f52r:2277
+ZL3b,first2,first4,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odal,,7,f4r:185 f13v:552 f17v:724 f54r:2351 f66v:2799 f87r:5643 f93r:6021
+ZL3b,first2,first4,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opch,,39,f2v:111 f4v:208 f6r:264 f7r:319 f7v:339 f8v:392 f9v:440 f10r:461 f10v:482 f13r:532 f15v:633 f16r:653 f19v:815 f20v:860 f21r:879 f22r:915 f23v:983 f24r:1003 f25v:1072 f27v:1145 f28r:1161 f34v:1438 f38v:1621 f40r:1687 f45r:1926 f45v:1948 f46v:1995 f47v:2037 f48r:2060 f49r:2099 f50r:2195 f50v:2213 f51r:2232 f53v:2330 f54r:2351 f66v:2798 f93v:6060 f94r:6078 f94v:6094
+ZL3b,first2,first4,P11,111,f48v,f89v2.6,5879,chokam,chokam,chok,,9,f2v:112 f11r:499 f14r:571 f16v:677 f17r:700 f29r:1196 f35r:1459 f47r:2017 f56r:2441
+ZL3b,first2,first4,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,chok,,9,f2v:112 f11r:499 f14r:571 f16v:677 f17r:700 f29r:1196 f35r:1459 f47r:2017 f56r:2441
+ZL3b,first2,first4,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otol,,17,f5r:233 f6r:265 f8v:392 f13v:551 f20r:839 f20v:861 f23v:983 f24v:1033 f31v:1302 f37v:1575 f38v:1621 f42v:1810 f44r:1884 f44v:1904 f55v:2417 f90v1:5998 f93r:6021
+ZL3b,first2,first4,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,salo,,1,f50r:2196
+ZL3b,first2,first4,P23,115,f87v,f89r2.16,5843,korainy,korainy,kora,,0,
+ZL3b,first2,first4,P24,116,f87r,f89r2.16,5843,korainy,korainy,kora,,0,
+ZL3b,first2,first4,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,1,f5r:232
+ZL3b,first2,first4,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tols,,5,f6r:265 f15r:609 f44v:1904 f90v1:5998 f93r:6021
+ZL3b,first2,first4,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otol,1884,17,f5r:233 f6r:265 f8v:392 f13v:551 f20r:839 f20v:861 f23v:983 f24v:1033 f31v:1302 f37v:1575 f38v:1621 f42v:1810 f44r:1884 f44v:1904 f55v:2417 f90v1:5998 f93r:6021
+ZL3b,first2,first4,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chor,,47,f2r:87 f2v:111 f3r:130 f4r:185 f4v:209 f5v:249 f6r:264 f6v:289 f8r:359 f8v:393 f9v:440 f10r:461 f13r:532 f14v:592 f15r:610 f15v:633 f16r:653 f16v:676 f17v:724 f19r:795 f20r:838 f21r:879 f23r:964 f24r:1003 f25r:1058 f25v:1072 f27v:1145 f28r:1162 f28v:1178 f29v:1213 f30v:1258 f32r:1324 f35v:1483 f36v:1531 f37r:1554 f37v:1576 f38v:1621 f42v:1809 f44v:1904 f45r:1926 f45v:1949 f47v:2038 f49r:2099 f52v:2291 f56r:2440 f56v:2468 f90r1:5950
+ZL3b,first2,first4,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chor,,47,f2r:87 f2v:111 f3r:130 f4r:185 f4v:209 f5v:249 f6r:264 f6v:289 f8r:359 f8v:393 f9v:440 f10r:461 f13r:532 f14v:592 f15r:610 f15v:633 f16r:653 f16v:676 f17v:724 f19r:795 f20r:838 f21r:879 f23r:964 f24r:1003 f25r:1058 f25v:1072 f27v:1145 f28r:1162 f28v:1178 f29v:1213 f30v:1258 f32r:1324 f35v:1483 f36v:1531 f37r:1554 f37v:1576 f38v:1621 f42v:1809 f44v:1904 f45r:1926 f45v:1949 f47v:2038 f49r:2099 f52v:2291 f56r:2440 f56v:2468 f90r1:5950
+ZL3b,first2,first4,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,soch,,0,
+ZL3b,first2,first4,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opch,,39,f2v:111 f4v:208 f6r:264 f7r:319 f7v:339 f8v:392 f9v:440 f10r:461 f10v:482 f13r:532 f15v:633 f16r:653 f19v:815 f20v:860 f21r:879 f22r:915 f23v:983 f24r:1003 f25v:1072 f27v:1145 f28r:1161 f34v:1438 f38v:1621 f40r:1687 f45r:1926 f45v:1948 f46v:1995 f47v:2037 f48r:2060 f49r:2099 f50r:2195 f50v:2213 f51r:2232 f53v:2330 f54r:2351 f66v:2798 f93v:6060 f94r:6078 f94v:6094
+ZL3b,first2,first4,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykch,,23,f7r:320 f8v:393 f11r:499 f11v:516 f13r:533 f13v:551 f16r:654 f18r:754 f19v:815 f22v:939 f25r:1058 f27v:1145 f28v:1178 f29r:1196 f34r:1411 f35v:1484 f39v:1665 f40r:1688 f42v:1810 f43v:1859 f44r:1885 f45v:1948 f46v:1995
+ZL3b,first2,first4,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,saro,,4,f20v:860 f40r:1687 f55r:2395 f96v:6214
+ZL3b,first2,last4,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,arod,,5,f18r:754 f24r:1004 f43r:1834 f43v:1858 f55r:2395
+ZL3b,first2,last4,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,dary,,4,f26v:1107 f29v:1213 f34r:1410 f52r:2276
+ZL3b,first2,last4,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,dard,,0,
+ZL3b,first2,last4,P11,111,f48v,f89v2.6,5879,chokam,chokam,okam,,2,f50r:2196 f95r2:6135
+ZL3b,first2,last4,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,karo,,7,f27v:1146 f39v:1664 f40r:1688 f50r:2196 f55r:2396 f94r:6079 f95r2:6135
+ZL3b,first2,last4,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,oldy,,23,f4v:209 f7v:339 f9v:441 f11v:516 f13r:532 f19r:796 f20v:860 f23r:963 f25r:1057 f28r:1161 f30v:1258 f33r:1373 f34r:1410 f36r:1513 f37v:1575 f40v:1708 f44v:1904 f46v:1996 f47r:2017 f49r:2099 f50r:2196 f51v:2256 f52r:2277
+ZL3b,first2,last4,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,heol,,8,f4r:185 f20v:861 f24r:1003 f28r:1162 f44v:1905 f54r:2351 f56v:2468 f96r:6191
+ZL3b,first2,last4,P23,115,f87v,f89r2.16,5843,korainy,korainy,ainy,,1,f2r:86
+ZL3b,first2,last4,P24,116,f87r,f89r2.16,5843,korainy,korainy,ainy,,1,f2r:86
+ZL3b,first2,last4,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,1,f5r:232
+ZL3b,first2,last4,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,sasy,,0,
+ZL3b,first2,last4,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,oldy,,23,f4v:209 f7v:339 f9v:441 f11v:516 f13r:532 f19r:796 f20v:860 f23r:963 f25r:1057 f28r:1161 f30v:1258 f33r:1373 f34r:1410 f36r:1513 f37v:1575 f40v:1708 f44v:1904 f46v:1996 f47r:2017 f49r:2099 f50r:2196 f51v:2256 f52r:2277
+ZL3b,first2,last4,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,ekor,,0,
+ZL3b,first2,last4,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,ekor,,0,
+ZL3b,first2,last4,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,cfhy,,3,f11r:498 f52r:2276 f65v:2667
+ZL3b,first2,last4,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,chor,,47,f2r:87 f2v:111 f3r:130 f4r:185 f4v:209 f5v:249 f6r:264 f6v:289 f8r:359 f8v:393 f9v:440 f10r:461 f13r:532 f14v:592 f15r:610 f15v:633 f16r:653 f16v:676 f17v:724 f19r:795 f20r:838 f21r:879 f23r:964 f24r:1003 f25r:1058 f25v:1072 f27v:1145 f28r:1162 f28v:1178 f29v:1213 f30v:1258 f32r:1324 f35v:1483 f36v:1531 f37r:1554 f37v:1576 f38v:1621 f42v:1809 f44v:1904 f45r:1926 f45v:1949 f47v:2038 f49r:2099 f52v:2291 f56r:2440 f56v:2468 f90r1:5950
+ZL3b,first2,last4,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,chdy,,21,f26v:1107 f33r:1373 f33v:1390 f34v:1438 f39r:1639 f39v:1664 f41v:1759 f43r:1835 f43v:1859 f46v:1995 f47r:2016 f48r:2060 f48v:2078 f50r:2195 f50v:2213 f55r:2395 f55v:2417 f95r1:6115 f95r2:6134 f95v2:6152 f95v1:6168
+ZL3b,first2,last4,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,arol,,6,f5r:232 f39v:1665 f46v:1996 f55r:2396 f90v1:5998 f94r:6079
+ZL3b,later,full,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,koldarod,,0,
+ZL3b,later,full,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odalydary,,0,
+ZL3b,later,full,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opchdard,,0,
+ZL3b,later,full,P11,111,f48v,f89v2.6,5879,chokam,chokam,chokam,,0,
+ZL3b,later,full,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,chokaro,,0,
+ZL3b,later,full,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otoldy,,4,f22r:928 f28r:1167 f48v:2087 f53v:2342
+ZL3b,later,full,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,saloiinsheol,,0,
+ZL3b,later,full,P23,115,f87v,f89r2.16,5843,korainy,korainy,korainy,,0,
+ZL3b,later,full,P24,116,f87r,f89r2.16,5843,korainy,korainy,korainy,,0,
+ZL3b,later,full,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,3,f3r:145 f33v:1399 f55r:2405
+ZL3b,later,full,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tolsasy,,0,
+ZL3b,later,full,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otoldy,,4,f22r:928 f28r:1167 f48v:2087 f53v:2342
+ZL3b,later,full,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolekor,,0,
+ZL3b,later,full,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolekor,,0,
+ZL3b,later,full,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,sochorcfhy,,0,
+ZL3b,later,full,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opchor,,4,f3r:149 f17r:707 f36v:1532 f45r:1931
+ZL3b,later,full,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykchochdy,,0,
+ZL3b,later,full,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,sarol,,1,f39v:1675
+ZL3b,later,drop2,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,koldar,783,2,f18v:783 f43v:1874
+ZL3b,later,drop2,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odalyda,,2,f36r:1521 f56r:2444
+ZL3b,later,drop2,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opchda,,0,
+ZL3b,later,drop2,P11,111,f48v,f89v2.6,5879,chokam,chokam,chok,,58,f1v:69 f2r:89 f2v:118 f4v:215 f6r:266 f7v:348 f8r:380 f8v:400 f9r:422 f14r:581 f14v:597 f15r:622 f15v:636 f16r:655 f18r:765 f19r:801 f19v:827 f20r:843 f21r:886 f22r:921 f25v:1074 f27v:1147 f28r:1164 f29r:1201 f29v:1219 f30r:1239 f30v:1259 f31v:1310 f32r:1340 f32v:1358 f35r:1464 f35v:1487 f38r:1609 f38v:1628 f42r:1788 f42v:1813 f43r:1849 f44r:1895 f44v:1916 f45v:1955 f46r:1982 f47r:2019 f47v:2049 f49r:2119 f49v:2144 f50v:2219 f51r:2237 f53r:2316 f54r:2355 f56r:2442 f56v:2473 f65v:2672 f66v:2802 f87r:5649 f90r1:5956 f93r:6052 f94r:6083 f96r:6194
+ZL3b,later,drop2,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,choka,,13,f2r:89 f6r:274 f8v:405 f38v:1628 f42r:1788 f47r:2019 f49r:2119 f49v:2156 f51r:2237 f53r:2316 f56v:2477 f66v:2802 f93r:6052
+ZL3b,later,drop2,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otol,,46,f3r:149 f4v:219 f5v:252 f8r:371 f9r:426 f9v:443 f10r:469 f11r:504 f14r:574 f16r:661 f16v:679 f19v:817 f20r:844 f21r:881 f21v:902 f22r:928 f22v:951 f23v:992 f24v:1045 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1579 f42r:1786 f42v:1811 f43r:1846 f44r:1886 f44v:1906 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f56r:2454 f87v:5676 f93r:6024
+ZL3b,later,drop2,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,saloiinshe,,0,
+ZL3b,later,drop2,P23,115,f87v,f89r2.16,5843,korainy,korainy,korai,,5,f4r:194 f9r:427 f33r:1377 f43r:1849 f56v:2481
+ZL3b,later,drop2,P24,116,f87r,f89r2.16,5843,korainy,korainy,korai,,5,f4r:194 f9r:427 f33r:1377 f43r:1849 f56v:2481
+ZL3b,later,drop2,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oa,2244,51,f1v:71 f3r:145 f3v:170 f4v:210 f5r:234 f6v:290 f7r:323 f8r:363 f9r:425 f13r:539 f13v:554 f16r:659 f16v:689 f17v:740 f20r:843 f20v:867 f21r:884 f23r:972 f23v:987 f24v:1044 f26r:1090 f29v:1221 f30v:1264 f31r:1289 f31v:1312 f32r:1331 f33v:1399 f35r:1468 f35v:1490 f38v:1628 f40r:1698 f41r:1746 f41v:1764 f42v:1820 f43v:1875 f44r:1886 f44v:1909 f45r:1928 f45v:1956 f49v:2167 f50v:2216 f51r:2244 f54r:2360 f54v:2382 f55r:2405 f55v:2428 f56r:2458 f87v:5681 f90v2:5985 f93r:6031 f96r:6193
+ZL3b,later,drop2,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tolsa,,0,
+ZL3b,later,drop2,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otol,1886,46,f3r:149 f4v:219 f5v:252 f8r:371 f9r:426 f9v:443 f10r:469 f11r:504 f14r:574 f16r:661 f16v:679 f19v:817 f20r:844 f21r:881 f21v:902 f22r:928 f22v:951 f23v:992 f24v:1045 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1579 f42r:1786 f42v:1811 f43r:1846 f44r:1886 f44v:1906 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f56r:2454 f87v:5676 f93r:6024
+ZL3b,later,drop2,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolek,,0,
+ZL3b,later,drop2,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chorolek,,0,
+ZL3b,later,drop2,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,sochorcf,,0,
+ZL3b,later,drop2,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opch,,26,f3r:149 f8r:368 f13r:537 f16r:658 f17r:707 f17v:740 f20r:843 f22r:927 f26v:1111 f30r:1238 f31v:1308 f36v:1532 f39r:1644 f43r:1841 f44r:1893 f44v:1908 f45r:1931 f46r:1974 f48r:2062 f49v:2161 f52r:2279 f57r:2498 f87v:5678 f94v:6100 f95r2:6139 f96r:6199
+ZL3b,later,drop2,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykchoch,,0,
+ZL3b,later,drop2,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,sar,,26,f18v:782 f23v:989 f24r:1013 f24v:1038 f26r:1095 f26v:1111 f33v:1398 f34r:1418 f35v:1492 f39v:1675 f40v:1714 f42v:1812 f43r:1837 f46r:1975 f46v:1999 f47v:2041 f51r:2238 f52v:2295 f54r:2355 f57r:2501 f87r:5651 f87v:5681 f90r1:5951 f90r2:5967 f93v:6068 f96v:6224
+ZL3b,later,first4,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,kold,783,28,f1v:73 f3r:146 f6v:308 f7r:325 f15r:623 f17v:733 f18v:783 f20r:848 f22r:917 f22v:946 f23r:967 f23v:989 f28r:1168 f35r:1470 f35v:1489 f36r:1519 f37r:1565 f37v:1596 f40r:1690 f41r:1746 f42v:1812 f43v:1874 f45r:1936 f53v:2333 f54r:2361 f54v:2374 f93v:6066 f95r1:6124
+ZL3b,later,first4,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,odal,974,37,f3r:147 f3v:166 f4r:195 f6v:297 f14r:582 f20r:840 f23r:974 f24v:1045 f34r:1422 f35r:1471 f36r:1521 f39r:1647 f39v:1667 f42v:1816 f45v:1956 f47v:2045 f48r:2062 f48v:2085 f49v:2161 f50r:2201 f51r:2240 f51v:2258 f52r:2281 f53v:2338 f54r:2363 f54v:2380 f56r:2444 f57r:2498 f66v:2801 f87r:5649 f87v:5679 f90v1:6005 f93r:6023 f94r:6080 f95r2:6140 f96r:6193 f96v:6220
+ZL3b,later,first4,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,opch,,26,f3r:149 f8r:368 f13r:537 f16r:658 f17r:707 f17v:740 f20r:843 f22r:927 f26v:1111 f30r:1238 f31v:1308 f36v:1532 f39r:1644 f43r:1841 f44r:1893 f44v:1908 f45r:1931 f46r:1974 f48r:2062 f49v:2161 f52r:2279 f57r:2498 f87v:5678 f94v:6100 f95r2:6139 f96r:6199
+ZL3b,later,first4,P11,111,f48v,f89v2.6,5879,chokam,chokam,chok,,58,f1v:69 f2r:89 f2v:118 f4v:215 f6r:266 f7v:348 f8r:380 f8v:400 f9r:422 f14r:581 f14v:597 f15r:622 f15v:636 f16r:655 f18r:765 f19r:801 f19v:827 f20r:843 f21r:886 f22r:921 f25v:1074 f27v:1147 f28r:1164 f29r:1201 f29v:1219 f30r:1239 f30v:1259 f31v:1310 f32r:1340 f32v:1358 f35r:1464 f35v:1487 f38r:1609 f38v:1628 f42r:1788 f42v:1813 f43r:1849 f44r:1895 f44v:1916 f45v:1955 f46r:1982 f47r:2019 f47v:2049 f49r:2119 f49v:2144 f50v:2219 f51r:2237 f53r:2316 f54r:2355 f56r:2442 f56v:2473 f65v:2672 f66v:2802 f87r:5649 f90r1:5956 f93r:6052 f94r:6083 f96r:6194
+ZL3b,later,first4,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,chok,,58,f1v:69 f2r:89 f2v:118 f4v:215 f6r:266 f7v:348 f8r:380 f8v:400 f9r:422 f14r:581 f14v:597 f15r:622 f15v:636 f16r:655 f18r:765 f19r:801 f19v:827 f20r:843 f21r:886 f22r:921 f25v:1074 f27v:1147 f28r:1164 f29r:1201 f29v:1219 f30r:1239 f30v:1259 f31v:1310 f32r:1340 f32v:1358 f35r:1464 f35v:1487 f38r:1609 f38v:1628 f42r:1788 f42v:1813 f43r:1849 f44r:1895 f44v:1916 f45v:1955 f46r:1982 f47r:2019 f47v:2049 f49r:2119 f49v:2144 f50v:2219 f51r:2237 f53r:2316 f54r:2355 f56r:2442 f56v:2473 f65v:2672 f66v:2802 f87r:5649 f90r1:5956 f93r:6052 f94r:6083 f96r:6194
+ZL3b,later,first4,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,otol,,46,f3r:149 f4v:219 f5v:252 f8r:371 f9r:426 f9v:443 f10r:469 f11r:504 f14r:574 f16r:661 f16v:679 f19v:817 f20r:844 f21r:881 f21v:902 f22r:928 f22v:951 f23v:992 f24v:1045 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1579 f42r:1786 f42v:1811 f43r:1846 f44r:1886 f44v:1906 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f56r:2454 f87v:5676 f93r:6024
+ZL3b,later,first4,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,salo,,1,f95v2:6158
+ZL3b,later,first4,P23,115,f87v,f89r2.16,5843,korainy,korainy,kora,,11,f4r:194 f9r:427 f19r:798 f31v:1309 f33r:1377 f34r:1426 f40r:1692 f43r:1849 f49v:2184 f54r:2357 f56v:2481
+ZL3b,later,first4,P24,116,f87r,f89r2.16,5843,korainy,korainy,kora,,11,f4r:194 f9r:427 f19r:798 f31v:1309 f33r:1377 f34r:1426 f40r:1692 f43r:1849 f49v:2184 f54r:2357 f56v:2481
+ZL3b,later,first4,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,3,f3r:145 f33v:1399 f55r:2405
+ZL3b,later,first4,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,tols,,11,f20v:862 f21r:881 f28v:1181 f29v:1220 f31r:1287 f42r:1794 f47v:2040 f52v:2293 f90v2:5987 f93r:6024 f96r:6195
+ZL3b,later,first4,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,otol,1886,46,f3r:149 f4v:219 f5v:252 f8r:371 f9r:426 f9v:443 f10r:469 f11r:504 f14r:574 f16r:661 f16v:679 f19v:817 f20r:844 f21r:881 f21v:902 f22r:928 f22v:951 f23v:992 f24v:1045 f28r:1164 f28v:1181 f29v:1220 f30v:1264 f32r:1330 f34r:1412 f36r:1519 f37r:1559 f37v:1579 f42r:1786 f42v:1811 f43r:1846 f44r:1886 f44v:1906 f45v:1950 f47v:2040 f48r:2065 f48v:2086 f49r:2114 f49v:2158 f51v:2261 f53r:2318 f53v:2342 f55r:2408 f56r:2454 f87v:5676 f93r:6024
+ZL3b,later,first4,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,chor,1446,97,f1v:75 f2r:88 f2v:113 f3r:131 f3v:165 f4r:191 f4v:215 f5v:251 f6r:272 f6v:296 f7r:325 f7v:345 f8r:361 f8v:394 f9r:423 f9v:442 f10r:464 f10v:488 f11r:504 f11v:517 f13r:534 f13v:558 f14r:572 f14v:596 f15r:619 f15v:637 f16r:658 f16v:680 f17r:701 f17v:727 f18r:756 f18v:782 f19r:798 f19v:820 f20r:844 f20v:868 f21r:883 f21v:902 f22r:919 f22v:940 f23r:967 f23v:986 f24r:1007 f24v:1038 f25v:1074 f27r:1127 f28r:1165 f28v:1179 f29r:1197 f29v:1218 f30r:1237 f30v:1260 f32r:1325 f32v:1357 f33v:1398 f34r:1427 f34v:1446 f35r:1462 f35v:1485 f36r:1520 f36v:1532 f37r:1559 f37v:1579 f38r:1611 f39r:1652 f39v:1666 f42r:1785 f42v:1819 f43v:1869 f44r:1887 f44v:1906 f45r:1931 f45v:1957 f47r:2023 f47v:2041 f49r:2101 f49v:2150 f51v:2261 f52r:2280 f52v:2293 f53v:2333 f54r:2360 f54v:2375 f56r:2443 f56v:2473 f66v:2804 f87r:5645 f87v:5679 f90r1:5952 f90r2:5969 f90v1:6006 f93r:6039 f94v:6099 f95r1:6124 f95r2:6136 f96r:6194 f96v:6220
+ZL3b,later,first4,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,chor,6006,97,f1v:75 f2r:88 f2v:113 f3r:131 f3v:165 f4r:191 f4v:215 f5v:251 f6r:272 f6v:296 f7r:325 f7v:345 f8r:361 f8v:394 f9r:423 f9v:442 f10r:464 f10v:488 f11r:504 f11v:517 f13r:534 f13v:558 f14r:572 f14v:596 f15r:619 f15v:637 f16r:658 f16v:680 f17r:701 f17v:727 f18r:756 f18v:782 f19r:798 f19v:820 f20r:844 f20v:868 f21r:883 f21v:902 f22r:919 f22v:940 f23r:967 f23v:986 f24r:1007 f24v:1038 f25v:1074 f27r:1127 f28r:1165 f28v:1179 f29r:1197 f29v:1218 f30r:1237 f30v:1260 f32r:1325 f32v:1357 f33v:1398 f34r:1427 f34v:1446 f35r:1462 f35v:1485 f36r:1520 f36v:1532 f37r:1559 f37v:1579 f38r:1611 f39r:1652 f39v:1666 f42r:1785 f42v:1819 f43v:1869 f44r:1887 f44v:1906 f45r:1931 f45v:1957 f47r:2023 f47v:2041 f49r:2101 f49v:2150 f51v:2261 f52r:2280 f52v:2293 f53v:2333 f54r:2360 f54v:2375 f56r:2443 f56v:2473 f66v:2804 f87r:5645 f87v:5679 f90r1:5952 f90r2:5969 f90v1:6006 f93r:6039 f94v:6099 f95r1:6124 f95r2:6136 f96r:6194 f96v:6220
+ZL3b,later,first4,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,soch,,4,f1v:69 f43v:1866 f47r:2022 f90r1:5954
+ZL3b,later,first4,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,opch,,26,f3r:149 f8r:368 f13r:537 f16r:658 f17r:707 f17v:740 f20r:843 f22r:927 f26v:1111 f30r:1238 f31v:1308 f36v:1532 f39r:1644 f43r:1841 f44r:1893 f44v:1908 f45r:1931 f46r:1974 f48r:2062 f49v:2161 f52r:2279 f57r:2498 f87v:5678 f94v:6100 f95r2:6139 f96r:6199
+ZL3b,later,first4,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,ykch,,66,f3v:164 f6v:307 f7r:322 f7v:341 f8r:376 f8v:401 f9r:428 f9v:450 f10r:468 f10v:484 f11r:501 f11v:517 f13r:534 f13v:561 f14r:572 f14v:600 f16r:658 f16v:678 f17r:708 f17v:731 f18r:757 f18v:780 f19r:798 f19v:820 f20v:869 f21v:906 f22r:929 f22v:940 f23r:972 f24v:1047 f27r:1129 f27v:1147 f28r:1165 f29r:1197 f31r:1288 f33r:1378 f34r:1420 f34v:1447 f37r:1564 f37v:1579 f39r:1644 f40v:1722 f41r:1739 f42v:1812 f44r:1887 f44v:1909 f45r:1928 f45v:1957 f47r:2023 f49r:2117 f49v:2176 f50r:2197 f50v:2220 f51r:2237 f52v:2296 f53r:2319 f53v:2335 f56r:2445 f56v:2476 f65v:2673 f66v:2808 f87r:5650 f93r:6033 f93v:6063 f95r1:6122 f95v1:6174
+ZL3b,later,first4,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,saro,,4,f33v:1398 f39v:1675 f40v:1725 f96v:6224
+ZL3b,later,last4,P05,108,f18v,f102r2.21,6572,<!212>koldarod,koldarod,arod,,7,f4v:220 f14v:595 f35v:1495 f43v:1874 f48r:2064 f55r:2398 f95r2:6140
+ZL3b,later,last4,P06,109,f23r,f102r2.22,6573,<!213>odalydary,odalydary,dary,974,10,f9v:449 f18r:762 f23r:974 f23v:987 f32r:1332 f43v:1860 f45r:1932 f51v:2259 f55v:2425 f95r1:6126
+ZL3b,later,last4,P09,110,f19r,f102v1.18,6655,<!241>opchdard,opchdard,dard,,8,f14r:574 f14v:598 f18r:760 f18v:783 f22r:920 f34r:1422 f46r:1978 f52v:2295
+ZL3b,later,last4,P11,111,f48v,f89v2.6,5879,chokam,chokam,okam,,18,f6v:300 f18v:779 f24v:1034 f28r:1166 f31v:1310 f34v:1448 f39r:1646 f39v:1666 f40r:1689 f40v:1710 f43v:1861 f46r:1985 f48r:2066 f51r:2241 f52r:2281 f54v:2382 f57r:2498 f93v:6065
+ZL3b,later,last4,P13,112,f40v,f89v2.4,5877,chokaro,chokaro,karo,1712,23,f16v:689 f17v:733 f23r:971 f31v:1309 f33r:1377 f33v:1397 f34r:1428 f39v:1674 f40r:1689 f40v:1712 f46v:1997 f48v:2082 f50r:2202 f50v:2218 f54v:2374 f55r:2397 f55v:2428 f66v:2811 f94r:6082 f95r1:6126 f95r2:6136 f95v2:6154 f95v1:6174
+ZL3b,later,last4,P18,113,f57r,f89r1.4,5786,otoldy,otoldy,oldy,,41,f2r:91 f4r:193 f7r:325 f7v:341 f8r:364 f9r:423 f9v:443 f10v:484 f11v:517 f13r:537 f13v:557 f14r:580 f17v:731 f18r:756 f19r:805 f20r:848 f22r:917 f22v:951 f23r:967 f27r:1132 f28r:1167 f30v:1261 f33v:1394 f35r:1470 f36r:1519 f37r:1556 f38r:1611 f40r:1690 f44v:1911 f45r:1936 f45v:1959 f46r:1979 f48v:2086 f51r:2244 f52r:2278 f53v:2342 f54r:2361 f54v:2375 f55v:2429 f93v:6066 f95r1:6124
+ZL3b,later,last4,P22,114,f35v,f89r2.4,5827,saloiinsheol,saloiinsheol,heol,1497,42,f1v:73 f2v:119 f3r:137 f3v:164 f6r:272 f7v:341 f17v:727 f21r:884 f24r:1020 f24v:1039 f27r:1131 f28v:1181 f29r:1200 f30r:1239 f30v:1261 f31r:1283 f31v:1311 f33v:1396 f34r:1429 f34v:1444 f35v:1497 f39r:1650 f41v:1761 f43r:1839 f44v:1911 f45r:1937 f45v:1950 f46r:1976 f49r:2110 f49v:2170 f51v:2267 f52v:2293 f54v:2374 f87r:5655 f87v:5675 f90r1:5956 f90v2:5985 f90v1:6003 f93r:6030 f93v:6067 f95r2:6142 f96r:6196
+ZL3b,later,last4,P23,115,f87v,f89r2.16,5843,korainy,korainy,ainy,5682,10,f13v:559 f16r:661 f17r:710 f23r:967 f43r:1838 f45r:1936 f46r:1983 f55v:2421 f87v:5682 f95v2:6157
+ZL3b,later,last4,P24,116,f87r,f89r2.16,5843,korainy,korainy,ainy,,10,f13v:559 f16r:661 f17r:710 f23r:967 f43r:1838 f45r:1936 f46r:1983 f55v:2421 f87v:5682 f95v2:6157
+ZL3b,later,last4,P25,117,f51r,f99r.20,6261,<!80b>oaro,oaro,oaro,,3,f3r:145 f33v:1399 f55r:2405
+ZL3b,later,last4,P26,118,f96v,f99r.46,6293,<!94b>tolsasy,tolsasy,sasy,,0,
+ZL3b,later,last4,P27,119,f44r,f99v.2,6311,<!95b>otoldy,otoldy,oldy,,41,f2r:91 f4r:193 f7r:325 f7v:341 f8r:364 f9r:423 f9v:443 f10v:484 f11v:517 f13r:537 f13v:557 f14r:580 f17v:731 f18r:756 f19r:805 f20r:848 f22r:917 f22v:951 f23r:967 f27r:1132 f28r:1167 f30v:1261 f33v:1394 f35r:1470 f36r:1519 f37r:1556 f38r:1611 f40r:1690 f44v:1911 f45r:1936 f45v:1959 f46r:1979 f48v:2086 f51r:2244 f52r:2278 f53v:2342 f54r:2361 f54v:2375 f55v:2429 f93v:6066 f95r1:6124
+ZL3b,later,last4,P28,120,f34v,f99v.28,6343,<!110b>chor.olekor,chorolekor,ekor,,1,f17v:729
+ZL3b,later,last4,P29,121,f90v1,f99v.28,6343,<!110b>chor.olekor,chorolekor,ekor,,1,f17v:729
+ZL3b,later,last4,P31,122,f96v,f100r.2,6379,<!116>sochorcfhy,sochorcfhy,cfhy,,7,f10r:471 f22r:919 f31v:1308 f32v:1363 f53r:2318 f57r:2502 f96r:6199
+ZL3b,later,last4,P32,123,f13v,f100v.3,6420,<!133>opchor,opchor,chor,558,97,f1v:75 f2r:88 f2v:113 f3r:131 f3v:165 f4r:191 f4v:215 f5v:251 f6r:272 f6v:296 f7r:325 f7v:345 f8r:361 f8v:394 f9r:423 f9v:442 f10r:464 f10v:488 f11r:504 f11v:517 f13r:534 f13v:558 f14r:572 f14v:596 f15r:619 f15v:637 f16r:658 f16v:680 f17r:701 f17v:727 f18r:756 f18v:782 f19r:798 f19v:820 f20r:844 f20v:868 f21r:883 f21v:902 f22r:919 f22v:940 f23r:967 f23v:986 f24r:1007 f24v:1038 f25v:1074 f27r:1127 f28r:1165 f28v:1179 f29r:1197 f29v:1218 f30r:1237 f30v:1260 f32r:1325 f32v:1357 f33v:1398 f34r:1427 f34v:1446 f35r:1462 f35v:1485 f36r:1520 f36v:1532 f37r:1559 f37v:1579 f38r:1611 f39r:1652 f39v:1666 f42r:1785 f42v:1819 f43v:1869 f44r:1887 f44v:1906 f45r:1931 f45v:1957 f47r:2023 f47v:2041 f49r:2101 f49v:2150 f51v:2261 f52r:2280 f52v:2293 f53v:2333 f54r:2360 f54v:2375 f56r:2443 f56v:2473 f66v:2804 f87r:5645 f87v:5679 f90r1:5952 f90r2:5969 f90v1:6006 f93r:6039 f94v:6099 f95r1:6124 f95r2:6136 f96r:6194 f96v:6220
+ZL3b,later,last4,P33,124,f90v2,f100v.6,6425,<!136>ykchochdy,ykchochdy,chdy,,37,f6v:298 f9r:425 f15r:614 f24v:1047 f26r:1097 f26v:1109 f27v:1150 f33v:1393 f34r:1420 f34v:1440 f39r:1640 f39v:1674 f40r:1689 f40v:1716 f41r:1739 f43r:1837 f43v:1860 f45v:1954 f46r:1972 f46v:1999 f47r:2022 f47v:2048 f48v:2081 f50r:2197 f50v:2216 f53r:2319 f55r:2397 f55v:2425 f56r:2443 f57r:2498 f66v:2800 f94r:6081 f94v:6096 f95r1:6121 f95r2:6139 f95v2:6158 f95v1:6170
+ZL3b,later,last4,P39,125,f36r,f102v2.14,6595,<!225>sarol,sarol,arol,,19,f6r:274 f17v:731 f23r:968 f23v:992 f24v:1039 f33v:1394 f34r:1428 f39r:1654 f39v:1675 f40v:1712 f46r:1983 f50r:2200 f55v:2428 f87v:5683 f94r:6082 f95r1:6126 f95r2:6136 f95v2:6156 f95v1:6174
+IT2a,all,full,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,koldarod,,0,
+IT2a,all,full,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odalydary,,0,
+IT2a,all,full,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opchdard,,0,
+IT2a,all,full,P11,111,f48v,f89v2.6,3822,chokam,chokam,chokam,,2,f49v:1329 f52r:1417
+IT2a,all,full,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,chokaro,,0,
+IT2a,all,full,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otoldy,,6,f22r:560 f28r:710 f37v:957 f44v:1167 f48v:1280 f53v:1458
+IT2a,all,full,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,saloiinsheol,,0,
+IT2a,all,full,P23,115,f87v,f89r2.16,3797,korain.y,korainy,korainy,,0,
+IT2a,all,full,P24,116,f87r,f89r2.16,3797,korain.y,korainy,korainy,,0,
+IT2a,all,full,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,3,f3r:83 f5r:134 f33v:851
+IT2a,all,full,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tolsasy,,0,
+IT2a,all,full,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otoldy,,6,f22r:560 f28r:710 f37v:957 f44v:1167 f48v:1280 f53v:1458
+IT2a,all,full,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chorolekor,,0,
+IT2a,all,full,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chorolekor,,0,
+IT2a,all,full,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,sochorcfhy,,0,
+IT2a,all,full,P32,123,f13v,f100v.3,4176,opchor,opchor,opchor,,8,f2v:60 f3r:86 f13r:307 f15v:369 f17r:416 f36v:932 f45r:1185 f49r:1284
+IT2a,all,full,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykchochdy,,0,
+IT2a,all,full,P39,125,f36r,f102v2.14,4289,sarol,sarol,sarol,,2,f34r:860 f39v:1024
+IT2a,all,drop2,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,koldar,468,2,f18v:468 f43v:1152
+IT2a,all,drop2,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odalyda,,2,f36r:928 f56r:1521
+IT2a,all,drop2,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opchda,,1,f66v:1754
+IT2a,all,drop2,P11,111,f48v,f89v2.6,3822,chokam,chokam,chok,,62,f1v:38 f2r:49 f2v:61 f4v:128 f6r:151 f7v:205 f8r:222 f8v:237 f9r:250 f11r:293 f14r:330 f14v:348 f15r:366 f15v:372 f16r:384 f16v:397 f18r:457 f19r:479 f19v:498 f20r:506 f21r:534 f22r:555 f24v:638 f25v:654 f27v:697 f28r:707 f29r:725 f29v:740 f30r:751 f30v:763 f31v:797 f32r:818 f32v:826 f35r:883 f35v:902 f38r:983 f38v:995 f42r:1093 f42v:1110 f43r:1136 f44r:1164 f44v:1177 f45v:1199 f46r:1216 f47r:1236 f47v:1258 f49r:1302 f49v:1317 f50v:1376 f51r:1387 f52r:1417 f53r:1438 f54r:1464 f56r:1518 f56v:1542 f65v:1668 f66v:1758 f87r:3663 f90r1:3878 f93r:3930 f94r:3958 f96r:4023
+IT2a,all,drop2,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,choka,,15,f2r:49 f6r:159 f8v:241 f35r:883 f38v:995 f42r:1093 f47r:1238 f49r:1302 f49v:1329 f51r:1387 f52r:1417 f53r:1438 f56v:1545 f66v:1758 f93r:3930
+IT2a,all,drop2,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otol,,57,f3r:86 f4v:129 f5r:135 f5v:145 f6r:150 f8r:218 f8v:229 f9r:253 f9v:261 f10r:278 f11r:297 f13v:318 f14r:333 f16r:389 f16v:399 f19v:489 f20r:503 f20v:517 f21r:530 f21v:543 f22r:560 f22v:576 f23v:593 f24v:628 f28r:707 f28v:717 f29v:741 f30v:768 f31v:790 f32r:808 f34r:856 f36r:926 f37r:949 f37v:957 f38v:988 f42r:1091 f42v:1107 f43r:1133 f44r:1155 f44v:1167 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f55v:1504 f56r:1530 f87v:3682 f90v1:3897 f93r:3909 f95r2:3994
+IT2a,all,drop2,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,saloiinshe,,0,
+IT2a,all,drop2,P23,115,f87v,f89r2.16,3797,korain.y,korainy,korai,,5,f4r:113 f9r:254 f33r:838 f43r:1136 f56v:1549
+IT2a,all,drop2,P24,116,f87r,f89r2.16,3797,korain.y,korainy,korai,,5,f4r:113 f9r:254 f33r:838 f43r:1136 f56v:1549
+IT2a,all,drop2,P25,117,f51r,f99r.20,4067,oaro,oaro,oa,1394,63,f1v:39 f3r:83 f3v:90 f4v:121 f5r:134 f6r:149 f6v:164 f7r:190 f8r:211 f9r:252 f9v:259 f11r:292 f13r:313 f13v:318 f16r:387 f16v:408 f17v:434 f18r:447 f18v:463 f20r:506 f20v:522 f21r:532 f23r:582 f23v:593 f24v:638 f26r:662 f27r:682 f29v:742 f30v:768 f31r:784 f31v:799 f32r:809 f32v:822 f33v:851 f35r:891 f35v:898 f36v:930 f38v:995 f40r:1039 f41r:1062 f41v:1079 f42v:1116 f43v:1151 f44r:1155 f44v:1171 f45r:1183 f45v:1200 f49v:1339 f50v:1373 f51r:1394 f53r:1438 f54r:1468 f54v:1483 f55r:1499 f55v:1505 f56r:1534 f87r:3657 f87v:3686 f90v2:3892 f93r:3909 f94r:3953 f96r:4022 f96v:4034
+IT2a,all,drop2,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tolsa,,0,
+IT2a,all,drop2,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otol,1155,57,f3r:86 f4v:129 f5r:135 f5v:145 f6r:150 f8r:218 f8v:229 f9r:253 f9v:261 f10r:278 f11r:297 f13v:318 f14r:333 f16r:389 f16v:399 f19v:489 f20r:503 f20v:517 f21r:530 f21v:543 f22r:560 f22v:576 f23v:593 f24v:628 f28r:707 f28v:717 f29v:741 f30v:768 f31v:790 f32r:808 f34r:856 f36r:926 f37r:949 f37v:957 f38v:988 f42r:1091 f42v:1107 f43r:1133 f44r:1155 f44v:1167 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f55v:1504 f56r:1530 f87v:3682 f90v1:3897 f93r:3909 f95r2:3994
+IT2a,all,drop2,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chorolek,,0,
+IT2a,all,drop2,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chorolek,,0,
+IT2a,all,drop2,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,sochorcf,,0,
+IT2a,all,drop2,P32,123,f13v,f100v.3,4176,opchor,opchor,opch,,59,f2v:60 f3r:86 f4v:119 f6r:149 f7r:186 f7v:197 f8r:215 f8v:229 f9v:258 f10r:271 f10v:284 f13r:307 f15v:369 f16r:382 f17r:416 f17v:439 f19v:487 f20r:506 f20v:516 f21r:528 f22r:550 f23v:593 f24r:606 f25v:652 f26v:675 f28r:704 f30r:750 f31v:795 f34v:870 f36v:932 f38v:988 f39r:1002 f39v:1018 f40r:1029 f43r:1129 f44r:1162 f44v:1170 f45r:1181 f45v:1193 f46r:1210 f46v:1221 f47v:1247 f48r:1262 f49r:1284 f49v:1333 f50r:1359 f50v:1370 f51r:1382 f52r:1415 f53v:1446 f54r:1460 f57r:1559 f66v:1754 f87v:3683 f93v:3942 f94r:3953 f94v:3963 f95r2:3992 f96r:4028
+IT2a,all,drop2,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykchoch,,0,
+IT2a,all,drop2,P39,125,f36r,f102v2.14,4289,sarol,sarol,sar,,32,f6v:164 f8v:230 f9r:247 f17v:439 f18v:467 f20v:516 f23v:598 f24r:616 f26v:672 f31v:790 f33v:850 f34r:858 f35v:907 f39v:1024 f40r:1029 f40v:1047 f42v:1109 f43r:1126 f46r:1211 f46v:1225 f47v:1247 f51r:1388 f52v:1425 f54r:1461 f54v:1474 f57r:1562 f66v:1756 f87v:3686 f90r1:3873 f90r2:3883 f93v:3950 f96v:4034
+IT2a,all,first4,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,kold,468,30,f1v:41 f3r:84 f6v:183 f7r:191 f15r:367 f17v:432 f18v:468 f20r:510 f22r:552 f22v:571 f23r:584 f23v:598 f28r:711 f35r:893 f35v:904 f36r:926 f37r:954 f37v:976 f40r:1032 f42v:1109 f43v:1152 f45r:1189 f51v:1399 f52r:1413 f53v:1449 f54r:1469 f54v:1475 f57r:1560 f93v:3948 f95r1:3984
+IT2a,all,first4,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odal,590,39,f3r:85 f3v:95 f4r:105 f6v:172 f13v:319 f14r:340 f17v:423 f20r:504 f23r:590 f24v:639 f34r:862 f35r:894 f36r:928 f39r:1005 f39v:1017 f42v:1113 f45v:1200 f47v:1254 f48r:1264 f48v:1278 f49v:1333 f50r:1365 f51r:1390 f51v:1401 f52r:1417 f53v:1454 f54r:1460 f54v:1481 f56r:1521 f57r:1559 f66v:1755 f87r:3657 f87v:3684 f90v1:3903 f93r:3909 f94r:3955 f95r2:3993 f96r:4022 f96v:4040
+IT2a,all,first4,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opch,,59,f2v:60 f3r:86 f4v:119 f6r:149 f7r:186 f7v:197 f8r:215 f8v:229 f9v:258 f10r:271 f10v:284 f13r:307 f15v:369 f16r:382 f17r:416 f17v:439 f19v:487 f20r:506 f20v:516 f21r:528 f22r:550 f23v:593 f24r:606 f25v:652 f26v:675 f28r:704 f30r:750 f31v:795 f34v:870 f36v:932 f38v:988 f39r:1002 f39v:1018 f40r:1029 f43r:1129 f44r:1162 f44v:1170 f45r:1181 f45v:1193 f46r:1210 f46v:1221 f47v:1247 f48r:1262 f49r:1284 f49v:1333 f50r:1359 f50v:1370 f51r:1382 f52r:1415 f53v:1446 f54r:1460 f57r:1559 f66v:1754 f87v:3683 f93v:3942 f94r:3953 f94v:3963 f95r2:3992 f96r:4028
+IT2a,all,first4,P11,111,f48v,f89v2.6,3822,chokam,chokam,chok,,62,f1v:38 f2r:49 f2v:61 f4v:128 f6r:151 f7v:205 f8r:222 f8v:237 f9r:250 f11r:293 f14r:330 f14v:348 f15r:366 f15v:372 f16r:384 f16v:397 f18r:457 f19r:479 f19v:498 f20r:506 f21r:534 f22r:555 f24v:638 f25v:654 f27v:697 f28r:707 f29r:725 f29v:740 f30r:751 f30v:763 f31v:797 f32r:818 f32v:826 f35r:883 f35v:902 f38r:983 f38v:995 f42r:1093 f42v:1110 f43r:1136 f44r:1164 f44v:1177 f45v:1199 f46r:1216 f47r:1236 f47v:1258 f49r:1302 f49v:1317 f50v:1376 f51r:1387 f52r:1417 f53r:1438 f54r:1464 f56r:1518 f56v:1542 f65v:1668 f66v:1758 f87r:3663 f90r1:3878 f93r:3930 f94r:3958 f96r:4023
+IT2a,all,first4,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,chok,,62,f1v:38 f2r:49 f2v:61 f4v:128 f6r:151 f7v:205 f8r:222 f8v:237 f9r:250 f11r:293 f14r:330 f14v:348 f15r:366 f15v:372 f16r:384 f16v:397 f18r:457 f19r:479 f19v:498 f20r:506 f21r:534 f22r:555 f24v:638 f25v:654 f27v:697 f28r:707 f29r:725 f29v:740 f30r:751 f30v:763 f31v:797 f32r:818 f32v:826 f35r:883 f35v:902 f38r:983 f38v:995 f42r:1093 f42v:1110 f43r:1136 f44r:1164 f44v:1177 f45v:1199 f46r:1216 f47r:1236 f47v:1258 f49r:1302 f49v:1317 f50v:1376 f51r:1387 f52r:1417 f53r:1438 f54r:1464 f56r:1518 f56v:1542 f65v:1668 f66v:1758 f87r:3663 f90r1:3878 f93r:3930 f94r:3958 f96r:4023
+IT2a,all,first4,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otol,,57,f3r:86 f4v:129 f5r:135 f5v:145 f6r:150 f8r:218 f8v:229 f9r:253 f9v:261 f10r:278 f11r:297 f13v:318 f14r:333 f16r:389 f16v:399 f19v:489 f20r:503 f20v:517 f21r:530 f21v:543 f22r:560 f22v:576 f23v:593 f24v:628 f28r:707 f28v:717 f29v:741 f30v:768 f31v:790 f32r:808 f34r:856 f36r:926 f37r:949 f37v:957 f38v:988 f42r:1091 f42v:1107 f43r:1133 f44r:1155 f44v:1167 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f55v:1504 f56r:1530 f87v:3682 f90v1:3897 f93r:3909 f95r2:3994
+IT2a,all,first4,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,salo,,3,f48r:1268 f50r:1360 f95v2:4004
+IT2a,all,first4,P23,115,f87v,f89r2.16,3797,korain.y,korainy,kora,,12,f4r:113 f9r:254 f19r:476 f25v:657 f31v:796 f33r:838 f34r:865 f43r:1136 f45v:1193 f49v:1355 f54r:1465 f56v:1549
+IT2a,all,first4,P24,116,f87r,f89r2.16,3797,korain.y,korainy,kora,,12,f4r:113 f9r:254 f19r:476 f25v:657 f31v:796 f33r:838 f34r:865 f43r:1136 f45v:1193 f49v:1355 f54r:1465 f56v:1549
+IT2a,all,first4,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,3,f3r:83 f5r:134 f33v:851
+IT2a,all,first4,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tols,,15,f6r:150 f15r:353 f20v:518 f21r:530 f28v:717 f29v:741 f31r:782 f42r:1098 f44v:1167 f47v:1250 f52v:1423 f90v2:3894 f90v1:3897 f93r:3909 f96r:4024
+IT2a,all,first4,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otol,1155,57,f3r:86 f4v:129 f5r:135 f5v:145 f6r:150 f8r:218 f8v:229 f9r:253 f9v:261 f10r:278 f11r:297 f13v:318 f14r:333 f16r:389 f16v:399 f19v:489 f20r:503 f20v:517 f21r:530 f21v:543 f22r:560 f22v:576 f23v:593 f24v:628 f28r:707 f28v:717 f29v:741 f30v:768 f31v:790 f32r:808 f34r:856 f36r:926 f37r:949 f37v:957 f38v:988 f42r:1091 f42v:1107 f43r:1133 f44r:1155 f44v:1167 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f55v:1504 f56r:1530 f87v:3682 f90v1:3897 f93r:3909 f95r2:3994
+IT2a,all,first4,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chor,877,100,f1v:43 f2r:47 f2v:60 f3r:70 f3v:91 f4r:105 f4v:120 f5v:142 f6r:149 f6v:165 f7r:186 f7v:202 f8r:207 f8v:230 f9r:251 f9v:258 f10r:271 f10v:289 f11r:297 f11v:302 f13r:307 f13v:324 f14r:331 f14v:343 f15r:354 f15v:369 f16r:382 f16v:396 f17r:412 f17v:423 f18r:449 f18v:467 f19r:473 f19v:492 f20r:502 f20v:523 f21r:528 f21v:543 f22r:553 f22v:566 f23r:582 f23v:596 f24r:606 f24v:632 f25r:645 f25v:652 f27r:684 f27v:695 f28r:705 f28v:715 f29r:726 f29v:735 f30r:749 f30v:762 f32r:803 f32v:825 f33v:850 f34r:866 f34v:877 f35r:886 f35v:898 f36r:927 f36v:931 f37r:945 f37v:958 f38r:985 f38v:988 f39r:1009 f39v:1016 f42r:1090 f42v:1106 f43v:1147 f44r:1158 f44v:1167 f45r:1185 f45v:1194 f47r:1241 f47v:1248 f49r:1284 f49v:1323 f51v:1404 f52r:1416 f52v:1421 f53v:1449 f54r:1468 f54v:1476 f55r:1500 f56r:1517 f56v:1537 f66v:1759 f87r:3661 f87v:3684 f90r1:3872 f90r2:3882 f93r:3918 f94v:3967 f95r1:3984 f95r2:3990 f96r:4023 f96v:4040
+IT2a,all,first4,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chor,,100,f1v:43 f2r:47 f2v:60 f3r:70 f3v:91 f4r:105 f4v:120 f5v:142 f6r:149 f6v:165 f7r:186 f7v:202 f8r:207 f8v:230 f9r:251 f9v:258 f10r:271 f10v:289 f11r:297 f11v:302 f13r:307 f13v:324 f14r:331 f14v:343 f15r:354 f15v:369 f16r:382 f16v:396 f17r:412 f17v:423 f18r:449 f18v:467 f19r:473 f19v:492 f20r:502 f20v:523 f21r:528 f21v:543 f22r:553 f22v:566 f23r:582 f23v:596 f24r:606 f24v:632 f25r:645 f25v:652 f27r:684 f27v:695 f28r:705 f28v:715 f29r:726 f29v:735 f30r:749 f30v:762 f32r:803 f32v:825 f33v:850 f34r:866 f34v:877 f35r:886 f35v:898 f36r:927 f36v:931 f37r:945 f37v:958 f38r:985 f38v:988 f39r:1009 f39v:1016 f42r:1090 f42v:1106 f43v:1147 f44r:1158 f44v:1167 f45r:1185 f45v:1194 f47r:1241 f47v:1248 f49r:1284 f49v:1323 f51v:1404 f52r:1416 f52v:1421 f53v:1449 f54r:1468 f54v:1476 f55r:1500 f56r:1517 f56v:1537 f66v:1759 f87r:3661 f87v:3684 f90r1:3872 f90r2:3882 f93r:3918 f94v:3967 f95r1:3984 f95r2:3990 f96r:4023 f96v:4040
+IT2a,all,first4,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,soch,,5,f1v:38 f25v:658 f43v:1145 f47r:1240 f90r1:3876
+IT2a,all,first4,P32,123,f13v,f100v.3,4176,opchor,opchor,opch,,59,f2v:60 f3r:86 f4v:119 f6r:149 f7r:186 f7v:197 f8r:215 f8v:229 f9v:258 f10r:271 f10v:284 f13r:307 f15v:369 f16r:382 f17r:416 f17v:439 f19v:487 f20r:506 f20v:516 f21r:528 f22r:550 f23v:593 f24r:606 f25v:652 f26v:675 f28r:704 f30r:750 f31v:795 f34v:870 f36v:932 f38v:988 f39r:1002 f39v:1018 f40r:1029 f43r:1129 f44r:1162 f44v:1170 f45r:1181 f45v:1193 f46r:1210 f46v:1221 f47v:1247 f48r:1262 f49r:1284 f49v:1333 f50r:1359 f50v:1370 f51r:1382 f52r:1415 f53v:1446 f54r:1460 f57r:1559 f66v:1754 f87v:3683 f93v:3942 f94r:3953 f94v:3963 f95r2:3992 f96r:4028
+IT2a,all,first4,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykch,,75,f3v:93 f6v:182 f7r:187 f7v:199 f8r:221 f8v:230 f9r:255 f9v:267 f10r:277 f10v:286 f11r:293 f11v:301 f13r:308 f13v:318 f14r:331 f14v:345 f16r:383 f16v:398 f17r:417 f17v:430 f18r:447 f18v:465 f19r:476 f19v:487 f20v:524 f21v:547 f22r:561 f22v:565 f23r:588 f24v:641 f25r:645 f27r:686 f27v:695 f28r:708 f28v:715 f29r:725 f29v:742 f31r:783 f31v:791 f34r:855 f34v:878 f35v:899 f37r:953 f37v:961 f39r:1002 f39v:1015 f40r:1030 f40v:1054 f41r:1063 f42v:1107 f43v:1139 f44r:1156 f44v:1171 f45r:1183 f45v:1193 f46v:1221 f47r:1241 f49r:1300 f49v:1347 f50r:1361 f50v:1377 f51r:1387 f52v:1426 f53r:1441 f53v:1451 f55r:1490 f56r:1522 f56v:1544 f65v:1669 f66v:1762 f87r:3664 f93r:3912 f93v:3945 f95r1:3982 f95v1:4012
+IT2a,all,first4,P39,125,f36r,f102v2.14,4289,sarol,sarol,saro,,8,f6v:164 f20v:516 f33v:850 f34r:860 f39v:1024 f40r:1029 f40v:1057 f96v:4035
+IT2a,all,last4,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,arod,,12,f4v:130 f14v:346 f18r:447 f24r:607 f35v:910 f38r:984 f43r:1123 f43v:1138 f48r:1266 f50v:1379 f55r:1490 f95r2:3993
+IT2a,all,last4,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,dary,590,14,f9v:266 f18r:454 f23r:590 f23v:597 f26v:671 f29v:735 f32r:810 f34r:854 f43v:1140 f45r:1186 f48v:1282 f51v:1402 f55v:1510 f95r1:3986
+IT2a,all,last4,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,dard,,7,f14r:333 f14v:349 f18r:452 f18v:468 f22r:554 f34r:862 f46r:1213
+IT2a,all,last4,P11,111,f48v,f89v2.6,3822,chokam,chokam,okam,,20,f6v:175 f18v:464 f24v:629 f28r:709 f31v:797 f34v:877 f39r:1004 f40r:1031 f40v:1043 f43v:1141 f46r:1218 f48r:1268 f49v:1329 f50r:1360 f51r:1391 f52r:1417 f54v:1483 f57r:1559 f93v:3947 f95r2:3989
+IT2a,all,last4,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,karo,1045,26,f16v:401 f17v:432 f23r:587 f27v:696 f31v:796 f33r:838 f33v:849 f34r:867 f38r:984 f39v:1014 f40r:1030 f40v:1045 f43r:1126 f46v:1223 f48v:1276 f50r:1360 f50v:1375 f54v:1475 f55r:1491 f55v:1513 f66v:1763 f94r:3954 f95r1:3986 f95r2:3989 f95v2:4000 f95v1:4012
+IT2a,all,last4,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,oldy,,55,f2r:51 f4r:112 f4v:120 f7r:191 f7v:197 f8r:212 f9r:251 f9v:259 f10v:286 f11v:301 f13r:307 f14r:338 f17v:430 f18r:449 f19r:474 f20r:510 f20v:516 f22r:552 f22v:576 f23r:581 f25r:644 f27r:688 f28r:704 f30v:762 f32v:823 f33r:834 f33v:847 f34r:854 f35r:893 f36r:921 f37r:947 f37v:957 f38r:985 f40r:1032 f40v:1041 f43r:1133 f43v:1138 f44v:1167 f45r:1189 f45v:1203 f46r:1214 f46v:1222 f47r:1236 f48v:1279 f49r:1284 f50r:1360 f51r:1394 f51v:1399 f52r:1413 f53v:1458 f54r:1469 f54v:1476 f55v:1514 f93v:3948 f95r1:3984
+IT2a,all,last4,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,heol,912,48,f1v:41 f2v:67 f3r:77 f3v:93 f4r:105 f7v:199 f17v:426 f20v:517 f21r:532 f24r:606 f24v:633 f27r:687 f28r:705 f28v:717 f29r:728 f30r:751 f30v:765 f31r:779 f31v:798 f33v:848 f34r:868 f34v:875 f35v:912 f39r:1007 f41v:1076 f43r:1128 f44v:1168 f45r:1190 f45v:1195 f46r:1212 f49r:1294 f49v:1341 f51v:1410 f52v:1423 f54r:1460 f54v:1475 f55r:1496 f56v:1537 f87r:3668 f87v:3681 f90r1:3878 f90v2:3892 f90v1:3902 f93r:3918 f93v:3949 f95r2:3995 f96r:4020 f96v:4041
+IT2a,all,last4,P23,115,f87v,f89r2.16,3797,korain.y,korainy,ainy,3687,11,f2r:46 f13v:325 f16r:389 f17r:419 f23r:584 f43r:1127 f45r:1189 f46r:1217 f55v:1508 f87v:3687 f95v2:4003
+IT2a,all,last4,P24,116,f87r,f89r2.16,3797,korain.y,korainy,ainy,,11,f2r:46 f13v:325 f16r:389 f17r:419 f23r:584 f43r:1127 f45r:1189 f46r:1217 f55v:1508 f87v:3687 f95v2:4003
+IT2a,all,last4,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,3,f3r:83 f5r:134 f33v:851
+IT2a,all,last4,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,sasy,,0,
+IT2a,all,last4,P27,119,f44r,f99v.2,4102,otoldy,otoldy,oldy,,55,f2r:51 f4r:112 f4v:120 f7r:191 f7v:197 f8r:212 f9r:251 f9v:259 f10v:286 f11v:301 f13r:307 f14r:338 f17v:430 f18r:449 f19r:474 f20r:510 f20v:516 f22r:552 f22v:576 f23r:581 f25r:644 f27r:688 f28r:704 f30v:762 f32v:823 f33r:834 f33v:847 f34r:854 f35r:893 f36r:921 f37r:947 f37v:957 f38r:985 f40r:1032 f40v:1041 f43r:1133 f43v:1138 f44v:1167 f45r:1189 f45v:1203 f46r:1214 f46v:1222 f47r:1236 f48v:1279 f49r:1284 f50r:1360 f51r:1394 f51v:1399 f52r:1413 f53v:1458 f54r:1469 f54v:1476 f55v:1514 f93v:3948 f95r1:3984
+IT2a,all,last4,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,ekor,,1,f17v:428
+IT2a,all,last4,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,ekor,,1,f17v:428
+IT2a,all,last4,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,cfhy,,10,f10r:280 f11r:292 f22r:553 f31v:795 f32v:830 f52r:1412 f53r:1440 f57r:1563 f65v:1664 f96r:4028
+IT2a,all,last4,P32,123,f13v,f100v.3,4176,opchor,opchor,chor,324,100,f1v:43 f2r:47 f2v:60 f3r:70 f3v:91 f4r:105 f4v:120 f5v:142 f6r:149 f6v:165 f7r:186 f7v:202 f8r:207 f8v:230 f9r:251 f9v:258 f10r:271 f10v:289 f11r:297 f11v:302 f13r:307 f13v:324 f14r:331 f14v:343 f15r:354 f15v:369 f16r:382 f16v:396 f17r:412 f17v:423 f18r:449 f18v:467 f19r:473 f19v:492 f20r:502 f20v:523 f21r:528 f21v:543 f22r:553 f22v:566 f23r:582 f23v:596 f24r:606 f24v:632 f25r:645 f25v:652 f27r:684 f27v:695 f28r:705 f28v:715 f29r:726 f29v:735 f30r:749 f30v:762 f32r:803 f32v:825 f33v:850 f34r:866 f34v:877 f35r:886 f35v:898 f36r:927 f36v:931 f37r:945 f37v:958 f38r:985 f38v:988 f39r:1009 f39v:1016 f42r:1090 f42v:1106 f43v:1147 f44r:1158 f44v:1167 f45r:1185 f45v:1194 f47r:1241 f47v:1248 f49r:1284 f49v:1323 f51v:1404 f52r:1416 f52v:1421 f53v:1449 f54r:1468 f54v:1476 f55r:1500 f56r:1517 f56v:1537 f66v:1759 f87r:3661 f87v:3684 f90r1:3872 f90r2:3882 f93r:3918 f94v:3967 f95r1:3984 f95r2:3990 f96r:4023 f96v:4040
+IT2a,all,last4,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,chdy,,40,f6v:173 f9r:252 f15r:358 f24v:641 f26r:667 f26v:671 f27v:700 f33r:834 f33v:843 f34r:860 f34v:870 f39r:998 f39v:1014 f40r:1031 f40v:1049 f41r:1063 f41v:1074 f43r:1124 f43v:1139 f45v:1198 f46r:1209 f46v:1221 f47r:1235 f47v:1257 f48r:1262 f48v:1272 f50r:1359 f50v:1370 f53r:1441 f55r:1490 f55v:1504 f56r:1520 f57r:1559 f66v:1756 f94r:3956 f94v:3966 f95r1:3976 f95r2:3988 f95v2:3998 f95v1:4007
+IT2a,all,last4,P39,125,f36r,f102v2.14,4289,sarol,sarol,arol,,22,f5r:134 f6r:159 f17v:430 f23r:585 f23v:601 f24v:633 f34r:860 f39r:1011 f39v:1015 f40v:1045 f46r:1217 f46v:1222 f50r:1364 f55r:1491 f55v:1513 f87v:3688 f90v1:3897 f94r:3954 f95r1:3986 f95r2:3990 f95v2:4002 f95v1:4012
+IT2a,first2,full,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,koldarod,,0,
+IT2a,first2,full,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odalydary,,0,
+IT2a,first2,full,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opchdard,,0,
+IT2a,first2,full,P11,111,f48v,f89v2.6,3822,chokam,chokam,chokam,,0,
+IT2a,first2,full,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,chokaro,,0,
+IT2a,first2,full,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otoldy,,2,f37v:957 f44v:1167
+IT2a,first2,full,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,saloiinsheol,,0,
+IT2a,first2,full,P23,115,f87v,f89r2.16,3797,korain.y,korainy,korainy,,0,
+IT2a,first2,full,P24,116,f87r,f89r2.16,3797,korain.y,korainy,korainy,,0,
+IT2a,first2,full,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,1,f5r:134
+IT2a,first2,full,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tolsasy,,0,
+IT2a,first2,full,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otoldy,,2,f37v:957 f44v:1167
+IT2a,first2,full,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chorolekor,,0,
+IT2a,first2,full,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chorolekor,,0,
+IT2a,first2,full,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,sochorcfhy,,0,
+IT2a,first2,full,P32,123,f13v,f100v.3,4176,opchor,opchor,opchor,,4,f2v:60 f13r:307 f15v:369 f49r:1284
+IT2a,first2,full,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykchochdy,,0,
+IT2a,first2,full,P39,125,f36r,f102v2.14,4289,sarol,sarol,sarol,,0,
+IT2a,first2,drop2,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,koldar,,0,
+IT2a,first2,drop2,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odalyda,,0,
+IT2a,first2,drop2,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opchda,,1,f66v:1754
+IT2a,first2,drop2,P11,111,f48v,f89v2.6,3822,chokam,chokam,chok,,8,f2v:61 f11r:293 f14r:330 f16v:397 f29r:725 f35r:883 f47r:1236 f56r:1518
+IT2a,first2,drop2,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,choka,,1,f35r:883
+IT2a,first2,drop2,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otol,,17,f5r:135 f6r:150 f8v:229 f13v:318 f20r:503 f20v:517 f23v:593 f24v:628 f31v:790 f37v:957 f38v:988 f42v:1107 f44r:1155 f44v:1167 f55v:1504 f90v1:3897 f93r:3909
+IT2a,first2,drop2,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,saloiinshe,,0,
+IT2a,first2,drop2,P23,115,f87v,f89r2.16,3797,korain.y,korainy,korai,,0,
+IT2a,first2,drop2,P24,116,f87r,f89r2.16,3797,korain.y,korainy,korai,,0,
+IT2a,first2,drop2,P25,117,f51r,f99r.20,4067,oaro,oaro,oa,,22,f3v:90 f5r:134 f6r:149 f6v:164 f9v:259 f11r:292 f13v:318 f18r:447 f18v:463 f23r:582 f23v:593 f27r:682 f32v:822 f35v:898 f36v:930 f41r:1062 f44r:1155 f55v:1505 f87r:3657 f93r:3909 f94r:3953 f96v:4034
+IT2a,first2,drop2,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tolsa,,0,
+IT2a,first2,drop2,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otol,1155,17,f5r:135 f6r:150 f8v:229 f13v:318 f20r:503 f20v:517 f23v:593 f24v:628 f31v:790 f37v:957 f38v:988 f42v:1107 f44r:1155 f44v:1167 f55v:1504 f90v1:3897 f93r:3909
+IT2a,first2,drop2,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chorolek,,0,
+IT2a,first2,drop2,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chorolek,,0,
+IT2a,first2,drop2,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,sochorcf,,0,
+IT2a,first2,drop2,P32,123,f13v,f100v.3,4176,opchor,opchor,opch,,38,f2v:60 f4v:119 f6r:149 f7r:186 f7v:197 f8v:229 f9v:258 f10r:271 f10v:284 f13r:307 f15v:369 f16r:382 f19v:487 f20v:516 f21r:528 f22r:550 f23v:593 f24r:606 f25v:652 f28r:704 f34v:870 f38v:988 f40r:1029 f45r:1181 f45v:1193 f46v:1221 f47v:1247 f48r:1262 f49r:1284 f50r:1359 f50v:1370 f51r:1382 f53v:1446 f54r:1460 f66v:1754 f93v:3942 f94r:3953 f94v:3963
+IT2a,first2,drop2,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykchoch,,0,
+IT2a,first2,drop2,P39,125,f36r,f102v2.14,4289,sarol,sarol,sar,,11,f6v:164 f8v:230 f9r:247 f20v:516 f26v:672 f31v:790 f40r:1029 f47v:1247 f54r:1461 f54v:1474 f96v:4034
+IT2a,first2,first4,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,kold,,2,f51v:1399 f52r:1413
+IT2a,first2,first4,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odal,,7,f4r:105 f13v:319 f17v:423 f54r:1460 f66v:1755 f87r:3657 f93r:3909
+IT2a,first2,first4,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opch,,38,f2v:60 f4v:119 f6r:149 f7r:186 f7v:197 f8v:229 f9v:258 f10r:271 f10v:284 f13r:307 f15v:369 f16r:382 f19v:487 f20v:516 f21r:528 f22r:550 f23v:593 f24r:606 f25v:652 f28r:704 f34v:870 f38v:988 f40r:1029 f45r:1181 f45v:1193 f46v:1221 f47v:1247 f48r:1262 f49r:1284 f50r:1359 f50v:1370 f51r:1382 f53v:1446 f54r:1460 f66v:1754 f93v:3942 f94r:3953 f94v:3963
+IT2a,first2,first4,P11,111,f48v,f89v2.6,3822,chokam,chokam,chok,,8,f2v:61 f11r:293 f14r:330 f16v:397 f29r:725 f35r:883 f47r:1236 f56r:1518
+IT2a,first2,first4,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,chok,,8,f2v:61 f11r:293 f14r:330 f16v:397 f29r:725 f35r:883 f47r:1236 f56r:1518
+IT2a,first2,first4,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otol,,17,f5r:135 f6r:150 f8v:229 f13v:318 f20r:503 f20v:517 f23v:593 f24v:628 f31v:790 f37v:957 f38v:988 f42v:1107 f44r:1155 f44v:1167 f55v:1504 f90v1:3897 f93r:3909
+IT2a,first2,first4,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,salo,,1,f50r:1360
+IT2a,first2,first4,P23,115,f87v,f89r2.16,3797,korain.y,korainy,kora,,1,f45v:1193
+IT2a,first2,first4,P24,116,f87r,f89r2.16,3797,korain.y,korainy,kora,,1,f45v:1193
+IT2a,first2,first4,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,1,f5r:134
+IT2a,first2,first4,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tols,,5,f6r:150 f15r:353 f44v:1167 f90v1:3897 f93r:3909
+IT2a,first2,first4,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otol,1155,17,f5r:135 f6r:150 f8v:229 f13v:318 f20r:503 f20v:517 f23v:593 f24v:628 f31v:790 f37v:957 f38v:988 f42v:1107 f44r:1155 f44v:1167 f55v:1504 f90v1:3897 f93r:3909
+IT2a,first2,first4,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chor,,49,f2r:47 f2v:60 f3r:70 f3v:91 f4r:105 f4v:120 f5v:142 f6r:149 f6v:165 f7r:186 f8r:207 f8v:230 f9v:258 f10r:271 f13r:307 f14v:343 f15r:354 f15v:369 f16r:382 f16v:396 f17v:423 f19r:473 f20r:502 f21r:528 f23r:582 f24r:606 f25r:645 f25v:652 f27v:695 f28r:705 f28v:715 f29v:735 f30v:762 f32r:803 f35v:898 f36v:931 f37r:945 f37v:958 f38v:988 f42v:1106 f44v:1167 f45v:1194 f47v:1248 f49r:1284 f52v:1421 f56r:1517 f56v:1537 f90r1:3872 f90r2:3882
+IT2a,first2,first4,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chor,,49,f2r:47 f2v:60 f3r:70 f3v:91 f4r:105 f4v:120 f5v:142 f6r:149 f6v:165 f7r:186 f8r:207 f8v:230 f9v:258 f10r:271 f13r:307 f14v:343 f15r:354 f15v:369 f16r:382 f16v:396 f17v:423 f19r:473 f20r:502 f21r:528 f23r:582 f24r:606 f25r:645 f25v:652 f27v:695 f28r:705 f28v:715 f29v:735 f30v:762 f32r:803 f35v:898 f36v:931 f37r:945 f37v:958 f38v:988 f42v:1106 f44v:1167 f45v:1194 f47v:1248 f49r:1284 f52v:1421 f56r:1517 f56v:1537 f90r1:3872 f90r2:3882
+IT2a,first2,first4,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,soch,,0,
+IT2a,first2,first4,P32,123,f13v,f100v.3,4176,opchor,opchor,opch,,38,f2v:60 f4v:119 f6r:149 f7r:186 f7v:197 f8v:229 f9v:258 f10r:271 f10v:284 f13r:307 f15v:369 f16r:382 f19v:487 f20v:516 f21r:528 f22r:550 f23v:593 f24r:606 f25v:652 f28r:704 f34v:870 f38v:988 f40r:1029 f45r:1181 f45v:1193 f46v:1221 f47v:1247 f48r:1262 f49r:1284 f50r:1359 f50v:1370 f51r:1382 f53v:1446 f54r:1460 f66v:1754 f93v:3942 f94r:3953 f94v:3963
+IT2a,first2,first4,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykch,,25,f7r:187 f8v:230 f11r:293 f11v:301 f13r:308 f13v:318 f16r:383 f18r:447 f19v:487 f22v:565 f25r:645 f27v:695 f28v:715 f29r:725 f31v:791 f34r:855 f35v:899 f39v:1015 f40r:1030 f42v:1107 f43v:1139 f44r:1156 f45v:1193 f46v:1221 f55r:1490
+IT2a,first2,first4,P39,125,f36r,f102v2.14,4289,sarol,sarol,saro,,4,f6v:164 f20v:516 f40r:1029 f96v:4035
+IT2a,first2,last4,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,arod,,5,f18r:447 f24r:607 f43r:1123 f43v:1138 f55r:1490
+IT2a,first2,last4,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,dary,,3,f26v:671 f29v:735 f34r:854
+IT2a,first2,last4,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,dard,,0,
+IT2a,first2,last4,P11,111,f48v,f89v2.6,3822,chokam,chokam,okam,,2,f50r:1360 f95r2:3989
+IT2a,first2,last4,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,karo,,7,f27v:696 f39v:1014 f40r:1030 f50r:1360 f55r:1491 f94r:3954 f95r2:3989
+IT2a,first2,last4,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,oldy,,25,f4v:120 f7v:197 f9v:259 f11v:301 f13r:307 f19r:474 f20v:516 f23r:581 f25r:644 f28r:704 f30v:762 f32v:823 f33r:834 f34r:854 f36r:921 f37v:957 f40v:1041 f43v:1138 f44v:1167 f46v:1222 f47r:1236 f49r:1284 f50r:1360 f51v:1399 f52r:1413
+IT2a,first2,last4,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,heol,,8,f4r:105 f20v:517 f24r:606 f28r:705 f44v:1168 f54r:1460 f56v:1537 f96r:4020
+IT2a,first2,last4,P23,115,f87v,f89r2.16,3797,korain.y,korainy,ainy,,1,f2r:46
+IT2a,first2,last4,P24,116,f87r,f89r2.16,3797,korain.y,korainy,ainy,,1,f2r:46
+IT2a,first2,last4,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,1,f5r:134
+IT2a,first2,last4,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,sasy,,0,
+IT2a,first2,last4,P27,119,f44r,f99v.2,4102,otoldy,otoldy,oldy,,25,f4v:120 f7v:197 f9v:259 f11v:301 f13r:307 f19r:474 f20v:516 f23r:581 f25r:644 f28r:704 f30v:762 f32v:823 f33r:834 f34r:854 f36r:921 f37v:957 f40v:1041 f43v:1138 f44v:1167 f46v:1222 f47r:1236 f49r:1284 f50r:1360 f51v:1399 f52r:1413
+IT2a,first2,last4,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,ekor,,0,
+IT2a,first2,last4,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,ekor,,0,
+IT2a,first2,last4,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,cfhy,,3,f11r:292 f52r:1412 f65v:1664
+IT2a,first2,last4,P32,123,f13v,f100v.3,4176,opchor,opchor,chor,,49,f2r:47 f2v:60 f3r:70 f3v:91 f4r:105 f4v:120 f5v:142 f6r:149 f6v:165 f7r:186 f8r:207 f8v:230 f9v:258 f10r:271 f13r:307 f14v:343 f15r:354 f15v:369 f16r:382 f16v:396 f17v:423 f19r:473 f20r:502 f21r:528 f23r:582 f24r:606 f25r:645 f25v:652 f27v:695 f28r:705 f28v:715 f29v:735 f30v:762 f32r:803 f35v:898 f36v:931 f37r:945 f37v:958 f38v:988 f42v:1106 f44v:1167 f45v:1194 f47v:1248 f49r:1284 f52v:1421 f56r:1517 f56v:1537 f90r1:3872 f90r2:3882
+IT2a,first2,last4,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,chdy,,21,f26v:671 f33r:834 f33v:843 f34v:870 f39r:998 f39v:1014 f41v:1074 f43r:1124 f43v:1139 f46v:1221 f47r:1235 f48r:1262 f48v:1272 f50r:1359 f50v:1370 f55r:1490 f55v:1504 f95r1:3976 f95r2:3988 f95v2:3998 f95v1:4007
+IT2a,first2,last4,P39,125,f36r,f102v2.14,4289,sarol,sarol,arol,,6,f5r:134 f39v:1015 f46v:1222 f55r:1491 f90v1:3897 f94r:3954
+IT2a,later,full,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,koldarod,,0,
+IT2a,later,full,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odalydary,,0,
+IT2a,later,full,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opchdard,,0,
+IT2a,later,full,P11,111,f48v,f89v2.6,3822,chokam,chokam,chokam,,2,f49v:1329 f52r:1417
+IT2a,later,full,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,chokaro,,0,
+IT2a,later,full,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otoldy,,4,f22r:560 f28r:710 f48v:1280 f53v:1458
+IT2a,later,full,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,saloiinsheol,,0,
+IT2a,later,full,P23,115,f87v,f89r2.16,3797,korain.y,korainy,korainy,,0,
+IT2a,later,full,P24,116,f87r,f89r2.16,3797,korain.y,korainy,korainy,,0,
+IT2a,later,full,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,2,f3r:83 f33v:851
+IT2a,later,full,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tolsasy,,0,
+IT2a,later,full,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otoldy,,4,f22r:560 f28r:710 f48v:1280 f53v:1458
+IT2a,later,full,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chorolekor,,0,
+IT2a,later,full,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chorolekor,,0,
+IT2a,later,full,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,sochorcfhy,,0,
+IT2a,later,full,P32,123,f13v,f100v.3,4176,opchor,opchor,opchor,,4,f3r:86 f17r:416 f36v:932 f45r:1185
+IT2a,later,full,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykchochdy,,0,
+IT2a,later,full,P39,125,f36r,f102v2.14,4289,sarol,sarol,sarol,,2,f34r:860 f39v:1024
+IT2a,later,drop2,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,koldar,468,2,f18v:468 f43v:1152
+IT2a,later,drop2,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odalyda,,2,f36r:928 f56r:1521
+IT2a,later,drop2,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opchda,,0,
+IT2a,later,drop2,P11,111,f48v,f89v2.6,3822,chokam,chokam,chok,,60,f1v:38 f2r:49 f2v:66 f4v:128 f6r:151 f7v:205 f8r:222 f8v:237 f9r:250 f14r:339 f14v:348 f15r:366 f15v:372 f16r:384 f18r:457 f19r:479 f19v:498 f20r:506 f21r:534 f22r:555 f24v:638 f25v:654 f27v:697 f28r:707 f29r:729 f29v:740 f30r:751 f30v:763 f31v:797 f32r:818 f32v:826 f35r:888 f35v:902 f38r:983 f38v:995 f42r:1093 f42v:1110 f43r:1136 f44r:1164 f44v:1177 f45v:1199 f46r:1216 f47r:1238 f47v:1258 f49r:1302 f49v:1317 f50v:1376 f51r:1387 f52r:1417 f53r:1438 f54r:1464 f56r:1519 f56v:1542 f65v:1668 f66v:1758 f87r:3663 f90r1:3878 f93r:3930 f94r:3958 f96r:4023
+IT2a,later,drop2,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,choka,,14,f2r:49 f6r:159 f8v:241 f38v:995 f42r:1093 f47r:1238 f49r:1302 f49v:1329 f51r:1387 f52r:1417 f53r:1438 f56v:1545 f66v:1758 f93r:3930
+IT2a,later,drop2,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otol,,48,f3r:86 f4v:129 f5v:145 f8r:218 f9r:253 f9v:261 f10r:278 f11r:297 f14r:333 f16r:389 f16v:399 f19v:489 f20r:505 f21r:530 f21v:543 f22r:560 f22v:576 f23v:601 f24v:639 f28r:707 f28v:717 f29v:741 f30v:768 f32r:808 f34r:856 f36r:926 f37r:949 f37v:961 f42r:1091 f42v:1108 f43r:1133 f44r:1157 f44v:1169 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f56r:1530 f87v:3682 f93r:3912 f95r2:3994
+IT2a,later,drop2,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,saloiinshe,,0,
+IT2a,later,drop2,P23,115,f87v,f89r2.16,3797,korain.y,korainy,korai,,5,f4r:113 f9r:254 f33r:838 f43r:1136 f56v:1549
+IT2a,later,drop2,P24,116,f87r,f89r2.16,3797,korain.y,korainy,korai,,5,f4r:113 f9r:254 f33r:838 f43r:1136 f56v:1549
+IT2a,later,drop2,P25,117,f51r,f99r.20,4067,oaro,oaro,oa,1394,52,f1v:39 f3r:83 f3v:98 f4v:121 f5r:136 f6v:166 f7r:190 f8r:211 f9r:252 f13r:313 f13v:321 f16r:387 f16v:408 f17v:434 f20r:506 f20v:522 f21r:532 f23r:588 f23v:597 f24v:638 f26r:662 f29v:742 f30v:768 f31r:784 f31v:799 f32r:809 f33v:851 f35r:891 f35v:905 f38v:995 f40r:1039 f41r:1069 f41v:1079 f42v:1116 f43v:1151 f44r:1157 f44v:1171 f45r:1183 f45v:1200 f49v:1339 f50v:1373 f51r:1394 f53r:1438 f54r:1468 f54v:1483 f55r:1499 f55v:1513 f56r:1534 f87v:3686 f90v2:3892 f93r:3919 f96r:4022
+IT2a,later,drop2,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tolsa,,0,
+IT2a,later,drop2,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otol,1157,48,f3r:86 f4v:129 f5v:145 f8r:218 f9r:253 f9v:261 f10r:278 f11r:297 f14r:333 f16r:389 f16v:399 f19v:489 f20r:505 f21r:530 f21v:543 f22r:560 f22v:576 f23v:601 f24v:639 f28r:707 f28v:717 f29v:741 f30v:768 f32r:808 f34r:856 f36r:926 f37r:949 f37v:961 f42r:1091 f42v:1108 f43r:1133 f44r:1157 f44v:1169 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f56r:1530 f87v:3682 f93r:3912 f95r2:3994
+IT2a,later,drop2,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chorolek,,0,
+IT2a,later,drop2,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chorolek,,0,
+IT2a,later,drop2,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,sochorcf,,0,
+IT2a,later,drop2,P32,123,f13v,f100v.3,4176,opchor,opchor,opch,,28,f3r:86 f8r:215 f13r:311 f16r:386 f17r:416 f17v:439 f20r:506 f21r:535 f22r:559 f26v:675 f30r:750 f31v:795 f36v:932 f39r:1002 f39v:1018 f43r:1129 f44r:1162 f44v:1170 f45r:1185 f46r:1210 f48r:1264 f49v:1333 f52r:1415 f57r:1559 f87v:3683 f94v:3968 f95r2:3992 f96r:4028
+IT2a,later,drop2,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykchoch,,0,
+IT2a,later,drop2,P39,125,f36r,f102v2.14,4289,sarol,sarol,sar,,25,f17v:439 f18v:467 f23v:598 f24r:616 f26v:675 f33v:850 f34r:858 f35v:907 f39v:1024 f40v:1047 f42v:1109 f43r:1126 f46r:1211 f46v:1225 f47v:1251 f51r:1388 f52v:1425 f54r:1464 f57r:1562 f66v:1756 f87v:3686 f90r1:3873 f90r2:3883 f93v:3950 f96v:4044
+IT2a,later,first4,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,kold,468,28,f1v:41 f3r:84 f6v:183 f7r:191 f15r:367 f17v:432 f18v:468 f20r:510 f22r:552 f22v:571 f23r:584 f23v:598 f28r:711 f35r:893 f35v:904 f36r:926 f37r:954 f37v:976 f40r:1032 f42v:1109 f43v:1152 f45r:1189 f53v:1449 f54r:1469 f54v:1475 f57r:1560 f93v:3948 f95r1:3984
+IT2a,later,first4,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,odal,590,37,f3r:85 f3v:95 f4r:114 f6v:172 f14r:340 f20r:504 f23r:590 f24v:639 f34r:862 f35r:894 f36r:928 f39r:1005 f39v:1017 f42v:1113 f45v:1200 f47v:1254 f48r:1264 f48v:1278 f49v:1333 f50r:1365 f51r:1390 f51v:1401 f52r:1417 f53v:1454 f54r:1471 f54v:1481 f56r:1521 f57r:1559 f66v:1757 f87r:3663 f87v:3684 f90v1:3903 f93r:3911 f94r:3955 f95r2:3993 f96r:4022 f96v:4040
+IT2a,later,first4,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,opch,,28,f3r:86 f8r:215 f13r:311 f16r:386 f17r:416 f17v:439 f20r:506 f21r:535 f22r:559 f26v:675 f30r:750 f31v:795 f36v:932 f39r:1002 f39v:1018 f43r:1129 f44r:1162 f44v:1170 f45r:1185 f46r:1210 f48r:1264 f49v:1333 f52r:1415 f57r:1559 f87v:3683 f94v:3968 f95r2:3992 f96r:4028
+IT2a,later,first4,P11,111,f48v,f89v2.6,3822,chokam,chokam,chok,,60,f1v:38 f2r:49 f2v:66 f4v:128 f6r:151 f7v:205 f8r:222 f8v:237 f9r:250 f14r:339 f14v:348 f15r:366 f15v:372 f16r:384 f18r:457 f19r:479 f19v:498 f20r:506 f21r:534 f22r:555 f24v:638 f25v:654 f27v:697 f28r:707 f29r:729 f29v:740 f30r:751 f30v:763 f31v:797 f32r:818 f32v:826 f35r:888 f35v:902 f38r:983 f38v:995 f42r:1093 f42v:1110 f43r:1136 f44r:1164 f44v:1177 f45v:1199 f46r:1216 f47r:1238 f47v:1258 f49r:1302 f49v:1317 f50v:1376 f51r:1387 f52r:1417 f53r:1438 f54r:1464 f56r:1519 f56v:1542 f65v:1668 f66v:1758 f87r:3663 f90r1:3878 f93r:3930 f94r:3958 f96r:4023
+IT2a,later,first4,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,chok,,60,f1v:38 f2r:49 f2v:66 f4v:128 f6r:151 f7v:205 f8r:222 f8v:237 f9r:250 f14r:339 f14v:348 f15r:366 f15v:372 f16r:384 f18r:457 f19r:479 f19v:498 f20r:506 f21r:534 f22r:555 f24v:638 f25v:654 f27v:697 f28r:707 f29r:729 f29v:740 f30r:751 f30v:763 f31v:797 f32r:818 f32v:826 f35r:888 f35v:902 f38r:983 f38v:995 f42r:1093 f42v:1110 f43r:1136 f44r:1164 f44v:1177 f45v:1199 f46r:1216 f47r:1238 f47v:1258 f49r:1302 f49v:1317 f50v:1376 f51r:1387 f52r:1417 f53r:1438 f54r:1464 f56r:1519 f56v:1542 f65v:1668 f66v:1758 f87r:3663 f90r1:3878 f93r:3930 f94r:3958 f96r:4023
+IT2a,later,first4,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,otol,,48,f3r:86 f4v:129 f5v:145 f8r:218 f9r:253 f9v:261 f10r:278 f11r:297 f14r:333 f16r:389 f16v:399 f19v:489 f20r:505 f21r:530 f21v:543 f22r:560 f22v:576 f23v:601 f24v:639 f28r:707 f28v:717 f29v:741 f30v:768 f32r:808 f34r:856 f36r:926 f37r:949 f37v:961 f42r:1091 f42v:1108 f43r:1133 f44r:1157 f44v:1169 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f56r:1530 f87v:3682 f93r:3912 f95r2:3994
+IT2a,later,first4,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,salo,,2,f48r:1268 f95v2:4004
+IT2a,later,first4,P23,115,f87v,f89r2.16,3797,korain.y,korainy,kora,,11,f4r:113 f9r:254 f19r:476 f25v:657 f31v:796 f33r:838 f34r:865 f43r:1136 f49v:1355 f54r:1465 f56v:1549
+IT2a,later,first4,P24,116,f87r,f89r2.16,3797,korain.y,korainy,kora,,11,f4r:113 f9r:254 f19r:476 f25v:657 f31v:796 f33r:838 f34r:865 f43r:1136 f49v:1355 f54r:1465 f56v:1549
+IT2a,later,first4,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,2,f3r:83 f33v:851
+IT2a,later,first4,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,tols,,11,f20v:518 f21r:530 f28v:717 f29v:741 f31r:782 f42r:1098 f47v:1250 f52v:1423 f90v2:3894 f93r:3912 f96r:4024
+IT2a,later,first4,P27,119,f44r,f99v.2,4102,otoldy,otoldy,otol,1157,48,f3r:86 f4v:129 f5v:145 f8r:218 f9r:253 f9v:261 f10r:278 f11r:297 f14r:333 f16r:389 f16v:399 f19v:489 f20r:505 f21r:530 f21v:543 f22r:560 f22v:576 f23v:601 f24v:639 f28r:707 f28v:717 f29v:741 f30v:768 f32r:808 f34r:856 f36r:926 f37r:949 f37v:961 f42r:1091 f42v:1108 f43r:1133 f44r:1157 f44v:1169 f45v:1195 f47v:1250 f48r:1267 f48v:1279 f49r:1297 f49v:1331 f51v:1404 f53r:1440 f53v:1458 f54r:1462 f55r:1502 f56r:1530 f87v:3682 f93r:3912 f95r2:3994
+IT2a,later,first4,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,chor,877,97,f1v:43 f2r:48 f2v:62 f3r:71 f3v:96 f4r:110 f4v:125 f5v:144 f6r:157 f6v:171 f7r:191 f7v:202 f8r:209 f8v:231 f9r:251 f9v:260 f10r:274 f10v:289 f11r:297 f11v:302 f13r:309 f13v:324 f14r:331 f14v:347 f15r:363 f15v:373 f16r:386 f16v:400 f17r:412 f17v:426 f18r:449 f18v:467 f19r:476 f19v:492 f20r:507 f20v:523 f21r:531 f21v:543 f22r:553 f22v:566 f23r:584 f23v:596 f24r:610 f24v:632 f25v:654 f27r:684 f28r:708 f28v:716 f29r:726 f29v:739 f30r:749 f30v:764 f32r:804 f32v:825 f33v:850 f34r:866 f34v:877 f35r:886 f35v:900 f36r:927 f36v:932 f37r:949 f37v:961 f38r:985 f39r:1009 f39v:1016 f42r:1090 f42v:1115 f43v:1147 f44r:1158 f44v:1169 f45r:1185 f45v:1201 f47r:1241 f47v:1251 f49r:1286 f49v:1323 f51v:1404 f52r:1416 f52v:1423 f53v:1449 f54r:1468 f54v:1476 f55r:1500 f56r:1520 f56v:1542 f66v:1759 f87r:3661 f87v:3684 f90r1:3874 f90r2:3885 f93r:3918 f94v:3967 f95r1:3984 f95r2:3990 f96r:4023 f96v:4040
+IT2a,later,first4,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,chor,,97,f1v:43 f2r:48 f2v:62 f3r:71 f3v:96 f4r:110 f4v:125 f5v:144 f6r:157 f6v:171 f7r:191 f7v:202 f8r:209 f8v:231 f9r:251 f9v:260 f10r:274 f10v:289 f11r:297 f11v:302 f13r:309 f13v:324 f14r:331 f14v:347 f15r:363 f15v:373 f16r:386 f16v:400 f17r:412 f17v:426 f18r:449 f18v:467 f19r:476 f19v:492 f20r:507 f20v:523 f21r:531 f21v:543 f22r:553 f22v:566 f23r:584 f23v:596 f24r:610 f24v:632 f25v:654 f27r:684 f28r:708 f28v:716 f29r:726 f29v:739 f30r:749 f30v:764 f32r:804 f32v:825 f33v:850 f34r:866 f34v:877 f35r:886 f35v:900 f36r:927 f36v:932 f37r:949 f37v:961 f38r:985 f39r:1009 f39v:1016 f42r:1090 f42v:1115 f43v:1147 f44r:1158 f44v:1169 f45r:1185 f45v:1201 f47r:1241 f47v:1251 f49r:1286 f49v:1323 f51v:1404 f52r:1416 f52v:1423 f53v:1449 f54r:1468 f54v:1476 f55r:1500 f56r:1520 f56v:1542 f66v:1759 f87r:3661 f87v:3684 f90r1:3874 f90r2:3885 f93r:3918 f94v:3967 f95r1:3984 f95r2:3990 f96r:4023 f96v:4040
+IT2a,later,first4,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,soch,,5,f1v:38 f25v:658 f43v:1145 f47r:1240 f90r1:3876
+IT2a,later,first4,P32,123,f13v,f100v.3,4176,opchor,opchor,opch,,28,f3r:86 f8r:215 f13r:311 f16r:386 f17r:416 f17v:439 f20r:506 f21r:535 f22r:559 f26v:675 f30r:750 f31v:795 f36v:932 f39r:1002 f39v:1018 f43r:1129 f44r:1162 f44v:1170 f45r:1185 f46r:1210 f48r:1264 f49v:1333 f52r:1415 f57r:1559 f87v:3683 f94v:3968 f95r2:3992 f96r:4028
+IT2a,later,first4,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,ykch,,66,f3v:93 f6v:182 f7r:189 f7v:199 f8r:221 f8v:238 f9r:255 f9v:267 f10r:277 f10v:286 f11r:295 f11v:302 f13r:309 f13v:327 f14r:331 f14v:345 f16r:386 f16v:398 f17r:417 f17v:430 f18r:450 f18v:465 f19r:476 f19v:492 f20v:524 f21v:547 f22r:561 f22v:566 f23r:588 f24v:641 f27r:686 f27v:697 f28r:708 f29r:726 f29v:742 f31r:783 f34r:860 f34v:878 f37r:953 f37v:961 f39r:1002 f40v:1054 f41r:1063 f42v:1109 f44r:1158 f44v:1171 f45r:1183 f45v:1200 f47r:1241 f49r:1300 f49v:1347 f50r:1361 f50v:1377 f51r:1387 f52v:1426 f53r:1441 f53v:1451 f56r:1522 f56v:1544 f65v:1669 f66v:1762 f87r:3664 f93r:3912 f93v:3945 f95r1:3982 f95v1:4012
+IT2a,later,first4,P39,125,f36r,f102v2.14,4289,sarol,sarol,saro,,5,f33v:850 f34r:860 f39v:1024 f40v:1057 f96v:4044
+IT2a,later,last4,P05,108,f18v,f102r2.21,4273,koldarod,koldarod,arod,,9,f4v:130 f14v:346 f35v:910 f38r:984 f43v:1152 f48r:1266 f50v:1379 f55r:1493 f95r2:3993
+IT2a,later,last4,P06,109,f23r,f102r2.22,4274,odalydary,odalydary,dary,590,11,f9v:266 f18r:454 f23r:590 f23v:597 f32r:810 f43v:1140 f45r:1186 f48v:1282 f51v:1402 f55v:1510 f95r1:3986
+IT2a,later,last4,P09,110,f19r,f102v1.18,4332,opchdard,opchdard,dard,,7,f14r:333 f14v:349 f18r:452 f18v:468 f22r:554 f34r:862 f46r:1213
+IT2a,later,last4,P11,111,f48v,f89v2.6,3822,chokam,chokam,okam,,18,f6v:175 f18v:464 f24v:629 f28r:709 f31v:797 f34v:877 f39r:1004 f40r:1031 f40v:1043 f43v:1141 f46r:1218 f48r:1268 f49v:1329 f51r:1391 f52r:1417 f54v:1483 f57r:1559 f93v:3947
+IT2a,later,last4,P13,112,f40v,f89v2.4,3820,chokaro,chokaro,karo,1045,25,f16v:401 f17v:432 f23r:587 f31v:796 f33r:838 f33v:849 f34r:867 f38r:984 f39v:1023 f40r:1031 f40v:1045 f43r:1126 f46v:1223 f48v:1276 f50r:1366 f50v:1375 f54v:1475 f55r:1492 f55v:1513 f66v:1763 f94r:3957 f95r1:3986 f95r2:3990 f95v2:4000 f95v1:4012
+IT2a,later,last4,P18,113,f57r,f89r1.4,3757,otoldy,otoldy,oldy,,41,f2r:51 f4r:112 f7r:191 f7v:199 f8r:212 f9r:251 f9v:261 f10v:286 f11v:302 f13r:311 f14r:338 f17v:430 f18r:449 f19r:483 f20r:510 f22r:552 f22v:576 f23r:584 f27r:688 f28r:710 f30v:765 f33v:847 f35r:893 f36r:926 f37r:947 f38r:985 f40r:1032 f43r:1133 f44v:1173 f45r:1189 f45v:1203 f46r:1214 f48v:1279 f51r:1394 f52r:1414 f53v:1458 f54r:1469 f54v:1476 f55v:1514 f93v:3948 f95r1:3984
+IT2a,later,last4,P22,114,f35v,f89r2.4,3785,saloiin.sheol,saloiinsheol,heol,912,44,f1v:41 f2v:67 f3r:77 f3v:93 f7v:199 f17v:426 f21r:532 f24r:623 f24v:633 f27r:687 f28v:717 f29r:728 f30r:751 f30v:765 f31r:779 f31v:798 f33v:848 f34r:868 f34v:875 f35v:912 f39r:1007 f41v:1076 f43r:1128 f44v:1173 f45r:1190 f45v:1195 f46r:1212 f49r:1294 f49v:1341 f51v:1410 f52v:1423 f54r:1465 f54v:1475 f55r:1496 f87r:3668 f87v:3681 f90r1:3878 f90v2:3892 f90v1:3902 f93r:3918 f93v:3949 f95r2:3995 f96r:4025 f96v:4041
+IT2a,later,last4,P23,115,f87v,f89r2.16,3797,korain.y,korainy,ainy,3687,10,f13v:325 f16r:389 f17r:419 f23r:584 f43r:1127 f45r:1189 f46r:1217 f55v:1508 f87v:3687 f95v2:4003
+IT2a,later,last4,P24,116,f87r,f89r2.16,3797,korain.y,korainy,ainy,,10,f13v:325 f16r:389 f17r:419 f23r:584 f43r:1127 f45r:1189 f46r:1217 f55v:1508 f87v:3687 f95v2:4003
+IT2a,later,last4,P25,117,f51r,f99r.20,4067,oaro,oaro,oaro,,2,f3r:83 f33v:851
+IT2a,later,last4,P26,118,f96v,f99r.46,4093,tolsasy,tolsasy,sasy,,0,
+IT2a,later,last4,P27,119,f44r,f99v.2,4102,otoldy,otoldy,oldy,,41,f2r:51 f4r:112 f7r:191 f7v:199 f8r:212 f9r:251 f9v:261 f10v:286 f11v:302 f13r:311 f14r:338 f17v:430 f18r:449 f19r:483 f20r:510 f22r:552 f22v:576 f23r:584 f27r:688 f28r:710 f30v:765 f33v:847 f35r:893 f36r:926 f37r:947 f38r:985 f40r:1032 f43r:1133 f44v:1173 f45r:1189 f45v:1203 f46r:1214 f48v:1279 f51r:1394 f52r:1414 f53v:1458 f54r:1469 f54v:1476 f55v:1514 f93v:3948 f95r1:3984
+IT2a,later,last4,P28,120,f34v,f99v.28,4128,chor.olekor,chorolekor,ekor,,1,f17v:428
+IT2a,later,last4,P29,121,f90v1,f99v.28,4128,chor.olekor,chorolekor,ekor,,1,f17v:428
+IT2a,later,last4,P31,122,f96v,f100r.2,4147,sochorcfhy,sochorcfhy,cfhy,,7,f10r:280 f22r:553 f31v:795 f32v:830 f53r:1440 f57r:1563 f96r:4028
+IT2a,later,last4,P32,123,f13v,f100v.3,4176,opchor,opchor,chor,324,97,f1v:43 f2r:48 f2v:62 f3r:71 f3v:96 f4r:110 f4v:125 f5v:144 f6r:157 f6v:171 f7r:191 f7v:202 f8r:209 f8v:231 f9r:251 f9v:260 f10r:274 f10v:289 f11r:297 f11v:302 f13r:309 f13v:324 f14r:331 f14v:347 f15r:363 f15v:373 f16r:386 f16v:400 f17r:412 f17v:426 f18r:449 f18v:467 f19r:476 f19v:492 f20r:507 f20v:523 f21r:531 f21v:543 f22r:553 f22v:566 f23r:584 f23v:596 f24r:610 f24v:632 f25v:654 f27r:684 f28r:708 f28v:716 f29r:726 f29v:739 f30r:749 f30v:764 f32r:804 f32v:825 f33v:850 f34r:866 f34v:877 f35r:886 f35v:900 f36r:927 f36v:932 f37r:949 f37v:961 f38r:985 f39r:1009 f39v:1016 f42r:1090 f42v:1115 f43v:1147 f44r:1158 f44v:1169 f45r:1185 f45v:1201 f47r:1241 f47v:1251 f49r:1286 f49v:1323 f51v:1404 f52r:1416 f52v:1423 f53v:1449 f54r:1468 f54v:1476 f55r:1500 f56r:1520 f56v:1542 f66v:1759 f87r:3661 f87v:3684 f90r1:3874 f90r2:3885 f93r:3918 f94v:3967 f95r1:3984 f95r2:3990 f96r:4023 f96v:4040
+IT2a,later,last4,P33,124,f90v2,f100v.6,4179,ykchochdy,ykchochdy,chdy,,37,f6v:173 f9r:252 f15r:358 f24v:641 f26r:667 f26v:673 f27v:700 f33v:846 f34r:860 f34v:872 f39r:999 f39v:1023 f40r:1031 f40v:1049 f41r:1063 f43r:1126 f43v:1140 f45v:1198 f46r:1209 f46v:1225 f47r:1240 f47v:1257 f48v:1275 f50r:1361 f50v:1373 f53r:1441 f55r:1492 f55v:1510 f56r:1520 f57r:1559 f66v:1756 f94r:3956 f94v:3966 f95r1:3981 f95r2:3992 f95v2:4004 f95v1:4009
+IT2a,later,last4,P39,125,f36r,f102v2.14,4289,sarol,sarol,arol,,18,f6r:159 f17v:430 f23r:585 f23v:601 f24v:633 f34r:860 f39r:1011 f39v:1024 f40v:1045 f46r:1217 f50r:1364 f55v:1513 f87v:3688 f94r:3957 f95r1:3986 f95r2:3990 f95v2:4002 f95v1:4012

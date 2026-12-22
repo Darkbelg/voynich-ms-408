@@ -1,0 +1,9 @@
+# Visual comparison, reader 1
+
+Viewed A through D in order, disregarding writing. Approximate pixel coordinates in the supplied images, from upper left.
+
+**[A](blind/A.png)** (980 × 1282). Several staggered rows of small blue forms, many with scalloped outlines, make a broad arch (410–770, 125–280). A fine line from the low right tip near (750, 273) runs down-left to a green notch near (662, 343). Other lines show through gaps near (545, 375) and below the green crosspiece near (560, 440). The inner lines fade around y = 470 between two longer outlines. The array narrows downward, but I cannot trace the individual lines through the leaves to a common point or to separate junctions. Large green blades on both sides divide into radiating fingers with rounded teeth, especially near (340, 650). Several pale stalks approach the base. Below a crossing near (555, 862) are two large red-brown swellings, each with a smaller swelling and curved tail, and a thin line at left.
+
+**[B](blind/B.jpg), [C](blind/C.jpg), [D](blind/D.jpg)** share a more specific arrangement. A compact, upright cluster sits between two sprays of long pointed shapes near (245, 65), (210, 65), (295, 105) respectively. Small toothed leaves flank a single shaft below. Larger pointed, toothed blades spread on curved stalks from near (240, 505), (220, 330), (300, 285), including an extra blade high on the right. The base splits into several thick arms with fine branching ends near (238, 580), (223, 440), (302, 345). B has a much longer bare shaft and C much more crowded blades. D's fine root branches are clearest toward the tips.
+
+The repeated order and asymmetry support a shared layout in B–D. A also spreads outward at the top, but its blue forms extend across the whole fan. I see no corresponding pair of pointed sprays or matching base. Layout alone cannot establish copying or identity.

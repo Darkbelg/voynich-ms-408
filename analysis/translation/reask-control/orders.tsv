@@ -1,0 +1,25 @@
+mode	region	stem	middle	12	21	11	22
+index	target scans	G64	specific	2	0	0	0
+index	target scans	G64	other	1	1	0	0
+index	target scans	other	specific	0	0	0	0
+index	target scans	other	other	0	0	0	0
+index	other bath	G64	specific	0	0	0	0
+index	other bath	G64	other	0	0	0	0
+index	other bath	other	specific	0	0	0	0
+index	other bath	other	other	1	0	9	3
+index	other sections	G64	specific	0	0	0	0
+index	other sections	G64	other	4	8	3	33
+index	other sections	other	specific	0	0	0	0
+index	other sections	other	other	2	2	5	25
+trial	target scans	G64	specific	2	0	0	0
+trial	target scans	G64	other	1	1	0	0
+trial	target scans	other	specific	0	0	0	0
+trial	target scans	other	other	0	0	0	0
+trial	other bath	G64	specific	0	0	0	0
+trial	other bath	G64	other	0	0	0	0
+trial	other bath	other	specific	0	0	0	0
+trial	other bath	other	other	1	0	9	3
+trial	other sections	G64	specific	0	0	0	0
+trial	other sections	G64	other	5	7	2	31
+trial	other sections	other	specific	0	0	0	0
+trial	other sections	other	other	2	2	5	24

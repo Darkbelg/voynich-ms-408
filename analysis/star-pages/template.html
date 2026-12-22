@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stars · Beinecke MS 408</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#272d29);font:15px/1.45 var(--font-sans,system-ui,sans-serif);--faint:var(--muted-foreground,#625d52);--line:var(--border,#d6cdbd);--accentInk:var(--foreground,#16554e)}[hidden]{display:none!important}
+main{max-width:1080px;margin:auto}body.offline{padding:26px 4%;background:#fbf8f2}small,.small,a{color:var(--faint);font-size:12px}a{text-underline-offset:3px}
+nav,.buttons,footer,.status,.open{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+select,button,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:var(--radius,7px);background:var(--card,#fffdf8);padding:8px 11px;cursor:pointer;min-width:0}
+select{font-size:14px;max-width:100%;flex:1}button:hover,select:hover{border-color:currentColor}button:disabled{opacity:.42;cursor:default}
+.status{justify-content:space-between;margin:9px 0 11px;letter-spacing:.03em}
+h1{font:normal clamp(23px,3vw,34px)/1.13 Georgia,serif;letter-spacing:-.02em;margin:4px 0 10px}
+#section{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--faint);font-weight:650}
+#review{display:grid;grid-template-columns:42% 1fr;gap:0 20px;align-items:start}
+#pictures,.pair{display:contents}.left{grid-column:1;grid-row:1/5;min-width:0;align-self:start;display:flex;justify-content:center}
+.framed{position:relative;line-height:0;max-width:100%;width:fit-content}.page,.close{cursor:zoom-in;display:block;max-width:100%;border-radius:4px}.page{max-height:465px;width:auto}.close{grid-column:2;grid-row:2;width:100%;object-fit:contain;max-height:244px}
+.mark{position:absolute;box-shadow:0 0 0 1px #fff9;border:2px solid #a13218;pointer-events:none}
+#heading{grid-column:2;grid-row:1}#argument{grid-column:2;grid-row:3}p{margin:11px 0}#idea{font:normal 18px/1.35 Georgia,serif;color:var(--accentInk)}
+#idea b{font:600 11px system-ui;letter-spacing:.09em;text-transform:uppercase;display:block;margin-bottom:4px;color:var(--faint)}
+.buttons{grid-column:2;grid-row:4}.buttons button{flex:1;font-size:14px;font-weight:600}.buttons #right{background:#145a50;color:white;border-color:#145a50}.buttons #wrong{background:#8c3928;color:white;border-color:#8c3928}
+.buttons button[aria-pressed=true]{outline:2px solid currentColor;outline-offset:2px;box-shadow:0 0 0 3px var(--foreground,#302e28)}
+footer{margin-top:13px;border-top:1px solid var(--line);padding-top:10px;justify-content:space-between}
+details{margin-top:8px;font-size:13px}summary{cursor:pointer}textarea{width:100%;height:88px;margin:6px 0;cursor:text}#zoom{position:relative;max-height:490px;overflow:auto}#zoom img{display:block;max-width:none;cursor:zoom-out;min-width:100%}#zoom button{position:sticky;left:8px;top:8px;float:left;margin-bottom:-55px;z-index:2}#zoom img{clear:both}
+@media(min-width:950px){.offline .page{max-height:630px}.offline .close{max-height:328px}.offline #idea{font-size:22px}.offline #review{gap:0 30px}}
+@media(max-width:570px){body.offline{padding:12px}#review{grid-template-columns:35% minmax(0,1fr);gap:0 10px}#heading{grid-column:1/3;grid-row:1}.left{grid-row:2;align-self:center}.page{max-height:220px}.close{align-self:center;max-height:220px}#argument,.buttons{grid-column:1/3}.buttons button{padding:9px 6px}#idea{font-size:17px}p{margin:8px 0}select{font-size:13px}nav button{padding:8px}footer{margin-top:10px}}
+</style></head>
+<body><main>
+<nav><button id="back" aria-label="Previous page">←</button><select id="jump" aria-label="Choose a page"></select><button id="forward" aria-label="Next page">→</button></nav>
+<div class="status small"><span id="position"></span><span id="progress"></span></div>
+<div id="review">
+<div id="pictures">PACKED_IMAGES</div>
+<div id="heading"><span id="section"></span><h1 id="title"></h1></div>
+<div id="argument" aria-live="polite"><p id="seen"></p><p id="idea"><b>My judgment</b><span id="claim"></span></p></div>
+<div class="buttons"><button id="right">Right</button><button id="wrong">Wrong</button><button id="skip">Skip</button></div>
+</div>
+<div id="zoom" hidden><button id="return">← Review</button><img id="large" alt="Enlarged detail"></div>
+<footer><span class="open"><a id="source" target="_blank" rel="noopener">Yale TIFF ↗</a><a id="file">Local TIFF</a><a id="notes" href="README.md">Notes</a></span><small id="hint">Select an image to enlarge it</small></footer>
+<details id="answers"><summary id="answerLabel">Your answers</summary><p id="explain"></p><textarea id="result" aria-label="Your answers to paste in chat" readonly></textarea><button id="select">Select answers</button> <button id="clear">Clear this verdict</button></details>
+</main><script>
+const data=PACKED_DATA,inline=INLINE_MODE,$=id=>document.getElementById(id);
+const pairs=Array.from(document.querySelectorAll('.pair')),key='beinecke408-stars-v1', labels={Text:'Opening passages',Wheel:'Diagrams',Zodiac:'Zodiac',Figures:'Figures',Foldout:'Nine-circle foldout',Margin:'Final text',Hub:'Comparison · Star-shaped hubs',Plant:'Comparison · Plants'};
+let index=0,marks={},saved=false;
+if(!inline){
+ document.body.className='offline';
+ try{const state=JSON.parse(localStorage.getItem(key)||'{}');marks=state.marks||{};index=data[state.index]?state.index:0}catch{}
+}else{$('file').hidden=$('notes').hidden=true}
+let group;
+data.forEach((v,j)=>{
+ if(!j||data[j-1].group!==v.group){group=document.createElement('optgroup');group.label=labels[v.group];$('jump').append(group)}
+ const opt=document.createElement('option');opt.value=j;group.append(opt);
+ const frame=pairs[j].querySelector('.framed'),[l,t,r,b]=v.panel;
+ for(const [x,y,u,z] of v.boxes){
+ const box=document.createElement('span');box.className='mark';box.style.cssText='left:'+100*(x-l)/(r-l)+'%;top:'+100*(y-t)/(b-t)+'%;width:'+100*(u-x)/(r-l)+'%;height:'+100*(z-y)/(b-t)+'%';frame.append(box)
+ }
+ for(const img of pairs[j].querySelectorAll('img')){
+ img.tabIndex=0;img.onclick=()=>{$('large').src=img.src;$('review').hidden=true;$('zoom').hidden=false;$('zoom').scrollTop=0;$('zoom').scrollLeft=0};
+ img.onkeydown=e=>{if(e.key==='Enter')img.click()}
+ }
+});
+function unzoom(){$('review').hidden=false;$('zoom').hidden=true}
+function show(next){
+ unzoom();pairs[index].hidden=true;index=next;pairs[index].hidden=false;
+ const v=data[index];$('jump').value=index;
+ for(let j=0;j<data.length;j++){let s=data[j];$('jump').options[j].textContent=(marks[s.key]==='right'?'✓ ':marks[s.key]==='wrong'?'✕ ':'')+s.key+'   f'+s.folio+'   ·   '+s.title}
+ $('position').textContent='MS 408   /   '+v.key+' of '+data.length;
+ $('section').textContent='f'+v.folio+'   ·   '+labels[v.group];
+ $('title').textContent=v.title;$('claim').textContent=v.opinion;$('seen').textContent=v.detail;
+ $('source').href=v.source;if(!inline)$('file').href=v.local;
+ $('back').disabled=index===0;$('forward').disabled=index===data.length-1;
+ for(const value of ['right','wrong'])$(value).setAttribute('aria-pressed',String(marks[v.key]===value));
+ $('clear').disabled=!marks[v.key];
+ const done=data.filter(d=>marks[d.key]);
+ $('progress').textContent=done.length+' judged · '+(data.length-done.length)+' open';
+ $('result').value=done.map(d=>d.key+' f'+d.folio+' '+marks[d.key]).join('\n');
+ if(!inline){try{localStorage.setItem(key,JSON.stringify({marks,index}));saved=true}catch{saved=false}}
+ $('answerLabel').textContent='Your answers ('+done.length+') · select to share';
+ $('explain').textContent=(saved?'Saved in this browser. ':'Kept only while this view stays open. ')+'Copy your answers into chat when ready. Nothing is sent automatically.';
+}
+function advance(){
+ const n=data.findIndex((v,j)=>j>index&&!marks[v.key]);
+ if(n>=0)show(n);else{const first=data.findIndex(v=>!marks[v.key]);if(first>=0)show(first);else{show(index);$('answers').open=true}}
+}
+for(const value of ['right','wrong'])$(value).onclick=()=>{marks[data[index].key]=value;advance()};
+$('skip').onclick=()=>show((index+1)%data.length);
+$('clear').onclick=()=>{delete marks[data[index].key];show(index)};
+$('jump').onchange=e=>show(Number(e.target.value));
+$('back').onclick=()=>show(index-1);$('forward').onclick=()=>show(index+1);
+$('select').onclick=()=>{$('result').focus();$('result').select()};
+$('return').onclick=$('large').onclick=unzoom;show(index);
+</script></body></html>

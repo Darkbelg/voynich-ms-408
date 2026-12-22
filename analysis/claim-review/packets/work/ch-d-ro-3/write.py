@@ -1,0 +1,66 @@
+import csv
+W='analysis/claim-review/packets/work/ch-d-ro-3/'
+B='analysis/medieval-reference/cases/baths/originals/'
+C='analysis/manuscript-shelf/pages/cpp_10a_135/'
+R=[
+('L019','Ruled out','yes',
+ 'The place is painted over and both readers were unsure, so the seventeenth row could be dark pigment and not pen strokes. That would leave 16.',
+ 'I cut the lower blue band of V44 large and in separate colour channels. In the patch the painter left bare there is a curl in the same brown ink as the outline, so at least this stroke is ink and not paint. Left of it, on the same level, stand a tall double upright and a flat dark loop with a brown edge, and dark shapes go on to the right. They differ from each other, unlike the even trim above. The strokes in the top oval look like rim trim and I do not count them. In V45 I see only mottled red and one dark spot. I looked again only at V44 and V45. The other vessels rest on the two blind readers, who gave no other sure row.',
+ 'scan 182 box 410,970,660,1160 (f. 102v1, V44) ; scan 182 box 440,280,600,400 (V44, top oval) ; scan 182 box 430,1980,740,2190 (V45) ; '+W+'v44ch.jpg ; analysis/claim-review/dossiers/L019.md (question L1111)',
+ 'Ruled out',
+ 'At least 17 vessels have a row of writing-like strokes inside them, the seventeenth partly under blue paint on V44, and all that can be seen lie on f. 99 and f. 102.'),
+('S045','Ruled out','yes',
+ 'The marks may have been lost in copying: Ross.379, a known copy of the same book, has no recognisable boat or bed either. The blind readers were never asked about a boat or a bed.',
+ 'I opened Valencia ff. 14r, 15r and 16r and then all twenty faces, f. 76r (writing only) included. No boat, no slope under a rock roof with people going down, and no bed in a room beside a bath. The nearest things are the figures one above another in the green channel of f. 75r and the person lying in a footed basin on f. 82r. Nothing is cut off or too faded to show such a scene. The lost-marks excuse saves De balneis as a possible source, but not this claim, which says the pages keep the scenes.',
+ 'scans 135-154 whole (ff. 75r-84v) ; '+W+'p135.jpg to p153.jpg ; '+B+'f14r.jpg ; '+B+'f15r.jpg ; '+B+'f16r.jpg',
+ 'Ruled out',
+ 'None of the three scenes (boat, rock-roofed slope, bed beside the bath) is drawn on ff. 75r-84v, which leaves open whether another bath book lies behind the pages.'),
+('S046','Ruled out','yes',
+ 'On f. 82r a rayed star and a round disc stand side by side above a person in a basin. A rough draughtsman could mean a sun and a moon, and the pool with a group is lower on the same page.',
+ 'The disc is not drawn. It is a round hole in the parchment: its edge casts a shadow, parts of written strokes of the leaf below show inside it, and the same hole is on the back, f. 82v, at the mirrored place and the same height. So f. 82r has a star only. I looked at all twenty faces and found no crescent and no pair of lights above a group. The two rayed centres on f. 75v are pins inside one canopy, and the canopies of f. 75r and f. 79v have one pin each.',
+ 'scan 149 box 1875,1170,1955,1258 (f. 82r, hole) ; scan 150 box 848,1179,915,1258 (f. 82v, same hole) ; scan 136 box 250,1000,2400,2050 (f. 75v) ; scans 135-154 whole ; '+B+'f25r.jpg ; '+W+'disc.jpg ; '+W+'disc_v.jpg',
+ 'Ruled out',
+ 'No page of ff. 75r-84v shows a sun and a crescent above a group of bathers, and the small disc beside the star on f. 82r is a hole in the parchment.'),
+('S048','Ruled out','yes',
+ 'One candidate was not recorded: at the top left of f. 84r a hunched scaly form with two dark dots like eyes sits beside a hanging canopy, right above a group of twelve. Rough drawing could turn a bird on a cave into this. One blind reader called the canopy cave-like at most.',
+ 'I opened that corner. The form has overlapping scales, a pointed tip and dripping lines below. It has no beak, legs or tail, and there is only one. The same scaly dripping masses stand elsewhere on these pages without any eyes (f. 78r, f. 84v). The canopy is one regular scale pattern and not rock. On f. 80v the arched mass is a single scaly animal with paws above one woman. On f. 79r the thing at the hand is a few strokes, perhaps one bird at best. No face shows two birds or a rock shelter. I looked at all twenty.',
+ 'scan 153 box 93,147,343,400 (f. 84r, corner) ; scan 153 box 60,80,2500,850 (f. 84r, canopy) ; scan 146 box 500,1000,1100,1500 (f. 80v) ; scan 143 box 80,2850,900,3500 (f. 79r) ; scans 135-154 whole ; '+B+'f19r.jpg',
+ 'Ruled out',
+ 'No page of ff. 75r-84v shows two birds in or on a rock above bathers. The nearest form, a single scaly mass with two dots on f. 84r, has no second beside it and no rock.'),
+('D060','Ruled out','partly',
+ 'The reason given is too strong. It tried civil months and alternating lunar months only. If the twelve fields are the months the sun spends in the signs, three short ones do stand together and the other nine are longer.',
+ 'My count of the stars agrees: 1, 1, nine times 2, then 1, together 21, all clear. The marks above the last single star are a drawn tail and not a second star. I computed the sun\'s time in each sign for about 1420: Sagittarius 29.5 days, Capricorn 29.5 and Aquarius 29.7 are the three shortest and stand together. The other nine are longer, but Scorpio (29.75) is almost as short, so the cut falls in an awkward place, and with a limit of 30 days there would be four short ones. This order also fits better than civil months (four fields wrong) and lunar months (five wrong). Nothing on the page points to it, and the pattern was fitted afterwards. No blind reader was asked.',
+ 'scan 121 box 330,760,2280,2830 (f. 67r1) ; scan 121 box 860,960,1160,1240 (tail on the last single star) ; '+W+'sun.py (calculation)',
+ 'Weakened',
+ 'The twelve outer fields hold 1, 1, nine times 2, then 1 large star, which fits neither civil months nor alternating lunar months. Only unequal solar months counted by sign come near it, and nothing on the page shows that they are meant.'),
+('D079','Ruled out','yes',
+ 'Scheme can mean the layout only, and the layout does return: a round centre and eight sectors, dense and sparse in turn. The numbers could then differ freely.',
+ 'My own count is 9, 8, 9 and 9 clockwise from the top and one star in each of the four sectors between, 39 in all. The green stars are included. No star is cut off, rubbed out or doubtful, and I see no trace of lost ones. The claim names the numbers 59 and 1 to 4, so the shared layout does not save it. I did not count f. 68r3 again and take its 59 from the record.',
+ 'scan 124 box 3400,600,5700,2850 (f. 68v2) ; analysis/sky/reverse.csv ; analysis/sky/README.md (lines 26 and 30)',
+ 'Ruled out',
+ 'The f. 68v2 wheel shares the layout of dense and sparse sectors in turn with f. 68r3, but has 35 stars and 1, 1, 1, 1 in place of 59 and 1, 2, 3, 4.'),
+('D162','Ruled out','yes',
+ 'Only the interval was misread. A claim that falls on one wrong word in our own reading says little about the idea behind it, and no picture could show the days anyway.',
+ 'I opened the lines. On views 12, 13, 15, 17 and 22 (twice) the word has a q with a barred tail and then ti. There is no p and no m. View 14 has the same spelling before nocte, and view 19 writes sequenti die in full in the parallel instruction. So the bleeding comes on the following day, and the page contradicts the claim. The fourth-day bath and the inner saphenous veins are there. For the pictures I rely on the two readers, who saw no cut, tool or stream starting at any visible foot. Many pages show no foot at all, so they test nothing.',
+ C+'p-011.jpg box 541,1248,894,1318 (view 12) ; '+C+'p-012.jpg box 212,1189,600,1260 (view 13) ; '+C+'p-013.jpg (view 14, line 1) ; '+C+'p-014.jpg box 215,1470,1160,1520 (view 15) ; '+C+'p-016.jpg box 755,505,900,550 (view 17) ; '+C+'p-018.jpg box 235,310,470,350 (view 19) ; '+C+'p-021.jpg box 240,980,1260,1130 (view 22) ; '+W+'latin.jpg',
+ 'Ruled out',
+ 'The tract puts the bleeding on the day after the bath and not on the seventh day, so the schedule in the claim does not exist. With the interval corrected, the link with the drawings is only weakened, because no visible foot shows a bleeding.'),
+('D186','Ruled out','yes',
+ 'Paint could mislead: a little blue shows at the edge of the green stream on f. 81v, so green may lie over blue there. The blue pools of f. 84v have an inflow and an outflow and could count as moving water.',
+ 'The f. 81v stream is solid green over most of its length, with only small traces of blue. The second excuse fails on f. 84r: a bather reaches into a tub filled with flat solid blue that stands inside a green pool, with no inflow or outflow drawn. The green pools of f. 78r have a stream in and a stream out just like the blue ones of f. 84v. So the rule breaks whichever way the pools are taken.',
+ 'scan 148 box 700,1250,1350,2500 (f. 81v) ; scan 153 box 740,1920,875,2010 (f. 84r, blue tub) ; scan 154 whole (f. 84v) ; scan 141 whole (f. 78r) ; '+W+'f84rbowl.jpg ; '+W+'f81v.jpg',
+ 'Ruled out',
+ 'Streams are often blue and large pools often green, but a green stream on f. 81v and a still blue tub inside a green pool on f. 84r show that the colours do not follow a rule of moving and standing water.'),
+('D192','Ruled out','yes',
+ 'Part of the reason does not count. The claim gives each stream one person, not each person a stream, so seven streams for twelve people, or one inlet for nine on f. 78v, do not contradict it. On f. 78v the only stream even comes out over the hand of one figure.',
+ 'The sixth stream of f. 84r decides it. It falls where the arm of the third figure from the right ends, and the hand of the second figure from the right lies against it too. That second figure also has her other arm under the seventh stream. So one stream has two people and one person has two streams, in clear ink. The first stream ends in the air between the raised hands of two figures. On f. 75v the ten bands do reach ten heads. Outside the named pages, two streams on f. 77r fall from a pipe with nobody under them.',
+ 'scan 153 box 1740,380,2180,720 (f. 84r, streams 6 and 7) ; scan 153 box 330,380,1100,760 (f. 84r, streams 1 to 3) ; scan 142 box 880,1400,1500,1950 (f. 78v) ; scan 136 box 250,1000,2400,2050 (f. 75v) ; scan 139 box 680,350,1960,650 (f. 77r)',
+ 'Ruled out',
+ 'On f. 75v each of ten bands reaches one head, but on f. 84r the sixth stream meets the hands or arms of two figures and one of them also takes the seventh, so one stream for one person is not a rule.'),
+]
+h='id tested holds attack evidence places should_be wording'.split()
+with open('challenges/d-ro-3.tsv','w') as f:
+    for r in [h]+R:
+        assert len(r)==8 and all(c and '\t' not in c and '\n' not in c for c in r),r[0]
+        f.write('\t'.join(r)+'\n')
+print(len(R))

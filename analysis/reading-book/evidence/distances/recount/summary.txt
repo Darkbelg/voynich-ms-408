@@ -1,0 +1,32 @@
+Book SHA256 91c6d7485c0a68b8996370273940dbf0b2f7e46238cacad51e55a3039ee28130
+310 raw observations per reader, 52 runs, 38 scans
+Chains   n  both positive  strictly ordered  categorical rhythm  box bands on low strokes
+all 52 50 47 32 11
+no drawings 51 49 46 32 11
+firm 34 33 31 24 9
+clear calls 40 38 35 32 11
+firm and clear calls 28 27 25 24 9
+firm and clear, previously absent 25 25 24 23 8
+firm and clear, 5+ 5 5 3 3 0
+Pairs  n  two clear sides  two clear sides and close inside  distinct runs isolated  distinct scans isolated
+G64 all 105 18 16 16 13
+G64 firm pair 85 17 16 16 13
+G64 measurable 82 18 16 16 13
+G64 distinct calls 65 16 16 16 13
+G64 firm and clear chain 56 14 14 14 12
+G64 internal only 14 5 4 4 4
+G64 internal firm and clear 6 4 4 4 4
+Three interval states Counter({('close', 'close', 'clear'): 36, ('clear', 'close', 'clear'): 16, ('clear', 'close', 'edge'): 13, ('clear', 'close', 'close'): 7, ('close', 'close', 'close'): 6, ('close', 'close', 'open'): 5, ('clear', 'close', 'open'): 4, ('close', 'close', 'edge'): 4, ('open', 'close', 'edge'): 4, ('open', 'close', 'clear'): 3, ('clear', 'open', 'clear'): 2, ('open', 'close', 'close'): 1, ('open', 'close', 'open'): 1, ('clear', 'open', 'drawing'): 1, ('drawing', 'close', 'clear'): 1, ('clear', 'open', 'open'): 1})
+Isolated pairs start at 21003029 23004010 27010021 68007025 91009036 109011013 135046008 135066013 135077007 137033031 140029016 141003024 150002029 150015024 152007023 153008017
+G75 all 66 0 0 0 0
+G75 firm pair 53 0 0 0 0
+G75 measurable 65 0 0 0 0
+G75 distinct calls 51 0 0 0 0
+G75 firm and clear chain 34 0 0 0 0
+G75 internal only 53 0 0 0 0
+G75 internal firm and clear 28 0 0 0 0
+Three interval states Counter({('close', 'clear', 'close'): 42, ('close', 'open', 'close'): 9, ('close', 'close', 'close'): 9, ('close', 'clear', 'open'): 3, ('open', 'clear', 'close'): 2, ('open', 'drawing', 'close'): 1})
+Isolated pairs start at
+Maximal chains with clear outer flanks 0
+Four-site windows 67 with both flanks clear [('77006025', 'close close close'), ('90006020', 'open drawing close')]
+Firm unambiguous categorical failures start at 28007009 68001025 77006023 193001058

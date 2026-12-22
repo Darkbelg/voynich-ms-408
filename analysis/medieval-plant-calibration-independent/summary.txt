@@ -1,0 +1,55 @@
+direction Counter({'missing': 4, 'split': 2, 'same': 1})
+number Counter({'missing': 4, 'split': 2, 'change': 1})
+colour Counter({'missing': 4, 'change': 3})
+root Counter({'change': 3, 'missing': 2, 'split': 1, 'same': 1})
+foliage Counter({'change': 4, 'same': 2, 'split': 1})
+all
+open Counter({'wrong': 16, 'hit': 5, 'abstain': 3})
+open Counter({'wrong': 13, 'hit': 6, 'abstain': 5})
+in Counter({'abstain': 16, 'hit': 6, 'wrong': 2}) Counter({'wrong': 12, 'hit': 11, 'abstain': 1}) Counter({'abstain': 16, 'hit': 6, 'wrong': 2}) both NONE 13
+A Counter({'abstain': 6, 'hit': 4, 'wrong': 2})
+B Counter({'abstain': 8, 'wrong': 2, 'hit': 2})
+C Counter({'abstain': 8, 'hit': 4})
+D Counter({'abstain': 7, 'hit': 3, 'wrong': 2})
+0 forced Counter({'wrong': 3}) agreement Counter({'abstain': 3})
+40 forced Counter({'wrong': 2, 'hit': 2}) agreement Counter({'abstain': 4})
+60 forced Counter({'wrong': 5, 'hit': 3, 'abstain': 1}) agreement Counter({'abstain': 9})
+80 forced Counter({'hit': 6, 'wrong': 2}) agreement Counter({'hit': 6, 'wrong': 2})
+out Counter({'abstain': 18, 'wrong': 6}) Counter({'wrong': 23, 'abstain': 1}) Counter({'abstain': 18, 'wrong': 6}) both NONE 16
+A Counter({'abstain': 11, 'wrong': 1})
+B Counter({'wrong': 6, 'abstain': 6})
+C Counter({'abstain': 8, 'wrong': 4})
+D Counter({'abstain': 9, 'wrong': 3})
+0 forced Counter({'wrong': 3}) agreement Counter({'abstain': 3})
+40 forced Counter({'wrong': 3}) agreement Counter({'abstain': 3})
+60 forced Counter({'wrong': 11, 'abstain': 1}) agreement Counter({'abstain': 12})
+80 forced Counter({'wrong': 6}) agreement Counter({'wrong': 6})
+Greek
+open Counter({'wrong': 12, 'hit': 5, 'abstain': 3})
+open Counter({'wrong': 9, 'hit': 6, 'abstain': 5})
+in Counter({'abstain': 14, 'hit': 6}) Counter({'hit': 10, 'wrong': 9, 'abstain': 1}) Counter({'abstain': 14, 'hit': 6}) both NONE 11
+out Counter({'abstain': 15, 'wrong': 5}) Counter({'wrong': 19, 'abstain': 1}) Counter({'abstain': 15, 'wrong': 5}) both NONE 14
+targeted
+open Counter({'wrong': 9, 'abstain': 2, 'hit': 1})
+open Counter({'wrong': 7, 'abstain': 4, 'hit': 1})
+in Counter({'abstain': 9, 'hit': 2, 'wrong': 1}) Counter({'wrong': 8, 'hit': 4}) Counter({'abstain': 9, 'hit': 2, 'wrong': 1}) both NONE 7
+out Counter({'abstain': 10, 'wrong': 2}) Counter({'wrong': 12}) Counter({'abstain': 10, 'wrong': 2}) both NONE 9
+six pairs
+open Counter({'wrong': 7, 'hit': 4, 'abstain': 1})
+open Counter({'wrong': 6, 'hit': 5, 'abstain': 1})
+in Counter({'abstain': 7, 'hit': 4, 'wrong': 1}) Counter({'hit': 7, 'wrong': 4, 'abstain': 1}) Counter({'abstain': 7, 'hit': 4, 'wrong': 1}) both NONE 6
+out Counter({'abstain': 8, 'wrong': 4}) Counter({'wrong': 11, 'abstain': 1}) Counter({'abstain': 8, 'wrong': 4}) both NONE 7
+shared max out minus in 2.3125 Counter({1: 11, -1: 11, 0: 2})
+direction Counter({'points': 27.5, 'usable': 21, 'tie': 16, 'win': 4, 'loss': 1, 'negative': 0})
+number Counter({'points': 27.5, 'usable': 21, 'tie': 14, 'win': 4, 'loss': 3, 'negative': 2})
+colour Counter({'points': 27.0, 'usable': 23, 'tie': 17, 'loss': 4, 'negative': 2, 'win': 2})
+root Counter({'points': 21.5, 'usable': 21, 'loss': 10, 'tie': 8, 'negative': 3, 'win': 3})
+foliage Counter({'points': 34.0, 'usable': 24, 'win': 10, 'tie': 8, 'loss': 6, 'negative': 5})
+structure Counter({'points': 25.5, 'usable': 21, 'loss': 9, 'negative': 8, 'win': 7, 'tie': 5})
+omit nothing Counter({'hit': 11, 'wrong': 10, 'abstain': 3}) hits K01 K04 K05 K09 K12 K17 K18 K21 K22 K24 K25
+omit direction Counter({'hit': 11, 'wrong': 11, 'abstain': 2}) hits K01 K04 K05 K09 K12 K17 K18 K21 K22 K24 K25
+omit number Counter({'hit': 11, 'wrong': 8, 'abstain': 5}) hits K01 K04 K05 K09 K12 K17 K18 K21 K22 K24 K25
+omit colour Counter({'hit': 12, 'wrong': 9, 'abstain': 3}) hits K01 K04 K05 K09 K12 K17 K18 K20 K21 K22 K24 K25
+omit root Counter({'hit': 11, 'wrong': 10, 'abstain': 3}) hits K01 K04 K08 K09 K12 K17 K18 K21 K22 K24 K25
+omit foliage Counter({'wrong': 11, 'hit': 9, 'abstain': 4}) hits K01 K04 K05 K09 K11 K18 K21 K22 K24
+omit structure Counter({'hit': 12, 'wrong': 9, 'abstain': 3}) hits K01 K04 K05 K09 K12 K13 K17 K18 K21 K22 K24 K25

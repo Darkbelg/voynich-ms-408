@@ -1,0 +1,47 @@
+source cfda0402b28a168b6a5da6b44323eceda4086631ad97393e4f124a22431742f3
+inspection Counter({('two free', 'yes', 'clear'): 36, ('two free', 'yes', 'likely'): 25, ('two barred', 'yes', 'clear'): 7, ('three barred', 'yes', 'clear'): 6, ('one', 'yes', 'clear'): 4, ('three free', 'yes', 'clear'): 4, ('three barred', 'yes', 'likely'): 4, ('two free', 'no', 'likely'): 2, ('two barred', 'yes', 'likely'): 2, ('one', 'yes', 'likely'): 2, ('three free', 'open', 'unsure'): 1, ('two free', 'open', 'unsure'): 1, ('three free', 'yes', 'likely'): 1, ('three barred', 'no', 'clear'): 1})
+all all 426 Counter({'zero': 144, 'one': 115, 'two barred': 76, 'two free': 64, 'three barred': 11, 'three free': 6, 'two marked': 6, 'other': 4})
+all whole 193 Counter({'one': 65, 'zero': 45, 'two barred': 36, 'two free': 33, 'three barred': 7, 'two marked': 3, 'other': 2, 'three free': 2})
+all firm 77 Counter({'one': 24, 'zero': 15, 'two free': 15, 'two barred': 14, 'three barred': 5, 'two marked': 2, 'three free': 1, 'other': 1})
+test all 402 Counter({'zero': 138, 'one': 106, 'two barred': 76, 'two free': 57, 'three barred': 9, 'three free': 6, 'two marked': 6, 'other': 4})
+test whole 182 Counter({'one': 61, 'zero': 44, 'two barred': 36, 'two free': 29, 'three barred': 5, 'two marked': 3, 'other': 2, 'three free': 2})
+test firm 69 Counter({'one': 22, 'two barred': 14, 'zero': 14, 'two free': 12, 'three barred': 3, 'two marked': 2, 'three free': 1, 'other': 1})
+separate leaves all 383 Counter({'zero': 132, 'one': 97, 'two barred': 75, 'two free': 54, 'three barred': 9, 'three free': 6, 'two marked': 6, 'other': 4})
+separate leaves whole 172 Counter({'one': 59, 'zero': 40, 'two barred': 35, 'two free': 26, 'three barred': 5, 'two marked': 3, 'other': 2, 'three free': 2})
+separate leaves firm 61 Counter({'one': 20, 'two barred': 13, 'zero': 11, 'two free': 10, 'three barred': 3, 'two marked': 2, 'three free': 1, 'other': 1})
+three barred Counter({('line', 0): 3, ('line', 1): 3, ('label', 1): 2, ('turned', 0): 1})
+whole line [(60010009, 'G75', 'G64 G57 G8 G8 G9', 0), (88005024, 'G75', 'G4 G57 G8 G9', 1), (187010010, 'G75', 'G87 G8 G8 G8 G9', 0)]
+two free Counter({('line', 0): 25, ('line', 1): 14, ('ring', 1): 11, ('ring', 0): 2, ('turned', 1): 2, ('label', 1): 2, ('turned', 0): 1})
+whole line [(46004020, 'G9', '', 1), (52008007, '?', 'G2 G296 G296 G87 G63', 0), (62002010, '?', '', 0), (96005001, '?', 'G57 G8 G8 G9', 0), (115024008, 'G9', 'G87 G3 G296 G57 G54', 1), (149001019, 'G75', 'G2 G296 G296 G75', 1), (173002005, 'G54', 'G5 G296 G87 G54', 0), (178013051, 'G54', 'G296 G3 G87 G64 G75', 0), (180011021, 'G9', 'G6 G296 G87 G64 G57 G63', 1), (183009001, 'edge', 'G57 G63', 0), (194031046, 'G75', 'G54 G3 G57 G799', 0), (197032031, '?', 'G2 G296 G64', 0), (197034020, 'G75', 'G2 G296 G64 G75', 0), (199006011, 'G75', 'G57 G8 G8 G9', 0)]
+all 513 extended both 10 longest [{'first3': 60010009, 'first2': 46004020, 'left': 0, 'right': 5, 'width': 11, 'whole': 1, 'bothfirm': 0, 'same_tip': 0, 'supported': 1}]
+whole 145 extended both 2 longest [{'first3': 60010009, 'first2': 46004020, 'left': 0, 'right': 5, 'width': 11, 'whole': 1, 'bothfirm': 0, 'same_tip': 0, 'supported': 1}]
+both firm 36 extended both 0 longest [{'first3': 88005024, 'first2': 121037001, 'left': 1, 'right': 0, 'width': 7, 'whole': 1, 'bothfirm': 1, 'same_tip': 1, 'supported': 1}]
+tip 204 extended both 7 longest [{'first3': 187010010, 'first2': 202013007, 'left': 0, 'right': 5, 'width': 11, 'whole': 0, 'bothfirm': 0, 'same_tip': 1, 'supported': 1}]
+max with both {'first3': 122027009, 'first2': 24009013, 'left': 3, 'right': 1, 'width': 10, 'whole': 0, 'bothfirm': 0, 'same_tip': 0, 'supported': 0}
+Specific
+three barred 3 3 firm 1 1
+two free 1 8 firm 0 3
+Other endings
+three barred 10 169 firm 2 49
+two free 93 926 firm 28 288
+Other endings without G1
+three barred 4 82 firm 1 27
+two free 20 346 firm 8 128
+transfer all bar in train True 46 95 486
+transfer all bar in train False 55 71 673
+one way all True 31 51 204
+one way all False 34 20 323
+all three barred Counter({(1, 'G64 G75'): 60, (0, 'G75'): 57, (0, 'G64 G75'): 46, (1, 'G75'): 44})
+all two free Counter({(1, 'G64 G75'): 380, (1, 'G75'): 311, (0, 'G75'): 241, (0, 'G64 G75'): 191})
+same row 17
+transfer stars bar in train True 22 76 361
+transfer stars bar in train False 21 43 335
+one way stars True 19 43 140
+one way stars False 16 13 159
+stars three barred Counter({(1, 'G64 G75'): 46, (0, 'G64 G75'): 30, (0, 'G75'): 24, (1, 'G75'): 20})
+stars two free Counter({(1, 'G64 G75'): 166, (1, 'G75'): 157, (0, 'G75'): 150, (0, 'G64 G75'): 106})
+same row 15
+3 free vs three barred 0 {'informative_cells': 21, 'leaves': 13, 'tokens': 123, 'observed': 31, 'expected': 22.076, 'two_sided': 0.000314}
+3 free vs two free 0 {'informative_cells': 40, 'leaves': 20, 'tokens': 600, 'observed': 58, 'expected': 39.864, 'two_sided': 3e-06}
+3 free vs three barred 1 {'informative_cells': 7, 'leaves': 7, 'tokens': 30, 'observed': 7, 'expected': 4.276, 'two_sided': 0.055333}
+3 free vs two free 1 {'informative_cells': 15, 'leaves': 8, 'tokens': 161, 'observed': 22, 'expected': 15.057, 'two_sided': 0.002931}

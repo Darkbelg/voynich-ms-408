@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vat. lat. 4087 · The ring of Canis Minor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242920;background:#f8f6ef;font:16px/1.53 system-ui,sans-serif}
+main{max-width:1530px;margin:auto;padding:2vw 3vw;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:3vw}
+h1,h2{font:normal clamp(27px,3vw,49px)/1.1 Georgia,serif;margin:12px 0}
+h2{font-size:23px;margin-top:22px}
+p{margin:10px 0 17px}small{display:block;color:#656151;font-size:13px}a{color:#80401e;text-underline-offset:3px}
+nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+button,select{font:inherit;border:1px solid #a69e8c;border-radius:4px;background:#fffdf8;padding:5px 10px;color:#333;cursor:pointer}
+select{max-width:51%}button:disabled{opacity:.5}button:hover,select:hover{background:#e8e4d8}
+svg{display:block;width:100%;margin-top:11px;background:#e8e0cd}
+aside{position:sticky;top:10px;align-self:start}#pane{height:73vh;background:#342e26;overflow:auto;display:flex}
+#scan{max-height:100%;max-width:100%;margin:auto;cursor:zoom-in}
+#pane.zoom #scan{max-width:none;max-height:none;cursor:zoom-out}
+#strip{margin-top:8px;font-size:14px}
+@media(max-width:850px){main{display:block;padding:18px}aside{margin-top:24px;position:static}#pane{height:65vh}}
+</style>
+<main><article>
+<small>VAT. LAT. 4087 &nbsp; / &nbsp; NORTHERN ITALY &nbsp; / &nbsp; EARLY 15TH CENTURY</small>
+<h1>The ring of Canis Minor</h1>
+<p>Two passages in one book connect a star to a stone and an herb. Follow the three forked branches at the end of the instruction into the shorter list.</p>
+<h2><a href="#0153">73r</a> &nbsp; The instruction</h2>
+<svg viewBox="425 1576 1040 378" role="img" aria-label="Entry for Canis Minor on folio 73r"><image href="originals/vat4087/0153.jpg" width="2055" height="2907"/></svg>
+<p>The sixth entry places <i>Canis minor</i> in Cancer. Put a flower of <i>primula veris</i> with pennyroyal blossom beneath an agate when the Moon is in Canis Minor. The writer says the ring makes its wearer healthy.</p>
+<h2><a href="#0155">74r</a> &nbsp; The short list</h2>
+<svg viewBox="320 1992 755 256" role="img" aria-label="Rows near Canis Minor in the left list on 74r"><image href="originals/vat4087/0155.jpg" width="2055" height="2907"/></svg>
+<p>Look between the large dog and the lion’s heart for <i>Canis minor stela · achates lapis primula herba</i>. The list keeps the star, stone and herb. It omits the second flower, the Moon, the ring and the claim about health.</p>
+<p><a href="findings.md">Study notes</a> · <a href="check.md">Second reading</a> · <a href="originals/pal.pdf#page=549">Catalogue p. 905</a> · <a href="https://ptolemaeus.badw.de/ms/599">Online record ↗</a></p>
+</article>
+<aside id="viewer"><nav><button id="prev" aria-label="Previous image">←</button><select id="jump" aria-label="Image and folio"></select><button id="next" aria-label="Next image">→</button><button id="zoom">1∶1</button></nav>
+<div id="pane"><img id="scan" alt="Manuscript photograph"></div>
+<div id="strip"><a id="local">Open scan</a> · <a id="web">Vatican Library ↗</a> · <a href="sources.tsv">Sources</a></div>
+<small>Images © Biblioteca Apostolica Vaticana. Use ← and → to turn pages. Click the scan to enlarge a detail.</small>
+</aside></main>
+<script>
+const labels=["piatto.anteriore", "risguardia.anteriore", "1r", "1v", "Ir", "Iv", "IIr", "IIv", "1r", "1v", "2r", "2v", "3r", "3v", "4r", "4v", "5r", "5v", "6r", "6v", "7r", "7v", "8r", "8v", "9r", "9v", "10r", "10v", "11r", "11v", "12r", "12v", "13r", "13v", "14r", "14v", "15r", "15v", "16r", "16v", "17r", "17v", "18r", "18v", "19r", "19v", "20r", "20v", "21r", "21v", "22r", "22v", "23r", "23v", "24r", "24v", "25r", "25v", "26r", "26v", "27r", "27v", "28r", "28v", "29r", "29v", "30r", "30v", "31r", "31v", "32r", "32v", "33r", "33v", "34r", "34v", "35r", "35v", "36r", "36v", "37r", "37v", "38r", "38v", "39r", "39v", "40r", "40v", "41r", "41v", "42r", "42v", "43r", "43v", "44r", "44v", "45r", "45v", "46r", "46v", "47r", "47v", "48r", "48v", "49r", "49v", "50r", "50v", "51r", "51v", "52r", "52v", "53r", "53v", "54r", "54v", "55r", "55v", "56r", "56v", "57r", "57v", "58r", "58v", "59r", "59v", "60r", "60v", "61r", "61v", "62r", "62v", "63r", "63v", "64r", "64v", "65r", "65v", "66r", "66v", "67r", "67v", "68r", "68v", "69r", "69v", "70r", "70v", "71r", "71v", "72r", "72v", "73r", "73v", "74r", "74v", "75r", "75v", "76r", "76v", "77r", "77v", "78r", "78v", "79r", "79v", "80r", "80v", "81r", "81v", "82r", "82v", "83r", "83v", "84r", "84v", "85r", "85v", "86r", "86v", "87r", "87v", "88r", "88v", "89r", "89v", "90r", "90v", "91r", "91v", "92r", "92v", "93r", "93v", "94r", "94v", "95r", "95v", "96r", "96v", "97r", "97v", "98r", "98v", "99r", "99v", "100r", "100v", "101r", "101v", "102r", "102v", "103r", "103v", "104r", "104v", "105r", "105v", "106r", "106v", "107r", "107v", "108r", "108v", "109r", "109v", "110r", "110v", "111r", "111v", "112r", "112v", "113r", "113v", "114r", "114v", "1r", "1v", "risguardia.posteriore", "dorso", "taglio.centrale", "taglio.inferiore", "taglio.superiore", "piatto.posteriore", "colorchecker", "scala.millimetrica"];
+const el=id=>document.getElementById(id);
+const pages=el('jump'),pane=el('pane'),scan=el('scan');
+labels.forEach((s,i)=>pages.add(new Option((i+1)+' / '+labels.length+'  ·  '+s,i+1)));
+function turn(n){if(n>0&&n<=labels.length) location.hash=String(n).padStart(4,'0')}
+function show(){
+const i=Number(location.hash.slice(1));const n=Number.isInteger(i)&&i>=1&&i<=labels.length?i:153;
+const id=String(n).padStart(4,'0');pages.value=n;
+el('prev').disabled=n===1;el('next').disabled=n===labels.length;
+pane.classList.remove('zoom');el('zoom').textContent='1∶1';
+scan.alt='Vat. lat. 4087 · '+labels[n-1];
+scan.src='originals/vat4087/'+id+'.jpg';
+el('local').href=scan.src;el('web').href='https://digi.vatlib.it/view/MSS_Vat.lat.4087/'+id;
+}
+function toggle(e){
+const rect=scan.getBoundingClientRect(),clicked=e.target===scan;
+const x=clicked?(e.clientX-rect.x)/rect.width:.5,y=clicked?(e.clientY-rect.y)/rect.height:.5;
+const enlarged=pane.classList.toggle('zoom');el('zoom').textContent=enlarged?'Fit':'1∶1';
+if(enlarged)pane.scrollTo(x*scan.offsetWidth-pane.clientWidth/2,y*scan.offsetHeight-pane.clientHeight/2);
+}
+scan.onclick=el('zoom').onclick=toggle;
+pages.onchange=()=>turn(pages.value);
+el('prev').onclick=()=>turn(+pages.value-1);el('next').onclick=()=>turn(+pages.value+1);
+onhashchange=show;onkeydown=e=>{if(e.target!==pages&&['ArrowLeft','ArrowRight'].includes(e.key))turn(+pages.value+(e.key==='ArrowRight'?1:-1))};
+show();
+</script></html>

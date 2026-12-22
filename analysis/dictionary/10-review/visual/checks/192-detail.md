@@ -1,0 +1,43 @@
+# f107v, a circular gap and closely spaced descents
+
+## Independent observations before checking neighbouring leaves or the draft
+
+I examined the whole [Yale colour photograph](../../../../../images/192_107v_1006263.tif) ([Yale 1006263](https://collections.library.yale.edu/download/tiff/1006263), [index](../../../../../index.csv#L193)), the left starts of the rows and both lower passages with the stars and adjacent lines. All positions are visual estimates in original pixels. The apparent depth at the round gap recalls the opening examined on f50r. That comparison suggests a test and cannot tell us what is on this surface.
+
+### Row 32 near x694
+
+An uncoloured star at x385–514 precedes two dark upright strokes whose left end has a triangle and right an oval. Both stems extend to the low line. A small angular pocket with dark right leg [576,2031,602,2058] and a damaged low loop with a right descent [601,2036,632,2073] follow. A narrow, irregular tear appears to pass through the second of these to the edge of a round opening. A dark point near (613,2073) seems to belong to the raised part of a lower hook reaching down-left to (591,2096), then ending in a heavy diagonal. The two levels nearly coincide.
+
+A pale rim around [642,2008,725,2087] has dark bands inside the top and the bottom. The visible surface within is greyer. There is a cut-off dark sloping top and a rightward fleck on the left at [641,2034,656,2057]. At [661,2031,683,2059] there is a small tilted round, possibly open at the top. At [694,2019,719,2061] a heavy low nearly closed curve has an upright dark line rising to the rim and a short horizontal edge at the top. There is a small interval between the two low forms. The right edge appears broken, with a dark tip x720–728 and pale slant to the right x724–746.
+
+The next low shape outside the circle [756,2061,784,2083] has a gap at the top. It is about a full stroke height lower than the two dark curves inside. A low arch, two distinct slants and a broad bowl follow. Below the gap a pale arch, single slant and round lie on the undisturbed surface. A patch with its own writing or writing visible through a hole could both explain the offset. The deciding test is whether the next verso reproduces the exact split edge on the left, the tilt of the first round, the second form's tall upper right edge and their spacing. If so, preserve that view separately from the torn strokes outside it.
+
+### The three levels near x1479
+
+* **x1340–1517 around y2580.** Two linked low bends, one more low bend and an arch with a right leg precede a high return with a thick straight foot [1452,2555,1488,2598]. Next is a round with a long falling right edge that narrows and veers left toward the raised loop immediately below. A dark dot at x1531 y2553 appears detached.
+* **x1272–1526 around y2645.** A nearly open round, two slants and a broad bowl lead to a gap of about 20 pixels. The next low arch with right leg [1394,2635,1430,2660] is followed by a single steep stroke [1431,2639,1446,2661]. Another stroke [1449,2640,1469,2663] has a wide upturned tip running into an oblique line. There is a tiny dark dash near (1466,2639). A pointed high oval [1473,2626,1499,2654] narrows to a darker crossing at (1481,2658). From the crossing a fine stroke reaches down-left to about (1443,2682). It passes at or under the foot of the second short stroke. The high tip looks almost touched by a fine descent from the previous row. A low oval [1492,2641,1522,2668] abuts the crossing on the right, with a thin right side sloping down-left towards the row below. I favour a slant and a second slant meeting an eye with a diagonal foot. The second slant might belong to the eye or to a broad bowl under it. A continuing high curve from the second stroke's foot back to the dash would strengthen the latter reading.
+* **x1362–1493 around y2710.** Two tall stems and a pair of linked low curves precede two very close bends [1443,2699,1479,2722], the first unusually small and crossed through. A straight upright [1481,2699,1492,2743] stands just to the right, losing darkness towards the bottom. A very pale thread approaches it from the tail of the round above. There is a small gap or area of lost colour at about (1487,2696). It looks darker and straighter than the falling tail and starts at the same level as the bends. It may belong to a final low loop with a missing top. I see no secure single stroke from the row above. Keep both levels visible.
+
+## Test against the neighbouring leaves
+
+My first test on [f108v](../../../../../images/194_108v_1006265.tif) ([Yale 1006265](https://collections.library.yale.edu/download/tiff/1006265)) around x640–725 y2010–2090 was based on the wrong side of the opening. It has a stack then an arch in this area. For a verso the leaf physically underneath is the **preceding verso**. The round opening on f107v gives a second view of [f106v](../../../../../images/190_106v_1006261.tif) ([Yale 1006261](https://collections.library.yale.edu/download/tiff/1006261)). For a direct check, view [600,1985,760,2088] on f106v and [602,1995,762,2098] on f107v at the same enlargement.
+
+| Fully visible on f106v | Visible through f107v | Distinctive feature |
+| --- | --- | --- |
+| [632,2026,656,2048] | [641,2034,656,2057] | The right tips of a short bend, its thick lower stroke extending toward the ring. The left side is hidden. |
+| [659,2023,680,2049] | [661,2031,683,2059] | Tilted low ring with a narrow break at the top and a thick pointed lower left. |
+| [691,2006,721,2051] | [694,2019,719,2061] | Stacked curves with a gap at the upper left of the lower one. Only the left and lower edge of the high eye survive at the rim. |
+
+The stacked form on f106v is itself followed by a low loop with a descending right edge. That last loop falls outside the opening, away from the much lower split ring at x756 on f107v. The preceding two linked cups on f106v are also hidden. This explains why the apparent sequence across the hole does not continue in either direction.
+
+**Reverse.** The same gap at [2076,2042,2164,2123] on [f107r](../../../../../images/191_107r_1006262.tif) ([Yale 1006262](https://collections.library.yale.edu/download/tiff/1006262)) has short irregular lines extending to each side. Compare [2031,2033,2199,2141] there with [2024,2041,2192,2149] on [f108r](../../../../../images/193_108r_1006264.tif) ([Yale 1006264](https://collections.library.yale.edu/download/tiff/1006264)). The upper loop and dark angled base [2108,2088,2146,2120] seen at the bottom of the gap match [2100,2094,2139,2139] on f108r, with the bottom of the angled foot hidden. A diagonal edge at [2088,2104,2105,2119] fits the right edge of the ring [2067,2113,2096,2136]. The ink near the top edge of the gap also has a possible source in the low tips of the line above. This last alignment is less certain.
+
+## Assessment after comparison
+
+In [row 32](../readings/192.txt#L326) the [check](192.md) suggested 64 for the form at x694. The complete form on f106v confirms the two loops. Retain the fragments as a view of 296, 87 and 64 on f106v, excluding them from f107v body counts. Record the break in the line rather than using the two apparent intervals across the rim as ordinary gap widths. The two dark forms before the tear and the split ring to the right remain on f107v. The broken tip of the second dark form and the upper point of the hook below almost coincide. I cannot restore a specific eye at the break.
+
+At the end of [row 40](../readings/192.txt#L413), add a view for the second slant [1449,2640,1469,2663] and the dash [1461,2636,1470,2643]. The foot touches the left sweep of the 54. Keep the alternative of a single separate slant and a second attached element. The two individually visible short slants and broad bowl at x1309–1378 give a useful same-line control. In the case at x1449 the higher return is missing, aside from the tiny dash.
+
+In [row 41](../readings/192.txt#L419), preserve the rightmost upright [1479,2697,1495,2744] as unassigned. I agree with the check. The preceding bends have bases of their own, and this stroke lacks the raised eye and diagonal connection that would support 799. It might be the right edge of a last low pocket whose left edge is the second bend. A visible connecting top would decide this better. Keep the low loop above in view down to y2698, preserving the possibility that its faint tail continues.
+
+The [source manifest](../../corpus/sources.csv) records the photographs and checksums. The opening test removes a false continuation at the tear and prevents duplicate counts. It does not resolve a sign value.

@@ -1,0 +1,141 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+54	draw	G1.1 G4.10	2302	448	2570	599	0	Tall loop at right continues to low run	Upper curl partly faint
+54	draw	G2.1 G4.1	822	433	1053	591	0	Thin opening sweep and far right raised fork over low row	Faint sweep's relation open
+54	draw	G3.1 G4.8	1792	458	2008	579	0	Two joined loops over paired shafts	Close to next row
+54	draw	G4.2	1067	471	1208	588	0	High paired loops above right end	Tip leans toward next group
+54	draw	G4.9	2039	469	2257	586	0	Pale cross and loop over left end	Possible gap after upright
+54	draw	G6.2	1032	649	1169	733	0	Two uprights left of small bends missing	Touches row above
+54	exclude	G7.1	1345	694	1459	729	0	Repeated lower slices of third row	Already in G6
+54	exclude	G7.2	1652	694	1800	725	0	Repeated lower slices of third row	Already in G6
+54	exclude	G15.1	1970	706	1995	734	0	Repeated lower slices of third row	Already in G6
+54	exclude	G15.2	2017	706	2120	740	0	Repeated lower slices of third row	Already in G6
+54	exclude	G15.3	2153	706	2215	740	0	Repeated lower slices of third row	Already in G6
+54	exclude	G10.1	1523	877	1665	940	0	Flower spokes	Some tips touch text nearby
+54	exclude	G10.2	1678	896	1702	934	0	Flower spokes	Some tips touch text nearby
+54	exclude	G16.1	1970	746	2027	809	0	Flower spokes	Some tips touch text nearby
+54	exclude	G18.1	1970	941	1992	982	0	Flower spokes	Some tips touch text nearby
+54	exclude	G19.1	2187	989	2396	1052	0	Flower spokes	Some tips touch text nearby
+54	draw	G13.2 G14.1	1098	1049	1401	1151	0	Last low row with upright and returning tail	Lower edge near leaf
+54	draw	G17.1	2062	806	2306	895	0	Low run below paired loops	Dot to left separate
+55	draw	G1.1 G3.1	381	437	612	569	0	Long open span across first upright	Upper ends far apart
+55	draw	G2.1 G3.3	786	460	987	558	0	High pair continuous with baseline strokes	Low row extends to either side
+55	draw	G2.2 G3.4	1011	456	1183	559	0	Two high loops over one upright	Lower outline close to next loops
+55	exclude	G15.1	1806	1082	1831	1132	0	Ridged ground below last right run	No distinct ink
+56	draw	G2.1 G4.1	904	429	1076	574	0	Long high loop joins opening shaft	Faint cross sweep
+56	draw	G4.4	1482	442	1748	562	0	Raised fork on tall upright	Bend nearby
+56	draw	G1.1 G4.5 G4.6	1787	429	2042	565	0	Wide cap spans paired shafts across split	Small interval at bottom
+56	draw	G3.1 G4.8	2151	473	2253	581	0	Paired loops above uprights	Narrow gap at left
+56	draw	G5.1	904	549	1117	644	0	Left run before wider gap	Overlaps tips from below
+56	draw	G5.1	1137	549	1465	644	0	Crossed upright and two high loops after gap	Touches row above
+56	draw	G7.1 G9.3	1489	714	1665	818	0	Loop tips on paired stems	Pale upper end
+56	draw	G7.2 G8.2 G9.4	1680	712	1869	831	0	Twice counted top loop over pair	Long left descender
+56	draw	G8.1 G9.1	908	744	1321	821	0	Short elevated bend at left within longer row	Faint return
+56	draw	G10.1 G11.7	2083	821	2327	912	0	Raised arc over right end	Attachment unclear
+56	draw	G12.1 G15.1 G16.1	892	897	1102	1046	0	High paired loops and long downward shaft before low bends	Space after shaft
+56	draw	G14.1 G16.4	1354	939	1671	1047	0	High paired shafts and low bends	Left loop reaches previous box
+56	draw	G13.1 G16.6	1847	954	2106	1065	0	Double tall stroke beside green tip	Possible break at tip
+56	exclude	G19.1	2021	1143	2053	1206	0	Curving outline of green blade	Follows drawing downwards
+57	draw	G1.1 G5.1 G2.1	316	447	658	603	0	Long opening span and raised arc toward right	Arc may be detached
+57	draw	G4.1 G5.3	820	488	976	602	0	Raised loop pair at right	Close to next tall pair
+57	draw	G4.2 G5.4	952	506	1084	606	0	Separate upright pair with dark low oval to left	High loop extends left
+57	draw	G3.1 G5.6 G3.2	1227	497	1658	614	0	Two sets of paired uprights in same long stretch	Interior gaps open
+57	draw	G5.7	1672	525	1891	619	0	High angular ends over baseline	Close to next row
+57	draw	G8.1	1595	692	1759	763	0	Low row starts right of red head	Red area excluded
+57	exclude	G10.1	349	800	377	825	0	Repeat of base of G9.1	Same row
+57	exclude	G10.2	389	800	482	827	0	Repeat of base of G9.1	Same row
+57	draw	G12.1 G13.1	349	835	557	955	0	Tall stem opening lower block	Faint high bend
+57	draw	G11.1 G13.5	1146	812	1285	924	0	High pair continuous with low row	Ends before adjacent dark stroke
+58	draw	G1.1 G3.1	793	449	965	585	0	Opening high paired shafts	Pale tops
+58	draw	G3.3	1144	495	1364	594	0	Raised loops at centre	Pale pair
+58	draw	G2.1 G2.2 G3.5	1581	508	1795	623	0	Elevated stroke left of paired loop	Short mark partly free
+58	draw	G2.3 G3.6	1807	493	2045	624	0	High pair to left of low run	Close to stem
+58	exclude	G5.7	2028	704	2058	767	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G7.1	2161	504	2284	565	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G7.2	2321	508	2350	571	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G10.1	2079	692	2184	755	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G28.1	1776	1223	1806	1286	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G30.1	2326	991	2460	1052	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G31.1	2013	1136	2050	1196	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G34.2	1955	1407	1969	1470	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	exclude	G36.1	2104	1379	2123	1414	0	Paint or outline of stems and buds	Leaf edges approach ink
+58	draw	G7.3 G8.1	2222	522	2560	624	0	Arc rising at far right of top row	Left raised stroke close to plant
+58	draw	G11.2 G11.3	2139	712	2281	775	0	Short row to right of green base	Curves descend near next pair
+58	draw	G11.1 G12.1	2066	770	2206	849	0	Raised arc and two high loops in row beneath	Tightly stacked
+58	exclude	G13.1	1474	824	1515	858	0	Repeated base of fourth row	Already in G6
+58	exclude	G13.2	1583	824	1615	858	0	Repeated base of fourth row	Already in G6
+58	exclude	G13.3	1630	824	1753	858	0	Repeated base of fourth row	Already in G6
+58	draw	G14.1 G14.2 G15.3	1468	911	1667	1033	0	Small elevated curve and paired stems before bud	Green tips excluded
+58	draw	G20.1 G21.5	1627	1348	1746	1456	0	Tall double rising between two buds	Narrow ground
+58	draw	G24.1 G25.1	1816	949	1979	1052	0	Raised arc over middle	Possibly separate
+59	draw	G3.1	380	477	596	590	0	Faint high pair at start	Very pale
+59	draw	G2.1 G3.4	1067	469	1332	609	0	High upright and small loop before low run	Space at foot
+59	draw	G1.1 G3.6	1495	473	1843	657	0	Two high loops on left upright	Large middle interval
+59	draw	G6.7	1508	797	1879	893	0	Low stretch before blue head	Plant curves to right excluded
+59	exclude	G9.1	1746	1055	1877	1122	0	Curving stem below blue head	No visible row
+59	draw	G10.2	520	978	726	1076	0	First low run ends in curl	Broad gap to pair
+59	draw	G10.2	759	968	1068	1076	0	Paired uprights after space	Tops near preceding line
+59	draw	G11.1 G13.1 G15.1	358	1905	631	2090	0	Long upper sweep with single left upright and low bends	Faint left swing
+59	draw	G14.1 G15.3	683	2011	880	2111	0	Raised arc over low row	Detached uncertain
+59	exclude	G14.2	1187	2022	1344	2091	0	Painted leaf tips	No distinct row
+59	exclude	G21.1	1748	2034	1966	2100	0	Painted leaf tips	No distinct row
+60	draw	G1.1 G3.1	719	447	1015	631	0	Wide opening stroke on long shaft	Small bends underneath
+60	draw	G2.1 G3.3	1344	440	1639	586	0	Two high loops continue down to baseline	Close to next row
+60	draw	G3.4	1667	468	1774	555	0	Small raised loop	Possibly free
+60	draw	G2.2 G3.5	1798	433	2049	560	0	Crossed upright and two high loops	Pair spans lower curves
+60	draw	G5.1 G6.8 G8.1	2309	609	2593	762	0	Double raised forms and terminal descender	Narrow area between previous row and plant
+60	draw	G12.1 G13.3	1365	1085	1644	1192	0	Tall right loop above crossed stroke	Top close to row above
+60	draw	G14.1 G16.4	1487	1165	1794	1264	0	Short raised arc over final curve	Possibly detached
+60	draw	G15.1 G16.1	794	1221	1075	1330	0	Paired dark loops above uprights	Stained right end
+61	draw	G1.1 G3.1	266	398	415	520	0	Opening loop over long shaft	Pale low bends
+61	draw	G1.2 G3.2	439	430	693	528	0	Raised return over upright	Left low arc faint
+61	draw	G2.1 G2.2 G3.5	1072	463	1307	562	0	Two raised sets over dark run	Intervening gap small
+61	draw	G2.3 G2.4 G3.6	1347	459	1557	570	0	Two raised pairs toward right	Faint underneath
+61	draw	G4.7	1316	550	1620	623	0	Second line ends at crossed pair before flower	Last loop near petal
+61	draw	G6.7	1432	674	1592	771	0	Dark pair before daisy	Flower excluded
+61	draw	G8.1 G9.3	851	785	1060	887	0	Heavy looped tips and shafts	Above lower block
+61	draw	G8.2 G9.4	1086	784	1262	887	0	Narrow fork above low row	Right edge faint
+61	draw	G12.5 G13.6	1140	1049	1348	1143	0	Raised loop pair at centre	Slash at left possibly from above
+61	draw	G15.2	479	1194	630	1261	0	Short curves before wide gap	Faint ending
+61	draw	G15.2	660	1173	798	1263	0	High pair after gap	Top touches upper row
+61	exclude	G17.6	1203	1318	1230	1379	0	Painted leaf	No ink distinct
+61	exclude	G18.5	1193	1357	1262	1422	0	Painted leaf	No ink distinct
+61	draw	G17.5 G18.4	933	1302	1124	1421	0	Long descending tail to right of low row	Adjacent faint tail below
+61	draw	G18.1	232	1376	495	1486	0	Long returning tail at lower left	Slight angle
+61	draw	G19.2	762	1407	971	1502	0	Final group with paired high loops	Tip next to upright from row above
+62	draw	G1.1 G3.1	684	483	1030	601	0	Two long stems opening top line	Faint initial ink
+62	draw	G3.3	1252	478	1427	573	0	Raised pair followed by low loops	Gap at right
+62	draw	G3.3	1454	482	1751	582	0	Angular opener then tall pair after gap	Pale start
+62	draw	G2.1 G3.7	2178	461	2531	566	0	Raised pair within final stretch	Final bow faint
+62	draw	G7.4 G9.3	1300	782	1490	899	0	Pale high pair above tight bends	Top near clear interval
+62	draw	G9.4	1521	773	1761	888	0	Tall stem with extended crosspiece	Low bends at left
+62	draw	G9.6 G9.7	1860	765	2189	866	0	Long crossbar over stem divides baseline run	Possible gap by upright
+62	draw	G8.1 G9.8	2226	752	2347	849	0	Loop over bent crossing	Tall tip
+62	draw	G8.2 G8.3 G9.9	2357	780	2488	847	0	Short low group with elevated dash	Small gap to following oval
+62	draw	G8.2 G8.3 G9.9	2502	734	2640	822	0	Paired shafts after gap	Final turn faint
+62	exclude	G15.1	2213	1060	2301	1094	0	Repeated slice of G13.10	No additional row
+62	draw	G14.7	1952	1070	2115	1140	0	Terminal rising loop and trailing strokes at foot of block	Reaches beneath row above
+63	draw	G1.1	430	333	655	439	0	Extended opening curved upright	Top tiny loop
+63	draw	G1.2	687	336	953	449	0	High pair over first row	Descender near next line
+63	draw	G4.1	432	603	628	677	0	Opening arc extends left	Tip pale
+63	draw	G6.1 G8.2	1613	329	1766	460	0	Faint high crossing above two uprights	Top indistinct
+63	draw	G7.1 G8.3	1801	348	1913	467	0	Double high rising over low oval	Very pale at right
+63	draw	G7.2 G8.4	1921	337	2083	462	0	Loop tips rising over final run	Faint crossing
+63	draw	G13.1	444	869	568	1014	0	Tall opening loop and returning arc to left	Long shaft
+63	draw	G12.1 G13.2	567	902	931	1017	0	Paired loops above long uprights	Low bends run close together
+63	exclude	G16.3	930	1182	955	1245	0	Thin strip of dark green leaf	Follows outline
+63	draw	G20.1 G21.4	1119	1445	1280	1552	0	Two raised loops and cross	Beside leaf
+63	draw	G21.3	760	1485	913	1556	0	Low run ending with faint bent tail	Gap to right
+63	draw	G21.3	932	1484	1099	1556	0	Higher coil after interval and short slants	Pale tips
+64	draw	G1.1 G3.1	708	438	986	551	0	Pair of long shafts with loop	Pale opening
+64	draw	G3.3	1150	426	1302	547	0	Tall shaft and open right bend	Top faint
+64	draw	G2.1 G3.4	1332	437	1559	547	0	High paired loops above dark shafts	Right loop faint
+64	draw	G7.2	981	807	1135	877	0	Bent tail before broad gap	Pale
+64	draw	G7.2	1169	802	1288	883	0	Low run after gap	Slight mark above
+64	exclude	G9.1	2067	402	2156	447	0	Curved edge of blue petal	Reaches over top row
+64	draw	G9.2 G10.1	2051	405	2379	533	0	Tall crossed loop with low strokes on both sides	High tip faint
+64	draw	G15.1 G16.1	730	1396	891	1516	0	Opening tall paired shafts with upper loop	Slight raised bend to right
+64	draw	G16.5	1486	1404	1747	1503	0	Broad double loop over tall pair	Additional elevated mark
+64	draw	G17.3	1170	1523	1356	1587	0	Short slants and terminal bend before wide space	Light final curve
+64	draw	G17.3	1386	1504	1698	1589	0	Crossed uprights after space	Tops nearly touch previous line
+64	draw	G18.1 G19.1	728	1582	958	1684	0	Pair of tall loops at centre	Near preceding row
+64	draw	G21.1	2101	1401	2292	1506	0	Paired loops above stretch right of stem	Close to next row

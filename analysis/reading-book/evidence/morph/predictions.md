@@ -1,0 +1,10 @@
+# G1 test before opening the reserve
+
+The [design](../../../../analysis/reading-book/evidence/design.md) defines the held scans. Development inspection of frequent recorded runs and adjacent signs suggested this test. All predictions concern positions within one straight fragment, in indexed order. No word boundaries are supplied to select positions.
+
+* Following any of the four frequent predecessors G75, G9, G54 and G63, G1 should lead into G87 more often than if it were a freely added left ending or independent particle. Compare on the same scan after exactly the same predecessor. For sites with G1 before G87, the book should record much more space before G1 than between G1 and G87. Preserve counterexamples.
+* Among G87 sites with those predecessors and optional intervening G1, G1 should be more common if G3 follows G87 than if G54 or G63 follows it. Match on scan and identical predecessor. This checks selection beyond the immediate pair.
+* Among G87 followed by G3, the G1 option should be more common after G75 than after the other three predecessors, even for the same scan and exact continuation through three further signs. Check with recorded variants, then with groups pooled across variants. Test the same directional contrast separately for each alternative predecessor.
+* The longer sequences after G87 then G3 should be reusable with or without G1. Tabulate the ten commonest three-sign continuations from development, count both alternatives in the reserve and compare the number of shared continuation types with G1 assignments shuffled within scan and predecessor. Such overlap alone is expected for frequent continuations. Test for residual predictability with a direct comparison of G1 frequencies given scan block and predecessor versus those same frequencies refined by the three signs.
+
+The stricter case of a meaningful element that always attaches in writing cannot be distinguished from an optional spelling component by these checks. A comparison of the two written sides cannot identify grammatical words.

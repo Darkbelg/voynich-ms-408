@@ -1,0 +1,134 @@
+[
+  {
+    "team": "01-attempts",
+    "planned_subagents": 10,
+    "launch": {
+      "threadId": "mcp:launch:01d8d4ed4976cdfd4db876bd6e270ff860921fa45be7eafa8e016f00b65e3af4",
+      "link": "[Previous attempts to read MS 408](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:01d8d4ed4976cdfd4db876bd6e270ff860921fa45be7eafa8e016f00b65e3af4)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A01d8d4ed4976cdfd4db876bd6e270ff860921fa45be7eafa8e016f00b65e3af4:ordinal:1",
+      "status": "preparing"
+    },
+    "assignment": "The user authorized this research thread and its 10 independent subagents as part of a six-team, 58-subagent review. Your responsibility is Previous attempts to read MS 408. The sole goal is recovering what the author wrote. Build the searchable evidence inventory of prior attempts. Cover distinct historical proposed readings, languages and encodings, alleged names/cribs, picture correspondences, and recent published negative and positive tests in multiple research groups and our work. Include well-documented outside attempts as well as local archives. Distinguish proposing an idea vs testing it, source vs later rejection and overlapping inputs. Capture meaningful results and failed predictions, no padding, distinguish untested and unsupported from disconfirmed. Cover breadth with a precise traceable set of at least 20 real attempts where evidence allows. You own attempts.csv with header id,author,approach,claim,test,outcome,status,limitation,source,location,url in addition to the report. Each row points to an existing local FILE via path relative to your directory (use ../ etc for project materials) and original URL when external. CSV quoted as needed. Do not rely on arbitrary translation claims as facts. Use the already archived sources first.\n\nStart exactly 10 native independent subagents with distinct substantive bounded roles, fresh contexts for visual readers, no grandchildren and no other threads. You and your agents may write ONLY inside analysis/decipherment-review/01-attempts/. Create your own files there. You share the project with others, do not edit or revert their files. Read project AGENTS.md. Keep independent, do not inspect any other directory in analysis/decipherment-review or contact other teams. Use previous materials outside this review as appropriate. For external research consult primary sources where feasible, check existing offline archives first, record local links, exact locations, URLs, author, dates/versions, checksums and gaps. No external messages. Use tools proportionately, do not run untrusted archived code. Preserve separate contributions. Complete the work within this turn. Deliver a concise report.md, sources manifest, roles.md recording each distinct agent, assignment, actual outcome and contribution path, and the specified files. Check paths, avoid duplicating whole archives. In your final response give precise file paths, coverage, subagent completion counts, any failures or limitations, and the strongest finding and counterevidence. The coordinator will read your output. Do not wait for other leads."
+  },
+  {
+    "team": "02-assumptions",
+    "planned_subagents": 8,
+    "launch": {
+      "threadId": "mcp:launch:ba42f2a33ba7bced43e66708cbdd0e73f94aade9addff76a5c59e043253d1019",
+      "link": "[Assumptions behind proposed readings](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:ba42f2a33ba7bced43e66708cbdd0e73f94aade9addff76a5c59e043253d1019)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3Aba42f2a33ba7bced43e66708cbdd0e73f94aade9addff76a5c59e043253d1019:ordinal:1",
+      "status": "preparing"
+    },
+    "assignment": "The user authorized this research thread and its 8 independent subagents as part of a six-team, 58-subagent review. Your responsibility is Assumptions behind proposed readings. The sole goal is recovering what the author wrote. Independently identify the assumptions most capable of changing how MS 408 is read. Trace them to specific attempts, including our own, give evidence for and against, source dependence (including how EVA leaks in), counterexamples and a feasible decisive observation. Include physical, editorial, linguistic, iconographic and methodological issues per relevance. Supply assumptions.csv with header id,assumption,stakes,evidence,alternative,discriminator,source,location,url plus report. Each source is an existing local file path relative to your directory and include original URL when external. Ground the top candidates in checkable cases. Preserve uncertainty.\n\nStart exactly 8 native independent subagents with distinct substantive bounded roles, fresh contexts for visual readers, no grandchildren and no other threads. You and your agents may write ONLY inside analysis/decipherment-review/02-assumptions/. Create your own files there. You share the project with others, do not edit or revert their files. Read project AGENTS.md. Keep independent, do not inspect any other directory in analysis/decipherment-review or contact other teams. Use previous materials outside this review as appropriate. For external research consult primary sources where feasible, check existing offline archives first, record local links, exact locations, URLs, author, dates/versions, checksums and gaps. No external messages. Use tools proportionately, do not run untrusted archived code. Preserve separate contributions. Complete the work within this turn. Deliver a concise report.md, sources manifest, roles.md recording each distinct agent, assignment, actual outcome and contribution path, and the specified files. Check paths, avoid duplicating whole archives. In your final response give precise file paths, coverage, subagent completion counts, any failures or limitations, and the strongest finding and counterevidence. The coordinator will read your output. Do not wait for other leads."
+  },
+  {
+    "team": "03-plants",
+    "planned_subagents": 10,
+    "launch": {
+      "threadId": "mcp:launch:88884d728b0db06f17e43d1a5e96ce5a1a6d06e18f6787e8ee3b47d520f76edb",
+      "link": "[What the plant-label tests actually rule out](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:88884d728b0db06f17e43d1a5e96ce5a1a6d06e18f6787e8ee3b47d520f76edb)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A88884d728b0db06f17e43d1a5e96ce5a1a6d06e18f6787e8ee3b47d520f76edb:ordinal:1",
+      "status": "preparing"
+    },
+    "assignment": "The user authorized this research thread and its 10 independent subagents as part of a six-team, 58-subagent review. Your responsibility is What the plant-label tests actually rule out. The sole goal is recovering what the author wrote. Independently investigate why apparently corresponding plants fail to share identifiable written names. Separate wrong drawing matches, label attachment, transcription, spelling, lack of name repetition and unsupported semantic assumptions. Start visual readers fresh at ink without prior claims. Check specific cases against Yale, account for context and rival matches. Compare extant research including Bouchard, Bystroushaak, thisisntjon and our own. Do at least one concrete discriminating check using offline primary evidence. Report whether any failures have a demonstrated cause, whether any reading survives, what is unresolved. Include cases.csv with header id,case,observation,interpretation,alternative,decision,source,location,url plus report, relative paths to existing local files and external URLs.\n\nStart exactly 10 native independent subagents with distinct substantive bounded roles, fresh contexts for visual readers, no grandchildren and no other threads. You and your agents may write ONLY inside analysis/decipherment-review/03-plants/. Create your own files there. You share the project with others, do not edit or revert their files. Read project AGENTS.md. Keep independent, do not inspect any other directory in analysis/decipherment-review or contact other teams. Use previous materials outside this review as appropriate. For external research consult primary sources where feasible, check existing offline archives first, record local links, exact locations, URLs, author, dates/versions, checksums and gaps. No external messages. Use tools proportionately, do not run untrusted archived code. Preserve separate contributions. Complete the work within this turn. Deliver a concise report.md, sources manifest, roles.md recording each distinct agent, assignment, actual outcome and contribution path, and the specified files. Check paths, avoid duplicating whole archives. In your final response give precise file paths, coverage, subagent completion counts, any failures or limitations, and the strongest finding and counterevidence. The coordinator will read your output. Do not wait for other leads."
+  },
+  {
+    "team": "04-historical",
+    "planned_subagents": 10,
+    "launch": {
+      "threadId": "mcp:launch:f85a2d64a5ccfba4eb43ce9f878448e76670a04f957cb612e06a5c8ad441c166",
+      "link": "[Historical explanations for missing names](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:f85a2d64a5ccfba4eb43ce9f878448e76670a04f957cb612e06a5c8ad441c166)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3Af85a2d64a5ccfba4eb43ce9f878448e76670a04f957cb612e06a5c8ad441c166:ordinal:1",
+      "status": "preparing"
+    },
+    "assignment": "The user authorized this research thread and its 10 independent subagents as part of a six-team, 58-subagent review. Your responsibility is Historical explanations for missing names. The sole goal is recovering what the author wrote. Phase 2. First read the finished reports, ledgers and material evidence in analysis/decipherment-review/{01-attempts,02-assumptions,03-plants}. Do not inspect the work of 05 or 06. Use the actual unresolved problems as constraints. Test tangible, period-appropriate ways in which the same referent may be written differently or absent. Cover known historical herbals, headings, abbreviations, generic terms/parts, alternate nomenclature, indices, historical codes, tables or other systems only where they help identify what we could read. Use real comparable primary examples, existing archives first, include specific readings, alternatives, and tests on known material showing when the approach can recover something and when it fails. Avoid historical analogy as proof or ten disconnected essays. Delimit what transfers across genres, editions and dates. Rank the mechanisms by relevance and evidence and give concrete ways to distinguish them on MS 408. Deliver historical.csv with header id,mechanism,example,evidence,limit,test,source,location,url in addition to report.md. Relative paths to actual local files. The plant team already counted chapters 41–50 in the Latin De viribus herbarum, and earlier work used Gart and Egerton controls. Build on rather than repeat those checks. Judge against the actual signal loss in MS 408. What historical mechanism would cause so few full repeats yet preserve enough correspondence to identify the next phrase? Include a failure on known material where present.\n\nStart exactly 10 native independent subagents with distinct substantive bounded roles, fresh contexts for visual readers, no grandchildren and no other threads. You and your agents may write ONLY inside analysis/decipherment-review/04-historical/. Create your own files there. You share the project with others, do not edit or revert their files. Read project AGENTS.md.  Use previous materials outside this review as appropriate. For external research consult primary sources where feasible, check existing offline archives first, record local links, exact locations, URLs, author, dates/versions, checksums and gaps. No external messages. Use tools proportionately, do not run untrusted archived code. Preserve separate contributions. Complete the work within this turn. Deliver a concise report.md, sources manifest, roles.md recording each distinct agent, assignment, actual outcome and contribution path, and the specified files. Check paths, avoid duplicating whole archives. In your final response give precise file paths, coverage, subagent completion counts, any failures or limitations, and the strongest finding and counterevidence. The coordinator will read your output. Do not wait for other leads."
+  },
+  {
+    "team": "05-strategies",
+    "planned_subagents": 10,
+    "launch": {
+      "threadId": "mcp:launch:452607219408cdea580f5ce3ee09ae2aa57b1d9547ed3ef12157537448bd2226",
+      "link": "[Ways to recover a first secure reading](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:452607219408cdea580f5ce3ee09ae2aa57b1d9547ed3ef12157537448bd2226)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A452607219408cdea580f5ce3ee09ae2aa57b1d9547ed3ef12157537448bd2226:ordinal:1",
+      "status": "preparing"
+    },
+    "assignment": "The user authorized this research thread and its 10 independent subagents as part of a six-team, 58-subagent review. Your responsibility is Ways to recover a first secure reading. The sole goal is recovering what the author wrote. Phase 2. Read completed outputs under analysis/decipherment-review/{01-attempts,02-assumptions,03-plants} and decisions.md. Do not inspect 04 or 06. Independently identify genuinely different strategies to recover what the author wrote. Compare each to closest prior attempts, including the archive bibliography in references/headings.csv (French, Czech and English, labels automatic) and existing project work including analysis/sky, ring-order and reconstruction. Look beyond plants if evidence warrants. Do not promise novelty based just on absence from our index. Give initial candidate list and reasons for rejection. Design a narrow shortlist of at most three feasible, falsifiable experiments, including at least one seeking a concrete referent or value if defensible. Identify exact available material, source of independent target values, locked transformations and units, development and untouched evaluation sets where feasible, disclosure of prior exposure, comparisons, thresholds, failure criteria and what could actually be read on success. Use small feasibility checks where useful, no fishing to match known results. Prepare reproducible instructions and any necessary inputs for independent challenge, and rank honestly even if no route currently justifies execution. Deliver strategies.csv with header id,proposal,prior,change,target,test,failure,source,location,url and protocols.md plus report.md. Relative paths to actual local files. Take into account reassign.md, the f99v.31/34 same-page lead, the f35v.12 selection reversal and the cross-project prior art. A correlation in a transcription is not a reading. Look for an external anchor, not simply another way to predict glyphs. Do not select only plant tests. Save the actual selection and test mechanics so that team 06 can try to break them.\n\nStart exactly 10 native independent subagents with distinct substantive bounded roles, fresh contexts for visual readers, no grandchildren and no other threads. You and your agents may write ONLY inside analysis/decipherment-review/05-strategies/. Create your own files there. You share the project with others, do not edit or revert their files. Read project AGENTS.md.  Use previous materials outside this review as appropriate. For external research consult primary sources where feasible, check existing offline archives first, record local links, exact locations, URLs, author, dates/versions, checksums and gaps. No external messages. Use tools proportionately, do not run untrusted archived code. Preserve separate contributions. Complete the work within this turn. Deliver a concise report.md, sources manifest, roles.md recording each distinct agent, assignment, actual outcome and contribution path, and the specified files. Check paths, avoid duplicating whole archives. In your final response give precise file paths, coverage, subagent completion counts, any failures or limitations, and the strongest finding and counterevidence. The coordinator will read your output. Do not wait for other leads."
+  },
+  {
+    "team": "06-challenge",
+    "planned_subagents": 10,
+    "launch": {
+      "threadId": "mcp:launch:be07d971a6dd6d53af43e937afb5ce68855923beb36051c226036f4c13d3051e",
+      "link": "[Independent checks of proposed readings and experiments](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:be07d971a6dd6d53af43e937afb5ce68855923beb36051c226036f4c13d3051e)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3Abe07d971a6dd6d53af43e937afb5ce68855923beb36051c226036f4c13d3051e:ordinal:1",
+      "status": "preparing"
+    },
+    "assignment": "The user authorized this research thread and its 10 independent subagents as part of a six-team, 58-subagent review. Your responsibility is Independent checks of proposed readings and experiments. The sole goal is recovering what the author wrote. Phase 3. Independently challenge this project's strongest evidence and shortlisted proposals in analysis/decipherment-review. Read the five completed reports, decisions.md and 05-strategies/protocols.md. Assign agents to distinct tests, blind to the result to be tested wherever feasible, give neutral tasks to any visual readers. Cover the most important proposals and their rivals, not just documentation. Attempt independent reproduction from underlying data with new code/calculations or fresh visual readings. For the leading proposals, assess whether the promised evidence actually exists and whether rules succeed on controls or are defeated by a specific counterexample. No opening or consuming explicitly reserved evaluation specimens. Include an independent check of 18 plant pairings and the upper bound in reassign.md using the original edition files rather than the parent CSV. Check the narrower local.md screen for the robust repeat if useful. Also check the historical comparison, the most consequential prior proposed reading and assumptions. Distinguish reading something from measuring repetition. Report which strategies survive, which should be dropped, what precise modifications are necessary and any realistic tie. Use the supplied project archives with provenance and do not overstate replication. Deliver challenges.csv with header id,claim,check,outcome,alternative,verdict,source,location,url and report.md, sources manifest, roles.md, code/decisions with evidence. Source column is a relative path to an actual local file. Preserve errors and uncertainty. You are checking frozen work, so don't ask the earlier threads to fix it. Check especially the claimed common stretch on the two bull panels (is the control fair for those two diagrams being on the same scan? does it distinguish the referent or another factor?), the f99v transfer rule, and the historical proposal to distinguish a fixed expression from a following variable one. Require an actual test of how many independent contrasts are available before recommending that last idea. Do not spend final validation material on method selection. Identify the best positive exception as well as strongest failed claim.\n\nStart exactly 10 native independent subagents with distinct substantive bounded roles, fresh contexts for visual readers, no grandchildren and no other threads. You and your agents may write ONLY inside analysis/decipherment-review/06-challenge/. Create your own files there. You share the project with others, do not edit or revert their files. Read project AGENTS.md.  Use previous materials outside this review as appropriate. For external research consult primary sources where feasible, check existing offline archives first, record local links, exact locations, URLs, author, dates/versions, checksums and gaps. No external messages. Use tools proportionately, do not run untrusted archived code. Preserve separate contributions. Complete the work within this turn. Deliver a concise report.md, sources manifest, roles.md recording each distinct agent, assignment, actual outcome and contribution path, and the specified files. Check paths, avoid duplicating whole archives. In your final response give precise file paths, coverage, subagent completion counts, any failures or limitations, and the strongest finding and counterevidence. The coordinator will read your output. Do not wait for other leads."
+  }
+]

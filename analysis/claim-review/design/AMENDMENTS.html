@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coordinator&#x27;s amendments to the revised plan</title><style>:root{--b:#f7f5f0;--i:#22201c;--l:#ddd7ca;--a:#2f5d62;--c:#fff}@media(prefers-color-scheme:dark){:root{--b:#1b1a18;--i:#ece7dc;--l:#3c3933;--a:#8fc1c6;--c:#262421}}body{margin:0 auto;max-width:900px;padding:24px;background:var(--b);color:var(--i);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:var(--a)}table{border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}td,th{border:1px solid var(--l);padding:5px 9px;text-align:left;vertical-align:top;overflow-wrap:normal}img{max-width:100%;height:auto;background:var(--c);border-radius:4px}blockquote{border-left:3px solid var(--l);margin-left:0;padding-left:16px}code{font-size:.88em}h1{line-height:1.2}</style><body><h1 id="coordinators-amendments-to-the-revised-plan">Coordinator's amendments to the revised plan</h1>
+<p>Written 21 December 2026, 22:20 UTC, before any MS 408 photograph, crop or packet view was opened by the coordinator or by any reader of this review. <code>PLAN-revised.md</code> stands except where this file says otherwise. Where the two differ, this file wins.</p>
+<h2 id="the-task">The task</h2>
+<p>The text in force is <code>GOAL-as-set-2059.md</code>, the goal as it stood when this session's <code>/goal</code> was issued. <code>VOYNICH-TRANSLATION-GOAL.md</code> was replaced at 21:30:57 by a different text about translating the writing. No agent session seen on this machine made that change. The plan's coverage table refers to the later text, so the section numbers there are wrong for this review. The review stays with the illustrations and the readable sources. The writing in MS 408 is not interpreted.</p>
+<h2 id="a1-every-labelled-picture-is-a-control">A1. Every labelled picture is a control</h2>
+<p>The revised plan rests on 48 controls and 88 agent-made decoys. Such small numbers cannot settle a pass rate, and each control has its own agent-made history. Instead:</p>
+<ul>
+<li>The deck in <code>deck.tsv</code> holds 465 labelled medieval pictures of 138 plants, 114 of them with pictures in two or more unrelated book families. Writing is hidden. Two independent readers describe each picture on the coded sheet <code>GQ.md</code> under a neutral number.</li>
+<li>Each deck picture is then treated as an unknown. Its own book family is removed and all plants are ranked by how well their remaining pictures fit its description. This gives several hundred trials with a known answer, and it needs no MS 408 image.</li>
+<li>The same readers' sheet, instructions and effort are used for MS 408, so the rates carry over as far as the drawing style allows.</li>
+</ul>
+<h2 id="a2-the-new-feature-test-replaces-p1-and-the-transplant-test">A2. The new-feature test (replaces P1 and the transplant test)</h2>
+<p>One predicted feature per plant is a weak test. All questions not yet used in the project's record of that drawing are scored together.</p>
+<ul>
+<li>For drawing <em>d</em>, plant <em>k</em> and a set of questions <em>Q</em>, the score is the sum over <em>Q</em> of w × log(share of <em>k</em>'s pictures giving the observed answer ÷ share of all deck pictures giving it). Shares are smoothed towards the deck average. Answers of both readers count half each. An answer marked <code>h</code> or <code>x</code> contributes nothing.</li>
+<li>w is the question's reliability in the deck: how much more often two pictures of one plant from unrelated families agree than pictures of different plants. Questions with no reliability get weight 0.</li>
+<li><strong>Simulated history.</strong> For a labelled picture, a random set of questions the size of MS 408's median used set is called "used". The <em>true</em> claim is the right name. The <em>searched wrong</em> claim is the best-fitting wrong name on the used questions, which copies how a name is picked for its look. Both are then scored on the unused questions only.</li>
+<li>The pass rule is chosen on one half of the deck and its pass rates are measured on the other half. The rule and both rates are fixed in the lock.</li>
+<li>For MS 408 the used questions come from the clerks' coding of the project record. Pictures cited in PLANTS.md for the claim are left out of the reference pictures.</li>
+<li>The same script makes a searched wrong claim for every MS 408 drawing. This replaces the 40 decoys and the transplant test.</li>
+</ul>
+<h2 id="a3-line-ups">A3. Line-ups</h2>
+<ul>
+<li>Kept, with the changes of <code>PLAN-revised.md</code> section 4, for the names that have fresh pictures. Forty labelled drawings go through as controls, each once with its true name and once with a searched wrong name chosen by an agent from pictures. Different readers see the two.</li>
+<li>The short form before the line-up is dropped, because the describers' sheets already hold a blind description made by other readers.</li>
+<li><em>Supported</em> still needs the new-feature test and the line-up to succeed for both readers, no contradicted necessary feature, and rates that make a pass worth something. The licence rule of section 3 is applied to the measured rates.</li>
+</ul>
+<h2 id="a4-ruling-out-by-a-drawn-feature">A4. Ruling out by a drawn feature</h2>
+<p>As in the revised plan: two profile writers must call the feature necessary, no securely labelled picture of the plant may show another option, pictures from at least three families must have been described, and both blind readers and the coordinator must see the contrary on the drawing.</p>
+<h2 id="a5-reductions">A5. Reductions</h2>
+<ul>
+<li>No separate pilot. The two readings of 465 pictures measure the agreement on every question. A question with less than 60 % agreement is dropped from scoring at the lock.</li>
+<li>Small drawings: colour whole view by two describers, then grey shuffled tiles by two other readers. The separate grey whole view is dropped, since the tiles already remove both colour and silhouette.</li>
+<li>Matching trials: the control classes of section 5 are kept at 20 to 30 pairs each, ten trials per agent.</li>
+<li>Source sheets (section 15) belong to the later goal text and are dropped. The commonness tables of section 10 stay.</li>
+<li>Tier B plant rows get what the descriptions give without further readers.</li>
+</ul>
+<h2 id="a6-things-that-stay-fixed">A6. Things that stay fixed</h2>
+<p>The lock before any MS 408 view, two independent readers for every observation, neutral numbers, the file audit of transcripts, the blocking conditions of section 12, <em>Not tested</em> as a status of its own, block 1 of placement (F203, F204, V38), and reviewers who try to overturn every <em>Supported</em> and <em>Ruled out</em> verdict.</p>
+<h1 id="part-b-rules-fixed-after-the-measurements-on-labelled-pictures">Part B. Rules fixed after the measurements on labelled pictures</h1>
+<p>Written 21 December 2026, 22:51 UTC. Still no MS 408 photograph, crop or packet view opened. All numbers below come from labelled medieval pictures only.</p>
+<h2 id="b1-what-the-controls-showed">B1. What the controls showed</h2>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pictures described twice</td>
+<td>436 of 465 (29 unusable), 138 plants</td>
+</tr>
+<tr>
+<td>Agreement of two readers on a coded question</td>
+<td>81–100 %. The readers are two runs of the same model, so shared habits of seeing are not excluded</td>
+</tr>
+<tr>
+<td>File audit</td>
+<td>no reader opened another reader's answers or the key</td>
+</tr>
+<tr>
+<td>Right plant ranked first of about 136 on the coded sheet</td>
+<td>24 % (chance: under 1 %). In the first ten: 59 %</td>
+</tr>
+<tr>
+<td>Stated chance against real hit rate</td>
+<td>in step (stated 0.28, right 0.22; stated 0.50, right 0.59; stated 0.69, right 0.69)</td>
+</tr>
+<tr>
+<td>A name searched for its look, tested on features nobody used</td>
+<td>no useful test. PLANTS.md and the notes already describe a median of 21 of 30 coded features per assigned drawing. A2 is therefore dropped</td>
+</tr>
+<tr>
+<td>Line-up of six: right plant present</td>
+<td>both readers prefer it to all others and to "none" in 37 %</td>
+</tr>
+<tr>
+<td>Line-up: best-looking wrong plant, right plant absent</td>
+<td>the same in 5 %</td>
+</tr>
+<tr>
+<td>Both readers give a panel 80 points or more</td>
+<td>right in 24 of 26</td>
+</tr>
+<tr>
+<td>"Copied from one model", both readers</td>
+<td>10 of 35 known copies, 0 of 64 trials without a copy</td>
+</tr>
+<tr>
+<td>Labelled pictures that contradict a feature two writers call necessary for the plant</td>
+<td>64 of 268 (24 %)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="b2-plant-names-type-p-from-pictures">B2. Plant names (type P), from pictures</h2>
+<p>Two measurements for each claim: the coded fit (<code>tools/ms_fit.py</code>) and a line-up (<code>tools/lineups_ms.py</code>: the claimed plant and the five others that fit the coded sheet best, two new readers). The rule is in <code>tools/verdict_rule.py</code>:</p>
+<ul>
+<li><strong>Supported</strong>: both readers give the claimed panel at least 70 points and prefer it to every other panel and to "none", and the name is in the best tenth of the coded fit, and no usable necessary feature is contradicted. In the controls 18 % of right names and 2 % of best-looking wrong names reach this. With about 75 claims one or two false ones must be expected, and the report says so.</li>
+<li><strong>Weakened</strong>: both readers give at most 5 points and the name ranks so low on the coded sheet that only a tenth of right names rank as low. This hits 9 % of right names. Or: a usable necessary feature is contradicted for both describers and an excuse is left. Or: both readers prefer one other plant with at least 70 points each.</li>
+<li><strong>Ruled out</strong>: a feature marked "may rule out" in <code>design/necessary.tsv</code> (called necessary by both writers, no contradiction in labelled pictures from three or more families) is contradicted for both describers and for the coordinator at original size, and paint, cropping, damage, growth stage and rough drawing are each considered and rejected in writing. A second reviewer tries to overturn it.</li>
+<li><strong>Insufficient evidence</strong>: no labelled picture of the plant on disk outside those the project already used, or fewer than eight questions answered on the drawing.</li>
+<li><strong>Still plausible</strong>: everything else. It means "not excluded, and no better supported than a good-looking wrong name would be".</li>
+</ul>
+<p>Names with a single book family behind them can be Weakened or Still plausible, and are never Supported.</p>
+<h2 id="b3-all-71-names-together">B3. All 71 names together</h2>
+<p><code>tools/share.py</code> compares the ranks of the claimed names with the ranks of right names and of searched wrong names in the deck, and gives the range of shares of right names that would produce them. This is one statement about the set. It does not single out any name.</p>
+<h2 id="b4-repeats-r-and-shared-models-k-s-with-two-pictures">B4. Repeats (R) and shared models (K, S with two pictures)</h2>
+<p>Single-picture line-ups in the same form: the target, the claimed counterpart, the recorded rival where one exists, and the pictures that agree best on the coded sheet.
+- <strong>Supported</strong>, same plant: both readers prefer the counterpart to all others and to "none" with at least 50 points each (0 of 32 trials without the plant, 4 of 32 with it). <strong>Weakened</strong>: both give it at most 5 points and both prefer another panel. A miss alone means little: half of the true pairs get at most 5 points.
+- <strong>Supported</strong>, one model: both readers name the counterpart as copied from the same model (10 of 35 true, 0 of 64 false) and give shared particulars. A miss does not weaken the claim, because two in three known copies are missed. It is then <em>Insufficient evidence</em>, unless both give it at most 5 points as a plant (20 % of known copies), which is <em>Weakened</em>.
+- <strong>Ruled out</strong> only by a clearly drawn difference that cannot occur within the claimed rank, as in the plan.</p>
+<h2 id="b5-small-drawings">B5. Small drawings</h2>
+<p>Reader 1 sees the colour view, reader 2 the grey view, both with the whole drawing on its page. Shuffled tiles are dropped: the coded sheet records structure and not outline, and the second reader has no colour. A drawing whose class (<code>show</code>) or root and leaf codes differ between the two views is marked "depends on colour or reader".</p>
+<h2 id="b6-rounded-bellies">B6. Rounded bellies</h2>
+<p>Only 2 figures of women known to be pregnant and 10 known not to be could be found on disk. That is too few to calibrate. D016, D167 and D168 are <em>Insufficient evidence</em>. The belly outlines are recorded without a verdict.</p>
+<h2 id="b7-names-n-and-passages">B7. Names (N) and passages</h2>
+<p>Two independent workers judged 42 name rows and agree on 38. Where they differ the less definite verdict stands (<em>Still plausible</em> before <em>Weakened</em>, <em>Weakened</em> before <em>Ruled out</em>, <em>Still plausible</em> before <em>Supported</em>). Passage corrections found by both workers are checked by the coordinator on the page image.</p>
+<h2 id="b8-everything-else">B8. Everything else</h2>
+<p>Objects, placement, counts, diagrams and baths follow sections 7 to 9 and 12 of the revised plan, with the question sheets in <code>design/questions/*-final.tsv</code> and <code>design/use-questions-*.tsv</code>. Two readers answer every question. A claim whose rival predicts the same picture is <em>Insufficient evidence (same picture)</em>. A claim about what the text says or intends is <em>Insufficient evidence (needs the text)</em>. A claim no question could be written for is <em>Not tested</em>, with the reason.</p>
+<h2 id="b9-recognition">B9. Recognition</h2>
+<p>A reader thought of the right plant for 203 of 403 scored deck pictures. There the right name ranks first in 36 %. Where no reader thought of it the figure is 10–12 %, still well above chance (under 1 %). Recognition may show that a picture is clear, or it may have coloured the codes. So every MS 408 drawing is compared with deck pictures of its own kind: those a reader recognised if a reader names the claimed plant, else those nobody recognised. The register shows which group was used.</p>
+<h1 id="part-c-corrections-after-the-plant-lock">Part C. Corrections after the plant lock</h1>
+<p>Written 21 December 2026 while the count readers were at work.</p>
+<h2 id="c1-a-mistake-in-the-placement-packets-and-its-repair">C1. A mistake in the placement packets, and its repair</h2>
+<p>I built the packets of the set place1 at 23:18:44 UTC while its writer was still revising the file, and I handed both placement sets out without the asking order that the writers had put in the comment column. Effects:
+- 8 rows were read on an outdated view or with an outdated letter (L1132, L1133, L1160, L1164, L1166, L1172, L1173, L1182).
+- 9 rows speak of a paired view that was not in the packet (L1016, L1023, L1167 to L1171, L1174, L1175).
+- 27 rows of place2 were read by someone who also had a later-stage or same-scan row in the batch that could give the answer away.</p>
+<p>These 44 rows were asked again of new readers with the right views and without such neighbours (set <code>again</code>, <code>design/questions/again-key.tsv</code>). The second reading replaces the first for these rows. The first answers stay in <code>readers/place/</code>.</p>
+<p>The count sheet also changed after its packets were built, in the notes of its key only. No question, option or view differs. The checksums after all writers had finished are in <code>LOCK-questions-2.sha256</code>. No writer had access to a reader's answer.</p>
+<p>In the object set the 21 census rows were mixed with other questions although the writer asked for separate readers. The other questions show no list of objects, so this is noted and not repeated.</p>
+<h2 id="c2-how-far-a-necessary-feature-can-be-trusted">C2. How far a necessary feature can be trusted</h2>
+<p><code>tools/exclusion_control.py</code> leaves out one labelled picture at a time and asks whether a feature that all other pictures support would wrongly exclude it. That happens for 15 of 157 pictures (10 %) and for 23 of 525 single tests (4 %). Leaf division fails in 2 of 86. Of names shown as good-looking wrong ones 21 % break such a feature, of random wrong names 51 %, and of the MS 408 names 10 of 50 (20 %).</p>
+<p>So one broken feature is weak evidence. <em>Ruled out</em> for a plant name therefore also needs the two picture tests to be against it: at most 5 points from both readers in the line-up. This makes the rule stricter than the locked one and can only move a name from Ruled out to Weakened.</p>
+<h2 id="c3-pairs">C3. Pairs</h2>
+<p>"Both prefer another panel" in B4 is read strictly: the same other panel for both readers, above "none". The loose reading would weaken half of the true pairs of the controls.</p>
+<h2 id="c4-line-ups-for-the-second-group-of-plant-names">C4. Line-ups for the second group of plant names</h2>
+<p>The plan gave the tier B plant names no picture line-up and so no way to be Supported. The goal asks for one standard for all names. Before anyone read them, line-ups were built for every tier B name that has a labelled picture the project had not cited (<code>design/lineups-b.tsv</code>), in the same form and under the same verdict rule as the first group. Sneezewort (f53v) stays out, because the only yarrow pictures show another species.</p>
+<h2 id="c5-judges">C5. Judges</h2>
+<p>Claims that no script decides go to two judges who work apart under <code>design/SETTLE.md</code> (locked in <code>LOCK-settle.*</code>). One starts from the claim, the other from the rival. Where they differ I look at the evidence and take the less definite verdict unless one of them has made a plain mistake of fact, which I then state.</p>
+<h2 id="c6-how-the-parts-of-the-poppies-and-the-vervain-join">C6. How the parts of the poppies and the vervain join</h2>
+<p>The goal asks for the connection between parts to be compared. The coded sheet does not ask where a disc sits on a fruit. After my own look I wrote eight closed questions and mixed in three labelled poppies (<code>design/questions/parts-final.tsv</code>). Two new readers answered them and agree on all eleven.
+- Labelled poppies R300, R405 and R282, and f44v, f90r1, F153 and F162: one cap, disc or crown, at the end opposite the stalk.
+- f6r, on both bodies asked: a red-ringed opening at the end and a separate fringed patch on the side.
+- f3r: in the ink one kind of part is repeated up the axis; the red has no outline of its own.</p>
+<p>This step is exploratory, because I had looked first. It moves two names from Still plausible to Weakened: poppy for f6r (a second structure that no labelled poppy has) and vervain for f3r (4 points or fewer from both readers, a rank that 11 % of right names reach, and the red flower spikes that carried the name are not in the ink). By the locked rule alone both would have stayed Still plausible.</p></body></html>

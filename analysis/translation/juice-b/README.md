@@ -1,0 +1,17 @@
+# Do these two runs recur together?
+
+**The best match is between f.13r and f.103v.** Both show two marked cups, one additional cup and a descending pocket, then a substantial gap before two unmarked cups, a ring and a crossed eye with a fine down-left tail. The book assigns the same six groups in two runs. I would test them as a possible recurring phrase. The spacing establishes an internal break. It leaves the meaning and any connection between the two runs open.
+
+**F.53v has a longer first run and a doubtful bridge in the second.** Its two-lobed G64 sits about four columns before the marked pair. Cutting it off to obtain the same six positions would ignore that close fit. At ink 106006011 the book has G2. I slightly prefer two G296 cups because their top strokes fall short of each other. An interrupted bar remains plausible. Treat this as a possible longer variant pending further examples.
+
+|Passage|Book ink and pixels|Evidence in the photograph|
+|---|---|---|
+|[025 extract](025.png) · [f.13r original](../../../images/025_13r_1006098.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006098)|25011005–010, x601–881 y1108–1180|The arch above 005 has a dark left tip and a faint possible link to the bar. The descent from above stops close, making this the least secure raised mark. The bar at 008 is pale.|
+|[106 extract](106.png) · [f.53v original](../../../images/106_53v_1006179.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006179)|106006007–013, x1167–1500 y973–1082|The upper mark at 008 is a detached, nearly solid oval. The break in the possible bar at 011 spans x1392–1396, y1004–1011.|
+|[184 extract](184.png) · [f.103v original](../../../images/184_103v_1006255.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006255)|184007003–008, x807–1050 y555–628|Clearest example. A raised open hook meets 003 near (833,590). The vertical above 006 belongs to the triangular head on the row above. The bridge at 006 is continuous.|
+
+[First observations](first.md) were frozen before the [book lookup](current.tsv). The supplied windows make this a selected comparison. The book marks the gap between runs as clear in all three, and both outer divisions on f.13r as possible. The [pixel checks](measures.tsv) found about 50, 49 and 34–40 clear columns between runs respectively. They measure the longest stretch in the specified band without any pixel below a grayscale cutoff. Raising the cutoff from 145 to 160 leaves a five-column interruption at 106006011, against one column at 25011008 and none at 184007006. These checks cannot decide if a broken stroke was intentional.
+
+A useful next test would select all independently spaced occurrences of the first run, keeping those with an attached G64 separate, and check how often the second follows compared with nearby runs. A recurrence here alone gives no translation.
+
+Run `python3 analysis/translation/juice-b/check.py` from the repository root with Pillow. This checks the [originals and digests](sources.tsv) against the [Yale index](../../../index.csv) and rebuilds the extracts, measurements and [location](../../dictionary/10-review/visual/symbols/current/locations.tsv) lookup using [current runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv) and [open readings](../../dictionary/10-review/visual/symbols/current/held.tsv). Original retrieval dates are absent from the index. The extract retains whole G13 in neighbouring runs with its slant count.

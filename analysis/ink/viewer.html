@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ink in MS 408 · A visual study</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(14px,4vw,60px) 48px;background:#f7f5ee;color:#222d2a;font:16px/1.53 system-ui,sans-serif;max-width:1310px}
+header,nav,.tools,.heading,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c8c8bb;padding-bottom:16px;align-items:baseline}h1,h2,h3{font:normal 35px/1.16 Georgia,serif;margin:0}h2{font-size:27px}h3{font-size:22px}
+a{color:#086257;text-underline-offset:3px}p{margin:7px 0 14px}small,.sub,footer{font-size:13px;color:#535f5b}.tag{color:#8f4129;text-transform:uppercase;letter-spacing:.13em;font-weight:650;font-size:11px}
+nav{margin:17px 0 15px;justify-content:flex-start;gap:7px}
+button,select{font:inherit;cursor:pointer;background:#fffefa;border:1px solid #c4c6bc;color:#19352e;padding:7px 12px;border-radius:6px;max-width:100%}
+button:hover,select:hover{border-color:#046356}button.on{color:white;background:#14564e;border-color:#14564e}button:focus-visible,select:focus-visible{outline:3px solid #ba5b34;outline-offset:3px}
+nav button{font-size:14px}.tools{margin:10px 0 12px;justify-content:flex-start;font-size:14px}.tools label{display:flex;gap:6px;align-items:center}input{accent-color:#14564e}
+#pic{position:relative;margin:auto;max-width:100%}#pic img{display:block;width:100%;height:auto}#focus{position:absolute;box-shadow:0 0 0 2px #fff9db,0 0 0 4px #006756;border-radius:3px;pointer-events:none}
+#frame{overflow:auto;background:#ede9df;border-block:1px solid #bebcaa}
+#panel{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,1fr);gap:22px;margin:17px 0}#detail{padding:10px 0}
+#tabs{display:flex;align-content:flex-start;flex-wrap:wrap;gap:5px}#tabs button{font-size:13px;text-align:left;padding:7px 9px}#thumb{display:block;max-width:100%;margin-bottom:9px;max-height:205px;object-fit:contain;object-position:left}
+#txt{font:15px/1.48 monospace;overflow-wrap:anywhere}#txt p{margin:4px 0}#txt b{color:#945038}
+details,.section{border-top:1px solid #c6c8bc;padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:#174e46}.notes{max-width:85ch}.notes p{font-size:15px}
+#tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(224px,100%),1fr));gap:13px}
+#tiles button{padding:8px;font-size:14px;text-align:left}#tiles img{width:100%;display:block;aspect-ratio:1.75;object-fit:contain;background:#ebe7de;margin-bottom:5px}
+#which{width:min(440px,100%)}.step{display:flex;gap:6px}.step button{min-width:44px}
+[hidden]{display:none!important}@media(max-width:680px){#panel{grid-template-columns:1fr;gap:6px}h1{font-size:30px}h2{font-size:24px}#tiles{grid-template-columns:1fr 1fr}.tools{gap:9px}}
+</style></head>
+<body>
+<header><div><div class="tag">Beinecke MS 408 &nbsp; / &nbsp; Folio studies</div><h1>Reading the ink</h1></div><div class="sub" id="count"></div></header>
+<nav><button data-view="read" class="on">Inspect a passage</button><button data-view="compare">Compare forms</button><button data-view="results">Findings &amp; method</button></nav>
+<section id="read">
+<div class="heading"><select id="which" aria-label="Passage"></select><div class="step"><button id="prev" aria-label="Previous passage">←</button><button id="next" aria-label="Next passage">→</button></div></div>
+<div class="tools"><label><input id="blind" type="checkbox" checked>Ink only</label><label><input id="zoom" type="checkbox">Enlarge</label><button id="reveal">Show observations</button><a id="origin" target="_blank" rel="noopener">Yale image ↗</a></div>
+<div id="frame"><div id="pic"><img id="image" alt=""><div id="focus" hidden></div></div></div>
+<p class="sub" id="context"></p>
+<div id="panel" hidden><div id="detail"><img id="thumb" alt="Selected detail"><h3 id="name"></h3><p id="note"></p><small id="pos"></small></div><div id="tabs"></div></div>
+<details id="trans"><summary>Reveal both transcriptions</summary><p class="sub">Full corresponding lines can extend beyond the image. ZL is Zandbergen–Landini 3b and IT is Takahashi 2a. Both use EVA. A period records an apparent space and a comma an uncertain one. Apostrophes can encode raised marks. Text inside &lt;!…&gt; is a transcriber’s comment. The letters have no assigned pronunciation here.</p><div id="txt"></div></details>
+</section>
+<section id="compare" hidden>
+<h2>Compare the same kind of mark</h2><p>Choose a visual feature, then select a detail to restore its neighbouring lines.</p>
+<div class="tools"><select id="family" aria-label="Visual feature"></select><span class="sub" id="caption"></span></div><div id="tiles"></div>
+</section>
+<section id="results" class="notes" hidden>
+<h2>A small arch can change what we record</h2>
+<p>On <a href="#2r">f2r</a> two neighbouring groups have similar low strokes. A small arch sits above the opening of the second, separate from the wide curve at its end. <a href="#49r">f49r</a> has a fainter counterpart. Look at <a href="#19v">f19v</a> for a pair at the end of a line without that extra arch. My reading would keep the arch as a separate observation with an uncertain function.</p>
+<p>The previous comparison stripped apostrophes and comments before matching. In the ZL reading of f49r.15 it reduced <code>da'iin</code> to <code>daiin</code>. On f2r.10 it reduced <code>e'a'iin</code> to <code>eaiin</code>. Takahashi reads both neighbouring groups there as <code>saiin</code>. Neither the repetition nor the difference settles what the arch means.</p>
+<p><a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-petit-arc/RAPPORT.md">Bouchard’s earlier photographic study</a> identifies this same pair and the counterexample. Its line-end prediction failed at all 21 new locations. I located the two marked examples through apostrophes in ZL after the initial exercise. Two readers then examined the images without the transcriptions. This is a replication on selected examples.</p>
+<h3>A provisional inventory</h3>
+<p>At baseline I would distinguish open cups, closed rings, stacked loops, short oblique strokes and low bridges. Above them I would record tall single or paired stems, crossbars, small curls, and the longer returning curves. Below them I would trace straight shafts and diagonal or curved tails. Each can overlap the next line. Record the point of contact, the number of short slants, any apparent break and any extra mark. No fixed alphabet size follows from these parts.</p>
+<p>On <a href="#9r">f9r</a> the point where a curve meets the last stroke varies. On <a href="#37v">f37v</a> the length of the slant row changes. I would preserve both distinctions. The spaces on <a href="#114v">f114v</a> and <a href="#105r">f105r</a> vary in width, but the paired examples cannot determine whether these are the same words. None of these observations licenses a translation.</p>
+<h3>What the fresh pages showed</h3>
+<p>The first sample used the first two ordinary horizontal lines on four pages and about 1,000 pixels across from the start of each. The two independent AI readers had no transcriptions or earlier conclusions. They both picked out a small curl over two low feet joined by a horizontal stroke, most clearly on <a href="#25v">f25v</a>. They also saw an apparent stroke on <a href="#77r">f77r</a> continuing into the drawing. I knew EVA already. The folios were selected by hand, and the highlighted details are examples, not a census.</p>
+<p>Before opening <a href="#50r">f50r</a>, <a href="#80v">f80v</a> and <a href="#115r">f115r</a>, I predicted that the upright curl would recur over a low bridge. Each has a candidate. The one on f80v looks more like an oblique tick. On f115r one candidate touches the line above. Other curves terminate a single foot and cannot safely be grouped with these. No unambiguous detached dark arch appeared over a slant row in these three windows. The deliberately sought exceptions on f2r and f49r rule out an exclusive placement rule for all small arches.</p>
+<p>This resembles the established distinction between the plain and plumed bench in <a href="https://alumniacademy.yale.edu/sites/default/files/2021-07/The%20Linguistics%20of%20the%20Voynich%20Manuscript.pdf#page=8">Bowern and Lindemann</a>. A <a href="https://alumniacademy.yale.edu/sites/default/files/2021-07/Character%20Entropy%20in%20Modern%20and%20Historical%20Texts%20Comparison%20Metrics%20for%20an%20Undeciphered%20Manuscript.pdf#page=9">published alternative transcription</a> already separates the plume. The physical examples leave open whether the marks represent distinct characters, abbreviations or scribal variation.</p>
+<h3>Corrections and additions</h3>
+<p>The intervention set was selected with the aid of <a href="https://www.voynich.nu/writing.html#nocorr">Zandbergen’s illustrated catalogue</a> and transcription notes. The dark end on <a href="#39r">f39r</a> is a possible correction. A similarly dark end on <a href="#112r">f112r</a> cautions against diagnosing erasure from colour. Neither a deleted reading nor the date of the dark mark on <a href="#2v">f2v</a> is recoverable here. The selected windows provide no secure caret paired with an insertion.</p>
+<p>In one <a href="https://historyofthebook.mml.ox.ac.uk/hands-ink-and-abbreviations/">fourteenth-century manuscript</a>, bars can stand for omitted letters. In <a href="https://piers.chass.ncsu.edu/texts/M/intro">Piers Plowman MS M</a>, similar strokes can be redundant. These parallels explain why placement matters. I have assigned none of their values to MS 408.</p>
+</section>
+<footer class="section"><a href="https://collections.library.yale.edu/catalog/2002046">Yale University Library</a> · Original TIFF details, without sharpening or contrast changes. Coordinates start at upper left. <a href="https://www.voynich.nu/data/ZL3b-n.txt">ZL</a> · <a href="https://www.voynich.nu/data/IT2a-n.txt">IT</a> · <a href="https://voynich.nu/software/ivtt/IVTFF_format.pdf#page=23">Notation</a></footer>
+<script>
+const pages=/*DATA*/[], $=id=>document.getElementById(id);
+let index=0, selected=0;
+function view(id){
+ for(const el of document.querySelectorAll('section')) el.hidden=el.id!==id;
+ for(const el of document.querySelectorAll('nav button')) el.classList.toggle('on',el.dataset.view===id);
+ if(id==='compare')compare();
+}
+function choose(n,k=0){
+ index=(n+pages.length)%pages.length;selected=k;
+ const p=pages[index];$('which').value=index;$('image').src=p.src;$('image').alt='f'+p.id+' · Yale image '+p.source;
+ $('origin').href='https://collections.library.yale.edu/iiif/2/'+p.source+'/'+[p.left,p.top,p.w,p.h].join(',')+'/full/0/default.jpg';
+ $('context').textContent=p.group+' · f'+p.id+' · '+p.w+' × '+p.h+' pixels · Upper left ('+p.left+', '+p.top+')';
+ $('txt').replaceChildren();$('trans').open=false;
+ for(const [l,readings] of Object.entries(p.readings)){
+   const h=document.createElement('b');h.textContent='f'+p.id+'.'+l;$('txt').appendChild(h);
+   readings.forEach((s,i)=>{const t=document.createElement('p');t.textContent=(i?'IT  ':'ZL  ')+s;$('txt').appendChild(t)});
+ }
+ $('tabs').replaceChildren();
+ p.marks.forEach((m,i)=>{const b=document.createElement('button');b.textContent=(i+1)+' · '+m[4];b.onclick=()=>{selected=i;highlight()};$('tabs').appendChild(b)});
+ view('read');highlight();
+}
+function cut(pic,m,el){
+ const [x,y,w,h]=m, d=10;
+ const cv=document.createElement('canvas');cv.width=w+2*d;cv.height=h+2*d;
+ cv.getContext('2d').drawImage(pic,d-x,d-y);el.src=cv.toDataURL();el.style.width=Math.min(520,2*cv.width)+'px';
+}
+function highlight(){
+ const p=pages[index],m=p.marks[selected], [x,y,w,h,name,note]=m, blind=$('blind').checked;
+ $('panel').hidden=$('focus').hidden=blind;
+ $('reveal').textContent=blind?'Show observations':'Hide observations';
+ $('pic').style.maxWidth=$('zoom').checked?'none':'100%';$('pic').style.width=p.w*($('zoom').checked?1.8:1)+'px';
+ Object.assign($('focus').style,{left:x/p.w*100+'%',top:y/p.h*100+'%',width:w/p.w*100+'%',height:h/p.h*100+'%'});
+ $('name').textContent=name;$('note').textContent=note;$('pos').textContent='Source pixels ('+(p.left+x)+', '+(p.top+y)+') · '+w+' × '+h;
+ [...$('tabs').children].forEach((b,i)=>b.classList.toggle('on',selected===i));
+ if($('image').naturalWidth&&!blind)cut($('image'),m,$('thumb'));
+ if($('zoom').checked&&!blind)$('frame').scrollLeft=(x+w/2)*1.8-$('frame').clientWidth/2;else $('frame').scrollLeft=0;
+}
+function compare(){
+ const name=$('family').value;$('tiles').replaceChildren();
+ pages.forEach((p,i)=>p.marks.forEach((m,k)=>{
+  if(m[4]!==name)return;
+  const b=document.createElement('button'),im=new Image(),pic=new Image();
+  im.alt='';b.append(im,'f'+p.id+' · '+(k+1));
+  pic.onload=()=>{cut(pic,m,im);im.style.width='100%'};pic.src=p.src;
+  b.onclick=()=>{$('blind').checked=false;choose(i,k);window.scrollTo(0,0)};$('tiles').appendChild(b);
+ }));
+ $('caption').textContent='Details enlarged independently · Select one for context';
+}
+let group;
+pages.forEach((p,i)=>{
+ if(!group||group.label!==p.group){group=document.createElement('optgroup');group.label=p.group;$('which').appendChild(group)}
+ group.appendChild(new Option('f'+p.id+' · '+p.title,i))
+});
+for(const f of new Set(pages.flatMap(p=>p.marks.map(m=>m[4]))))$('family').add(new Option(f,f));
+$('count').textContent=pages.length+' folios · '+pages.reduce((n,p)=>n+p.marks.length,0)+' details · Yale University Library';
+$('image').onload=highlight;
+$('prev').onclick=()=>choose(index-1);$('next').onclick=()=>choose(index+1);
+$('which').onchange=e=>choose(Number(e.target.value));$('family').onchange=compare;
+$('zoom').onchange=highlight;$('blind').onchange=()=>{if($('blind').checked)$('trans').open=false;highlight()};
+$('reveal').onclick=()=>{$('blind').checked=!$('blind').checked;$('blind').onchange()};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>view(b.dataset.view));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();$('blind').checked=false;choose(pages.findIndex(p=>p.id===a.hash.slice(1)));window.scrollTo(0,0)});
+choose(0);
+</script></body></html>

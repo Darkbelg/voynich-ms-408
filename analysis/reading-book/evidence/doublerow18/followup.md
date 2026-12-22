@@ -1,0 +1,3 @@
+# Exploratory controls
+
+The book score on margin stars was better on reserve leaves than elsewhere and reversed at 15 px. One possible reason is a change in which questions are asked. Score the same comparisons and the same two visible groups under both models whenever their three cuts agree. Compare groups 2–3 with 3–4 and 4–5 for the very same matched lines. Limit separate comparisons to 100 px difference in width across the two scored groups, 100 px in start x-coordinate of the scored groups, and 150 px in previous line width. Previously the controls only compared site counts. Check for exact shared assignments across classes even when both preceding and following lengths and the length of the concealed group match within tolerance.

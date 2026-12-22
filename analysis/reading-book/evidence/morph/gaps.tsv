@@ -1,0 +1,78 @@
+phase	scans	G1	gap_after_predecessor	gap_after_G1	n
+development	all	1	absent	absent	5
+development	all	1	clear	absent	1497
+development	all	1	possible	absent	2168
+development	all	0	absent		913
+development	all	0	clear		2395
+development	all	0	possible		2565
+development	003-042	1	clear	absent	72
+development	003-042	1	possible	absent	83
+development	003-042	0	absent		94
+development	003-042	0	clear		133
+development	003-042	0	possible		140
+development	043-082	1	absent	absent	1
+development	043-082	1	clear	absent	69
+development	043-082	1	possible	absent	119
+development	043-082	0	absent		83
+development	043-082	0	clear		178
+development	043-082	0	possible		263
+development	083-120	1	absent	absent	1
+development	083-120	1	clear	absent	134
+development	083-120	1	possible	absent	115
+development	083-120	0	absent		91
+development	083-120	0	clear		303
+development	083-120	0	possible		251
+development	121-158	1	absent	absent	2
+development	121-158	1	clear	absent	381
+development	121-158	1	possible	absent	966
+development	121-158	0	absent		292
+development	121-158	0	clear		483
+development	121-158	0	possible		927
+development	159-182	1	clear	absent	219
+development	159-182	1	possible	absent	85
+development	159-182	0	absent		85
+development	159-182	0	clear		359
+development	159-182	0	possible		201
+development	183-206	1	absent	absent	1
+development	183-206	1	clear	absent	622
+development	183-206	1	possible	absent	800
+development	183-206	0	absent		268
+development	183-206	0	clear		939
+development	183-206	0	possible		783
+reserve	all	1	absent	absent	2
+reserve	all	1	clear	absent	249
+reserve	all	1	possible	absent	421
+reserve	all	0	absent		194
+reserve	all	0	clear		382
+reserve	all	0	possible		586
+reserve	003-042	1	clear	absent	6
+reserve	003-042	1	possible	absent	18
+reserve	003-042	0	absent		7
+reserve	003-042	0	clear		5
+reserve	003-042	0	possible		21
+reserve	043-082	1	clear	absent	7
+reserve	043-082	1	possible	absent	12
+reserve	043-082	0	absent		10
+reserve	043-082	0	clear		11
+reserve	043-082	0	possible		12
+reserve	083-120	1	clear	absent	44
+reserve	083-120	1	possible	absent	33
+reserve	083-120	0	absent		18
+reserve	083-120	0	clear		44
+reserve	083-120	0	possible		21
+reserve	121-158	1	absent	absent	2
+reserve	121-158	1	clear	absent	54
+reserve	121-158	1	possible	absent	183
+reserve	121-158	0	absent		64
+reserve	121-158	0	clear		102
+reserve	121-158	0	possible		198
+reserve	159-182	1	clear	absent	21
+reserve	159-182	1	possible	absent	32
+reserve	159-182	0	absent		20
+reserve	159-182	0	clear		40
+reserve	159-182	0	possible		71
+reserve	183-206	1	clear	absent	117
+reserve	183-206	1	possible	absent	143
+reserve	183-206	0	absent		75
+reserve	183-206	0	clear		180
+reserve	183-206	0	possible		263

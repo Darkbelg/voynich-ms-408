@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Across the line break · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{max-width:1130px;margin:24px auto 80px;padding:0 16px;background:#f7f4ec;color:#203638;font:16px/1.48 system-ui}
+a{color:#08665d}h1{font:normal clamp(30px,5vw,46px)/1.15 Georgia;margin:20px 0 10px}p{max-width:850px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(445px,100%),1fr));gap:12px}
+article{background:white;border:1px solid #d6cec1;border-radius:8px;padding:14px}article:target{outline:2px solid #a85824}
+header,nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}nav{justify-content:flex-start;margin:18px 0}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;align-items:center;margin:10px 0}
+.strip a{min-width:0;color:inherit;text-decoration:none}.strip a+a{border-left:1px dashed #bda477;padding-left:8px}
+img{display:block;width:100%;height:100px;object-fit:contain;margin:5px auto}
+.forms{font:normal clamp(23px,6vw,36px)/1.3 "MS 408 Forms";text-rendering:geometricPrecision;white-space:nowrap}mark{background:#ffdf92;color:inherit}
+small,footer,b{font-size:13px}b{color:#8e502c}article[data-set^="chosen"] b{color:#146456}
+button{color:#164c45;background:white;border:1px solid #a1b5b1;border-radius:6px;padding:8px 11px;font:inherit;cursor:pointer}button[aria-pressed=true]{color:white;background:#164c45}
+details{margin:16px 0}summary{cursor:pointer;color:#08665d}th,td{text-align:left;padding:5px 16px 5px 0;border-bottom:1px solid #dedacc}table{border-collapse:collapse}
+</style><body>
+<a href="contrast.html">← Sign positions</a> · <a href="index.html#overlaps">Canister catalogue</a>
+<h1>Across the line break</h1>
+<p>Read the end of one line on the left, then the opening of the next on the right. The highlights pair the <strong>second-to-last sign</strong> with the <strong>second sign of the new line</strong>. Select a photograph to see it in context.</p>
+<p>The best rule that made a choice for every opening got <strong>51 of 58</strong> right. Reaching 95% takes 56 correct. Seven openings have no previous line on the panel, so I used the more frequent sign on other scans for those.</p>
+<p>A narrower rule picked <strong>28 of 58</strong> openings. All 28 have a ring in the index. The rule makes no choice for the remaining 30, including all eight short legs. This is a lead found by comparing several rules. It needs a fresh test.</p>
+<details><summary>How the rules scored</summary>
+<table><tr><th>Clue used</th><th>Correct</th></tr>
+<tr><td>Always choose the ring</td><td>50 / 58</td></tr>
+<tr><td>Last sign of previous line</td><td>47 / 58</td></tr>
+<tr><td>Last two signs of previous line</td><td>51 / 58</td></tr>
+<tr><td>First sign of following line</td><td>50 / 58</td></tr>
+<tr><td>Previous final sign and sign after the crossed loop</td><td>48 / 58</td></tr></table>
+<p>I withheld each scan when making its predictions. Where the clue was missing, unseen or tied I used the more common answer on the other scans. For the narrower rule I required at least three examples on other scans with the same second-to-last sign and at least 95% agreement. Four signs qualified. See the <a href="row-test.md">methods, controls and exceptions</a> and <a href="row-test.tsv">individual scores</a>.</p>
+<p>Only previously indexed horizontal lines on the same panel are paired. “Possible new entry” marks the older layout study’s reading. A displayed pair does not establish a continuous sentence. <a href="../../grounding/sources.tsv">Photograph records</a></p></details>
+<nav aria-label="Show openings"><button data-filter="all" aria-pressed="true">All 58</button><button data-filter="chosen">Selected 28</button><button data-filter="other">Remaining 30</button><button data-filter="leg">Short legs 8</button><button data-filter="miss">Two-sign rule misses 7</button></nav>
+<main><!--CARDS--></main>
+<script>
+const cards=[...document.querySelectorAll('article')],options=[...document.querySelectorAll('button')]
+for(const b of options)b.onclick=()=>{
+ for(const t of options)t.setAttribute('aria-pressed',String(t===b))
+ for(const c of cards)c.hidden=b.dataset.filter!=='all'&&!c.dataset.set.split(' ').includes(b.dataset.filter)
+}
+</script></body></html>

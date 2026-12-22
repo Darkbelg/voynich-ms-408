@@ -1,0 +1,173 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+201	20102501	201025005	target	?	G8+G54	G8+G54	firm match	-
+201	20102510	201025044	control	G57	G87	G87	firm match	0
+201	20102510	201025045	target	?	G54	G54	firm match	-
+201	20102602	201026009	target	?	G87+G54	G54	different	-
+201	20102605	201026025	target	?	G3	G3	firm match	-
+201	20102605	201026027	target	?	[G57]	[G57]+G63	different	-
+201	20102606	201026029	target	?	G87+G54	G54	different	-
+201	20102608	201026035	target	?	[G2]	G296	different	-
+201	20102608	201026039	control	G64	G64	G64	firm match	1
+201	20102609	201026043	target	?	G63	[G63]	tentative match	-
+201	20102609	201026044	target	?	G87	G87	firm match	-
+201	20102610	201026047	target	?	G54	G54	firm match	-
+201	20102610	201026048	control	G57	[G57]	[G57]	tentative match	1
+201	20102704	201027016	target	?	[G3]+[G63]	G3+G63	tentative match	-
+201	20102706	201027026	target	?	G54	G54	firm match	-
+201	20102706	201027030	control	G75	G64	G64	firm match	0
+201	20102801	201028001	target	?	G7	G7	firm match	-
+201	20102801	201028008	target	?	G63	[G63]	tentative match	-
+201	20102805	201028029	target	?	G54	G54	firm match	-
+201	20102806	201028033	target	?	G7	G7	firm match	-
+201	20102807	201028038	control	G87	G87	G87	firm match	1
+201	20102807	201028039	target	?	G54	G54	firm match	-
+201	20102809	201028047	target	?	G64	G64	firm match	-
+201	20102810	201028053	target	?	G63	G8+G63	different	-
+201	20102908	201029038	target	?	G54	G57+G54	different	-
+201	20102908	201029039	target	?	G64	G64	firm match	-
+201	20102908	201029042	target	?	G63	G63	firm match	-
+201	20102910	201029045	target	?	G5	G5	firm match	-
+201	20102910	201029047	target	?	G54	G54	firm match	-
+201	20103003	201030017	target	?	G64	G64	firm match	-
+201	20103003	201030018	target	?	G296	G296	firm match	-
+201	20103005	201030022	control	G296	G296	[G296]+[G296]	different	0
+201	20103005	201030023	target	?	G64	G64	firm match	-
+201	20103009	201030039	target	?	G54	G87+G54	different	-
+201	20103011	201030051	target	?	G9a	G9a	firm match	-
+201	20103013	201030057	target	?	G63	G63	firm match	-
+201	20103101	201031001	target	?	[G63]	[G63]	tentative match	-
+201	20103101	201031004	control	G63	G63	G63	firm match	1
+201	20103105	201031016	control	G296	G296	G296	firm match	1
+201	20103105	201031017	target	?	G64	G64	firm match	-
+201	20103106	201031021	target	?	G3	G3	firm match	-
+201	20103106	201031024	target	?	G64	G64	firm match	-
+201	20103107	201031027	target	?	G63	G63	firm match	-
+201	20103107	201031028	control	G57	G57	G57	firm match	1
+201	20103107	201031030	target	?	G9a	[G9a]	tentative match	-
+201	20103205	201032019	target	?	G57+G54	G57+G54	firm match	-
+201	20103206	201032026	target	?	[G64]	[G64]	tentative match	-
+201	20103208	201032034	target	?	G64	[G64]	tentative match	-
+201	20103209	201032036	target	?	G64	G64	firm match	-
+201	20103209	201032038	control	G8	G8	G8	firm match	1
+201	20103209	201032039	target	?	[G63]	[G63]	tentative match	-
+201	20103210	201032046	target	?	G63	G63	firm match	-
+201	20103303	201033009	target	?	G63	G63	firm match	-
+201	20103306	201033017	target	?	G57+G54	G57+G54	firm match	-
+201	20103306	201033018	control	G87	[G87]	[G87]	tentative match	1
+201	20103306	201033019	target	?	[G64]	[G64]	tentative match	-
+201	20103307	201033022	control	G296	G296	[G296]	tentative match	1
+201	20103307	201033026	target	?	G54	G54	firm match	-
+201	20103310	201033031	target	?	G2	G2	firm match	-
+201	20103310	201033036	target	?	G54	G57+G54	different	-
+201	20103311	201033039	target	?	[G64]	G64	tentative match	-
+201	20103403	201034009	target	?	G3	G3	firm match	-
+201	20103405	201034017	target	?	G57+G54	G57+G54	firm match	-
+201	20103405	201034020	control	G8	[G799]	[G799]	tentative match	0
+201	20103501	201035001	target	?	G7	G7	firm match	-
+201	20103506	201035020	target	?	G296	G296	firm match	-
+201	20103506	201035021	target	?	G3	G3	firm match	-
+201	20103506	201035023	target	?	G63	G63	firm match	-
+201	20103508	201035031	target	?	G64	G64	firm match	-
+201	20103509	201035035	target	?	G64	G64	firm match	-
+201	20103510	201035036	target	?	[G87]	[G87]	tentative match	-
+201	20103510	201035037	target	?	G3	G3	firm match	-
+201	20103510	201035039	target	?	G64	G64	firm match	-
+201	20103510	201035041	control	G63	G63	G63	firm match	1
+201	20103511	201035045	target	?	G57+[G54]	G57+G54	tentative match	-
+201	20103512	201035046	control	G3	G3	G3	firm match	1
+201	20103512	201035047	control	G57	G57	G57	firm match	1
+201	20103512	201035048	target	?	G63	G63	firm match	-
+201	20103602	201036008	target	?	G4	G4	firm match	-
+201	20103602	201036009	target	?	G64	G64	firm match	-
+201	20103606	201036026	target	?	?	[G63]	different	-
+201	20103607	201036035	control	G57	G57	G57	firm match	1
+201	20103607	201036036	target	?	G54	G54	firm match	-
+201	20103608	201036037	target	?	G63	G63	firm match	-
+201	20103609	201036039	target	?	G87	G87	firm match	-
+201	20103609	201036043	target	?	[G64]	[G64]	tentative match	-
+201	20103609	201036044	target	?	G75	G75	firm match	-
+201	20103610	201036045	target	?	G1	G1	firm match	-
+201	20103610	201036046	target	?	G87	G87	firm match	-
+201	20103610	201036047	target	?	G3	G3	firm match	-
+201	20103610	201036048	control	G57	[G57]	G57	tentative match	1
+201	20103610	201036049	target	?	G63	G63	firm match	-
+201	20103705	201037015	target	?	G3	G3	firm match	-
+201	20103709	201037025	target	?	G3	G3	firm match	-
+201	20103709	201037030	target	?	[G9b]	[G9a]	different	-
+201	20103710	201037031	control	G2	G2	G2	firm match	1
+201	20103710	201037034	target	?	G63	G63	firm match	-
+201	20103711	201037036	control	G8	G8	G8	firm match	1
+201	20103711	201037037	target	?	G63	G63	firm match	-
+201	20103808	201038025	target	?	G54	G57+G54	different	-
+201	20103809	201038027	target	?	G87	G87	firm match	-
+201	20103809	201038028	target	?	G54	G54	firm match	-
+201	20103902	201039008	target	?	G54	G87+G54	different	-
+201	20103908	201039031	target	?	G64	G64	firm match	-
+201	20103908	201039033	target	?	[G8]	[G8]	tentative match	-
+201	20103908	201039034	target	?	?	?	both open	-
+201	20103909	201039040	target	?	G75	G75	firm match	-
+201	20103910	201039041	target	?	G1	G1	firm match	-
+201	20103910	201039042	target	?	[G87]	[G296]	different	-
+201	20103910	201039043	target	?	G3	[G3]	tentative match	-
+201	20103910	201039047	target	?	G63	G63	firm match	-
+201	20104002	201040009	target	?	G3	G3	firm match	-
+201	20104004	201040020	target	?	G2	G2	firm match	-
+201	20104004	201040021	target	?	G296	G296	firm match	-
+201	20104004	201040022	target	?	[G64]	G64	tentative match	-
+201	20104004	201040023	target	?	G75	[G75]	tentative match	-
+201	20104007	201040041	target	?	[G63]	[G63]	tentative match	-
+201	20104008	201040045	target	?	[G63]	G63	tentative match	-
+201	20104009	201040048	target	?	G63	G63	firm match	-
+201	20104010	201040050	target	?	G3	G3	firm match	-
+201	20104010	201040052	target	?	G64	G64	firm match	-
+201	20104104	201041014	target	?	G3	[G3]	tentative match	-
+201	20104106	201041020	target	?	G3	G3	firm match	-
+201	20104107	201041023	control	G87	G87	G87	firm match	1
+201	20104107	201041024	target	?	G3	G3	firm match	-
+201	20104108	201041030	control	G296	G296	G296	firm match	1
+201	20104108	201041032	target	?	G64	G64	firm match	-
+201	20104111	201041045	target	?	G63	G63	firm match	-
+201	20104111	201041046	control	G57	?	?	both open	0
+201	20104111	201041047	control	G8	G8	G8	firm match	1
+201	20104111	201041048	target	?	[G9a]	[G9a]	tentative match	-
+201	20104202	201042010	control	G3	G3	G3	firm match	1
+201	20104202	201042012	target	?	G54	G54	firm match	-
+201	20104204	201042017	target	?	G87	G87	firm match	-
+201	20104204	201042018	target	?	G3	G3	firm match	-
+201	20104204	201042019	control	G57	G57	G57	firm match	1
+201	20104204	201042021	target	?	[G9a]	[G8]+G9a	different	-
+201	20104208	201042040	target	?	G7	G7	firm match	-
+201	20104209	201042044	target	?	G7	G7	firm match	-
+201	20104301	201043005	target	?	G64	G64	firm match	-
+201	20104303	201043016	target	?	G63	G63	firm match	-
+201	20104304	201043018	target	?	G54	G57+G54	different	-
+201	20104305	201043019	target	?	G2	G2	firm match	-
+201	20104305	201043020	target	?	[G296]	[G296]	tentative match	-
+201	20104305	201043021	target	?	[G64]	G64	tentative match	-
+201	20104305	201043023	target	?	[G54]	G57+G54	different	-
+201	20104306	201043026	target	?	G63	G63	firm match	-
+201	20104307	201043027	target	?	G87	G87	firm match	-
+201	20104307	201043028	target	?	G63	G63	firm match	-
+201	20104308	201043032	control	G296	G296	G296	firm match	1
+201	20104308	201043033	target	?	G64	G64	firm match	-
+201	20104310	201043045	target	?	[G63]	[G63]	tentative match	-
+201	20104312	201043049	target	?	G64	G64	firm match	-
+201	20104312	201043052	target	?	G9a	G9a	firm match	-
+201	20104403	201044014	target	?	G54	G87+G54	different	-
+201	20104406	201044023	target	?	[G64]	[G87]	different	-
+201	20104406	201044024	target	?	G3	G3	firm match	-
+201	20104407	201044029	control	G87	G87	G87	firm match	1
+201	20104407	201044031	control	G57	G57	G57	firm match	1
+201	20104407	201044032	target	?	?	[G54]	different	-
+201	20104408	201044035	target	?	[G54]	G54	tentative match	-
+201	20104409	201044036	target	?	[G87]	[G87]	tentative match	-
+201	20104409	201044037	target	?	G3	G3	firm match	-
+201	20104411	201044043	target	?	?	[G57]	different	-
+201	20104412	201044044	target	?	G87	G87	firm match	-
+201	20104412	201044045	target	?	G7	G7	firm match	-
+201	20104501	201045004	target	?	[G63]	[G63]	tentative match	-
+201	20104502	201045007	target	?	G64	G64	firm match	-
+201	20104506	201045016	target	?	G64	G64	firm match	-
+201	20104507	201045019	target	?	[G2]	G2	tentative match	-
+201	20104507	201045020	target	?	[G296]	[G296]	tentative match	-
+201	20104507	201045021	target	?	[G64]	[G64]	tentative match	-

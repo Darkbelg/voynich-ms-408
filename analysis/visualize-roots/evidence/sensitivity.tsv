@@ -1,0 +1,5 @@
+test	metric	drawings	observed	expected	simulations	at_least	fraction	lo	hi
+firm	four prior	4	3.19753	3.9801	9999	4924	0.4925	0.6403	8.74277
+firm	one per block	17	32.44272	51.45268	9999	8861	0.8862	23.57312	83.06774
+loose	four prior	4	13.585	11.55704	9999	3280	0.3281	8.09584	14.67205
+loose	one per block	17	96.68464	117.70339	9999	9496	0.9497	93.1191	143.1289

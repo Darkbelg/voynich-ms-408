@@ -1,0 +1,78 @@
+scan	region	r05_lines	r06_lines	r05_records	r06_records	x0	y0	x1	y1	filed_by	note
+173	tier 01	01	R1	11	12	292	268	1629	434	both	
+173	tier 02	02	R2	10	13	298	369	1565	521	both	
+173	tier 03	03	R3	10	11	305	441	1517	581	both	
+173	tier 04	04	R4	11	11	313	518	1490	643	both	
+173	tier 05	05	R5	8	9	319	579	1455	706	both	
+173	tier 06	06	R6	8	10	295	663	1427	815	both	
+173	tier 07	07	R7	8	9	321	728	1419	847	both	
+173	tier 08	08	R8	8	8	276	804	1374	935	both	
+173	tier 09	09	R9	10	11	306	868	1463	999	both	
+173	tier 10	10	R10	10	11	329	942	1550	1079	both	
+173	tier 11	11	R11	9	10	316	1027	1548	1159	both	
+173	tier 12	12	R12	10	10	338	1112	1629	1226	both	
+173	tier 13	13	R13	4	4	342	1189	869	1304	both	
+174	tier 01	01	V1	14	17	499	268	2396	501	both	
+174	tier 02	02	V2	12	16	539	420	2450	573	both	
+174	tier 03	03	V3	11	12	557	468	2462	633	both	
+174	tier 04	04	V4	7	7	558	592	1505	746	both	
+174	tier 05	05	V5	8	8	550	680	1512	816	both	
+174	tier 06	06	V6	6	7	530	771	1318	905	both	
+174	tier 07	07	V7	5	7	568	856	1209	989	both	
+174	tier 08	08 08t	V8	5	5	562	927	1144	1044	both	08t repeats tails of 08/1 and 08/3
+174	tier 09	09	V9	4	5	569	994	1249	1103	both	
+174	tier 10	10	V10	5	5	572	1067	1214	1188	both	
+174	tier 11	11	V11	6	6	550	1142	1217	1297	both	
+174	tier 12	12	V12	3	5	543	1211	1143	1307	both	
+174	tier 13	13	V13	3	5	542	1279	998	1412	both	
+173	clipped left	E1	MR1	1	1	0	420	39	469	both	
+173	clipped left	E2	MR2	1	1	0	476	36	556	both	
+173	clipped left	E3	MR3	1	1	0	542	15	588	both	
+173	clipped left	E4	MR4	1	1	0	595	38	683	both	
+173	clipped left	E5	MR5	1	1	0	738	42	813	both	
+173	clipped left	E6	MR6	1	1	0	807	58	918	both	
+173	clipped left	E7	MR7	1	1	0	889	14	934	both	
+173	clipped left	E8	MR8	1	1	0	930	62	1045	both	
+173	clipped left	E9	MR9	1	1	0	1050	53	1126	both	
+173	clipped left	E10	MR10	1	1	0	1129	48	1194	both	
+173	peripheral	M1	MR15	1	1	582	283	617	318	both	fleck
+173	peripheral	M2	MR11	1	2	2166	124	2406	265	both	large pair
+173	peripheral	M3	MR13/1	1	1	2242	1271	2282	1351	both	isolated ochre
+173	peripheral	M4	MR17	1	1	210	1260	239	1287	both	fleck
+173	peripheral	M5		1	0	124	2107	149	2140	r05	red speck
+173	peripheral		MR12	0	1	2491	462	2599	826	r06	right arcs
+173	peripheral		MR13/2	0	1	2489	1139	2569	1287	r06	right arcs
+173	peripheral		MR14	0	1	2508	1480	2563	1811	r06	green taper
+173	peripheral		MR16	0	1	0	1635	28	1745	r06	blue
+173	peripheral		MR18	0	1	0	1795	43	2063	r06	blue
+173	peripheral		MR19	0	1	0	2098	52	2370	r06	blue
+173	peripheral		MR20	0	1	0	2381	74	2735	r06	blue
+173	peripheral		MR21	0	1	0	3085	112	3544	r06	red tip
+174	left strip	E1 E2	MV1	2	1	209	408	295	660	both	
+174	left strip	E3	MV2	1	2	191	1009	291	1118	both	
+174	left strip	E4	MV3	1	1	232	1162	276	1230	both	
+174	left strip	E5	MV4	1	1	252	1311	276	1350	both	
+174	left strip	E6	MV5	1	1	244	1382	276	1422	both	
+174	left strip	E7	MV6	1	1	250	1500	274	1536	both	
+174	left strip	E8 E9	MV7	2	1	238	1602	275	1700	both	
+174	left strip	E10	MV8	1	1	239	1910	274	1971	both	
+174	left strip	E11	MV9	1	1	215	2028	274	2077	both	
+174	left strip	E12	MV10	1	1	245	2176	274	2216	both	
+174	left strip	E13	MV11	1	1	218	2260	275	2355	both	
+174	left strip	E14	MV12	1	1	249	2401	275	2443	both	
+174	left strip	E15	MV13	1	1	208	2510	278	2593	both	
+174	left strip	E16	MV14	1	1	236	2642	281	2699	both	
+174	left strip	E18	MV15	1	1	236	2838	285	2912	both	
+174	left strip	E19 E20	MV16	2	1	177	3054	287	3218	both	
+174	peripheral	E17		1	0	282	2691	316	2730	r05	green patch
+174	peripheral		MV21/1	0	1	220	3271	285	3428	r06	pale slants
+174	peripheral	M1		1	0	458	917	474	932	r05	fleck
+174	peripheral	M2		1	0	437	462	461	486	r05	fleck
+174	peripheral	M3		1	0	2199	857	2220	881	r05	fleck
+174	peripheral	M4		1	0	585	1700	751	1783	r05	thin curves
+174	peripheral	M5		1	0	935	2102	990	2157	r05	brown patch
+174	peripheral	M6	MV21/2	1	1	535	3553	635	3604	both	red patch
+174	peripheral	M7	MV17	2	2	2451	3416	2632	3601	both	foot marks
+174	peripheral	E21	MV20	1	1	2827	218	2858	284	both	right diagonal
+174	peripheral	E22	MV19	1	1	2839	2108	2858	2169	both	right arc
+174	peripheral	E23	MV18	1	1	2826	2750	2858	2926	both	right colour

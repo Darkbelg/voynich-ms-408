@@ -1,0 +1,13 @@
+# Before fitting
+
+Can a signature just before the final ink site distinguish a row followed by a fresh entry from a row followed by a continuation? If it can, we can look for paired closing and opening cues inside rows. Known from [closing.tsv](../../../../analysis/reading-book/evidence/closing.tsv) and [syntax](../../../../analysis/reading-book/evidence/syntax/README.md) before this analysis, short lines are informative and the reserved comparison of matched endings was weak. Reuse [the split](../../../../analysis/reading-book/evidence/design.md) with no claim of a blind replication. Omit overlap views and 129–130 throughout. Use published book rows and the model's trans() labels, pooling variant tags and retaining tuples of expanded forms at single sites. No ink reassessment.
+
+1. Compare entry and continuation ends on the same scan. Require at least 11 physical sites in each row, and seven complete sites in the last fragment. Match to within 5 sites and 100 px in both right edge and actual pixel span. Report unmatched, prior extent-only and stricter (2 sites and 50 px on both dimensions) checks. Also remove cases where either current row starts an entry or its start is unknown, since first rows are distinctive.
+2. Fit positional frequencies separately by class using the model's smoothing (+2, denominator +40). Primary window is sites 2–4 counted from the right, compared to sites 5–7. Also show sites 2–3 versus 5–6, final site alone, last five, and the original model and its opening score on the same pairs. Average wins (half ties) within scan then equally over scans. Show within-scan variation and the ability of shorter spans alone to pick the end. Require the primary score to beat half and the earlier window on both samples, with more scans gaining than losing against the earlier window, before pursuing a specific closing signal. Comparisons sharing rows are dependent.
+3. Independently repeat the internal search from compare.py. Require the same three sites at offsets 2–4 on the left and the first three sites on the right, training each side separately. Use the same threshold of at least three examples at ends and over twice the rate for ordinary wraps and wide gaps. Allow only complete flanks within fragments (ignore the last left site's identity). Count internal candidates at 20–150 px gaps. Even concordant hits are leads only. No grammatical labels are available.
+
+Input hashes before scoring
+2f2716cb43b5a3d6474dd8089a3135eb8837e769813d652152f319995ca610b0  ../readings.js
+a19d0be18e3b5ca614b60162d9a0ed4e95e36a5a9845badf6f65915e3a1d8d8d  model.py
+42f94a9480bf86880970999877e692ba469d94675650a956f73374819187a169  closing.py
+956765131347fb044d5fe4e70766b6060f968c530db475054a2e7feca78f8158  syntax/order.py

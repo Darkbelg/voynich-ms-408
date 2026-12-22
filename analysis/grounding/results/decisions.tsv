@@ -1,0 +1,1146 @@
+target	stage	scan	folio	label	positive	observed	opportunities	slots	runs	caption_run
+bloom	develop	4	1v	1	1	1	92	327	401001	-
+bloom	develop	8	3v	1	1	0	82	331		-
+bloom	develop	11	5r	1	1	0	55	229		-
+bloom	develop	12	5v	1	1	0	48	207		-
+bloom	develop	20	9v	1	1	1	88	345	2000301 2000606 2001804 2002201 2002302 2002303	-
+bloom	develop	23	11r	1	1	1	56	210	2300301 2300306	-
+bloom	develop	24	11v	1	1	1	51	176	2400104 2400601 2400705	-
+bloom	develop	26	13v	1	1	1	65	252	2600206 2600501 2600703 2601002	-
+bloom	develop	29	15r	1	1	1	95	364	2903002	-
+bloom	develop	33	17r	1	1	1	75	311	3300202	-
+bloom	develop	34	17v	0	0	0	137	549		-
+bloom	develop	37	19r	1	1	1	78	293	3700107 3700503 3700604	-
+bloom	develop	38	19v	1	1	1	77	321	3800504 3800902 3800906 3801303	-
+bloom	develop	42	21v	1	1	1	59	236	4200206 4200305 4200403 4200608	-
+bloom	develop	45	23r	1	1	1	100	437	4500104	-
+bloom	develop	46	23v	1	1	0	88	375		-
+bloom	develop	49	25r	0	0	0	47	212		-
+bloom	develop	50	25v	0	0	0	58	250		-
+bloom	develop	53	27r	1	1	1	91	319	5300206 5300905	-
+bloom	develop	54	27v	1	1	1	58	234	5400601	-
+bloom	develop	58	29v	1	1	1	94	345	5800904	-
+bloom	develop	61	31r	1	1	0	95	475		-
+bloom	develop	62	31v	1	1	1	105	489	6200708	-
+bloom	develop	65	33r	1	1	1	73	331	6500609	-
+bloom	develop	66	33v	1	1	1	102	406	6600706 6601201 6601702	-
+bloom	develop	69	35r	1	1	1	84	381	6900104 6900703	-
+bloom	develop	74	37v	1	1	1	87	411	7400604 7401502	-
+bloom	develop	77	39r	1	1	1	145	681	7701207	-
+bloom	develop	78	39v	1	1	1	141	577	7800205 7800504	-
+bloom	develop	82	41v	1	1	0	64	330		-
+bloom	develop	85	43r	1	1	1	156	703	8500303 8500311 8500413 8501211	-
+bloom	develop	93	47r	0	0	0	77	293		-
+bloom	develop	94	47v	1	1	1	82	328	9400706	-
+bloom	develop	97	49r	1	1	1	112	465	9700704 9701502	-
+bloom	develop	98	49v	1	1	1	135	627	9800603 9801104 9802004 9803505	-
+bloom	develop	101	51r	1	1	1	85	429	10100303 10100305 10100806	-
+bloom	develop	102	51v	0	0	1	79	376	10200606 10201101	-
+bloom	develop	105	53r	1	1	1	58	238	10500103 10500204 10500603 10501103 10501307	-
+bloom	develop	106	53v	1	1	1	74	334	10600308 10601203	-
+bloom	develop	109	55r	1	1	0	141	512		-
+bloom	develop	113	57r	1	1	0	94	433		-
+blue	develop	4	1v	0	0	0	92	327		-
+blue	develop	7	3r	0	0	0	113	491		-
+blue	develop	8	3v	1	1	0	82	331		-
+blue	develop	11	5r	1	1	0	55	229		-
+blue	develop	12	5v	1	1	0	48	207		-
+blue	develop	15	7r	0	0	0	66	288		-
+blue	develop	19	9r	0	0	0	89	340		-
+blue	develop	20	9v	1	1	0	88	345		-
+blue	develop	23	11r	1	1	0	56	210		-
+blue	develop	24	11v	1	1	0	51	176		-
+blue	develop	25	13r	1	1	0	76	303		-
+blue	develop	26	13v	1	1	0	65	252		-
+blue	develop	30	15v	0	0	0	69	263		-
+blue	develop	33	17r	1	1	1	75	311	3300405	-
+blue	develop	34	17v	0	0	0	137	549		-
+blue	develop	37	19r	1	1	0	78	293		-
+blue	develop	38	19v	1	1	0	77	321		-
+blue	develop	41	21r	0	0	0	107	423		-
+blue	develop	42	21v	1	1	0	59	236		-
+blue	develop	45	23r	1	1	0	100	437		-
+blue	develop	46	23v	1	1	1	88	375	4602101	-
+blue	develop	49	25r	0	0	0	47	212		-
+blue	develop	50	25v	0	0	0	58	250		-
+blue	develop	53	27r	1	1	0	91	319		-
+blue	develop	54	27v	0	0	0	58	234		-
+blue	develop	57	29r	0	0	0	64	252		-
+blue	develop	58	29v	1	1	1	94	345	5800104	-
+blue	develop	61	31r	0	0	0	95	475		-
+blue	develop	62	31v	1	1	1	105	489	6201012	-
+blue	develop	65	33r	0	0	0	73	331		-
+blue	develop	66	33v	1	1	1	102	406	6600603	-
+blue	develop	69	35r	1	1	0	84	381		-
+blue	develop	70	35v	0	0	0	83	354		-
+blue	develop	73	37r	0	0	0	79	331		-
+blue	develop	74	37v	1	1	0	87	411		-
+blue	develop	77	39r	1	1	1	145	681	7700206 7700403 7700703	-
+blue	develop	78	39v	1	1	1	141	577	7801501	-
+blue	develop	81	41r	0	0	0	94	488		-
+blue	develop	82	41v	1	1	1	64	330	8200805	-
+blue	develop	85	43r	0	0	0	156	703		-
+blue	develop	86	43v	1	1	0	146	696		-
+blue	develop	90	45v	1	1	1	82	320	9000109	-
+blue	develop	93	47r	0	0	0	77	293		-
+blue	develop	94	47v	1	1	0	82	328		-
+blue	develop	97	49r	1	1	0	112	465		-
+blue	develop	98	49v	1	1	0	135	627		-
+blue	develop	101	51r	0	0	0	85	429		-
+blue	develop	102	51v	1	1	0	79	376		-
+blue	develop	105	53r	0	0	0	58	238		-
+blue	develop	109	55r	1	1	0	141	512		-
+blue	develop	110	55v	1	1	0	108	448		-
+blue	develop	113	57r	1	1	0	94	433		-
+red	develop	4	1v	0	0	0	92	327		-
+red	develop	8	3v	0	0	0	82	331		-
+red	develop	11	5r	0	0	0	55	229		-
+red	develop	12	5v	1	1	0	48	207		-
+red	develop	15	7r	0	0	0	66	288		-
+red	develop	16	7v	0	0	0	76	310		-
+red	develop	19	9r	1	1	0	89	340		-
+red	develop	20	9v	0	0	0	88	345		-
+red	develop	23	11r	0	0	0	56	210		-
+red	develop	25	13r	0	0	0	76	303		-
+red	develop	26	13v	0	0	0	65	252		-
+red	develop	29	15r	0	0	0	95	364		-
+red	develop	30	15v	0	0	0	69	263		-
+red	develop	33	17r	0	0	0	75	311		-
+red	develop	34	17v	1	1	1	137	549	3402102	-
+red	develop	37	19r	0	0	0	78	293		-
+red	develop	38	19v	0	0	0	77	321		-
+red	develop	41	21r	0	0	0	107	423		-
+red	develop	42	21v	1	1	0	59	236		-
+red	develop	45	23r	0	0	0	100	437		-
+red	develop	46	23v	0	0	0	88	375		-
+red	develop	50	25v	0	0	0	58	250		-
+red	develop	53	27r	0	0	0	91	319		-
+red	develop	54	27v	1	1	0	58	234		-
+red	develop	57	29r	1	1	1	64	252	5700304 5700603 5700701	-
+red	develop	58	29v	0	0	0	94	345		-
+red	develop	61	31r	0	0	0	95	475		-
+red	develop	62	31v	0	0	0	105	489		-
+red	develop	65	33r	0	0	0	73	331		-
+red	develop	66	33v	0	0	0	102	406		-
+red	develop	69	35r	1	1	0	84	381		-
+red	develop	70	35v	1	1	0	83	354		-
+red	develop	73	37r	1	1	1	79	331	7301102	-
+red	develop	74	37v	1	1	0	87	411		-
+red	develop	77	39r	0	0	0	145	681		-
+red	develop	78	39v	0	0	0	141	577		-
+red	develop	81	41r	0	0	0	94	488		-
+red	develop	82	41v	0	0	0	64	330		-
+red	develop	85	43r	0	0	0	156	703		-
+red	develop	86	43v	0	0	0	146	696		-
+red	develop	89	45r	0	0	0	92	356		-
+red	develop	90	45v	0	0	0	82	320		-
+red	develop	93	47r	0	0	0	77	293		-
+red	develop	94	47v	0	0	0	82	328		-
+red	develop	97	49r	1	1	1	112	465	9700602 9701901	-
+red	develop	98	49v	0	0	0	135	627		-
+red	develop	101	51r	1	1	0	85	429		-
+red	develop	102	51v	0	0	0	79	376		-
+red	develop	105	53r	1	1	0	58	238		-
+red	develop	106	53v	1	1	1	74	334	10600905	-
+red	develop	110	55v	0	0	0	108	448		-
+red	develop	113	57r	0	0	0	94	433		-
+divided	develop	4	1v	0	0	0	92	327		-
+divided	develop	11	5r	0	0	0	55	229		-
+divided	develop	12	5v	1	1	0	48	207		-
+divided	develop	16	7v	0	0	0	76	310		-
+divided	develop	19	9r	1	1	0	89	340		-
+divided	develop	20	9v	1	1	0	88	345		-
+divided	develop	23	11r	0	0	0	56	210		-
+divided	develop	24	11v	0	0	0	51	176		-
+divided	develop	26	13v	0	0	0	65	252		-
+divided	develop	29	15r	1	1	0	95	364		-
+divided	develop	30	15v	0	0	0	69	263		-
+divided	develop	33	17r	0	0	0	75	311		-
+divided	develop	34	17v	0	0	0	137	549		-
+divided	develop	37	19r	1	1	0	78	293		-
+divided	develop	38	19v	0	0	0	77	321		-
+divided	develop	41	21r	0	0	0	107	423		-
+divided	develop	42	21v	0	0	0	59	236		-
+divided	develop	45	23r	1	1	0	100	437		-
+divided	develop	46	23v	0	0	0	88	375		-
+divided	develop	49	25r	0	0	0	47	212		-
+divided	develop	50	25v	0	0	0	58	250		-
+divided	develop	53	27r	0	0	0	91	319		-
+divided	develop	54	27v	0	0	0	58	234		-
+divided	develop	57	29r	0	0	0	64	252		-
+divided	develop	61	31r	0	0	1	95	475	6100602 6100603 6100705 6100802 6101003 6101004 6101005 6101203 6101302 6101303 6101304 6101503	-
+divided	develop	65	33r	1	1	1	73	331	6500304	-
+divided	develop	66	33v	1	1	1	102	406	6600704 6600806 6602701	-
+divided	develop	69	35r	0	0	0	84	381		-
+divided	develop	70	35v	1	1	0	83	354		-
+divided	develop	73	37r	0	0	0	79	331		-
+divided	develop	74	37v	0	0	0	87	411		-
+divided	develop	77	39r	0	0	1	145	681	7700101 7700204 7700704 7701307 7701308 7701309	-
+divided	develop	78	39v	1	1	1	141	577	7800211 7800407 7800408 7800501 7800601 7801303 7801304	-
+divided	develop	81	41r	1	1	1	94	488	8100101 8100102 8100303 8100503 8100602 8100801 8101104 8101501 8101502 8101503 8101505 8101701 8101703 8101802 8101803 8101905 8102101	-
+divided	develop	82	41v	1	1	1	64	330	8200405 8200502 8200601 8200605 8201204	-
+divided	develop	85	43r	0	0	1	156	703	8500102 8500203 8500404 8500507 8500705 8500706 8500712 8500902 8501004 8501009 8501205 8501305 8501310	-
+divided	develop	86	43v	1	1	1	146	696	8600110 8600203 8600307 8600504 8600602 8600603 8600605 8601202 8601307	-
+divided	develop	90	45v	0	0	0	82	320		-
+divided	develop	93	47r	0	0	0	77	293		-
+divided	develop	94	47v	0	0	0	82	328		-
+divided	develop	97	49r	0	0	0	112	465		-
+divided	develop	98	49v	0	0	0	135	627		-
+divided	develop	101	51r	0	0	0	85	429		-
+divided	develop	102	51v	0	0	0	79	376		-
+divided	develop	105	53r	0	0	0	58	238		-
+divided	develop	106	53v	0	0	0	74	334		-
+divided	develop	109	55r	1	1	1	141	512	10900605 10900703	-
+divided	develop	110	55v	0	0	0	108	448		-
+divided	develop	113	57r	1	1	1	94	433	11300803 11301402	-
+bulb	develop	4	1v	0	0	0	92	327		-
+bulb	develop	7	3r	0	0	1	113	491	701103 702405	-
+bulb	develop	8	3v	0	0	0	82	331		-
+bulb	develop	11	5r	1	1	1	55	229	1100105 1100504	-
+bulb	develop	12	5v	1	1	1	48	207	1200105	-
+bulb	develop	15	7r	0	0	0	66	288		-
+bulb	develop	16	7v	0	0	0	76	310		-
+bulb	develop	19	9r	0	0	0	89	340		-
+bulb	develop	20	9v	0	0	0	88	345		-
+bulb	develop	23	11r	0	0	0	56	210		-
+bulb	develop	24	11v	0	0	0	51	176		-
+bulb	develop	30	15v	0	0	1	69	263	3000708	-
+bulb	develop	34	17v	1	1	0	137	549		-
+bulb	develop	37	19r	0	0	0	78	293		-
+bulb	develop	38	19v	0	0	0	77	321		-
+bulb	develop	41	21r	0	0	0	107	423		-
+bulb	develop	45	23r	0	0	0	100	437		-
+bulb	develop	46	23v	0	0	1	88	375	4601002 4601904 4602003	-
+bulb	develop	49	25r	0	0	0	47	212		-
+bulb	develop	50	25v	0	0	0	58	250		-
+bulb	develop	53	27r	0	0	1	91	319	5300602	-
+bulb	develop	54	27v	0	0	0	58	234		-
+bulb	develop	57	29r	0	0	0	64	252		-
+bulb	develop	58	29v	0	0	0	94	345		-
+bulb	develop	61	31r	0	0	0	95	475		-
+bulb	develop	62	31v	0	0	0	105	489		-
+bulb	develop	65	33r	1	1	0	73	331		-
+bulb	develop	66	33v	1	1	1	102	406	6601503	-
+bulb	develop	70	35v	0	0	0	83	354		-
+bulb	develop	73	37r	1	1	0	79	331		-
+bulb	develop	74	37v	1	1	1	87	411	7401703 7402104	-
+bulb	develop	77	39r	0	0	0	145	681		-
+bulb	develop	78	39v	0	0	0	141	577		-
+bulb	develop	82	41v	1	1	1	64	330	8200705	-
+bulb	develop	85	43r	0	0	0	156	703		-
+bulb	develop	86	43v	0	0	0	146	696		-
+bulb	develop	89	45r	0	0	0	92	356		-
+bulb	develop	90	45v	0	0	1	82	320	9000209	-
+bulb	develop	93	47r	1	1	1	77	293	9300601	-
+bulb	develop	94	47v	0	0	0	82	328		-
+bulb	develop	97	49r	1	1	1	112	465	9700904	-
+bulb	develop	98	49v	1	1	1	135	627	9802103	-
+bulb	develop	101	51r	0	0	0	85	429		-
+bulb	develop	102	51v	0	0	0	79	376		-
+bulb	develop	105	53r	0	0	0	58	238		-
+bulb	develop	106	53v	0	0	0	74	334		-
+bulb	develop	109	55r	0	0	0	141	512		-
+bulb	develop	110	55v	1	1	0	108	448		-
+bulb	develop	113	57r	0	0	0	94	433		-
+person	develop	136	75v	pipe	0	1	1	5	13602301	13602301
+person	develop	136	75v	pipe	0	1	1	5	13602501	13602501
+person	develop	136	75v	pipe	0	0	1	5		13602701
+person	develop	136	75v	pipe	0	0	1	6		13602901
+person	develop	136	75v	pipe	0	0	1	3		13603101
+person	develop	136	75v	pipe	0	1	1	3	13603301	13603301
+person	develop	136	75v	pipe	0	0	1	4		13603501
+person	develop	136	75v	pipe	0	0	1	5		13603701
+person	develop	136	75v	pipe	0	0	1	4		13603901
+person	develop	136	75v	pipe	0	0	1	5		13604101
+person	develop	139	77r	pipe	0	0	1	5		13900201
+person	develop	139	77r	pipe	0	1	1	5	13900301	13900301
+person	develop	139	77r	pipe	0	1	1	5	13900401	13900401
+person	develop	139	77r	pipe	0	1	1	4	13900501	13900501
+person	develop	139	77r	pipe	0	0	1	4		13900601
+person	develop	139	77r	person	1	1	1	6	13900701	13900701
+person	develop	139	77r	pipe	0	0	1	5		13900801
+person	develop	139	77r	pipe	0	0	1	4		13904702
+person	develop	140	77v	pipe	0	0	1	4		14010102
+person	develop	140	77v	pipe	0	0	1	8		14010201
+person	develop	140	77v	pipe	0	1	1	6	14010501	14010501
+person	develop	140	77v	person	1	1	1	5	14010601	14010601
+person	develop	140	77v	pipe	0	0	1	8		14010701
+person	develop	141	78r	pipe	0	1	1	8	14100101	14100101
+person	develop	141	78r	pipe	0	1	1	5	14100201	14100201
+person	develop	141	78r	pipe	0	0	1	8		14101001
+person	develop	141	78r	pipe	0	0	1	7		14101501
+person	develop	141	78r	bath	0	1	1	10	14102901	14102901
+person	develop	141	78r	pipe	0	0	1	5		14103001
+pipe	develop	136	75v	pipe	1	0	1	5		13602301
+pipe	develop	136	75v	pipe	1	0	1	5		13602501
+pipe	develop	136	75v	pipe	1	1	1	5	13602701	13602701
+pipe	develop	136	75v	pipe	1	1	1	6	13602901	13602901
+pipe	develop	136	75v	pipe	1	0	1	3		13603101
+pipe	develop	136	75v	pipe	1	0	1	3		13603301
+pipe	develop	136	75v	pipe	1	1	1	4	13603501	13603501
+pipe	develop	136	75v	pipe	1	1	1	5	13603701	13603701
+pipe	develop	136	75v	pipe	1	0	1	4		13603901
+pipe	develop	136	75v	pipe	1	0	1	5		13604101
+pipe	develop	139	77r	pipe	1	0	1	5		13900201
+pipe	develop	139	77r	pipe	1	0	1	5		13900301
+pipe	develop	139	77r	pipe	1	0	1	5		13900401
+pipe	develop	139	77r	pipe	1	0	1	4		13900501
+pipe	develop	139	77r	pipe	1	0	1	4		13900601
+pipe	develop	139	77r	person	0	0	1	6		13900701
+pipe	develop	139	77r	pipe	1	0	1	5		13900801
+pipe	develop	139	77r	pipe	1	0	1	4		13904702
+pipe	develop	140	77v	pipe	1	0	1	4		14010102
+pipe	develop	140	77v	pipe	1	1	1	8	14010201	14010201
+pipe	develop	140	77v	pipe	1	0	1	6		14010501
+pipe	develop	140	77v	person	0	0	1	5		14010601
+pipe	develop	140	77v	pipe	1	1	1	8	14010701	14010701
+pipe	develop	141	78r	pipe	1	0	1	8		14100101
+pipe	develop	141	78r	pipe	1	0	1	5		14100201
+pipe	develop	141	78r	pipe	1	1	1	8	14101001	14101001
+pipe	develop	141	78r	pipe	1	1	1	7	14101501	14101501
+pipe	develop	141	78r	bath	0	0	1	10		14102901
+pipe	develop	141	78r	pipe	1	0	1	5		14103001
+bath	develop	136	75v	pipe	0	0	1	5		13602301
+bath	develop	136	75v	pipe	0	0	1	5		13602501
+bath	develop	136	75v	pipe	0	0	1	5		13602701
+bath	develop	136	75v	pipe	0	0	1	6		13602901
+bath	develop	136	75v	pipe	0	0	1	3		13603101
+bath	develop	136	75v	pipe	0	0	1	3		13603301
+bath	develop	136	75v	pipe	0	1	1	4	13603501	13603501
+bath	develop	136	75v	pipe	0	0	1	5		13603701
+bath	develop	136	75v	pipe	0	0	1	4		13603901
+bath	develop	136	75v	pipe	0	0	1	5		13604101
+bath	develop	139	77r	pipe	0	0	1	5		13900201
+bath	develop	139	77r	pipe	0	0	1	5		13900301
+bath	develop	139	77r	pipe	0	0	1	5		13900401
+bath	develop	139	77r	pipe	0	0	1	4		13900501
+bath	develop	139	77r	pipe	0	0	1	4		13900601
+bath	develop	139	77r	person	0	0	1	6		13900701
+bath	develop	139	77r	pipe	0	0	1	5		13900801
+bath	develop	139	77r	pipe	0	0	1	4		13904702
+bath	develop	140	77v	pipe	0	0	1	4		14010102
+bath	develop	140	77v	pipe	0	0	1	8		14010201
+bath	develop	140	77v	pipe	0	0	1	6		14010501
+bath	develop	140	77v	person	0	0	1	5		14010601
+bath	develop	140	77v	pipe	0	0	1	8		14010701
+bath	develop	141	78r	pipe	0	0	1	8		14100101
+bath	develop	141	78r	pipe	0	0	1	5		14100201
+bath	develop	141	78r	pipe	0	0	1	8		14101001
+bath	develop	141	78r	pipe	0	0	1	7		14101501
+bath	develop	141	78r	bath	1	1	1	10	14102901	14102901
+bath	develop	141	78r	pipe	0	1	1	5	14103001	14103001
+star2	develop	123	68r	star	1	1	1	7	12300601	12300601
+star2	develop	123	68r	comparison	0	0	1	7		12300206
+star2	develop	123	68r	star	1	0	1	6		12301001
+star2	develop	123	68r	comparison	0	0	1	6		12300207
+star2	develop	123	68r	star	1	1	1	6	12301101	12301101
+star2	develop	123	68r	comparison	0	0	1	6		12300303
+star2	develop	123	68r	star	1	0	1	6		12301201
+star2	develop	123	68r	comparison	0	0	1	6		12300303
+star2	develop	123	68r	star	1	0	1	4		12301301
+star2	develop	123	68r	comparison	0	0	1	4		12300205
+star2	develop	123	68r	star	1	0	1	5		12301401
+star2	develop	123	68r	comparison	0	0	1	5		12300403
+star2	develop	123	68r	star	1	0	1	7		12301501
+star2	develop	123	68r	comparison	0	0	1	7		12300108
+star2	develop	123	68r	star	1	1	1	4	12301601	12301601
+star2	develop	123	68r	comparison	0	0	1	4		12300301
+star2	develop	123	68r	star	1	1	1	5	12301701	12301701
+star2	develop	123	68r	comparison	0	1	1	5	12300304	12300304
+star2	develop	123	68r	star	1	1	1	5	12301801	12301801
+star2	develop	123	68r	comparison	0	1	1	5	12300304	12300304
+star2	develop	123	68r	star	1	0	1	4		12301901
+star2	develop	123	68r	comparison	0	0	1	4		12300208
+star2	develop	123	68r	star	1	1	1	6	12302001	12302001
+star2	develop	123	68r	comparison	0	1	1	6	12300109	12300109
+star2	develop	123	68r	star	1	1	1	5	12302101	12302101
+star2	develop	123	68r	comparison	0	0	1	5		12300404
+star2	develop	123	68r	star	1	1	1	4	12302201	12302201
+star2	develop	123	68r	comparison	0	0	1	4		12304602
+star2	develop	123	68r	star	1	1	1	4	12302301	12302301
+star2	develop	123	68r	comparison	0	0	1	4		12300301
+star2	develop	123	68r	star	1	0	1	4		12302401
+star2	develop	123	68r	comparison	0	0	1	4		12300301
+star2	develop	123	68r	star	1	0	1	3		12302501
+star2	develop	123	68r	comparison	0	0	1	3		12300302
+star2	develop	123	68r	star	1	0	1	6		12302601
+star2	develop	123	68r	comparison	0	0	1	6		12300207
+star2	develop	123	68r	star	1	1	1	4	12302701	12302701
+star2	develop	123	68r	comparison	0	0	1	4		12300301
+star2	develop	123	68r	star	1	0	1	5		12302801
+star2	develop	123	68r	comparison	0	1	1	5	12300401	12300401
+star2	develop	123	68r	star	1	0	1	8		12302901
+star2	develop	123	68r	comparison	0	1	1	9	12300209	12300209
+star2	develop	123	68r	star	1	0	1	6		12303001
+star2	develop	123	68r	comparison	0	0	1	6		12300303
+star2	develop	123	68r	star	1	0	1	6		12303101
+star2	develop	123	68r	comparison	0	0	1	6		12300303
+star2	develop	123	68r	star	1	0	1	3		12303201
+star2	develop	123	68r	comparison	0	0	1	3		12300302
+star2	develop	123	68r	star	1	1	1	5	12303301	12303301
+star2	develop	123	68r	comparison	0	1	1	5	12300304	12300304
+star2	develop	123	68r	star	1	0	1	5		12303402
+star2	develop	123	68r	comparison	0	1	1	5	12300401	12300401
+star2	develop	123	68r	star	1	1	1	7	12303501	12303501
+star2	develop	123	68r	comparison	0	0	1	7		12300108
+star2	develop	123	68r	star	1	1	1	7	12303601	12303601
+star2	develop	123	68r	comparison	0	0	1	7		12300206
+star2	develop	123	68r	star	1	0	1	4		12303702
+star2	develop	123	68r	comparison	0	0	1	4		12300208
+star2	develop	123	68r	star	1	0	1	6		12305501
+star2	develop	123	68r	comparison	0	0	1	6		12304604
+star2	develop	123	68r	star	1	0	1	5		12305601
+star2	develop	123	68r	comparison	0	0	1	5		12304607
+star2	develop	123	68r	star	1	0	1	6		12305801
+star2	develop	123	68r	comparison	0	0	1	6		12304604
+star2	develop	123	68r	star	1	0	1	6		12305902
+star2	develop	123	68r	comparison	0	1	1	6	12304606	12304606
+star2	develop	123	68r	star	1	0	1	4		12306001
+star2	develop	123	68r	comparison	0	0	1	4		12304602
+star2	develop	123	68r	star	1	0	1	4		12306101
+star2	develop	123	68r	comparison	0	0	1	4		12304602
+star2	develop	123	68r	star	1	0	1	5		12306201
+star2	develop	123	68r	comparison	0	0	1	5		12304603
+star2	develop	123	68r	star	1	0	1	5		12306501
+star2	develop	123	68r	comparison	0	0	1	5		12304607
+star2	develop	123	68r	star	1	1	1	8	12306601	12306601
+star2	develop	123	68r	comparison	0	1	1	7	12304507	12304507
+star2	develop	124	68v	star	1	1	1	6	12403201	12403201
+star2	develop	124	68v	comparison	0	1	1	6	12402709	12402709
+star2	develop	124	68v	star	1	0	1	4		12403301
+star2	develop	124	68v	comparison	0	1	1	4	12402707	12402707
+star2	develop	124	68v	star	1	1	1	6	12403601	12403601
+star2	develop	124	68v	comparison	0	0	1	6		12402802
+star2	develop	124	68v	star	1	0	1	7		12403701
+star2	develop	124	68v	comparison	0	0	1	7		12402803
+star2	develop	124	68v	star	1	1	1	6	12404001	12404001
+star2	develop	124	68v	comparison	0	1	1	6	12402903	12402903
+star2	develop	124	68v	star	1	0	1	5		12404101
+star2	develop	124	68v	comparison	0	0	1	5		12402811
+star2	develop	124	68v	star	1	0	1	8		12404401
+star2	develop	124	68v	comparison	0	1	1	8	12402409	12402409
+star2	develop	124	68v	star	1	0	1	5		12404501
+star2	develop	124	68v	comparison	0	0	1	5		12402601
+star3	develop	123	68r	star	1	1	1	7	12300601	12300601
+star3	develop	123	68r	comparison	0	0	1	7		12300206
+star3	develop	123	68r	star	1	0	1	6		12301001
+star3	develop	123	68r	comparison	0	0	1	6		12300207
+star3	develop	123	68r	star	1	0	1	6		12301101
+star3	develop	123	68r	comparison	0	0	1	6		12300303
+star3	develop	123	68r	star	1	0	1	6		12301201
+star3	develop	123	68r	comparison	0	0	1	6		12300303
+star3	develop	123	68r	star	1	0	1	4		12301301
+star3	develop	123	68r	comparison	0	0	1	4		12300205
+star3	develop	123	68r	star	1	0	1	5		12301401
+star3	develop	123	68r	comparison	0	0	1	5		12300403
+star3	develop	123	68r	star	1	0	1	7		12301501
+star3	develop	123	68r	comparison	0	0	1	7		12300108
+star3	develop	123	68r	star	1	0	1	4		12301601
+star3	develop	123	68r	comparison	0	0	1	4		12300301
+star3	develop	123	68r	star	1	0	1	5		12301701
+star3	develop	123	68r	comparison	0	0	1	5		12300304
+star3	develop	123	68r	star	1	0	1	5		12301801
+star3	develop	123	68r	comparison	0	0	1	5		12300304
+star3	develop	123	68r	star	1	0	1	4		12301901
+star3	develop	123	68r	comparison	0	0	1	4		12300208
+star3	develop	123	68r	star	1	0	1	6		12302001
+star3	develop	123	68r	comparison	0	0	1	6		12300109
+star3	develop	123	68r	star	1	0	1	5		12302101
+star3	develop	123	68r	comparison	0	0	1	5		12300404
+star3	develop	123	68r	star	1	1	1	4	12302201	12302201
+star3	develop	123	68r	comparison	0	0	1	4		12304602
+star3	develop	123	68r	star	1	0	1	4		12302301
+star3	develop	123	68r	comparison	0	0	1	4		12300301
+star3	develop	123	68r	star	1	0	1	4		12302401
+star3	develop	123	68r	comparison	0	0	1	4		12300301
+star3	develop	123	68r	star	1	0	1	3		12302501
+star3	develop	123	68r	comparison	0	0	1	3		12300302
+star3	develop	123	68r	star	1	0	1	6		12302601
+star3	develop	123	68r	comparison	0	0	1	6		12300207
+star3	develop	123	68r	star	1	1	1	4	12302701	12302701
+star3	develop	123	68r	comparison	0	0	1	4		12300301
+star3	develop	123	68r	star	1	0	1	5		12302801
+star3	develop	123	68r	comparison	0	0	1	5		12300401
+star3	develop	123	68r	star	1	0	1	8		12302901
+star3	develop	123	68r	comparison	0	1	1	9	12300209	12300209
+star3	develop	123	68r	star	1	0	1	6		12303001
+star3	develop	123	68r	comparison	0	0	1	6		12300303
+star3	develop	123	68r	star	1	0	1	6		12303101
+star3	develop	123	68r	comparison	0	0	1	6		12300303
+star3	develop	123	68r	star	1	0	1	3		12303201
+star3	develop	123	68r	comparison	0	0	1	3		12300302
+star3	develop	123	68r	star	1	0	1	5		12303301
+star3	develop	123	68r	comparison	0	0	1	5		12300304
+star3	develop	123	68r	star	1	0	1	5		12303402
+star3	develop	123	68r	comparison	0	0	1	5		12300401
+star3	develop	123	68r	star	1	1	1	7	12303501	12303501
+star3	develop	123	68r	comparison	0	0	1	7		12300108
+star3	develop	123	68r	star	1	0	1	7		12303601
+star3	develop	123	68r	comparison	0	0	1	7		12300206
+star3	develop	123	68r	star	1	0	1	4		12303702
+star3	develop	123	68r	comparison	0	0	1	4		12300208
+star3	develop	123	68r	star	1	0	1	6		12305501
+star3	develop	123	68r	comparison	0	0	1	6		12304604
+star3	develop	123	68r	star	1	0	1	5		12305601
+star3	develop	123	68r	comparison	0	0	1	5		12304607
+star3	develop	123	68r	star	1	0	1	6		12305801
+star3	develop	123	68r	comparison	0	0	1	6		12304604
+star3	develop	123	68r	star	1	0	1	6		12305902
+star3	develop	123	68r	comparison	0	0	1	6		12304606
+star3	develop	123	68r	star	1	0	1	4		12306001
+star3	develop	123	68r	comparison	0	0	1	4		12304602
+star3	develop	123	68r	star	1	0	1	4		12306101
+star3	develop	123	68r	comparison	0	0	1	4		12304602
+star3	develop	123	68r	star	1	0	1	5		12306201
+star3	develop	123	68r	comparison	0	0	1	5		12304603
+star3	develop	123	68r	star	1	0	1	5		12306501
+star3	develop	123	68r	comparison	0	0	1	5		12304607
+star3	develop	123	68r	star	1	0	1	8		12306601
+star3	develop	123	68r	comparison	0	0	1	7		12304507
+star3	develop	124	68v	star	1	1	1	6	12403201	12403201
+star3	develop	124	68v	comparison	0	0	1	6		12402709
+star3	develop	124	68v	star	1	0	1	4		12403301
+star3	develop	124	68v	comparison	0	0	1	4		12402707
+star3	develop	124	68v	star	1	0	1	6		12403601
+star3	develop	124	68v	comparison	0	0	1	6		12402802
+star3	develop	124	68v	star	1	0	1	7		12403701
+star3	develop	124	68v	comparison	0	0	1	7		12402803
+star3	develop	124	68v	star	1	0	1	6		12404001
+star3	develop	124	68v	comparison	0	0	1	6		12402903
+star3	develop	124	68v	star	1	0	1	5		12404101
+star3	develop	124	68v	comparison	0	0	1	5		12402811
+star3	develop	124	68v	star	1	0	1	8		12404401
+star3	develop	124	68v	comparison	0	0	1	8		12402409
+star3	develop	124	68v	star	1	0	1	5		12404501
+star3	develop	124	68v	comparison	0	0	1	5		12402601
+bloom	test	5	2r	1	1	0	111	403		-
+bloom	test	6	2v	1	1	1	60	242	600307	-
+bloom	test	10	4v	1	1	0	90	355		-
+bloom	test	17	8r	0	0	0	161	582		-
+bloom	test	18	8v	1	1	1	112	467	1802603 1802702	-
+bloom	test	21	10r	1	1	1	92	364	2100207 2100208 2101603	-
+bloom	test	22	10v	1	1	1	58	232	2200104 2200107 2200604	-
+bloom	test	27	14r	1	1	1	84	306	2701003 2701106	-
+bloom	test	32	16v	1	1	1	79	293	3200304 3200604 3201101	-
+bloom	test	35	18r	1	1	0	80	342		-
+bloom	test	36	18v	1	1	1	67	269	87 88 3600905	-
+bloom	test	39	20r	1	1	1	90	405	3901007	-
+bloom	test	40	20v	1	1	1	89	318	4000210 4000305 4001007	-
+bloom	test	44	22v	1	1	1	82	329	4400103 4400501 4400702 4400703	-
+bloom	test	47	24r	1	1	1	111	392	4700205 4700605	-
+bloom	test	48	24v	1	1	0	83	344		-
+bloom	test	52	26v	1	1	0	92	423		-
+bloom	test	56	28v	1	1	1	68	264	5600107 5600202 5600410	-
+bloom	test	59	30r	1	1	0	94	413		-
+bloom	test	60	30v	0	0	1	62	272	6000502	-
+bloom	test	63	32r	1	1	1	77	309	6302003 6302102	-
+bloom	test	64	32v	1	1	0	80	315		-
+bloom	test	67	34r	1	1	1	142	601	6701802	-
+bloom	test	68	34v	1	1	0	117	529		-
+bloom	test	71	36r	1	1	0	62	247		-
+bloom	test	75	38r	1	1	1	41	176	7500201 7500205	-
+bloom	test	76	38v	1	1	1	62	255	7600801 7600901	-
+bloom	test	79	40r	1	1	1	96	406	7900201 7900603 7900804 7901303 7902003	-
+bloom	test	80	40v	1	1	1	99	476	8001606 8002403	-
+bloom	test	87	44r	1	1	1	72	317	8700204 8700904 8700907 8701005 8701006	-
+bloom	test	91	46r	1	1	1	162	684	9101204	-
+bloom	test	92	46v	1	1	1	111	503	9200309 9200310 9201006 9201104	-
+bloom	test	95	48r	1	1	0	88	440		-
+bloom	test	96	48v	1	1	1	124	561	9601102	-
+bloom	test	99	50r	1	1	1	93	441	9900208 9900609	-
+bloom	test	100	50v	1	1	1	100	469	10000207 10000707 10001003	-
+bloom	test	103	52r	1	1	1	69	286	10300201 10300204 10300402 10300406 10300603 10300605 10300607 10300801	-
+bloom	test	104	52v	0	0	1	77	332	10400603	-
+bloom	test	107	54r	1	1	1	112	394	10702009	-
+bloom	test	111	56r	1	1	1	99	400	11100103 11100207 11100804 11100903 11101103	-
+bloom	test	112	56v	1	1	1	95	379	11201505	-
+blue	test	5	2r	0	0	0	111	403		-
+blue	test	6	2v	0	0	0	60	242		-
+blue	test	9	4r	0	0	0	69	272		-
+blue	test	10	4v	1	1	0	90	355		-
+blue	test	13	6r	0	0	0	82	325		-
+blue	test	14	6v	1	1	0	113	422		-
+blue	test	17	8r	0	0	1	161	582	1702505	-
+blue	test	18	8v	1	1	1	112	467	1800605	-
+blue	test	21	10r	1	1	0	92	364		-
+blue	test	22	10v	1	1	0	58	232		-
+blue	test	27	14r	1	1	0	84	306		-
+blue	test	31	16r	0	0	0	82	335		-
+blue	test	32	16v	1	1	0	79	293		-
+blue	test	35	18r	1	1	0	80	342		-
+blue	test	36	18v	0	0	0	67	269		-
+blue	test	39	20r	1	1	0	90	405		-
+blue	test	40	20v	1	1	0	89	318		-
+blue	test	43	22r	1	1	0	112	449		-
+blue	test	44	22v	1	1	0	82	329		-
+blue	test	47	24r	0	0	0	111	392		-
+blue	test	48	24v	1	1	0	83	344		-
+blue	test	51	26r	1	1	0	89	402		-
+blue	test	52	26v	1	1	0	92	423		-
+blue	test	55	28r	0	0	0	67	291		-
+blue	test	56	28v	0	0	0	68	264		-
+blue	test	59	30r	1	1	0	94	413		-
+blue	test	60	30v	0	0	0	62	272		-
+blue	test	63	32r	1	1	0	77	309		-
+blue	test	64	32v	1	1	0	80	315		-
+blue	test	67	34r	1	1	1	142	601	6700102 6700304	-
+blue	test	68	34v	0	0	0	117	529		-
+blue	test	71	36r	1	1	0	62	247		-
+blue	test	72	36v	0	0	0	70	300		-
+blue	test	75	38r	0	0	0	41	176		-
+blue	test	76	38v	1	1	0	62	255		-
+blue	test	79	40r	1	1	1	96	406	7901104 7901703	-
+blue	test	80	40v	1	1	0	99	476		-
+blue	test	83	42r	0	0	0	141	568		-
+blue	test	84	42v	0	0	0	110	443		-
+blue	test	87	44r	0	0	0	72	317		-
+blue	test	88	44v	0	0	0	97	380		-
+blue	test	91	46r	0	0	1	162	684	9101008	-
+blue	test	92	46v	1	1	1	111	503	9200404 9200604	-
+blue	test	95	48r	0	0	1	88	440	9500109	-
+blue	test	96	48v	1	1	0	124	561		-
+blue	test	99	50r	1	1	1	93	441	9900107	-
+blue	test	100	50v	1	1	1	100	469	10000403	-
+blue	test	103	52r	1	1	0	69	286		-
+blue	test	104	52v	0	0	0	77	332		-
+blue	test	107	54r	0	0	0	112	394		-
+blue	test	108	54v	1	1	1	93	382	10800103	-
+blue	test	111	56r	1	1	0	99	400		-
+blue	test	112	56v	1	1	0	95	379		-
+red	test	6	2v	0	0	0	60	242		-
+red	test	10	4v	0	0	1	90	355	1001803	-
+red	test	13	6r	1	1	1	82	325	1300703	-
+red	test	14	6v	0	0	0	113	422		-
+red	test	17	8r	0	0	0	161	582		-
+red	test	18	8v	1	1	0	112	467		-
+red	test	21	10r	0	0	0	92	364		-
+red	test	22	10v	0	0	0	58	232		-
+red	test	27	14r	1	1	0	84	306		-
+red	test	28	14v	0	0	0	80	282		-
+red	test	31	16r	1	1	0	82	335		-
+red	test	35	18r	1	1	0	80	342		-
+red	test	36	18v	1	1	0	67	269		-
+red	test	39	20r	0	0	0	90	405		-
+red	test	40	20v	0	0	0	89	318		-
+red	test	44	22v	0	0	0	82	329		-
+red	test	47	24r	0	0	0	111	392		-
+red	test	48	24v	0	0	0	83	344		-
+red	test	51	26r	0	0	0	89	402		-
+red	test	52	26v	0	0	0	92	423		-
+red	test	55	28r	1	1	0	67	291		-
+red	test	56	28v	0	0	0	68	264		-
+red	test	59	30r	0	0	0	94	413		-
+red	test	60	30v	0	0	0	62	272		-
+red	test	63	32r	0	0	1	77	309	6300204	-
+red	test	64	32v	0	0	0	80	315		-
+red	test	67	34r	0	0	0	142	601		-
+red	test	71	36r	0	0	0	62	247		-
+red	test	72	36v	0	0	0	70	300		-
+red	test	75	38r	0	0	0	41	176		-
+red	test	76	38v	0	0	0	62	255		-
+red	test	79	40r	0	0	0	96	406		-
+red	test	80	40v	1	1	0	99	476		-
+red	test	84	42v	0	0	0	110	443		-
+red	test	87	44r	0	0	0	72	317		-
+red	test	88	44v	1	1	0	97	380		-
+red	test	91	46r	0	0	0	162	684		-
+red	test	92	46v	0	0	0	111	503		-
+red	test	95	48r	0	0	0	88	440		-
+red	test	96	48v	0	0	0	124	561		-
+red	test	99	50r	0	0	0	93	441		-
+red	test	100	50v	0	0	0	100	469		-
+red	test	103	52r	0	0	0	69	286		-
+red	test	104	52v	0	0	0	77	332		-
+red	test	107	54r	1	1	0	112	394		-
+red	test	108	54v	0	0	0	93	382		-
+red	test	111	56r	0	0	0	99	400		-
+red	test	112	56v	0	0	0	95	379		-
+divided	test	5	2r	1	1	0	111	403		-
+divided	test	6	2v	0	0	0	60	242		-
+divided	test	9	4r	0	0	0	69	272		-
+divided	test	10	4v	1	1	0	90	355		-
+divided	test	13	6r	1	1	0	82	325		-
+divided	test	14	6v	1	1	0	113	422		-
+divided	test	17	8r	0	0	0	161	582		-
+divided	test	18	8v	0	0	0	112	467		-
+divided	test	21	10r	0	0	0	92	364		-
+divided	test	22	10v	0	0	0	58	232		-
+divided	test	27	14r	0	0	0	84	306		-
+divided	test	28	14v	0	0	0	80	282		-
+divided	test	31	16r	1	1	0	82	335		-
+divided	test	35	18r	0	0	0	80	342		-
+divided	test	36	18v	1	1	0	67	269		-
+divided	test	39	20r	1	1	0	90	405		-
+divided	test	40	20v	0	0	0	89	318		-
+divided	test	44	22v	0	0	0	82	329		-
+divided	test	47	24r	0	0	0	111	392		-
+divided	test	48	24v	0	0	0	83	344		-
+divided	test	51	26r	0	0	1	89	402	5100403 5100901 5100903 5100904 5101001 5101002 5101502 5101602 5101702 5102301 5102303 5102403	-
+divided	test	52	26v	1	1	1	92	423	5200202 5200203 5200204 5200207 5200208 5200306 5200310 5200402 5200405 5200505 5200506	-
+divided	test	55	28r	0	0	0	67	291		-
+divided	test	56	28v	0	0	0	68	264		-
+divided	test	59	30r	1	1	0	94	413		-
+divided	test	60	30v	0	0	0	62	272		-
+divided	test	63	32r	0	0	0	77	309		-
+divided	test	64	32v	1	1	0	80	315		-
+divided	test	71	36r	1	1	0	62	247		-
+divided	test	72	36v	1	1	0	70	300		-
+divided	test	76	38v	0	0	0	62	255		-
+divided	test	79	40r	1	1	1	96	406	7900204 7900303 7900504 7902004	-
+divided	test	80	40v	0	0	1	99	476	8000803 8001303 8001305 8001602 8001607	-
+divided	test	84	42v	0	0	0	110	443		-
+divided	test	87	44r	0	0	0	72	317		-
+divided	test	88	44v	1	1	0	97	380		-
+divided	test	95	48r	1	1	1	88	440	9500205 9500208 9500308 9500406 9500407 9500604 9500709	-
+divided	test	96	48v	1	1	1	124	561	9600206 9600703 9600806 9601302 9601402 9601601 9601603 9602004 9602103	-
+divided	test	99	50r	0	0	1	93	441	9900305	-
+divided	test	100	50v	0	0	1	100	469	10000307 10000509 10000602 10000608 10000701 10000804	-
+divided	test	104	52v	0	0	0	77	332		-
+divided	test	107	54r	1	1	0	112	394		-
+divided	test	108	54v	0	0	0	93	382		-
+divided	test	112	56v	0	0	0	95	379		-
+bulb	test	5	2r	0	0	1	111	403	500202 503201	-
+bulb	test	9	4r	0	0	0	69	272		-
+bulb	test	10	4v	1	1	0	90	355		-
+bulb	test	13	6r	0	0	0	82	325		-
+bulb	test	14	6v	0	0	0	113	422		-
+bulb	test	17	8r	0	0	0	161	582		-
+bulb	test	18	8v	0	0	0	112	467		-
+bulb	test	21	10r	1	1	0	92	364		-
+bulb	test	22	10v	0	0	0	58	232		-
+bulb	test	27	14r	0	0	0	84	306		-
+bulb	test	28	14v	0	0	0	80	282		-
+bulb	test	31	16r	0	0	0	82	335		-
+bulb	test	32	16v	0	0	0	79	293		-
+bulb	test	35	18r	0	0	0	80	342		-
+bulb	test	36	18v	1	1	0	67	269		-
+bulb	test	39	20r	0	0	0	90	405		-
+bulb	test	40	20v	0	0	0	89	318		-
+bulb	test	43	22r	0	0	1	112	449	4300406	-
+bulb	test	44	22v	0	0	0	82	329		-
+bulb	test	47	24r	0	0	0	111	392		-
+bulb	test	48	24v	1	1	1	83	344	4800803	-
+bulb	test	51	26r	0	0	0	89	402		-
+bulb	test	52	26v	0	0	0	92	423		-
+bulb	test	56	28v	0	0	0	68	264		-
+bulb	test	59	30r	0	0	0	94	413		-
+bulb	test	60	30v	1	1	1	62	272	6000904	-
+bulb	test	63	32r	0	0	0	77	309		-
+bulb	test	64	32v	0	0	0	80	315		-
+bulb	test	67	34r	0	0	0	142	601		-
+bulb	test	72	36v	0	0	0	70	300		-
+bulb	test	75	38r	0	0	0	41	176		-
+bulb	test	76	38v	0	0	0	62	255		-
+bulb	test	79	40r	0	0	0	96	406		-
+bulb	test	80	40v	1	1	0	99	476		-
+bulb	test	83	42r	0	0	1	141	568	8302803	-
+bulb	test	84	42v	0	0	1	110	443	8400106	-
+bulb	test	87	44r	0	0	0	72	317		-
+bulb	test	88	44v	0	0	0	97	380		-
+bulb	test	91	46r	0	0	1	162	684	9101307	-
+bulb	test	92	46v	0	0	0	111	503		-
+bulb	test	96	48v	0	0	0	124	561		-
+bulb	test	99	50r	0	0	1	93	441	9900410	-
+bulb	test	100	50v	0	0	1	100	469	10000404	-
+bulb	test	103	52r	0	0	0	69	286		-
+bulb	test	104	52v	0	0	1	77	332	10401004	-
+bulb	test	107	54r	0	0	0	112	394		-
+bulb	test	108	54v	1	1	0	93	382		-
+bulb	test	111	56r	0	0	0	99	400		-
+person	test	145	80r	person	1	0	1	5		14510101
+person	test	145	80r	person	1	0	1	6		14510201
+person	test	145	80r	person	1	1	1	5	14510301	14510301
+person	test	145	80r	person	1	1	1	5	14510401	14510401
+person	test	145	80r	person	1	1	1	5	14510501	14510501
+person	test	145	80r	person	1	0	1	4		14510601
+person	test	145	80r	person	1	0	1	4		14510701
+person	test	145	80r	person	1	1	1	8	14510801	14510801
+person	test	145	80r	person	1	1	1	4	14510901	14510901
+person	test	145	80r	person	1	1	1	5	14511001	14511001
+person	test	148	81v	bath	0	0	1	5		14802801
+person	test	149	82r	pipe	0	0	1	4		14910101
+person	test	149	82r	pipe	0	0	1	5		14910201
+person	test	149	82r	person	1	1	1	4	14910301	14910301
+person	test	149	82r	person	1	1	1	6	14910501	14910501
+person	test	149	82r	pipe	0	0	1	6		14910601
+person	test	149	82r	person	1	1	1	8	14910701	14910701
+person	test	149	82r	person	1	0	1	6		14910801
+person	test	149	82r	person	1	0	1	4		14910901
+person	test	149	82r	person	1	0	1	5		14911101
+person	test	149	82r	person	1	0	1	5		14911201
+person	test	149	82r	person	1	1	1	6	14911301	14911301
+person	test	150	82v	pipe	0	1	1	6	15010901	15010901
+person	test	151	83r	pipe	0	0	1	6		15110101
+person	test	151	83r	pipe	0	0	1	7		15110201
+person	test	151	83r	pipe	0	0	1	5		15110601
+person	test	151	83r	pipe	0	0	1	7		15110701
+person	test	152	83v	pipe	0	1	1	6	15210201	15210201
+person	test	152	83v	pipe	0	1	1	7	15210301	15210301
+person	test	153	84r	pipe	0	0	1	6		15310101
+person	test	153	84r	person	1	0	1	5		15310901
+person	test	153	84r	pipe	0	1	1	5	15311001	15311001
+person	test	154	84v	bath	0	0	1	4		15400103
+person	test	154	84v	bath	0	1	1	6	15400202	15400202
+person	test	154	84v	pipe	0	1	1	4	15410101	15410101
+person	test	154	84v	pipe	0	0	1	7		15410201
+person	test	154	84v	bath	0	1	1	5	15410501	15410501
+person	test	154	84v	bath	0	0	1	6		15410601
+person	test	154	84v	bath	0	0	1	8		15410701
+pipe	test	145	80r	person	0	0	1	5		14510101
+pipe	test	145	80r	person	0	0	1	6		14510201
+pipe	test	145	80r	person	0	0	1	5		14510301
+pipe	test	145	80r	person	0	0	1	5		14510401
+pipe	test	145	80r	person	0	0	1	5		14510501
+pipe	test	145	80r	person	0	0	1	4		14510601
+pipe	test	145	80r	person	0	0	1	4		14510701
+pipe	test	145	80r	person	0	0	1	8		14510801
+pipe	test	145	80r	person	0	0	1	4		14510901
+pipe	test	145	80r	person	0	0	1	5		14511001
+pipe	test	148	81v	bath	0	0	1	5		14802801
+pipe	test	149	82r	pipe	1	0	1	4		14910101
+pipe	test	149	82r	pipe	1	0	1	5		14910201
+pipe	test	149	82r	person	0	0	1	4		14910301
+pipe	test	149	82r	person	0	0	1	6		14910501
+pipe	test	149	82r	pipe	1	1	1	6	14910601	14910601
+pipe	test	149	82r	person	0	0	1	8		14910701
+pipe	test	149	82r	person	0	0	1	6		14910801
+pipe	test	149	82r	person	0	0	1	4		14910901
+pipe	test	149	82r	person	0	0	1	5		14911101
+pipe	test	149	82r	person	0	0	1	5		14911201
+pipe	test	149	82r	person	0	0	1	6		14911301
+pipe	test	150	82v	pipe	1	0	1	6		15010901
+pipe	test	151	83r	pipe	1	0	1	6		15110101
+pipe	test	151	83r	pipe	1	0	1	7		15110201
+pipe	test	151	83r	pipe	1	0	1	5		15110601
+pipe	test	151	83r	pipe	1	1	1	7	15110701	15110701
+pipe	test	152	83v	pipe	1	0	1	6		15210201
+pipe	test	152	83v	pipe	1	0	1	7		15210301
+pipe	test	153	84r	pipe	1	0	1	6		15310101
+pipe	test	153	84r	person	0	0	1	5		15310901
+pipe	test	153	84r	pipe	1	0	1	5		15311001
+pipe	test	154	84v	bath	0	0	1	4		15400103
+pipe	test	154	84v	bath	0	0	1	6		15400202
+pipe	test	154	84v	pipe	1	0	1	4		15410101
+pipe	test	154	84v	pipe	1	1	1	7	15410201	15410201
+pipe	test	154	84v	bath	0	0	1	5		15410501
+pipe	test	154	84v	bath	0	0	1	6		15410601
+pipe	test	154	84v	bath	0	1	1	8	15410701	15410701
+bath	test	145	80r	person	0	0	1	5		14510101
+bath	test	145	80r	person	0	0	1	6		14510201
+bath	test	145	80r	person	0	0	1	5		14510301
+bath	test	145	80r	person	0	0	1	5		14510401
+bath	test	145	80r	person	0	1	1	5	14510501	14510501
+bath	test	145	80r	person	0	0	1	4		14510601
+bath	test	145	80r	person	0	0	1	4		14510701
+bath	test	145	80r	person	0	0	1	8		14510801
+bath	test	145	80r	person	0	0	1	4		14510901
+bath	test	145	80r	person	0	0	1	5		14511001
+bath	test	148	81v	bath	1	0	1	5		14802801
+bath	test	149	82r	pipe	0	0	1	4		14910101
+bath	test	149	82r	pipe	0	0	1	5		14910201
+bath	test	149	82r	person	0	0	1	4		14910301
+bath	test	149	82r	person	0	0	1	6		14910501
+bath	test	149	82r	pipe	0	1	1	6	14910601	14910601
+bath	test	149	82r	person	0	0	1	8		14910701
+bath	test	149	82r	person	0	0	1	6		14910801
+bath	test	149	82r	person	0	0	1	4		14910901
+bath	test	149	82r	person	0	0	1	5		14911101
+bath	test	149	82r	person	0	0	1	5		14911201
+bath	test	149	82r	person	0	0	1	6		14911301
+bath	test	150	82v	pipe	0	0	1	6		15010901
+bath	test	151	83r	pipe	0	0	1	6		15110101
+bath	test	151	83r	pipe	0	0	1	7		15110201
+bath	test	151	83r	pipe	0	0	1	5		15110601
+bath	test	151	83r	pipe	0	0	1	7		15110701
+bath	test	152	83v	pipe	0	0	1	6		15210201
+bath	test	152	83v	pipe	0	0	1	7		15210301
+bath	test	153	84r	pipe	0	0	1	6		15310101
+bath	test	153	84r	person	0	0	1	5		15310901
+bath	test	153	84r	pipe	0	0	1	5		15311001
+bath	test	154	84v	bath	1	0	1	4		15400103
+bath	test	154	84v	bath	1	0	1	6		15400202
+bath	test	154	84v	pipe	0	0	1	4		15410101
+bath	test	154	84v	pipe	0	0	1	7		15410201
+bath	test	154	84v	bath	1	0	1	5		15410501
+bath	test	154	84v	bath	1	0	1	6		15410601
+bath	test	154	84v	bath	1	0	1	8		15410701
+star2	test	129	71r	pair	1	1	1	4	12902801	12902801
+star2	test	129	71r	comparison	0	1	1	4	12900202	12900202
+star2	test	129	71r	pair	1	1	1	10	12902901	12902901
+star2	test	129	71r	comparison	0	0	1	7		12900304
+star2	test	129	71r	pair	1	1	1	6	12903001	12903001
+star2	test	129	71r	comparison	0	1	1	6	12900704	12900704
+star2	test	129	71r	pair	1	1	1	6	12903101	12903101
+star2	test	129	71r	comparison	0	1	1	6	12900802	12900802
+star2	test	129	71r	pair	1	1	1	8	12903301	12903301
+star2	test	129	71r	comparison	0	0	1	7		12900304
+star2	test	129	71r	pair	1	1	1	7	12903401	12903401
+star2	test	129	71r	comparison	0	0	1	7		12900304
+star2	test	129	71r	pair	1	1	1	7	12903501	12903501
+star2	test	129	71r	comparison	0	0	1	7		12900304
+star2	test	129	71r	pair	1	1	1	7	12903601	12903601
+star2	test	129	71r	comparison	0	0	1	7		12900304
+star2	test	129	71r	pair	1	0	1	7		12903701
+star2	test	129	71r	comparison	0	1	1	7	12901801	12901801
+star2	test	129	71r	pair	1	0	1	6		12903801
+star2	test	129	71r	comparison	0	1	1	6	12900704	12900704
+star2	test	129	71r	pair	1	1	1	7	12903901	12903901
+star2	test	129	71r	comparison	0	1	1	7	12901801	12901801
+star2	test	129	71r	pair	1	1	1	7	12904001	12904001
+star2	test	129	71r	comparison	0	1	1	7	12901801	12901801
+star2	test	129	71r	pair	1	1	1	5	12904101	12904101
+star2	test	129	71r	comparison	0	0	1	5		12901003
+star2	test	129	71r	pair	1	1	1	6	12904201	12904201
+star2	test	129	71r	comparison	0	1	1	6	12900802	12900802
+star2	test	130	71v and 72r	pair	1	1	1	6	13001001	13001001
+star2	test	130	71v and 72r	comparison	0	1	1	6	13004503	13004503
+star2	test	130	71v and 72r	pair	1	1	1	7	13001101	13001101
+star2	test	130	71v and 72r	comparison	0	1	1	7	13002102	13002102
+star2	test	130	71v and 72r	pair	1	0	1	4		13001201
+star2	test	130	71v and 72r	comparison	0	0	1	4		13000302
+star2	test	130	71v and 72r	pair	1	1	1	6	13001301	13001301
+star2	test	130	71v and 72r	comparison	0	0	1	6		13002201
+star2	test	130	71v and 72r	pair	1	1	1	8	13001401	13001401
+star2	test	130	71v and 72r	comparison	0	1	1	8	13000603	13000603
+star2	test	130	71v and 72r	pair	1	0	1	5		13001502
+star2	test	130	71v and 72r	comparison	0	0	1	5		13002304
+star2	test	130	71v and 72r	pair	1	0	1	6		13001601
+star2	test	130	71v and 72r	comparison	0	0	1	6		13002301
+star2	test	130	71v and 72r	pair	1	0	1	6		13001701
+star2	test	130	71v and 72r	comparison	0	0	1	6		13002301
+star2	test	130	71v and 72r	pair	1	0	1	5		13001901
+star2	test	130	71v and 72r	comparison	0	0	1	5		13000101
+star2	test	130	71v and 72r	pair	1	1	1	7	13002701	13002701
+star2	test	130	71v and 72r	comparison	0	1	1	7	13002102	13002102
+star2	test	130	71v and 72r	pair	1	1	1	8	13002801	13002801
+star2	test	130	71v and 72r	comparison	0	1	1	8	13002402	13002402
+star2	test	130	71v and 72r	pair	1	0	1	3		13002902
+star2	test	130	71v and 72r	comparison	0	0	1	3		13002303
+star2	test	130	71v and 72r	pair	1	0	1	6		13003001
+star2	test	130	71v and 72r	comparison	0	0	1	6		13002301
+star2	test	130	71v and 72r	pair	1	0	1	6		13003101
+star2	test	130	71v and 72r	comparison	0	0	1	6		13002201
+star2	test	130	71v and 72r	pair	1	0	1	5		13004702
+star2	test	130	71v and 72r	comparison	0	1	1	5	13003805	13003805
+star2	test	130	71v and 72r	pair	1	1	1	6	13004801	13004801
+star2	test	130	71v and 72r	comparison	0	1	1	6	13003902	13003902
+star2	test	130	71v and 72r	pair	1	0	1	7		13004901
+star2	test	130	71v and 72r	comparison	0	1	1	7	13004203	13004203
+star2	test	130	71v and 72r	pair	1	0	1	3		13005001
+star2	test	130	71v and 72r	comparison	0	0	1	3		13009302
+star2	test	130	71v and 72r	pair	1	1	1	8	13005101	13005101
+star2	test	130	71v and 72r	comparison	0	1	1	8	13009301	13009301
+star2	test	131	72v (part)	pair	1	1	1	4	13102401	13102401
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	7	13102501	13102501
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	3	13102601	13102601
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	7		13102701
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	5	13102801	13102801
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	6	13102901	13102901
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	7		13103001
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	5		13103201
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	5		13103301
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	5	13103401	13103401
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	6	13103601	13103601
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	5	13103701	13103701
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	6	13103801	13103801
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	6		13103901
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	4		13104101
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	5		13104201
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	1	1	3	13106001	13106001
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	131	72v (part)	pair	1	0	1	5		13106101
+star2	test	131	72v (part)	comparison	0	1	1	4	13114901	13114901
+star2	test	132	72v (part)	pair	1	0	1	4		13204401
+star2	test	132	72v (part)	comparison	0	0	1	4		13201304
+star2	test	132	72v (part)	pair	1	0	1	4		13204501
+star2	test	132	72v (part)	comparison	0	0	1	4		13200502
+star2	test	132	72v (part)	pair	1	1	1	7	13204601	13204601
+star2	test	132	72v (part)	comparison	0	1	1	7	13200602	13200602
+star2	test	132	72v (part)	pair	1	0	1	4		13204701
+star2	test	132	72v (part)	comparison	0	0	1	4		13200502
+star2	test	132	72v (part)	pair	1	0	1	6		13204801
+star2	test	132	72v (part)	comparison	0	1	1	5	13200501	13200501
+star2	test	132	72v (part)	pair	1	0	1	5		13204901
+star2	test	132	72v (part)	comparison	0	1	1	5	13200501	13200501
+star2	test	132	72v (part)	pair	1	1	1	5	13205001	13205001
+star2	test	132	72v (part)	comparison	0	1	1	5	13200501	13200501
+star2	test	132	72v (part)	pair	1	1	1	5	13205101	13205101
+star2	test	132	72v (part)	comparison	0	1	1	5	13200802	13200802
+star2	test	132	72v (part)	pair	1	1	1	7	13205201	13205201
+star2	test	132	72v (part)	comparison	0	1	1	7	13200602	13200602
+star2	test	132	72v (part)	pair	1	1	1	4	13205301	13205301
+star2	test	132	72v (part)	comparison	0	0	1	4		13200901
+star2	test	132	72v (part)	pair	1	1	1	5	13205401	13205401
+star2	test	132	72v (part)	comparison	0	0	1	5		13200804
+star2	test	132	72v (part)	pair	1	0	1	6		13205501
+star2	test	132	72v (part)	comparison	0	0	1	5		13200902
+star2	test	132	72v (part)	pair	1	1	1	6	13205601	13205601
+star2	test	132	72v (part)	comparison	0	1	1	5	13201003	13201003
+star2	test	132	72v (part)	pair	1	0	1	6		13205701
+star2	test	132	72v (part)	comparison	0	0	1	5		13201004
+star2	test	132	72v (part)	pair	1	0	1	5		13205801
+star2	test	132	72v (part)	comparison	0	0	1	5		13201004
+star2	test	132	72v (part)	pair	1	1	1	6	13205901	13205901
+star2	test	132	72v (part)	comparison	0	1	1	5	13201303	13201303
+star2	test	132	72v (part)	pair	1	0	1	3		13206001
+star2	test	132	72v (part)	comparison	0	0	1	3		13200903
+star2	test	132	72v (part)	pair	1	1	1	6	13206101	13206101
+star2	test	132	72v (part)	comparison	0	1	1	5	13201303	13201303
+star2	test	132	72v (part)	pair	1	1	1	6	13206201	13206201
+star2	test	132	72v (part)	comparison	0	1	1	5	13201303	13201303
+star3	test	129	71r	pair	1	1	1	4	12902801	12902801
+star3	test	129	71r	comparison	0	1	1	4	12900202	12900202
+star3	test	129	71r	pair	1	1	1	10	12902901	12902901
+star3	test	129	71r	comparison	0	0	1	7		12900304
+star3	test	129	71r	pair	1	0	1	6		12903001
+star3	test	129	71r	comparison	0	0	1	6		12900704
+star3	test	129	71r	pair	1	0	1	6		12903101
+star3	test	129	71r	comparison	0	0	1	6		12900802
+star3	test	129	71r	pair	1	0	1	8		12903301
+star3	test	129	71r	comparison	0	0	1	7		12900304
+star3	test	129	71r	pair	1	0	1	7		12903401
+star3	test	129	71r	comparison	0	0	1	7		12900304
+star3	test	129	71r	pair	1	0	1	7		12903501
+star3	test	129	71r	comparison	0	0	1	7		12900304
+star3	test	129	71r	pair	1	0	1	7		12903601
+star3	test	129	71r	comparison	0	0	1	7		12900304
+star3	test	129	71r	pair	1	0	1	7		12903701
+star3	test	129	71r	comparison	0	0	1	7		12901801
+star3	test	129	71r	pair	1	0	1	6		12903801
+star3	test	129	71r	comparison	0	0	1	6		12900704
+star3	test	129	71r	pair	1	0	1	7		12903901
+star3	test	129	71r	comparison	0	0	1	7		12901801
+star3	test	129	71r	pair	1	0	1	7		12904001
+star3	test	129	71r	comparison	0	0	1	7		12901801
+star3	test	129	71r	pair	1	0	1	5		12904101
+star3	test	129	71r	comparison	0	0	1	5		12901003
+star3	test	129	71r	pair	1	0	1	6		12904201
+star3	test	129	71r	comparison	0	0	1	6		12900802
+star3	test	130	71v and 72r	pair	1	1	1	6	13001001	13001001
+star3	test	130	71v and 72r	comparison	0	0	1	6		13004503
+star3	test	130	71v and 72r	pair	1	0	1	7		13001101
+star3	test	130	71v and 72r	comparison	0	0	1	7		13002102
+star3	test	130	71v and 72r	pair	1	0	1	4		13001201
+star3	test	130	71v and 72r	comparison	0	0	1	4		13000302
+star3	test	130	71v and 72r	pair	1	0	1	6		13001301
+star3	test	130	71v and 72r	comparison	0	0	1	6		13002201
+star3	test	130	71v and 72r	pair	1	0	1	8		13001401
+star3	test	130	71v and 72r	comparison	0	0	1	8		13000603
+star3	test	130	71v and 72r	pair	1	0	1	5		13001502
+star3	test	130	71v and 72r	comparison	0	0	1	5		13002304
+star3	test	130	71v and 72r	pair	1	0	1	6		13001601
+star3	test	130	71v and 72r	comparison	0	0	1	6		13002301
+star3	test	130	71v and 72r	pair	1	0	1	6		13001701
+star3	test	130	71v and 72r	comparison	0	0	1	6		13002301
+star3	test	130	71v and 72r	pair	1	0	1	5		13001901
+star3	test	130	71v and 72r	comparison	0	0	1	5		13000101
+star3	test	130	71v and 72r	pair	1	0	1	7		13002701
+star3	test	130	71v and 72r	comparison	0	0	1	7		13002102
+star3	test	130	71v and 72r	pair	1	0	1	8		13002801
+star3	test	130	71v and 72r	comparison	0	0	1	8		13002402
+star3	test	130	71v and 72r	pair	1	0	1	3		13002902
+star3	test	130	71v and 72r	comparison	0	0	1	3		13002303
+star3	test	130	71v and 72r	pair	1	0	1	6		13003001
+star3	test	130	71v and 72r	comparison	0	0	1	6		13002301
+star3	test	130	71v and 72r	pair	1	0	1	6		13003101
+star3	test	130	71v and 72r	comparison	0	0	1	6		13002201
+star3	test	130	71v and 72r	pair	1	0	1	5		13004702
+star3	test	130	71v and 72r	comparison	0	0	1	5		13003805
+star3	test	130	71v and 72r	pair	1	0	1	6		13004801
+star3	test	130	71v and 72r	comparison	0	0	1	6		13003902
+star3	test	130	71v and 72r	pair	1	0	1	7		13004901
+star3	test	130	71v and 72r	comparison	0	0	1	7		13004203
+star3	test	130	71v and 72r	pair	1	0	1	3		13005001
+star3	test	130	71v and 72r	comparison	0	0	1	3		13009302
+star3	test	130	71v and 72r	pair	1	0	1	8		13005101
+star3	test	130	71v and 72r	comparison	0	0	1	8		13009301
+star3	test	131	72v (part)	pair	1	0	1	4		13102401
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	7		13102501
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	3		13102601
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	7		13102701
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13102801
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	6		13102901
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	7		13103001
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13103201
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13103301
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13103401
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	6		13103601
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13103701
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	6		13103801
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	6		13103901
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	4		13104101
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13104201
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	3		13106001
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	131	72v (part)	pair	1	0	1	5		13106101
+star3	test	131	72v (part)	comparison	0	0	1	4		13114901
+star3	test	132	72v (part)	pair	1	0	1	4		13204401
+star3	test	132	72v (part)	comparison	0	0	1	4		13201304
+star3	test	132	72v (part)	pair	1	0	1	4		13204501
+star3	test	132	72v (part)	comparison	0	0	1	4		13200502
+star3	test	132	72v (part)	pair	1	0	1	7		13204601
+star3	test	132	72v (part)	comparison	0	0	1	7		13200602
+star3	test	132	72v (part)	pair	1	0	1	4		13204701
+star3	test	132	72v (part)	comparison	0	0	1	4		13200502
+star3	test	132	72v (part)	pair	1	0	1	6		13204801
+star3	test	132	72v (part)	comparison	0	0	1	5		13200501
+star3	test	132	72v (part)	pair	1	0	1	5		13204901
+star3	test	132	72v (part)	comparison	0	0	1	5		13200501
+star3	test	132	72v (part)	pair	1	0	1	5		13205001
+star3	test	132	72v (part)	comparison	0	0	1	5		13200501
+star3	test	132	72v (part)	pair	1	0	1	5		13205101
+star3	test	132	72v (part)	comparison	0	0	1	5		13200802
+star3	test	132	72v (part)	pair	1	0	1	7		13205201
+star3	test	132	72v (part)	comparison	0	0	1	7		13200602
+star3	test	132	72v (part)	pair	1	0	1	4		13205301
+star3	test	132	72v (part)	comparison	0	0	1	4		13200901
+star3	test	132	72v (part)	pair	1	0	1	5		13205401
+star3	test	132	72v (part)	comparison	0	0	1	5		13200804
+star3	test	132	72v (part)	pair	1	0	1	6		13205501
+star3	test	132	72v (part)	comparison	0	0	1	5		13200902
+star3	test	132	72v (part)	pair	1	0	1	6		13205601
+star3	test	132	72v (part)	comparison	0	0	1	5		13201003
+star3	test	132	72v (part)	pair	1	0	1	6		13205701
+star3	test	132	72v (part)	comparison	0	0	1	5		13201004
+star3	test	132	72v (part)	pair	1	0	1	5		13205801
+star3	test	132	72v (part)	comparison	0	0	1	5		13201004
+star3	test	132	72v (part)	pair	1	0	1	6		13205901
+star3	test	132	72v (part)	comparison	0	0	1	5		13201303
+star3	test	132	72v (part)	pair	1	0	1	3		13206001
+star3	test	132	72v (part)	comparison	0	0	1	3		13200903
+star3	test	132	72v (part)	pair	1	0	1	6		13206101
+star3	test	132	72v (part)	comparison	0	0	1	5		13201303
+star3	test	132	72v (part)	pair	1	0	1	6		13206201
+star3	test	132	72v (part)	comparison	0	0	1	5		13201303

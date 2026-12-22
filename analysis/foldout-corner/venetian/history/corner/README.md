@@ -1,0 +1,17 @@
+# Prior discussion of the writing by the small circle
+
+Ruby Novačna's [*Oteoly EVA*, 14 October 2019](https://readingvoynich.wordpress.com/2019/10/14/oteoly-eva/) ([saved HTML](originals/oteoly.html), lines 271–291) offers Latin and Greek possibilities for the right group. Her [illustration](https://readingvoynich.wordpress.com/wp-content/uploads/2019/10/boussole-1.jpg) ([full-size local copy](originals/boussole-1.jpg)) puts the foot of the red line beside the disputed oval. The post takes the group as a single EVA word and supplies no paired abbreviated and full forms from a medieval writer. The red line shows how the author selected the evidence.
+
+![Novačna's marked crop from her article](originals/boussole-1.jpg)
+
+Compare [Yale 1006231](https://collections.library.yale.edu/download/tiff/1006231) ([local TIFF](../../../../../images/158_85v_and_86r_foldout_1006231.tif), [detail without the line](../../../views/labels.png)). The oval near (1309,6371) in the original coordinates could still be part of the arc, as recorded in the [visual description](../../reader.md).
+
+The [Zandbergen–Landini 3b file](https://www.voynich.nu/data/ZL3b-n.txt) ([local](../../../../../handoff/sources/ZL3b-n.txt), lines 5390–5394) separates left, above, below and right as fRos.112–115. The last locus shares the blog's grouping. The file is dated 2025, so it cannot be the specific edition used in 2019. Neither gives independent confirmation of the boundary. I used the transcription to locate the blog discussion.
+
+Bouchard's [scope table](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv#L78-L79) ([local](../../../../bouchard-overlap/originals/research/2026-12-15-le-debut-du-cercle/resultats/scope159.csv), lines 78–79) lists both short circular passages and excludes them as arcs. The [methods](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-15-le-debut-du-cercle/METHODS.md#L64) ([local](../../../../bouchard-overlap/originals/research/2026-12-15-le-debut-du-cercle/METHODS.md), line 64) explain this choice. That test cannot settle which marks belong to the flanks.
+
+## Michael of Rhodes as an earlier comparison
+
+D. N. O'Donovan's [*The merchant’s hand*, 21 July 2024](https://voynichrevisionist.com/2024/07/21/image-and-context-the-critical-years-1350-1440-pt-4-4-the-merchants-hand/) ([saved HTML](originals/merchant.html), updated 26 August) discusses loops in the [marginalia of f17r](originals/merchant-734.jpg) at lines 730–750, showing examples of merchant script. The post illustrates [Michael’s handwriting](originals/merchant-788.gif) at lines 776–792. The direct comparison with the marginalia at lines 838–850 concerns [Cyriac](originals/merchant-842.jpg). This gives a precedent for looking at Michael's hand in a Voynich discussion. The post makes no specific abbreviation comparison with the Rosettes text.
+
+I found no external study comparing the flanking strokes with Michael of Rhodes's abbreviations. This search establishes no priority and yields no secure reading. [Source register](sources.csv) gives each supporting figure's original URL and local path. Open the saved figures separately for offline use. [Yale register](../../../sources.csv) · [Bouchard register](../../../../bouchard-overlap/sources.csv) · [transcription checksums](../../../../../handoff/files.csv)

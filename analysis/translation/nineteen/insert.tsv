@@ -1,0 +1,25 @@
+mode	style	order	plantain	without	with_five	same_flanks	teasel	ink
+index	strict	forward	G5 G296 G75	232	2	0	0	
+index	strict	forward	G64 G5 G296 G75	3	0	0	0	
+index	strict	reverse	G5 G296 G75	232	0	0	0	
+index	strict	reverse	G64 G5 G296 G75	3	0	0	0	
+index	tips	forward	G5 G296 G75	231	2	0	0	
+index	tips	forward	G64 G5 G296 G75	3	0	0	0	
+index	tips	reverse	G5 G296 G75	231	0	0	0	
+index	tips	reverse	G64 G5 G296 G75	3	0	0	0	
+index	pooled	forward	G5 G296 G75	229	2	0	0	
+index	pooled	forward	G64 G5 G296 G75	3	0	0	0	
+index	pooled	reverse	G5 G296 G75	229	0	0	0	
+index	pooled	reverse	G64 G5 G296 G75	3	0	0	0	
+trial	strict	forward	G5 G296 G75	229	2	0	0	
+trial	strict	forward	G64 G5 G296 G75	3	0	0	0	
+trial	strict	reverse	G5 G296 G75	229	0	0	0	
+trial	strict	reverse	G64 G5 G296 G75	3	0	0	0	
+trial	tips	forward	G5 G296 G75	228	2	0	0	
+trial	tips	forward	G64 G5 G296 G75	3	0	0	0	
+trial	tips	reverse	G5 G296 G75	228	0	0	0	
+trial	tips	reverse	G64 G5 G296 G75	3	0	0	0	
+trial	pooled	forward	G5 G296 G75	226	2	0	0	
+trial	pooled	forward	G64 G5 G296 G75	3	0	0	0	
+trial	pooled	reverse	G5 G296 G75	226	0	0	0	
+trial	pooled	reverse	G64 G5 G296 G75	3	0	0	0	

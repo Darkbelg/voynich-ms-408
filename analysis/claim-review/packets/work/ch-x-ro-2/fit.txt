@@ -1,0 +1,18 @@
+T=35 display px (55 scan px)  real: similarity 10 affine 11
+ random sim: 10 10 10 10 10 12 10 10 11 10 10 10 10 10 11 11 10 11 10 10 10 10 10 10 9 10 11 10 11 11
+ random aff: 10 11 12 12 12 11 11 11 11 12 11 10
+ planted copy, hand error sd 20 display px, sim: 18 23 17 23 17 19 22 23
+ planted copy, hand error sd 35 display px, sim: 12 10 11 10 11 14 14 12
+ planted copy, hand error sd 50 display px, sim: 9 10 10 9 10 9 9 9
+T=60 display px (94 scan px)  real: similarity 14 affine 15
+ random sim: 15 16 15 14 14 15 15 15 17 15 14 15 15 15 16 16 15 16 15 15 15 15 16 14 14 15 15 15 14 15
+ random aff: 15 16 15 16 15 15 17 15 16 16 15 15
+ planted copy, hand error sd 20 display px, sim: 24 24 24 24 24 24 24 24
+ planted copy, hand error sd 35 display px, sim: 18 19 21 18 19 22 16 19
+ planted copy, hand error sd 50 display px, sim: 15 15 13 17 15 16 16 15
+T=75 display px (117 scan px)  real: similarity 17 affine 18
+ random sim: 18 18 17 18 17 18 18 18 17 17 18 17 19 17 17 19 18 19 18 18 18 18 17 17 18 17 17 17 18 18
+ random aff: 18 19 17 18 18 18 17 18 18 18 17 17
+ planted copy, hand error sd 20 display px, sim: 24 24 24 24 24 24 24 24
+ planted copy, hand error sd 35 display px, sim: 23 23 24 22 22 22 23 23
+ planted copy, hand error sd 50 display px, sim: 17 18 17 21 17 20 17 18

@@ -1,0 +1,54 @@
+
+ opening
+training 5153 test 1064 long 539
+pool           539/1064 1.0008 bits
+left           757/1064 0.8597 bits
+right2         580/1064 0.9983 bits
+left+right2    734/1064 0.8857 bits
+both2          679/1064 0.9233 bits
+after 75
+min px none long/short Counter({(1, 1): 410, (0, 0): 347, (1, 0): 178, (0, 1): 129})
+matched 759 strata 125 varying 95 weighted rate difference 0.373 scan +/-/tie 13 2 6 shuffle >= 0 of 4999
+min px 20 long/short Counter({(1, 1): 346, (0, 0): 276, (1, 0): 172, (0, 1): 96})
+matched 600 strata 104 varying 81 weighted rate difference 0.372 scan +/-/tie 13 2 3 shuffle >= 0 of 4999
+short 525
+>=20 by cut [9, 448, 0, 0] trial gap [24, 520, 1, 1]
+long 539
+>=20 by cut [1, 442, 0, 0, 0] trial gap [3, 539, 0, 0, 2]
+Post-test diagnostic: first qualifying site per line, no multi-part locations
+matched 182 strata 42 varying 32 weighted rate difference 0.382 scan +/-/tie 12 1 3 shuffle >= 0 of 4999
+
+ cups
+training 5318 test 833 long 283
+pool           550/833 0.9253 bits
+left           623/833 0.7807 bits
+right2         556/833 0.8857 bits
+left+right2    626/833 0.7433 bits
+both2          621/833 0.7435 bits
+after 3
+min px none long/short Counter({(0, 0): 428, (1, 1): 195, (1, 0): 122, (0, 1): 88})
+matched 821 strata 30 varying 29 weighted rate difference 0.46 scan +/-/tie 19 1 1 shuffle >= 0 of 4999
+before 75
+min px none long/short Counter({(0, 0): 323, (1, 0): 227, (1, 1): 187, (0, 1): 96})
+matched 576 strata 76 varying 50 weighted rate difference 0.194 scan +/-/tie 9 1 1 shuffle >= 0 of 4999
+short 550
+at least 20 inside 1 inside trial gap 1 at least 20 after 400 of 532 trial gap after 518
+long 283
+at least 20 inside 0 inside trial gap 0 at least 20 after 210 of 276 trial gap after 272
+
+ other
+training 2822 test 530 long 97
+pool           433/530 0.6935 bits
+left           433/530 0.5574 bits
+right2         434/530 0.6706 bits
+left+right2    437/530 0.5898 bits
+both2          443/530 0.6299 bits
+after 75
+min px none long/short Counter({(0, 0): 350, (1, 0): 83, (1, 1): 69, (0, 1): 28})
+matched 213 strata 43 varying 24 weighted rate difference 0.316 scan +/-/tie 9 0 3 shuffle >= 0 of 4999
+min px 20 long/short Counter({(0, 0): 195, (1, 0): 82, (1, 1): 55, (0, 1): 24})
+matched 157 strata 35 varying 18 weighted rate difference 0.237 scan +/-/tie 7 1 2 shuffle >= 1 of 4999
+short 433
+>=20 by cut [26, 277, 0, 83] trial gap [42, 343, 1, 154]
+long 97
+>=20 by cut [1, 79, 0, 1, 16] trial gap [3, 95, 0, 1, 26]

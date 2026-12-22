@@ -1,0 +1,169 @@
+mode	style	minimum	body	wheels	n	distinct	exact	master
+index	strict	3	Mars	70v1 71r 73r	3	0	0	0
+index	strict	3	Sun	70v1 71r 72v3	6	0	0	0
+index	strict	3	Venus	70v2 71v 72r1 72v1	2	0	0	1
+index	strict	3	Mercury	72r2 72v2	7	2	0	0
+index	strict	3	Moon	71v 72r1 72r3	8	3	0	1
+index	strict	3	Saturn	72v1	52	46	33	1
+index	strict	3	Jupiter	70v2 72r3 73v	2	1	0	0
+index	strict	5	Mars	70v1 71r 73r	3	0	0	0
+index	strict	5	Sun	70v1 71r 72v3	5	0	0	0
+index	strict	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	strict	5	Mercury	72r2 72v2	2	0	0	0
+index	strict	5	Moon	71v 72r1 72r3	2	0	0	1
+index	strict	5	Saturn	72v1	30	27	21	1
+index	strict	5	Jupiter	70v2 72r3 73v	1	1	0	0
+index	strict	6	Mars	70v1 71r 73r	1	0	0	0
+index	strict	6	Sun	70v1 71r 72v3	2	0	0	0
+index	strict	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	strict	6	Mercury	72r2 72v2	0	0	0	0
+index	strict	6	Moon	71v 72r1 72r3	1	0	0	1
+index	strict	6	Saturn	72v1	13	11	10	1
+index	strict	6	Jupiter	70v2 72r3 73v	1	1	0	0
+index	tips	3	Mars	70v1 71r 73r	3	0	0	0
+index	tips	3	Sun	70v1 71r 72v3	6	0	0	0
+index	tips	3	Venus	70v2 71v 72r1 72v1	2	0	0	1
+index	tips	3	Mercury	72r2 72v2	7	2	0	0
+index	tips	3	Moon	71v 72r1 72r3	8	3	0	1
+index	tips	3	Saturn	72v1	52	46	33	1
+index	tips	3	Jupiter	70v2 72r3 73v	2	1	0	0
+index	tips	5	Mars	70v1 71r 73r	3	0	0	0
+index	tips	5	Sun	70v1 71r 72v3	5	0	0	0
+index	tips	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	tips	5	Mercury	72r2 72v2	2	0	0	0
+index	tips	5	Moon	71v 72r1 72r3	2	0	0	1
+index	tips	5	Saturn	72v1	30	27	21	1
+index	tips	5	Jupiter	70v2 72r3 73v	1	1	0	0
+index	tips	6	Mars	70v1 71r 73r	1	0	0	0
+index	tips	6	Sun	70v1 71r 72v3	2	0	0	0
+index	tips	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	tips	6	Mercury	72r2 72v2	0	0	0	0
+index	tips	6	Moon	71v 72r1 72r3	1	0	0	1
+index	tips	6	Saturn	72v1	13	11	10	1
+index	tips	6	Jupiter	70v2 72r3 73v	1	1	0	0
+index	pooled	3	Mars	70v1 71r 73r	3	0	0	0
+index	pooled	3	Sun	70v1 71r 72v3	6	0	0	0
+index	pooled	3	Venus	70v2 71v 72r1 72v1	3	0	0	1
+index	pooled	3	Mercury	72r2 72v2	7	2	0	0
+index	pooled	3	Moon	71v 72r1 72r3	8	3	0	1
+index	pooled	3	Saturn	72v1	52	45	31	1
+index	pooled	3	Jupiter	70v2 72r3 73v	2	1	0	0
+index	pooled	5	Mars	70v1 71r 73r	3	0	0	0
+index	pooled	5	Sun	70v1 71r 72v3	5	0	0	0
+index	pooled	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	pooled	5	Mercury	72r2 72v2	2	0	0	0
+index	pooled	5	Moon	71v 72r1 72r3	2	0	0	1
+index	pooled	5	Saturn	72v1	30	27	21	1
+index	pooled	5	Jupiter	70v2 72r3 73v	1	1	0	0
+index	pooled	6	Mars	70v1 71r 73r	1	0	0	0
+index	pooled	6	Sun	70v1 71r 72v3	2	0	0	0
+index	pooled	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	pooled	6	Mercury	72r2 72v2	0	0	0	0
+index	pooled	6	Moon	71v 72r1 72r3	1	0	0	1
+index	pooled	6	Saturn	72v1	13	11	10	1
+index	pooled	6	Jupiter	70v2 72r3 73v	1	1	0	0
+index	expanded	3	Mars	70v1 71r 73r	3	0	0	0
+index	expanded	3	Sun	70v1 71r 72v3	6	0	0	0
+index	expanded	3	Venus	70v2 71v 72r1 72v1	2	0	0	1
+index	expanded	3	Mercury	72r2 72v2	7	2	0	0
+index	expanded	3	Moon	71v 72r1 72r3	8	3	0	1
+index	expanded	3	Saturn	72v1	52	46	33	1
+index	expanded	3	Jupiter	70v2 72r3 73v	2	1	0	0
+index	expanded	5	Mars	70v1 71r 73r	3	0	0	0
+index	expanded	5	Sun	70v1 71r 72v3	5	0	0	0
+index	expanded	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	expanded	5	Mercury	72r2 72v2	3	0	0	0
+index	expanded	5	Moon	71v 72r1 72r3	3	0	0	1
+index	expanded	5	Saturn	72v1	34	31	24	1
+index	expanded	5	Jupiter	70v2 72r3 73v	1	1	0	0
+index	expanded	6	Mars	70v1 71r 73r	1	0	0	0
+index	expanded	6	Sun	70v1 71r 72v3	2	0	0	0
+index	expanded	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+index	expanded	6	Mercury	72r2 72v2	1	0	0	0
+index	expanded	6	Moon	71v 72r1 72r3	2	0	0	1
+index	expanded	6	Saturn	72v1	18	16	14	1
+index	expanded	6	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	strict	3	Mars	70v1 71r 73r	3	0	0	0
+trial	strict	3	Sun	70v1 71r 72v3	6	0	0	0
+trial	strict	3	Venus	70v2 71v 72r1 72v1	2	0	0	1
+trial	strict	3	Mercury	72r2 72v2	7	2	0	0
+trial	strict	3	Moon	71v 72r1 72r3	8	3	0	1
+trial	strict	3	Saturn	72v1	52	46	33	1
+trial	strict	3	Jupiter	70v2 72r3 73v	2	1	0	0
+trial	strict	5	Mars	70v1 71r 73r	3	0	0	0
+trial	strict	5	Sun	70v1 71r 72v3	5	0	0	0
+trial	strict	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	strict	5	Mercury	72r2 72v2	2	0	0	0
+trial	strict	5	Moon	71v 72r1 72r3	2	0	0	1
+trial	strict	5	Saturn	72v1	30	27	21	1
+trial	strict	5	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	strict	6	Mars	70v1 71r 73r	1	0	0	0
+trial	strict	6	Sun	70v1 71r 72v3	2	0	0	0
+trial	strict	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	strict	6	Mercury	72r2 72v2	0	0	0	0
+trial	strict	6	Moon	71v 72r1 72r3	1	0	0	1
+trial	strict	6	Saturn	72v1	13	11	10	1
+trial	strict	6	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	tips	3	Mars	70v1 71r 73r	3	0	0	0
+trial	tips	3	Sun	70v1 71r 72v3	6	0	0	0
+trial	tips	3	Venus	70v2 71v 72r1 72v1	2	0	0	1
+trial	tips	3	Mercury	72r2 72v2	7	2	0	0
+trial	tips	3	Moon	71v 72r1 72r3	8	3	0	1
+trial	tips	3	Saturn	72v1	52	46	33	1
+trial	tips	3	Jupiter	70v2 72r3 73v	2	1	0	0
+trial	tips	5	Mars	70v1 71r 73r	3	0	0	0
+trial	tips	5	Sun	70v1 71r 72v3	5	0	0	0
+trial	tips	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	tips	5	Mercury	72r2 72v2	2	0	0	0
+trial	tips	5	Moon	71v 72r1 72r3	2	0	0	1
+trial	tips	5	Saturn	72v1	30	27	21	1
+trial	tips	5	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	tips	6	Mars	70v1 71r 73r	1	0	0	0
+trial	tips	6	Sun	70v1 71r 72v3	2	0	0	0
+trial	tips	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	tips	6	Mercury	72r2 72v2	0	0	0	0
+trial	tips	6	Moon	71v 72r1 72r3	1	0	0	1
+trial	tips	6	Saturn	72v1	13	11	10	1
+trial	tips	6	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	pooled	3	Mars	70v1 71r 73r	3	0	0	0
+trial	pooled	3	Sun	70v1 71r 72v3	6	0	0	0
+trial	pooled	3	Venus	70v2 71v 72r1 72v1	3	0	0	1
+trial	pooled	3	Mercury	72r2 72v2	7	2	0	0
+trial	pooled	3	Moon	71v 72r1 72r3	8	3	0	1
+trial	pooled	3	Saturn	72v1	52	45	31	1
+trial	pooled	3	Jupiter	70v2 72r3 73v	2	1	0	0
+trial	pooled	5	Mars	70v1 71r 73r	3	0	0	0
+trial	pooled	5	Sun	70v1 71r 72v3	5	0	0	0
+trial	pooled	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	pooled	5	Mercury	72r2 72v2	2	0	0	0
+trial	pooled	5	Moon	71v 72r1 72r3	2	0	0	1
+trial	pooled	5	Saturn	72v1	30	27	21	1
+trial	pooled	5	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	pooled	6	Mars	70v1 71r 73r	1	0	0	0
+trial	pooled	6	Sun	70v1 71r 72v3	2	0	0	0
+trial	pooled	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	pooled	6	Mercury	72r2 72v2	0	0	0	0
+trial	pooled	6	Moon	71v 72r1 72r3	1	0	0	1
+trial	pooled	6	Saturn	72v1	13	11	10	1
+trial	pooled	6	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	expanded	3	Mars	70v1 71r 73r	3	0	0	0
+trial	expanded	3	Sun	70v1 71r 72v3	6	0	0	0
+trial	expanded	3	Venus	70v2 71v 72r1 72v1	2	0	0	1
+trial	expanded	3	Mercury	72r2 72v2	7	2	0	0
+trial	expanded	3	Moon	71v 72r1 72r3	8	3	0	1
+trial	expanded	3	Saturn	72v1	52	46	33	1
+trial	expanded	3	Jupiter	70v2 72r3 73v	2	1	0	0
+trial	expanded	5	Mars	70v1 71r 73r	3	0	0	0
+trial	expanded	5	Sun	70v1 71r 72v3	5	0	0	0
+trial	expanded	5	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	expanded	5	Mercury	72r2 72v2	3	0	0	0
+trial	expanded	5	Moon	71v 72r1 72r3	3	0	0	1
+trial	expanded	5	Saturn	72v1	34	31	24	1
+trial	expanded	5	Jupiter	70v2 72r3 73v	1	1	0	0
+trial	expanded	6	Mars	70v1 71r 73r	1	0	0	0
+trial	expanded	6	Sun	70v1 71r 72v3	2	0	0	0
+trial	expanded	6	Venus	70v2 71v 72r1 72v1	1	0	0	1
+trial	expanded	6	Mercury	72r2 72v2	1	0	0	0
+trial	expanded	6	Moon	71v 72r1 72r3	2	0	0	1
+trial	expanded	6	Saturn	72v1	18	16	14	1
+trial	expanded	6	Jupiter	70v2 72r3 73v	1	1	0	0

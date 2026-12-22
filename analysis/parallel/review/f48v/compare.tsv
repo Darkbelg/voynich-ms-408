@@ -1,0 +1,167 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+96	9600101	96001002	target	?	[G2]	[G2]	tentative match	-
+96	9600101	96001003	target	?	[G2]	[G2]	tentative match	-
+96	9600101	96001004	target	?	G296	G296	firm match	-
+96	9600101	96001006	target	?	G64	G64	firm match	-
+96	9600102	96001011	target	?	[G5]	[G5]	tentative match	-
+96	9600102	96001012	control	G296	G296	G296	firm match	1
+96	9600102	96001013	target	?	G64	G64	firm match	-
+96	9600102	96001014	target	?	[G75]	G75	tentative match	-
+96	9600103	96001015	target	?	G7	G7	firm match	-
+96	9600103	96001020	target	?	G75	G64	different	-
+96	9600104	96001021	target	?	G54	G54	firm match	-
+96	9600104	96001023	target	?	[G63]	[G63]	tentative match	-
+96	9600106	96001029	control	G296	G296	G296	firm match	1
+96	9600106	96001031	target	?	G64	[G64]	tentative match	-
+96	9600107	96001034	target	?	[G5]	[G5]	tentative match	-
+96	9600107	96001036	target	?	[G75]	[G75]	tentative match	-
+96	9600108	96001038	target	?	G7	G7	firm match	-
+96	9600108	96001042	control	G75	G75	G75	firm match	1
+96	9600110	96001049	target	?	G64	G64	firm match	-
+96	9600111	96001051	target	?	G75	G75	firm match	-
+96	9600111	96001052	target	?	G7	G7	firm match	-
+96	9600111	96001054	control	G8	G8	G8	firm match	1
+96	9600111	96001055	target	?	G63	G63	firm match	-
+96	9600113	96001063	target	?	[G75]	G75	tentative match	-
+96	9600202	96002008	target	?	G64	G64	firm match	-
+96	9600202	96002009	target	?	[G75]	[G75]	tentative match	-
+96	9600203	96002015	target	?	[G64]	[G64]	tentative match	-
+96	9600203	96002016	target	?	[G75]	[G75]	tentative match	-
+96	9600204	96002017	target	?	G3	[G75]+G3	different	-
+96	9600204	96002020	target	?	G64	G64	firm match	-
+96	9600204	96002021	target	?	[G75]	[G75]	tentative match	-
+96	9600205	96002025	target	?	G8	G8	firm match	-
+96	9600207	96002034	target	?	[G64]	G64	tentative match	-
+96	9600304	96003011	control	G3	G3	G3	firm match	1
+96	9600304	96003014	target	?	G75	G75	firm match	-
+96	9600401	96004001	target	?	G57	G57	firm match	-
+96	9600401	96004004	control	G296	[G2]	G2	tentative match	0
+96	9600401	96004005	control	G296	G296	G296	firm match	1
+96	9600403	96004014	target	?	[G64]	[G64]	tentative match	-
+96	9600403	96004015	target	?	[G75]	[G75]	tentative match	-
+96	9600404	96004017	target	?	[G54]	G54	tentative match	-
+96	9600404	96004021	target	?	[G296]	[G296]	tentative match	-
+96	9600405	96004026	control	G64	G64	G64	firm match	1
+96	9600405	96004027	target	?	[G75]	[G75]	tentative match	-
+96	9600406	96004030	target	?	G64	G64	firm match	-
+96	9600406	96004031	control	G75	G75	G75	firm match	1
+96	9600407	96004034	target	?	[G54]	G54	tentative match	-
+96	9600407	96004035	target	?	[G75]	[G75]	tentative match	-
+96	9600501	96005006	target	?	G63	G63	firm match	-
+96	9600503	96005011	target	?	G63	[G63]	tentative match	-
+96	9600504	96005014	target	?	[G63]	[G63]	tentative match	-
+96	9600505	96005016	target	?	[G799]	[G799]	tentative match	-
+96	9600505	96005017	target	?	[G799]	[G799]	tentative match	-
+96	9600601	96006001	target	?	G64	G64	firm match	-
+96	9600601	96006005	control	G296	[G64]	[G64]	tentative match	0
+96	9600601	96006006	target	?	[G64]	[G64]	tentative match	-
+96	9600601	96006007	control	G75	G75	[G75]	tentative match	1
+96	9600602	96006010	control	G296	G296	G296	firm match	1
+96	9600602	96006011	target	?	G64	G64	firm match	-
+96	9600602	96006013	target	?	G75	[G75]	tentative match	-
+96	9600603	96006015	target	?	[G3]	[G3]	tentative match	-
+96	9600603	96006016	target	?	[G5]	[G5]	tentative match	-
+96	9600605	96006023	target	?	[G75]	[G75]	tentative match	-
+96	9600607	96006029	target	?	G54	G54	firm match	-
+96	9600607	96006031	target	?	G64	G64	firm match	-
+96	9600701	96007005	target	?	G64	G64	firm match	-
+96	9600702	96007011	target	?	G64	[G64]	tentative match	-
+96	9600703	96007015	target	?	G64	G64	firm match	-
+96	9600801	96008001	target	?	[G54]	[G54]	tentative match	-
+96	9600801	96008006	target	?	[G75]	[G75]	tentative match	-
+96	9600802	96008008	control	G87	G296	[G1]	different	0
+96	9600802	96008013	target	?	G64	G64	firm match	-
+96	9600804	96008019	target	?	[G87]	[G64]	different	-
+96	9600806	96008028	target	?	G64	G64	firm match	-
+96	9600807	96008030	target	?	G64	G64	firm match	-
+96	9600807	96008031	target	?	G75	G75	firm match	-
+96	9600901	96009001	target	?	[G64]	G64	tentative match	-
+96	9600902	96009008	target	?	[G57]	[G57]	tentative match	-
+96	9600902	96009009	target	?	G8	G8	firm match	-
+96	9600903	96009014	target	?	[G799]	[G799]	tentative match	-
+96	9600903	96009015	target	?	[G799]	[G799]	tentative match	-
+96	9601001	96010001	target	?	[G63]	[G5]	different	-
+96	9601001	96010004	control	G75	G75	G75	firm match	1
+96	9601003	96010012	target	?	G63	[G63]	tentative match	-
+96	9601004	96010015	target	?	[G57]	G296	different	-
+96	9601004	96010016	target	?	[G57]	G8	different	-
+96	9601004	96010017	target	?	[G63]	[G63]	tentative match	-
+96	9601006	96010021	control	G3	G3	G87+G3	different	0
+96	9601006	96010024	target	?	[G63]	[G63]	tentative match	-
+96	9601009	96010030	target	?	G8	G8	firm match	-
+96	9601009	96010031	target	?	G9a	[G9a]	tentative match	-
+96	9601101	96011001	control	G87	G87	G87	firm match	1
+96	9601101	96011004	target	?	G54	G54	firm match	-
+96	9601104	96011014	target	?	G64	G64	firm match	-
+96	9601105	96011017	target	?	G799	[G799]	tentative match	-
+96	9601201	96012001	target	?	G7	G7	firm match	-
+96	9601201	96012005	target	?	G64	G64	firm match	-
+96	9601201	96012007	control	G63	G57	G63	different	0
+96	9601202	96012011	target	?	[G75]	[G75]	tentative match	-
+96	9601301	96013002	target	?	G7	G7	firm match	-
+96	9601301	96013006	target	?	G64	G64	firm match	-
+96	9601303	96013019	target	?	G64	G64	firm match	-
+96	9601304	96013022	target	?	G54	G54	firm match	-
+96	9601401	96014002	control	G296	[G5]	G296	different	0
+96	9601401	96014003	target	?	G296	G64	different	-
+96	9601402	96014007	control	G296	G296	G296	firm match	1
+96	9601402	96014008	target	?	G64	G64	firm match	-
+96	9601403	96014010	target	?	G7	G7	firm match	-
+96	9601403	96014015	target	?	G64	G64	firm match	-
+96	9601403	96014017	target	?	G54	G54	firm match	-
+96	9601404	96014022	target	?	[G75]	[G799]	different	-
+96	9601501	96015005	target	?	G64	G64	firm match	-
+96	9601501	96015006	target	?	G75	G75	firm match	-
+96	9601601	96016003	control	G296	G296	G296	firm match	1
+96	9601601	96016004	target	?	G64	G64	firm match	-
+96	9601602	96016008	control	G296	G296	G296	firm match	1
+96	9601602	96016009	target	?	G64	G64	firm match	-
+96	9601603	96016014	target	?	G64	G64	firm match	-
+96	9601603	96016015	target	?	G75	G75	firm match	-
+96	9601604	96016017	target	?	G54	G54	firm match	-
+96	9601604	96016018	target	?	G64	G64	firm match	-
+96	9601701	96017004	target	?	G54	G54	firm match	-
+96	9601702	96017008	target	?	G75	G75	firm match	-
+96	9601703	96017011	target	?	G54	G54	firm match	-
+96	9601704	96017014	control	G87	G87	G87	firm match	1
+96	9601704	96017015	target	?	G3	G3	firm match	-
+96	9601705	96017021	target	?	G799	G799	firm match	-
+96	9601901	96019003	control	G57	G57	G57	firm match	1
+96	9601901	96019004	target	?	[G54]	G54	tentative match	-
+96	9601902	96019009	target	?	G64	G64	firm match	-
+96	9601904	96019016	target	?	[G54]	G54	tentative match	-
+96	9601905	96019018	target	?	G54	G54	firm match	-
+96	9601905	96019020	target	?	G54	G54	firm match	-
+96	9601905	96019021	target	?	G64	G64	firm match	-
+96	9602001	96020004	target	?	G64	G64	firm match	-
+96	9602001	96020005	target	?	G75	G75	firm match	-
+96	9602002	96020009	target	?	G54	G54	firm match	-
+96	9602002	96020010	target	?	G64	G64	firm match	-
+96	9602003	96020014	control	G57	[G799]	[G57]	different	0
+96	9602003	96020015	target	?	[G799]	[G799]	tentative match	-
+96	9602004	96020019	target	?	[G64]	[G64]	tentative match	-
+96	9602004	96020020	target	?	[G75]	[G75]	tentative match	-
+96	9602101	96021003	target	?	G54	G54	firm match	-
+96	9602102	96021005	control	G296	G296	G296	firm match	1
+96	9602102	96021006	target	?	G64	G64	firm match	-
+96	9602103	96021011	target	?	[G64]	[G64]	tentative match	-
+96	9602201	96022005	target	?	G54	G54	firm match	-
+96	9602202	96022007	target	?	G64	G64	firm match	-
+96	9602204	96022016	target	?	G54	G54	firm match	-
+96	9602301	96023002	control	G3	G3	G3	firm match	1
+96	9602301	96023004	target	?	G64	G64	firm match	-
+96	9602301	96023006	target	?	G54	G54	firm match	-
+96	9602401	96024005	target	?	G64	G64	firm match	-
+96	9602401	96024007	target	?	G57	G54	different	-
+96	9602501	96025004	target	?	[G54]	G54	tentative match	-
+96	9602502	96025006	target	?	[G3]	[G3]	tentative match	-
+96	9602502	96025008	target	?	[G799]	[G799]	tentative match	-
+96	9602503	96025009	control	G87	G87	G87	firm match	1
+96	9602503	96025010	target	?	?	[G63]	different	-
+96	9602504	96025013	control	G296	G296	G296	firm match	1
+96	9602504	96025014	target	?	G64	G64	firm match	-
+96	9602504	96025015	target	?	G54	G54	firm match	-
+96	9602504	96025016	target	?	[G63]	[G63]	tentative match	-
+96	9602505	96025017	target	?	[G64]	[G64]	tentative match	-
+96	9602505	96025019	target	?	[G63]	G63	tentative match	-
+96	9602505	96025020	target	?	[G75]	[G75]	tentative match	-

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing beneath a paragraph · MS 408</title>
+<style>
+*{box-sizing:border-box}body{max-width:1220px;margin:auto;padding:28px 3%;background:#fbfaf6;color:#242b28;font:16px/1.48 system-ui,sans-serif}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:12px 0}h1{font-size:clamp(30px,5vw,47px)}h2{font-size:28px;margin-top:30px}
+p{margin:8px 0;max-width:76ch}a{color:#175b68;text-underline-offset:3px}header{font-weight:650;font-size:13px;color:#51645f;letter-spacing:1.3px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px 22px}
+figure{margin:0;border-top:1px solid #bcbfb4;padding:9px 0;min-width:0}figcaption{display:flex;align-items:baseline;justify-content:space-between;font-size:16px;margin-bottom:6px}
+small,.source{font-size:13px;color:#53645f}svg{display:block;width:100%;height:auto}button{border:1px solid #446964;background:white;color:#174e51;border-radius:4px;padding:6px 12px;font:inherit;cursor:pointer}
+nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:15px 0}nav span{font-size:14px;font-weight:600}figure p{font-size:15px;line-height:1.37}
+.hide g{display:none}footer{margin-top:24px;padding-top:12px;border-top:1px solid #bcbfb4;font-size:14px}figure:target{outline:2px solid #598985;outline-offset:6px}
+</style>
+<header>BEINECKE MS 408 &nbsp; / &nbsp; PAGE LAYOUT</header>
+<h1>Writing beneath a paragraph</h1>
+<p>Look below the main block of writing. A shorter line starts farther to the right, leaving space at the left. The first examples show another paragraph beginning back at the usual margin. The placement alone leaves open whether the line continues the paragraph or has a separate purpose.</p>
+<nav><a href="plants.html">Compare the plants</a><span style="color:#006173">┆ Usual left edge</span><span style="color:#a0391d">▸ Start of the short row</span><button onclick="this.textContent=document.body.classList.toggle('hide')?'Show guides':'Hide guides'">Hide guides</button></nav>
+<main></main>
+<footer><p>Positions are approximate pixels from the upper left of each ordinary Yale scan. Each view is 2,400 pixels wide. The crop follows the column so the left edges of the panels are not the edges of the leaves. Click a photograph for the full page.</p>
+<p>The <a href="../reading-book/layout/anchors.tsv">earlier layout study</a> supplied row numbers. I compared the start with nearby full lines in the same block and flagged cases where a drawing, another row or the fold complicates the comparison. The selection illustrates visible spacing. It cannot establish the purpose of the line or how often this occurs on the unindexed parts of the manuscript.</p>
+<p><a href="../dictionary/10-review/corpus/sources.csv">Yale sources, dates and checksums</a> · <a href="../parallel/index.html#83">Visual book</a> · <a href="review.md">Review notes</a></p></footer>
+<script>
+const scans={
+ "19": [
+  "9r",
+  1006092,
+  2691,
+  3737,
+  "images/019_9r_1006092.tif"
+ ],
+ "31": [
+  "16r",
+  1006104,
+  2658,
+  3758,
+  "images/031_16r_1006104.tif"
+ ],
+ "35": [
+  "18r",
+  1006108,
+  2649,
+  3743,
+  "images/035_18r_1006108.tif"
+ ],
+ "36": [
+  "18v",
+  1006109,
+  2846,
+  3781,
+  "images/036_18v_1006109.tif"
+ ],
+ "38": [
+  "19v",
+  1006111,
+  2849,
+  3769,
+  "images/038_19v_1006111.tif"
+ ],
+ "44": [
+  "22v",
+  1006117,
+  2849,
+  3795,
+  "images/044_22v_1006117.tif"
+ ],
+ "47": [
+  "24r",
+  1006120,
+  2688,
+  3719,
+  "images/047_24r_1006120.tif"
+ ],
+ "53": [
+  "27r",
+  1006126,
+  2708,
+  3743,
+  "images/053_27r_1006126.tif"
+ ],
+ "56": [
+  "28v",
+  1006129,
+  2885,
+  3780,
+  "images/056_28v_1006129.tif"
+ ],
+ "61": [
+  "31r",
+  1006134,
+  2717,
+  3743,
+  "images/061_31r_1006134.tif"
+ ],
+ "77": [
+  "39r",
+  1006150,
+  2793,
+  3743,
+  "images/077_39r_1006150.tif"
+ ],
+ "80": [
+  "40v",
+  1006153,
+  2882,
+  3769,
+  "images/080_40v_1006153.tif"
+ ],
+ "83": [
+  "42r",
+  1006156,
+  2843,
+  3743,
+  "images/083_42r_1006156.tif"
+ ],
+ "86": [
+  "43v",
+  1006159,
+  2882,
+  3769,
+  "images/086_43v_1006159.tif"
+ ],
+ "116": [
+  "58v",
+  1006189,
+  2986,
+  3769,
+  "images/116_58v_1006189.tif"
+ ],
+ "149": [
+  "82r",
+  1006222,
+  2753,
+  3745,
+  "images/149_82r_1006222.tif"
+ ],
+ "155": [
+  "85r",
+  1006228,
+  2775,
+  3745,
+  "images/155_85r_part_part_of_85-86_foldout_1006228.tif"
+ ],
+ "156": [
+  "86v4",
+  1006229,
+  7754,
+  3890,
+  "images/156_85r_part_86v_part_part_of_85-86_foldout_1006229.tif"
+ ],
+ "157": [
+  "86v5",
+  1006230,
+  4897,
+  3788,
+  "images/157_86v_part_part_of_85-86_foldout_1006230.tif"
+ ],
+ "164": [
+  "90r1",
+  1006235,
+  7796,
+  3761,
+  "images/164_89v_part_and_90r_1006235.tif"
+ ],
+ "169": [
+  "94r",
+  1006240,
+  2728,
+  3754,
+  "images/169_94r_1006240.tif"
+ ],
+ "179": [
+  "101v2",
+  1006250,
+  2698,
+  3779,
+  "images/179_101v_part_1006250.tif"
+ ],
+ "187": [
+  "105r",
+  1006258,
+  2662,
+  3771,
+  "images/187_105r_1006258.tif"
+ ],
+ "194": [
+  "108v",
+  1006265,
+  2649,
+  3706,
+  "images/194_108v_1006265.tif"
+ ],
+ "201": [
+  "114r",
+  1006272,
+  2599,
+  3787,
+  "images/201_114r_1006272.tif"
+ ]
+}
+function group(heading,list){
+ const section=document.createElement('section')
+ document.querySelector('main').insertAdjacentHTML('beforeend','<h2>'+heading+'</h2>')
+ document.querySelector('main').append(section)
+ for(const [scan,row,margin,x,y,note] of list){
+ const [folio,id,w,h,file]=scans[scan], n=String(scan).padStart(3,'0')
+ const plate='../parallel/plates/'+n+'.jpg',left=Math.min(w-2400,Math.max(0,margin-370)),dy=x-margin
+ section.insertAdjacentHTML('beforeend',`<figure id="f${folio}-${row}"><figcaption><strong>f${folio} · row ${row}</strong><small>${x===null?'Uncertain':dy<50?'At the margin':'About '+dy+' px in'}</small></figcaption>
+ <a href="${plate}"><svg role="img" aria-label="f${folio} near y ${y}. ${note.replace(/<[^>]*>/g,"")}" viewBox="${left} ${y-510} 2400 810"><image href="${plate}" width="${w}" height="${h}"/>
+ <g><path d="M${margin} ${y-490}V${y+92}" stroke="#006173" stroke-width="10" stroke-dasharray="27 14" fill="none"/>
+ ${x===null?'':`<path d="M${x-86} ${y-35}l66 35 -66 35z" fill="#ae3817" stroke="#fff9df" stroke-width="5"/>`}</g></svg></a>
+ <p>${note}</p><div class="source">y ≈ ${y} · <a href="../../${file}">Local TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/${id}">Yale</a></div></figure>`)
+ }}
+group('Between paragraphs',[
+[31,4,410,840,750,'A short row sits below the middle of the block. The writing below returns to the left margin.'],
+[56,6,925,2100,945,'The short row sits at the far right. The next paragraph opens on the left.'],
+[116,22,980,1595,1660,'A centred line follows the long first block. The tall stroke at left rises from the next row.'],
+[83,6,440,860,1090,'The short row sits beneath the middle of the paragraph beside the leaf.'],
+[83,15,455,995,1960,'The red leaf limits the right end. The space on the left is open.'],
+[201,34,240,1290,2285,'The short right-hand row fits between the longer rows above and below, beside a star.']])
+group('Below the last paragraph on a plant page',[
+[19,10,450,670,1350,'The row starts a little way in and stays on the left side of the stem.'],
+[35,14,330,600,1420,'The writing sits below the middle of the block beside the leaves.'],
+[38,14,950,1440,1460,'The lowest row starts roughly halfway across the block.'],
+[44,16,730,945,1780,'There is open space below the left edge of the block.'],
+[47,20,430,590,1910,'A smaller inset with blank parchment below and on both sides.'],
+[53,13,465,995,2830,'A short line under the lower paragraph begins well inside the column.'],
+[61,16,255,585,1465,'A short row sits between the usual margin and the large green leaf.'],
+[77,16,290,810,1420,'Compare the open left side with the flush short row farther up the page.'],
+[80,19,545,950,1725,'The short line lies under the left block beside the red flower.'],
+[83,23,490,1070,2830,'The bottom row reaches the stem despite the wide space at left.'],
+[169,9,440,710,995,'The inset is smaller. A blue head crowds the right end.']])
+group('Below other blocks of writing',[
+[155,35,280,770,2735,'The bottom line has a clear space to its left. Compare the disputed row below.'],
+[156,50,3200,3845,3075,'A short centred line sits under the block below the circular diagram.'],
+[157,39,510,1180,2820,'The line begins near the middle and continues to the right edge.'],
+[187,37,400,980,3005,'The last starred passage ends with a centred line.'],
+[194,53,650,1580,3230,'The line underneath the last starred passage sits well to the right.']])
+group('Cases with writing or a fold nearby',[
+[149,18,320,1215,1735,'The line sits to the right of two high flourishes from the next paragraph.'],
+[179,10,485,1705,2860,'The left space is clear. The row reaches the fold and appears to continue on <a href="../parallel/plates/180.jpg">scan 180</a>.']])
+group('A drawing occupies the left space',[
+[36,10,1460,1585,1215,'The short line clears the green leaf on the left.'],
+[86,16,830,1145,1285,'The plant pushes both lower lines inward.'],
+[164,25,3170,4060,1380,'A stalk arches through the gap beneath the paragraph.']])
+group('Short endings excluded from the comparison',[
+[31,9,420,410,1130,'The second paragraph ends early but starts its last line at the left margin.'],
+[77,5,290,300,710,'This row leaves space on the right. The left edge stays in place.'],
+[155,22,310,null,1860,'A few marks sit low beneath the longer row. There is writing to their left and no clearly separate line across the page.']])
+</script></html>

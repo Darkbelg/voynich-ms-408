@@ -1,0 +1,42 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+129	draw	G1.1	1285	539	1469	661	0	Both high loops and hanging return at right	Return touches a ray
+129	draw	G2.21 G2.1	1198	968	1429	1057	0	Raised loop over low bends straddles the cut	One enclosure leaves internal gaps open
+129	draw	G3.1	1260	1409	1398	1497	0	Oval before upright pair cut at left	Close to figure above
+129	draw	G3.2	1399	1476	1497	1536	0	Low bends and long return below blue band	Small interval from preceding cluster
+129	draw	G3.3	1480	1537	1592	1656	270	Upper hook extends above and left of corner	Thin concentric line nearby
+129	draw	G3.4	1547	1649	1631	1811	270	Rightward return beside blue hatching	Ends near outline
+129	draw	G3.9	928	1603	1029	1770	90	Leftward loop and parallel shafts	Near green strokes
+129	draw	G3.10	1032	1448	1216	1572	0	Oval and lifted curves between stripes and animal	Some stripe ends remain inside
+129	exclude	G4.1	901	751	961	823	0	Star point and edge of adjacent upright	Upright already in G5.1
+129	exclude	G9.1	2244	2026	2296	2068	0	Faint star point above label	Oval is in G10.1
+129	exclude	G14.1	250	1799	295	1820	0	Segment of star point under label	No independent group resolved
+129	draw	G15.1	250	1577	350	1809	90	Twin leftward returns previously clipped	Abuts ray at lower end
+129	draw	G17.1	1115	1127	1360	1246	0	Upright pair with two high returns and low hanging right curve	Small gap within run
+129	draw	G21.1 G22.1	639	1544	752	1791	90	Paired shafts continue from small box into long one	Upper curl stained
+129	draw	G23.1	49	1608	85	1856	270	Short dark series beside star along edge of facing leaf	Repeat exposure from scan 128 compressed by fold
+129	exclude	G24.1	2	1456	62	1596	0	Profile and hair on facing leaf	Repeat exposure from scan 128
+129	exclude	G24.2	10	1639	79	1766	0	Star on facing leaf	Repeat exposure from scan 128 with thin series retained separately
+129	draw	G13.1	380	2113	466	2264	90	Short run of curls above second label	Small gap below
+129	draw	M10	429	2266	619	2466	90	Second group of shafts and bends below gap	First run already covered by redrawn G13.1
+129	draw	M11	2175	2240	2373	2520	270	Faint series with further open curve at lower left	Stained and discontinuous
+132	draw	G1.28 G1.1	1565	457	1734	544	0	Small upper hook over low run at seam and descending right curl	Enclosure does not resolve spacing
+132	draw	G1.9 M2	2758	1477	2863	1653	270	Hooked top with descending stroke into chain of dark curls	Near seam
+132	draw	G1.17	1343	2829	1802	2959	180	Two ends project below earlier edge	Internal division by orange spot unclear
+132	draw	G2.20 G2.1	1589	1003	1759	1100	0	Tall stepped loop over oval and low curls	Width of gap after tall shaft uncertain
+132	draw	G2.10	1546	2303	1842	2417	180	Two hanging loops at left of centre	Star against opposite edge
+132	draw	G3.9 G3.1	1620	1398	1780	1497	0	Oval directly beside tall pair between legs	Returns meet leg outlines
+132	exclude	G4.1	1406	799	1460	852	0	Bend in arm immediately over writing	Lower strokes retained by G5.1
+132	draw	G6.1	1650	763	1816	888	0	Stem with two stepped returns above horizontal stroke	Figure edge crosses right end
+132	exclude	G9.1	2094	997	2175	1080	0	Thigh outline under oval	Writing retained in G8.1
+132	exclude	G10.1	2305	1109	2345	1142	0	Hand and arm outlines above oval	Adjacent group retained in G10.2
+132	draw	G14.1 G38.1	2360	2068	2490	2241	270	Faint marks below two slants extend to lower left	End faded and uncertain
+132	draw	G15.1 G15.2 G16.1	2114	2384	2288	2539	180	One diagonal chain of loops across leg outlines enclosed repeatedly	Lower contours could hide additional strokes
+132	draw	G19.1 G20.1	795	2160	1005	2308	90	Loop and oblique pair meet across box boundary	Near leg and hand
+132	draw	G22.1 G23.2	678	1608	790	1771	90	Leftward upright pair above several low curves	Upper end close to star
+132	exclude	G23.1	689	1769	755	1798	0	Neck and jaw contour below last oval	Oval in G23.2
+132	draw	G27.1	1513	1250	1648	1363	0	High right loop above twin stems	Leg outline at right
+132	draw	G28.1	1742	1283	1873	1387	0	Last curve returns down and left	Thin guide below
+132	draw	G31.1 G39.1	1798	2016	1948	2162	180	Overlapping enclosures repeat the same looped pair and neighbouring traces	Leg at left makes one possible oval uncertain
+132	exclude	G32.1	1729	2141	1752	2195	0	Outline from shoulder to base of neck	Adjacent loops lie farther left
+132	draw	G33.1	1546	2099	1736	2202	180	Left curl and low return under twin uprights	Arm contour nearby
+132	exclude	G40.1	423	1346	444	1390	0	Single dark vertical fleck outside pale line	No adjoining signs resolved in gutter

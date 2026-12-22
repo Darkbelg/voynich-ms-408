@@ -1,0 +1,13 @@
+source,mode,groups,types,equal_pairs,possible,per_10000,commonest
+service,single,648,199,3638,209628,173.546,miser=37 el=28 mio=23
+service,keep,315,203,422,49455,85.33,m+achordie=18 chon+el=11 nobille+homo=9
+service,lose,315,203,422,49455,85.33,m+a+c+h+o+r+d+i+e=18 c+h+o+n+e+l=11 n+o+b+i+l+l+e+h+o+m+o=9
+other_A,single,723,291,2809,261003,107.623,e=45 de=28 lege=19
+other_A,keep,351,297,108,61425,17.582,miser+lo=7 sancta+maria=6 e+chomanda=5
+other_A,lose,351,297,108,61425,17.582,m+i+s+e+r+l+o=7 s+a+n+c+t+a+m+a+r+i+a=6 e+c+h+o+m+a+n+d+a=5
+other_B,single,813,294,4326,330078,131.06,e=59 de=30 in=29
+other_B,keep,388,345,91,75078,12.121,e+avre=8 in+alto=8 e+a=4
+other_B,lose,388,345,91,75078,12.121,e+a+v+r+e=8 i+n+a+l+t+o=8 e+a=4
+all_other,single,1536,509,12552,1178880,106.474,e=104 de=58 in=39
+all_other,keep,739,637,207,272691,7.591,e+avre=8 in+alto=8 miser+lo=7
+all_other,lose,739,637,207,272691,7.591,e+a+v+r+e=8 i+n+a+l+t+o=8 m+i+s+e+r+l+o=7

@@ -1,0 +1,5 @@
+# Independent comparison of the two sources
+
+The reader used the illustrated guide, the supplied photograph and a preselected run of Yale colour scans, ff. 1v–2v. Both the upper New York root (1940,4460–3440,5600) and the root on 2r (1100,3100–1960,3650) have six curving ends. The former tapers unevenly. On 2r three ends each side join a crosspiece. The lower New York root continues off the page (5350,8910–6340,9730). The broad bases on Yale 1v (880,2840–2080,3620) and 2v (1220,3100–2620,3640) carry very different marks, short arcs and dotted circles respectively.
+
+New York’s upper plant has fine dark lines with green dabs (1940,2900–3240,3900). The lower plant has outlined leaves with a long midrib (4980,7650–6300,8550), less evident in the smaller upper leaves. On 1v pale stalks enter notches in the leaves (1330,820–2650,1780). On 2r thin stalks with red along them lead to green fans (940,1380–2210,2370). On 2v a fork enters a notch near (1645,1940). The flower stalk meets the upper edge near (1900,1075). Its path behind or across the blade is unclear. The photographs alone give no identification or evidence of direct copying.

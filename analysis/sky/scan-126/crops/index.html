@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MS 408 · Scan 126 · Crops</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#292828);font:14px var(--font-sans,system-ui)}main{max-width:1060px;margin:auto}nav,section,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px}nav{margin:0 0 10px 0}section{margin-bottom:10px;justify-content:space-between;font-size:12px;color:var(--muted-foreground,#666)}button,select{cursor:pointer;background:var(--secondary,#eee);border:1px solid var(--border,#ddd);border-radius:var(--radius,7px);padding:6px 9px;color:var(--foreground,#292828);font:500 13px var(--font-sans,system-ui)}option{background:var(--background,#fff);color:var(--foreground,#222)}button[aria-pressed=true]{color:var(--background,#fff);background:var(--foreground,#222)}button:hover{border-color:var(--ring,#888)}
+#picture{display:block;position:relative;max-width:100%;margin:auto;border-radius:var(--radius,6px);overflow:hidden;cursor:zoom-in;touch-action:pan-y}canvas{display:block;width:100%;height:100%}#picture.on{cursor:grab;touch-action:none}#picture.on:active{cursor:grabbing}#groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}#groups button{padding:0;position:relative;overflow:hidden;border:0;border-radius:4px;aspect-ratio:2.13;cursor:zoom-in}#groups b{font:500 11px/1.45 var(--font-mono,monospace);background:#342d25de;color:#fff;position:absolute;left:0;top:0;width:2em;border-radius:0 0 4px 0}#groups canvas{object-fit:cover}#groups button:focus-visible{outline:2px solid var(--ring,#748599)}footer{font-size:12px;color:var(--muted-foreground,#646464);line-height:1.55;margin-top:8px}a{color:inherit}#status{font-variant-numeric:tabular-nums}body.offline{padding:14px}[hidden]{display:none!important}@media(max-width:550px){#groups{grid-template-columns:repeat(3,minmax(0,1fr))}button,select{font-size:12px;padding:5px 7px}nav{gap:4px}#groups b{font-size:10px}#status{font-size:11px}}
+</style></head>
+<body class="offline"><main><nav id="tabs" aria-label="Region"></nav><section><div class="tools"><select id="parts" aria-label="Crop"></select><button id="mode" hidden>Original angles</button><button id="zoom">Zoom in</button></div><span id="status"></span></section>
+<div id="picture"><canvas id="canvas" aria-label="Selected detail"></canvas></div><div id="groups" hidden></div>
+<footer id="legend"></footer><footer><a href="coordinates.csv">Coordinates and SHA-256</a> · <a href="readers.md">Reading notes</a> · <a href="../../../../inventory/views/126.jpg">Whole scan</a> · <a href="../../../../images/126_69v_and_70r_1006199.tif">Local TIFF</a> · <a href="https://collections.library.yale.edu/download/tiff/1006199">Yale Library</a></footer></main>
+
+<script>
+const rects=[["left","f69v",720,570,3030,2890,"panel"],["middle","f70r1",2980,420,5280,2900,"panel"],["right","f70r2",5160,490,7540,2900,"panel"],["paragraph","f70r2",6960,430,8560,1740,"panel"],["left-nw","f69v",720,570,2049,1904,"detail"],["left-ne","f69v",1701,570,3030,1904,"detail"],["left-sw","f69v",720,1556,2049,2890,"detail"],["left-se","f69v",1701,1556,3030,2890,"detail"],["left-centre","f69v",1295,1150,2455,2310,"detail"],["middle-nw","f70r1",2980,420,4304,1834,"detail"],["middle-ne","f70r1",3956,420,5280,1834,"detail"],["middle-sw","f70r1",2980,1486,4304,2900,"detail"],["middle-se","f70r1",3956,1486,5280,2900,"detail"],["middle-centre","f70r1",3550,1080,4710,2240,"detail"],["right-nw","f70r2",5160,490,6524,1869,"detail"],["right-ne","f70r2",6176,490,7540,1869,"detail"],["right-sw","f70r2",5160,1521,6524,2900,"detail"],["right-se","f70r2",6176,1521,7540,2900,"detail"],["right-centre","f70r2",5770,1115,6930,2275,"detail"],["paragraph-top","f70r2",6960,430,8560,1220,"detail"],["paragraph-bottom","f70r2",6960,966,8560,1740,"detail"],["gutter","gutter",300,740,817,2140,"detail"],["spoke-01","f69v",1554,835,2114,1395,"spoke",1840,1197],["spoke-02","f69v",1670,915,2230,1475,"spoke",1940,1276],["spoke-03","f69v",1801,843,2361,1403,"spoke",2056,1201],["spoke-04","f69v",1901,970,2461,1530,"spoke",2138,1320],["spoke-05","f69v",2041,979,2601,1539,"spoke",2266,1320],["spoke-06","f69v",2044,1118,2604,1678,"spoke",2259,1448],["spoke-07","f69v",2171,1195,2731,1755,"spoke",2377,1510],["spoke-08","f69v",2131,1341,2691,1901,"spoke",2331,1639],["spoke-09","f69v",2227,1450,2787,2010,"spoke",2425,1732],["spoke-10","f69v",2127,1547,2687,2107,"spoke",2326,1814],["spoke-11","f69v",2179,1664,2739,2224,"spoke",2382,1917],["spoke-12","f69v",2050,1730,2610,2290,"spoke",2260,1968],["spoke-13","f69v",2038,1866,2598,2426,"spoke",2258,2090],["spoke-14","f69v",1892,1891,2452,2451,"spoke",2126,2103],["spoke-15","f69v",1813,2008,2373,2568,"spoke",2056,2192],["spoke-16","f69v",1670,1941,2230,2501,"spoke",1938,2140],["spoke-17","f69v",1531,2027,2091,2587,"spoke",1824,2205],["spoke-18","f69v",1437,1913,1997,2473,"spoke",1745,2116],["spoke-19","f69v",1289,1925,1849,2485,"spoke",1615,2137],["spoke-20","f69v",1245,1792,1805,2352,"spoke",1585,2016],["spoke-21","f69v",1078,1715,1638,2275,"spoke",1451,1950],["spoke-22","f69v",1079,1573,1639,2133,"spoke",1492,1825],["spoke-23","f69v",985,1447,1545,2007,"spoke",1401,1730],["spoke-24","f69v",1086,1295,1646,1855,"spoke",1495,1617],["spoke-25","f69v",1106,1131,1666,1691,"spoke",1472,1468],["spoke-26","f69v",1270,1079,1830,1639,"spoke",1604,1421],["spoke-27","f69v",1316,925,1876,1485,"spoke",1634,1277],["spoke-28","f69v",1458,955,2018,1515,"spoke",1760,1314]];
+const $=id=>document.getElementById(id),scan=$('source'),pic=$('picture'),groups=$('groups'),parts=$('parts'),mode=$('mode'),canvas=$('canvas'),zoom=$('zoom');
+const tabs=['Left wheel','Middle wheel','Right wheel','Paragraph','Gutter','28 spokes'];
+let tab=0,selected=0,turn=true,scale=1,cx=.5,cy=.5,active=null,drag=null,epoch=0;
+const nums=Array.from({length:28},(_,i)=>22+i),choices=[[0,8,4,5,7,6],[1,13,9,10,12,11],[2,18,14,15,17,16],[3,19,20],[21],[-1,...nums]];
+const partNames=['Whole wheel','Centre','Upper left','Upper right','Lower right','Lower left'];
+function selectTab(i,j=0){
+  tab=i;parts.hidden=i===4;
+  [...$('tabs').children].forEach((el,k)=>el.setAttribute('aria-pressed',String(i===k)));
+  parts.replaceChildren(...choices[i].map((n,k)=>new Option(i<3?partNames[k]:i===3?['Whole paragraph','Top','Bottom'][k]:i===4?'Gutter':k?'Spoke '+k:'All 28 spokes',n)));parts.selectedIndex=j;change()
+}
+function addPic(n,done){
+  const [,f,x,y,a,b]=rects[n],w=a-x,h=b-y;
+  if(scan){done(scan,x,y,w,h)}else{const im=new Image();im.onload=()=>done(im,0,0,w,h);im.src=rects[n][0]+'.png'}
+}
+function change(){
+  let tok=++epoch;selected=+parts.value;scale=1;cx=cy=.5;active=null;drag=null;
+  pic.classList.remove('on');zoom.textContent='Zoom in';groups.hidden=selected!==-1;pic.hidden=zoom.hidden=selected===-1;mode.hidden=tab!==5;mode.textContent=turn?'Original angles':'Align labels';groups.replaceChildren();
+  if(selected===-1){
+    $('status').textContent='Clockwise from the top';
+    $('legend').textContent=turn?'Spokes rotated to put each green tip on the right. Select a label for its complete crop.':'Original orientations. Select a label for its complete crop.';
+    for(const n of nums){
+      let button=document.createElement('button'),c=document.createElement('canvas'),b=document.createElement('b');
+      b.textContent=String(n-21).padStart(2,'0');button.setAttribute('aria-label','Open spoke '+(n-21));button.append(c,b);c.width=400;c.height=turn?198:400;button.style.aspectRatio=400+'/'+c.height;groups.append(button);button.onclick=()=>{parts.value=n;change()};
+      addPic(n,(im,x,y,w,h)=>{if(tok!==epoch)return;let ctx=c.getContext('2d');ctx.translate(200,c.height/2);if(turn)ctx.rotate(angle(n));if(turn)ctx.drawImage(im,x,y,w,h,-280,-280,560,560);else ctx.drawImage(im,x,y,w,h,-200,-200,400,400)})
+    }
+    return
+  }
+  const [name,f,x,y,a,b]=rects[selected],w=a-x,h=b-y;
+  $('status').textContent=(f==='gutter'?'Gutter':f)+' · '+w+' × '+h+' px';
+  $('legend').textContent='Yale scan 126 · Upper left ('+x+', '+y+')'+(tab===5?' · '+(turn?'Rotated for comparison':'Original angle'):'')+' · Click to zoom, then drag';
+  if(!scan){let l=document.createElement('a');l.href=name+'.png';l.textContent='Open PNG';$('legend').append(' · ',l)}
+  pic.style.width=Math.max(210,Math.min(1060,Math.round(535*w/h)))+'px';pic.style.aspectRatio=w+'/'+h;
+  canvas.width=Math.min(w,1900);canvas.height=Math.round(canvas.width*h/w);
+  addPic(selected,(im,x,y,w,h)=>{if(tok!==epoch)return;active={im,x,y,w,h};draw()})
+}
+function angle(n){let r=rects[n];return Math.PI-Math.atan2(r[8]-1742,r[7]-1881)}
+function draw(){
+ if(!active)return;
+ const {im,x,y,w,h}=active,ctx=canvas.getContext('2d'),rot=tab===5&&turn;
+ let edge=.5/scale;cx=Math.max(edge,Math.min(1-edge,cx));cy=Math.max(edge,Math.min(1-edge,cy));
+ ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.imageSmoothingQuality='high';
+ ctx.scale(canvas.width/w,canvas.height/h);ctx.translate(w/2,h/2);ctx.scale(scale,scale);ctx.translate((.5-cx)*w,(.5-cy)*h);if(rot)ctx.rotate(angle(selected));ctx.drawImage(im,x,y,w,h,-w/2,-h/2,w,h)
+}
+function magnify(u=.5,v=.5){if(scale===1){scale=2.8;cx=u;cy=v}else{scale=1;cx=cy=.5}pic.classList.toggle('on',scale>1);zoom.textContent=scale>1?'Fit crop':'Zoom in';draw()}
+pic.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,cx,cy};pic.setPointerCapture(e.pointerId)};
+pic.onpointermove=e=>{if(!drag||scale===1)return;cx=drag.cx-(e.clientX-drag.x)/pic.clientWidth/scale;cy=drag.cy-(e.clientY-drag.y)/pic.clientHeight/scale;draw()};
+pic.onpointerup=e=>{let r=pic.getBoundingClientRect();if(drag&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<5)magnify((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);drag=null};pic.onpointercancel=()=>drag=null;
+parts.onchange=change;zoom.onclick=()=>magnify();mode.onclick=()=>{turn=!turn;change()};
+for(let i=0;i<tabs.length;i++){let b=document.createElement('button');b.textContent=tabs[i];b.onclick=()=>selectTab(i);$('tabs').append(b)}
+function start(){selectTab(5)}if(scan&&!scan.complete)scan.onload=start;else start()
+</script></body></html>

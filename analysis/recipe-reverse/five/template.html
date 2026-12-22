@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five roots · Beinecke MS 408</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e29;--muted:#58645e;--accent:#8d3e2f;--line:#cfcfc3;--green:#205646;--pale:#e7ede5;--paper:#f8f7f2;--white:#fffefa}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{width:min(96%,1620px);margin:auto;padding:21px 0}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+button,.tabs a{cursor:pointer;background:var(--white);font:inherit;color:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:5px;text-decoration:none}
+button:hover,.tabs a:hover{background:var(--pale);border-color:var(--green)}
+:focus-visible{outline:3px solid #b05d23;outline-offset:3px}
+[aria-pressed=true]:not(.thumb),.tabs a[aria-current]{background:var(--green);border-color:var(--green);color:white}
+h1,h2,h3{font:normal 30px/1.16 Georgia,serif;margin:0}
+h1{font-size:clamp(29px,3vw,47px);letter-spacing:-.03em}
+h2{font-size:25px}h3{font-size:24px}
+header{display:flex;align-items:center;gap:4%;padding:0 0 17px;border-bottom:1px solid var(--ink)}
+header div{flex:0 0 39%}header p{max-width:81ch;font-size:15px}
+p{margin:0}
+.tag{color:var(--accent);font-weight:700;font-size:11px;letter-spacing:.13em;text-transform:uppercase;display:block;margin:0 0 5px}
+.muted,figcaption,.refs{font-size:13px;color:var(--muted)}
+.spread{display:grid;grid-template-columns:minmax(0,39fr) minmax(0,61fr);gap:24px;margin-top:18px}
+section{min-width:0}
+.sectionhead{display:flex;gap:9px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+#shelf,.keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.thumb{padding:4px 3px 6px;font-size:clamp(11px,.94vw,14px);line-height:1.22;display:flex;flex-direction:column;align-items:center;gap:4px;overflow-wrap:anywhere;min-width:0}
+.thumb[aria-pressed=true]{background:var(--pale);border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.thumb img{width:100%;height:clamp(90px,9vw,145px);object-fit:contain}
+.thumb span{font-size:.92em;color:var(--muted);margin-top:auto}
+.detail{display:grid;grid-template-columns:46% minmax(0,1fr);align-items:center;gap:16px;margin-top:15px}
+.image{display:block;width:100%;background:#ebe9df;padding:0;border:0;border-radius:4px;position:relative;cursor:zoom-in;overflow:hidden}
+.image:hover{background:#e2e1d6}
+.image img{display:block;width:100%;object-fit:contain}
+.image::after{content:'⤢';font:23px/1.3 system-ui,sans-serif;position:absolute;top:7px;right:7px;background:#fffefaea;border-radius:4px;width:32px;color:#23483f;box-shadow:0 1px 5px #132a241b}
+#botany{height:clamp(265px,36vh,446px)}
+.detail p{margin-block:9px;font-size:14px}
+.latin{font:italic 17px Georgia,serif}
+.refs{display:flex;flex-wrap:wrap;gap:5px 15px}
+#aside{font-size:13px;margin-top:12px;color:var(--muted)}
+.tabs,.switch,footer,.bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-bottom:10px;gap:5px}
+.tabs a{text-align:center;font-size:14px;font-weight:650;padding:7px 1px}
+.switch button,.bar button{font-size:13px;padding:6px 11px}
+figure{margin:0}
+#strip{height:clamp(266px,45vh,610px);max-height:44vw}
+.keys{margin:8px 0}
+.keys button{font-size:13px;line-height:1.3;padding:6px 2px;font-variant-numeric:tabular-nums}
+.keys small{display:inline-block;font-size:12px;color:var(--muted);margin-left:4px}
+#caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:7px}
+#note{margin:8px 0;font-size:14px}
+footer{padding:13px 0;border-top:1px solid var(--line);margin-top:19px;gap:9px 19px;font-size:13px}
+footer b{font-weight:650}footer .tag{margin:0}
+details{margin-top:15px;background:#eeeee6;border-left:3px solid var(--green);padding:11px 15px}
+summary{cursor:pointer;font-size:14px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center;margin-top:12px;font-size:14px}
+.comparison p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line)}
+td[data-mark="1"]{color:var(--green);font-weight:650}
+td[data-mark="0"]{color:var(--accent)}
+@media(max-width:810px){.comparison{grid-template-columns:1fr}td,th{padding:4px}table{font-size:12px}}
+dialog{border:none;background:var(--paper);padding:0;width:min(96vw,2000px);max-width:96vw;height:94dvh;max-height:94dvh;color:inherit;border-radius:7px}
+dialog::backdrop{background:#172820d9}
+dialog[open]{display:flex;flex-direction:column}
+.bar{padding:10px;justify-content:center}
+.bar b{margin-right:auto}.bar .exit{background:var(--green);color:white}
+#viewport{flex:1;overflow:auto;background:#292d28;overscroll-behavior:contain}
+#full{display:block;margin:auto;max-width:none;cursor:zoom-in}
+@media(min-width:1650px){#strip{max-height:550px}}
+@media(max-width:1050px){
+.spread{gap:16px;grid-template-columns:minmax(0,44fr) minmax(0,56fr)}
+main{width:96%}.detail{grid-template-columns:43% minmax(0,1fr);gap:10px}
+h2{font-size:22px}.keys small{display:block;margin:0}
+}
+@media(max-width:810px){
+header,.spread{display:block}header p{margin-top:10px}
+main{width:94%;padding-top:16px}.spread{margin-top:13px}
+#botany{height:204px}.detail{grid-template-columns:36% minmax(0,1fr)}
+.thumb{font-size:13px}.thumb img{height:clamp(77px,18vw,135px)}
+#voynich{margin-top:19px;border-top:1px solid var(--line);padding-top:14px}
+#strip{max-height:none;height:auto;max-height:65vw}.sectionhead{margin-bottom:8px}
+}
+@media(max-width:440px){
+body,header p{font-size:14px}h2,h3{font-size:20px}.detail p{font-size:13px;margin:6px 0}
+.thumb{font-size:11px;hyphens:auto}.tabs a{font-size:13px}
+#shelf,.keys,.tabs{gap:3px}.refs{gap:4px 12px}
+.bar b{width:100%;font-size:13px}.bar{padding:8px 6px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span class="tag">Beinecke MS 408 &nbsp; / &nbsp; Illustration study</span><h1>Five roots, seven groups</h1></div>
+<p>The <a href="../../recipe-parallels/roots/originals/florence.pdf#page=96" target="_blank">Florentine recipe of 1499, f. 43v B</a> names five root barks, then seeds from two of the same plants. Could one Voynich group depict all five plants in any order? Position alone tells us nothing about identity.</p>
+</header>
+<div class="spread">
+<section aria-labelledby="herbal">
+<div class="sectionhead"><div><span class="tag">Biblioteca Casanatense · MS 459</span><h2 id="herbal">Five herbal illustrations</h2></div></div>
+<div id="shelf" aria-label="Select a reference plant"></div>
+<div class="detail">
+<button class="image" id="zoomref" aria-label="Enlarge selected historical illustration"><img id="botany" alt=""></button>
+<div aria-live="polite">
+<span class="tag" id="italian"></span><h3 id="name"></h3>
+<p class="latin" id="heading"></p>
+<p id="obs"></p>
+<div class="muted" id="ref"></div><div class="refs"><a id="pdf" target="_blank">Full page</a><a id="loc" target="_blank">Library of Congress ↗</a></div>
+</div></div>
+<p id="aside">These pictures come from separate entries in the late 14th-century <i>Historia plantarum</i>. The English names are tentative. The link between <i>Brusti</i> and butcher’s broom is especially uncertain.</p>
+</section>
+<section id="voynich" aria-labelledby="folio">
+<div class="sectionhead">
+<div aria-live="polite"><span class="tag">Yale · Voynich manuscript</span><h2 id="folio"></h2></div>
+<div class="switch"><button id="row">Drawings</button><button id="wide">With vessel</button></div>
+</div>
+<nav class="tabs" aria-label="Select vessel group"></nav>
+<figure>
+<button class="image" id="zoomstrip" aria-label="Enlarge the selected panel"><img id="strip" alt=""></button>
+<div class="keys" id="keys" aria-label="Enlarge a numbered drawing"></div>
+<figcaption>
+<div id="caption"><span id="bounds"></span><span class="refs"><a id="tiff" download>Local TIFF</a><a id="yale" target="_blank">Yale original ↗</a></span></div>
+<p id="note"></p>
+</figcaption>
+</figure>
+<p class="muted">Select a number to enlarge the drawing within its row. D codes identify drawings in the independent review. The seven groups include every working set of five. Grouping and species remain open.</p>
+</section>
+</div>
+<details>
+<summary><b id="maximum"></b> &nbsp; See both readers’ judgments for <span id="focusname"></span></summary>
+<div class="comparison">
+<div><span class="tag" id="profile"></span>
+<p id="prediction"></p>
+<p>Readers compared the Voynich drawings with anonymous botanical descriptions. The herbal images are separate visual references. Choose another plant above to change the table.</p>
+<p class="muted">Neither reader found a distinctive fit. The maximum counts the most partial resemblances both could accept together, using each plant and drawing once. <a href="../scoring/README.md">Scoring method</a></p>
+</div>
+<table><thead><tr><th>Drawing</th><th>Reader A</th><th>Reader B</th></tr></thead><tbody id="ratings"></tbody></table>
+</div>
+</details>
+<footer><span class="tag">Study notes</span>@@links@@<a href="https://www.pluteus.it/wp-content/uploads/2014/01/nuovo%20ricettario.pdf#page=96" target="_blank">Florentine edition ↗</a></footer>
+</main>
+<dialog id="viewer" aria-labelledby="title">
+<div class="bar"><b id="title"></b><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="file" target="_blank">Open image</a><button class="exit" id="close">Close</button></div>
+<div id="viewport"><img id="full" alt=""></div>
+</dialog>
+<script>
+'use strict';
+const plants=@@plants@@, groups=@@groups@@;
+const $=id=>document.getElementById(id);
+let selected=0, current, wide=false;
+for(const [i,p] of plants.entries()){
+ const b=document.createElement('button');b.className='thumb';
+ const img=new Image();img.src=p.image;img.alt='';
+ const f=document.createElement('span'); f.textContent='f. '+p.fol;
+ b.append(img,p.gloss,f); b.onclick=()=>plant(i);$('shelf').append(b);
+}
+function plant(i){
+ selected=i;
+ const p=plants[i];
+ Array.from($('shelf').children).forEach((el,k)=>el.setAttribute('aria-pressed',String(k===i)));
+ $('name').textContent=p.gloss;
+ $('italian').textContent='Florence · '+p.name;
+ $('heading').textContent=p.heading;
+ $('obs').textContent=p.obs;
+ $('ref').textContent='MS 459 · f. '+p.fol+' · '+p.column;
+ $('pdf').href=p.pdf; $('loc').href=p.remote;
+ $('botany').src=p.image; $('botany').alt=p.heading+', f. '+p.fol;
+ if(current)review();
+}
+function review(){
+ const g=groups[current],p=plants[selected];
+ $('maximum').textContent=current+' · At most '+g.maximum+' of 5 shared partial fits.';
+ $('focusname').textContent=p.gloss;
+ $('profile').textContent='Description '+p.key+' · '+p.gloss;
+ $('prediction').textContent=p.prediction;
+ const labels={'0':'Conflict','1':'Partial','2':'Distinctive','?':'Unclear'};
+ $('ratings').replaceChildren();
+ for(const d of g.drawings){
+  const tr=document.createElement('tr');
+  const th=document.createElement('th');th.scope='row';th.textContent='#'+d.drawing+' · '+d.code;tr.append(th);
+  for(const score of d.readers[p.key]){
+   const td=document.createElement('td');td.textContent=labels[score];td.dataset.mark=score;tr.append(td);
+  }
+  $('ratings').append(tr);
+ }
+}
+const tabs=document.querySelector('.tabs');
+for(const [k,g] of Object.entries(groups)){
+ const link=document.createElement('a'); link.href='#'+k; link.textContent=k;
+ link.title='Vessel '+k.slice(1)+' · '+g.panel;
+ tabs.append(link);
+}
+function show(){
+ const key=location.hash.slice(1).toUpperCase();
+ current=Object.hasOwn(groups,key)?key:'V1';
+ const g=groups[current];
+ for(const a of tabs.children){
+  if(a.hash==='#'+current)a.setAttribute('aria-current','page');
+  else a.removeAttribute('aria-current');
+ }
+ $('folio').textContent=current+' · '+g.panel+' · '+g.sheet;
+ $('row').setAttribute('aria-pressed',String(!wide));
+ $('wide').setAttribute('aria-pressed',String(wide));
+ $('strip').src=wide?g.context:g.image;
+ $('strip').alt='Five drawings by vessel '+current.slice(1)+' on '+g.panel+(wide?' with surrounding ink':'');
+ $('keys').replaceChildren();
+ for(const d of g.drawings){
+  const b=document.createElement('button'),code=document.createElement('small');
+  code.textContent=d.code;b.append('#'+d.drawing,' ',code);
+  b.title='Enlarge #'+d.drawing+' · '+d.box.join(', ')+' px';
+  b.onclick=()=>zoom(g.image,current+' · '+g.panel+' · #'+d.drawing+' · '+d.code, d);
+  $('keys').append(b);
+ }
+ $('bounds').textContent='Scan '+g.scan+' · '+(wide?g.wide:g.bounds).join(', ')+' px';
+ $('note').textContent=(g.status==='uncertain'?'Uncertain group. ':'')+g.note;
+ $('tiff').href=g.pdf;$('yale').href=g.remote;
+ review();
+}
+$('wide').onclick=()=>{wide=true;show()};
+$('row').onclick=()=>{wide=false;show()};
+addEventListener('hashchange',show);
+plant(0);show();
+
+const dialog=$('viewer'),vp=$('viewport'),image=$('full');
+let ratio=1;
+function scale(n,x=.5,y=.5){
+ ratio=Math.max(1,Math.min(10,n));
+ const base=Math.min(vp.clientWidth/image.naturalWidth,vp.clientHeight/image.naturalHeight);
+ const width=base*ratio*image.naturalWidth, height=base*ratio*image.naturalHeight;
+ image.style.width=width+'px';
+ image.style.marginTop=Math.max(0,(vp.clientHeight-height)/2)+'px';
+ vp.scrollTo(width*x-vp.clientWidth/2,height*y-vp.clientHeight/2);
+}
+function change(n){
+ const x=image.width>vp.clientWidth?(vp.scrollLeft+vp.clientWidth/2)/image.width:.5;
+ const y=image.height>vp.clientHeight?(vp.scrollTop+vp.clientHeight/2)/image.height:.5;
+ scale(n,x,y);
+}
+function zoom(url,label,d){
+ $('title').textContent=label;$('file').href=url;image.alt=label;
+ image.onload=()=>{
+  if(!d)return scale(1);
+  const [x0,y0]=groups[current].bounds;
+  const [l,t,r,b]=d.box;
+  const base=Math.min(vp.clientWidth/image.naturalWidth,vp.clientHeight/image.naturalHeight);
+  const magnify=.92*Math.min(vp.clientWidth/(r-l),vp.clientHeight/(b-t))/base;
+  scale(Math.max(1.25,magnify),((l+r)/2-x0)/image.naturalWidth,((t+b)/2-y0)/image.naturalHeight);
+ };
+ dialog.showModal();
+ image.src=url;
+}
+image.onclick=e=>{
+ const rect=image.getBoundingClientRect();
+ scale(ratio>=8?1:ratio*1.6,(e.clientX-rect.x)/rect.width,(e.clientY-rect.y)/rect.height);
+};
+$('plus').onclick=()=>change(ratio*1.5);
+$('minus').onclick=()=>change(ratio/1.5);
+$('fit').onclick=()=>scale(1);
+$('close').onclick=()=>dialog.close();
+$('zoomref').onclick=()=>zoom(plants[selected].image,$('botany').alt);
+$('zoomstrip').onclick=()=>zoom($('strip').src,$('folio').textContent);
+addEventListener('resize',()=>{if(dialog.open&&image.naturalWidth)change(ratio)});
+</script>
+</body></html>

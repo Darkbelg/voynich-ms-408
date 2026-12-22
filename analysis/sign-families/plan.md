@@ -1,0 +1,10 @@
+# Test of the two sequences from f115r
+
+Known seed ◇▲■◆●★✚ versus ◇▲△◆●★✚ in row 19. Put f115r and its reverse aside. Group scans sharing folio numbers, assign odd groups to development and hold back even groups. These pages are new to this family test. The project already knew the pages. A check on earlier packets combined gave 62 and 37 contiguous seven-shape sequences before considering outside gaps. This plan follows inspection of development counts.
+
+- Count full runs, then limit to firm outer gaps. Check longer strings, possible internal gaps, rotated and repeated views. Mask uncertain signs.
+- For other families of at least four identified symbols, hide one occurrence of ■ or △ at a time, keeping everything else fixed. Require both choices and check distinct leaves. Test the specific independent prediction with P empty, ▲, or ◇▲, then ■ or △, optional ◆, then ●✚ or ●★✚. Omit P=◇▲ together with ending ●★✚. Predict △ at least 20% with ◆ and at most 5% without. Also check the direction with firm gaps.
+- Mask all seven-sign targets in a segment at once. The text reader predicts ■ if the first ■, △ or ? in the very next run is ■, otherwise △. Compare with △ if the preceding gap is clear and ■ otherwise. Score each form separately. Try the preceding run as a check.
+- Test a position rule across families, without the seven-shape sequence. If the preceding physical row ends at least 60 pixels left of the tall form, or this is the top row, expect more △. Check this with fixed family. Compare the larger group with the anchor family. Restrict layout tests to mapped horizontal rows. Space is a proxy for actual clearance.
+- Compare outside writing against position, including a model trained on other families. Compare squared error and both forms, also by leaf group. Exclude another target in an adjacent run as a check.
+- Show readers anonymous ordinary-colour views including controls without target labels. Check for a consistent visual subject or role. Independently check the tall shapes and low signs in unlabelled windows. Retain disagreements. No dictionary change on statistical evidence alone.

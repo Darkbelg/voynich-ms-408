@@ -1,0 +1,37 @@
+stage	subset	initial	mode	hits	n	keys
+fit	star	G7	exact	1	61	16231001
+fit	star	G7	visual	3	61	16231001
+fit	star	G7	loose	9	61	16230901 16231001
+fit	other	G7	exact	0	23	
+fit	other	G7	visual	0	23	
+fit	other	G7	loose	1	23	16230901
+fit	star	G3	exact	0	39	
+fit	star	G3	visual	0	39	
+fit	star	G3	loose	4	39	16230901 16231001
+fit	other	G3	exact	0	20	
+fit	other	G3	visual	0	20	
+fit	other	G3	loose	1	20	16230901
+fit	star	others	exact	0	60	
+fit	star	others	visual	0	60	
+fit	star	others	loose	2	60	16230901 16231001
+fit	other	others	exact	1	342	16231001
+fit	other	others	visual	5	342	16230901 16231001
+fit	other	others	loose	14	342	16230901 16231001
+check	star	G7	exact	1	47	16231001
+check	star	G7	visual	2	47	16230901 16231001
+check	star	G7	loose	4	47	16230901 16231001
+check	other	G7	exact	0	17	
+check	other	G7	visual	0	17	
+check	other	G7	loose	0	17	
+check	star	G3	exact	0	19	
+check	star	G3	visual	0	19	
+check	star	G3	loose	1	19	16231001
+check	other	G3	exact	0	18	
+check	other	G3	visual	0	18	
+check	other	G3	loose	1	18	16230801
+check	star	others	exact	0	53	
+check	star	others	visual	1	53	16231001
+check	star	others	loose	2	53	16230901 16231001
+check	other	others	exact	0	268	
+check	other	others	visual	0	268	
+check	other	others	loose	11	268	16230901 16231001

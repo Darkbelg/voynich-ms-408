@@ -1,0 +1,234 @@
+plant	column	status	codes	basis
+Water lily	habit	N	basal	all leaves and flower stalks rise singly from the submerged rootstock
+Water lily	branch	N	none	no aerial stem, so no branches
+Water lily	where	N	base	every leaf comes straight from the rootstock
+Water lily	attach	N	stalk centre	long leaf stalks meeting the blade at the inner end of a deep notch
+Water lily	divide	N	undiv lob	one entire floating blade; the basal cleft might be read as lobing
+Water lily	outline	N	round heart oval arrow	broad blade with a deep basal cleft; a few Nuphar are arrow-shaped
+Water lily	climb	N	none	no climbing organs in either genus
+Water lily	pos	N	basal one	one flower at the end of each leafless stalk from the base
+Water lily	rootform	T	horiz lumps round	stout creeping rhizome, or upright tuber-like stock in some Nymphaea
+Water lily	surface	T	plain	stalks smooth or only finely downy
+Water lily	margin	T	smooth	entire in European species; some tropical Nymphaea are toothed
+Water lily	veins	T	rad side	radiating in Nymphaea, mostly feather-like from a midline in Nuphar
+Water lily	count	T	1 3 7	flowers single on their stalks, few open per plant
+Water lily	form	T	petals rays cup ball	many petals in Nymphaea; cup of 5-6 broad sepals with a central disc in Nuphar
+Water lily	under	T	none collar	4 sepals in Nymphaea, sepals form the showy cup in Nuphar
+Water lily	form2	T	none round crown	rounded or flask-shaped fruit topped by a stigma disc
+Water lily	special	T	yes	Does the round or flask-shaped fruit end in a flat disc marked with lines radiating from its middle?
+Water lily	special	N	yes	Does each large blade have one deep narrow cleft running in from the edge to the point where the stalk joins?
+Dropwort	divide	N	r7 r8 fine	leaves pinnate with many leaflet pairs, the leaflets themselves cut
+Dropwort	climb	N	none	erect herb without climbing organs
+Dropwort	rootform	T	lumps	thin roots swelling into separate egg-shaped tubers; very young plants may lack them
+Dropwort	stems	T	1 3	one or a few erect flowering stems
+Dropwort	habit	T	unb upper	stem unbranched below the terminal flower panicle
+Dropwort	surface	T	plain	stem almost hairless
+Dropwort	where	T	base both	basal rosette with few reduced stem leaves
+Dropwort	insert	T	opp alt mixed	leaflets in near-opposite pairs along the leaf axis; leaves alternate
+Dropwort	ringend	T	x	no whorls of blades
+Dropwort	outline	T	narrow oval	leaflets oblong, longer than wide
+Dropwort	margin	T	coarse fine	leaflets deeply toothed to pinnately cut
+Dropwort	veins	T	side mid	side veins run to the teeth
+Dropwort	change	T	smaller	few, much smaller stem leaves
+Dropwort	pos	T	cluster ends	broad flat-topped terminal panicle
+Dropwort	count	T	20 21	many small flowers and buds
+Dropwort	form	T	petals dots ball	small open flowers with separate petals, and round buds
+Dropwort	petals	T	5 6 7	usually six, sometimes five or more
+Dropwort	special	T	yes	Do thin roots each swell into a separate egg-shaped body partway along, with the thin root continuing beyond it?
+Dropwort	special	T	yes	Do very small blades alternate with larger blades along the same leaf axis?
+Bistort	habit	N	unb	flowering stem simple, ending in one flower spike
+Bistort	branch	N	none	stem never branches
+Bistort	divide	N	undiv	simple leaves
+Bistort	margin	N	smooth scallop	entire, at most slightly wavy
+Bistort	ringend	N	x	leaves single, never whorled
+Bistort	climb	N	none	erect stem without climbing organs
+Bistort	pos	N	one spike cluster	single dense terminal spike; code depends on whether it is read as one body
+Bistort	rootform	T	horiz lumps	thick contorted rhizome bent back on itself
+Bistort	stems	T	1 3	one to several erect stems
+Bistort	surface	T	plain joint	hairless stem with a sheath at each node
+Bistort	where	T	both base	large basal leaves and a few on the stem
+Bistort	insert	T	alt	single leaf at each node
+Bistort	attach	T	mixed stalk clasp	lower leaves long-stalked, upper stalkless on a sheath
+Bistort	outline	T	oval narrow heart	oblong-ovate with squared to shallowly heart-shaped base
+Bistort	veins	T	side mid	strong midrib and fine side veins
+Bistort	change	T	smaller	upper leaves narrower and smaller
+Bistort	count	T	1 3	one spike to each stem
+Bistort	form	T	brush dots ball	dense cylinder of tiny flowers with projecting stamens
+Bistort	under	T	none	nothing distinct below the spike
+Bistort	special	T	yes	Is the thick underground body bent back on itself in an S or snake-like curve?
+Bistort	special	N	yes	Does the unbranched stem end in one dense cylindrical spike packed with tiny flowers?
+Thistle	divide	N	undiv lob cut	leaves simple to deeply pinnatifid, never separate leaflets
+Thistle	form	N	brush ball	heads of thread-like florets only, closed in bud, a hair tuft in fruit
+Thistle	petals	N	x	composite head without separate broad petals
+Thistle	climb	N	none	no climbing organs
+Thistle	margin	T	spine coarse	spiny teeth or lobes; weak bristles in some Cirsium
+Thistle	surface	T	thorn hair	spiny-winged or hairy stem; some species nearly plain
+Thistle	stems	T	1 3	usually one erect stem; a few species stemless
+Thistle	habit	T	upper unb lower	erect, branching towards the heads
+Thistle	branch	T	alt none	branches single from alternate leaf angles
+Thistle	where	T	both stem	leafy stem above a rosette
+Thistle	insert	T	alt	stem leaves single
+Thistle	attach	T	sessile clasp	stem leaves stalkless, often running down the stem
+Thistle	outline	T	narrow oval	lance-shaped to elliptic in general outline
+Thistle	veins	T	side mid	midrib with side veins into the lobes
+Thistle	change	T	smaller	leaves reduced upwards
+Thistle	pos	T	ends one cluster	heads end branches, solitary or bunched
+Thistle	under	T	tiles ball	overlapping, usually spine-tipped bracts forming a swollen cup
+Thistle	form2	T	none spiny	unopened heads are bristly balls
+Thistle	special	T	yes	Do the overlapping scales of the cup below the tuft end in spines?
+Thistle	special	T	yes	Do spiny flaps or wings run down the stem below the leaves?
+Elecampane	divide	N	undiv	large simple leaves
+Elecampane	petals	N	x	composite head, no separate broad petals
+Elecampane	form	N	rays ball brush	many narrow rays round a wide disc; closed in bud; hair tuft in seed
+Elecampane	climb	N	none	stout erect herb
+Elecampane	rootform	T	tap fork many lumps	thick fleshy branched rootstock
+Elecampane	stems	T	1 3	one or a few stout stems
+Elecampane	habit	T	unb upper	branches only near the heads
+Elecampane	branch	T	none alt	few alternate upper branches
+Elecampane	surface	T	hair plain	stem softly hairy, furrowed
+Elecampane	where	T	both	big basal leaves and leafy stem
+Elecampane	insert	T	alt	stem leaves single
+Elecampane	attach	T	mixed clasp stalk	basal leaves stalked, upper ones clasping
+Elecampane	ringend	T	x	no whorls on the stem
+Elecampane	outline	T	oval narrow heart	elliptic; upper leaves ovate with heart-shaped base
+Elecampane	margin	T	fine coarse	irregularly toothed
+Elecampane	veins	T	side mid	heavy midrib and net of side veins
+Elecampane	change	T	smaller	leaves shrink strongly upwards
+Elecampane	pos	T	ends one cluster	large heads each at a branch end
+Elecampane	count	T	1 3 7	few large heads
+Elecampane	under	T	collar tiles	broad leaf-like outer bracts in overlapping rows
+Elecampane	special	T	yes	Does each head have a wide flat centre ringed by very many long thread-thin rays, with broad leaf-like scales below?
+Elecampane	special	T	yes	Do the lower leaves stand on stalks while the upper leaves wrap the stem with a heart-shaped base?
+Wood anemone	rootform	N	horiz	slender creeping rhizome in every plant
+Wood anemone	habit	N	unb	flowering stem simple
+Wood anemone	branch	N	none ring	no branches; stalks of the three stem leaves might be read as a ring of branches
+Wood anemone	climb	N	none	no climbing organs
+Wood anemone	pos	N	one	a single flower at the stem top
+Wood anemone	runner	T	none ext	only the rhizome extends sideways
+Wood anemone	stems	T	1 0	one stem from each rhizome tip; leaf only when not flowering
+Wood anemone	surface	T	plain hair	slender, smooth to thinly hairy
+Wood anemone	where	T	top stem	three leaves in one whorl below the flower; a basal leaf rises separately
+Wood anemone	insert	T	ring	the stem leaves form one whorl
+Wood anemone	attach	T	stalk	whorl leaves clearly stalked
+Wood anemone	divide	T	f3 f5 cut	palmately divided in three, side parts often split again
+Wood anemone	ringend	T	on	the flower stalk goes on above the whorl
+Wood anemone	outline	T	oval wedge narrow	segments wedge-shaped at the base and longer than wide
+Wood anemone	margin	T	coarse	segments coarsely toothed or cut
+Wood anemone	count	T	1	one flower; two only as a rarity
+Wood anemone	form	T	petals rays ball	usually 6-7 petal-like parts; nodding closed in bud
+Wood anemone	petals	T	5 6 7 8	usually six or seven, sometimes more
+Wood anemone	under	T	none	no sepals under the flower; the leaf whorl is well below
+Wood anemone	form2	T	none spiny round	round head of beaked achenes
+Wood anemone	special	T	yes	Is there exactly one ring of three stalked, divided leaves on the stem, with a single bare flower stalk rising from its middle?
+Wood anemone	special	T	yes	Is the underground body thin and stick-like, lying level, with the stem rising from its end?
+Sheep's sorrel	divide	N	undiv lob	simple blade, at most with basal side lobes
+Sheep's sorrel	margin	N	smooth	entire edge
+Sheep's sorrel	form	N	dots ball	minute flowers and tiny nut-like fruits read as beads
+Sheep's sorrel	climb	N	none	no climbing organs
+Sheep's sorrel	ringend	N	x	foliage leaves single, never whorled
+Sheep's sorrel	rootform	T	tuft horiz tap	slender roots, often widely creeping
+Sheep's sorrel	runner	T	none ext	new shoots arise from creeping roots
+Sheep's sorrel	stems	T	1 3 6	one to many thin stems
+Sheep's sorrel	habit	T	upper unb lower	erect or ascending, branched mainly in the flowering part
+Sheep's sorrel	branch	T	alt none	branches single
+Sheep's sorrel	surface	T	plain joint	hairless with a papery sheath at the nodes
+Sheep's sorrel	where	T	both base	basal tuft and stem leaves
+Sheep's sorrel	insert	T	alt	one leaf at each node
+Sheep's sorrel	attach	T	stalk mixed	lower leaves long-stalked, upper short-stalked
+Sheep's sorrel	outline	T	arrow narrow	spear-shaped with two basal lobes; lobes missing in some narrow leaves
+Sheep's sorrel	veins	T	mid none side	only the midrib is conspicuous
+Sheep's sorrel	change	T	smaller	upper leaves narrower, often without lobes
+Sheep's sorrel	pos	T	spike ends	flowers in spaced clusters along leafless upper branches
+Sheep's sorrel	count	T	21	very many tiny flowers
+Sheep's sorrel	petals	T	x	no visible separate petals
+Sheep's sorrel	under	T	none	nothing visible at this scale
+Sheep's sorrel	special	T	yes	Do the two lobes at the base of the blade point sideways or forwards, and not back along the stalk?
+Sheep's sorrel	special	T	yes	Do tiny beads sit in separate small groups at intervals along slender leafless upper stems?
+Polypody	flower	N	n	a fern has no flowers
+Polypody	fruit	N	n	a fern has no fruits, only spore patches under the blade
+Polypody	rootform	N	horiz	creeping rhizome with fine roots
+Polypody	branch	N	none	leaves rise singly from the rhizome, no branched stem
+Polypody	divide	N	cut r7 r8	once-divided nearly to the midrib; segments may be read as separate blades in two rows
+Polypody	ringend	N	x	no whorls
+Polypody	petals	N	x	no flower
+Polypody	stems	T	0	leaves only; a leaf axis may be misread as a stem
+Polypody	join	T	scales plain	rhizome covered with brown scales
+Polypody	habit	T	basal	leaves directly from the rhizome
+Polypody	surface	T	plain	leaf stalk smooth
+Polypody	where	T	base	all leaves come from the rhizome
+Polypody	insert	T	opp alt mixed	segments alternate to nearly opposite along the leaf axis
+Polypody	attach	T	stalk	each leaf has a bare lower stalk
+Polypody	outline	T	narrow oval	segments strap-shaped; whole leaf oblong
+Polypody	margin	T	smooth fine	segments entire to finely toothed
+Polypody	climb	T	none hook	rhizome may creep over trunks or rock by its rootlets
+Polypody	pos	T	x	no terminal bodies; only young leaves are coiled at the tip
+Polypody	count	T	x	no terminal bodies
+Polypody	form	T	x	no terminal bodies
+Polypody	marks	T	dots none	round spore patches, on the underside only
+Polypody	special	T	yes	Are round dots arranged in one row on each side of the midline of each blade segment?
+Polypody	special	N	yes	Do undivided strap-like segments stand in two rows along one axis, joined to each other by a strip of blade at their bases?
+Lesser celandine	rootform	N	lumps many round	bunch of club- or finger-shaped tubers from one point; a seedling has one
+Lesser celandine	attach	N	stalk	all leaves long-stalked, base slightly sheathing
+Lesser celandine	divide	N	undiv lob	simple blade, at most angled or shallowly lobed
+Lesser celandine	climb	N	none	no climbing organs
+Lesser celandine	stems	T	1 3 6 0	low tuft with short stems or leaves only
+Lesser celandine	habit	T	basal lower wind	leaves mostly basal, stems short or sprawling
+Lesser celandine	surface	T	plain	hairless
+Lesser celandine	where	T	base both	basal rosette with a few stem leaves
+Lesser celandine	outline	T	heart round	heart-shaped to rounded blade
+Lesser celandine	margin	T	smooth scallop coarse	entire to bluntly angled or scalloped
+Lesser celandine	veins	T	rad none	veins spread from the stalk point
+Lesser celandine	pos	T	ends one basal	each flower single at the end of its own long stalk
+Lesser celandine	count	T	1 3 7	few flowers to a plant
+Lesser celandine	form	T	rays petals ball	usually 7-12 narrow glossy petals
+Lesser celandine	petals	T	7 8 9 10 11 12	usually eight or more
+Lesser celandine	under	T	none teeth collar	normally three small sepals
+Lesser celandine	form2	T	none round spiny	small round head of achenes
+Lesser celandine	special	T	yes	Is there a tight bunch of short club-shaped bodies, thicker at the lower end, hanging from one point below the leaves?
+Lesser celandine	special	T	yes	Are there exactly three small green parts under a flower of eight or more narrow petals?
+Rocket	petals	N	4	crucifer: four petals in a cross
+Rocket	climb	N	none	erect herb
+Rocket	rootform	T	tap	slender taproot
+Rocket	stems	T	1 3	usually one main stem
+Rocket	habit	T	upper lower unb	erect, often branched
+Rocket	branch	T	alt none	branches single
+Rocket	surface	T	plain hair	smooth or with stiff hairs
+Rocket	where	T	both base	rosette and leafy stem
+Rocket	insert	T	alt	stem leaves single
+Rocket	attach	T	mixed stalk sessile	lower leaves stalked, upper stalkless
+Rocket	divide	T	cut lob	pinnately lobed with a large end lobe; may be read as r3, or undivided when young
+Rocket	ringend	T	x	no whorls on the stem
+Rocket	outline	T	narrow oval	oblong in general outline
+Rocket	margin	T	coarse smooth	irregularly toothed or entire lobes
+Rocket	veins	T	side mid	midrib with side veins into the lobes
+Rocket	change	T	smaller differ	upper leaves smaller and less divided
+Rocket	pos	T	spike cluster ends	raceme crowded at the tip, lengthening in fruit
+Rocket	count	T	7 20 21	several to many flowers
+Rocket	form	T	petals	four broad separate petals
+Rocket	under	T	none teeth	four narrow erect sepals
+Rocket	form2	T	none pod	erect pods below the flowers
+Rocket	special	T	yes	Does the upright pod, held close to the stem, end in a flat sword-shaped beak?
+Rocket	special	T	yes	Is the end lobe of the leaf clearly larger than the paired side lobes below it?
+Forget-me-not	divide	N	undiv	simple leaves
+Forget-me-not	margin	N	smooth	entire edge
+Forget-me-not	petals	N	5	five equal corolla lobes
+Forget-me-not	climb	N	none	no climbing organs
+Forget-me-not	rootform	T	tuft tap horiz	fine roots or slender taproot; short creeping stock in wet-ground species
+Forget-me-not	stems	T	1 3 6	one to many stems
+Forget-me-not	habit	T	upper lower unb	erect or ascending, usually branched
+Forget-me-not	branch	T	alt none repeat	branches single; flower part often forks into two
+Forget-me-not	surface	T	hair plain	usually hairy
+Forget-me-not	where	T	both stem	basal rosette and leafy stem
+Forget-me-not	insert	T	alt	leaves single; an occasional near-opposite pair
+Forget-me-not	attach	T	sessile mixed	stem leaves stalkless, basal ones narrowed to a stalk
+Forget-me-not	ringend	T	x	no whorls on the stem
+Forget-me-not	outline	T	narrow oval	oblong to spoon-shaped
+Forget-me-not	veins	T	mid none	only the midrib is clear
+Forget-me-not	change	T	smaller same	gradually reduced upwards
+Forget-me-not	pos	T	side ends cluster spike	one-sided coiled flower branch that straightens in fruit
+Forget-me-not	count	T	7 20 21	several to many small flowers
+Forget-me-not	form	T	petals dots	small flat five-lobed flowers with round buds
+Forget-me-not	under	T	teeth	cup with five pointed teeth
+Forget-me-not	form2	T	none	four tiny nutlets hidden in the cup
+Forget-me-not	special	T	yes	Is the tip of the flowering branch rolled into a coil, with buds along its outer side?
+Forget-me-not	special	T	yes	Does the small flat five-lobed flower have a distinct ring round a tiny central hole?

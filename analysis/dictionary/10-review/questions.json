@@ -1,0 +1,42 @@
+[
+  {
+    "distinction": "One or two visible loops at the top of crossed uprights",
+    "pairs": ["f87r-top"]
+  },
+  {
+    "distinction": "A right upright that returns early or reaches the line",
+    "pairs": ["f104r-stems"]
+  },
+  {
+    "distinction": "One or two low bends before stacked loops",
+    "pairs": ["f75r-bends"]
+  },
+  {
+    "distinction": "An angular or rounded head on the descending stroke before an oval",
+    "pairs": ["f75r-start"]
+  },
+  {
+    "distinction": "A bar beside the uprights or crossing them",
+    "pairs": ["f87r-crossing"]
+  },
+  {
+    "distinction": "Bare and marked low bars",
+    "pairs": ["f104v-next", "f8v-arches"],
+    "reference": "Already covered on folios 7–8. Keep bare bars separate and look up the marked variants together."
+  },
+  {
+    "distinction": "A descent meeting the next line",
+    "pairs": ["f88r-above", "f88r-descent"],
+    "reference": "These views share one contact between lines. Trace the descent from above before attributing a mark to the lower bar."
+  },
+  {
+    "distinction": "Ink filling an upper loop",
+    "pairs": ["f75r-ink"],
+    "reference": "The darkness of the ink makes the opening difficult to see. These examples alone give little reason to split the group."
+  },
+  {
+    "distinction": "Two similar endings with two short slants",
+    "pairs": ["f104r-slants"],
+    "reference": "This close repeat is useful for comparison. Both examples show the same number of slants."
+  }
+]

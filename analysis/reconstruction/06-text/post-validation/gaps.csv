@@ -1,0 +1,6 @@
+reader,scans,traversal,side,method,reported,blank,reconstructed,qualification
+01,187 188,increasing TIFF x,preceding left,visual estimate against printed ticks at low body,6,unmeasured,none,contiguous windows include spaces
+02,188 187,increasing TIFF x,preceding left,visual estimate against 50 px ticks at low body,76,unmeasured,none,slash in hand file introduces gap
+03,189 190,increasing TIFF x,preceding left,visual estimate against 50 px ticks,323,unmeasured,none,plate x offset applied to positions only
+04,190 189,increasing TIFF x,preceding left,visual estimate against ruler excluding adjacent rows,93,unmeasured,none,rounded window limits with independent gap estimates
+lead,187 188 189 190,increasing TIFF x,preceding right-hand cluster,thresholded 19 px TIFF slice,170,unselected or failed threshold,none,separate probes with exact interval and threshold variants

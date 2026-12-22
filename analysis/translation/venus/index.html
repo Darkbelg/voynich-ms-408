@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plants, prescriptions and the planets · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 19px 80px;max-width:1130px;background:#f8f6f0;color:#282622;font:16px/1.49 system-ui}
+a{color:#185951;text-underline-offset:.2em}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13}
+h1{font-size:clamp(29px,4.2vw,48px);margin:18px 0}h2{font-size:25px;margin:0}nav,header,.bar,footer{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+nav a,.bar,header,footer,small{font-size:14px}nav{gap:4px}nav a{border:1px solid #bbb8aa;padding:8px 14px;text-decoration:none;border-radius:4px}nav a[aria-current]{background:#184e48;color:white;border-color:#184e48}
+.bar{margin:14px 0}select{font:inherit;background:white;color:inherit;padding:5px;border:1px solid #b1aa9c;border-radius:3px}
+#lead{max-width:92ch;margin:16px 0}#compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(410px,100%),1fr));gap:16px}
+article{min-width:0;background:white;box-shadow:0 1px 3px #24180318;border:1px solid #ddd6c9;border-radius:6px;padding:14px}
+article header{justify-content:space-between;margin-bottom:12px;color:#635542}article img{display:block;max-width:100%;margin:auto}
+.photo{background:#f5f2ea;display:grid;place-items:center;min-height:180px}
+.forms{font:400 34px/1.5 "MS 408 Forms";text-rendering:geometricPrecision;overflow-wrap:anywhere;word-break:break-all;text-align:center;padding:8px 0}
+.gap{margin-left:.5em}details{font-size:14px;margin:4px 0 8px}summary{cursor:pointer;color:#614524;overflow-wrap:anywhere}
+table{width:100%;font-size:13px;font-variant-numeric:tabular-nums;text-align:left}th,td{padding:3px 0}small{display:block;color:#61594f}p{margin:10px 0}footer{margin-top:12px}
+#extra{margin:24px 0}#extra img{display:block;max-width:100%;margin:12px auto}hr{border:0;border-bottom:1px solid #c5bca9}
+@media(max-width:600px){body{padding:14px 10px 45px}.forms{font-size:27px}article{padding:10px}nav a{padding:7px}.bar{align-items:flex-start;flex-direction:column}}
+</style>
+<header><a href="../index.html">MS 408 · Translation register</a><a href="README.md">Findings</a><a href="../planets/README.md">Seven herbs</a><a href="../nineteen/README.md">The eight positions</a><a href="../crowns/README.md">Crowned plants and roots</a><a href="../blades/README.md">The pale root</a><a href="dates.md">Harvest dates</a><a href="photos.tsv">Source register</a></header>
+<h1>Plants, prescriptions and the planets</h1>
+<a id="outletReport" href="../outlets/README.md" hidden>Read the evidence for the arches, vessels and repeated lines</a>
+<nav id="tabs"></nav>
+<div id="lead"></div>
+<div class="bar">
+<label id="which" hidden>Proposed name <select id="planet"></select></label>
+<label>Spaces <select id="division"><option value="cut">Book index</option><option value="trial">Trial divisions</option><option value="none">Omit</option></select></label>
+<label id="variantsLabel" hidden><input id="variants" type="checkbox"> Show the readers’ proposed tips</label>
+<label id="lowLabel" hidden><input id="low" type="checkbox"><span id="altText"></span></label>
+<label id="toggle"><input id="diagonal" type="checkbox"> Try G54 at disputed loops on f67r2</label>
+<label id="insideLabel"><input id="inside" type="checkbox"> Try the readers’ changes inside the faces</label>
+<label id="tipLabel"><input id="tips" type="checkbox"> Try the left tips seen in the five rings</label>
+<label id="powderLabel"><input id="powder" type="checkbox"> Count two cups on f111v and try free left tips</label>
+<label id="legLabel">At 196042028 <select id="leg"><option value="book">Book</option><option value="single">Joined leg, one free slant</option><option value="loose">Cup and two slants</option></select></label>
+<label id="hookLabel"><input id="hook" type="checkbox"> Try rings and open hooks on f67r2</label>
+<label id="shorter"><input id="one" type="checkbox"> Try one free slant at 43020019</label>
+<a id="query">Search the book</a>
+</div>
+<small>MS 408 Forms shows G13 expanded. The number after the dot counts free slants. Open the G numbers to see original pixel boxes and the book’s assignments.</small>
+<div style="height:14px"></div><main id="compare"></main>
+<div id="extra"></div><hr>
+<footer><a href="../venus-a/photos.html">First reading</a><a href="../venus-b/README.md">Second reading</a><a href="../venus-f/index.html">Layout</a><a href="../venus-i/photos.html">Margin and entries</a><a href="../../dictionary/10-review/visual/reader-guide/variants.png">Reference forms</a></footer>
+<script src="photos.js"></script>
+<script>
+const $=id=>document.getElementById(id)
+const planets=['Mercury','Venus','Mars','Jupiter','Sun','Moon','Saturn']
+$('planet').innerHTML=planets.map(x=>'<option>'+x+'</option>').join('')
+const sections={
+ channel:["Across the channel","Compare the two groups above the drawing with the next two below it. There are three intervening groups within each line. Look at the left tip of the tall pair by the crossed eye. The last three readings test alternation.",["Above the channel","Above at the right","Below the channel","Below at the right","Inside the cross tube","After a two-cup group","Open or closed","Six positions on row fourteen"]],
+ spout:["Inside the tube","Look at the low ring just before the high hook. Is there a short foot instead? Compare the tube, the spray, writing under the arch, the rim of a pool and the small plants.",["Inside the cross tube","Alongside the falling lines","Left under the blue arch","By the dotted spray","At the opposite spray","Right under the blue arch","Before the two figures","Immediately below the pair","At the inlet","Beside the pool below","A three-position ending on f57v","At a fork on f99v","Beside lobes on f102v2","Near the end of the line","Another two slants"]],
+ refrain:["Four lines on f77v","Four successive rows repeat the pair. Look above the cups on the third row. On f82v the two versions sit together, with different left tips. The last two examples also differ in how many slants can be seen.",["First of four","Second of four","A raised mark in the third","Fourth of four","Bare then marked","An arch beside the crossing","The other sheet"]],
+ nested:["Two arches","Start with the small arch. Add the pointed initial G1 to each group and compare them to the first line. Check the left tips and the strokes following the tall shafts. A striped arch provides a second possible source for the longer ending.",["Under the inner arch","Under the outer arch","The two together","At the striped arch","Inside the bathing text"]],
+ outlets:["Two outlets","Compare the groups between the mouths with the second line of text. On f82v the two possible counterparts lie far apart. The ending before the crossing in the fourth row could be an open arch. The later examples test a change of temperature.",["Between the first two mouths","Before the red strokes","Both below the tube","Above the red end","By the fork","Together on the fourth row","Above the first alternation","Fourth term","Uncertain descent","Sixth term","Last in the alternation","Without the points","Two open cups on f75v","Two open cups on f84r"]],
+ sprays:["Three tips","Above the green tips there are three open cups. Compare one by the red opening and two inside the small arch. The next three photographs show related groups within continuous circular writing.",["Three tips below","Above the red end","Under the inner arch","A band by the ram","Right on the wheel","Left on the wheel"]],
+ rim:["The trough","There is a single angled foot at the right on the narrow rim. Compare an open cup and a high hook with the indexed bowl. The second photograph shows writing over the figure. The repeated group higher on the page moves from one line to the next.",["Across the rim","Above the hand","First of four","A raised mark in the third"]],
+ fourrows:["Four lines above a plant","Each second group has a low pair followed by a probable extra cup and a ring. On the third row both the raised mark and the extra cup deserve checking. The red star comparison on f104v may replace a closed ring with an open cup.",["Sixth row","Seventh row","Eighth row","Ninth row","After the possible root","Under the green star","By the pale bulb","By the sweeping root","At the red star","Another ring or an open cup","Roots on f99r","Roots on f99v","Roots on f102r2","One curl beside the tube","Bare bar beside the tube","A descent from the line above","Another raised curl"]],
+ "stock":["A forked root","Start with the ring at the left of the shafts. Compare the next two groups in the text under the root. Does the pocket have a short right leg in the first copy and a closed rim in the second? On f114r compare the rise of the last curl with the bowls on f99v.",["Bent fork","Knotted brush","The parallel on f99v","Beside the star on f114r","Orange fibres","A different start"]],
+ "flank":["A caption between two groups","The first and last groups start with the same three positions. Look at the left tip in the final group on f82v. On f80v the two cups may be bridged. On f111v a pocket and returning bowl follow the shafts instead. Compare the marked and bare bars in the remaining photographs.",["An earlier pair","Inside the bathing text","A third pair","Under the star opening","A bar without a hook","Last pages","Before the high hooks","Between the Virgo figures","The tall flourish","Across the bull","Upper daisy group","Daisy opening","First seven","Star opening"]],
+ "blades":["Leaves and roots","Follow the first four positions from the space beside the red lid to the writing over three large roots. In the next pair, look for the extra pointed opening on the second line. Farther down the page, compare the short captions at two horizontal stocks and one forked stock.",["Beside the lid","Below the next tier","Before the two forms","Second form","Before the blue flowers","On the following row","First crossing","Shorter crossing","Under the scalloped blade","The spiny head","Orange fibres","Knotted brush","Bent fork","Under the large blade","Next to the narrow stem","Beside the fringed blade","Book of roots"]],
+ "drops":["One drop","Compare the two high hooks in the first pair and the bowl with a single free slant in the second. Intervening writing is omitted here. The f101r pair crosses the gap between the paragraphs. Check the two earlier bowls with two free slants.",["Right of the root","End of the upper block","One slant beside the root","Below the paragraph break","Upper two slants","Double pair of slants","Daisy line","Below the blue cups","Early inscription","Pale second line","Striped root row four","Striped root row five","In the houseleek text","Wormwood passage"]],
+ "leek":["A pale root","Compare the short inscription with the second group on the first row and then with the opening beside a red star. The two places repeat seven positions. The next group changes. The second star row repeats the shorter inscription between similar groups.",["Pale root label","Early inscription","First seven","Star opening","Under the star opening","Before the next star","A different start","Daisy opening","Across the bath row","Another crossing below","Three rounded stocks","Next label"]],
+ crowns:["Two crowned plants","On both pages the first two groups repeat. The third begins with two cups in one photograph and a pointed form in the other. The fourth loses the tall shafts. Compare the next two rows. The same two places change after the same doubled group with quite different drawings.",["Capsules","Crowned plants","Black bryony","Houseleek control","Opening at left","Repeat at right","Large poppy I","Large poppy II","Altered order","Below the fold"]],
+ wildginger:["Wild ginger","A cup is missing from the first group on f101r. A tall pair appears inside the second. Look at the left tip in the final group. On f27r it returns around a light centre. The reading on f101r is less secure. The two shorter strips show the end of the f27r passage and the poppy row.",["Beside the small plant","Above the double","Crossing and one","Repeat at right","Crossing by the jar","Nettle passage","Nettle label","Wild ginger label","Second ring"]],
+ coils:["Striped roots","The upper group is to the right of a curved neck. The lower is to the left of a short stalk and could belong to its neighbour. Count the low cups on each side of the tall pair. On f100v both lengths occur side by side.",["Top spiral","Second spiral","Side by side","Higher on f100v","Crossed on f6r","Inside a run","Two plants","Two parts","Line over the label","Caption by the fan","First line below","Alternative by the root"]],
+ borage:["Two blue flowers","The upper pair matches after a change of opening. Both tall pairs have a free left point. In the next copy the left tip probably loops. Compare the three low cups with a single oval and the disputed pocket farther down. The common form does not establish a name.",["Three cups","Three cups at left","Second copy","After the double","One oval","Pale oval","Review the split","Clearer ending","Looped","Free left","Blunt left","Diagonal on tip"]],
+ zodiac:['Five zodiac arcs','Compare the left tips above the paired shafts. I see a free point on the second bull and a small loop in the other four. The proposed maidenhair and polypody have free points. Follow the first Pisces group with the next one, where two cups become one.',
+ ['First bull','Second bull','Fish arc','Scales arc','Crab arc','Fish next','Herb label','Fern line two','Two flowers','Star above']],
+ house:['A word for house?','Each strip starts with the last cup and descending pocket of a longer group. The headings pair a proposed name with the actual drawing. The first six examples fit the historical list. The last four show the same combinations in other signs.',
+ ['Jupiter · Pisces','Jupiter · Sagittarius','Mercury · Gemini','Mercury · Virgo','Moon · Cancer','Sun · Leo','Mercury · Aries','Mercury · Taurus','Sun · Aries','Sun · Taurus']],
+ powder:['A childbirth powder?','After the tall pair in the first photograph I see a tiny cup, then a wider one and a closed oval. Try the extra cup and compare both lines on f101r. The caption beside the proposed polypody and the label below the head on f82r give the same six positions. Compare the number of short strokes after the next pair of shafts.',
+ ['Three groups','Fern line one','Fern line two','Four cups','Last line','Herb label','Three blades','At the pool','Reverse order','Looped pair','In the baths','Cypress']],
+ between:['Cups on both sides','Ignore the two cups already below each bridge. The first strip changes from one additional cup to two, the next from two to one. Check for a separate opening oval in each middle group. On f113r a single additional cup appears on the right. On f103r the left tip loops back and the counts agree.',
+ ['One and two','Reversed','Two and one','Two repeats','None and one','One on each side']],
+ twins:['Two tall tips','Compare the tips above the upper left ends of the tall pairs. On both sides of f107 the first point stands free and the second loops back. Elsewhere the order reverses or the same tip repeats. The bowl at the end of each group follows two free slants in the book.',
+ ['The first pair','On the reverse','Two copies','Two free points','Loop then point']],
+ ivy:['Four and four','On f11r and f58r the single slant follows a low arch. The next hook rises from a projecting foot. The ivy panel gives the first four alone. A group of five opens the third line of f51v where the corresponding stretch on f11r has only four.',
+ ['Ivy row','Later pair','Tree ivy panel','Comfrey five']],
+ chain:['Three and five','On f7v and f11r, find the small cup to the right of the two already under the marked bar. Compare the space before the tall pair with the space after it. The two early pages have a triangular left loop. The other eight on f95v1 have a free left point.',
+ ['First line A','First line B','Lower eight','Upper five','Comfrey five','Comfrey six','Elecampane end']],
+ comfrey:['An extra eye','Try the readers’ changes. The extra eye in the first photograph has a fine diagonal descending left. The neighbouring pocket has a descent of its own. The six positions on f51v would be an exact match in the book. There is no separate crossed eye there.',
+ ['Inner 6','Comfrey six','Virgo label','Lower eight','Inner 10','Comfrey first','Peony first','Peony second','Sun130']],
+ inner:['Twelve inner lines','Compare the first two photographs at the fourth mark. On the right wheel of f67r I see a high, open hook. Beside the twins there is a small eye with a fine diagonal to the left. The same contrast appears within a few lines on f95v1. The inner numbers follow the clockwise photographic layout.',
+ ['Inner 4','Gemini label','Wormwood early','Wormwood late','Pisces label','Leo label','Vervain third','Inner 3','Vervain lower','Inner 9','Vervain last','Inner 10','Comfrey first','Inner 1','Inner 2','Inner 5','Inner 6','Inner 7','Tenth inside','Inner 11','Inner 12']],
+ glands:['A shared complaint?','Try the open hooks. The first six positions would then resemble the passage on f101r. Check the left tips and the space after the first descent. The short group also occurs beyond the seven selected sectors. The final inscription beside the little five-leaf drawing lacks it.',
+ ['Moon middle','Five leaf panel','Mercury paragraph','Opposite row','Moon121','Tenth paragraph','Tenth inside','Moon outer','Second vervain','Five leaf label','Earlier hook','Other hook']],
+ pairedcups:['Juice and plaster','Two adjacent lines on the wheel share an unbridged cup, a ring, a double lobe and a descent. Find the raised hook over the two preceding cups on the upper line. It is absent from the lower one. The proposed plantain page lacks the repeated ending.',
+ ['Outer row','Middle row','Opposite row','Plantain end']],
+ asphodel:['Two root labels','In the upper row of f88r the gap to the right of the first pale root holds a short inscription. Compare it with the next gap and two proposed planets. The historical companion of asphodel is Saturn. Only the proposed Jupiter position gives all four book assignments.',
+ ['First gap','Jupiter130','Second gap','Saturn130','Tuber','Mars130']],
+ equal:['Equal amounts?','There is one pocket with a crossed eye on either side of the central gap in row 4 of f58r. There are two on either side in row 28. Compare the different starts. The doubled form fails to predict a second double on another leaf.',
+ ['Upper single','Lower double','Upper entry row','Lower entry row','Taurus once or twice','Gemini once']],
+ slants:['One extra slant','In each pair, look between the low pocket and the returning bowl. Each f67r2 inscription has one free slant. Each f107r counterpart has two. At the ends of the two lines on f107r the strokes fall in opposite directions. The names come from a proposed placement on the chart. Neither identification survived the other tests.',
+ ['Venus121','First line end','Mars121','Next entry','Earlier row','Cancer outside','Archer','Starred copy']],
+ vervain:['Five shared positions','Compare the low crossed eye at the fifth position on the two proposed vervain pages with the narrow diagonal on f67r2. On f22r two marks come before the five, across a stem. On f67r2 two similar marks follow. The strongest space in the Cancer arc comes later still.',
+ ['Vervain I','Vervain II','Mercury121','Arc','Comparison','Mercury130','Open drawing','Borage','Dragon arum']],
+ jupiter:['Seven proposed pairs','The seven names label hypotheses about the placement of these inscriptions. Compare the corresponding positions on f67r2 and the Cancer wheel. None of the seven gives a securely repeated planetary name.',[]],
+ veneris:['Four plant names','Vervain, water lily, yarrow and maidenhair have historical names ending in “of Venus”. These three positions recur on all five pages or panels. The last two contexts are shared with other pictures. The same group occurs in 81 of 129 botanical contexts and misses Taurus and Libra.',
+ ['First leaf','Second leaf','Water lily','Yarrow and daisy','Maidenhair panel']],
+ thirds:['Three rulers?','The Roman numerals give band positions from the outside. Compare the group in Gemini I and the plant on f25r with the pair in Taurus II. Does the bar at the beginning distinguish two names? Many of the tall left tips differ. In Gemini the shorter group occurs in all three bands.',
+ ['Taurus II','Mercury plant','Gemini I','Gemini II','Virgo III','Libra I','Taurus I','Lily first row','Vervain high','Vervain low','Two copies']]
+}
+const extras={Mercury:['Arc','Comparison','Starred copy'],Jupiter:['Paragraph','Houseleek','Earlier entry','Starred copy'],Mars:['Next entry','Cancer outside','Archer'],Venus:['First line end','Earlier row'],Sun:['Comparison']}
+const hookReadings={121103003:'G87',121103004:'G63',121103008:'G63',121090011:'G87',121090012:'G63'}
+const notes={
+ 'Above at the right':'Compare 149008031–039 with 149010032–040. The short arch has a thicker right edge than the ring after the point.',
+ 'Below the channel':'A straight free left tip in a comparable position to the obscured tip above the drawing.',
+ 'By the dotted spray':'The second low body has a projecting leg. Try G57 and compare with the lobed leaf on f102v2.',
+ 'Beside lobes on f102v2':'A stain crosses the second high hook. The ending may agree with the inscription beside the spray.',
+ 'Before the two figures':'The two outside groups match in the book. Look closely at the loop on the left of the first tall pair. The last pair has a free tip.',
+ 'Immediately below the pair':'The ring, crossed eye and high curl resemble the first three under the right side of the arch. The two slants are before them here.',
+ 'Another two slants':'One cup before the double lobe. The first group lacks the pointed form seen on f77r and f79v.',
+ 'Under the inner arch':'The first two cups have no clear common bar. The high left loop is faint.',
+ 'The two together':'The pointed form occurs at 013 and 020. Compare the free left tips with those below the arches.',
+ 'Together on the fourth row':'A gap below the oval at 034 leaves G57 possible. A faint upper link could put two of the three following cups under a common bar. The next group already has that bridge in the book.',
+ 'Uncertain descent':'At 150007044 the right stroke is short enough for G57. This would break the sevenfold alternation.',
+ 'A raised mark in the third':'The small curve near x2016 y1200 turns left above the first two cups. It is separate from the tail reaching the upper lobe farther right.',
+ 'Second of four':'The bridge has a possible small break. The long descending stroke belongs to the row above.',
+ 'Bare then marked':'The left tip of the second tall pair is darker and may form a loop. The raised arc at 150006029 appears detached.',
+ 'An arch beside the crossing':'One free slant before the bowl is possible in the last box. Both the pocket and the number of short strokes need comparison.',
+ 'Across the rim':'Readers see one foot with a high hook. They could not confirm a separate returning bowl in 140107007.',
+ 'Eighth row':'The faint cup after the bridged pair is doubtful. There is no clear raised curl.',
+ 'Under the green star':'The arched stalk above the writing runs towards the red root on the right. The nearby pale bulb is a competing assignment.',
+ 'Another ring or an open cup':'The readers count four cup feet before the double lobe. The book has three and a ring.',
+ 'A descent from the line above':'The long vertical appears to come from above. There is no clear raised curl of its own.',
+ 'The parallel on f99v':'The first eye follows a low arch with a small projecting leg. The next one follows an oval. Both endings appear to have two free slants.',
+ 'Beside the star on f114r':'A projecting foot supports the first high return on f114r. At 201025049–051 a faint upper join may leave just one slant before the next hook.',
+ 'Bent fork':'The dark left tip on this caption is unclear. Compare the free tips in the text below.',
+ 'Upper daisy group':'Look at the gap between the thin raised mark and the bar. The preceding group ends in a bowl.',
+ 'Daisy opening':'The raised mark appears detached. There is a tall pair at the left of the group here.',
+ 'Before the high hooks':'One open cup after the bridged pair. The mark above the bar in the pale root caption is absent.',
+ 'The tall flourish':'The high loop and sweep are part of G25. Two separate feet below share their own low bar. The book joins the two in one group.',
+ 'Between the Virgo figures':'Compare the four positions after the first crossed eye with the f101r group. The arch and two slants after the two high hooks lie very close to the second.',
+ 'Across the bull':'There are two cups after the tall shafts here. The end continues around the curve of the band.',
+ 'An earlier pair':'A similar one-slant group comes immediately before this example. The last tall pair has a free upper left point. Two open cups follow.',
+ 'Inside the bathing text':'The last left tip encloses a light space. A faint break leaves open whether the first short stroke belongs to the arch.',
+ 'A third pair':'Two low cups share a bar in the book. A group of the same length follows immediately.',
+ 'A bar without a hook':'The hook is missing above the middle pair. A descent follows the last tall pair.',
+ 'Last pages':'The initial double lobe leads straight into a bowl. The same short group then follows as in the other copies.',
+ 'Beside the lid':'The tall strokes are closer to a neighbouring root than to the red lid. Check the full page before assigning the inscription.',
+ 'Before the two forms':'A pointed opening, ring, crossed pair and descent precede six marks like those beside the lid.',
+ 'Second form':'Look for a crossed eye after the arch at the end. The shadows at the left tip of the tall pair are inconclusive.',
+ 'On the following row':'An extra pointed opening precedes the second form here. The next group adds a cup to the group that comes first on f89v1.',
+ 'Under the scalloped blade':'The last descent is a possible reading of an open position. Check which of two drawings is nearer.',
+ 'The spiny head':'The fourth mark curls up. Its outline differs from the crossed eye beside the red lid.',
+ 'Right of the root':'The first curl has a weak connection with the foot. A thick root intervenes between the two stretches of writing at this height.',
+ 'End of the upper block':'The following amount would fall after a conspicuous break in the text.',
+ 'One slant beside the root':'A stroke coming up from below meets the arch. I see one short free slant before the bowl.',
+ 'Below the paragraph break':'Compare the arch and one slant with the two longer examples below.',
+ 'Pale second line':'A double lobe precedes the bowl. I cannot follow a descent securely below the next pale shape. An open cup is possible too.',
+ 'Striped root row four':'At 175016030 a cup may stand apart from the first short stroke.',
+ 'Pale root label':'Two cups below the raised mark, one additional cup, a ring and a small crossed loop with a diagonal to the left.',
+ 'Early inscription':'Two marks before the pair of high hooks. The four from the label fit between the second hook and the next high curl.',
+ 'First seven':'Start just after the opening pair. The two high hooks flank a short arch.',
+ 'Star opening':'The two high hooks now start the row. A ring and tall shafts follow the caption in place of another hook. Check whether the thin arch joins its leg.',
+ 'Under the star opening':'The four positions of the caption recur between two longer groups. Check the high tips and the short slants separately.',
+ 'Before the next star':'An extra cup to the right of the second raised bridge. Whether the three lines belong together remains open.',
+ 'A different start':'The last six agree with f89v2 if the faint hook is accepted. Three different marks precede them here.',
+ 'Across the bath row':'The bowls have two slants apiece in the book. A short stroke at the left may attach to its neighbour.',
+ 'Another crossing below':'The second group loses an initial pointed mark and one free slant relative to the upper example.',
+ 'Three rounded stocks':'A second candidate for a bulbous plant. This inscription differs from the one under the pale mass.',
+ 'Capsules':'On f44v the second loop has a faint diagonal down to the left. The two pairs of cups have bare bars.',
+ 'Crowned plants':'On f101r the first diagonal is very short. Try the rival ending above. The fourth group has a weak oval before a low arch and two separate slants.',
+ 'Black bryony':'Compare the third opening with the next photograph. A crossbar passes through the tall pair.',
+ 'Houseleek control':'Here three copies occur in succession. The fourth group lacks the second mark seen on f17v.',
+ 'Opening at left':'The left tip above the opening oval is free. This group immediately precedes the double on the capsule page.',
+ 'Repeat at right':'The raised left tip on the last pair seems looped. Compare the crossing before the oval with the one on f27r. There is no extra cup here.',
+ 'Below the fold':'The group immediately after the four begins with an oval and a crossed eye. The predicted three seed entries do not follow.',
+ 'Beside the small plant':'After the first two linked cups, one extra cup precedes the oval. Compare the space before the first tall pair.',
+ 'Above the double':'In the first group the extra cup is missing. In the next group a tall pair intervenes. The last eye has a weak diagonal.',
+ 'Crossing by the jar':'A pale bar seems to pass through the paired shafts. The extra low cup is separate. The left tip of the next tall pair looks free.',
+ 'Crossing and one':'A low bar between cups crosses both shafts. One extra cup stands before the descending pocket. The left tip of the next tall pair encloses a light space.',
+ 'Nettle passage':'The four positions match the ending on f27r, including a probable loop. Three separate cups in the following group distinguish this continuation.',
+ 'Nettle label':'The label adds a cup before the low arch, and its last stroke curls back instead of crossing.',
+ 'Second ring':'The same four positions recur later on the same row. The next groups have no barred pair before their ovals.',
+ 'Top spiral':'Beside the higher stock. No low crossing. The left tip is free.',
+ 'Second spiral':'The lower bar extends to a second small foot right of the tall pair. Try one additional cup.',
+ 'Side by side':'The crossing on the left has one cup to the right of the shafts. Compare two on the right, with a possible break in the low bar.',
+ 'Crossed on f6r':'The low bar crosses both shafts. No further cup between the crossing and the descent.',
+ 'Inside a run':'The last four positions of a group of seven. A small gap inside the group is possible.',
+ 'Two plants':'The same four book groups as the upper label. The left high tip is looped here. This row spans two large drawings.',
+ 'Two parts':'An intervening space makes this a poor name match for black poppy.',
+ 'Line over the label':'A near vertical repeat. The final diagonal of the crossed eye runs down to the high sign of the caption.',
+ 'Review the split':'The book counts the low curl and the descent separately. The independent readers see one final pocket. Check against the clearer ending.',
+ 'After the double':'The group following this double looks like the earlier borage comparison. The plant on the reverse remains unidentified.',
+ 'Diagonal on tip':'A stroke coming down from the row above makes the left tip doubtful.',
+
+ 'First bull':'Compare the triangular opening at the left tip with the free point in the next strip.',
+ 'Second bull':'The low ring after the two cups has a weak bottom. A short arch could change the reading. The returning bowl is in the next indexed group.',
+ 'Fish arc':'Two cups. The upper left return is fragile. The next group in this same band follows in the sixth strip.',
+ 'Fish next':'Only one cup. A low pocket, two slants and bowl follow the hook.',
+ 'Crab arc':'One tall loop on either side of the crossbar. The second cup is faint. The last hook rises above an angled foot.',
+ 'Scales arc':'Look for two tips over the nearly touching cups. The final hook fades into the parchment.',
+ 'Star above':'Three lines above the pair with the additional cup on f113r. The left tip loops here.',
+ 'Two flowers':'On f48v a large gap precedes the final arch, slants and bowl.',
+ 'Three groups':'At 196042019 the additional cup and oval occupy the same indexed box. At 028 two short slants follow a cup. It is unclear whether one belongs to it.',
+ 'Fern line one':'One cup before the dark oval. The free tip of the left shaft meets the tail above.',
+ 'Fern line two':'Two faint cups. The dark oval may be filled. Both lines share a panel with 29 ingredient pictures.',
+ 'Last line':'A low arch with its own leg, two slants and a bowl. Compare with the last position in the first photograph.',
+ 'Reversed':'The book gives a cup and a separate arch at 196018023–024. The photograph shows one cup followed by three slants, the first perhaps joined.',
+ 'Two repeats':'One additional cup on each side of the gap between the first two groups. A dark blot covers the bottom of 031.',
+ 'Looped pair':'The left loop at the start of the second group is clearer than the low bridge in the first.',
+ 'Reverse order':'A linked triangle precedes the oval. The first slant may be the right leg of a low arch.',
+ 'At the pool':'The inscription is below a figure. The surrounding drawing can be inspected in the visual book.',
+ 'Herb label':'The final whole G13 expands to four parts. The competing cut comes before the high hook.',
+ 'Tree ivy panel':'Running text. The damaged caption above gives too little for comparison.',
+ 'First line A':'First line of the proposed persicaria. Look for about 35 pixels of space between the low bodies at the third and fourth positions.',
+ 'First line B':'First line of the proposed ground ivy. The high left loop overhangs the space below.',
+ 'Lower eight':'On the tenth row of f95v1 the gap is now to the right of the tall pair. The free tip is a second difference.',
+ 'Upper five':'Third row of the proposed wormwood text. A triangular left tip here, in contrast with the eight positions below it on this leaf.',
+ 'Comfrey five':'At the left margin on line three. In this row the five recur after another descent.',
+ 'Comfrey six':'The same five later in the line, preceded by a descent. There is no separate crossed eye before the last pocket.',
+ 'Elecampane end':'Two marked bars followed by an additional cup each. The end of one unit in the index.',
+ 'Earlier hook':'The pair after the gap repeats once more. Even the second free slant can be faint.',
+ 'Other hook':'Compare the free left tip and the roughly 30 pixel gap after the hook.',
+ 'Inner 6':'The extra eye sits between 121105005 and 006 at x3821–3843 y1877–1926. It has no separate number. The switch leaves the book untouched.',
+ 'Inner 4':'A low arch before the possible open hook. The two lobes and long descent follow.',
+ 'Virgo label':'Only one of the cups under the expected short bridge can be identified with confidence.',
+ 'Comfrey first':'The triangular mark at the left of the group precedes all six positions of the possible Sagittarius comparison.',
+ 'Wormwood early':'A left loop on the tall pair and an eye with a diagonal after the arch.',
+ 'Wormwood late':'The hook before the double lobe rises from a projecting foot. The hook need not end a group.',
+ 'Vervain third':'The four positions after the initial triangle stop at a space. At 004 the ring has no definite projecting leg.',
+ 'Peony first':'The three occur inside a longer row on f93v. The proposed Moon correspondence requires reversing the placement of the luminaries.',
+ 'Peony second':'A second occurrence on the next line, again within the running text.',
+ 'Moon middle':'There is a small triangular left loop on the tall pair. Look for an angled foot and a free high hook at 004. The hook at 008 is fainter.',
+ 'Five leaf panel':'The descent at the far left ends an earlier group. The tall pair has a free left point. This block is shared with the maidenhair drawing.',
+ 'Mercury paragraph':'After the ring there are two lobes and a long downward stroke. The gap comes after all five positions.',
+ 'Opposite row':'The middle three stand apart. At 005 a separate oval and a hook may have been counted as one. The last cluster has a free left tip.',
+ 'Tenth paragraph':'The first three positions repeat outside the proposed sequence of seven.',
+ 'Tenth inside':'Another copy closer to the centre in the same sector.',
+ 'Moon outer':'The last eye may have a diagonal. The lower line shows an open hook in the comparable place.',
+ 'Second vervain':'A fine diagonal descends to the left from the crossing at 016. Both readers see just one free slant at 019.',
+ 'Five leaf label':'The inscription is between drawings. Even if it belongs to F173, the predicted opening is missing.',
+ 'Outer row':'Begin at 121114007 immediately after the high marked bar.',
+ 'Middle row':'Begin at 121115003 just after the unmarked bar. Farther right at 010 there may be three strokes between arch and bowl. One is cupped.',
+ 'Plantain end':'The first three assignments here resemble the end of the middle row in the book, across a space.',
+ 'First gap':'The first round body is open at the top. Its neighbour on the right begins with a closed ring.',
+ 'Second gap':'A double lobe follows the four positions without an obvious break.',
+ Tuber:'Another entire label matches a position on the Cancer wheel. It lies between the proposed cyclamen and the next drawing.',
+ 'Upper single':'One pair before the long descent. Another after the double lobe.',
+ 'Lower double':'Two pairs at each place. The first stretch has a ring and a double lobe where the upper line has a raised hook over two cups.',
+ 'Taurus once or twice':'Compare the space before the second copy. Both readers question the cup at 130025002.',
+ 'Vervain low':'Both readers find only one free slant at 43020019. The left tip above the two tall strokes is free too.',
+ 'Two copies':'These repeats are in the shared passage, well away from the little maidenhair drawing.',
+ 'First line end':'First starred entry shown here. The last eye has a long right descent.',
+ 'Next entry':'A new star begins this row. The eye ends in a fine diagonal to the left.',
+ 'Earlier row':'One slant after the opening pair, in an earlier entry.',
+ 'Cancer outside':'The pocket and crossed eye occur twice after the two-slant form.',
+ 'Archer':'The next position remains unresolved.',
+ 'Starred copy':'Compare the proposed Mercury inscription on the Cancer wheel.',
+ 'Earlier entry':'Several rows before the longer copy on this page, in a different entry.',
+ 'Comparison':'Compare the two final loops. The case for a fine diagonal is stronger at 121100008 than at 009.',
+ Paragraph:'The proposed Jupiter match would start at 121081004. A gap before the pocket and a slant with a returning bowl at 007 weaken it.',
+ Houseleek:'Only the first three positions agree. They occur in all ten surviving zodiac subjects.',
+ Arc:'The band over the proposed Mercury inscription. The largest nearby gap comes after position eight.',
+ 'Open drawing':'The identification of this plant remains open.',
+ 'Vervain II':'The end of the left stretch is included. Check the stem in the full page.',
+ 'Maidenhair panel':'The passage cannot be assigned to this little drawing alone.'
+}
+const names={'First leaf':'Vervain I','Second leaf':'Vervain II',Arc:'Cancer · third band',Paragraph:'Paragraph over the face',Comparison:'Neighbouring loops','Open drawing':'Unidentified plant'}
+const witnesses={'First leaf':12,'Second leaf':12,'Water lily':25,'Yarrow and daisy':22,'Maidenhair panel':17}
+const localTips={
+ 149008014:'G3u',149008033:'G3b',149010009:'G3a',149010034:'G3b',149012021:'G3b',149013007:'G3a',149014012:'G3a',
+ 151023008:'G3b',151023014:'G3a',151023023:'G3a',151101002:'G3b',155028018:'G3a',
+ 140005025:'G3a',140006020:'G3a',140007027:'G3a',140008039:'G3a',
+ 150006017:'G3a',150006026:'G3b',139044012:'G3b',139044018:'G3b',144005011:'G3a',144005017:'G3b',
+ 150112002:'G3b',150111002:'G3b',150001015:'G3a',150001022:'G3a',
+ 139003002:'G3b',139005002:'G3b',139011017:'G3b',139011023:'G3a',
+ 150102002:'G3b',150108002:'G3u',150004033:'G3a',150007041:'G3b',129012002:'G3a',
+ 120008015:'G3a',120008022:'G3a',186017033:'G3b',186017039:'G3b',
+ 131129002:'G3a',140030015:'G3a',140030023:'G3a',150004003:'G3a',150004011:'G3b',
+ 161107002:'G3u',164012016:'G3a',164012022:'G3u',108009019:'G3a',108010014:'G3a',163112002:'G3b',
+ 176024002:'G3u',160014007:'G3a',163001001:'G3a',196016003:'G3a',145033018:'G3a',
+ 88012002:'G3a',88012013:'G3a',88012021:'G3b',178017040:'G3a',164024041:'G3a',
+ 53012006:'G3a',53012017:'G3b',178011006:'G3a',178011011:'G3a',178011018:'G3a',
+ 177003041:'G3b',177003045:'G3u',177103002:'G3b',86011038:'G3b',
+ 46002020:'G3a',46011016:'G3a',111002003:'G3a',111010015:'G3b',111015007:'G3b',
+ 111002026:'G3b',111008015:'G3a',111009010:'G3a',111011014:'G3u'
+}
+const changesByPage={channel:' Try a ring at 149013008',spout:' Try open arches at 151106002 and 139044026',refrain:' Try one free slant at 139044022',rim:' Try a cup and a high hook at 140107007',fourrows:' Try a second cup at 186017044',outlets:' Try an open arch at 150004034 and a bridge at 036–037',stock:' Try the ring and high hook on f114r',flank:' Count one free slant at 196015010',blades:' Try a final G75 beneath the scalloped blade',drops:' Try a ring at the faint descent, 163002003',leek:' Count one free slant at 196015010',crowns:' Try G63 for the faint first ending on f101r',coils:' Add one cup after the crossing on the second stock',borage:' Read the last curl and descent at 111015014–015 together'}
+function card(k){
+ const r=shots[k],v=r.items.filter(m=>!($('low').checked&&[111015014,150004037].includes(m.id))).map(m=>{
+   if($('low').checked){
+     if(m.id===149013008)return {...m,split:['G87']}
+     if([151106002,139044026].includes(m.id))return {...m,split:['G57']}
+     if(m.id===139044022)return {...m,split:['G13.1']}
+     if(m.id===140107007)return {...m,split:['G296','G63']}
+     if(m.id===186017044)return {...m,split:['G296']}
+     if(m.id===150004034)return {...m,split:['G57']}
+     if(m.id===150004036)return {...m,split:['G2']}
+     if(m.id===201025044)return {...m,split:['G87']}
+     if(m.id===201025046)return {...m,split:['G57','G8','G8','G63']}
+     if(m.id===162316006)return {...m,split:['G75']}
+     if(m.id===163002003)return {...m,split:['G87']}
+     if(m.id===196015010)return {...m,split:['G13.1']}
+     if(m.id===178017034)return {...m,split:['G63']}
+     if(m.id===175128003)return {...m,split:['G4','G296']}
+     if(m.id===111015015)return {...m,split:['G75']}
+   }
+   if($('variants').checked&&localTips[m.id])return {...m,revisionTip:localTips[m.id]}
+   if(location.hash==='#zodiac'&&$('tips').checked){
+     if(m.id===130045011)return {...m,revisionTip:'G3a'}
+     if([130026002,127028002,130208002,132030002].includes(m.id))return {...m,revisionTip:'G3b'}
+   }
+   if($('powder').checked){
+     if([196042017,178012006,178013052].includes(m.id))return {...m,revisionTip:'G3a'}
+     if(m.id===196042019)return {...m,split:['G296','G87']}
+   }
+   if(m.id===196042028&&$('leg').value!=='book')return {...m,split:$('leg').value==='single'?['G13.1']:['G296','G8','G8','G9']}
+   return m
+ })
+ const displayReview=$('inside').checked
+ const disp=m=>displayReview&&m.revision?m.revision:$('hook').checked&&hookReadings[m.id]?hookReadings[m.id]:$('diagonal').checked&&[121084004,121096005,121100008].includes(m.id)?'G54':$('one').checked&&m.id===43020019?'G13.1':m.code
+ const cut=m=>$('division').value==='cut'?m.cut:$('division').value==='trial'&&m.trial!=='none'
+ const codes=m=>m.split?(m.split[0]==='G13.1'?['G57','G8','G9']:m.split):m.revisionTip?[m.revisionTip]:disp(m)===m.code?m.codes:disp(m)==='G13.1'?['G57','G8','G9']:[disp(m)]
+ const proposed=m=>m.split?m.split.map(c=>c+'?').join(' · '):m.revisionTip?m.revisionTip+'?':disp(m)+(disp(m)!==m.code?'?':'')+(displayReview&&m.add?' · '+m.add+'?':'')
+ const forms=v.map((m,i)=>'<span class="'+(i&&cut(v[i-1])?'gap':'')+'" title="'+m.id+' · '+proposed(m)+'">'+codes(m).concat(displayReview&&m.add?[m.add]:[]).map(c=>c==='?'?'<small style="display:inline" title="Open position">?</small>':glyphs[c]).join('')+'</span>').join('')
+ const tr=r.items.map(m=>'<tr><td>'+m.id+'</td><td>'+m.code+'</td><td>'+m.box.join(' ')+'</td></tr>').join('')
+ const title=k==='Tenth inside'&&location.hash==='#inner'?'Inner 8':names[k]||k.replace(/(121|130)$/,' ?')
+ const ink=v[0].id
+ return '<article><header><h2>'+title+'</h2><span>f'+r.folio+' · row '+r.row+'</span></header>'+
+ '<a class="photo" href="'+r.plate+'"><img src="'+r.plate+'" alt="Yale MS 408 f'+r.folio+', ink '+r.ink+'"></a>'+
+ '<div class="forms">'+forms+'</div><details><summary>'+v.map(proposed).join(' · ')+'</summary>'+
+ '<table><tr><th>Ink</th><th>Book</th><th>x y X Y</th></tr>'+tr+'</table></details>'+
+ '<small>'+ink+'–'+v.at(-1).id+' · '+r.box+(r.angle?' · rotated '+r.angle+'°':'')+'</small>'+
+ (notes[k]?'<p>'+notes[k]+'</p>':'')+'<footer><a href="../../reading-book/index.html#'+r.scan+'/'+ink+'/0">Full line</a>'+
+ '<a href="../../parallel/index.html#'+r.scan+'/0/'+ink+'">Visual book</a><a href="../../../'+r.source+'">TIFF</a><a href="'+r.site+'">Yale</a>'+
+ (witnesses[k]?'<a href="../venus-names/index.html#r'+witnesses[k]+'">Historical name</a>':'')+'</footer></article>'
+}
+function draw(){
+ const [slug,body]=location.hash.slice(1).split('/')
+ const id=Object.hasOwn(sections,slug)?slug:'slants'
+ document.querySelector('h1').innerText=({channel:'Three groups return across a channel',spout:'What does the inscription inside the tube name?',refrain:"A raised mark in the third copy",nested:"Do the two arch captions recur together?",outlets:"Can two liquid names explain both pages?",sprays:"Do open cups count the ends of a tube?",rim:"The inscription across the rim on f77v",fourrows:"A root label or a repeated phrase ending?",stock:'A forked root and a disputed ending',flank:'A root caption between two similar groups',blades:'Can we recognise a word for leaf?',drops:'Does one short slant mean one drop?',leek:'A root caption in the text beside a star',crowns:'Does the double introduce poppy?',wildginger:'Two passages with sixteen positions in common',coils:'What belongs to the two striped roots?',borage:'Do these openings change with the same plant?',powder:'A powder for difficult labour?',between:'How many cups on each side?',twins:'Do the left tips change together?',ivy:'A second pair on f11r',chain:'Eight positions on two first lines',comfrey:'Does the wheel name comfrey?',inner:'Twelve inscriptions on the wheel'})[id]||'Plants, prescriptions and the planets'
+ const p=planets.includes(body)?body:'Mercury'
+ $('planet').value=p
+ $('which').hidden=id!=='jupiter'
+ $('tabs').innerHTML=Object.entries(sections).map(([k,s])=>'<a href="#'+k+'" '+(id===k?'aria-current="page"':'')+'>'+s[0]+'</a>').join('')
+ $('outletReport').hidden=!['channel','spout',"refrain","nested","outlets","sprays","rim","fourrows"].includes(id)
+ $('lead').innerText=sections[id][1]
+ $('query').href='../index.html#reading/'+id
+ const list=id==='jupiter'?[p+'121',p+'130',...(extras[p]||[])]:sections[id][2]
+ $('variantsLabel').hidden=!list.some(k=>shots[k].items.some(m=>localTips[m.id]))
+ $('lowLabel').hidden=!changesByPage[id]
+ $('altText').textContent=changesByPage[id]||''
+ $('toggle').hidden=!list.some(k=>shots[k].items.some(m=>[121084004,121096005,121100008].includes(m.id)))
+ $('insideLabel').hidden=!list.some(k=>shots[k].items.some(m=>m.revision||m.add))
+ $('powderLabel').hidden=id!=='powder'
+ $('tipLabel').hidden=id!=='zodiac'
+ $('legLabel').hidden=!['powder','between'].includes(id)
+ $('hookLabel').hidden=!list.some(k=>shots[k].items.some(m=>hookReadings[m.id]))
+ $('shorter').hidden=!list.some(k=>shots[k].items.some(m=>m.id===43020019))
+ $('compare').innerHTML=list.map(card).join('')
+ $('extra').innerHTML=id==='slants'?'<h2>Follow the rows back to the stars</h2><p>The short intervening line stops about halfway across the page. The second long row begins a new entry.</p><a href="../venus-j/rows.png"><img alt="f107r, left margin and consecutive rows" src="../venus-j/rows.png"></a>':''
+}
+$('planet').onchange=()=>location.hash='jupiter/'+$('planet').value
+$('low').onchange=$('variants').onchange=$('tips').onchange=$('powder').onchange=$('leg').onchange=draw
+$('inside').onchange=$('hook').onchange=$('one').onchange=$('division').onchange=$('diagonal').onchange=draw
+window.onhashchange=()=>{$('low').checked=$('variants').checked=false;draw()}
+draw()
+</script>
+</html>

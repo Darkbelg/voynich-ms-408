@@ -1,0 +1,8 @@
+# The wheel test
+
+Existing studies, 90 figure locations, the strong length effect on f71v–72r, individual reader totals, f73 label inventory and open rows were known. No rotation scores, f73 length results or joint reader tests have been computed yet.
+
+1. For each closed ring rotate the sequence of indexed component counts against relative head spacings and rank the observed Pearson correlation. Count only unique wins. Also include reverse order and compare distinct ink IDs. Preserve adjacency, omit gaps with no recording.
+2. Hold out f73 as one new leaf. Average corresponding heads of two readers, use a common centre per side. Omit four figures on each open row. Assign existing figure segments by radius and angle. Document cases with several or no captions. Where counts match compare one per gap by best match to angular midpoints preserving cyclic order. Fit a common slope on f71v–72r within rings. Test on f73 conditional on ring means. Require positive association and reduced squared error against a flat baseline. Also test recovery of unique rotation.
+3. On f71v–72r closed rings use only figure traits agreed by two blind readers. For each of clothing, container, headdress and bent legs, test whether similar traits predict similar relative frequencies of known shapes or similar residual caption length after controlling for space. Compare each side and control for ring using cyclic shifts. Adjust conservatively for 16 tests. Record mixed-ring denominators.
+4. Check the original ink. A writer might fit captions to gaps or a designer might space people to fit planned captions. Do not equate any correlation with production order.

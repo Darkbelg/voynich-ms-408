@@ -1,0 +1,46 @@
+# Does the middle predict an extra cup?
+
+**I would leave “one more” untranslated.** When both sides start alike but end differently, the seven examples give four ties and three decreases. The strongest comparison worth keeping is the line **above** the wheel on f69r. It repeats the apparent opening and eventual ending of f111v with a five-position interruption. The indexed opening is clearer than its last strokes in the photograph.
+
+[Initial predictions](predictions.md) · [Fourteen locations](focal.tsv) · [Counts and controls](summary.tsv) · [Photographs, URLs and checksums](sources.tsv)
+
+## An extra group on f69r
+
+![Line above the wheel with adjacent writing](125002003.png)
+
+On [f69r](../../../images/125_69r_1006198.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006198)), 125002003–017, x665–1421 y462–567, compare the second row to [f111v](../../../images/196_111v_1006267.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006267)), [196017006–015](../venus/plates/196017006.png), x829–1269 y1056–1158. [Earlier readers](../baths/ink.md) noted the opening of f69r on two consecutive lines.
+
+* At 003 the raised bend looks detached. Two low feet share the bar. A small additional cup precedes a pocket with a descending edge. After a gap of about 54 pixels between boxes, an oval precedes tall shafts with a free left point and a narrow right eye. At 008 I see a low curve and three short slopes before a heavier final stroke. A faint top link might make the first slope the arch leg, leaving two free. I cannot resolve that link or follow the returning rim continuously. The book counts a two-slant G13 here.
+* About 22 pixels separate the box of 008 from 009. A possible small mark above a pair, two tall shafts, a small cup, a second bridge and a descending pocket occupy 009–013. The book treats these five positions as a single group under both divisions. About 58 pixels separate the last two boxes across the next gap. At 014–017 a raised hook appears connected to the left of the bridge. Two further small cups precede a descending edge. Their distinction from the foot of the final pocket is less sharp at the right.
+
+The [follow-up](follow.md) predicted **immediate** continuation after the six positions, testing a possible difference between marked and plain bars. This fails on all five free-tip examples outside the four scans used to choose the rule. In the [concordance](follow.tsv), four start plain and have no bar immediately after the middle. F69r starts marked and gives another marked pair but tall shafts follow. The predicted extra cups come one complete group late. Only after seeing this did I test [one intervening group](interrupted.md). Outside scans 125, 196 and 199 the [sole indexed example](interrupted.tsv) with the same middle and matching outer frame gives **two and two** on [f54v](../../../images/108_54v_1006181.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006181)), 108004011–023, x1216–1873 y744–867. The other 99 middles in that comparison give 22 rises, 60 ties and 17 falls. No additional free-tip example has the interruption before the middle.
+
+## When the two items differ
+
+The [earlier study](../nineteen/powder-report.md) tested identical surrounds apart from cups, accepting either direction. I excluded those identical frames and all of scans 196 and 199. The middle must be a whole oval, free-tipped tall pair and two-slant G13 in a single group. On either side require one bar with two feet, any additional consecutive cups and at least one terminating position. The bar can have a prefix. Exclude uncertain positions, other segments and non-prose rows. These are counts of strokes under working assignments. Treating them as quantities transferable to different items is a hypothesis.
+
+| Indexed neighbours | Rise by one | Equal | Fall by one | Other |
+|---|---:|---:|---:|---:|
+| Exact middle | 2 | 7 | 3 | 2 |
+| Same start through bar, subset above | 0 | 4 | 3 | 0 |
+| Looped left tip instead | 3 | 6 | 3 | 0 |
+| Other middles on the 13 scans with exact examples | 107 | 186 | 99 | 32 |
+
+The trial divisions leave the focal counts unchanged. Taking the nearest qualifying groups with other material allowed gives 11 rises by one among 49. These comparisons overlap. Equality is frequent even for other middles. A non-directional connector, ordinary word or repeated formula remains possible. An increase restricted to otherwise identical items remains open.
+
+![A decrease with a clear returning bowl](161010005.png)
+
+* [F88r](../../../images/161_88r_1037112.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1037112)), 161010002–010, x684–1188 y2102–2200. Two feet under the bare bar and one extra cup before the long pocket. About 18 pixels to the oval. The left tall tip is free, the right loop near the neighbouring tail. An arch with a right leg, two free strokes and a broad bowl returning left. About 38 pixels to another bare pair followed directly by an oval and crossed loop. Three to two. The [earlier comparison](../mixture/phrase.md) questioned a break before 002. Including 001 changes the prefix comparison.
+* [F106r](../../../images/189_106r_1006260.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006260)), [189040028–039](189040031.png), x1743–2247 y2788–2870. The first seven positions match f88r in the book. I see the extra cup touching the pocket before the middle, a free tip, two short strokes after the sloping leg and an open returning bowl. Box gaps about 40 and 20 pixels. The second bare pair leads directly into two lobes. This also gives three to two.
+* [F105r](../../../images/187_105r_1006258.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006258)), [187036001–016](187036007.png), x367–1041 y2807–2960. Three to four with a similar remainder, but a long pocket at the start on the left and an oval on the right. After the oval and free-tipped tall pair in the middle I see an arch leg and two additional strokes. At 009 a fine return rises from an angled foot projecting to the right, more like G63 than the recorded bowl. Compare the distinctly rounded rim below at 187037010. I hesitate to count this as an exact middle in the ink. The two gaps around the middle measure about 17 and 36 pixels between boxes.
+* [F107r](../../../images/191_107r_1006262.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006262)), [191031007–015](191031010.png), x744–1191 y2000–2086. Two to three. The first bare pair leads into two lobes then a pocket. The second pair has a raised hook appearing to meet the bridge, one additional cup and no two-lobed group. The middle has a dark filled right eye, free left tip near strokes from above, two short slants after the arch leg and an open returning bowl. About 31 pixels on each side.
+
+## Counts fixed by pictures
+
+The [earlier star study](../count/stars.md) tested individual numbers. Here I used its two readers’ counts to test **changes**. Five increases by one cross written spokes on [f67v](../../../images/122_67v_1006195.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006195)). Three cross writing between **large** star sets on [f68v](../../../images/124_68v_1006197.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006197)). Two occur between successive agreed compartments of oval terminals on [f69r](../../../images/125_69r_1006198.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006198)). [All locations](wheels.tsv) give no confirmed middle anywhere among the 41 designated segments, even ignoring divisions and accepting all tall tips. Two compatible unresolved windows occur at equal counts. No direction can be chosen from this absence. The writing need not enumerate the pictures. I would reopen an arithmetic interpretation if independent counts repeatedly predicted a fixed ending and the direction before reading the continuation.
+
+## Reproduction
+
+Run `sha256sum --check *.sha256`, then `python3 -B check.py`, `python3 -B follow.py`, `python3 -B interrupted.py` and `python3 -B details.py` here. [Sources](sources.tsv) use the existing Yale colour ledger. [Inputs](inputs.tsv) include the picture count tables. [All qualifying comparisons and relevant controls](pairs.tsv), [excluded candidate middles](outside-test.tsv) and [lossless regions](details.tsv) preserve inventory addresses. The summary includes all eligible tall-tip controls. For other middles the comparison uses only scans containing an eligible focal middle under each rule.
+
+I used [corpus.py](../corpus.py) with whole G13, unpooled variants, split parts and joined locations once. Aliases, uncertainties and original components remain in the [book data](../../reading-book/readings.js) and [locations](../../dictionary/10-review/visual/symbols/current/locations.tsv). For the photographic checks I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and [late key](../../parallel/review/late-guide/key.png) from the start. I knew the index matches before inspecting the photographs. No book changes.

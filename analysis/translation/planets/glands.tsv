@@ -1,0 +1,21 @@
+query	mode	tip	large	anchors	sectors	sample	documented	hits	shared	plants	p	adjusted
+G75 G3 G87	index	any	3		Venus 10	44	1	1	0		1	1.0
+G75 G3 G87	trial	any	2		Venus 10	44	1	0	0		1	1.0
+G75 G3 G87	opening	any	43	H040	Venus Mercury Moon 10	44	1	14	1	28	0.45454545454545453	1.0
+G75 G3 G87	window	any	77	H040 F150	Venus Mercury Moon 10	44	1	26	1	28	0.6363636363636364	1.0
+G75 G3	index	any	2			44	1	0	0		1	1.0
+G75 G3	trial	any	0			44	1	0	0		1	1.0
+G75 G3	opening	any	114	H004 H040 F150 F173	4 Venus Mercury Moon 9 10	44	1	37	1	28	1	1.0
+G75 G3	window	any	126	H004 H040 F150 F173	4 Venus Mercury Moon 9 10	44	1	42	1	28	1	1.0
+G3 G87	index	any	2	F173		44	1	0	0		1	1.0
+G3 G87	trial	any	2	F173		44	1	0	0		1	1.0
+G3 G87	opening	any	93	F150 F173	Venus	44	1	29	0		1	1.0
+G3 G87	window	any	119	H004 H040 F150 F173	Saturn Venus Mercury Moon 9 10 Mars 12	44	1	40	1	28	0.8181818181818182	1.0
+G75 G3 G87 G13	index	any	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	trial	any	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	opening	any	1		Moon	44	1	0	0		1	
+G75 G3 G87 G13	window	any	1		Moon	44	1	0	0		1	
+G75 G3 G87 G64 G75	index	any	4		Mercury	44	1	3	0		1	
+G75 G3 G87 G64 G75	trial	any	4		Mercury	44	1	3	0		1	
+G75 G3 G87 G64 G75	opening	any	4		Mercury	44	1	3	0		1	
+G75 G3 G87 G64 G75	window	any	12		Mercury	44	1	6	0		1	

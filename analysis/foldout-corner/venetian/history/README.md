@@ -1,0 +1,28 @@
+# Who has tried medieval abbreviations?
+
+The general comparison is at least as old as the 1940s. I found a proposal for the exact group on the right, a Latin abbreviation proposal elsewhere on the foldout, and a discussion of Michael of Rhodes's handwriting. None establishes a Venetian reading of the writing flanking the little circle.
+
+## The earlier chart
+
+Mary E. D'Imperio's *The Voynich Manuscript: An Elegant Enigma* (1978) treats the diagram and the handwriting separately.
+
+- On [p. 21, §3.3.6](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo58694/pdf/GOVPUB-D-PURL-gpo58694.pdf#page=27) ([offline](../../originals/dimperio.pdf#page=27), [page](views/dimperio-27.png)) she discusses the tiny circle with three rings and questions Brumbaugh’s clock identification on geometric grounds.
+- On [p. 23, §4.1.2](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo58694/pdf/GOVPUB-D-PURL-gpo58694.pdf#page=29) ([offline](../../originals/dimperio.pdf#page=29), [page](views/dimperio-29.png)) she credits Petersen and Feely with investigating abbreviation parallels. She also recounts a comparison with ornamental extensions of tall letters on the first line of a manuscript. Decoration could account for some resemblances.
+- On [pp. 35–36, §5.2](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo58694/pdf/GOVPUB-D-PURL-gpo58694.pdf#page=40) ([offline](../../originals/dimperio.pdf#page=40), [p. 35](views/dimperio-40.png), [p. 36](views/dimperio-41.png)) she describes Joseph Martin Feely's 1943 attempt at abbreviated Latin on f78r and the objections to his expansions. This chronology relies on her account. I did not consult Feely's original book.
+- [Figure 17, p. 95](https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo58694/pdf/GOVPUB-D-PURL-gpo58694.pdf#page=97) ([offline](../../originals/dimperio.pdf#page=97), [whole page](views/dimperio-97.png)) is her selection of lookalikes from Cappelli. The bottom left row gives a 9-shaped example with several Latin readings. This illustrates ambiguity. It does not identify the raised curl beside this circle.
+
+![D’Imperio’s comparison chart, figure 17](views/figure17.png)
+
+## How close did the comparisons come?
+
+- **Same foldout, different inscription.** Juergen Wastl and Danielle Feger, [*The Rosette Map*, p. 11](https://pfigshare-u-files.s3.amazonaws.com/3132749/VM408folio86vTheRosetteMapElementsofaMappamundiandamapoftheElements.pdf#page=11) ([2014 PDF](originals/rosette.pdf#page=11), [page](views/rosette-p11.png)), suggest an abbreviated Latin reading by a group of pipes they associate with the Nile. They explicitly borrow from Feely and Cappelli. Their interpretation of the picture feeds into their choice of words.
+- **Same right-hand group.** Ruby Novačna's [2019 post](https://readingvoynich.wordpress.com/2019/10/14/oteoly-eva/) ([offline](corner/originals/oteoly.html), lines 271–291, [marked detail](corner/originals/boussole-1.jpg)) explores Latin and Greek from a group she treats as one word. Whether the first oval belongs with the group remains open. See [the independent inspection](../reader.md) at (1309,6371) in [Yale 1006231](https://collections.library.yale.edu/download/tiff/1006231) ([offline TIFF](../../../../images/158_85v_and_86r_foldout_1006231.tif), [detail](../../views/labels.png)).
+- **Same writer used for comparison.** D. N. O'Donovan's [2024 discussion of merchant handwriting](https://voynichrevisionist.com/2024/07/21/image-and-context-the-critical-years-1350-1440-pt-4-4-the-merchants-hand/) ([offline](corner/originals/merchant.html), lines 730–750, 776–792 and 838–850) illustrates [Michael of Rhodes's handwriting](corner/originals/merchant-788.gif) in a discussion including f17r marginalia. The [separate review](corner/README.md) records how these posts were located.
+- **Alternative forms within the manuscript.** Lisa Fagin Davis, [*Voynich Paleography*, §5.1](https://ceur-ws.org/Vol-3313/keynote2.pdf#page=7) ([offline](originals/davis-2022.pdf#page=7), [p. 7](views/davis-p7.png), [p. 8](views/davis-p8.png)), proposes that two tall forms can stand for longer sequences because of their distribution. This depends on how the transcription groups strokes. It supplies no language or word value for the small circle.
+- **An omitted nasal.** [Bouchard’s study](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-abreviations-scribes/RAPPORT.md#L3-L31) ([offline](../../../bouchard-overlap/originals/research/2026-11-18-abreviations-scribes/RAPPORT.md), lines 3–10 and 18–31) tested two conventions from French and English writing on f2r and f2v. Two AI readers flagged the same arc on f2r, line 10. Neither could identify the missing letter. This comparison concerns other pages and hands.
+
+## What changes
+
+I gave the missing *n* too much weight. On Michael's [93a](https://brunelleschi.imss.fi.it/michaelofrhodes/manuscript/images/093a_o.jpg) ([offline](../originals/093a_o.jpg), near (644,123) and (487,742)), the evidence is the same title for the same person twice in a familiar phrase, with an explicit n in one instance. On the [foldout comparison](../views/venetian.png) we have only the placement of a much narrower curl at (985,6645), beside a separate-looking dash. Without a comparable alternation in the Voynich writing, the analogy gives no recoverable letter.
+
+[Source register](sources.csv) · [Web pages and supporting images](corner/sources.csv). The PDF page images are Poppler renders. The chart detail is cropped from PDF page 97 rendered at a long side of 1340 pixels, x165 y278 width830 height931. The isolated row is x181 y921 width407 height123.

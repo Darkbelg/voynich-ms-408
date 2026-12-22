@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Single gaps · Voynich MS 408</title>
+  <link rel="stylesheet" href="../../font/forms.css">
+  <link rel="stylesheet" href="review.css">
+  <script defer src="candidates.js"></script>
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../index.html" title="Back to the visual book">Voynich <span>MS 408</span></a>
+    <div class="progress"><progress id="progress" value="0" max="112"></progress><span id="tally"></span></div>
+    <button id="export" disabled>Export choices ↓</button>
+  </header>
+  <main>
+    <nav aria-label="Candidates">
+      <div>
+        <h1>Single gaps</h1>
+        <span class="sub">One open location per sequence</span>
+      </div>
+      <div class="steps">
+        <button id="prev" title="Previous candidate (←)" aria-label="Previous candidate">←</button>
+        <select id="jump" aria-label="Choose candidate"></select>
+        <button id="next" title="Next candidate (→)" aria-label="Next candidate">→</button>
+        <button id="unseen">Next unreviewed</button>
+      </div>
+    </nav>
+    <div class="layout">
+      <section class="study" aria-label="Yale photograph">
+        <div class="row heading">
+          <h2 id="folio"></h2>
+          <button id="copy" title="Copy ink number"></button>
+          <a id="open" target="_blank" rel="noopener">View in book ↗</a>
+        </div>
+        <div id="photos">
+          <div class="pair">
+            <div class="image"><canvas id="detail" aria-label="Enlarged ink in its original orientation"></canvas></div>
+            <div class="image page"><canvas id="map" aria-label="Position on the leaf"></canvas></div>
+          </div>
+          <div class="row caption">
+            <h3>In context</h3>
+            <span id="angle"></span>
+            <label><input id="bounds" type="checkbox" checked> Show bounds</label>
+            <button id="rotate" aria-pressed="false">Turn 180°</button>
+          </div>
+          <div class="image strip"><canvas id="line" aria-label="Adjacent writing with pointers above and below the target"></canvas></div>
+          <div id="signs" role="group" aria-label="Visual book signs under the corresponding ink"></div>
+        </div>
+        <div class="row keyhead">
+          <h3>Sign key</h3>
+          <span>Pick a sample to fill in your reading.</span>
+          <label><input id="append" type="checkbox"> Add parts</label>
+        </div>
+        <div id="key" role="group" aria-label="Choose from the illustrated sign guide"></div>
+        <div id="hint"></div>
+        <p id="photoState" role="status"></p>
+        <div class="row sources">
+          <a id="yale" target="_blank" rel="noopener">Yale colour scan ↗</a>
+          <a id="original" target="_blank" rel="noopener">Local TIFF</a>
+          <span id="coord"></span>
+          <span id="run"></span>
+        </div>
+      </section>
+      <section class="review" aria-label="Review this location">
+        <div class="row heading">
+          <h2>Compare outlines</h2>
+          <button id="reveal" aria-expanded="false" aria-controls="comparison">Show readings</button>
+        </div>
+        <p id="intro">The orange <strong>?</strong> marks the gap. Compare the ink with the sign key below the strip. Reveal the two readings when you’re ready.</p>
+        <div id="comparison" hidden>
+          <div class="row"><strong id="proposal"></strong><span id="confidence"></span></div>
+          <p id="reason"></p>
+          <div class="row refhead"><h3>Guide examples</h3><select id="more" aria-label="Choose another group"></select></div>
+          <div id="examples"></div>
+          <div id="definition"></div>
+          <details id="test"><summary>What to check</summary><p></p></details>
+          <details id="reports"><summary>Both readers’ notes</summary><div id="notes"></div></details>
+        </div>
+        <form id="form">
+          <div class="row">
+            <h2>Your reading</h2>
+            <button id="accept" type="button" hidden></button>
+          </div>
+          <div class="fields">
+            <select id="decision" aria-label="Decision">
+              <option value="">Choose…</option>
+              <option value="Group">Assign group</option>
+              <option value="Open">Keep open</option>
+              <option value="Partly unreadable">Partly unreadable</option>
+              <option value="Unreadable">Unreadable</option>
+              <option value="Uncertain mark">Uncertain mark</option>
+              <option value="Not writing">Not writing</option>
+              <option value="Duplicate">Duplicate</option>
+            </select>
+            <input id="reading" placeholder="G number or parts" autocomplete="off" aria-label="Group number or parts">
+          </div>
+          <div id="picked" aria-label="Signs in your draft" role="group" hidden></div>
+          <textarea id="note" rows="2" placeholder="Optional note, alternative or other ink number" aria-label="Note"></textarea>
+          <div class="row buttons">
+            <button type="button" id="skip">Skip</button>
+            <button type="submit" class="primary" id="save">Save and next →</button>
+          </div>
+          <p id="feedback" role="status"></p>
+          <p class="fine">Choices stay in this browser. Export them to share or back them up. The visual book stays unchanged.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

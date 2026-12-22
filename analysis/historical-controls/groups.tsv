@@ -1,0 +1,67 @@
+reader	id	line	reading	base	expected	observed	status	expansion	flag	bodies
+one	01	A1	Ordo	Ordo	4	4	aligned	0	0	6c@207.5 5a@234 6d@251.5 6a@264.5
+one	02	A1	mute	mute	4	5	long	0	0	9a@297 5a@317 5d@326 21a@335.5 7c@347.5
+one	03	A1	mag(n)e	mage	-	4	raised	1	1	9a@379.5 22a@395 23a@405.5 24b!@420
+one	04	A1	d(omi)ni	dni	3	3	aligned	1	1	12a@446 2b!@461.5 5a@475
+one	05	A1	(et)	*	1	1	symbol	1	0	14a@504
+one	06	A1	mute	mute	4	5	long	0	0	9a@531.5 5a@549 5d@558 21a@565.5 7d@574
+one	07	A1	p(ar)ve	pve	3	4	long	1	0	4c@603.5 5a@616.5 5a@626 7d@637
+one	08	A1	co(mun)is	cois	4	4	aligned	1	1	7e@662 6d@672.5 2a@683 6e!@696
+one	09	A1	(et)	*	1	1	symbol	1	0	14d@724.5
+one	10	A1	rivadegi	rivadegi	8	8	aligned	0	0	25a@752.5 5a@770.5 23a@781 5d@790.5 12a@802 7e@815.5 26a@827 5c@836.5
+one	11	A2	Ayo	Ayo	3	3	aligned	0	0	27a@182.5 28a@210.5 7b@225.5
+one	12	A2	p(ro)	p	1	1	aligned	1	1	4d!@253
+one	13	A2	muta	muta	4	5	long	0	0	9a@283.5 5a@301.5 5a@311 21a@320.5 16a@330.5
+one	14	A2	mag(n)a	maga	-	3	raised	1	1	9a@361.5 23b@385 24b!@400
+one	15	A2	d(omi)ni	dni	3	3	aligned	1	1	12a@426.5 2b!@441.5 5a@454.5
+one	16	A2	p(ro)	p	1	1	aligned	1	1	4e!@482
+one	17	A2	int(r)oitu	intoitu	-	6	raised	1	1	29a@501 2a@518.5 21c!@535.5 5c@547 2c@559.5 5a@574
+one	18	A2	d(e)	d	1	1	aligned	1	1	12b!@593
+one	19	B1	Item	?	-	3	uncertain	?	0	1a@25.5 2b@41.5 3b@57.5
+one	20	B1	die	die	3	2	short	-	0	4a@73 3c@91
+one	21	B1	bratwürst	bratwürst	9	8	short	-	1	5a@110.5 6a@122 2a@134.5 7a@150 8a@172.5 8b!@198 7b@215 10a@234.5
+one	22	B1	söllend	söllend	7	7	aligned	-	0	11a@258.5 12a@272.5 5b@283.5 3a@293 3d@301 6a@310 9a@322
+one	23	B1	sy	sy	2	2	aligned	-	0	10b@338.5 19a@351.5
+one	24	B1	machen	machen	6	6	aligned	-	0	14a@381.5 2c@406 20a@420 15a@434 3a@450.5 16a@464.5
+one	25	B1	von	von	3	3	aligned	-	0	17a@492 2d@507.5 16a@521
+one	26	B1	schwininenn	?	-	10	uncertain	?	1	21a@542 2e@553.5 15b@566 6b@580.5 2d@592.5 14b!@614 8c@642.5 3a@665 6c@680 16b@700
+one	27	B2	braten	braten	6	6	aligned	-	0	5c@36.5 6a@50.5 2a@63.5 7b@77.5 3a@90.5 16c@106
+one	28	B2	unnd	unnd	4	3	short	-	0	17b@145 22a@179.5 9a@207
+one	29	B2	darunder	darunder	8	6	short	-	0	4b@225.5 2c@242 23a@276.5 9b@309 2f@323 7c@338
+one	30	B2	hacken	hacken	6	7	long	-	0	6d@357.5 24a@372 2a@387.5 20a@403 25a@416 3d@429.5 16a@443.5
+one	31	B2	guot	?	-	3	uncertain	?	0	26a@467.5 6b@487 7a@503.5
+one	32	B2	kalbelen	kalbelen	8	8	aligned	-	0	25b@523 2a@541.5 5b@555.5 5d@566.5 2d@578.5 5a@590 3a@601.5 16a@615
+one	33	B2	unnd	unnd	4	3	short	-	0	17c@646.5 22b@677.5 9a@703.5
+two	01	A1	Ordo	Ordo	4	4	aligned	0	0	6c@207.5 5a@234 6d@252 6a@265.5
+two	02	A1	mute	mute	4	4	aligned	0	0	10a@297.5 5a@317.5 5a@326 24a@342
+two	03	A1	mag(n)e	mage	-	3	raised	1	1	10a@380 5c@405 11c!@416.5
+two	04	A1	d(omi)ni	dni	3	3	aligned	1	1	14a@446.5 2b!@461.5 5a@475
+two	05	A1	(et)	*	1	1	symbol	1	0	25a@504.5
+two	06	A1	mute	mute	4	4	aligned	0	0	10a@532 5a@549.5 5a@558 24b@570.5
+two	07	A1	p(ar)ve	pve	3	4	long	1	0	4c@602.5 5b@617 5a@626.5 7c@637
+two	08	A1	co(mun)is	cois	4	3	short	1	1	7d@665 2c@680.5 6e!@696
+two	09	A1	(et)	*	1	1	symbol	1	0	25b@724.5
+two	10	A1	rivadegi	rivadegi	8	7	short	0	0	26a@752 5b@771 5c@781 8a@791.5 14a@802 7d@816 27a@829.5
+two	11	A2	Ayo	Ayo	3	3	aligned	0	0	28a@183 29a@209 7e@225
+two	12	A2	p(ro)	p	1	1	aligned	1	1	4d!@244.5
+two	13	A2	muta	muta	4	4	aligned	0	0	10a@283.5 5a@301.5 5a@311 24c@326
+two	14	A2	mag(n)a	maga	-	3	raised	1	1	10a@361 5d@385.5 11c!@398.5
+two	15	A2	d(omi)ni	dni	3	3	aligned	1	1	14a@426.5 2b!@441.5 5a@454.5
+two	16	A2	p(ro)	p	1	1	aligned	1	1	4d!@473
+two	17	A2	int(r)oitu	intoitu	-	6	raised	1	1	30a@500.5 2a@518 31b!@535.5 5a@547 2d@560.5 5a@574
+two	18	A2	d(e)	d	1	2	long	1	0	14a@593 15a@601.5
+two	19	B1	Item	?	-	3	uncertain	?	0	1a@25.5 2a@41.5 3b@57.5
+two	20	B1	die	die	3	2	short	-	0	4a@73 3c@91
+two	21	B1	bratwürst	bratwürst	9	8	short	-	1	5a@110.5 6a@122.5 7a@135.5 8a@150.5 9a@172.5 10b!@199 11a@215.5 8b@234.5
+two	22	B1	söllend	söllend	7	7	aligned	-	0	12a@259 5b@273.5 5c@284.5 3a@293.5 11b@301.5 6a@311 13a@323
+two	23	B1	sy	sy	2	2	aligned	-	0	14a@347.5 15a@351.5
+two	24	B1	machen	machen	6	6	aligned	-	0	9b@380.5 7a@403.5 3d@418.5 16a@433.5 3e@451 10a@464.5
+two	25	B1	von	von	3	3	aligned	-	0	17a@491.5 7a@506.5 10a@520.5
+two	26	B1	schwininenn	?	-	10	uncertain	?	1	18a@543 19a@554.5 16b@566.5 6a@580.5 7a@593 10c!@609.5 20a@637.5 3a@665 10d@680 10e@700
+two	27	B2	braten	braten	6	6	aligned	-	0	21a@34 6a@49.5 7a@64 8c@78 3a@92 10a@106.5
+two	28	B2	unnd	unnd	4	3	short	-	0	17b@145 20b@179 13a@206
+two	29	B2	darunder	darunder	8	6	short	-	0	4b@226 7b@242.5 22a@277.5 13b@310 7c@323 11c@337.5
+two	30	B2	hacken	hacken	6	6	aligned	-	1	23b!@364.5 7d@388 3d@403 21b@416 11d@430 10a@443
+two	31	B2	guot	?	-	3	uncertain	?	0	23a@465.5 10f@484.5 8a@503.5
+two	32	B2	kalbelen	kalbelen	8	8	aligned	-	0	21c@522.5 7b@540.5 5d@555.5 5a@566 7a@577 5c@589 3a@601 10a@614
+two	33	B2	unnd	unnd	4	3	short	-	0	17b@646.5 20b@678 13a@704

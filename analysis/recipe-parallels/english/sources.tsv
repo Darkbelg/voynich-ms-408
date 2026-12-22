@@ -1,0 +1,7 @@
+local_path	original_url	author_institution	retrieved	version_or_id	sha256	note
+missing	https://pmc.ncbi.nlm.nih.gov/articles/PMC7018648/	NCBI PMC	2026-12-20	PMC7018648		Challenge page, no article HTML. Full paper saved from Warwick.
+missing	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7018648/fullTextXML	Europe PMC	2026-12-20	PMC7018648		HTTP 503. Full article PDF available locally.
+originals/pmc-index.xml	https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7018648	NCBI PMC	2026-12-20	PMC7018648.1	2e6b80a963fd322f3cfdaf6548295b7d734b0753804b69b5ca50b3145924303a	Public file listing for Data Set S1.
+missing	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7018648/supplementaryFiles	Europe PMC	2026-12-20	PMC7018648		HTTP 503. Historical Data Set S1 saved directly from PMC.
+originals/connelly.pdf	https://wrap.warwick.ac.uk/id/eprint/133224/1/WRAP-data-mining-medieval-medical-text-patterns-biological-agents-Harrison-2020.pdf	Erin Connelly, Charo I. del Genio, Freya Harrison	2026-12-20	mBio 11 e03136-19, DOI 10.1128/mBio.03136-19, 2020	7e30ed40d9b04f332b839c1cf23afdd0daad77a8232fa7e10208936218dd8851	Published PDF with figures, CC BY 4.0
+originals/ingredients.pdf	https://pmc-oa-opendata.s3.amazonaws.com/PMC7018648.1/mBio.03136-19-sd001.pdf	Erin Connelly, Charo I. del Genio, Freya Harrison	2026-12-20	Data Set S1, PMC7018648.1, PDF last modified 2019-11-27	a678961c6f58fe1dbc84660efb0103857071269c6aa311d7b2d0aace7ab63a5e	Full normalized ingredient list, CC BY 4.0

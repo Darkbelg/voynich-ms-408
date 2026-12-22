@@ -1,0 +1,34 @@
+id	line	left	right	print	base	centres	expansion	scope	comment
+01	A1	180	277	Ordo	Ordo	208 236 251 265	0	main	Opening capital is distinct.
+02	A1	277	361	mute	mute	298 321 335 347	0	main	First of two on this row.
+03	A1	361	433	mag(n)e	mage	379 401 416 421	1	raised	Last small form above g. Printed n supplied, e may be part of a single complex.
+04	A1	433	494	d(omi)ni	dni	446 461 475	1	main	Arch above end.
+05	A1	494	515	(et)	*	505	1	symbol	One isolated sign.
+06	A1	515	590	mute	mute	531 552 564 575	0	main	Second.
+07	A1	590	648	p(ar)ve	pve	601 620 637	1	main	Abbreviation may be hard to distinguish at this scale.
+08	A1	648	710	co(mun)is	cois	662 673 684 696	1	main	High arc over right part.
+09	A1	710	736	(et)	*	725	1	symbol	One isolated sign.
+10	A1	736	850	rivadegi	rivadegi	754 770 778 789 802 815 826 835	0	main	Internal divisions close.
+11	A2	155	235	Ayo	Ayo	185 211 225	0	main	Printed y.
+12	A2	235	265	p(ro)	p	253	1	main	Drop extends down-left.
+13	A2	265	342	muta	muta	283 305 319 330	0	main	Joined ending.
+14	A2	342	417	mag(n)a	maga	359 383 398 397	1	raised	Small high form. Same caveat as above.
+15	A2	417	458	d(omi)ni	dni	426 442 455	1	main	Arch above end.
+16	A2	458	491	p(ro)	p	479	1	main	Low angled stroke.
+17	A2	491	582	int(r)oitu	intoitu	504 518 535 546 550 557 572	1	raised	High form above t. Printed r supplied. Uncertain local cuts.
+18	A2	582	610	d(e)	d	595	1	main	Small high neighbour.
+19	B1	0	62	Item	?	-	?	uncertain	Opening complex. Possibly shortened, final m unsafe.
+20	B1	62	100	die	die	71 80 91	-	main	Dot.
+21	B1	100	249	bratwürst	bratwürst	110 121 133 148 169 195 208 218 231	-	main	Retain printed umlaut as a single vowel. Curved high mark.
+22	B1	249	331	söllend	söllend	254 263 273 284 293 307 322	-	main	Printed umlaut. Long downstroke meets next line.
+23	B1	331	363	sy	sy	339 352	-	main	Cross-line contact.
+24	B1	363	478	machen	machen	380 404 419 434 452 466	-	main	Close ch.
+25	B1	478	532	von	von	492 505 520	-	main	v follows teaching transcription.
+26	B1	532	738	schwininenn	?	-	?	uncertain	Run and high stroke. No supplied expansion boundary.
+27	B2	0	128	braten	braten	35 48 62 76 90 104	-	main	Slash near 123 excluded.
+28	B2	128	216	unnd	unnd	144 164 187 207	-	main	First u looks v-like. Middle run.
+29	B2	216	348	darunder	darunder	225 238 253 267 289 309 322 338	-	main	First row descenders cross.
+30	B2	348	454	hacken	hacken	364 386 404 416 430 444	-	main	Joined ck.
+31	B2	454	512	guot	?	-	?	uncertain	Position of o vs raised stroke unsafe.
+32	B2	512	628	kalbelen	kalbelen	523 540 555 566 578 590 600 615	-	main	Slash near 631 excluded.
+33	B2	628	738	unnd	unnd	646 664 686 705	-	main	Second. Same u convention.

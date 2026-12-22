@@ -1,0 +1,80 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+175	17511501	175115002	target	?	G87+[G7]	[G3]	different	-
+175	17511501	175115003	target	?	[G296]	G296	tentative match	-
+175	17511501	175115004	control	G63	G63	G63	firm match	1
+175	17511501	175115006	target	?	?	?	both open	-
+175	17512401	175124001	target	?	G3	[G3]	tentative match	-
+175	17512401	175124002	target	?	[G5]	[G296]	different	-
+175	17512401	175124003	target	?	[G5]	[G5]	tentative match	-
+175	17512401	175124005	target	?	[G54]	[G87]	different	-
+175	17512401	175124007	target	?	[G64]	[G64]	tentative match	-
+175	17513301	175133001	target	?	[G57]	[G75]	different	-
+175	17513301	175133002	target	?	[G3]	[G3]	tentative match	-
+176	17610101	176101005	control	G57	?	[G57]	different	0
+176	17610101	176101006	target	?	[G799]	[G799]	tentative match	-
+176	17610101	176101007	target	?	?	[G87]	different	-
+176	17610201	176102003	control	G57	[G57]	[G87]	different	0
+176	17610201	176102004	target	?	?	[G54]	different	-
+176	17610201	176102005	target	?	[G63]	[G64]	different	-
+176	17610201	176102006	target	?	[G87]	[G87]	tentative match	-
+176	17610201	176102007	target	?	[G64]	[G64]	tentative match	-
+176	17610201	176102008	target	?	[G75]	[G75]	tentative match	-
+176	17610301	176103002	target	?	[G57]	[G57]	tentative match	-
+176	17610301	176103003	target	?	[G63]	[G63]	tentative match	-
+176	17610301	176103007	target	?	[G54]	[G54]	tentative match	-
+176	17610401	176104002	target	?	[G5]	[G5]	tentative match	-
+176	17610401	176104005	target	?	[G63]	[G63]	tentative match	-
+177	17710801	177108002	target	?	[G63]	[G63]	tentative match	-
+177	17710801	177108003	control	G57	G57	G57	firm match	1
+177	17710801	177108004	control	G63	G63	G63	firm match	1
+180	18011201	180112001	control	G64	G64	[G64]	tentative match	1
+180	18011201	180112002	target	?	[G57]	[G57]	tentative match	-
+180	18011201	180112003	target	?	[G8]	[G8]	tentative match	-
+180	18011201	180112004	target	?	?	?	both open	-
+180	18011201	180112005	target	?	?	[G8]	different	-
+180	18011301	180113001	control	G87	G87	G87	firm match	1
+180	18011301	180113002	target	?	?	[G3]	different	-
+180	18011301	180113003	control	G87	[G296]	[G296]	tentative match	0
+180	18011301	180113004	target	?	G296	[G63]	different	-
+180	18011301	180113007	control	G75	G75	G75	firm match	1
+180	18011401	180114001	target	?	[G64]	[G64]	tentative match	-
+180	18011401	180114002	target	?	?	?	both open	-
+180	18011401	180114003	target	?	?	?	both open	-
+180	18011401	180114004	target	?	[G8]	?	different	-
+180	18011401	180114005	target	?	[G87]+[G5]	[G87]+G5	tentative match	-
+180	18011401	180114006	target	?	[G5]	G296	different	-
+180	18011601	180116001	target	?	?	?	both open	-
+180	18011601	180116002	target	?	[G296]	?	different	-
+180	18011601	180116003	target	?	[G64]	[G64]	tentative match	-
+180	18011601	180116004	target	?	?	?	both open	-
+180	18011601	180116005	target	?	?	[G8]	different	-
+180	18011601	180116006	target	?	[G64]	[G64]	tentative match	-
+180	18011701	180117001	target	?	?	?	both open	-
+180	18011701	180117002	target	?	[G3]	[G3]	tentative match	-
+180	18011701	180117003	target	?	?	?	both open	-
+180	18011701	180117004	target	?	[G64]	?	different	-
+180	18011701	180117005	target	?	?	?	both open	-
+180	18011701	180117006	target	?	[G8]	[G87]	different	-
+180	18011701	180117007	target	?	?	[G8]	different	-
+180	18011701	180117008	target	?	?	?	both open	-
+180	18011801	180118001	target	?	[G87]	[G87]	tentative match	-
+180	18011801	180118002	target	?	G87	G87	firm match	-
+180	18011801	180118003	target	?	[G8]	[G8]	tentative match	-
+180	18011801	180118004	target	?	[G3]	[G3]	tentative match	-
+180	18011801	180118005	target	?	[G57]	[G87]	different	-
+180	18011801	180118006	target	?	[G54]	[G63]	different	-
+180	18011801	180118007	target	?	?	[G87]	different	-
+180	18011801	180118008	target	?	[G75]	G75	tentative match	-
+180	18011901	180119001	target	?	[G87]	[G87]	tentative match	-
+180	18011901	180119002	target	?	?	[G296]	different	-
+180	18011901	180119003	target	?	[G2]	?	different	-
+180	18011901	180119004	target	?	[G87]	[G87]	tentative match	-
+180	18011901	180119005	target	?	?	[G63]	different	-
+180	18011901	180119006	target	?	?	?	both open	-
+180	18011901	180119007	target	?	?	?	both open	-
+180	18011901	180119008	target	?	?	[G54]	different	-
+180	18012001	180120001	target	?	[G63]	[G63]	tentative match	-
+180	18012001	180120002	target	?	?	[G87]	different	-
+180	18012001	180120003	target	?	?	[G8]+[G8]	different	-
+180	18012001	180120004	target	?	[G64]	[G64]	tentative match	-
+180	18012001	180120005	target	?	?	[G2]	different	-

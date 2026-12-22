@@ -1,0 +1,113 @@
+mode	name	form	field	history	tagged	found	positives	units	background	other_units	test_pages	other_pages	direction	p	adjusted	f94v	cyclamen	buttercup
+index	right	G2 G296 G87 G64 G75	whole	after_birth	H072 H132		0	206	4	4063	2	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	whole	ointment	H032 H037 H047 H049 H122		0	378	4	4063	5	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	whole	swollen_uncertain	H056		0	94	4	4063	1	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	whole	either	H032 H037 H047 H049 H072 H122 H132		0	584	4	4063	7	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	edge	after_birth	H072 H132		0	206	10	4063	2	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	edge	ointment	H032 H037 H047 H049 H122		0	378	10	4063	5	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	edge	swollen_uncertain	H056		0	94	10	4063	1	47	0	1.0	1.0	0	1	0
+index	right	G2 G296 G87 G64 G75	edge	either	H032 H037 H047 H049 H072 H122 H132		0	584	10	4063	7	47	0	1.0	1.0	0	1	0
+index	both-first2	G2 G296	whole	after_birth	H072 H132		0	206	0	4063	2	47	0	1.0	1.0	0	0	0
+index	both-first2	G2 G296	whole	ointment	H032 H037 H047 H049 H122		0	378	0	4063	5	47	0	1.0	1.0	0	0	0
+index	both-first2	G2 G296	whole	swollen_uncertain	H056		0	94	0	4063	1	47	0	1.0	1.0	0	0	0
+index	both-first2	G2 G296	whole	either	H032 H037 H047 H049 H072 H122 H132		0	584	0	4063	7	47	0	1.0	1.0	0	0	0
+index	both-first2	G2 G296	edge	after_birth	H072 H132	H072 H132	6	206	185	4063	2	47	0	0.6632653061224489	1.0	4	14	7
+index	both-first2	G2 G296	edge	ointment	H032 H037 H047 H049 H122	H032 H037 H049 H122	20	378	185	4063	5	47	1	0.7579831932773109	1.0	4	14	7
+index	both-first2	G2 G296	edge	swollen_uncertain	H056	H056	2	94	185	4063	1	47	0	0.8125	1.0	4	14	7
+index	both-first2	G2 G296	edge	either	H032 H037 H047 H049 H072 H122 H132	H032 H037 H049 H072 H122 H132	26	584	185	4063	7	47	0	0.6149674964325352	1.0	4	14	7
+index	right-last2	G64 G75	whole	after_birth	H072 H132	H072	1	206	59	4063	2	47	0	0.8214285714285714	1.0	1	2	2
+index	right-last2	G64 G75	whole	ointment	H032 H037 H047 H049 H122	H032 H037	3	378	59	4063	5	47	0	0.8882460676578323	1.0	1	2	2
+index	right-last2	G64 G75	whole	swollen_uncertain	H056	H056	1	94	59	4063	1	47	0	0.5833333333333334	1.0	1	2	2
+index	right-last2	G64 G75	whole	either	H032 H037 H047 H049 H072 H122 H132	H032 H037 H072	4	584	59	4063	7	47	0	0.8708461226774212	1.0	1	2	2
+index	right-last2	G64 G75	edge	after_birth	H072 H132	H072 H132	34	206	364	4063	2	47	1	0.8801020408163265	1.0	22	5	24
+index	right-last2	G64 G75	edge	ointment	H032 H037 H047 H049 H122	H032 H037 H049 H122	45	378	364	4063	5	47	1	0.958315633945886	1.0	22	5	24
+index	right-last2	G64 G75	edge	swollen_uncertain	H056	H056	6	94	364	4063	1	47	0	0.9375	1.0	22	5	24
+index	right-last2	G64 G75	edge	either	H032 H037 H047 H049 H072 H122 H132	H032 H037 H049 H072 H122 H132	79	584	364	4063	7	47	1	0.9229061726287031	1.0	22	5	24
+index	right-first3	G2 G296 G87	whole	after_birth	H072 H132		0	206	3	4063	2	47	0	1.0	1.0	0	0	0
+index	right-first3	G2 G296 G87	whole	ointment	H032 H037 H047 H049 H122	H122	2	378	3	4063	5	47	1	0.34115800166220334	1.0	0	0	0
+index	right-first3	G2 G296 G87	whole	swollen_uncertain	H056		0	94	3	4063	1	47	0	1.0	1.0	0	0	0
+index	right-first3	G2 G296 G87	whole	either	H032 H037 H047 H049 H072 H122 H132	H122	2	584	3	4063	7	47	1	0.4360017833935703	1.0	0	0	0
+index	right-first3	G2 G296 G87	edge	after_birth	H072 H132	H072	1	206	54	4063	2	47	0	0.7653061224489796	1.0	0	9	0
+index	right-first3	G2 G296 G87	edge	ointment	H032 H037 H047 H049 H122	H037 H122	5	378	54	4063	5	47	0	0.8251300520208084	1.0	0	9	0
+index	right-first3	G2 G296 G87	edge	swollen_uncertain	H056		0	94	54	4063	1	47	0	1.0	1.0	0	9	0
+index	right-first3	G2 G296 G87	edge	either	H032 H037 H047 H049 H072 H122 H132	H037 H072 H122	6	584	54	4063	7	47	0	0.7898565086411923	1.0	0	9	0
+index	right-last3	G87 G64 G75	whole	after_birth	H072 H132	H072 H132	2	206	3	4063	2	47	1	0.008503401360544218	0.9523809523809524	0	0	0
+index	right-last3	G87 G64 G75	whole	ointment	H032 H037 H047 H049 H122		0	378	3	4063	5	47	0	1.0	1.0	0	0	0
+index	right-last3	G87 G64 G75	whole	swollen_uncertain	H056		0	94	3	4063	1	47	0	1.0	1.0	0	0	0
+index	right-last3	G87 G64 G75	whole	either	H032 H037 H047 H049 H072 H122 H132	H072 H132	2	584	3	4063	7	47	1	0.12016278209396966	1.0	0	0	0
+index	right-last3	G87 G64 G75	edge	after_birth	H072 H132	H072 H132	9	206	122	4063	2	47	1	0.5663265306122449	1.0	1	3	4
+index	right-last3	G87 G64 G75	edge	ointment	H032 H037 H047 H049 H122	H037 H049 H122	9	378	122	4063	5	47	0	0.8861344537815126	1.0	1	3	4
+index	right-last3	G87 G64 G75	edge	swollen_uncertain	H056	H056	3	94	122	4063	1	47	1	0.75	1.0	1	3	4
+index	right-last3	G87 G64 G75	edge	either	H032 H037 H047 H049 H072 H122 H132	H037 H049 H072 H122 H132	18	584	122	4063	7	47	1	0.7468051371491993	1.0	1	3	4
+index	left	G2 G296 G75 G63	whole	after_birth	H072 H132		0	206	1	4063	2	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	whole	ointment	H032 H037 H047 H049 H122		0	378	1	4063	5	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	whole	swollen_uncertain	H056		0	94	1	4063	1	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	whole	either	H032 H037 H047 H049 H072 H122 H132		0	584	1	4063	7	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	edge	after_birth	H072 H132		0	206	1	4063	2	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	edge	ointment	H032 H037 H047 H049 H122		0	378	1	4063	5	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	edge	swollen_uncertain	H056		0	94	1	4063	1	47	0	1.0	1.0	0	0	0
+index	left	G2 G296 G75 G63	edge	either	H032 H037 H047 H049 H072 H122 H132		0	584	1	4063	7	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	whole	after_birth	H072 H132		0	206	1	4063	2	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	whole	ointment	H032 H037 H047 H049 H122		0	378	1	4063	5	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	whole	swollen_uncertain	H056		0	94	1	4063	1	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	whole	either	H032 H037 H047 H049 H072 H122 H132		0	584	1	4063	7	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	edge	after_birth	H072 H132		0	206	8	4063	2	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	edge	ointment	H032 H037 H047 H049 H122	H049 H122	2	378	8	4063	5	47	1	0.16427494074552898	1.0	0	0	0
+index	left-last2	G75 G63	edge	swollen_uncertain	H056		0	94	8	4063	1	47	0	1.0	1.0	0	0	0
+index	left-last2	G75 G63	edge	either	H032 H037 H047 H049 H072 H122 H132	H049 H122	2	584	8	4063	7	47	1	0.27465372215649686	1.0	0	0	0
+trial	right	G2 G296 G87 G64 G75	whole	after_birth	H072 H132		0	205	4	3939	2	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	whole	ointment	H032 H037 H047 H049 H122		0	373	4	3939	5	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	whole	swollen_uncertain	H056		0	83	4	3939	1	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	whole	either	H032 H037 H047 H049 H072 H122 H132		0	578	4	3939	7	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	edge	after_birth	H072 H132		0	205	10	3939	2	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	edge	ointment	H032 H037 H047 H049 H122		0	373	10	3939	5	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	edge	swollen_uncertain	H056		0	83	10	3939	1	47	0	1.0	1.0	0	1	0
+trial	right	G2 G296 G87 G64 G75	edge	either	H032 H037 H047 H049 H072 H122 H132		0	578	10	3939	7	47	0	1.0	1.0	0	1	0
+trial	both-first2	G2 G296	whole	after_birth	H072 H132		0	205	0	3939	2	47	0	1.0	1.0	0	0	0
+trial	both-first2	G2 G296	whole	ointment	H032 H037 H047 H049 H122		0	373	0	3939	5	47	0	1.0	1.0	0	0	0
+trial	both-first2	G2 G296	whole	swollen_uncertain	H056		0	83	0	3939	1	47	0	1.0	1.0	0	0	0
+trial	both-first2	G2 G296	whole	either	H032 H037 H047 H049 H072 H122 H132		0	578	0	3939	7	47	0	1.0	1.0	0	0	0
+trial	both-first2	G2 G296	edge	after_birth	H072 H132	H072 H132	6	205	182	3939	2	47	0	0.6632653061224489	1.0	4	14	7
+trial	both-first2	G2 G296	edge	ointment	H032 H037 H047 H049 H122	H032 H037 H049 H122	20	373	182	3939	5	47	1	0.7579831932773109	1.0	4	14	7
+trial	both-first2	G2 G296	edge	swollen_uncertain	H056	H056	2	83	182	3939	1	47	0	0.8125	1.0	4	14	7
+trial	both-first2	G2 G296	edge	either	H032 H037 H047 H049 H072 H122 H132	H032 H037 H049 H072 H122 H132	26	578	182	3939	7	47	0	0.6149674964325352	1.0	4	14	7
+trial	right-last2	G64 G75	whole	after_birth	H072 H132	H072	1	205	52	3939	2	47	0	0.8035714285714286	1.0	1	2	2
+trial	right-last2	G64 G75	whole	ointment	H032 H037 H047 H049 H122	H032 H037	3	373	52	3939	5	47	0	0.8691661279896574	1.0	1	2	2
+trial	right-last2	G64 G75	whole	swollen_uncertain	H056	H056	1	83	52	3939	1	47	0	0.5625	1.0	1	2	2
+trial	right-last2	G64 G75	whole	either	H032 H037 H047 H049 H072 H122 H132	H032 H037 H072	4	578	52	3939	7	47	0	0.8464861997048456	1.0	1	2	2
+trial	right-last2	G64 G75	edge	after_birth	H072 H132	H072 H132	34	205	360	3939	2	47	1	0.8801020408163265	1.0	22	5	24
+trial	right-last2	G64 G75	edge	ointment	H032 H037 H047 H049 H122	H032 H037 H049 H122	44	373	360	3939	5	47	1	0.958315633945886	1.0	22	5	24
+trial	right-last2	G64 G75	edge	swollen_uncertain	H056	H056	6	83	360	3939	1	47	0	0.9375	1.0	22	5	24
+trial	right-last2	G64 G75	edge	either	H032 H037 H047 H049 H072 H122 H132	H032 H037 H049 H072 H122 H132	78	578	360	3939	7	47	1	0.9229061726287031	1.0	22	5	24
+trial	right-first3	G2 G296 G87	whole	after_birth	H072 H132		0	205	3	3939	2	47	0	1.0	1.0	0	0	0
+trial	right-first3	G2 G296 G87	whole	ointment	H032 H037 H047 H049 H122	H122	2	373	3	3939	5	47	1	0.34115800166220334	1.0	0	0	0
+trial	right-first3	G2 G296 G87	whole	swollen_uncertain	H056		0	83	3	3939	1	47	0	1.0	1.0	0	0	0
+trial	right-first3	G2 G296 G87	whole	either	H032 H037 H047 H049 H072 H122 H132	H122	2	578	3	3939	7	47	1	0.4360017833935703	1.0	0	0	0
+trial	right-first3	G2 G296 G87	edge	after_birth	H072 H132	H072	1	205	53	3939	2	47	0	0.7448979591836735	1.0	0	9	0
+trial	right-first3	G2 G296 G87	edge	ointment	H032 H037 H047 H049 H122	H037 H122	5	373	53	3939	5	47	0	0.8001200480192077	1.0	0	9	0
+trial	right-first3	G2 G296 G87	edge	swollen_uncertain	H056		0	83	53	3939	1	47	0	1.0	1.0	0	9	0
+trial	right-first3	G2 G296 G87	edge	either	H032 H037 H047 H049 H072 H122 H132	H037 H072 H122	6	578	53	3939	7	47	0	0.757650229903282	1.0	0	9	0
+trial	right-last3	G87 G64 G75	whole	after_birth	H072 H132	H132	1	205	3	3939	2	47	1	0.15816326530612246	1.0	0	0	0
+trial	right-last3	G87 G64 G75	whole	ointment	H032 H037 H047 H049 H122		0	373	3	3939	5	47	0	1.0	1.0	0	0	0
+trial	right-last3	G87 G64 G75	whole	swollen_uncertain	H056		0	83	3	3939	1	47	0	1.0	1.0	0	0	0
+trial	right-last3	G87 G64 G75	whole	either	H032 H037 H047 H049 H072 H122 H132	H132	1	578	3	3939	7	47	1	0.4360017833935703	1.0	0	0	0
+trial	right-last3	G87 G64 G75	edge	after_birth	H072 H132	H072 H132	9	205	122	3939	2	47	1	0.5977891156462585	1.0	1	3	4
+trial	right-last3	G87 G64 G75	edge	ointment	H032 H037 H047 H049 H122	H037 H049 H122	8	373	122	3939	5	47	0	0.9072328931572629	1.0	1	3	4
+trial	right-last3	G87 G64 G75	edge	swollen_uncertain	H056	H056	3	83	122	3939	1	47	1	0.7708333333333334	1.0	1	3	4
+trial	right-last3	G87 G64 G75	edge	either	H032 H037 H047 H049 H072 H122 H132	H037 H049 H072 H122 H132	17	578	122	3939	7	47	0	0.7870558286207565	1.0	1	3	4
+trial	left	G2 G296 G75 G63	whole	after_birth	H072 H132		0	205	1	3939	2	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	whole	ointment	H032 H037 H047 H049 H122		0	373	1	3939	5	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	whole	swollen_uncertain	H056		0	83	1	3939	1	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	whole	either	H032 H037 H047 H049 H072 H122 H132		0	578	1	3939	7	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	edge	after_birth	H072 H132		0	205	1	3939	2	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	edge	ointment	H032 H037 H047 H049 H122		0	373	1	3939	5	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	edge	swollen_uncertain	H056		0	83	1	3939	1	47	0	1.0	1.0	0	0	0
+trial	left	G2 G296 G75 G63	edge	either	H032 H037 H047 H049 H072 H122 H132		0	578	1	3939	7	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	whole	after_birth	H072 H132		0	205	1	3939	2	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	whole	ointment	H032 H037 H047 H049 H122		0	373	1	3939	5	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	whole	swollen_uncertain	H056		0	83	1	3939	1	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	whole	either	H032 H037 H047 H049 H072 H122 H132		0	578	1	3939	7	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	edge	after_birth	H072 H132		0	205	7	3939	2	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	edge	ointment	H032 H037 H047 H049 H122	H049 H122	2	373	7	3939	5	47	1	0.16427494074552898	1.0	0	0	0
+trial	left-last2	G75 G63	edge	swollen_uncertain	H056		0	83	7	3939	1	47	0	1.0	1.0	0	0	0
+trial	left-last2	G75 G63	edge	either	H032 H037 H047 H049 H072 H122 H132	H049 H122	2	578	7	3939	7	47	1	0.27465372215649686	1.0	0	0	0

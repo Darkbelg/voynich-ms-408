@@ -1,0 +1,851 @@
+scan	action	x0	y0	x1	y1	turn	visible	caution
+155	remove	0	0	170	3745	0	Adjacent leaf fragments left	Excluded from main writing map
+155	remove	2185	102	2366	278	0	Folio number at upper right	Excluded from main writing map
+155	remove	2380	781	2515	942	0	Long isolated slanted mark on right	No accompanying sequence
+155	remove	274	1600	476	1727	0	Replace overlapping draft in manually traced group	Keep hand bounds
+155	add	302	1052	516	1125	0	Extended faint bar at third paragraph start	High over line
+155	add	274	1600	476	1727	0	Raised left loop at fifth paragraph start	Near prior baseline
+155	note	0	0	2775	3745	0	Reviewed left projections through indented closing line. Excluded upper 85 and adjacent-page fragments.	Faint horizontal bars approach preceding lines and can share a rectangle.
+156	remove	4850	140	5000	254	0	Sliver above folded page	Excluded from main writing map
+156	remove	2158	506	2475	693	0	Branched ochre stain above rim	Dark writing directly below
+156	remove	2114	1041	2269	1237	0	Sloping blue and pale double line between passages	Excluded from main writing map
+156	remove	1753	1152	1885	1230	0	Head of figure over inner ring	Excluded from main writing map
+156	remove	1500	1420	2173	2090	0	Small blue disc and inscription	Replace circumferential groups and clear central drawing
+156	remove	2301	1581	2374	1790	0	Raised hand and head beside inner ring	Excluded from main writing map
+156	remove	7400	2150	7650	2490	0	Blank strip beyond line ends	Excluded from main writing map
+156	remove	4470	2670	4633	2781	0	Replace overlapping draft in manually traced group	Keep hand bounds
+156	remove	4170	2745	5310	3145	0	Replace merged final lines below centre circle	Excluded from main writing map
+156	remove	7285	2899	7550	3197	0	Blank strip by last lines	Excluded from main writing map
+156	remove	5580	3261	5967	3650	0	Sparse dark diagonal scoring below right panel	No clear sequence
+156	remove	4040	3416	4250	3600	0	Speck below diagram	Excluded from main writing map
+156	add	1722	1433	1885	1484	0	Doubled upright, open curves and a returning stroke above blue disc	Inner rim below
+156	add	1887	1463	2032	1538	0	Round opening and descending curves	Rotates clockwise
+156	add	1594	1476	1688	1584	0	Round and small slanted marks	Between double borders
+156	add	2046	1537	2139	1654	270	Round opening then paired tall strokes	Raised mark meets rim
+156	add	1516	1581	1593	1717	90	Looped projection and terminal sweep	Near left figure
+156	add	3063	1611	3179	1671	90	Barred mark by left edge of concentric lines	Possible divider
+156	add	2121	1680	2164	1846	270	Upright string right of disc	Gap in middle
+156	add	1517	1780	1630	1956	90	Small bent and rounded marks	Faint detached marks
+156	add	2023	1868	2126	1998	180	Slanted sequence with projecting loops	Approaches lower figure
+156	add	1614	1958	1742	2047	180	Upright pair among round marks	Gap before next
+156	add	1900	1991	2017	2061	180	Light group below right edge	Spacing uncertain
+156	add	1769	2028	1886	2085	180	Low slants flanked by curves	Below disc
+156	add	4470	2670	4633	2781	180	Following outer group	Spacing open
+156	add	4231	2732	4497	2840	180	Lower outer arc after dark spot	Spacing open
+156	add	4921	2805	5175	2899	0	Last group rising at end	Spacing open
+156	add	4468	2811	4698	2895	0	Right end of first line under arc	Spacing open
+156	add	4702	2814	4904	2883	0	Two short dark groups	Spacing open
+156	add	4889	2851	5127	2932	0	Tall dark projection near row above	Spacing open
+156	add	4739	2869	4885	2940	0	Small loop above dark strokes	Spacing open
+156	add	4249	2880	4449	2962	0	Curves and tall bent ending	Spacing open
+156	add	4473	2885	4735	2956	0	Darkened strokes by narrow gap	Spacing open
+156	add	4790	2923	4873	2985	0	Small pair dark termination	Possible loss
+156	add	4563	2933	4776	3014	0	Short group over tall pair	Spacing open
+156	add	4124	2941	4292	3012	0	Uprights at sweep under centre	Spacing open
+156	add	4293	2944	4559	3003	0	Blotted ending and pale return	Spacing open
+156	add	4592	2970	4848	3055	0	Group below dark termination	Spacing open
+156	add	4855	2970	5014	3037	0	Short faint ending	Spacing open
+156	add	4410	2986	4573	3068	0	Blotted tall stroke after gap	Spacing open
+156	add	4223	2989	4406	3056	0	Penultimate line under centre	Spacing open
+156	note	0	0	7754	3890	0	Inspected both circumferences at left, all four local passages, concentric writing and lines below, and right panel. Replaced small inner ring and crowded lower right under central drawing.	Central arcs overlap neighbouring arcs in projection, particularly along lower edge. Dense right rows, projecting strokes and worn gutter ink may merge or split. Barred mark may be divider.
+157	remove	0	0	345	3700	0	Adjacent page edge and lettering	Excluded from main writing map
+157	remove	1900	155	2160	389	0	Upper folio number	Excluded from main writing map
+157	remove	4128	688	4292	840	0	Small animal head at spray	Excluded from main writing map
+157	remove	4044	1134	4252	1210	0	Replace overlapping draft in manually traced group	Keep hand bounds
+157	remove	3689	1237	3951	1365	0	Flecks of spray in gap between lines	Excluded from main writing map
+157	remove	3329	2095	3565	2190	0	Dots from lower spray	Excluded from main writing map
+157	remove	4295	2517	4398	2667	0	Edge of lower right tube	Excluded from main writing map
+157	remove	4110	3015	4222	3317	0	Scales right of inverted paragraph	Short group near left boundary
+157	remove	2953	3032	3061	3260	0	Scales left of inverted paragraph	Excluded from main writing map
+157	remove	4092	3536	4312	3703	0	Figures near inverted passage at foot	Excluded from main writing map
+157	add	4400	965	4456	1138	270	Dark upright between two sideways lines on right	Spacing open
+157	add	4044	1134	4252	1210	0	Upper isolated group beyond spray	Near dots at left
+157	add	4024	1198	4240	1270	0	Lower isolated group beyond spray	Overhang approaches line above
+157	note	0	0	4897	3788	0	Checked paragraphs on left, passages along four sides of right panel and horizontal groups beside sprays. Numbers at head and foot excluded.	Pale angular marks crossed by lines in open centre remain doubtful. Sideways lines bunch near gutter.
+158	remove	760	185	1080	369	0	Blank folded edge	Excluded from main writing map
+158	remove	7294	250	7741	863	0	Replace clustered boxes around green cross and converging slopes	Excluded from main writing map
+158	remove	6704	412	7326	850	0	Replace large sloped box across two towers	Excluded from main writing map
+158	remove	3331	629	3410	782	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4321	676	4399	799	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4584	712	4680	831	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4010	790	4105	905	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	7270	828	7375	945	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4789	859	4884	971	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3827	1017	3948	1128	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6295	1060	7140	1793	0	Replace spiral writing and clear stars	Excluded from main writing map
+158	remove	4887	1099	5020	1194	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1067	1100	1175	1289	0	Small empty margin	Excluded from main writing map
+158	remove	3783	1293	3910	1361	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2184	1384	2259	1588	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	826	1412	1043	1470	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3890	1548	3968	1621	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	782	1590	1078	1663	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4756	1647	4862	1739	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	7290	1810	7508	1986	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3456	1847	3545	2044	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6925	2097	7390	2397	0	Repeated crescent shapes outside ring	Likely decoration
+158	remove	3210	2170	3380	2490	0	Green smudges	Excluded from main writing map
+158	remove	6550	2251	6760	2377	0	Scallops and short hatching within neck	No distinct group
+158	remove	2933	2354	3066	2490	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	5490	2521	5624	2645	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6040	2609	6277	2722	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2420	2670	2560	2900	0	Green streak above ring	Excluded from main writing map
+158	remove	1830	2701	2003	2775	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4175	2798	4251	2918	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4635	2833	4733	2971	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3945	2891	4023	2989	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4811	2980	4911	3108	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1579	3002	1676	3145	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3739	3023	3844	3113	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3589	3124	3692	3247	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1391	3147	1519	3276	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6228	3396	6313	3568	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1240	3416	1388	3500	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6642	3422	6729	3627	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2926	3430	3105	3680	0	Stroke at fold apex	Possibly decorative
+158	remove	4311	3498	4403	3804	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4377	3600	4452	3811	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6261	3694	6352	3854	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3381	3734	3465	3822	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1259	3793	1406	3875	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3429	3883	3526	3991	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1424	3961	1592	4116	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	0	4000	640	5800	0	Repeated lettering fragments on adjacent leaf	Excluded from main writing map
+158	remove	3518	4042	3655	4157	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1671	4116	1766	4279	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3630	4180	3743	4286	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1940	4183	2016	4328	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3719	4255	3802	4350	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3785	4279	3905	4418	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4370	4359	4445	4522	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3991	4364	4098	4504	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4462	4382	4525	4531	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4330	4522	4445	4617	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	5966	4718	6143	4826	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3100	4800	3416	5124	0	Dotted ornament above bridge	Excluded from main writing map
+158	remove	2528	4936	2663	5047	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2330	5083	2457	5209	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2394	5136	2522	5249	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2467	5253	2607	5428	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	5720	5270	6224	6215	0	Replace starfield and repeated stripes with diagonal writing	Excluded from main writing map
+158	remove	6241	5270	6720	5550	0	Rebox narrow columns above tall patterned structure	Excluded from main writing map
+158	remove	2402	5388	2499	5543	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1391	5413	1488	5569	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	5270	5475	5372	5713	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2388	5534	2472	5719	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6400	5546	6818	6067	0	Rebox short columns between towers	Excluded from main writing map
+158	remove	3101	5726	3268	5838	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2044	5823	2132	6046	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1398	5863	1606	6039	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1843	5921	1912	6102	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6275	6091	6995	6690	0	Rebox two fans of writing bordering star cluster	Excluded from main writing map
+158	remove	4709	6092	4907	6237	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4610	6236	4789	6405	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1278	6261	1426	6387	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2511	6303	2628	6490	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	1275	6352	1364	6528	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4468	6402	4586	6555	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	5216	6404	5299	6539	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	2345	6451	2429	6627	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	4164	6484	4248	6615	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	3900	6528	4160	6700	0	Faint paths and blue dot	Excluded from main writing map
+158	remove	911	6542	1145	6736	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	6330	6600	6414	6705	0	Broad box over plain ground beside stars	Excluded from main writing map
+158	remove	7160	6660	7300	6910	0	Brown stain near sun	Excluded from main writing map
+158	remove	5782	6820	5957	6904	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	remove	5800	6900	5912	6975	0	Replace overlapping draft in manually traced group	Keep hand bounds
+158	add	7371	264	7434	377	90	Narrow faded group above green cross	Orientation tentative
+158	add	7322	403	7413	505	90	Pale strokes by green cross	Orientation tentative
+158	add	7451	415	7623	576	180	Rounded ends and dots beside cross	Possibly decoration
+158	add	5990	480	6176	567	180	Pale isolate along dotted path	May partly merge with path
+158	add	6765	488	6901	603	0	From striped tower	Spacing open
+158	add	7306	516	7455	595	180	Marks beneath green cross	Similar to round ends of scales
+158	add	6890	540	7040	642	0	Faint small sequence along rising wave	Spacing open
+158	add	7575	551	7702	671	180	Two short groups right of slanting pair	Row division uncertain
+158	add	7326	610	7575	743	180	Upper slant below fringed circle	Spacing open
+158	add	3331	629	3410	782	270	Isolate left above top centre	Spacing open
+158	add	7043	666	7288	850	270	Dark outward slope below pennant	Spacing open
+158	add	7331	669	7588	820	180	Lower slant below fringed circle	Spacing open
+158	add	4321	676	4399	799	270	Top radial inscription in blue wheel	Spacing open
+158	add	4584	712	4680	831	270	Radial near one o'clock	Spacing open
+158	add	4010	790	4105	905	0	Upper left radial inscription in blue wheel	Spacing open
+158	add	7270	828	7375	945	270	Narrow slope below triangular building	Spacing open
+158	add	4789	859	4884	971	180	Dark radial by two o'clock	Spacing open
+158	add	3827	1017	3948	1128	0	Left high radial	Spacing open
+158	add	4887	1099	5020	1194	180	Long radial at upper right	Spacing open
+158	add	6548	1149	6760	1252	0	Tall pair and small curves on spiral	Spacing open
+158	add	5681	1151	5764	1411	90	Between fold and tower at left of star circle	Spacing open
+158	add	6407	1190	6555	1330	0	Sloping loops on spiral	Spacing open
+158	add	850	1191	1058	1282	0	Left margin first row, high black form	Spacing open
+158	add	6758	1220	6869	1308	270	Inward bent projection on spiral	Spacing open
+158	add	6522	1226	6649	1312	0	Uprights near middle	Spacing open
+158	add	6650	1239	6756	1300	0	Blotted group inside spiral	Touches upright
+158	add	6760	1274	6850	1419	270	Right inner arc	Spacing open
+158	add	839	1276	1028	1330	0	Second margin row with high return	Spacing open
+158	add	3783	1293	3910	1361	0	Left mid radial	Spacing open
+158	add	6683	1293	6759	1405	270	Dark group facing inwards inside spiral	Spacing open
+158	add	6467	1299	6530	1460	90	Left vertical inside spiral	Spacing open
+158	add	836	1322	1028	1419	0	Third margin row with tall pair	Spacing open
+158	add	6383	1324	6460	1548	90	Outer arc beside stars	Spacing open
+158	add	2184	1384	2259	1588	270	Vertical group on yellow inner rim	Next to repeated crescents
+158	add	4882	1392	5000	1460	180	Lower right radial in blue wheel	Spacing open
+158	add	6738	1407	6821	1518	180	Lower right turn	Spacing open
+158	add	826	1412	1043	1470	0	Fourth margin row	Spacing open
+158	add	6483	1460	6652	1585	180	Left lower bend	Spacing open
+158	add	6649	1470	6751	1570	180	Lower curved group	Spacing open
+158	add	6945	1473	7057	1623	180	Faint terminal marks below flag	Spacing open
+158	add	815	1502	1054	1581	0	Fifth margin row after gap	Spacing open
+158	add	6437	1533	6606	1705	90	Lower left curve exterior	Spacing open
+158	add	3890	1548	3968	1621	0	Short left low radial	Spacing open
+158	add	6844	1575	6964	1714	180	Double projection on faded arc	Spacing open
+158	add	782	1590	1078	1663	0	Sixth margin row, weak before dark pair	Spacing open
+158	add	4756	1647	4862	1739	180	Lower diagonal radial in blue wheel	Spacing open
+158	add	820	1663	1069	1729	0	Seventh margin row, two light groups	Spacing open
+158	add	6597	1676	6835	1757	180	Lower arc fading towards right	Spacing open
+158	add	820	1730	1076	1824	0	Last margin row, dark at right	Spacing open
+158	add	5244	1742	5410	2047	270	Double uprights in long isolate below wavy path	Spacing open
+158	add	7290	1810	7508	1986	180	Dark run against rising lower boundary	Spacing open
+158	add	3456	1847	3545	2044	270	Isolate left below top centre	Spacing open
+158	add	6515	1964	6748	2057	180	Short run just below small tower	Spacing open
+158	add	1961	2277	2137	2359	0	Isolate just beneath rim	Spacing open
+158	add	2933	2354	3066	2490	270	Diagonal trace outside pipe opening	Spacing open
+158	add	1229	2368	1447	2479	0	Isolate below left roundel	Spacing open
+158	add	1623	2521	1795	2588	0	Four small curved forms and dark ending	Spacing open
+158	add	5490	2521	5624	2645	180	Pale writing past diagonal crossing	Continues left, see neighbour
+158	add	2316	2564	2471	2700	0	Single tall projection to right of scales	Spacing open
+158	add	6424	2584	6706	2674	180	Two pale groups within scalloped enclosure	Spacing open
+158	add	5395	2590	5506	2710	180	Darker end of diagonal	May continue right
+158	add	6040	2609	6277	2722	180	Dark group left of neck	Spacing open
+158	add	6990	2634	7216	2748	180	Dark group right of neck	Spacing open
+158	add	1830	2701	2003	2775	0	Group below constriction	Spacing open
+158	add	4360	2772	4452	2941	270	Upper middle tall radial	Spacing open
+158	add	4175	2798	4251	2918	270	Upper middle radial left of centre	Spacing open
+158	add	4635	2833	4733	2971	270	High right radial	Spacing open
+158	add	3945	2891	4023	2989	270	Small radial beside peaked crown	Spacing open
+158	add	4811	2980	4911	3108	270	Last radial on upper right	Spacing open
+158	add	1579	3002	1676	3145	270	Uppermost radial left centre	Spacing open
+158	add	3739	3023	3844	3113	270	Short radial between scallops	Spacing open
+158	add	3589	3124	3692	3247	270	Upper left radial inside large middle roundel	Spacing open
+158	add	1391	3147	1519	3276	270	Diagonal radial left centre	Spacing open
+158	add	1237	3201	1319	3272	90	Mark within box on left rim	Possible divider
+158	add	6228	3396	6313	3568	90	Above fold inside right roundel	Among blue flecks
+158	add	1240	3416	1388	3500	0	Very faint radial just above fold	Surface abraded
+158	add	6642	3422	6729	3627	90	Upper sequence right of small sun	Abrasion at fold
+158	add	4238	3458	4344	3805	90	Sideways column with long trailing curve	Crosses dark fold
+158	add	4150	3475	4266	3759	90	Sideways column between vessels, leftmost	Crosses dark fold
+158	add	4311	3498	4403	3804	90	Sideways column between blue and pale towers	Crosses dark fold
+158	add	4591	3504	4675	3746	90	Isolated sideways sequence between two right vessels	Fold across middle
+158	add	4377	3600	4452	3811	90	Shorter sideways sequence against vessel	Faint at fold
+158	add	1222	3623	1353	3709	0	First radial below fold	Spacing open
+158	add	6655	3668	6753	3915	90	Two dark groups below fold right of small sun	Spacing open
+158	add	6261	3694	6352	3854	90	Below fold at left in right roundel	Among blue flecks
+158	add	3381	3734	3465	3822	0	First short group against scallops below fold	Possible overlap with ornament
+158	add	1259	3793	1406	3875	0	Oblique radial lower left	Spacing open
+158	add	3429	3883	3526	3991	0	Sloping group touching scallops	Spacing open
+158	add	1424	3961	1592	4116	0	Dark tall loop and smaller curves lower left	Spacing open
+158	add	3518	4042	3655	4157	0	Radial with projecting loop	Spacing open
+158	add	1671	4116	1766	4279	90	Slanted near base	Spacing open
+158	add	3630	4180	3743	4286	0	Small oblique group	Spacing open
+158	add	1940	4183	2016	4328	90	Short run at base	Spacing open
+158	add	3719	4255	3802	4350	0	Short dark group	Spacing open
+158	add	3785	4279	3905	4418	90	Two upright strokes	Spacing open
+158	add	2514	4337	2679	4427	0	Isolate just outside lower right	Spacing open
+158	add	3910	4341	3997	4454	90	Short group inside scallops	Spacing open
+158	add	4370	4359	4445	4522	90	Worn upright sequence above divider	Spacing open
+158	add	3991	4364	4098	4504	90	Darker group near low point	Spacing open
+158	add	4273	4380	4368	4535	90	Uprights to left of divider	Spacing open
+158	add	4462	4382	4525	4531	90	Last radial above lower edge	Spacing open
+158	add	4120	4387	4190	4527	90	Slim group before gap	Spacing open
+158	add	2021	4470	2125	4549	0	Short group over diamond	Spacing open
+158	add	4330	4522	4445	4617	180	Framed mark in lower rim	Possible divider
+158	add	1384	4565	1602	4698	0	Isolate with two uprights on left	Spacing open
+158	add	2164	4599	2254	4669	0	Right of diamond	Spacing open
+158	add	1883	4618	1974	4689	0	Left of diamond	Spacing open
+158	add	5966	4718	6143	4826	180	Isolate left of scales	Spacing open
+158	add	2004	4721	2118	4794	0	Below diamond	Spacing open
+158	add	5482	4804	5628	4960	270	Faint group beside striped opening	Interrupted by fold
+158	add	6751	4809	6965	4933	180	Isolate right of scales	Spacing open
+158	add	2528	4936	2663	5047	0	Left of fold, diagonal top row	Spacing open
+158	add	1986	4990	2088	5182	90	Writing between two peaks	Spacing open
+158	add	2568	4996	2696	5099	0	Left of fold, diagonal bottom row	Spacing open
+158	add	1649	5032	1714	5135	90	Short stroke beside blue scale	Spacing open
+158	add	2330	5083	2457	5209	0	Slant high inside lower left ring	Spacing open
+158	add	3242	5125	3378	5378	90	Isolate above rising path	Spacing open
+158	add	2394	5136	2522	5249	0	Second slant inside lower left ring	Spacing open
+158	add	6336	5226	6432	5378	90	Second row dark projection by blue peak	Spacing open
+158	add	6418	5226	6506	5366	90	First row near rim above crenellations	Spacing open
+158	add	6238	5244	6344	5362	90	Third row fading against border	Spacing open
+158	add	2467	5253	2607	5428	90	Second slant against blue formations	Spacing open
+158	add	5949	5270	6062	5378	0	Curving outer inscription on rim near fold	Spacing open
+158	add	5860	5350	5932	5465	0	Faint marks at corner of striped structure	Spacing open
+158	add	6480	5376	6586	5530	90	Next stack, high	Spacing open
+158	add	6411	5379	6510	5524	90	Next stack, middle	Spacing open
+158	add	2402	5388	2499	5543	90	First slanted group inside arc	Spacing open
+158	add	1391	5413	1488	5569	90	Short upright in cleft	Spacing open
+158	add	6331	5419	6441	5548	90	Next stack, low	Spacing open
+158	add	5770	5451	5858	5577	90	Narrow slant beside fold above stars	Spacing open
+158	add	5270	5475	5372	5713	90	Isolate above curved path	Spacing open
+158	add	5856	5496	5969	5653	90	Rising slant beside panel	Spacing open
+158	add	2388	5534	2472	5719	90	Short vertical by blue formations	Spacing open
+158	add	5808	5537	5900	5675	90	Outer slant above stars	Spacing open
+158	add	6555	5538	6646	5696	90	Group beside tall curved pipe	Spacing open
+158	add	6498	5539	6587	5701	90	Group below first pipe	Spacing open
+158	add	6425	5596	6525	5746	90	Group nearest turrets	Spacing open
+158	add	1563	5609	1657	5809	90	Tall loops inside white lobe	Spacing open
+158	add	5921	5636	6025	5784	90	Pale uprights along panel	Spacing open
+158	add	5861	5661	5987	5831	90	Outer slant beside panel	Spacing open
+158	add	2327	5666	2406	5859	90	Narrow column below slant	Spacing open
+158	add	6622	5702	6713	5816	90	Short run over tube	Spacing open
+158	add	2216	5703	2306	5873	90	Short group inside right edge	Spacing open
+158	add	3101	5726	3268	5838	0	Group between lines at left of blue wheel	Spacing open
+158	add	3492	5732	3717	5835	0	Group pointing to upper left blue tip	Spacing open
+158	add	2142	5738	2229	5964	90	Fainter group touching ring of spots	Spacing open
+158	add	6573	5749	6671	5881	90	Short run between tubes	Spacing open
+158	add	6498	5782	6614	5900	90	Low run between tubes	Spacing open
+158	add	5972	5786	6083	5943	90	Tall pair by striped panel	Spacing open
+158	add	2044	5823	2132	6046	90	Long upright in lower segment	Spacing open
+158	add	1918	5845	2007	6074	90	Darker column by innermost scallops	Spacing open
+158	add	5894	5849	6025	5984	90	Outer slant, dark stroke	Spacing open
+158	add	4787	5860	4952	5956	180	Horizontal near right edge	Spacing open
+158	add	1398	5863	1606	6039	0	Sloping inscription below scales	Spacing open
+158	add	6714	5905	6784	6002	90	Short run at base of fan	Spacing open
+158	add	1843	5921	1912	6102	90	Pale column between blue and black	Spacing open
+158	add	6635	5923	6723	6023	90	Middle run under fan	Spacing open
+158	add	5995	5936	6156	6117	90	Long crossed bars under corner	Spacing open
+158	add	6578	5947	6666	6034	90	Short run under fan, lowest	Spacing open
+158	add	3537	5973	3727	6108	0	Group pointing to lower left blue tip	Spacing open
+158	add	6084	6091	6218	6238	90	Slanted tail to right of bars	Spacing open
+158	add	4709	6092	4907	6237	180	Short dark bent slant	Spacing open
+158	add	6528	6113	6666	6222	180	Small pair near junction	Spacing open
+158	add	6679	6124	6847	6237	180	Long outside slant toward scallops	Spacing open
+158	add	1375	6175	1487	6284	180	Triple bars at gap	Likely divider
+158	add	6400	6183	6494	6343	90	Middle under stars first	Spacing open
+158	add	6633	6183	6784	6300	180	Intermediate slanted group	Spacing open
+158	add	6459	6191	6551	6356	90	Left under stars first	Spacing open
+158	add	6572	6193	6718	6313	180	Next slant short group	Spacing open
+158	add	6355	6202	6455	6456	90	Lower curved row	Spacing open
+158	add	6809	6206	6972	6300	180	High return by scallops	Spacing open
+158	add	4610	6236	4789	6405	180	Sloped inscription against right rim	Spacing open
+158	add	6760	6243	6883	6338	180	Dark group in slant	Spacing open
+158	add	3718	6245	3800	6428	90	Lower left vertical group	Spacing open
+158	add	1278	6261	1426	6387	0	Group between dial and bars	Spacing open
+158	add	1216	6266	1278	6349	0	Small dial top centre	Spacing open
+158	add	1072	6279	1222	6422	0	Small dial top left	Spacing open
+158	add	6548	6291	6670	6378	180	Innermost slant beside stars	Spacing open
+158	add	6721	6299	6859	6386	180	Second slant dark upright	Spacing open
+158	add	2511	6303	2628	6490	90	Oblique pendant	Spacing open
+158	add	6871	6311	6965	6389	180	Faint group near rim	Spacing open
+158	add	6664	6332	6790	6442	180	Innermost slant near stars	Spacing open
+158	add	6429	6344	6551	6498	90	Middle under stars second	Spacing open
+158	add	6513	6344	6588	6423	90	Left under stars second	Spacing open
+158	add	1275	6352	1364	6528	270	Small dial right edge	Spacing open
+158	add	6861	6365	7007	6461	180	Outer pale tip near rim	Spacing open
+158	add	6763	6392	6944	6497	180	Faint group against stars	Spacing open
+158	add	1036	6396	1092	6532	90	Small dial left rim	Spacing open
+158	add	4468	6402	4586	6555	90	Diagonal below right tip	Spacing open
+158	add	5216	6404	5299	6539	90	Pale isolate below curved path	Spacing open
+158	add	6500	6435	6625	6570	90	Left under stars third	Spacing open
+158	add	2345	6451	2429	6627	90	Right pendant beyond rim	Spacing open
+158	add	6385	6464	6490	6573	90	Short lower group	Spacing open
+158	add	4164	6484	4248	6615	90	Lower middle short group	Spacing open
+158	add	1211	6504	1333	6611	180	Small dial lower right	Spacing open
+158	add	1687	6506	1811	6699	90	Left pendant beyond rim	Spacing open
+158	add	1951	6511	2037	6694	90	Middle pendant beyond rim	Spacing open
+158	add	911	6542	1145	6736	0	Diagonal writing away from dial	Spacing open
+158	add	6767	6561	6930	6698	180	Worn slope on outer rim below stars	Spacing open
+158	add	6526	6571	6646	6688	90	Left under stars fourth	Spacing open
+158	add	6427	6609	6525	6707	90	Last lower group	Spacing open
+158	add	6496	6702	6581	6801	180	Barred mark below star sector	Possible divider
+158	add	6746	6794	6972	6890	180	Isolate above lower right sun	Spacing open
+158	add	5782	6820	5957	6904	180	Pale horizontal group over cross	Fold, extremely uncertain
+158	add	5800	6900	5912	6975	180	Marks resembling cross below group	Possibly diagram
+158	note	0	0	7925	7268	0	Inspected nine roundels, interiors, outer lines, bridges, margins and small circles. Redrew many rays, isolated groups, upper right spiral and lower right writing around stars and stripes.	Arc ends, orientation of oblique groups and strokes across folds remain approximate. Scallops, radial marks and tiny diagrams may be confused with writing, especially at top right. Boxes sometimes touch adjacent groups.
+159	remove	1952	128	2130	267	0	Folio number	Excluded from main writing map
+159	remove	1757	328	1925	410	0	Top floral scales	Excluded from main writing map
+159	remove	1627	883	1970	1125	0	Painted leaf edges	Excluded from main writing map
+159	remove	1567	1024	1646	1098	0	Leaf tip beyond line	Excluded from main writing map
+159	remove	2452	1180	2655	3500	0	Exposed underlying leaf and lower crease	Excluded from main writing map
+159	remove	1741	1508	1913	1661	0	Leaf edge at right	Excluded from main writing map
+159	remove	1718	1799	1860	1890	0	Lower leaf tip	Excluded from main writing map
+159	note	0	0	2753	3745	0	Both blocks covered through short bottom line. Number and isolated leaf edges excluded.	Flower outline touches top row. Crossing lines below have no clear accompanying sequence.
+160	remove	0	0	534	3697	0	Exposed sideways passage repeated from right panel of 157	Excluded from main writing map
+160	remove	544	139	705	303	0	Faint loop near upper edge	Possible offset number
+160	remove	2331	475	2516	550	0	Red flower below first line	Excluded from main writing map
+160	remove	1635	534	1871	860	0	Flower outlines	Excluded from main writing map
+160	remove	1379	589	1607	938	0	Painted red flower heads	Excluded from main writing map
+160	remove	2255	741	2358	953	0	Red and black calyx	Excluded from main writing map
+160	remove	1804	1047	1866	1118	0	Leaf tip	Excluded from main writing map
+160	remove	1818	2216	2022	2294	0	Leaf edge above paragraph	Excluded from main writing map
+160	remove	2220	2620	2332	2823	0	Brown root side	Excluded from main writing map
+160	remove	1146	2666	1255	2878	0	Left root side	Excluded from main writing map
+160	remove	1355	2785	1710	2907	0	Replace overlapping draft in manually traced group	Keep hand bounds
+160	remove	1771	2810	2078	2952	0	Extended root by paragraph end	Excluded from main writing map
+160	add	2459	424	2649	552	0	Last group up against outer cluster	Floral curve nearby
+160	add	1355	2785	1710	2907	0	Two close groups crossing rising root tip	Root crosses upper stroke
+160	note	0	0	2893	3697	0	Checked both sides of blooms and lower passages on either side of right plant. Sideways strip excluded as repeated.	Red calyces touch upper groups and one root tip crosses lowest left run. Shaded lines may join.
+161	remove	0	0	136	3735	0	Underlying page	Excluded from main writing map
+161	remove	2268	132	2455	301	0	Folio number and mark behind top	Excluded from main writing map
+161	remove	1588	783	1662	858	0	Root tip	Excluded from main writing map
+161	remove	2254	1190	2358	1273	0	Tip of green leaf	Excluded from main writing map
+161	remove	1879	1200	2125	1287	0	Stem outline to right of green leaf	Excluded from main writing map
+161	remove	2088	1729	2272	1877	0	Lower leaf and twigs	Excluded from main writing map
+161	remove	1544	1734	1661	1845	0	Root tail	Excluded from main writing map
+161	remove	571	1738	744	1883	0	Brown curved roots	Excluded from main writing map
+161	remove	861	2189	1079	2259	0	Sprouting stems	Excluded from main writing map
+161	remove	1128	2199	1378	2252	0	Leaf edge	Excluded from main writing map
+161	remove	757	2351	966	2457	0	Replace overlapping draft in manually traced group	Keep hand bounds
+161	remove	1541	2508	1772	2608	0	Green leaf	Excluded from main writing map
+161	remove	1933	2514	2129	2590	0	Pale curving root	Excluded from main writing map
+161	remove	859	2532	1301	2590	0	Red root tails	Excluded from main writing map
+161	add	2052	348	2235	481	0	Last pale pair below upper right leaf	Spacing open
+161	add	1625	1402	1824	1500	0	Low group between heart-shaped leaf and root	Spacing open
+161	add	757	2351	966	2457	0	Pale group beneath left leaf	Spacing open
+161	add	483	2380	825	2536	0	Projecting bar and downward curves beside vessel	Spacing open
+161	note	0	0	2714	3735	0	Three paragraphs and all three tiers of detached groups reviewed including lowest staggered pair at left. Number and underlying leaf excluded.	Short groups approach green paint and tendrils. Projecting strokes can share boxes.
+162	remove	0	0	497	3777	0	Sideways exposed portion of scan 157	Excluded from main writing map
+162	remove	1694	784	2385	877	0	Root tips and red branch	Excluded from main writing map
+162	remove	3113	853	3370	918	0	Brown root outline	Excluded from main writing map
+162	remove	6110	953	6314	1030	0	Narrow branch under large bulb	Excluded from main writing map
+162	remove	1663	1156	2241	1221	0	Green star and stray leaf tips	Excluded from main writing map
+162	remove	8450	1245	8680	1351	0	Upper root tip	Excluded from main writing map
+162	remove	5722	1260	6071	1344	0	Leaf and stem tips	Excluded from main writing map
+162	remove	6775	1281	7160	1335	0	Broad horizontal branch	Excluded from main writing map
+162	remove	3260	1291	3340	1374	0	Curved shoot	Excluded from main writing map
+162	remove	5870	1595	8369	1652	0	Root tips and stray strokes above passage	Excluded from main writing map
+162	remove	5464	1742	5594	1855	0	Edge of vessel	Excluded from main writing map
+162	remove	3276	1769	3643	1839	0	Root edging	Excluded from main writing map
+162	remove	2446	1791	2594	1951	0	Branch tips	Excluded from main writing map
+162	remove	7690	2298	7851	2388	0	Green oval edge	Excluded from main writing map
+162	remove	5498	2314	5815	2529	0	Multiple vertical plant root tips preceding inset passage	Excluded from main writing map
+162	remove	6000	2316	7240	2366	0	Root tips above lower text	Excluded from main writing map
+162	remove	3646	3014	4147	3386	0	Tiny faces between vertical roots	Keep as illustration rather than lettering
+162	remove	6210	3015	6420	3158	0	Replace overlapping draft in manually traced group	Keep hand bounds
+162	add	2258	214	2459	329	0	High group between raised leaves	Spacing open
+162	add	3086	2900	3298	3070	0	Small group beside red vessel and high curled mark	Spacing open
+162	add	4149	2997	4443	3122	0	Curving group partially obscured by green tip	Spacing open
+162	add	6210	3015	6420	3158	0	Raised and darkened form under serrated leaf	Spacing open
+162	add	7303	3019	7517	3163	0	Group across dark seam	Spacing open
+162	add	5545	3026	5706	3134	0	Pale tall opening next to vessel	Spacing open
+162	add	6869	3034	7100	3161	0	Worn group over brown stain	Spacing open
+162	add	5528	3110	5773	3217	0	Fainter run below preceding group	Spacing open
+162	add	7612	3132	7909	3277	0	Last low group crossing diagonal line	Spacing open
+162	add	569	3201	862	3299	0	Very faint inscription beneath green foot of first vessel column	Worn start
+162	note	0	0	9078	3777	0	Reviewed all panels and tiers through the low faded labels, including one beneath the first vessel stack. Tiny faces between vertical roots in second panel treated as drawing.	Seam, tear and colour transfer obscure several groups. Lower right near fold especially uncertain. Exposed sideways passage excluded.
+163	remove	0	0	205	3600	0	Exposed adjacent page segment	Excluded from main writing map
+163	remove	3630	102	3800	298	0	Folio number	Excluded from main writing map
+163	remove	567	665	3720	1963	0	Replace faint labels and upper lines, clear root outlines	Excluded from main writing map
+163	remove	650	1964	3825	3427	0	Replace faded lower passages, clear red roots	Excluded from main writing map
+163	add	637	775	890	873	0	First pale label beside vessel	Spacing open
+163	add	2832	837	3093	955	0	Long final label below green leaves	Spacing open
+163	add	2561	865	2755	982	0	Short open group	Spacing open
+163	add	2201	877	2464	983	0	Small pale group under hanging roots	Spacing open
+163	add	1735	881	2017	991	0	Pale curves by folded root	Spacing open
+163	add	1116	907	1302	1043	0	Tall pair and high detached mark under tawny roots	Spacing open
+163	add	2804	985	3036	1138	0	Faded line near y=1134, group 1	Pale and abraded, compare neighbouring strokes
+163	add	3028	985	3139	1138	0	Faded line near y=1134, group 2	Pale and abraded, compare neighbouring strokes
+163	add	3131	985	3356	1138	0	Faded line near y=1134, group 3	Pale and abraded, compare neighbouring strokes
+163	add	3348	985	3507	1138	0	Faded line near y=1134, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1654	1022	1859	1189	0	Faded line near y=1185, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1851	1022	2042	1189	0	Faded line near y=1185, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2034	1022	2302	1189	0	Faded line near y=1185, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2294	1022	2390	1189	0	Faded line near y=1185, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2382	1022	2604	1189	0	Faded line near y=1185, group 5	Pale and abraded, compare neighbouring strokes
+163	add	2596	1022	2782	1189	0	Faded line near y=1185, group 6	Pale and abraded, compare neighbouring strokes
+163	add	681	1068	867	1219	0	Faded line near y=1215, group 1	Pale and abraded, compare neighbouring strokes
+163	add	859	1068	1030	1219	0	Faded line near y=1215, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1022	1068	1199	1219	0	Faded line near y=1215, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1191	1068	1392	1219	0	Faded line near y=1215, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1384	1068	1662	1219	0	Faded line near y=1215, group 5	Pale and abraded, compare neighbouring strokes
+163	add	2422	1119	2646	1222	0	Faded line near y=1218, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2638	1119	2818	1222	0	Faded line near y=1218, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2810	1119	2975	1222	0	Faded line near y=1218, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2967	1119	3133	1222	0	Faded line near y=1218, group 4	Pale and abraded, compare neighbouring strokes
+163	add	3125	1119	3315	1222	0	Faded line near y=1218, group 5	Pale and abraded, compare neighbouring strokes
+163	add	3307	1119	3504	1222	0	Faded line near y=1218, group 6	Pale and abraded, compare neighbouring strokes
+163	add	1544	1158	1736	1272	0	Faded line near y=1268, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1728	1158	1932	1272	0	Faded line near y=1268, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1924	1158	2022	1272	0	Faded line near y=1268, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2014	1158	2186	1272	0	Faded line near y=1268, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2178	1158	2407	1272	0	Faded line near y=1268, group 5	Pale and abraded, compare neighbouring strokes
+163	add	2693	1174	2913	1292	0	Faded line near y=1288, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2905	1174	3109	1292	0	Faded line near y=1288, group 2	Pale and abraded, compare neighbouring strokes
+163	add	3101	1174	3330	1292	0	Faded line near y=1288, group 3	Pale and abraded, compare neighbouring strokes
+163	add	3322	1174	3509	1292	0	Faded line near y=1288, group 4	Pale and abraded, compare neighbouring strokes
+163	add	685	1187	849	1295	0	Faded line near y=1291, group 1	Pale and abraded, compare neighbouring strokes
+163	add	841	1187	999	1295	0	Faded line near y=1291, group 2	Pale and abraded, compare neighbouring strokes
+163	add	991	1187	1119	1295	0	Faded line near y=1291, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1111	1187	1284	1295	0	Faded line near y=1291, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1276	1187	1464	1295	0	Faded line near y=1291, group 5	Pale and abraded, compare neighbouring strokes
+163	add	1521	1227	1682	1330	0	Faded line near y=1326, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1674	1227	1830	1330	0	Faded line near y=1326, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1822	1227	2038	1330	0	Faded line near y=1326, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2030	1227	2175	1330	0	Faded line near y=1326, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2167	1227	2353	1330	0	Faded line near y=1326, group 5	Pale and abraded, compare neighbouring strokes
+163	add	2345	1227	2498	1330	0	Faded line near y=1326, group 6	Pale and abraded, compare neighbouring strokes
+163	add	2490	1227	2689	1330	0	Faded line near y=1326, group 7	Pale and abraded, compare neighbouring strokes
+163	add	688	1264	882	1355	0	Faded line near y=1351, group 1	Pale and abraded, compare neighbouring strokes
+163	add	874	1264	1086	1355	0	Faded line near y=1351, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1078	1264	1312	1355	0	Faded line near y=1351, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1304	1264	1481	1355	0	Faded line near y=1351, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1519	1270	1766	1389	0	Faded line near y=1385, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1758	1270	2024	1389	0	Faded line near y=1385, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2016	1270	2150	1389	0	Faded line near y=1385, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2142	1270	2299	1389	0	Faded line near y=1385, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2291	1270	2504	1389	0	Faded line near y=1385, group 5	Pale and abraded, compare neighbouring strokes
+163	add	688	1324	962	1416	0	Faded line near y=1412, group 1	Pale and abraded, compare neighbouring strokes
+163	add	954	1324	1138	1416	0	Faded line near y=1412, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1130	1324	1306	1416	0	Faded line near y=1412, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1298	1324	1482	1416	0	Faded line near y=1412, group 4	Pale and abraded, compare neighbouring strokes
+163	add	620	1591	776	1722	0	Narrow beside vessel	Spacing open
+163	add	990	1591	1335	1724	0	Double projection below green leaf	Spacing open
+163	add	1932	1612	2234	1714	0	Worn group between branches	Spacing open
+163	add	2801	1663	3087	1797	0	Final short label by punctures	Spacing open
+163	add	2385	2012	2702	2145	0	Faded line near y=2141, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2694	2012	2963	2145	0	Faded line near y=2141, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1579	2058	1815	2180	0	Faded line near y=2176, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1807	2058	1991	2180	0	Faded line near y=2176, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1983	2058	2212	2180	0	Faded line near y=2176, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2204	2058	2393	2180	0	Faded line near y=2176, group 4	Pale and abraded, compare neighbouring strokes
+163	add	950	2072	1107	2210	0	Faded line near y=2206, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1099	2072	1317	2210	0	Faded line near y=2206, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1309	2072	1517	2210	0	Faded line near y=2206, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2426	2102	2674	2226	0	Faded line near y=2222, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2666	2102	2779	2226	0	Faded line near y=2222, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2771	2102	2991	2226	0	Faded line near y=2222, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1569	2136	1721	2263	0	Faded line near y=2259, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1713	2136	1918	2263	0	Faded line near y=2259, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1910	2136	2131	2263	0	Faded line near y=2259, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2123	2136	2261	2263	0	Faded line near y=2259, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2253	2136	2433	2263	0	Faded line near y=2259, group 5	Pale and abraded, compare neighbouring strokes
+163	add	2669	2161	2877	2302	0	Faded line near y=2298, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2869	2161	3006	2302	0	Faded line near y=2298, group 2	Pale and abraded, compare neighbouring strokes
+163	add	880	2177	1093	2279	0	Faded line near y=2275, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1085	2177	1309	2279	0	Faded line near y=2275, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1301	2177	1539	2279	0	Faded line near y=2275, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1715	2210	1925	2341	0	Faded line near y=2337, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1917	2210	2148	2341	0	Faded line near y=2337, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2140	2210	2271	2341	0	Faded line near y=2337, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2263	2210	2444	2341	0	Faded line near y=2337, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2436	2210	2658	2341	0	Faded line near y=2337, group 5	Pale and abraded, compare neighbouring strokes
+163	add	2444	2236	2629	2360	0	Faded line near y=2356, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2621	2236	2848	2360	0	Faded line near y=2356, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2840	2236	3150	2360	0	Faded line near y=2356, group 3	Pale and abraded, compare neighbouring strokes
+163	add	763	2250	958	2358	0	Faded line near y=2354, group 1	Pale and abraded, compare neighbouring strokes
+163	add	950	2250	1220	2358	0	Faded line near y=2354, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1212	2250	1374	2358	0	Faded line near y=2354, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1366	2250	1541	2358	0	Faded line near y=2354, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1533	2250	1723	2358	0	Faded line near y=2354, group 5	Pale and abraded, compare neighbouring strokes
+163	add	1593	2291	1760	2421	0	Faded line near y=2417, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1752	2291	1906	2421	0	Faded line near y=2417, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1898	2291	2052	2421	0	Faded line near y=2417, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2044	2291	2185	2421	0	Faded line near y=2417, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2177	2291	2434	2421	0	Faded line near y=2417, group 5	Pale and abraded, compare neighbouring strokes
+163	add	3194	2296	3394	2425	0	Faded line near y=2421, group 1	Pale and abraded, compare neighbouring strokes
+163	add	3386	2296	3698	2425	0	Faded line near y=2421, group 2	Pale and abraded, compare neighbouring strokes
+163	add	775	2328	1010	2436	0	Faded line near y=2432, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1002	2328	1180	2436	0	Faded line near y=2432, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1172	2328	1334	2436	0	Faded line near y=2432, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1326	2328	1521	2436	0	Faded line near y=2432, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2588	2337	2807	2469	0	Faded line near y=2465, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2799	2337	3026	2469	0	Faded line near y=2465, group 2	Pale and abraded, compare neighbouring strokes
+163	add	3018	2337	3202	2469	0	Faded line near y=2465, group 3	Pale and abraded, compare neighbouring strokes
+163	add	3228	2379	3396	2506	0	Faded line near y=2502, group 1	Pale and abraded, compare neighbouring strokes
+163	add	3388	2379	3539	2506	0	Faded line near y=2502, group 2	Pale and abraded, compare neighbouring strokes
+163	add	3531	2379	3698	2506	0	Faded line near y=2502, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1601	2386	1779	2534	0	Faded line near y=2530, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1771	2386	1971	2534	0	Faded line near y=2530, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1963	2386	2163	2534	0	Faded line near y=2530, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2155	2386	2391	2534	0	Faded line near y=2530, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2383	2386	2596	2534	0	Faded line near y=2530, group 5	Pale and abraded, compare neighbouring strokes
+163	add	790	2410	963	2553	0	Faded line near y=2549, group 1	Pale and abraded, compare neighbouring strokes
+163	add	955	2410	1256	2553	0	Faded line near y=2549, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1248	2410	1567	2553	0	Faded line near y=2549, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2501	2421	2828	2552	0	Faded line near y=2548, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2820	2421	3080	2552	0	Faded line near y=2548, group 2	Pale and abraded, compare neighbouring strokes
+163	add	3072	2421	3236	2552	0	Faded line near y=2548, group 3	Pale and abraded, compare neighbouring strokes
+163	add	3286	2456	3514	2587	0	Faded line near y=2583, group 1	Pale and abraded, compare neighbouring strokes
+163	add	3506	2456	3696	2587	0	Faded line near y=2583, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1582	2472	1891	2599	0	Faded line near y=2595, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1883	2472	2090	2599	0	Faded line near y=2595, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2082	2472	2233	2599	0	Faded line near y=2595, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2225	2472	2504	2599	0	Faded line near y=2595, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2458	2493	2661	2618	0	Faded line near y=2614, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2653	2493	2848	2618	0	Faded line near y=2614, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2840	2493	3090	2618	0	Faded line near y=2614, group 3	Pale and abraded, compare neighbouring strokes
+163	add	3082	2493	3294	2618	0	Faded line near y=2614, group 4	Pale and abraded, compare neighbouring strokes
+163	add	801	2506	923	2612	0	Faded line near y=2608, group 1	Pale and abraded, compare neighbouring strokes
+163	add	915	2506	1063	2612	0	Faded line near y=2608, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1055	2506	1221	2612	0	Faded line near y=2608, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1213	2506	1439	2612	0	Faded line near y=2608, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1431	2506	1550	2612	0	Faded line near y=2608, group 5	Pale and abraded, compare neighbouring strokes
+163	add	1577	2537	1799	2669	0	Faded line near y=2665, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1791	2537	1998	2669	0	Faded line near y=2665, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1990	2537	2218	2669	0	Faded line near y=2665, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2210	2537	2448	2669	0	Faded line near y=2665, group 4	Pale and abraded, compare neighbouring strokes
+163	add	2337	2563	2547	2677	0	Faded line near y=2673, group 1	Pale and abraded, compare neighbouring strokes
+163	add	2539	2563	2712	2677	0	Faded line near y=2673, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2704	2563	2874	2677	0	Faded line near y=2673, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2866	2563	3191	2677	0	Faded line near y=2673, group 4	Pale and abraded, compare neighbouring strokes
+163	add	799	2580	942	2698	0	Faded line near y=2694, group 1	Pale and abraded, compare neighbouring strokes
+163	add	934	2580	1182	2698	0	Faded line near y=2694, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1174	2580	1402	2698	0	Faded line near y=2694, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1394	2580	1567	2698	0	Faded line near y=2694, group 4	Pale and abraded, compare neighbouring strokes
+163	add	1555	2615	1831	2729	0	Faded line near y=2725, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1823	2615	2036	2729	0	Faded line near y=2725, group 2	Pale and abraded, compare neighbouring strokes
+163	add	2028	2615	2214	2729	0	Faded line near y=2725, group 3	Pale and abraded, compare neighbouring strokes
+163	add	2206	2615	2314	2729	0	Faded line near y=2725, group 4	Pale and abraded, compare neighbouring strokes
+163	add	806	2656	1088	2756	0	Faded line near y=2752, group 1	Pale and abraded, compare neighbouring strokes
+163	add	1080	2656	1263	2756	0	Faded line near y=2752, group 2	Pale and abraded, compare neighbouring strokes
+163	add	1255	2656	1480	2756	0	Faded line near y=2752, group 3	Pale and abraded, compare neighbouring strokes
+163	add	1472	2656	1537	2756	0	Faded line near y=2752, group 4	Pale and abraded, compare neighbouring strokes
+163	add	707	2733	969	2867	0	Below passage, by foot of vessel	Spacing open
+163	add	2082	3117	2355	3256	0	Trace below small leaf between two roots	Nearly effaced, uncertain extent
+163	add	2526	3121	2766	3250	0	Pale curves just right of broad root	Spacing open
+163	add	823	3215	1088	3356	0	Faint pair and curves below damaged plant	Spacing open
+163	add	1356	3235	1580	3357	0	Faded doubled projection below green leaf	Spacing open
+163	note	0	0	4204	3809	0	Redrew four upper lines and eight lower ones in short runs, and isolated labels on three tiers. Left edge fragments and number excluded.	Very faint near central fold and beneath lowest green leaves. Provisional cuts overlap on crowded lines. Last tier includes possible traces only.
+164	remove	0	0	661	3761	0	Exposed sideways passage repeated from scan 157	Excluded from main writing map
+164	remove	4211	540	4465	847	0	Dashes inside blue flower	Excluded from main writing map
+164	remove	1344	550	1651	751	0	Leaf tip and raised strokes replaced	Excluded from main writing map
+164	remove	4730	581	5110	883	0	Flower stem	Excluded from main writing map
+164	remove	4449	849	4691	971	0	Lower edge of blue flower	Excluded from main writing map
+164	remove	1000	1041	2955	2360	0	Replace two faded passages beside vessels, clear root outlines	Excluded from main writing map
+164	remove	3649	1342	4018	1447	0	Stem curve below paragraph	Excluded from main writing map
+164	remove	6694	1884	6899	1970	0	Base of leafy head	Excluded from main writing map
+164	remove	6926	2145	7019	2406	0	Stalk edge	Excluded from main writing map
+164	add	1364	624	1590	757	0	Dark pair among roots	Spacing open
+164	add	1273	1125	1415	1304	0	Faded line near y=1300, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1407	1125	1551	1304	0	Faded line near y=1300, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1543	1125	1646	1304	0	Faded line near y=1300, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1638	1125	1777	1304	0	Faded line near y=1300, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1769	1125	1938	1304	0	Faded line near y=1300, group 5	Pale and abraded, compare neighbouring strokes
+164	add	2418	1143	2666	1274	0	Faded line near y=1270, group 1	Pale and abraded, compare neighbouring strokes
+164	add	2658	1143	2874	1274	0	Faded line near y=1270, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1069	1162	1262	1300	0	Faded line near y=1296, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1963	1167	2155	1312	0	Faded line near y=1308, group 1	Pale and abraded, compare neighbouring strokes
+164	add	2147	1167	2309	1312	0	Faded line near y=1308, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1069	1271	1218	1375	0	Faded line near y=1371, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1210	1271	1342	1375	0	Faded line near y=1371, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1334	1271	1544	1375	0	Faded line near y=1371, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1536	1271	1701	1375	0	Faded line near y=1371, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1693	1271	1748	1375	0	Faded line near y=1371, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1740	1271	1971	1375	0	Faded line near y=1371, group 6	Pale and abraded, compare neighbouring strokes
+164	add	1963	1271	2142	1375	0	Faded line near y=1371, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2134	1271	2365	1375	0	Faded line near y=1371, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2357	1271	2553	1375	0	Faded line near y=1371, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2545	1271	2714	1375	0	Faded line near y=1371, group 10	Pale and abraded, compare neighbouring strokes
+164	add	2706	1271	2862	1375	0	Faded line near y=1371, group 11	Pale and abraded, compare neighbouring strokes
+164	add	1058	1345	1282	1448	0	Faded line near y=1444, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1274	1345	1466	1448	0	Faded line near y=1444, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1458	1345	1648	1448	0	Faded line near y=1444, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1640	1345	1817	1448	0	Faded line near y=1444, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1809	1345	1920	1448	0	Faded line near y=1444, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1912	1345	2083	1448	0	Faded line near y=1444, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2075	1345	2210	1448	0	Faded line near y=1444, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2202	1345	2344	1448	0	Faded line near y=1444, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2336	1345	2460	1448	0	Faded line near y=1444, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2452	1345	2610	1448	0	Faded line near y=1444, group 10	Pale and abraded, compare neighbouring strokes
+164	add	2602	1345	2749	1448	0	Faded line near y=1444, group 11	Pale and abraded, compare neighbouring strokes
+164	add	2741	1345	2873	1448	0	Faded line near y=1444, group 12	Pale and abraded, compare neighbouring strokes
+164	add	1071	1406	1293	1509	0	Faded line near y=1505, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1285	1406	1472	1509	0	Faded line near y=1505, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1464	1406	1618	1509	0	Faded line near y=1505, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1610	1406	1776	1509	0	Faded line near y=1505, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1768	1406	1990	1509	0	Faded line near y=1505, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1982	1406	2201	1509	0	Faded line near y=1505, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2193	1406	2374	1509	0	Faded line near y=1505, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2366	1406	2604	1509	0	Faded line near y=1505, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2596	1406	2728	1509	0	Faded line near y=1505, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2720	1406	2884	1509	0	Faded line near y=1505, group 10	Pale and abraded, compare neighbouring strokes
+164	add	1066	1453	1228	1569	0	Faded line near y=1565, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1220	1453	1343	1569	0	Faded line near y=1565, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1335	1453	1495	1569	0	Faded line near y=1565, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1487	1453	1664	1569	0	Faded line near y=1565, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1656	1453	1837	1569	0	Faded line near y=1565, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1829	1453	2023	1569	0	Faded line near y=1565, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2015	1453	2273	1569	0	Faded line near y=1565, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2265	1453	2595	1569	0	Faded line near y=1565, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2587	1453	2759	1569	0	Faded line near y=1565, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2751	1453	2918	1569	0	Faded line near y=1565, group 10	Pale and abraded, compare neighbouring strokes
+164	add	1077	1501	1216	1622	0	Faded line near y=1618, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1208	1501	1353	1622	0	Faded line near y=1618, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1345	1501	1520	1622	0	Faded line near y=1618, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1512	1501	1671	1622	0	Faded line near y=1618, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1663	1501	1827	1622	0	Faded line near y=1618, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1819	1501	2035	1622	0	Faded line near y=1618, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2027	1501	2189	1622	0	Faded line near y=1618, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2181	1501	2342	1622	0	Faded line near y=1618, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2334	1501	2506	1622	0	Faded line near y=1618, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2498	1501	2727	1622	0	Faded line near y=1618, group 10	Pale and abraded, compare neighbouring strokes
+164	add	2719	1501	2922	1622	0	Faded line near y=1618, group 11	Pale and abraded, compare neighbouring strokes
+164	add	1086	1584	1327	1683	0	Faded line near y=1679, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1319	1584	1446	1683	0	Faded line near y=1679, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1438	1584	1595	1683	0	Faded line near y=1679, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1587	1584	1687	1683	0	Faded line near y=1679, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1679	1584	1788	1683	0	Faded line near y=1679, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1780	1584	2059	1683	0	Faded line near y=1679, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2051	1584	2329	1683	0	Faded line near y=1679, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2321	1584	2459	1683	0	Faded line near y=1679, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2451	1584	2677	1683	0	Faded line near y=1679, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2669	1584	2851	1683	0	Faded line near y=1679, group 10	Pale and abraded, compare neighbouring strokes
+164	add	2843	1584	2926	1683	0	Faded line near y=1679, group 11	Pale and abraded, compare neighbouring strokes
+164	add	1087	1655	1315	1742	0	Faded line near y=1738, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1307	1655	1522	1742	0	Faded line near y=1738, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1085	1711	1344	1891	0	Faded line near y=1887, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1336	1711	1582	1891	0	Faded line near y=1887, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1574	1711	1814	1891	0	Faded line near y=1887, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1806	1711	1944	1891	0	Faded line near y=1887, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1936	1711	2166	1891	0	Faded line near y=1887, group 5	Pale and abraded, compare neighbouring strokes
+164	add	2158	1711	2392	1891	0	Faded line near y=1887, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2384	1711	2611	1891	0	Faded line near y=1887, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2603	1711	2809	1891	0	Faded line near y=1887, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2801	1711	2928	1891	0	Faded line near y=1887, group 9	Pale and abraded, compare neighbouring strokes
+164	add	1109	1816	1284	1936	0	Faded line near y=1932, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1276	1816	1478	1936	0	Faded line near y=1932, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1470	1816	1604	1936	0	Faded line near y=1932, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1596	1816	1861	1936	0	Faded line near y=1932, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1853	1816	2028	1936	0	Faded line near y=1932, group 5	Pale and abraded, compare neighbouring strokes
+164	add	2020	1816	2198	1936	0	Faded line near y=1932, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2190	1816	2373	1936	0	Faded line near y=1932, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2365	1816	2511	1936	0	Faded line near y=1932, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2503	1816	2662	1936	0	Faded line near y=1932, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2654	1816	2914	1936	0	Faded line near y=1932, group 10	Pale and abraded, compare neighbouring strokes
+164	add	1118	1884	1349	2000	0	Faded line near y=1996, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1341	1884	1556	2000	0	Faded line near y=1996, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1548	1884	1756	2000	0	Faded line near y=1996, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1748	1884	1942	2000	0	Faded line near y=1996, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1934	1884	2150	2000	0	Faded line near y=1996, group 5	Pale and abraded, compare neighbouring strokes
+164	add	2142	1884	2340	2000	0	Faded line near y=1996, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2332	1884	2553	2000	0	Faded line near y=1996, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2545	1884	2754	2000	0	Faded line near y=1996, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2746	1884	2900	2000	0	Faded line near y=1996, group 9	Pale and abraded, compare neighbouring strokes
+164	add	7372	1951	7534	2103	0	Rightmost group at worn folded edge	Spacing open
+164	add	1129	1954	1361	2063	0	Faded line near y=2059, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1353	1954	1531	2063	0	Faded line near y=2059, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1523	1954	1657	2063	0	Faded line near y=2059, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1649	1954	1821	2063	0	Faded line near y=2059, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1813	1954	1994	2063	0	Faded line near y=2059, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1986	1954	2109	2063	0	Faded line near y=2059, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2101	1954	2284	2063	0	Faded line near y=2059, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2276	1954	2424	2063	0	Faded line near y=2059, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2416	1954	2588	2063	0	Faded line near y=2059, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2580	1954	2772	2063	0	Faded line near y=2059, group 10	Pale and abraded, compare neighbouring strokes
+164	add	2764	1954	2906	2063	0	Faded line near y=2059, group 11	Pale and abraded, compare neighbouring strokes
+164	add	1125	2017	1281	2129	0	Faded line near y=2125, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1273	2017	1434	2129	0	Faded line near y=2125, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1426	2017	1592	2129	0	Faded line near y=2125, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1584	2017	1800	2129	0	Faded line near y=2125, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1792	2017	1916	2129	0	Faded line near y=2125, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1908	2017	2087	2129	0	Faded line near y=2125, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2079	2017	2316	2129	0	Faded line near y=2125, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2308	2017	2583	2129	0	Faded line near y=2125, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2575	2017	2748	2129	0	Faded line near y=2125, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2740	2017	2905	2129	0	Faded line near y=2125, group 10	Pale and abraded, compare neighbouring strokes
+164	add	1129	2092	1324	2190	0	Faded line near y=2186, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1316	2092	1477	2190	0	Faded line near y=2186, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1469	2092	1688	2190	0	Faded line near y=2186, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1680	2092	1870	2190	0	Faded line near y=2186, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1862	2092	2067	2190	0	Faded line near y=2186, group 5	Pale and abraded, compare neighbouring strokes
+164	add	2059	2092	2193	2190	0	Faded line near y=2186, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2185	2092	2370	2190	0	Faded line near y=2186, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2362	2092	2583	2190	0	Faded line near y=2186, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2575	2092	2717	2190	0	Faded line near y=2186, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2709	2092	2901	2190	0	Faded line near y=2186, group 10	Pale and abraded, compare neighbouring strokes
+164	add	1134	2145	1281	2264	0	Faded line near y=2260, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1273	2145	1488	2264	0	Faded line near y=2260, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1480	2145	1654	2264	0	Faded line near y=2260, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1646	2145	1905	2264	0	Faded line near y=2260, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1897	2145	2033	2264	0	Faded line near y=2260, group 5	Pale and abraded, compare neighbouring strokes
+164	add	2025	2145	2273	2264	0	Faded line near y=2260, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2265	2145	2422	2264	0	Faded line near y=2260, group 7	Pale and abraded, compare neighbouring strokes
+164	add	2414	2145	2568	2264	0	Faded line near y=2260, group 8	Pale and abraded, compare neighbouring strokes
+164	add	2560	2145	2744	2264	0	Faded line near y=2260, group 9	Pale and abraded, compare neighbouring strokes
+164	add	2736	2145	2903	2264	0	Faded line near y=2260, group 10	Pale and abraded, compare neighbouring strokes
+164	add	1154	2218	1295	2317	0	Faded line near y=2313, group 1	Pale and abraded, compare neighbouring strokes
+164	add	1287	2218	1434	2317	0	Faded line near y=2313, group 2	Pale and abraded, compare neighbouring strokes
+164	add	1426	2218	1626	2317	0	Faded line near y=2313, group 3	Pale and abraded, compare neighbouring strokes
+164	add	1618	2218	1778	2317	0	Faded line near y=2313, group 4	Pale and abraded, compare neighbouring strokes
+164	add	1770	2218	1987	2317	0	Faded line near y=2313, group 5	Pale and abraded, compare neighbouring strokes
+164	add	1979	2218	2190	2317	0	Faded line near y=2313, group 6	Pale and abraded, compare neighbouring strokes
+164	add	2182	2218	2315	2317	0	Faded line near y=2313, group 7	Pale and abraded, compare neighbouring strokes
+164	add	7358	2273	7542	2387	0	Faded final group at right edge	Spacing open
+164	add	1867	2702	2205	2870	0	Faint group near loop of two leaves	Spacing open
+164	add	2657	2724	2949	2860	0	Rightmost label just before fold	Spacing open
+164	add	1360	2740	1674	2881	0	Long pale run along root	Spacing open
+164	add	792	2787	1099	2930	0	Isolate low under vessel	Spacing open
+164	note	0	0	7796	3761	0	Redrew two worn passages in first panel, checked labels and passages around blue bloom and forked stem. Repeated sliver excluded.	Punctures interrupt upper left. Ink at far right fades into fold. Raised strokes and tails can extend into adjacent boxes.
+165	remove	0	0	355	3500	0	Exposed other leaf and crease	Excluded from main writing map
+165	remove	2198	122	2361	266	0	Folio number	Excluded from main writing map
+165	remove	1384	2166	1717	2280	0	Green leaf and stem	Excluded from main writing map
+165	remove	1340	2275	1580	2445	0	Replace overlapping draft in manually traced group	Keep hand bounds
+165	remove	1616	2910	1735	3063	0	Root edge	Excluded from main writing map
+165	add	1021	2255	1325	2418	0	Long raised bar and thin tail above first line	Separated from next projection
+165	add	1340	2275	1580	2445	0	Adjacent raised loop and curves near stem	Spacing open
+165	note	0	0	2737	3752	0	Both sets of lines beside stalk reviewed including short endings left of stalk. Exposed left edge and number excluded.	Upper extended bars can appear detached, contacts with stem uncertain.
+166	remove	0	0	366	3697	0	Repeated exposed sideways passage from scan 157	Excluded from main writing map
+166	remove	1113	488	1558	728	0	Blue flower and points	Excluded from main writing map
+166	remove	2058	625	2270	792	0	Fine stem and blue traces	Excluded from main writing map
+166	remove	1755	673	1817	1109	0	Vertical blue streak	Excluded from main writing map
+166	remove	1579	737	1756	865	0	Replace overlapping draft in manually traced group	Keep hand bounds
+166	remove	1621	868	1687	966	0	Dark sloping branch	Excluded from main writing map
+166	remove	1692	940	1767	1006	0	Replace overlapping draft in manually traced group	Keep hand bounds
+166	remove	1852	959	1945	1166	0	Right sloping stalk	Excluded from main writing map
+166	remove	1721	1024	1788	1110	0	Replace overlapping draft in manually traced group	Keep hand bounds
+166	remove	1374	1063	1512	1168	0	Green tip beneath writing	Excluded from main writing map
+166	remove	1557	1137	1734	1223	0	Leaf above fork	Excluded from main writing map
+166	remove	2099	2318	2316	2404	0	Green tips	Excluded from main writing map
+166	remove	1166	2324	1338	2405	0	Leaf tips	Excluded from main writing map
+166	remove	1726	2710	1986	2828	0	Brown root outline	Excluded from main writing map
+166	remove	2314	3352	2630	3616	0	Rising figures near lower margin	Likely numbering, distinct from paragraphs
+166	add	1579	737	1756	865	0	Narrow run between two stems	Spacing open
+166	add	1604	827	1760	918	0	Curving ending above blue streak	Spacing open
+166	add	1641	890	1772	962	0	Small marks between stems	Spacing open
+166	add	1827	937	1877	994	0	Short isolated curve to right of central vertical	Possible single mark
+166	add	1692	940	1767	1006	0	Short return in narrowing space	Spacing open
+166	add	2156	1021	2258	1127	0	Faded high mark and pale base between darker groups	Spacing open
+166	add	1721	1024	1788	1110	0	Two tiny signs left of central vertical	Very faint
+166	note	0	0	2838	3697	0	Checked writing through spaces between upper stems and across lower fork. Lower right figures and sideways edge treated separately.	One short curve beside blue stalk and nearby faded strokes may be isolated or parts of adjacent runs.
+167	remove	2241	200	2410	421	0	Folio number	Excluded from main writing map
+167	remove	1433	432	1615	564	0	Left side of pointed flower	Excluded from main writing map
+167	remove	1716	523	1902	613	0	Flower outline beneath writing	Excluded from main writing map
+167	remove	1426	592	1977	800	0	Flower outline and repeated circles	Excluded from main writing map
+167	remove	2024	599	2241	670	0	Replace overlapping draft in manually traced group	Keep hand bounds
+167	remove	1141	781	1340	1041	0	Inner flower contours	Excluded from main writing map
+167	remove	836	987	1136	1098	0	Replace overlapping draft in manually traced group	Keep hand bounds
+167	remove	1115	1180	1318	1334	0	Leaf edge and coloured ground	Excluded from main writing map
+167	remove	1062	1357	1154	1543	0	Leaf outline	Excluded from main writing map
+167	remove	1052	1591	1164	1826	0	Outer arcs of leaf	Excluded from main writing map
+167	remove	1064	2062	1164	2420	0	Repeated leaf edge beside brown stain	Excluded from main writing map
+167	remove	866	2354	1113	2480	0	Replace overlapping draft in manually traced group	Keep hand bounds
+167	remove	1021	2649	1122	2811	0	Stain tapering below last line	Excluded from main writing map
+167	add	2024	599	2241	670	0	Last short line over pointed flower to right	Spacing open
+167	add	836	987	1136	1098	0	Dark upright over stain near flower	Neighbouring stroke on green
+167	add	866	2354	1113	2480	0	Raised branched projection and dark hook across stain	Spacing open
+167	note	0	0	2718	3758	0	Checked upper fork including short right ending and long column down left. Removed number and clear decoration.	Stain obscures several ends, adjacent flower hatching and leaf edges can enter boxes.
+168	remove	0	0	405	3697	0	Exposed edge with repeated text from scan 157	Excluded from main writing map
+168	remove	1188	104	1369	243	0	Pale inverted mark	Perhaps transferred folio number
+168	remove	2255	329	2400	659	0	Red flower heads and stem	Excluded from main writing map
+168	remove	2158	484	2268	583	0	Replace overlapping draft in manually traced group	Keep hand bounds
+168	remove	1941	504	2057	565	0	Replace overlapping draft in manually traced group	Keep hand bounds
+168	remove	1799	593	1910	710	0	Two converging stems	Excluded from main writing map
+168	remove	2092	654	2215	900	0	Red stems emerging from fork	Excluded from main writing map
+168	remove	2501	824	2596	930	0	Replace overlapping draft in manually traced group	Keep hand bounds
+168	remove	1510	926	1779	1000	0	Green leaf tips	Excluded from main writing map
+168	remove	774	2643	2750	3650	0	Repeated thin oblique crescents along four brown bulbs	Curves follow contours, no clear writing groups
+168	add	1932	252	2055	357	0	Tall paired stroke beside upper red tips	Spacing open
+168	add	2406	277	2489	377	0	Small marks between upper red tips	First row
+168	add	1955	339	2052	443	0	Adjacent upright narrow pair	Spacing open
+168	add	1947	427	2057	500	0	Short dark group beside third red pair	Spacing open
+168	add	2158	484	2268	583	0	Raised loop beside right red branch	Spacing open
+168	add	1941	504	2057	565	0	Short narrow group between spikes	Spacing open
+168	add	2153	545	2286	619	0	Lower loop beside right red branch	Spacing open
+168	add	1965	554	2061	617	0	Final small curves in central gap	Spacing open
+168	add	2501	824	2596	930	0	Final short group between tips of green leaves	Spacing open
+168	note	0	0	2838	3697	0	Reviewed all lines through red tips, including short vertical stacks. Diagonal repeating hooks in brown bulbs treated as hatching. Sideways sliver excluded.	Tip outlines crowd text. Pale top marks may be transfer.
+169	remove	0	0	189	3754	0	Adjacent leaf repeats part of scan 168	Excluded from main writing map
+169	remove	2165	129	2389	273	0	Folio number	Excluded from main writing map
+169	remove	1619	135	1754	236	0	Green fleck above text	Excluded from main writing map
+169	remove	1176	944	1341	1084	0	Rounded dark blue bud	Excluded from main writing map
+169	remove	1116	2266	1294	2451	0	Small mark between leaves	No clear sequence
+169	add	929	933	1157	1045	0	Last low group to left of blue bud	Spacing open
+169	note	0	0	2728	3754	0	Checked top passage including two runs beyond buds and short indented ending. Number, adjacent leaf and bud edge excluded.	Raised loops and short strokes between closely spaced rows can share boxes.

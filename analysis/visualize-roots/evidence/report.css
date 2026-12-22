@@ -1,0 +1,70 @@
+@import url("../../font/forms.css");
+*{box-sizing:border-box}
+:root{color-scheme:light;--green:#164b46;--berry:#933a2c;--thin:#d9d4c6;--ink:#292b25;--muted:#595c54;--cream:#f7f5ed;--paper:#fffefa}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.53 "MS 408 Forms",system-ui,sans-serif}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover,a:focus-visible{color:var(--berry)}
+nav{position:sticky;z-index:4;top:0;display:flex;gap:24px;padding:14px max(5%,calc((100vw - 1200px)/2));background:#153f3d;overflow:auto;white-space:nowrap;scrollbar-width:thin}
+nav a{font-size:.92rem;color:white;text-decoration:none}
+nav a:hover,nav a:focus-visible{color:#ffdc95}
+nav a:first-child{margin-right:auto;font-weight:650}
+main{width:min(1200px,90%);margin:auto}
+header.intro{padding:3rem 0 1.3rem}
+header.intro p{font-size:1.16rem;max-width:76ch}
+header.intro small,.kicker{color:var(--berry);font-weight:680;letter-spacing:.11em;font-size:.81rem}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.15;letter-spacing:-.02em;color:#173c36}
+h1{font-size:clamp(2.45rem,6vw,4.7rem);margin:.32em 0}
+h2{font-size:clamp(2rem,4vw,3rem);margin:.35em 0 .58em}
+h3{font-size:1.65rem;margin:1.45em 0 .65em}
+h4{margin:0 0 .6em}
+p{max-width:83ch;margin:.8em 0 1.3em}
+section,footer{margin-top:3rem;padding:2.4rem 0 0;border-top:1px solid #b5b5a5}
+section,article,body{scroll-margin-top:70px}
+.two,.three,.record,.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.three,.record{grid-template-columns:repeat(3,minmax(0,1fr))}
+.two,.three{margin:1rem 0}
+.stats a{padding:1.25rem 1.5rem;background:#e6ede7;border-radius:6px;line-height:1.38;text-decoration:none}
+.stats strong{font:2.4rem Georgia,serif;display:block;margin-bottom:6px}
+figure{margin:0;text-align:center;padding:13px;border:1px solid var(--thin);background:var(--paper);border-radius:8px;min-width:0}
+figcaption{font-size:.96rem;font-weight:650;color:#463e32}
+.plant>a{display:flex;align-items:center;justify-content:center;height:235px;margin-bottom:8px}
+.plant span{display:inline-block;position:relative;max-width:100%;height:100%}
+.plant img{display:block;width:100%;height:100%;object-fit:contain}
+.plant i{position:absolute;border:2.8px solid #ca231b;box-shadow:0 0 0 1px #fff9;border-radius:50%;pointer-events:none}
+.hero .plant>a{height:clamp(260px,28vw,370px)}
+.hero .plant span,.plant:first-child span{width:100%}
+.ink{display:flex;flex-direction:column;justify-content:flex-start;align-items:center}
+.detail{display:flex;align-items:center;justify-content:center;margin:.55em 0;height:145px;width:100%}
+.detail img{object-fit:contain;width:100%;height:100%}
+.sign{color:var(--green);font:1.95rem/1.3 "MS 408 Forms","DejaVu Sans",sans-serif;letter-spacing:.035em;overflow-wrap:anywhere}
+.code{font:.86rem/1.5 ui-monospace,monospace}
+.ref,small,.hit{color:var(--muted);font-size:.86rem}
+.ref{margin-top:.55rem}
+.ink p{margin:.5rem 0}
+details{border:1px solid var(--thin);padding:1em;background:#f0ede3;border-radius:6px}
+summary{cursor:pointer;color:var(--green);font-weight:600}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:1.3em 0}
+.jump a{padding:6px 12px;border-radius:5px;border:1px solid #c0c9bd;text-decoration:none;background:#fff}
+article{padding:1.25rem 1.45rem 1.5rem;margin:1.1rem 0;background:var(--paper);border:1px solid var(--thin);border-radius:8px;font-size:.95rem}
+article:target{border-color:var(--green);box-shadow:0 0 0 2px var(--green)}
+article header{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;padding:0 0 .95rem;margin-bottom:1.2rem;border-bottom:1px solid var(--thin)}
+article h3{margin:0 auto 0 0}
+article header span{padding:3px 12px;background:#eeeadd;color:#5a4631;border-radius:18px;font-size:.87rem}
+.record{gap:26px}.record>div{min-width:0}
+.duo{gap:8px}.duo figure{padding:6px 1px}
+.duo .plant>a{height:173px}
+.duo figcaption{font-size:.86rem}
+.duo .plant:nth-child(2)>a{container-type:size}
+.duo .plant:nth-child(2) span{width:100%;height:auto;max-width:calc(100cqh * var(--ratio, .7))}
+.record .detail{height:112px}
+.record details{padding:.75em}
+.hit{padding:.6em 0;border-bottom:1px solid var(--thin);overflow-wrap:anywhere}
+.hit b{display:block;color:var(--ink);font-size:1.5rem}
+.empty{padding:1.3em 0;background:var(--cream);color:var(--muted);text-align:center}
+table{width:100%;font-size:.86rem;text-align:right;border-collapse:collapse;margin:1em 0}
+td,th{padding:.55rem .22rem;border-bottom:1px solid var(--thin)}
+td:first-child,th:first-child{text-align:left}
+footer{padding-bottom:4rem}
+@media(max-width:980px){.record{grid-template-columns:1fr 1fr}.record>div:last-child{grid-column:1/-1}.three{gap:9px}.three figure{padding:9px}.three .detail{height:120px}.three .sign{font-size:1.65rem}.stats a{padding:1rem}.code{font-size:.8rem}}
+@media(max-width:720px){.two,.three,.record{grid-template-columns:1fr}.stats{gap:5px}.stats a{display:flex;align-items:center;gap:15px}.stats strong{font-size:1.72rem;min-width:6.25rem}nav{gap:15px}.hero .plant>a{height:240px}article{padding:1rem}header.intro{padding-top:2rem}section{margin-top:2rem}h3{font-size:1.45rem}.record{gap:20px}}
+@media print{nav,.jump{display:none}body{background:white}article,figure{break-inside:avoid}main{width:100%}}

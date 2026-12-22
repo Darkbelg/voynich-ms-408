@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Testing meanings · Voynich MS 408</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="study.css">
+<script defer src="cards.js"></script>
+<script defer src="study.js"></script>
+</head>
+<body>
+<header><div class="top">
+<a class="title" href="../parallel/index.html">Voynich <span>MS 408</span></a>
+<div class="breadcrumb">Testing meanings</div>
+<a href="README.md">Study notes</a>
+<a href="results/scores.tsv">Results ↓</a>
+</div></header>
+<main>
+<nav aria-label="Comparisons"></nav>
+<section id="lead">
+<div><p id="kicker"></p><h1></h1><p id="finding"></p></div>
+<aside><h2 id="stat"></h2><p id="detail"></p></aside>
+</section>
+<div id="pairs" hidden>
+  <button id="prev" type="button">← Previous</button>
+  <select id="pair" aria-label="Select comparison"></select>
+  <button id="next" type="button">Next →</button>
+</div>
+<div class="controls"><div><strong id="count"></strong> · Select a sign to see it in the book</div>
+<label><input id="bounds" type="checkbox" checked> Mark location</label>
+<label><input id="turn" type="checkbox" checked> Align writing</label></div>
+<div id="cases"></div>
+<footer>Ordinary Yale colour scans. The upper photograph shows the illustrated setting. The strip enlarges the writing in the book’s indexed order. Each G number refers to a visible shape. Unresolved signs stay open. <a href="results/views.tsv">Inspect the coordinates</a> · <a href="sources.tsv">Sources</a></footer>
+</main></body>
+</html>

@@ -1,0 +1,113 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+187	18700101	187001001	target	?	?	?	both open	-
+187	18700111	187001041	target	?	[G8]	[G8]	tentative match	-
+187	18700205	187002014	target	?	[G87]	[G87]	tentative match	-
+187	18700307	187003030	target	?	?	[G296]	different	-
+187	18700901	187009002	target	?	?	[G87]	different	-
+187	18701501	187015001	control	G3	G3	G3	firm match	1
+187	18701501	187015003	target	?	[G63]	G63	tentative match	-
+187	18701811	187018052	target	?	[G63]	[G3]	different	-
+187	18702304	187023021	target	?	[G54]	G54	tentative match	-
+187	18703203	187032011	target	?	G10	G10	firm match	-
+187	18703213	187032048	target	?	[G3]	G3	tentative match	-
+187	18703801	187038003	target	?	[G87]	G87	tentative match	-
+187	18703801	187038004	control	G8	G8	G8	firm match	1
+188	18800911	188009048	target	?	[G54]	[G54]	tentative match	-
+188	18801908	188019039	control	G57	G57	G57	firm match	1
+188	18801908	188019041	target	?	G10	G10	firm match	-
+188	18802702	188027007	target	?	G10	G10	firm match	-
+189	18900707	189007031	control	G296	G296	G296	firm match	1
+189	18900707	189007034	target	?	[G63]	G63	tentative match	-
+189	18903102	189031008	target	?	[G63]	[G63]	tentative match	-
+189	18904403	189044014	target	?	G57+G8+G8+[G9b]	G57+G8+G8+[G9b]	tentative match	-
+190	19000902	190009012	target	?	G63	G63	firm match	-
+190	19001305	190013021	control	G2	G2	G2	firm match	1
+190	19001305	190013023	target	?	[G63]	G63	tentative match	-
+190	19001909	190019025	target	?	G63	G63	firm match	-
+190	19002001	190020005	target	?	[G63]	G63	tentative match	-
+190	19002104	190021016	target	?	G63	G63	firm match	-
+190	19002608	190026036	target	?	G63	G63	firm match	-
+190	19002909	190029044	target	?	[G63]	[G63]	tentative match	-
+190	19003004	190030017	target	?	?	[G296]+G296+?	different	-
+190	19003004	190030019	target	?	G63	G63	firm match	-
+190	19003004	190030023	target	?	G10	G10	firm match	-
+190	19003103	190031013	target	?	G63	G63	firm match	-
+190	19003207	190032033	target	?	G63	G63	firm match	-
+190	19003210	190032050	target	?	[G9a]+[G63]	G9a+G63	tentative match	-
+190	19003901	190039002	control	G87	G87	G87	firm match	1
+190	19003901	190039006	control	G8	G8	G8	firm match	1
+190	19003901	190039008	target	?	[G9b]	G8	different	-
+190	19004003	190040014	target	?	[G63]	G63	tentative match	-
+190	19004309	190043038	control	G87	G87	G87	firm match	1
+190	19004309	190043039	target	?	G63	G63	firm match	-
+190	19004501	190045001	control	G75	G75	G75	firm match	1
+190	19004501	190045002	target	?	G63	G63	firm match	-
+190	19004611	190046044	target	?	G63	G63	firm match	-
+190	19095201	190952002	target	?	?	?	both open	-
+190	19095301	190953001	target	?	?	?	both open	-
+190	19095301	190953002	target	?	?	?	both open	-
+190	19095401	190954001	target	?	?	?	both open	-
+190	19095401	190954002	target	?	?	?	both open	-
+191	19100106	191001031	control	G296	G296	G296	firm match	1
+191	19100106	191001033	target	?	G63	G63	firm match	-
+191	19100106	191001037	control	G63	G63	G63	firm match	1
+191	19100405	191004025	target	?	G87	G87	firm match	-
+191	19101201	191012001	target	?	G75	[G75]	tentative match	-
+191	19101308	191013033	target	?	[G87]	[G87]	tentative match	-
+191	19102709	191027048	target	?	[G2]	[G2]	tentative match	-
+191	19102709	191027051	control	G8	G8	G8	firm match	1
+191	19103201	191032004	target	?	G10	G10	firm match	-
+191	19103406	191034030	target	?	[G63]	[G63]	tentative match	-
+191	19103508	191035035	target	?	G9a	G9a	firm match	-
+191	19190201	191902001	target	?	?	?	both open	-
+191	19190202	191902002	target	?	?	?	both open	-
+191	19190202	191902003	target	?	[G63]	[G63]	tentative match	-
+191	19190301	191903001	target	?	?	?	both open	-
+191	19190301	191903002	target	?	?	?	both open	-
+191	19190301	191903003	target	?	?	?	both open	-
+192	19200601	192006006	target	?	[G9a]	[G9a]	tentative match	-
+192	19201003	192010012	control	G8	G8	G8	firm match	1
+192	19201003	192010013	target	?	G63	G63	firm match	-
+192	19201810	192018037	target	?	[G63]	[G63]	tentative match	-
+192	19202601	192026002	target	?	G63	G63	firm match	-
+192	19203201	192032003	target	?	?	[G75]	different	-
+192	19203202	192032004	target	?	?	?	both open	-
+192	19203202	192032005	target	?	[G87]	[G87]	tentative match	-
+192	19203202	192032006	target	?	[G64]	[G64]	tentative match	-
+192	19204105	192041023	control	G87	G87	G87	firm match	1
+192	19204105	192041028	target	?	?	?	both open	-
+192	19204501	192045002	control	G87	[G87]	[G75]	different	0
+192	19204501	192045003	target	?	G63	G63	firm match	-
+192	19204610	192046038	control	G75	G75	G75	firm match	1
+192	19204610	192046044	target	?	?	?	both open	-
+192	19204908	192049029	target	?	[G87]	[G87]	tentative match	-
+192	19294901	192949001	target	?	?	?	both open	-
+192	19294901	192949002	target	?	?	?	both open	-
+192	19294901	192949003	target	?	?	?	both open	-
+192	19295001	192950001	target	?	?	?	both open	-
+192	19295001	192950002	target	?	?	?	both open	-
+192	19295001	192950003	target	?	?	?	both open	-
+193	19300106	193001036	target	?	G10	G10	firm match	-
+193	19300401	193004001	target	?	G75	G75	firm match	-
+193	19301108	193011031	target	?	G75	G75	firm match	-
+193	19301108	193011035	control	G87	[G87]	[G87]	tentative match	1
+193	19302110	193021048	target	?	[G64]	G64	tentative match	-
+193	19302806	193028015	target	?	[G57]	[G57]	tentative match	-
+193	19304102	193041006	target	?	[G3]	[G3]	tentative match	-
+194	30	131313	target	?	[G57]	[G296]	different	-
+194	36	131339	control	G7	G7	G7	firm match	1
+194	36	131340	target	?	[G2]	[G2]	tentative match	-
+194	37	131348	target	?	[G57]	[G57]	tentative match	-
+194	37	131351	control	G799	G799	G799	firm match	1
+194	61	131604	target	?	[G57]	[G57]	tentative match	-
+194	61	131605	control	G54	G54	G54	firm match	1
+194	64	131620	target	?	G57+G8+[G9a]	[G9a]	different	-
+194	69	131645	target	?	G63	G63	firm match	-
+194	70	131650	target	?	[G799]	G799	tentative match	-
+194	19400610	194006054	target	?	G10	G10	firm match	-
+194	19401111	194011047	target	?	[G64]	[G64]	tentative match	-
+194	19401311	194013054	target	?	[G63]	[G63]	tentative match	-
+194	19401506	194015030	target	?	?	[G63]	different	-
+194	19402205	194022015	target	?	[G64]	[G64]	tentative match	-
+194	19403301	194033001	target	?	[G63]	[G63]	tentative match	-
+194	19403612	194036047	target	?	G63	G63	firm match	-

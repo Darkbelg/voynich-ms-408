@@ -1,0 +1,63 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+15	1500301	15003002	target	?	[G2]	[G296]+[G296]	different	-
+15	1500301	15003003	control	G296	G296	G296	firm match	1
+15	1500301	15003004	control	G296	G296	G296	firm match	1
+15	1501405	15014019	target	?	[G75]	[G75]	tentative match	-
+16	1695001	16950001	target	?	?	?	both open	-
+18	1800101	18001001	target	?	G3	G3	firm match	-
+18	1800101	18001004	control	G64	G64	G64	firm match	1
+18	1800101	18001007	control	G87	G87	[G87]	tentative match	1
+18	1800306	18003018	target	?	G296+G3	G296+G3	firm match	-
+18	1800306	18003019	target	?	[G75]	[G75]	tentative match	-
+18	1800701	18007002	target	?	G5	G5	firm match	-
+18	1800903	18009007	target	?	[G5]	[G5]	tentative match	-
+18	1800903	18009008	control	G296	G296	G296	firm match	1
+18	1800903	18009009	control	G57	G57	G57	firm match	1
+18	1800903	18009010	target	?	[G54]	G54	tentative match	-
+18	1801102	18011006	target	?	G296+G3	G296+G3	firm match	-
+18	1801502	18015005	target	?	G296	G296	firm match	-
+18	1801801	18018001	target	?	[G5]	[G5]	tentative match	-
+18	1802701	18027006	target	?	[G8]	[G9a]	different	-
+18	1802802	18028004	target	?	[G87]	[G87]	tentative match	-
+18	1802802	18028006	target	?	?	?	both open	-
+18	1802802	18028007	control	G87	G87	G87	firm match	1
+18	1802906	18029018	target	?	G799	[G799]	tentative match	-
+18	1803003	18030007	target	?	G296	[G296]	tentative match	-
+18	1803202	18032005	target	?	[G296]	[G296]	tentative match	-
+18	1890101	18901001	target	?	?	?	both open	-
+18	1890101	18901002	target	?	?	?	both open	-
+18	1890101	18901003	target	?	?	[G8]	different	-
+18	1890101	18901004	target	?	?	[G8]	different	-
+18	1890101	18901005	target	?	?	[G8]	different	-
+18	1890101	18901006	target	?	[G75]	[G75]	tentative match	-
+20	2000706	20007027	target	?	G296	G296	firm match	-
+20	2000706	20007028	control	G57	G57	G57	firm match	1
+20	2090101	20901001	target	?	[G296]+?	?	different	-
+20	2090201	20902001	target	?	?	?	both open	-
+20	2090301	20903001	target	?	?	?	both open	-
+20	2090401	20904001	target	?	?	?	both open	-
+20	2090501	20905001	target	?	?	?	both open	-
+20	2090601	20906001	target	?	?	?	both open	-
+20	2090701	20907001	target	?	?	?	both open	-
+21	2100106	21001026	control	G2	G2	G2	firm match	1
+21	2100106	21001029	control	G296	[G296]	[G296]	tentative match	1
+21	2100106	21001031	target	?	G8	G8	firm match	-
+21	2100106	21001033	target	?	[G54]	[G54]	tentative match	-
+21	2100107	21001038	control	G87	G87	G87	firm match	1
+21	2100107	21001039	target	?	[G799]	[G799]	tentative match	-
+21	2100410	21004026	target	?	G87	G87	firm match	-
+21	2100804	21008016	target	?	[G75]	[G75]	tentative match	-
+21	2101401	21014001	target	?	G87	G87	firm match	-
+21	2101401	21014006	control	G63	G63	G63	firm match	1
+21	2101601	21016001	target	?	[G63]	[G63]	tentative match	-
+21	2101601	21016005	target	?	[G87]	[G87]	tentative match	-
+21	2190301	21903001	target	?	?	?	both open	-
+21	2190401	21904001	target	?	?	?	both open	-
+21	2190501	21905001	target	?	?	?	both open	-
+21	2190601	21906001	target	?	?	?	both open	-
+21	2190701	21907001	target	?	?	?	both open	-
+21	2190801	21908001	target	?	?	?	both open	-
+21	2190901	21909001	target	?	?	?	both open	-
+21	2190901	21909002	target	?	?	?	both open	-
+21	2190901	21909003	target	?	?	?	both open	-
+21	2195401	21954001	target	?	?	?	both open	-

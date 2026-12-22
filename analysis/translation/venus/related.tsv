@@ -1,0 +1,73 @@
+unit	slants	sign	band	expected	found	correct	unique	folios	preceding
+index	2	Taurus	1	Venus	Saturn Venus	1	0	72r1	G87 G3 G296 G296 G75
+index	2	Taurus	2	Mercury	Mercury Saturn Venus	1	0	72r1	G87 G3 G57 G54
+index	2	Taurus	3	Saturn	Saturn Venus	1	0	71v	G2 G3 G296 G296 G57 G54
+index	2	Gemini	1	Mercury	Mercury Venus	1	0	72r2	G57 G54
+index	2	Gemini	2	Venus	Saturn Venus	1	0	72r2	G87 G3 G296 G75
+index	2	Gemini	3	Saturn	Venus	0	0		
+index	2	Virgo	1	Mercury		0	0		
+index	2	Virgo	2	Saturn	Saturn	1	1	72v2	G2 G87 G3 G57 G54 G57 G54
+index	2	Virgo	3	Venus	Venus	1	1	72v2	
+index	2	Libra	1	Venus		0	0		
+index	2	Libra	2	Saturn	Saturn	1	1	72v1	G2 G296 G57 G8 G3 G296 G75
+index	2	Libra	3	Mercury		0	0		
+index	12	Taurus	1	Venus	Saturn Venus	1	0	72r1	G87 G3 G296 G296 G75
+index	12	Taurus	2	Mercury	Mercury Saturn Venus	1	0	72r1	G87 G3 G57 G54
+index	12	Taurus	3	Saturn	Saturn Venus	1	0	71v	G2 G3 G296 G296 G57 G54
+index	12	Gemini	1	Mercury	Mercury Venus	1	0	72r2	G57 G54
+index	12	Gemini	2	Venus	Saturn Venus	1	0	72r2	G87 G3 G296 G75
+index	12	Gemini	3	Saturn	Venus	0	0		
+index	12	Virgo	1	Mercury		0	0		
+index	12	Virgo	2	Saturn	Saturn	1	1	72v2	G2 G87 G3 G57 G54 G57 G54
+index	12	Virgo	3	Venus	Venus	1	1	72v2	
+index	12	Libra	1	Venus	Venus	1	1	72v1	G64 G75
+index	12	Libra	2	Saturn	Saturn	1	1	72v1	G2 G296 G57 G8 G3 G296 G75
+index	12	Libra	3	Mercury		0	0		
+trial	2	Taurus	1	Venus	Saturn Venus	1	0	72r1	G87 G3 G296 G296 G75
+trial	2	Taurus	2	Mercury	Mercury Saturn Venus	1	0	72r1	G87 G3 G57 G54
+trial	2	Taurus	3	Saturn	Saturn Venus	1	0	71v	G2 G3 G296 G296 G57 G54
+trial	2	Gemini	1	Mercury	Mercury Venus	1	0	72r2	G57 G54
+trial	2	Gemini	2	Venus	Saturn Venus	1	0	72r2	G87 G3 G296 G75
+trial	2	Gemini	3	Saturn	Venus	0	0		
+trial	2	Virgo	1	Mercury		0	0		
+trial	2	Virgo	2	Saturn	Saturn	1	1	72v2	G2 G87 G3 G57 G54 G57 G54
+trial	2	Virgo	3	Venus	Venus	1	1	72v2	
+trial	2	Libra	1	Venus		0	0		
+trial	2	Libra	2	Saturn	Saturn	1	1	72v1	G2 G296 G57 G8 G3 G296 G75
+trial	2	Libra	3	Mercury		0	0		
+trial	12	Taurus	1	Venus	Saturn Venus	1	0	72r1	G87 G3 G296 G296 G75
+trial	12	Taurus	2	Mercury	Mercury Saturn Venus	1	0	72r1	G87 G3 G57 G54
+trial	12	Taurus	3	Saturn	Saturn Venus	1	0	71v	G2 G3 G296 G296 G57 G54
+trial	12	Gemini	1	Mercury	Mercury Venus	1	0	72r2	G57 G54
+trial	12	Gemini	2	Venus	Saturn Venus	1	0	72r2	G87 G3 G296 G75
+trial	12	Gemini	3	Saturn	Venus	0	0		
+trial	12	Virgo	1	Mercury		0	0		
+trial	12	Virgo	2	Saturn	Saturn	1	1	72v2	G2 G87 G3 G57 G54 G57 G54
+trial	12	Virgo	3	Venus	Venus	1	1	72v2	
+trial	12	Libra	1	Venus	Venus	1	1	72v1	G64 G75
+trial	12	Libra	2	Saturn	Saturn	1	1	72v1	G2 G296 G57 G8 G3 G296 G75
+trial	12	Libra	3	Mercury		0	0		
+line	2	Taurus	1	Venus	Saturn Venus	1	0	72r1	G87 G3 G296 G296 G75
+line	2	Taurus	2	Mercury	Mercury Saturn Venus	1	0	72r1	G87 G3 G57 G54
+line	2	Taurus	3	Saturn	Saturn Venus	1	0	71v	G2 G3 G296 G296 G57 G54
+line	2	Gemini	1	Mercury	Mercury Saturn Venus	1	0	72r2	G57 G54
+line	2	Gemini	2	Venus	Saturn Venus	1	0	72r2	G87 G3 G296 G75
+line	2	Gemini	3	Saturn	Venus	0	0		
+line	2	Virgo	1	Mercury		0	0		
+line	2	Virgo	2	Saturn	Saturn	1	1	72v2	G2 G87 G3 G57 G54 G57 G54
+line	2	Virgo	3	Venus	Venus	1	1	72v2	
+line	2	Libra	1	Venus		0	0		
+line	2	Libra	2	Saturn	Saturn	1	1	72v1	G2 G296 G57 G8 G3 G296 G75|G2 G7a G57 G63 G13.2
+line	2	Libra	3	Mercury	Saturn	0	0		
+line	12	Taurus	1	Venus	Saturn Venus	1	0	72r1	G87 G3 G296 G296 G75
+line	12	Taurus	2	Mercury	Mercury Saturn Venus	1	0	72r1	G87 G3 G57 G54
+line	12	Taurus	3	Saturn	Saturn Venus	1	0	71v	G2 G3 G296 G296 G57 G54
+line	12	Gemini	1	Mercury	Mercury Saturn Venus	1	0	72r2	G57 G54
+line	12	Gemini	2	Venus	Saturn Venus	1	0	72r2	G87 G3 G296 G75
+line	12	Gemini	3	Saturn	Venus	0	0		
+line	12	Virgo	1	Mercury		0	0		
+line	12	Virgo	2	Saturn	Saturn	1	1	72v2	G2 G87 G3 G57 G54 G57 G54
+line	12	Virgo	3	Venus	Venus	1	1	72v2	
+line	12	Libra	1	Venus	Venus	1	1	72v1	G64 G75
+line	12	Libra	2	Saturn	Saturn	1	1	72v1	G2 G296 G57 G8 G3 G296 G75|G2 G7a G57 G63 G13.2
+line	12	Libra	3	Mercury	Saturn	0	0		

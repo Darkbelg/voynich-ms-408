@@ -1,0 +1,481 @@
+mode	style	fall	role	side	size	kind	mark	n	matches
+index	strict	0	house	before	0	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+index	strict	0	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	before	0	fixed	G87 G3 G296 G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+index	strict	0	house	before	1	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+index	strict	0	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	house	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54 | Sun G87 G3 G296 G87 G63
+index	strict	0	house	before	1	any	G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G87 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+index	strict	0	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	before	1	fixed	G75	1	Venus G87 G3 G296 G296 G87 G63
+index	strict	0	honor	before	1	any	G13.2	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G13.2
+index	strict	0	honor	before	1	any	G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	strict	0	honor	before	1	any	G75	4	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G57 G54 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G296 G296 G87 G63 | Venus G87 G3 G57 G63
+index	strict	0	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	house	before	2	any	G296 G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Sun G87 G3 G296 G75
+index	strict	0	house	before	2	any	G64 G75	2	Moon G87 G3 G296 G87 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+index	strict	0	house	before	2	any	G87 G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54
+index	strict	0	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	before	2	fixed	G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+index	strict	0	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	before	2	any	G296 G75	2	Mercury G87 G3 G296 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	strict	0	honor	before	2	any	G57 G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75
+index	strict	0	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G57 G63
+index	strict	0	house	after	0	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+index	strict	0	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	after	0	fixed	G87 G3 G296 G87 G63	1	Venus G87 G3 G296 G296 G87 G63
+index	strict	0	house	after	1	fixed	G57	1	Moon G87 G3 G296 G296 G87 G63
+index	strict	0	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G296 G296 G87 G63 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	strict	0	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G54 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+index	strict	0	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	after	1	fixed	G87	2	Jupiter G87 G3 G296 G296 G64 G75 | Venus G87 G3 G296 G296 G87 G63
+index	strict	0	honor	after	1	any	G2	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Moon G87 G3 G13.2 | Moon G87 G3 G57 G54 | Venus G87 G3 G57 G63
+index	strict	0	honor	after	1	any	G87	5	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	strict	0	house	after	2	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+index	strict	0	house	after	2	any	G57 G799	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G87 G63
+index	strict	0	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+index	strict	0	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	0	honor	after	2	fixed	G87 G3	1	Venus G87 G3 G296 G296 G87 G63
+index	strict	0	honor	after	2	any	G2 G296	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Venus G87 G3 G57 G63
+index	strict	0	honor	after	2	any	G87 G3	4	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	strict	1	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	house	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G63
+index	strict	1	house	before	1	any	G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	strict	1	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	before	1	any	G75	2	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	strict	1	fall	before	1	any	G54	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+index	strict	1	fall	before	1	any	G63	3	Mars G87 G3 G296 G87 G63 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G63
+index	strict	1	fall	before	1	any	G75	4	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	strict	1	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	house	before	2	any	G296 G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	strict	1	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	fall	before	2	any	G54 G75	2	Mars G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G75
+index	strict	1	fall	before	2	any	G57 G63	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75
+index	strict	1	fall	before	2	any	G64 G75	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2
+index	strict	1	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	fall	after	0	any	G57 G54	2	Mercury G87 G3 G13.2 | Moon G64 G57 G63
+index	strict	1	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	strict	1	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G64 G75
+index	strict	1	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	after	1	fixed	G87	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	after	1	any	G87	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	strict	1	fall	after	1	any	G2	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	strict	1	fall	after	1	any	G57	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+index	strict	1	fall	after	1	any	G87	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	strict	1	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	strict	1	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	strict	1	honor	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	strict	1	fall	after	2	any	G2 G296	2	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	strict	1	fall	after	2	any	G57 G54	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+index	strict	1	fall	after	2	any	G57 G63	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+index	strict	1	fall	after	2	any	G87 G3	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	tips	0	house	before	0	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+index	tips	0	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	before	0	fixed	G87 G3 G296 G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+index	tips	0	house	before	1	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+index	tips	0	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	house	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54 | Sun G87 G3 G296 G87 G63
+index	tips	0	house	before	1	any	G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G87 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+index	tips	0	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	before	1	fixed	G75	1	Venus G87 G3 G296 G296 G87 G63
+index	tips	0	honor	before	1	any	G13.2	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G13.2
+index	tips	0	honor	before	1	any	G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	tips	0	honor	before	1	any	G75	4	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G57 G54 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G296 G296 G87 G63 | Venus G87 G3 G57 G63
+index	tips	0	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	house	before	2	any	G296 G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Sun G87 G3 G296 G75
+index	tips	0	house	before	2	any	G64 G75	2	Moon G87 G3 G296 G87 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+index	tips	0	house	before	2	any	G87 G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54
+index	tips	0	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	before	2	fixed	G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+index	tips	0	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	before	2	any	G296 G75	2	Mercury G87 G3 G296 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	tips	0	honor	before	2	any	G57 G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75
+index	tips	0	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G57 G63
+index	tips	0	house	after	0	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+index	tips	0	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	after	0	fixed	G87 G3 G296 G87 G63	1	Venus G87 G3 G296 G296 G87 G63
+index	tips	0	house	after	1	fixed	G57	1	Moon G87 G3 G296 G296 G87 G63
+index	tips	0	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G296 G296 G87 G63 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	tips	0	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G54 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+index	tips	0	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	after	1	fixed	G87	2	Jupiter G87 G3 G296 G296 G64 G75 | Venus G87 G3 G296 G296 G87 G63
+index	tips	0	honor	after	1	any	G2	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Moon G87 G3 G13.2 | Moon G87 G3 G57 G54 | Venus G87 G3 G57 G63
+index	tips	0	honor	after	1	any	G87	5	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	tips	0	house	after	2	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+index	tips	0	house	after	2	any	G57 G799	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G87 G63
+index	tips	0	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+index	tips	0	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	0	honor	after	2	fixed	G87 G3	1	Venus G87 G3 G296 G296 G87 G63
+index	tips	0	honor	after	2	any	G2 G296	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Venus G87 G3 G57 G63
+index	tips	0	honor	after	2	any	G87 G3	4	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	tips	1	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	house	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G63
+index	tips	1	house	before	1	any	G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	tips	1	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	before	1	any	G75	2	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	tips	1	fall	before	1	any	G54	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+index	tips	1	fall	before	1	any	G63	3	Mars G87 G3 G296 G87 G63 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G63
+index	tips	1	fall	before	1	any	G75	4	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	tips	1	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	house	before	2	any	G296 G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	tips	1	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	fall	before	2	any	G54 G75	2	Mars G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G75
+index	tips	1	fall	before	2	any	G57 G63	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75
+index	tips	1	fall	before	2	any	G64 G75	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2
+index	tips	1	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	fall	after	0	any	G57 G54	2	Mercury G87 G3 G13.2 | Moon G64 G57 G63
+index	tips	1	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	tips	1	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G64 G75
+index	tips	1	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	after	1	fixed	G87	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	after	1	any	G87	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	tips	1	fall	after	1	any	G2	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	tips	1	fall	after	1	any	G57	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+index	tips	1	fall	after	1	any	G87	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	tips	1	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	tips	1	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	tips	1	honor	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	tips	1	fall	after	2	any	G2 G296	2	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	tips	1	fall	after	2	any	G57 G54	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+index	tips	1	fall	after	2	any	G57 G63	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+index	tips	1	fall	after	2	any	G87 G3	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	pooled	0	house	before	0	fixed	G13	1	Moon G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	before	0	fixed	G87 G3 G296 G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	before	0	any	G57 G54	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+index	pooled	0	house	before	1	fixed	G13	1	Moon G87 G3 G296 G296 G87 G63
+index	pooled	0	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	house	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54 | Sun G87 G3 G296 G87 G63
+index	pooled	0	house	before	1	any	G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Moon G87 G3 G13 | Moon G87 G3 G296 G87 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+index	pooled	0	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	before	1	fixed	G75	1	Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	before	1	any	G13	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G13
+index	pooled	0	honor	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Venus G87 G3 G13
+index	pooled	0	honor	before	1	any	G75	4	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G57 G54 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G13 | Venus G87 G3 G296 G296 G87 G63 | Venus G87 G3 G57 G63
+index	pooled	0	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	house	before	2	any	G296 G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Sun G87 G3 G296 G75
+index	pooled	0	house	before	2	any	G64 G75	2	Moon G87 G3 G296 G87 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+index	pooled	0	house	before	2	any	G87 G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54
+index	pooled	0	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	before	2	fixed	G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	before	2	any	G296 G75	2	Mercury G87 G3 G296 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	before	2	any	G57 G54	3	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+index	pooled	0	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G13 | Venus G87 G3 G57 G63
+index	pooled	0	house	after	0	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	after	0	fixed	G87 G3 G296 G87 G63	1	Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	house	after	1	fixed	G57	1	Moon G87 G3 G296 G296 G87 G63
+index	pooled	0	house	after	1	any	G2	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+index	pooled	0	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G296 G296 G87 G63 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	pooled	0	house	after	1	any	G87	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G54 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+index	pooled	0	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	after	1	fixed	G87	2	Jupiter G87 G3 G296 G296 G64 G75 | Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	after	1	any	G2	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Moon G87 G3 G13 | Moon G87 G3 G57 G54 | Venus G87 G3 G57 G63
+index	pooled	0	honor	after	1	any	G87	5	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	house	after	2	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+index	pooled	0	house	after	2	any	G57 G799	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G87 G63
+index	pooled	0	house	after	2	any	G87 G3	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+index	pooled	0	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	0	honor	after	2	fixed	G87 G3	1	Venus G87 G3 G296 G296 G87 G63
+index	pooled	0	honor	after	2	any	G2 G296	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Venus G87 G3 G57 G63
+index	pooled	0	honor	after	2	any	G87 G3	4	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+index	pooled	1	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	before	0	any	G57 G54	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+index	pooled	1	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	house	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G63
+index	pooled	1	house	before	1	any	G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	pooled	1	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Venus G87 G3 G13
+index	pooled	1	honor	before	1	any	G75	3	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G13
+index	pooled	1	fall	before	1	any	G54	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13
+index	pooled	1	fall	before	1	any	G63	3	Mars G87 G3 G296 G87 G63 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G63
+index	pooled	1	fall	before	1	any	G75	4	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	pooled	1	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	house	before	2	any	G296 G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	pooled	1	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	before	2	any	G57 G54	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+index	pooled	1	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G13
+index	pooled	1	fall	before	2	any	G54 G75	2	Mars G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G75
+index	pooled	1	fall	before	2	any	G57 G63	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75
+index	pooled	1	fall	before	2	any	G64 G75	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13
+index	pooled	1	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	fall	after	0	any	G57 G54	2	Mercury G87 G3 G13 | Moon G64 G57 G63
+index	pooled	1	house	after	1	any	G2	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+index	pooled	1	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+index	pooled	1	house	after	1	any	G87	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G64 G75
+index	pooled	1	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	after	1	fixed	G87	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	after	1	any	G87	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	pooled	1	fall	after	1	any	G2	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	pooled	1	fall	after	1	any	G57	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13 | Moon G64 G57 G63
+index	pooled	1	fall	after	1	any	G87	4	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G13
+index	pooled	1	house	after	2	any	G87 G3	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+index	pooled	1	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+index	pooled	1	honor	after	2	any	G87 G3	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+index	pooled	1	fall	after	2	any	G2 G296	2	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+index	pooled	1	fall	after	2	any	G57 G54	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13 | Moon G64 G57 G63
+index	pooled	1	fall	after	2	any	G57 G63	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13
+index	pooled	1	fall	after	2	any	G87 G3	4	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G13
+trial	strict	0	house	before	0	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	before	0	fixed	G87 G3 G296 G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	house	before	1	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+trial	strict	0	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	house	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54 | Sun G87 G3 G296 G87 G63
+trial	strict	0	house	before	1	any	G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G87 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+trial	strict	0	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	before	1	fixed	G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	before	1	any	G13.2	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G13.2
+trial	strict	0	honor	before	1	any	G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	strict	0	honor	before	1	any	G75	4	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G57 G54 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G296 G296 G87 G63 | Venus G87 G3 G57 G63
+trial	strict	0	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	house	before	2	any	G296 G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Sun G87 G3 G296 G75
+trial	strict	0	house	before	2	any	G64 G75	2	Moon G87 G3 G296 G87 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+trial	strict	0	house	before	2	any	G87 G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54
+trial	strict	0	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	before	2	fixed	G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	before	2	any	G296 G75	2	Mercury G87 G3 G296 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	before	2	any	G57 G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75
+trial	strict	0	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G57 G63
+trial	strict	0	house	after	0	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	after	0	fixed	G87 G3 G296 G87 G63	1	Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	house	after	1	fixed	G57	1	Moon G87 G3 G296 G296 G87 G63
+trial	strict	0	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G296 G296 G87 G63 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	strict	0	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G54 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	0	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	after	1	fixed	G87	2	Jupiter G87 G3 G296 G296 G64 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	after	1	any	G2	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Moon G87 G3 G13.2 | Moon G87 G3 G57 G54 | Venus G87 G3 G57 G63
+trial	strict	0	honor	after	1	any	G87	5	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	house	after	2	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+trial	strict	0	house	after	2	any	G57 G799	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G87 G63
+trial	strict	0	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	0	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	0	honor	after	2	fixed	G87 G3	1	Venus G87 G3 G296 G296 G87 G63
+trial	strict	0	honor	after	2	any	G2 G296	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Venus G87 G3 G57 G63
+trial	strict	0	honor	after	2	any	G87 G3	4	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	strict	1	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	house	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	strict	1	house	before	1	any	G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	strict	1	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	before	1	any	G75	2	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	1	fall	before	1	any	G54	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+trial	strict	1	fall	before	1	any	G63	3	Mars G87 G3 G296 G87 G63 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G63
+trial	strict	1	fall	before	1	any	G75	4	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	1	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	house	before	2	any	G296 G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	strict	1	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	fall	before	2	any	G54 G75	2	Mars G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	1	fall	before	2	any	G57 G63	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75
+trial	strict	1	fall	before	2	any	G64 G75	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2
+trial	strict	1	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	fall	after	0	any	G57 G54	2	Mercury G87 G3 G13.2 | Moon G64 G57 G63
+trial	strict	1	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	strict	1	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	1	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	after	1	fixed	G87	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	after	1	any	G87	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	strict	1	fall	after	1	any	G2	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	strict	1	fall	after	1	any	G57	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+trial	strict	1	fall	after	1	any	G87	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	strict	1	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	strict	1	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	strict	1	honor	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	strict	1	fall	after	2	any	G2 G296	2	Mars G87 G3 G296 G87 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	strict	1	fall	after	2	any	G57 G54	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+trial	strict	1	fall	after	2	any	G57 G63	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+trial	strict	1	fall	after	2	any	G87 G3	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	tips	0	house	before	0	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	before	0	fixed	G87 G3 G296 G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	house	before	1	fixed	G13.2	1	Moon G87 G3 G296 G296 G87 G63
+trial	tips	0	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	house	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54 | Sun G87 G3 G296 G87 G63
+trial	tips	0	house	before	1	any	G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G87 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+trial	tips	0	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	before	1	fixed	G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	before	1	any	G13.2	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G13.2
+trial	tips	0	honor	before	1	any	G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	tips	0	honor	before	1	any	G75	4	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G57 G54 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G296 G296 G87 G63 | Venus G87 G3 G57 G63
+trial	tips	0	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	house	before	2	any	G296 G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Sun G87 G3 G296 G75
+trial	tips	0	house	before	2	any	G64 G75	2	Moon G87 G3 G296 G87 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+trial	tips	0	house	before	2	any	G87 G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54
+trial	tips	0	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	before	2	fixed	G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	before	2	any	G296 G75	2	Mercury G87 G3 G296 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	before	2	any	G57 G54	2	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75
+trial	tips	0	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G57 G63
+trial	tips	0	house	after	0	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	after	0	fixed	G87 G3 G296 G87 G63	1	Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	house	after	1	fixed	G57	1	Moon G87 G3 G296 G296 G87 G63
+trial	tips	0	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G296 G296 G87 G63 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	tips	0	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G54 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	0	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	after	1	fixed	G87	2	Jupiter G87 G3 G296 G296 G64 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	after	1	any	G2	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Moon G87 G3 G13.2 | Moon G87 G3 G57 G54 | Venus G87 G3 G57 G63
+trial	tips	0	honor	after	1	any	G87	5	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	house	after	2	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+trial	tips	0	house	after	2	any	G57 G799	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G87 G63
+trial	tips	0	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	0	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	0	honor	after	2	fixed	G87 G3	1	Venus G87 G3 G296 G296 G87 G63
+trial	tips	0	honor	after	2	any	G2 G296	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Venus G87 G3 G57 G63
+trial	tips	0	honor	after	2	any	G87 G3	4	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13.2 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	tips	1	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	house	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	tips	1	house	before	1	any	G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	tips	1	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	before	1	any	G75	2	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	1	fall	before	1	any	G54	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+trial	tips	1	fall	before	1	any	G63	3	Mars G87 G3 G296 G87 G63 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G63
+trial	tips	1	fall	before	1	any	G75	4	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	1	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	house	before	2	any	G296 G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	tips	1	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	fall	before	2	any	G54 G75	2	Mars G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	1	fall	before	2	any	G57 G63	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75
+trial	tips	1	fall	before	2	any	G64 G75	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2
+trial	tips	1	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	fall	after	0	any	G57 G54	2	Mercury G87 G3 G13.2 | Moon G64 G57 G63
+trial	tips	1	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	tips	1	house	after	1	any	G87	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	1	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	after	1	fixed	G87	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	after	1	any	G87	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	tips	1	fall	after	1	any	G2	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	tips	1	fall	after	1	any	G57	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+trial	tips	1	fall	after	1	any	G87	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	tips	1	house	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	tips	1	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	tips	1	honor	after	2	any	G87 G3	3	Mercury G87 G3 G13.2 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	tips	1	fall	after	2	any	G2 G296	2	Mars G87 G3 G296 G87 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	tips	1	fall	after	2	any	G57 G54	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13.2 | Moon G64 G57 G63
+trial	tips	1	fall	after	2	any	G57 G63	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13.2
+trial	tips	1	fall	after	2	any	G87 G3	3	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	pooled	0	house	before	0	fixed	G13	1	Moon G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	before	0	fixed	G87 G3 G296 G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	before	0	any	G57 G54	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+trial	pooled	0	house	before	1	fixed	G13	1	Moon G87 G3 G296 G296 G87 G63
+trial	pooled	0	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	house	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54 | Sun G87 G3 G296 G87 G63
+trial	pooled	0	house	before	1	any	G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Moon G87 G3 G13 | Moon G87 G3 G296 G87 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+trial	pooled	0	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	before	1	fixed	G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	before	1	any	G13	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G13
+trial	pooled	0	honor	before	1	any	G54	3	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Venus G87 G3 G13
+trial	pooled	0	honor	before	1	any	G75	4	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G57 G54 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G13 | Venus G87 G3 G296 G296 G87 G63 | Venus G87 G3 G57 G63
+trial	pooled	0	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	house	before	2	any	G296 G75	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Moon G2 G296 G87 G63 | Sun G87 G3 G296 G75
+trial	pooled	0	house	before	2	any	G64 G75	2	Moon G87 G3 G296 G87 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G57 G54
+trial	pooled	0	house	before	2	any	G87 G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G54
+trial	pooled	0	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	before	2	fixed	G296 G75	1	Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	before	2	any	G296 G75	2	Mercury G87 G3 G296 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	before	2	any	G57 G54	3	Mercury G2 G296 G87 G54 | Mercury G87 G3 G57 G54 | Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+trial	pooled	0	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G13 | Venus G87 G3 G57 G63
+trial	pooled	0	house	after	0	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	after	0	fixed	G87 G3 G296 G87 G63	1	Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	house	after	1	fixed	G57	1	Moon G87 G3 G296 G296 G87 G63
+trial	pooled	0	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G296 G296 G87 G63 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	pooled	0	house	after	1	any	G87	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G54 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+trial	pooled	0	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	after	1	fixed	G87	2	Jupiter G87 G3 G296 G296 G64 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	after	1	any	G2	4	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Moon G87 G3 G13 | Moon G87 G3 G57 G54 | Venus G87 G3 G57 G63
+trial	pooled	0	honor	after	1	any	G87	5	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	house	after	2	fixed	G57 G799	1	Moon G87 G3 G296 G296 G87 G63
+trial	pooled	0	house	after	2	any	G57 G799	2	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G87 G63
+trial	pooled	0	house	after	2	any	G87 G3	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G57 G54 | Sun G87 G3 G296 G87 G64 G75
+trial	pooled	0	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	0	honor	after	2	fixed	G87 G3	1	Venus G87 G3 G296 G296 G87 G63
+trial	pooled	0	honor	after	2	any	G2 G296	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G57 G54 | Venus G87 G3 G57 G63
+trial	pooled	0	honor	after	2	any	G87 G3	4	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Mercury G87 G3 G296 G87 G54 | Moon G64 G57 G63 | Moon G87 G3 G13 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G296 G296 G87 G63
+trial	pooled	1	honor	before	0	fixed	G2 G296 G87 G3 G296 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	before	0	fixed	G2 G57 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	before	0	any	G57 G54	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+trial	pooled	1	house	before	1	fixed	G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	house	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	pooled	1	house	before	1	any	G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	pooled	1	honor	before	1	fixed	G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	before	1	any	G54	2	Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Venus G87 G3 G13
+trial	pooled	1	honor	before	1	any	G75	3	Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75 | Venus G87 G3 G13
+trial	pooled	1	fall	before	1	any	G54	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13
+trial	pooled	1	fall	before	1	any	G63	3	Mars G87 G3 G296 G87 G63 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G63
+trial	pooled	1	fall	before	1	any	G75	4	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	pooled	1	house	before	2	fixed	G296 G75	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	house	before	2	any	G296 G75	3	Jupiter G87 G3 G296 G296 G64 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	pooled	1	honor	before	2	fixed	G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	before	2	fixed	G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	before	2	any	G57 G54	2	Moon G87 G3 G296 G296 G75 | Venus G87 G3 G13
+trial	pooled	1	honor	before	2	any	G64 G75	2	Mercury G87 G3 G296 G75 | Venus G87 G3 G13
+trial	pooled	1	fall	before	2	any	G54 G75	2	Mars G87 G3 G296 G87 G63 | Sun G87 G3 G296 G87 G64 G75
+trial	pooled	1	fall	before	2	any	G57 G63	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75
+trial	pooled	1	fall	before	2	any	G64 G75	2	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13
+trial	pooled	1	honor	after	0	fixed	G2 G296 G3 G57 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	after	0	fixed	G87 G296 G3 G296 G63	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	fall	after	0	any	G57 G54	2	Mercury G87 G3 G13 | Moon G64 G57 G63
+trial	pooled	1	house	after	1	any	G57	3	Jupiter G87 G3 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Sun G87 G3 G296 G87 G63
+trial	pooled	1	house	after	1	any	G87	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63 | Sun G87 G3 G296 G87 G64 G75
+trial	pooled	1	honor	after	1	fixed	G2	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	after	1	fixed	G87	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	after	1	any	G87	4	Jupiter G87 G3 G296 G296 G64 G75 | Jupiter G87 G3 G57 G63 | Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	pooled	1	fall	after	1	any	G2	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G296 G296 G75 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	pooled	1	fall	after	1	any	G57	3	Mars G87 G3 G296 G296 G75 | Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13 | Moon G64 G57 G63
+trial	pooled	1	fall	after	1	any	G87	4	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G13
+trial	pooled	1	house	after	2	any	G87 G3	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G87 G64 G75
+trial	pooled	1	honor	after	2	fixed	G2 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	after	2	fixed	G87 G296	1	Jupiter G87 G3 G296 G296 G64 G75
+trial	pooled	1	honor	after	2	any	G87 G3	3	Mercury G87 G3 G13 | Mercury G87 G3 G296 G75 | Moon G64 G57 G63 | Moon G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75
+trial	pooled	1	fall	after	2	any	G2 G296	2	Mars G87 G3 G296 G87 G63 | Moon G87 G3 G296 G296 G75 | Moon G87 G3 G57 G63
+trial	pooled	1	fall	after	2	any	G57 G54	3	Mars G87 G3 G296 G87 G63 | Mercury G87 G3 G13 | Moon G64 G57 G63
+trial	pooled	1	fall	after	2	any	G57 G63	2	Mars G87 G3 G296 G296 G75 | Mercury G87 G3 G13
+trial	pooled	1	fall	after	2	any	G87 G3	4	Mars G87 G3 G296 G296 G75 | Mercury G5 G296 G75 | Mercury G87 G3 G296 G296 G75 | Sun G87 G3 G296 G75 | Venus G87 G3 G13

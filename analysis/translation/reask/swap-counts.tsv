@@ -1,0 +1,13 @@
+mode	prefix	first	second	left	right	overlap
+index	0	G13.1	G13.2	110	483	4
+index	0	G13.1	G75	110	183	1
+index	0	G13.2	G75	483	183	4
+index	1	G13.1	G13.2	82	266	0
+index	1	G13.1	G75	82	4278	3
+index	1	G13.2	G75	266	4278	0
+trial	0	G13.1	G13.2	102	468	4
+trial	0	G13.1	G75	102	158	1
+trial	0	G13.2	G75	468	158	4
+trial	1	G13.1	G13.2	89	284	0
+trial	1	G13.1	G75	89	4275	3
+trial	1	G13.2	G75	284	4275	0

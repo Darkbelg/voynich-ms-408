@@ -1,0 +1,5 @@
+# Secondary diagnostic, set after opening the images, before any retrieval
+
+The topmost selection can pick isolated margin marks. That is a valid test and stays primary. To check transfer to longer runs as well, keep a separate secondary sample per panel of the largest inspected box by area with its centre in the panel, breaking ties by ID. Count a location once if selected twice. Same judging rules, no pooling or substitution. Area can include intervening drawing. There is no claim of a linguistic unit or unbiased sampling.
+
+A confirmed passage requires an inspected box or band, locally supported orientation and corroborating writing in the other independent record. Keep a possible exposed neighbouring sheet in the map, tag it, and quarantine it from independent transfer scores even when selected. Keep true repeat consistency, indeterminate overlap, and singleton queries separate. If the frozen interface has no automatic span generator for a requested scale, do not hand-pick a substitute after retrieval.

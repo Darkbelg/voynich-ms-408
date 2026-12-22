@@ -1,0 +1,41 @@
+# Fourteen small inscriptions
+
+## First observations before receipt of ink numbers
+
+[Ordered candidates and original pixel boxes](boxes.tsv) include one row per proposed part, with question marks on weaker readings. Box coordinates are upper left and exclusive lower right in the ordinary TIFF. They enclose my chosen regions, not exact outlines. Boxes overlap at tails and joined strokes. I expanded every possible G13 into G57, the free G8 slants counted separately and a G9 bowl. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [illustrated key](../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../dictionary/10-review/visual/reader-guide/variants.png) from the outset. I had seen reduced pictures in earlier illustration work. I used no transcription, word list or earlier review of these targets.
+
+The links show the photographs turned to place the tall loops above the bodies and descents below. Positive angles in the table of boxes are anticlockwise. Blank widths are estimates in original pixels along the turned writing. A split is a possibility, without assuming that each side is a word.
+
+### 121 · f67r · [local TIFF](../../../images/121_67r_1006194.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006194)
+
+- [A](121A-grid.jpg) begins pale with two lobes, an uncertain low oval and a raised loop with a diagonal foot. A bridged pair has two cups. At the change to dark ink the high arc seems to meet a separate angular foot on the right, favouring G63. A detached curl above G5 followed by a low stroke is possible. Next a ring, a lower loop with a short dark upper curl and a long descending pocket. No clear blank at the colour change.
+- [B](121B-grid.jpg) has a ring beside two full stems. Free left tip and closed right eye. A short arch precedes the final upright loop by about 7 px. Its thin tail slopes down-left, favouring G54. No descending right limb.
+- [C](121C-grid.jpg) starts with a ring crowded against two almost superposed stems, free left tip and broad right eye. The stain obscures their feet. A short pocket, one slant and returning open bowl precede a **20 px gap**. The second stretch has a short pocket or ring and a long descent with a separate upper eye, favouring G799. A merged foot makes the exact split uncertain.
+- [D](121D-grid.jpg) starts with a dark ring under the sweep of a one-stem, two-eyed G7. Two cups share a bare bar beside it. A ring and G54 follow. About 10 px before G64 with two distinct lobes, then the right-descending pocket. No extra cup under the high sweep.
+- [E](121E-grid.jpg) has a low oval touching the return of a one-stem G7 with a free left tip. A short arch and a high hook rising off an angled foot precede a **24 px gap**. Then ring, single cup, ring, G54 with a fine diagonal, two lobes, a pocket and large open bowl. No free slant between pocket and bowl. A single two-lobed start is possible if the low oval and return belong together.
+- [F](121F-grid.jpg) begins with a descending pocket followed by two stems, a returned left tip and faint right eye. A low oval is linked to the right stem. After about 7 px a pocket, two distinct slants and pale open bowl follow. The bowl's upper arc is weak.
+- [G](121G-grid.jpg) has a long right descent bending back under a pocket beneath the sweep of G7. Its left high tip is free, the right eye round. One short slant separates the next pocket and open bowl. No convincing split.
+
+### 130 · f71v and f72r · [local TIFF](../../../images/130_71v_and_72r_1006203.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006203)
+
+- [A](130A-grid.jpg) has a ring below the sweep of G7 with two upper eyes. The next short arch and G54 repeat immediately. Both loops have descending left diagonals, the second longer. The first arch could be a ring. No broad gap between repeats.
+- [B](130B-grid.jpg) has descending pockets at both ends. One shaft with a filled left spur and right loop returns across the first. Then a short arch and G63 with a hook rising off the foot. The thin line to the right of that hook could be surface texture. No broad gap.
+- [C](130C-grid.jpg) starts with a ring and a high curve on a short foot. Two free slants separate a pocket from another high curve. Both feet extend beyond the junction, favouring G63 over a returning G9. A small arch or oval precedes G54 whose diagonal runs back beneath it.
+- [D](130D-grid.jpg) starts with a descending pocket, two stems with triangular left eye and round right eye, then a ring, faint arch and high hook. A **17–19 px gap** precedes a marked pair. Its large curl appears to touch the bridge between two cups. The final pocket and hook repeat the shape before the gap.
+- [E](130E-grid.jpg) is especially short. Low ring at each side. Between them two tall stems with two upper loops and a low crossing with one cup each side. The bar is faint at the left shaft. G4 is more likely than a freestanding G3 with two flanking cups. No additional cup.
+- [F](130F-grid.jpg) has a low oval with a projecting edge, possibly G57, then a tall hook off a short foot. A short arch with a right leg meets an upright loop with a long fine lower-left tail. No clear split.
+- [G](130G-grid.jpg) starts with a ring and small curled form with a faint down-left spur. I lean G54 over G63. One open cup before two separate shafts, both tips looped. The right foot links to a short arch, then G54 with a much longer diagonal. The small and large loops differ in clarity.
+
+No full inscription is securely identical across these samples. The repeated short arch and descending-left loop are the clearest local comparison, especially 121B and 130A, F and G. This tests sign divisions without identifying a name or meaning.
+
+[Rebuild the views and coordinates](plates.py) with Python and Pillow. The [Yale image index](../../../index.csv) identifies both ordinary colour TIFFs, Yale University Library, Beinecke MS 408. Local originals predate this review. Their acquisition dates were unavailable. Verified SHA-256 for 1006194 is `a4388bedf4a8466b8d7c62130caa93a7ba7ec6b86b021cb3182a8fd8fc8e220b` and for 1006203 is `c52444f1f8eead5b08080ec442979259542500cbb2ace7e2d75204111a7c360c`.
+
+## Later mapping to the supplied rows
+
+[Separate mapping](mapping.tsv) links each ink number in the supplied rows of [current locations](../../dictionary/10-review/visual/symbols/current/locations.tsv) to my numbered parts. [121 context](121-context.jpg) and [130 context](130-context.jpg) retain the original orientation. The first observations above are unchanged. The mapping counts 121092005 once with 121092006. A G13 entry spans my separately numbered components.
+
+- **Most consequential discrepancy.** At 121084004, 121096005 and 121100008 the book gives G64. I prefer **G54** on all three. I see one loop, a projecting foot and a line falling left. It is interrupted on 121084004 and much clearer on the others. Compare the next actual lower pocket and upper loop at 121096006 and 121100009. This difference affects comparisons of short endings with scan 130. The book divides after 121096005 and 121100008. The first gap is modest, the second only a few pixels.
+- **121A.** The book gives G57 at 121126002, G64 at 003 and one G5 at 004. The first remains indistinct. I lean G54 for 003. At 004 the dark foot beneath the right end of the high arc seems additional to two pale cups. A single marked pair remains possible if the pale second foot is illusory.
+- **121E.** I cannot securely separate the upper part of 121100001 from the sweep at 002. At 004 I favour G63 over the book's G54. I see a free hook over an angled foot and no definite lower-left diagonal.
+- **130C and D.** At 130219003 I count the same two short slants but favour a hook rising off the inner side of a projecting foot, G63, over the book's G9 within G13. There is only a small gap before 004. At 130220008–009 I see only one angled foot meeting the hook. An independent G8 would require another slant distinct from the arch's leg and that foot.
+- The other readings agree at group level after expansion, with the reservations above. These are photograph-based proposals. None has been applied to the book.

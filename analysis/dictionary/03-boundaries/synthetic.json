@@ -1,0 +1,43 @@
+{
+  "id":"synthetic-01","parent_ids":["demo-low","demo-high"],"scan":0,"image_id":"synthetic","panel":"mock","box":[0,0,70,50],
+  "evidence":["synthetic.json"],"reader":"constructed","method":"synthetic","notes":"Invented source plane. No manuscript pixels.",
+  "patches":{
+    "a":{"box":[11,28,20,32],"note":"lower block"},
+    "b":{"box":[26,28,34,32],"note":"lower block"},
+    "m":{"box":[18,20,28,22],"note":"upper span over the gap"},
+    "c":{"box":[23,10,35,18],"note":"higher block with descending extension"},
+    "d":{"box":[35,25,45,38],"note":"intervening drawing"},
+    "e":{"box":[49,28,57,32],"note":"partly obscured"},
+    "f":{"box":[61,28,70,32],"note":"cut off"}
+  },
+  "relations":[
+    {"ids":["c","m"],"kind":"neighbouring_line","contact":"unclear","note":"Possible lost link to extension"},
+    {"ids":["a","m","b"],"kind":"above","contact":"absent","note":"No visible contact"},
+    {"ids":["b","d","e"],"kind":"illustration","contact":"absent","note":"Drawing interrupts the interval"}
+  ],
+  "lines":[
+    {"id":"lo","parent_id":"demo-low","upright_ccw":0,"orientation_basis":"constructed","orientation_alternatives":[],"orientation_uncertainty":"none","transform":"identity","path":[[0,30],[70,30]],"closed":false,"band":[-2,2],"traversal":"rightward","reading_order":null,"ends":["clear","clipped"],
+     "body":[
+       {"id":"a","edges":[[11,30],[20,30]],"error":[0,1]},
+       {"id":"b","edges":[[26,30],[34,30]],"error":[1,0]},
+       {"id":"e","edges":[[49,30],null],"error":[0,null]},
+       {"id":"f","edges":[[61,30],null],"error":[0,null]}
+     ],
+     "spans":[{"id":"m","edges":[[18,21],[28,21]],"error":[1,1]}],
+     "between":[
+       {"contact":"absent","issues":["overhead"],"choices":["split","join"]},
+       {"contact":"absent","issues":["illustration"],"choices":[]},
+       {"contact":"unclear","issues":["obscured"],"choices":["split","join"]}
+     ]},
+    {"id":"hi","parent_id":"demo-high","upright_ccw":180,"orientation_basis":"constructed","orientation_alternatives":[0],"orientation_uncertainty":"two plausible turns","transform":"half-turn around (35,25)","path":[[67,12],[5,12]],"closed":false,"band":[-2,2],"traversal":"leftward","reading_order":null,"ends":["clear","clear"],
+     "body":[{"id":"c","edges":[[35,12],[23,12]],"error":[0,0]}],
+     "spans":[{"id":"m","edges":[[28,21],[18,21]],"error":[1,1]}],"between":[]}
+  ],
+  "cases":[
+    {"id":"floating","attach":{"m":[]},"note":"unresolved"},
+    {"id":"first","attach":{"m":["a"]},"note":"first low block"},
+    {"id":"second","attach":{"m":["b"]},"note":"second low block"},
+    {"id":"both","attach":{"m":["a","b"]},"note":"shared low span"},
+    {"id":"upper","attach":{"m":["c"]},"note":"upper extension"}
+  ]
+}

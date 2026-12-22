@@ -1,0 +1,64 @@
+mode,case,keys,hits_anywhere,fragment_keys,max_same_row,best_rows_if_two_plus,forward_pairs,reverse_pairs,ordered_triples,rare_forward,row_null_ge,order_null_ge,order_null_mean,base_sum_null_ge
+lead,142,7,,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,208,6,rose violet,violet,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,66,5,mandrake nightshade plantain,mandrake plantain,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,70,5,lettuce nightshade plantain rose,plantain,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,210,5,bay,bay,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,212,5,ramsons,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,213,4,,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,214,8,bay saxifrage,bay saxifrage,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,223,7,,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,119r,5,,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,111v,5,celandine,celandine,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,142-W,5,,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,210-P,4,,,0,[],[],[],[],[],10000,10000,0.0,10000
+lead,214-L,7,bay saxifrage,bay saxifrage,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,214-oil,8,saxifrage,saxifrage,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,214-P,9,bay saxifrage,bay saxifrage,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,111v-Bullock,5,celandine,celandine,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,May,16,asparagus bay knapweed nettle poppy rosemary saxifrage valerian,asparagus bay nettle poppy rosemary saxifrage valerian,3,[15],[],[],[],[],1344,10000,0.0,10000
+lead,dated,2,betony ivy,betony ivy,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,stored,4,betony rose violet,betony violet,1,[],[],[],[],[],10000,10000,0.0,10000
+lead,mixed,5,betony ivy rose violet,betony ivy violet,1,[],[],[],[],[],10000,10000,0.0,10000
+both,142,7,juniper wormwood,juniper wormwood,1,[],[],[],[],[],10000,10000,0.0,10000
+both,208,6,mallow rose vervain violet,mallow violet,1,[],[],[],[],[],10000,10000,0.0,10000
+both,66,5,henbane mandrake nightshade plantain,mandrake plantain,1,[],[],[],[],[],10000,10000,0.0,10000
+both,70,5,lettuce nightshade plantain purslane rose,plantain,1,[],[],[],[],[],10000,10000,0.0,10000
+both,210,5,bay,bay,1,[],[],[],[],[],10000,10000,0.0,10000
+both,212,5,lungwort ramsons sage wormwood,ramsons sage wormwood,1,[],[],[],[],[],10000,10000,0.0,10000
+both,213,4,vervain,,0,[],[],[],[],[],10000,10000,0.0,10000
+both,214,8,bay mallow saxifrage seaHolly,bay mallow saxifrage seaHolly,1,[],[],[],[],[],10000,10000,0.0,10000
+both,223,7,bismalva henbane mallow vervain wormwood,bismalva mallow wormwood,1,[],[],[],[],[],10000,10000,0.0,10000
+both,119r,5,brooklime,,0,[],[],[],[],[],10000,10000,0.0,10000
+both,111v,5,celandine wormwood,celandine wormwood,1,[],[],[],[],[],10000,10000,0.0,10000
+both,142-W,5,juniper wormwood,juniper wormwood,1,[],[],[],[],[],10000,10000,0.0,10000
+both,210-P,4,,,0,[],[],[],[],[],10000,10000,0.0,10000
+both,214-L,7,bay mallow saxifrage,bay mallow saxifrage,1,[],[],[],[],[],10000,10000,0.0,10000
+both,214-oil,8,mallow saxifrage seaHolly,mallow saxifrage seaHolly,1,[],[],[],[],[],10000,10000,0.0,10000
+both,214-P,9,bay mallow saxifrage seaHolly,bay mallow saxifrage seaHolly,1,[],[],[],[],[],10000,10000,0.0,10000
+both,111v-Bullock,5,celandine mallow wormwood,celandine mallow wormwood,1,[],[],[],[],[],10000,10000,0.0,10000
+both,May,16,asparagus bay elecampane juniper knapweed mallow nettle poppy rosemary saxifrage sweetFlag valerian,asparagus bay juniper mallow nettle poppy rosemary saxifrage sweetFlag valerian,3,[15],[],[],[],[],6944,10000,0.0,10000
+both,dated,2,betony ivy,betony ivy,1,[],[],[],[],[],10000,10000,0.0,10000
+both,stored,4,betony rose violet,betony violet,1,[],[],[],[],[],10000,10000,0.0,10000
+both,mixed,5,betony ivy rose violet,betony ivy violet,1,[],[],[],[],[],10000,10000,0.0,10000
+wide,142,7,catmint juniper laureola pennyroyal wormwood,juniper laureola wormwood,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,208,6,mallow rose vervain violet,mallow violet,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,66,5,henbane mandrake nightshade plantain,mandrake plantain,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,70,5,lettuce nightshade plantain purslane rose,plantain,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,210,5,bay pennyroyal,bay,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,212,5,lungwort ramsons sage wormwood,ramsons sage wormwood,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,213,4,vervain,,0,[],[],[],[],[],10000,10000,0.0,2546
+wide,214,8,bay cranesbill mallow saxifrage seaHolly,bay cranesbill mallow saxifrage seaHolly,2,[15],[],[],[],[],7058,10000,0.0,2546
+wide,223,7,bismalva henbane mallow vervain wormwood,bismalva mallow wormwood,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,119r,5,brooklime centauries,,0,[],[],[],[],[],10000,10000,0.0,2546
+wide,111v,5,bishopwort celandine wormwood,bishopwort celandine wormwood,2,[2],"[(6, 7)]",[],[],[],2844,2546,0.2546,2546
+wide,142-W,5,catmint juniper laureola pennyroyal wormwood,juniper laureola wormwood,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,210-P,4,pennyroyal,,0,[],[],[],[],[],10000,10000,0.0,2546
+wide,214-L,7,bay cranesbill mallow saxifrage,bay cranesbill mallow saxifrage,2,[15],[],[],[],[],6245,10000,0.0,2546
+wide,214-oil,8,cranesbill mallow pennyroyal saxifrage seaHolly,cranesbill mallow saxifrage seaHolly,2,[15],[],[],[],[],4661,10000,0.0,2546
+wide,214-P,9,bay cranesbill mallow pennyroyal saxifrage seaHolly,bay cranesbill mallow saxifrage seaHolly,2,[15],[],[],[],[],7058,10000,0.0,2546
+wide,111v-Bullock,5,celandine mallow wormwood,celandine mallow wormwood,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,May,16,asparagus bay elecampane juniper knapweed mallow nettle pennyroyal poppy rosemary saxifrage sweetFlag valerian,asparagus bay juniper mallow nettle poppy rosemary saxifrage sweetFlag valerian,3,"[15, 39]",[],[],[],[],8338,10000,0.0,2546
+wide,dated,2,betony ivy,betony ivy,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,stored,4,betony rose violet,betony violet,1,[],[],[],[],[],10000,10000,0.0,2546
+wide,mixed,5,betony ivy rose violet,betony ivy violet,1,[],[],[],[],[],10000,10000,0.0,2546

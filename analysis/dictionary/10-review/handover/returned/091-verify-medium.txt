@@ -1,0 +1,89 @@
+FIRST LOOK
+
+Scan 91, f46r (images/091_46r_1006164.tif). Observations below taken from page.png and the six views before opening draft.txt or the proof sheets; coordinates are original photograph pixels from the printed rulers, and are my own eye estimates (see LIMITS for tolerance).
+
+Layout
+- One text block at the head of the leaf, then a full-width botanical drawing. No text anywhere below the drawing (views 5 and 6 contain no ink writing at all).
+- Text occupies roughly x 260-2260, y 330-1390. Left ends of rows sit at x 265-340; the writing measure runs out to about x 2200-2260 on full rows.
+- I count 15 written rows. No sixteenth row; the gap between the last row and the first flower heads (y approx 1390) is clear.
+- Rows droop markedly to the right: a single row can fall 120-180 px between its left and right ends (e.g. the row whose left start is near y 1010 has its right end near y 1150). Rows must be followed across the join of view1/view2 and view3/view4 by the drooping baseline, not by constant y. Following each row by hand across the overlap, the content is continuous and no row is doubled or lost.
+- Three visual blocks separated by clear extra leading: rows 1-5, rows 6-10, rows 11-15. The leading before row 6 is only slightly larger than normal; the leading before row 11 is roughly a double pitch and unmistakable.
+- Short row ends (candidate paragraph ends): rows 5, 8, 10, 15. Row 8 ends short in the middle of the second visual block, with no extra leading after it, so the block boundaries by white space and by short ends do not agree. Rows 13 and 14 are also short, but that is clearly the text tapering away from the intruding flower heads of the drawing, not a paragraph end.
+
+Marginal and non-text matter
+- Later foliation "46" in a different, rounder hand at roughly x 2030-2300, y 150-300 (view2). It is plainly not in the manuscript hand.
+- Large soft green/grey stain, approx x 1330-1900, y 170-390, entirely above row 1. It touches no writing.
+- Smaller pale brown stain/smudge around x 1150-1210, y 960-1020 (view1), sitting in row 10 near its middle. Letters there are legible but soft.
+- A distinctly dark, heavy ink blob at about x 415-460, y 1120-1160 (view1/view3), lying on the opening of row 12.
+- A faint pale curl in the left margin beside the start of row 13, around x 230-290, y 1130-1245. It reads as a stray mark/offset rather than a letter; I cannot tell by eye whether it is ink or a stain.
+- The coloured red and blue shapes at x 2440-2620 (views 2, 4, 6) are the painted fore-edges of the following leaves, not ink on this page. The vertical translucent band at x about 2400-2520 running the whole height is a modern repair/mounting strip, also not on the writing surface.
+- No marginal writing of any kind, in any margin, apart from the foliation.
+
+Illustration
+- Four stems with composite flower heads (two left pairs, two right pairs), long drooping lanceolate green leaves, and a broad horizontal olive rootstock at y 2650-2880 with a dense fringe of fine rootlets falling to y 3600. A small solid dark-green oval at about x 1600-1640, y 2820-2870 (view6) sits on the rootstock; it is pigment, not ink. Nothing in the drawing is confusable with writing.
+
+Doubtful shapes / things I could not see
+- Right ends of rows 11, 12, 14 fall close to the view3/view4 seam and the translucent strip; I could follow them but could not measure their right extent reliably.
+- The run at the start of row 12 under the dark blob.
+- The pale mark beside row 13.
+
+REVIEW
+
+1.1 (x 367-437, y 334-421) - draft codes "?4" with the note "two stepped posts, one pierced by low bar". Under the stated rule, +4 is a low bar through BOTH shafts and +Crossed has only one post through such a bar. The note as written describes one pierced post, which is +Crossed (151009007), not 4. Also, every other benched gallows on this page is entered as "+4" with its component rectangles; this one is a single rectangle with none. Proposed: either re-label as +Crossed with components, approximately +Crossed:367,334,437,421 / post 394,334,420,421 / bar 367,394,437,414, or keep 4 and supply the two component rectangles. The note must be disambiguated either way.
+
+11.6 (x 1012-1085, y 1041-1129) and 11.12 (x 1982-2081, y 1074-1148) - same problem: both coded "?4", both annotated with a singular shaft ("stepped shaft through broad low bar", "single step above pierced bar"), both without component rectangles. By eye the 11.12 crop shows one looped post standing on a long horizontal bar. Both should be re-examined against the +4 / +Crossed test and made consistent with 1.1.
+
+12.5 (x 1054-1215, y 1128-1177) - coded 63 then four slants then ?63, with no arch (57) anywhere. In the crop I can see an arch between the heavy leading glyph and the first slant, in the unaccounted space from about x 1099 to x 1132. Possible missing sign. Proposed insertion 57:1100,1151,1133,1179, to be measured precisely; if the top bar is continuous across the whole run, the group is better entered as +13(5) spanning about 1100,1148,1215,1180. Separately, the leading glyph at 1054-1099 reads to me as a rounded, not pointed, high return, which would make it 54 rather than 63. Held as doubtful.
+
+2.8 (x 1396-1568, y 444-501) - marked "clear", but the signs are not entered in left-to-right order: 3 is given at x 1457-1496 before 296 at x 1442-1460. Either the order is wrong, or the cup is a bench sitting under the two-shaft gallows, in which case a benched coding should be considered. The crop also shows what may be a word space in the middle of the run, but the second Marked (1487-1532) overlaps the gallows (ends 1496), which argues against a split. Needs a second look; I would not leave this as "clear".
+
+9.13 (x 2062-2149, y 932-990) versus 14.6 (x 1306-1400, y 1217-1316) - the two crops present the same three-shape sequence to my eye (round-bodied sign, arch, tall final), yet 9.13 is coded 64 ?75 63 and 14.6 is coded ?64 57 ?799. One of the two is wrong. Recommend harmonising after re-inspection; the middle sign is the deciding point (a 75 should carry a descender, a 57 should not).
+
+?799 cluster - 7.14 (2183-2230, solitary), 9.14, 12.11, 14.6, 14.7, 14.8, plus 11.? none. Six of the seven uses of 799 on the page are flagged uncertain, three of them consecutively at the end of row 14. In view3/view4 those row-14 finals show a long low sweeping tail rather than a sharp angular return, which fits 54 better than 799. A single consistent decision should be taken across all of them rather than leaving them individually doubtful.
+
+7.14 (x 2183-2230, y 789-854) - a one-sign "word" consisting of a solitary tall final, 25 px after the previous group, at the extreme right of row 7. Keep separate from word candidates: this is more likely a clipped fragment or a flourish of the preceding group than a word. Same caution for 3.3, 7.6, 11.11 (isolated single 63) and 10.4, 11.2 (two-sign stubs ending the entry).
+
+12.2 (first sign at x 435-465, y 1101-1142) - marked "clear", but this sign lies directly in/under the dark ink blob I noted at about x 415-460, y 1120-1160. The blob is heavier and blacker than the surrounding hand. The reading should be downgraded from "clear" to held, and the blob itself recorded as unexplained ink.
+
+Row 13 unexplained ink, draft "!" at 222,1170,256,1243 - I do see a pale curled mark in that part of the left margin, but my eye places it slightly higher and to the right of the given box, nearer x 255-295, y 1125-1200. Recommend re-measuring. Its nature (ink, offset, or stain) could not be decided by eye.
+
+Row boxes - rows 11-15 are given a left edge of x 132 and rows 1-10 of x 167, while the first ink in every row is at x 264 or further right. If the row box is meant to bound the writing, roughly 100-130 px of empty vellum is included at the left of every row. Harmless but worth confirming it is intentional.
+
+Row 8 short end (last sign ends x 1705) - no extra leading follows it, so it is not supported as a paragraph end by white space alone. Either it is a genuine paragraph end without extra leading, or the block structure rows 6-10 should be split as 6-8 / 9-10. Flagged for the second editor; I have not changed it.
+
+Splits/joins - I looked specifically at the long runs 11.10 (8 signs, x 1682-1916), 14.1 (9 signs, x 300-574) and 14.2 (7 signs, x 595-831). In each case the component rectangles abut or overlap with no gap above 6 px, so I do not propose a split. 14.1 is the weakest of the three: the two-shaft gallows begins at x 475 only 6 px after the preceding sign ends at 469, and a space there is visually arguable. Held, not proposed.
+
+Unexplained ink summary - dark blob x 415-460 y 1120-1160 (row 12 opening); pale curl in left margin beside row 13; brown smudge x 1150-1210 y 960-1020 (row 10). The green stain above row 1 and the fore-edge colours and repair strip at x > 2400 are not ink on this leaf.
+
+LINKS
+
+LINK 35 2.11 6.9
+LINK =1.10 3.1
+LINK =2.7 3.6 3.14 11.4 12.2
+LINK =1.8 3.12
+LINK =1.11 6.7
+LINK =3.9 5.4
+LINK =8.5 9.2 10.6 11.5
+LINK =2.6 4.4 4.7 8.3
+LINK =2.12 12.9
+LINK =7.12 14.3 15.1
+LINK =9.5 13.3 15.2
+LINK =4.2 13.5
+LINK =5.5 7.8 7.11 12.10
+LINK =4.8 4.9
+LINK =1.4 6.11 9.9
+
+Notes on the links: 2.11 and 6.9 both match the isolated arch-slants-bowl form of reference 35 by shape and proportion, 6.9 being the ligatured variant of the same form; no other reference sheet image carries that shape alone. 7.13 very probably belongs with the 2.6/4.4/4.7/8.3 set but its crop reads slightly differently in the second element, so I left it out rather than force it. The leading-shape repeats at 1.10/3.1 (separate signs) and 2.7/3.6/3.14/11.4/12.2 (ligatured) are the same word family but are kept as two lines because the two renderings are visibly different on the page. For the ligatured set, both reference 60 and Word 10600402 fit the shape equally well by eye, so I give no reference target; likewise for 7.12/14.3/15.1, where reference 91 and Word 14500308 are both plausible. I have deliberately left out every link where the only evidence was agreement of sign codes.
+
+LIMITS
+
+Covered in full, by eye: VERIFY.md, source.txt, page.png, view1, view2, view3, view4, view5, view6, signs.png, words1-words9 (all nine reference sheets listed in source.txt), proof1, proof2, proof3, proof4, draft.txt.
+
+Rows covered: all 15 text rows, left end to right end, including the overlaps view1/view2 and view3/view4, plus the foliation entry (row 901). Proof entries covered: 1.1-1.12, 2.1-2.12, 3.1-3.14, 4.1-4.10, 5.1-5.10, 6.1-6.13, 7.1-7.14, 8.1-8.10, 9.1-9.14, 10.1-10.9, 11.1-11.13, 12.1-12.11, 13.1-13.8, 14.1-14.8, 15.1-15.4, 901.1. Draft entries 1-181 all read.
+
+Skipped / not verifiable:
+- Nothing on the leaf was skipped, but the lower half of the page (views 5 and 6) contains only drawing and was checked solely for the absence of writing and marginalia.
+- My coordinate estimates taken straight off the rendered views are good to roughly plus or minus 80 px horizontally at the right-hand side of the leaf and plus or minus 30 px elsewhere. Where I quote a corrected rectangle it must be re-measured on the full-resolution image before use; I have not changed any file.
+- At the scale of the proof thumbnails I could reliably judge group identity (cups, ovals, bare versus marked low bends, one-shaft versus two-shaft gallows, arch, slants, finals) but NOT: the exact internal slant count of +13 groups, the +4 versus +Crossed distinction except where the draft's own note decides it, or the 63 versus 54 versus 799 final distinction in small or faint crops. All findings above that depend on those distinctions are therefore raised as questions, not asserted corrections.
+- I did not verify the proof crops against the original pixel data, only against the six supplied views; a few proof crops (notably 11.12, 12.5, 14.6) are small enough that a second editor should re-check them at full resolution.
+- No automated tools, no transcription, no sound or language judgements were used or produced.

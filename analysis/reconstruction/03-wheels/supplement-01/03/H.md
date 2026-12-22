@@ -1,0 +1,22 @@
+114 57v. Each numbered band from outside inward. nw down left from earlier second, third or inner to sw, then along base through se toward ne rising to prior crown. Band 2 interrupted in this listing by b3inside, se meets its lower endpoint and ne begins above its upper endpoint. Wider blank intervals near x1000 y960 and x1270 y2270 in second, x1110 y1070 in third and x1250 y1230 in fourth. No secure missing surface there. Faint radial line cuts third near x1110 and dark multi-eye form crosses fourth outer boundary near x2320 y1370. Kept discrete boxes, no forced connection. 
+Central groups clockwise in listing after earlier ray: upper by upper fingers down right, ne from flower up right, e from petals down right, se from right inward down left, low beside lower hand down right, sw toward petals up right, w below upper left hand down left. At x1450 y1485 ambiguous whether dark eye belongs to profile. Faint fingers, face contours and dots not treated as further runs. Stopped at listed endpoints or earlier samples. No further distinct stretches located in assigned windows, but broad faded or interrupted sectors especially between arms remain unresolved.
+Native TIFF zero-based half-open boxes. PNG names give scan and x0 y0 x1 y1. No inferred gaps. Each run below gives envelope then inspection endpoints as first and last span boxes. Order spatial only.
+- s1H2nw [780, 591, 1378, 1429] [1324, 591, 1378, 651] [782, 1385, 846, 1429]
+- s1H2sw [777, 1472, 1581, 2390] [777, 1472, 856, 1554] [1466, 2321, 1581, 2389]
+- s1H2se [1587, 1976, 2477, 2416] [1587, 2343, 1661, 2416] [2447, 1976, 2477, 2023]
+- s1H2ne [2163, 646, 2470, 910] [2418, 870, 2470, 910] [2163, 646, 2198, 696]
+- s1H3nw [959, 841, 1339, 1495] [1292, 862, 1339, 915] [959, 1397, 1041, 1495]
+- s1H3sw [999, 1526, 1706, 2235] [999, 1526, 1050, 1635] [1597, 2148, 1706, 2235]
+- s1H3se [1730, 1468, 2488, 2190] [1730, 2152, 1819, 2190] [2430, 1468, 2488, 1516]
+- s1H3ne [1990, 785, 2476, 1439] [2419, 1397, 2476, 1439] [1990, 785, 2079, 846]
+- s1H4nw [1150, 977, 1408, 1444] [1370, 977, 1408, 1040] [1156, 1381, 1207, 1444]
+- s1H4sw [1153, 1468, 1730, 2035] [1153, 1468, 1204, 1526] [1626, 1990, 1730, 2035]
+- s1H4se [1707, 1530, 2286, 2054] [1707, 1990, 1781, 2054] [2256, 1530, 2286, 1568]
+- s1H4ne [2040, 1020, 2336, 1495] [2261, 1418, 2314, 1495] [2040, 1020, 2102, 1055]
+- s1Hupper [2025, 1117, 2186, 1323] [2025, 1117, 2115, 1177] [2124, 1264, 2186, 1323]
+- s1Hne [1826, 1264, 2026, 1404] [1826, 1336, 1886, 1404] [1957, 1264, 2026, 1332]
+- s1He [1803, 1526, 1895, 1647] [1803, 1526, 1880, 1565] [1834, 1568, 1895, 1647]
+- s1Hse [1900, 1696, 2136, 1902] [2075, 1696, 2136, 1785] [1900, 1814, 1997, 1902]
+- s1Hlow [1443, 1721, 1624, 1853] [1443, 1721, 1503, 1764] [1510, 1793, 1624, 1853]
+- s1Hsw [1462, 1517, 1684, 1703] [1462, 1603, 1558, 1703] [1629, 1517, 1684, 1622]
+- s1Hw [1440, 1325, 1578, 1564] [1518, 1325, 1578, 1409] [1460, 1526, 1490, 1564]

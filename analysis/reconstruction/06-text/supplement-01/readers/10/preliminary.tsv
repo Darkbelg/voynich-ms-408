@@ -1,0 +1,1712 @@
+scan	panel	reader	line	order	x0	y0	x1	y1	observed	alternatives	gap_px	status
+205	116r	10	7	1	215	535	367	640	T doubled BOV	joins open		visible
+205	116r	10	7	2	367	535	460	640	BCLD	joins open		visible
+205	116r	10	7	3	460	535	628	640	PKCOL	joins open		visible
+205	116r	10	7	4	628	535	778	640	OPCD	joins open	30	visible
+205	116r	10	7	5	778	535	880	640	XOJ?	possible overlap or loss		uncertain
+205	116r	10	7	6	880	535	1058	640	XOPAIU	joins open		visible
+205	116r	10	7	7	1058	535	1264	640	XOPFCD	joins open		visible
+205	116r	10	7	8	1264	535	1466	640	XPsingle OPAIU	joins open		visible
+205	116r	10	7	9	1466	535	1643	640	OPCLD	joins open	30	visible
+205	116r	10	7	10	1643	535	1825	640	POPKOV	joins open		visible
+205	116r	10	7	11	1825	535	2040	640	ROPDLD	joins open		visible
+205	116r	10	8	1	230	610	332	702	LAR	joins open		visible
+205	116r	10	8	2	332	610	505	702	DPKCCLD	joins open		visible
+205	116r	10	8	3	505	610	656	702	BCKLD	joins open	22	visible
+205	116r	10	8	4	656	610	841	702	XOPCCD	joins open		visible
+205	116r	10	8	5	841	610	1030	702	XOPAIU	joins open		visible
+205	116r	10	8	6	1030	610	1234	702	dot XOPALD	joins open		visible
+205	116r	10	8	7	1234	610	1490	702	OPBLAU	joins open	27	visible
+205	116r	10	8	8	1490	610	1682	702	OPKCLD	joins open		visible
+205	116r	10	8	9	1682	610	1798	702	VLD	joins open		visible
+205	116r	10	8	10	1798	610	1984	702	VBCLD	joins open		visible
+205	116r	10	9	1	228	660	391	765	XOPCCD	joins open		visible
+205	116r	10	9	2	391	660	530	765	VBCD	joins open		visible
+205	116r	10	9	3	530	660	758	765	XOPKCLD	joins open		visible
+205	116r	10	9	4	758	660	966	765	XOPKAIU	joins open	22	visible
+205	116r	10	9	5	966	660	1111	765	OFPCD	joins open		visible
+205	116r	10	9	6	1111	660	1270	765	VPAIU	joins open		visible
+205	116r	10	ray1	1	140	718	215	825	red hub cut rays	joins open		visible
+205	116r	10	10	1	230	719	390	837	BKL M?U	possible overlap or loss		uncertain
+205	116r	10	10	2	390	719	603	837	BCP bar D	joins open	29	visible
+205	116r	10	10	3	603	719	718	837	KLAR	joins open		visible
+205	116r	10	10	4	718	719	857	837	HBCLD	joins open		visible
+205	116r	10	10	5	857	719	1094	837	XOPKCCLD	joins open	24	visible
+205	116r	10	10	6	1094	719	1217	837	HBLD	joins open		visible
+205	116r	10	10	7	1217	719	1347	837	RAIU	joins open		visible
+205	116r	10	10	8	1347	719	1523	837	HBCCLD	joins open		visible
+205	116r	10	10	9	1523	719	1691	837	TBOV	joins open	25	visible
+205	116r	10	10	10	1691	719	1880	837	RPKCOV	joins open		visible
+205	116r	10	10	11	1880	719	2101	837	BTAloopD	joins open		visible
+205	116r	10	11	1	235	794	297	895	OV	joins open		visible
+205	116r	10	11	2	297	794	420	895	AII M?U	possible overlap or loss		uncertain
+205	116r	10	11	3	420	794	549	895	HBCL	joins open		visible
+205	116r	10	11	4	549	794	764	895	XOPCCLD	joins open		visible
+205	116r	10	11	5	764	794	1016	895	OPCOVFHD	joins open	25	visible
+205	116r	10	11	6	1016	794	1223	895	XOPAIU	joins open		visible
+205	116r	10	11	7	1223	794	1377	895	FOPCLD	joins open		visible
+205	116r	10	11	8	1377	794	1534	895	BCLD	joins open		visible
+205	116r	10	11	9	1534	794	1742	895	OVBCLD	joins open	29	visible
+205	116r	10	11	10	1742	794	1969	895	OVPAIU	joins open		visible
+205	116r	10	11	11	1969	794	2084	895	AVR	joins open		visible
+205	116r	10	12	1	220	844	375	941	X M?IO	possible overlap or loss		uncertain
+205	116r	10	12	2	375	844	469	941	AR	joins open		visible
+205	116r	10	12	3	469	844	613	941	BOVJ	joins open		visible
+205	116r	10	12	4	613	844	719	941	BCR	joins open		visible
+205	116r	10	12	5	719	844	881	941	OPAIU	joins open		visible
+205	116r	10	12	6	881	844	1007	941	LAIIU	joins open		visible
+205	116r	10	12	7	1007	844	1152	941	FBCD	joins open		visible
+205	116r	10	12	8	1152	844	1323	941	OPFCD	joins open	32	visible
+205	116r	10	12	9	1323	844	1501	941	OPAIU	joins open		visible
+205	116r	10	12	10	1501	844	1708	941	OVBCLD	joins open	24	visible
+205	116r	10	12	11	1708	844	1869	941	OPAV	joins open		visible
+205	116r	10	12	12	1869	844	1970	941	LCAIU	joins open		visible
+205	116r	10	12	13	1970	844	2117	941	OVAIhook	joins open		visible
+205	116r	10	ray2	1	140	879	202	970	open tips at loss	joins open		visible
+205	116r	10	13	1	226	885	342	995	RR?M	possible overlap or loss		uncertain
+205	116r	10	13	2	342	885	516	995	AUPAD	joins open		visible
+205	116r	10	13	3	516	885	720	995	BCPAIU	joins open		visible
+205	116r	10	13	4	720	885	933	995	HBPBHD	joins open		visible
+205	116r	10	13	5	933	885	1081	995	FOPCD	joins open	25	visible
+205	116r	10	13	6	1081	885	1230	995	BCLD	joins open		visible
+205	116r	10	13	7	1230	885	1477	995	FXOPCCLD	joins open		visible
+205	116r	10	13	8	1477	885	1666	995	XOPAIU	joins open		visible
+205	116r	10	13	9	1666	885	1841	995	HBCPD	joins open		visible
+205	116r	10	13	10	1841	885	2077	995	OPCCLAKhook	joins open	32	visible
+205	116r	10	14	1	229	944	372	1048	RAIU	joins open		visible
+205	116r	10	14	2	372	944	496	1048	FBCD	joins open		visible
+205	116r	10	14	3	496	944	653	1048	BCAR	joins open		visible
+205	116r	10	14	4	653	944	862	1048	AIUBVV	joins open		visible
+205	116r	10	14	5	862	944	928	1048	R	joins open		visible
+205	116r	10	14	6	928	944	1095	1048	OVCCLD	joins open		visible
+205	116r	10	ray3	1	140	998	229	1103	red centre clipped	joins open		visible
+205	116r	10	15	1	230	968	467	1094	XW up BOPAV	joins open		visible
+205	116r	10	15	2	467	968	676	1094	OPCLAV	joins open	30	visible
+205	116r	10	15	3	676	968	820	1094	OPAV	joins open		visible
+205	116r	10	15	4	820	968	1001	1094	OPCCLD	joins open	27	visible
+205	116r	10	15	5	1001	968	1140	1094	OVR	joins open	27	visible
+205	116r	10	15	6	1140	968	1285	1094	KLAIIU	joins open		visible
+205	116r	10	15	7	1285	968	1490	1094	OPCCLD	joins open	37	visible
+205	116r	10	15	8	1490	968	1621	1094	XOPD	joins open		visible
+205	116r	10	15	9	1621	968	1755	1094	LAR?stain	possible overlap or loss	30	uncertain
+205	116r	10	15	10	1755	968	1834	1094	AV	joins open		visible
+205	116r	10	15	11	1834	968	1974	1094	PCCLD	joins open		visible
+205	116r	10	15	12	1974	968	2116	1094	HBLD	joins open		visible
+205	116r	10	16	1	248	1030	480	1168	LARBCLD	joins open		visible
+205	116r	10	16	2	480	1030	661	1168	HBC2LD	joins open	25	visible
+205	116r	10	16	3	661	1030	897	1168	OPAVAV	joins open		visible
+205	116r	10	16	4	897	1030	1090	1168	VBCLD	joins open		visible
+205	116r	10	16	5	1090	1030	1278	1168	HBPCD	joins open		visible
+205	116r	10	16	6	1278	1030	1453	1168	XOPCD	joins open		visible
+205	116r	10	16	7	1453	1030	1588	1168	LAIU	joins open		visible
+205	116r	10	16	8	1588	1030	1740	1168	OPAR	joins open		visible
+205	116r	10	16	9	1740	1030	1954	1168	OPARAR	joins open		visible
+205	116r	10	16	10	1954	1030	2106	1168	DT angle hook	joins open		visible
+205	116r	10	17	1	255	1088	367	1220	LAIU	joins open		visible
+205	116r	10	17	2	367	1088	496	1220	BCD	joins open		visible
+205	116r	10	17	3	496	1088	704	1220	FXOPCCD	joins open	20	visible
+205	116r	10	17	4	704	1088	869	1220	OPKCD	joins open	31	visible
+205	116r	10	17	5	869	1088	1018	1220	VAIU	joins open		visible
+205	116r	10	17	6	1018	1088	1194	1220	OPCCD	joins open	26	visible
+205	116r	10	17	7	1194	1088	1304	1220	XOV	joins open		visible
+205	116r	10	17	8	1304	1088	1449	1220	BCLD	joins open		visible
+205	116r	10	18	1	235	1134	504	1298	T W loop BARVAR	joins open		visible
+205	116r	10	18	2	504	1134	679	1298	XOPCD	joins open	20	visible
+205	116r	10	18	3	679	1134	830	1298	RAIU	joins open		visible
+205	116r	10	18	4	830	1134	994	1298	OPCLD	joins open		visible
+205	116r	10	18	5	994	1134	1149	1298	T FAIU	joins open	29	visible
+205	116r	10	18	6	1149	1134	1281	1298	VOR	joins open		visible
+205	116r	10	18	7	1281	1134	1393	1298	OI3U	joins open		visible
+205	116r	10	18	8	1393	1134	1553	1298	OPI3U	joins open		visible
+205	116r	10	18	9	1553	1134	1709	1298	OPAR	joins open		visible
+205	116r	10	18	10	1709	1134	1911	1298	OPCCLD	joins open		visible
+205	116r	10	18	11	1911	1134	2136	1298	BCFRARD	joins open		visible
+205	116r	10	19	1	236	1190	456	1355	TORBCD	joins open		visible
+205	116r	10	19	2	456	1190	625	1355	HBCLD	joins open		visible
+205	116r	10	19	3	625	1190	827	1355	XOPAIU	joins open		visible
+205	116r	10	19	4	827	1190	1041	1355	BCPAR	joins open	30	visible
+205	116r	10	19	5	1041	1190	1210	1355	XOPAR	joins open		visible
+205	116r	10	19	6	1210	1190	1439	1355	ARAROLD	joins open		visible
+205	116r	10	19	7	1439	1190	1619	1355	BCPDJ	joins open		visible
+205	116r	10	19	8	1619	1190	1738	1355	RAIU	joins open		visible
+205	116r	10	19	9	1738	1190	1868	1355	OPCD	joins open		visible
+205	116r	10	19	10	1868	1190	2014	1355	OPCD	joins open		visible
+205	116r	10	19	11	2014	1190	2128	1355	LAIU	joins open		visible
+205	116r	10	20	1	269	1210	509	1406	BCOVPCCLD	joins open		visible
+205	116r	10	20	2	509	1210	596	1406	OV	joins open	22	visible
+205	116r	10	20	3	596	1210	723	1406	BCCD	joins open		visible
+205	116r	10	20	4	723	1210	912	1406	Khook AIIUD	joins open		visible
+205	116r	10	20	5	912	1210	1051	1406	BCKLD	joins open		visible
+205	116r	10	20	6	1051	1210	1217	1406	OPAR	joins open	26	visible
+205	116r	10	20	7	1217	1210	1382	1406	OPAV	joins open		visible
+205	116r	10	20	8	1382	1210	1528	1406	OPAIU	joins open		visible
+205	116r	10	20	9	1528	1210	1674	1406	AVAR	joins open		visible
+205	116r	10	20	10	1674	1210	1841	1406	DPCLD	joins open		visible
+205	116r	10	20	11	1841	1210	1990	1406	XOPD	joins open		visible
+205	116r	10	20	12	1990	1210	2128	1406	RPF?stain	possible overlap or loss		uncertain
+205	116r	10	21	1	230	1274	437	1442	RAIROV	joins open		visible
+205	116r	10	21	2	437	1274	571	1442	HBCD	joins open		visible
+205	116r	10	21	3	571	1274	784	1442	XOPAIU	joins open		visible
+205	116r	10	21	4	784	1274	911	1442	BCAV	joins open		visible
+205	116r	10	21	5	911	1274	1107	1442	XOVBV	joins open		visible
+205	116r	10	21	6	1107	1274	1295	1442	VRAIIU	joins open		visible
+205	116r	10	21	7	1295	1274	1470	1442	OPAIU	joins open	26	visible
+205	116r	10	21	8	1470	1274	1636	1442	HBCPD	joins open		visible
+205	116r	10	21	9	1636	1274	1784	1442	LPAV	joins open		visible
+205	116r	10	21	10	1784	1274	2046	1442	ORBCP bar LD	joins open		visible
+205	116r	10	21	11	2046	1274	2150	1442	VPD	joins open		visible
+205	116r	10	ray4	1	140	1340	227	1449	red fill long points	joins open		visible
+205	116r	10	22	1	275	1373	486	1506	LOVHBCLD	joins open		visible
+205	116r	10	22	2	486	1373	703	1506	HKCPBCD	joins open	25	visible
+205	116r	10	22	3	703	1373	903	1506	XOPKAIU	joins open	20	visible
+205	116r	10	22	4	903	1373	1061	1506	FBCLD	joins open		visible
+205	116r	10	22	5	1061	1373	1222	1506	OPAR	joins open		visible
+205	116r	10	22	6	1222	1373	1459	1506	OPAVAIU	joins open	19	visible
+205	116r	10	22	7	1459	1373	1640	1506	HBCPD	joins open		visible
+205	116r	10	22	8	1640	1373	1804	1506	OPCCD	joins open	25	visible
+205	116r	10	22	9	1804	1373	1928	1506	KLAR	joins open		visible
+205	116r	10	22	10	1928	1373	2080	1506	FBCLD	joins open		visible
+205	116r	10	22	11	2080	1373	2166	1506	Vhook	joins open		visible
+205	116r	10	23	1	275	1428	390	1560	LAIU	joins open		visible
+205	116r	10	23	2	390	1428	584	1560	BCPCCD	joins open		visible
+205	116r	10	23	3	584	1428	732	1560	VPAR	joins open	21	visible
+205	116r	10	23	4	732	1428	882	1560	HBCLD	joins open		visible
+205	116r	10	23	5	882	1428	1064	1560	XOPCAV	joins open		visible
+205	116r	10	23	6	1064	1428	1209	1560	BVD?crease	possible overlap or loss		uncertain
+205	116r	10	23	7	1209	1428	1428	1560	XOPCCLD	joins open		visible
+205	116r	10	23	8	1428	1428	1650	1560	BCCHAIU	joins open		visible
+205	116r	10	23	9	1650	1428	1877	1560	AIUAVD	joins open		visible
+205	116r	10	23	10	1877	1428	2126	1560	RAVOVhook	joins open		visible
+205	116r	10	ray5	1	140	1490	242	1599	open hub dark lower ray	joins open		visible
+205	116r	10	24	1	265	1492	445	1597	XOPCLD	joins open		visible
+205	116r	10	24	2	445	1492	594	1597	OPAIU	joins open	24	visible
+205	116r	10	24	3	594	1492	770	1597	BCPbarAD	joins open		visible
+205	116r	10	24	4	770	1492	903	1597	OPAD	joins open		visible
+205	116r	10	24	5	903	1492	1070	1597	HBCLD	joins open	27	visible
+205	116r	10	24	6	1070	1492	1269	1597	XOPBCD?crease	possible overlap or loss		uncertain
+205	116r	10	24	7	1269	1492	1526	1597	BCAVPFCD	joins open		visible
+205	116r	10	24	8	1526	1492	1678	1597	OPCCD	joins open	20	visible
+205	116r	10	24	9	1678	1492	1806	1597	PCLD	joins open		visible
+205	116r	10	24	10	1806	1492	1947	1597	BCD	joins open	27	visible
+205	116r	10	24	11	1947	1492	2079	1597	VAIhook	joins open		visible
+205	116r	10	25	1	270	1539	393	1658	BOVJ	joins open		visible
+205	116r	10	25	2	393	1539	551	1658	HBCPD	joins open	20	visible
+205	116r	10	25	3	551	1539	685	1658	HBCLD	joins open		visible
+205	116r	10	25	4	685	1539	893	1658	XOPCCD	joins open	25	visible
+205	116r	10	25	5	893	1539	1110	1658	XOPCCLD	joins open		visible
+205	116r	10	25	6	1110	1539	1313	1658	HBCPBD	joins open	32	visible
+205	116r	10	25	7	1313	1539	1520	1658	XOPAIO?ridge	possible overlap or loss		uncertain
+205	116r	10	25	8	1520	1539	1775	1658	OPAVBCR	joins open		visible
+205	116r	10	25	9	1775	1539	1990	1658	AIUAIU	joins open		visible
+205	116r	10	25	10	1990	1539	2160	1658	AVOhook	joins open		visible
+205	116r	10	ray6	1	140	1612	245	1738	red centre last rays	joins open		visible
+205	116r	10	26	1	272	1588	457	1712	DPCCD	joins open		visible
+205	116r	10	26	2	457	1588	683	1712	XOPAIIR	joins open	25	visible
+205	116r	10	26	3	683	1588	925	1712	BCPbarOV	joins open	24	visible
+205	116r	10	26	4	925	1588	1137	1712	HKBCBOV	joins open	37	visible
+205	116r	10	26	5	1137	1588	1310	1712	XOPCD	joins open		visible
+205	116r	10	26	6	1310	1588	1450	1712	OVBCCKLD	joins open		visible
+205	116r	10	26	7	1450	1588	1717	1712	OPAIU?crease	possible overlap or loss	22	uncertain
+205	116r	10	26	8	1717	1588	1920	1712	OPCCKLD	joins open	25	visible
+205	116r	10	26	9	1920	1588	2107	1712	XOPAIhook	joins open		visible
+205	116r	10	27	1	275	1649	524	1778	LAIUBCD	joins open		visible
+205	116r	10	27	2	524	1649	692	1778	XOPCD	joins open	15	visible
+205	116r	10	27	3	692	1649	872	1778	VHBCLD	joins open	20	visible
+205	116r	10	27	4	872	1649	1094	1778	ORAIU	joins open	31	visible
+205	116r	10	27	5	1094	1649	1294	1778	KBCPCD	joins open	16	visible
+205	116r	10	27	6	1294	1649	1471	1778	VPAIU	joins open		visible
+205	116r	10	27	7	1471	1649	1712	1778	BDTCCLD?crease	possible overlap or loss		uncertain
+205	116r	10	27	8	1712	1649	1877	1778	VHBCLD	joins open		visible
+205	116r	10	27	9	1877	1649	2027	1778	XOPD	joins open		visible
+205	116r	10	27	10	2027	1649	2151	1778	RAIhook	joins open		visible
+205	116r	10	28	1	275	1713	535	1845	BCOVVBCD	joins open		visible
+205	116r	10	28	2	535	1713	679	1845	VPKCCD	joins open	17	visible
+205	116r	10	28	3	679	1713	856	1845	HBCAV	joins open	37	visible
+205	116r	10	28	4	856	1713	1091	1845	VHBAVHBD	joins open		visible
+205	116r	10	28	5	1091	1713	1368	1845	XOPAVHBD	joins open	16	visible
+205	116r	10	28	6	1368	1713	1542	1845	BPBCLD	joins open	25	visible
+205	116r	10	28	7	1542	1713	1645	1845	VPD	joins open		visible
+205	116r	10	28	8	1645	1713	1805	1845	BCLD	joins open		visible
+205	116r	10	28	9	1805	1713	2001	1845	OPCCLD	joins open	24	visible
+205	116r	10	28	10	2001	1713	2149	1845	VFBCL	joins open		visible
+205	116r	10	29	1	275	1767	561	1896	BPCAIUKBCD	joins open		visible
+205	116r	10	29	2	561	1767	754	1896	VPCCAV	joins open	24	visible
+205	116r	10	29	3	754	1767	904	1896	VHBCD	joins open	21	visible
+205	116r	10	29	4	904	1767	1219	1896	BV2VPAIU	joins open	32	visible
+205	116r	10	29	5	1219	1767	1389	1896	BCCAR	joins open	31	visible
+205	116r	10	29	6	1389	1767	1516	1896	AIIU	joins open		visible
+205	116r	10	29	7	1516	1767	1817	1896	BVVFPCLD?ridge	possible overlap or loss		uncertain
+205	116r	10	29	8	1817	1767	2050	1896	RARAIIU	joins open		visible
+205	116r	10	29	9	2050	1767	2156	1896	ORD	joins open		visible
+205	116r	10	30	1	264	1840	496	1963	RARFAIIU	joins open		visible
+205	116r	10	30	2	496	1840	636	1963	HBCD	joins open		visible
+205	116r	10	30	3	636	1840	840	1963	XOPAIU	joins open		visible
+205	116r	10	30	4	840	1840	1039	1963	BCPBD	joins open		visible
+205	116r	10	30	5	1039	1840	1217	1963	OPAR	joins open	30	visible
+205	116r	10	30	6	1217	1840	1497	1963	ARAVVAIU	joins open		visible
+205	116r	10	30	7	1497	1840	1681	1963	OPAVD	joins open	24	visible
+205	116r	10	31	1	268	1910	589	2110	T W double KBAVVARAR	joins open		visible
+205	116r	10	31	2	589	1910	846	2110	AVPbarAV	joins open		visible
+205	116r	10	31	3	846	1910	1001	2110	RAIU	joins open	25	visible
+205	116r	10	31	4	1001	1910	1238	2110	AVOVTBD	joins open		visible
+205	116r	10	31	5	1238	1910	1433	2110	RTBCD	joins open		visible
+205	116r	10	31	6	1433	1910	1585	2110	HTD	joins open	35	visible
+205	116r	10	31	7	1585	1910	1802	2110	BCRAR	joins open		visible
+205	116r	10	31	8	1802	1910	2029	2110	FTCCPAIU?ridge	possible overlap or loss		uncertain
+205	116r	10	31	9	2029	1910	2146	2110	LVR	joins open		visible
+205	116r	10	32	1	295	2040	458	2178	OVPCCD	joins open		visible
+205	116r	10	32	2	458	2040	703	2178	RAIUHBCD	joins open	22	visible
+205	116r	10	32	3	703	2040	850	2178	XOR	joins open		visible
+205	116r	10	32	4	850	2040	967	2178	AIIO	joins open		visible
+205	116r	10	32	5	967	2040	1127	2178	HBCD	joins open	26	visible
+205	116r	10	32	6	1127	2040	1400	2178	OVVBCLD	joins open	29	visible
+205	116r	10	32	7	1400	2040	1570	2178	RHBCD	joins open		visible
+205	116r	10	32	8	1570	2040	1794	2178	XOPCCLD	joins open		visible
+205	116r	10	32	9	1794	2040	1998	2178	BPFAIU?ridge	possible overlap or loss		uncertain
+205	116r	10	32	10	1998	2040	2121	2178	OVD	joins open		visible
+205	116r	10	33	1	274	2094	489	2240	RARAI2U	joins open		visible
+205	116r	10	33	2	489	2094	661	2240	DPCCD	joins open		visible
+205	116r	10	33	3	661	2094	858	2240	ARAIU	joins open	39	visible
+205	116r	10	33	4	858	2094	1036	2240	HBCCPD	joins open		visible
+205	116r	10	33	5	1036	2094	1273	2240	XOPAIO	joins open		visible
+205	116r	10	33	6	1273	2094	1449	2240	HBCD	joins open	20	visible
+205	116r	10	33	7	1449	2094	1581	2240	XOV	joins open		visible
+205	116r	10	33	8	1581	2094	1752	2240	BCKLR?stain	possible overlap or loss		uncertain
+205	116r	10	33	9	1752	2094	1966	2240	ARRR	joins open		visible
+205	116r	10	33	10	1966	2094	2075	2240	HBCLhook	joins open		visible
+205	116r	10	34	1	290	2155	497	2309	XOPAIO	joins open		visible
+205	116r	10	34	2	497	2155	775	2309	ARRAIIU	joins open		visible
+205	116r	10	34	3	775	2155	937	2309	HBCP	joins open	26	visible
+205	116r	10	34	4	937	2155	1116	2309	OPAIU	joins open		visible
+205	116r	10	34	5	1116	2155	1322	2309	DRHBCD	joins open		visible
+205	116r	10	34	6	1322	2155	1554	2309	XOVBCCD	joins open		visible
+205	116r	10	34	7	1554	2155	1745	2309	OPAIU	joins open	34	visible
+205	116r	10	34	8	1745	2155	1938	2309	HBCPD	joins open		visible
+205	116r	10	34	9	1938	2155	2129	2309	XOPAhook	joins open		visible
+205	116r	10	35	1	305	2221	463	2354	HBCLDJ	joins open		visible
+205	116r	10	35	2	463	2221	662	2354	XOPCCD	joins open		visible
+205	116r	10	35	3	662	2221	872	2354	XOPAIU	joins open		visible
+205	116r	10	35	4	872	2221	1069	2354	XOPCCD	joins open		visible
+205	116r	10	35	5	1069	2221	1213	2354	VBCD	joins open		visible
+205	116r	10	35	6	1213	2221	1400	2354	OVPCD	joins open	24	visible
+205	116r	10	35	7	1400	2221	1547	2354	RAIIU	joins open		visible
+205	116r	10	35	8	1547	2221	1718	2354	OPBAR	joins open		visible
+205	116r	10	35	9	1718	2221	1923	2354	HBPBD	joins open	30	visible
+205	116r	10	35	10	1923	2221	2120	2354	XOKAR?ridge	possible overlap or loss		uncertain
+205	116r	10	36	1	295	2270	472	2406	XOPCCD	joins open		visible
+205	116r	10	36	2	472	2270	627	2406	RAIIU	joins open		visible
+205	116r	10	36	3	627	2270	768	2406	KHBCD	joins open	23	visible
+205	116r	10	36	4	768	2270	941	2406	OPCCD	joins open	31	visible
+205	116r	10	36	5	941	2270	1113	2406	VPKAIO	joins open		visible
+205	116r	10	36	6	1113	2270	1328	2406	VLAIU	joins open	27	visible
+205	116r	10	36	7	1328	2270	1446	2406	BCD	joins open		visible
+205	116r	10	36	8	1446	2270	1686	2406	HBCPKCD	joins open	36	visible
+205	116r	10	36	9	1686	2270	1887	2406	XOPBD	joins open		visible
+205	116r	10	36	10	1887	2270	2127	2406	XOPVAIU	joins open		visible
+205	116r	10	37	1	285	2323	504	2458	TARAIU	joins open		visible
+205	116r	10	37	2	504	2323	722	2458	HBCCPVD	joins open		visible
+205	116r	10	37	3	722	2323	994	2458	OI2UBCCD	joins open	27	visible
+205	116r	10	37	4	994	2323	1143	2458	VPCCD	joins open		visible
+205	116r	10	37	5	1143	2323	1345	2458	OVPCCD	joins open	26	visible
+205	116r	10	37	6	1345	2323	1514	2458	VBCD	joins open	21	visible
+205	116r	10	37	7	1514	2323	1663	2458	XOPKD	joins open	20	visible
+205	116r	10	37	8	1663	2323	1831	2458	VHBCLD	joins open		visible
+205	116r	10	37	9	1831	2323	1982	2458	BCAV	joins open		visible
+205	116r	10	37	10	1982	2323	2117	2458	HBAV	joins open		visible
+205	116r	10	38	1	307	2395	632	2514	LAIIOXOPCAD	joins open		visible
+205	116r	10	38	2	632	2395	800	2514	VHBCD	joins open		visible
+205	116r	10	38	3	800	2395	1000	2514	XOPAIO	joins open		visible
+205	116r	10	38	4	1000	2395	1180	2514	BCPAR	joins open	25	visible
+205	116r	10	38	5	1180	2395	1301	2514	HBCD	joins open		visible
+205	116r	10	38	6	1301	2395	1490	2514	OPKAIU	joins open	25	visible
+205	116r	10	38	7	1490	2395	1628	2514	BCLD	joins open		visible
+205	116r	10	38	8	1628	2395	1844	2514	XOPCCLD	joins open		visible
+205	116r	10	38	9	1844	2395	2077	2514	RAI2UHBD	joins open		visible
+205	116r	10	39	1	307	2436	504	2583	XOPAIU	joins open		visible
+205	116r	10	39	2	504	2436	639	2583	BCD	joins open	16	visible
+205	116r	10	39	3	639	2436	861	2583	OVRAIU	joins open		visible
+205	116r	10	39	4	861	2436	1000	2583	HBCD	joins open	26	visible
+205	116r	10	39	5	1000	2436	1216	2583	XOPAIU	joins open	29	visible
+205	116r	10	39	6	1216	2436	1415	2583	OVPCCD	joins open		visible
+205	116r	10	39	7	1415	2436	1555	2583	PCCD	joins open		visible
+205	116r	10	39	8	1555	2436	1727	2583	VPCAV	joins open		visible
+205	116r	10	39	9	1727	2436	2010	2583	ORAVVOhook	joins open		visible
+205	116r	10	40	1	318	2509	475	2645	LHBCCD	joins open		visible
+205	116r	10	40	2	475	2509	596	2645	HBCD	joins open		visible
+205	116r	10	40	3	596	2509	780	2645	XOPCD	joins open		visible
+205	116r	10	40	4	780	2509	922	2645	HBCD	joins open	24	visible
+205	116r	10	40	5	922	2509	1132	2645	XOPKAIO	joins open	23	visible
+205	116r	10	40	6	1132	2509	1324	2645	HBPCBD	joins open	30	visible
+205	116r	10	40	7	1324	2509	1515	2645	BCRD	joins open		visible
+205	116r	10	40	8	1515	2509	1618	2645	OV	joins open	29	visible
+205	116r	10	40	9	1618	2509	1767	2645	BCKLD	joins open		visible
+205	116r	10	40	10	1767	2509	1925	2645	VBCD	joins open		visible
+205	116r	10	40	11	1925	2509	2056	2645	VBCD	joins open		visible
+205	116r	10	41	1	320	2572	451	2709	LVAR	joins open		visible
+205	116r	10	41	2	451	2572	598	2709	HBAR	joins open	17	visible
+205	116r	10	41	3	598	2572	742	2709	KHBAR	joins open		visible
+205	116r	10	41	4	742	2572	889	2709	RAIU	joins open		visible
+205	116r	10	41	5	889	2572	1097	2709	HBCAIU	joins open	25	visible
+205	116r	10	41	6	1097	2572	1279	2709	OPAIU	joins open	28	visible
+205	116r	10	41	7	1279	2572	1423	2709	HBCD	joins open	25	visible
+205	116r	10	41	8	1423	2572	1619	2709	XOPKBD	joins open		visible
+205	116r	10	41	9	1619	2572	1816	2709	BCPbarD	joins open	32	visible
+205	116r	10	41	10	1816	2572	2005	2709	ORAIU	joins open		visible
+205	116r	10	42	1	316	2641	607	2767	XO M?XOPAIU	possible overlap or loss		uncertain
+205	116r	10	42	2	607	2641	811	2767	HBCCPCD	joins open		visible
+205	116r	10	42	3	811	2641	1027	2767	XOPAIU	joins open	21	visible
+205	116r	10	42	4	1027	2641	1268	2767	HBCPAIU	joins open	26	visible
+205	116r	10	42	5	1268	2641	1459	2767	HPAIU	joins open		visible
+205	116r	10	42	6	1459	2641	1595	2767	HBCLD	joins open		visible
+205	116r	10	42	7	1595	2641	1722	2767	HBCD	joins open		visible
+205	116r	10	42	8	1722	2641	1927	2767	XOPAIU	joins open		visible
+205	116r	10	42	9	1927	2641	2057	2767	BAIhook	joins open		visible
+205	116r	10	43	1	304	2707	527	2848	AR M?AR	possible overlap or loss		uncertain
+205	116r	10	43	2	527	2707	613	2848	AV	joins open	15	visible
+205	116r	10	43	3	613	2707	785	2848	HBCAR	joins open		visible
+205	116r	10	43	4	785	2707	939	2848	PKACD	joins open	18	visible
+205	116r	10	43	5	939	2707	1145	2848	KBCTBD	joins open	27	visible
+205	116r	10	43	6	1145	2707	1290	2848	RAIU	joins open		visible
+205	116r	10	43	7	1290	2707	1470	2848	TBAR	joins open		visible
+205	116r	10	43	8	1470	2707	1598	2848	DLAR	joins open		visible
+205	116r	10	43	9	1598	2707	1718	2848	APKD	joins open		visible
+205	116r	10	43	10	1718	2707	1866	2848	HBCD	joins open		visible
+205	116r	10	43	11	1866	2707	2064	2848	XOPAIhook	joins open		visible
+205	116r	10	44	1	285	2765	536	2899	RA M?PCLD	possible overlap or loss		uncertain
+205	116r	10	44	2	536	2765	745	2899	XOPAIU	joins open	18	visible
+205	116r	10	44	3	745	2765	947	2899	HBCPD	joins open	29	visible
+205	116r	10	44	4	947	2765	1060	2899	OV	joins open	32	visible
+205	116r	10	44	5	1060	2765	1249	2899	VBCOR	joins open		visible
+205	116r	10	44	6	1249	2765	1396	2899	BPKD	joins open	21	visible
+205	116r	10	44	7	1396	2765	1569	2899	RAIIU	joins open	24	visible
+205	116r	10	44	8	1569	2765	1715	2899	BCD	joins open	24	visible
+205	116r	10	44	9	1715	2765	1853	2899	XOV	joins open	30	visible
+205	116r	10	44	10	1853	2765	2024	2899	OPKAL	joins open		visible
+205	116r	10	45	1	322	2835	460	2965	OLAIU	joins open		visible
+205	116r	10	45	2	460	2835	587	2965	H M?CD	possible overlap or loss		uncertain
+205	116r	10	45	3	587	2835	788	2965	XOPAR	joins open	18	visible
+205	116r	10	45	4	788	2835	932	2965	OVCD	joins open		visible
+205	116r	10	45	5	932	2835	1024	2965	BCD	joins open		visible
+205	116r	10	46	1	304	2898	533	3025	OXOPKAIU	joins open		visible
+205	116r	10	46	2	533	2898	762	3025	AVHBCD	joins open	22	visible
+205	116r	10	46	3	762	2898	955	3025	XOPAIR	joins open		visible
+205	116r	10	46	4	955	2898	1175	3025	OPARAV	joins open	24	visible
+205	116r	10	46	5	1175	2898	1318	3025	OPCD	joins open		visible
+205	116r	10	46	6	1318	2898	1513	3025	HBTBD	joins open	25	visible
+205	116r	10	46	7	1513	2898	1686	3025	OPCCD	joins open	25	visible
+205	116r	10	46	8	1686	2898	1916	3025	O OPAR	joins open	33	visible
+205	116r	10	46	9	1916	2898	2106	3025	OPDLD	joins open		visible
+205	116r	10	47	1	305	2955	480	3090	OLAU	joins open		visible
+205	116r	10	47	2	480	2955	634	3090	HBPD	joins open	23	visible
+205	116r	10	47	3	634	2955	861	3090	XORAIU	joins open	20	visible
+205	116r	10	47	4	861	2955	1094	3090	BCPKBD	joins open	36	visible
+205	116r	10	47	5	1094	2955	1290	3090	XOPKCD	joins open	20	visible
+205	116r	10	47	6	1290	2955	1478	3090	VPKBCD	joins open		visible
+205	116r	10	47	7	1478	2955	1642	3090	OPKCCD	joins open	26	visible
+205	116r	10	47	8	1642	2955	1807	3090	OPKAV	joins open	19	visible
+205	116r	10	47	9	1807	2955	2088	3090	BCLPAVD	joins open	25	visible
+205	116r	10	48	1	297	3000	497	3150	RDPAR	joins open		visible
+205	116r	10	48	2	497	3000	587	3150	AIU	joins open		visible
+205	116r	10	48	3	587	3000	797	3150	OVJPCCD	joins open	30	visible
+205	116r	10	48	4	797	3000	936	3150	KLAIU	joins open	22	visible
+205	116r	10	48	5	936	3000	1066	3150	BAD	joins open		visible
+205	116r	10	48	6	1066	3000	1259	3150	XOPKAIR	joins open		visible
+205	116r	10	48	7	1259	3000	1392	3150	BCD	joins open		visible
+205	116r	10	48	8	1392	3000	1550	3150	KLAIU	joins open	24	visible
+205	116r	10	48	9	1550	3000	1616	3150	D	joins open	29	visible
+205	116r	10	48	10	1616	3000	1804	3150	OPKAU	joins open	25	visible
+205	116r	10	48	11	1804	3000	1988	3150	OPAIU	joins open		visible
+205	116r	10	48	12	1988	3000	2085	3150	OVD	joins open		visible
+204	115v	10	7	1	467	551	631	699	LBCLD	joins open		visible
+204	115v	10	7	2	631	551	766	699	PFCLD	joins open		visible
+204	115v	10	7	3	766	551	952	699	XOPCCD	joins open		visible
+204	115v	10	7	4	952	551	1120	699	hook OIIU	joins open	22	visible
+204	115v	10	7	5	1120	551	1268	699	HBCLD	joins open		visible
+204	115v	10	7	6	1268	551	1424	699	OPAR	joins open	20	visible
+204	115v	10	7	7	1424	551	1527	699	AIR	joins open		visible
+204	115v	10	7	8	1527	551	1734	699	KBCAOR	joins open		visible
+204	115v	10	7	9	1734	551	2004	699	OVPKBBCLD	joins open	21	visible
+204	115v	10	7	10	2004	551	2242	699	BOPCAhook	joins open	20	visible
+204	115v	10	ray1	1	325	626	451	766	red hub tail below	joins open		visible
+204	115v	10	8	1	460	576	706	747	PBOROR	joins open		visible
+204	115v	10	8	2	706	576	854	747	HBCOV	joins open		visible
+204	115v	10	8	3	854	576	1058	747	XOPBR	joins open	20	visible
+204	115v	10	8	4	1058	576	1268	747	OVBCCR	joins open		visible
+204	115v	10	8	5	1268	576	1472	747	OPBLD	joins open	21	visible
+204	115v	10	8	6	1472	576	1668	747	XOPOV	joins open	24	visible
+204	115v	10	8	7	1668	576	1868	747	VTBCLD	joins open		visible
+204	115v	10	8	8	1868	576	2042	747	OPAR	joins open	24	visible
+204	115v	10	8	9	2042	576	2284	747	VPBCCLD	joins open	17	visible
+204	115v	10	8	10	2284	576	2468	747	TBLAIhook	joins open		visible
+204	115v	10	9	1	477	654	650	794	DKBCCR	joins open		visible
+204	115v	10	9	2	650	654	863	794	BLAIIU	joins open		visible
+204	115v	10	9	3	863	654	1082	794	BOPAIU	joins open	26	visible
+204	115v	10	9	4	1082	654	1356	794	BCOVPCLD	joins open		visible
+204	115v	10	9	5	1356	654	1563	794	XOPKBD	joins open		visible
+204	115v	10	9	6	1563	654	1737	794	FBOLD	joins open		visible
+204	115v	10	9	7	1737	654	1961	794	XOPAIU	joins open	21	visible
+204	115v	10	9	8	1961	654	2170	794	VPBCO	joins open	18	visible
+204	115v	10	9	9	2170	654	2349	794	VBCD	joins open		visible
+204	115v	10	9	10	2349	654	2462	794	ROR	joins open		visible
+204	115v	10	10	1	473	728	614	857	RAI2U	joins open		visible
+204	115v	10	10	2	614	728	732	857	HBO	joins open		visible
+204	115v	10	10	3	732	728	901	857	HBOLD	joins open		visible
+204	115v	10	10	4	901	728	1128	857	OPAI2U	joins open	39	visible
+204	115v	10	10	5	1128	728	1391	857	LAVBCLD	joins open	31	visible
+204	115v	10	10	6	1391	728	1566	857	OPCCO	joins open	30	visible
+204	115v	10	10	7	1566	728	1729	857	BCLD	joins open		visible
+204	115v	10	spot	1	2469	733	2501	773	red patch	joins open		visible
+204	115v	10	ray2	1	326	813	452	962	hollow curved tail	joins open		visible
+204	115v	10	11	1	468	721	682	891	PBLOR	joins open		visible
+204	115v	10	11	2	682	721	920	891	HBORAV	joins open	22	visible
+204	115v	10	11	3	920	721	1170	891	BOKLAIU	joins open	22	visible
+204	115v	10	11	4	1170	721	1362	891	BPOV	joins open	29	visible
+204	115v	10	11	5	1362	721	1593	891	BPBCOV	joins open	28	visible
+204	115v	10	11	6	1593	721	1836	891	XOPBCL	joins open	21	visible
+204	115v	10	11	7	1836	721	2075	891	XOPKBCD	joins open	20	visible
+204	115v	10	11	8	2075	721	2294	891	LTKBCLD	joins open	18	visible
+204	115v	10	11	9	2294	721	2475	891	XM?PAhook	possible overlap or loss		uncertain
+204	115v	10	12	1	491	868	658	963	DHBCCL	joins open		visible
+204	115v	10	12	2	658	868	825	963	VBCLD	joins open		visible
+204	115v	10	12	3	825	868	1058	963	VPBCLD	joins open	22	visible
+204	115v	10	12	4	1058	868	1272	963	RORAI2U	joins open	18	visible
+204	115v	10	ray3	1	322	974	455	1100	red fill curved tail	joins open		visible
+204	115v	10	13	1	426	878	757	1053	T W BLAROLD	joins open		visible
+204	115v	10	13	2	757	878	912	1053	TBCCL	joins open		visible
+204	115v	10	13	3	912	878	1261	1053	RARPBCOLD	joins open		visible
+204	115v	10	13	4	1261	878	1473	1053	T W OVBCL	joins open		visible
+204	115v	10	13	5	1473	878	1669	1053	VTBCLD	joins open		visible
+204	115v	10	13	6	1669	878	1790	1053	POV	joins open	26	visible
+204	115v	10	13	7	1790	878	1996	1053	RBCCR	joins open	18	visible
+204	115v	10	13	8	1996	878	2197	1053	T W BOR	joins open	21	visible
+204	115v	10	13	9	2197	878	2354	1053	ORIIR	joins open		visible
+204	115v	10	13	10	2354	878	2458	1053	POV	joins open	20	visible
+204	115v	10	14	1	498	985	775	1118	OPCCOPAIU	joins open		visible
+204	115v	10	14	2	775	985	978	1118	VPCCD?stain	possible overlap or loss	26	uncertain
+204	115v	10	14	3	978	985	1121	1118	VPKOR	joins open	16	visible
+204	115v	10	14	4	1121	985	1322	1118	HBCCLD	joins open		visible
+204	115v	10	14	5	1322	985	1558	1118	BOPbarCD	joins open	26	visible
+204	115v	10	14	6	1558	985	1836	1118	XOCPCCLD	joins open		visible
+204	115v	10	14	7	1836	985	2069	1118	XOPBCD	joins open	23	visible
+204	115v	10	14	8	2069	985	2244	1118	VPCCD	joins open		visible
+204	115v	10	14	9	2244	985	2429	1118	VLAIU	joins open	22	visible
+204	115v	10	15	1	468	1043	641	1164	RAIIU	joins open		visible
+204	115v	10	15	2	641	1043	786	1164	KBOV	joins open	21	visible
+204	115v	10	15	3	786	1043	1034	1164	XOPAIU?stain	possible overlap or loss	33	uncertain
+204	115v	10	15	4	1034	1043	1256	1164	XOPKAIU	joins open	13	visible
+204	115v	10	15	5	1256	1043	1384	1164	KBV	joins open	26	visible
+204	115v	10	15	6	1384	1043	1495	1164	VR	joins open		visible
+204	115v	10	15	7	1495	1043	1701	1164	BLAIIU	joins open	16	visible
+204	115v	10	15	8	1701	1043	1917	1164	XOPKCCD	joins open		visible
+204	115v	10	15	9	1917	1043	2110	1164	RKBCD	joins open		visible
+204	115v	10	15	10	2110	1043	2260	1164	RAR	joins open		visible
+204	115v	10	15	11	2260	1043	2441	1164	ROLAhook	joins open		visible
+204	115v	10	16	1	513	1111	644	1224	LAIIU	joins open		visible
+204	115v	10	16	2	644	1111	882	1224	AROPCCD	joins open		visible
+204	115v	10	16	3	882	1111	1098	1224	XOPCOVJ	joins open		visible
+204	115v	10	16	4	1098	1111	1257	1224	PARD	joins open		visible
+204	115v	10	16	5	1257	1111	1412	1224	HBCO	joins open	37	visible
+204	115v	10	16	6	1412	1111	1637	1224	VPBCLD	joins open		visible
+204	115v	10	16	7	1637	1111	1831	1224	XOPAR	joins open	20	visible
+204	115v	10	16	8	1831	1111	2008	1224	XOPCD	joins open		visible
+204	115v	10	16	9	2008	1111	2144	1224	VPO	joins open	17	visible
+204	115v	10	16	10	2144	1111	2442	1224	ROPCCLDVL	joins open		visible
+204	115v	10	17	1	516	1170	680	1286	OPKAIKloop	joins open		visible
+204	115v	10	17	2	680	1170	824	1286	BCD	joins open	21	visible
+204	115v	10	17	3	824	1170	960	1286	PCCDJ	joins open		visible
+204	115v	10	17	4	960	1170	1091	1286	VBO	joins open	19	visible
+204	115v	10	17	5	1091	1170	1302	1286	RAIPBD	joins open		visible
+204	115v	10	ray4	1	336	1234	461	1398	open points long tail	joins open		visible
+204	115v	10	18	1	489	1197	750	1345	T W BOLAIU	joins open		visible
+204	115v	10	18	2	750	1197	989	1345	BOPKAIU	joins open	20	visible
+204	115v	10	18	3	989	1197	1187	1345	BOPD	joins open	31	visible
+204	115v	10	18	4	1187	1197	1373	1345	VBAIU	joins open		visible
+204	115v	10	18	5	1373	1197	1627	1345	VTBLAIU	joins open	20	visible
+204	115v	10	18	6	1627	1197	1884	1345	LAVBCLD	joins open	30	visible
+204	115v	10	18	7	1884	1197	2237	1345	XOPOVBCLD	joins open	35	visible
+204	115v	10	18	8	2237	1197	2463	1345	XOTBCLD	joins open		visible
+204	115v	10	19	1	519	1265	711	1408	DHBCLD	joins open		visible
+204	115v	10	19	2	711	1265	941	1408	XOPKCCLD	joins open	24	visible
+204	115v	10	19	3	941	1265	1115	1408	Vangle bar OR	joins open		visible
+204	115v	10	19	4	1115	1265	1277	1408	angle bar OIIU	joins open		visible
+204	115v	10	19	5	1277	1265	1459	1408	BOPO	joins open	31	visible
+204	115v	10	19	6	1459	1265	1652	1408	PCCOLD	joins open		visible
+204	115v	10	19	7	1652	1265	1908	1408	XOPKCOLD	joins open	26	visible
+204	115v	10	19	8	1908	1265	2036	1408	LAIU	joins open		visible
+204	115v	10	19	9	2036	1265	2307	1408	XOPBCLD	joins open	27	visible
+204	115v	10	19	10	2307	1265	2479	1408	RAVOhook	joins open		visible
+204	115v	10	20	1	541	1339	711	1458	DHKBCCD	joins open		visible
+204	115v	10	20	2	711	1339	930	1458	XOPKBCD	joins open	23	visible
+204	115v	10	20	3	930	1339	1110	1458	VPCCD	joins open	22	visible
+204	115v	10	20	4	1110	1339	1285	1458	RAIIU	joins open	26	visible
+204	115v	10	20	5	1285	1339	1517	1458	BOVOR	joins open	21	visible
+204	115v	10	20	6	1517	1339	1688	1458	OPAV	joins open	30	visible
+204	115v	10	20	7	1688	1339	1926	1458	OPBCLD	joins open	29	visible
+204	115v	10	ray5	1	350	1392	485	1642	red hub tail reaches next	joins open		visible
+204	115v	10	21	1	522	1375	749	1531	Xcross HBCLD	joins open		visible
+204	115v	10	21	2	749	1375	1064	1531	HBCOVPCCLD	joins open	27	visible
+204	115v	10	21	3	1064	1375	1316	1531	VPCCHBLD	joins open		visible
+204	115v	10	21	4	1316	1375	1616	1531	BCCOVOR	joins open	32	visible
+204	115v	10	21	5	1616	1375	1874	1531	CCCRAI2U	joins open		visible
+204	115v	10	21	6	1874	1375	2138	1531	OPBCLD	joins open	21	visible
+204	115v	10	21	7	2138	1375	2427	1531	XOTBCLLD	joins open	26	visible
+204	115v	10	21	8	2427	1375	2519	1531	VPD	joins open		visible
+204	115v	10	22	1	505	1460	695	1596	R long AIIU	joins open		visible
+204	115v	10	22	2	695	1460	921	1596	HBCLAIIU	joins open		visible
+204	115v	10	22	3	921	1460	1173	1596	XOPCCLD	joins open	21	visible
+204	115v	10	22	4	1173	1460	1414	1596	BOLAIU	joins open	27	visible
+204	115v	10	22	5	1414	1460	1650	1596	OPCLAIIU	joins open	23	visible
+204	115v	10	22	6	1650	1460	1884	1596	XOPCCLD	joins open		visible
+204	115v	10	22	7	1884	1460	2124	1596	XOPCCLD	joins open		visible
+204	115v	10	22	8	2124	1460	2338	1596	XOPCLD	joins open		visible
+204	115v	10	22	9	2338	1460	2467	1596	RORD	joins open		visible
+204	115v	10	23	1	541	1543	689	1654	VHBCH	joins open		visible
+204	115v	10	23	2	689	1543	881	1654	HKBAP	joins open	27	visible
+204	115v	10	23	3	881	1543	1013	1654	BLJD	joins open		visible
+204	115v	10	23	4	1013	1543	1203	1654	OPKCKLD	joins open	22	visible
+204	115v	10	23	5	1203	1543	1354	1654	HBLD	joins open	30	visible
+204	115v	10	23	6	1354	1543	1534	1654	VBCCLD	joins open		visible
+204	115v	10	ray6	1	369	1603	506	1766	open long tail	joins open		visible
+204	115v	10	24	1	517	1551	692	1735	T W BCO	joins open		visible
+204	115v	10	24	2	692	1551	904	1735	BCCOLD	joins open		visible
+204	115v	10	24	3	904	1551	1226	1735	XOPCCOPBD	joins open		visible
+204	115v	10	24	4	1226	1551	1386	1735	RAIU	joins open	20	visible
+204	115v	10	24	5	1386	1551	1610	1735	OTBCCR	joins open		visible
+204	115v	10	24	6	1610	1551	1839	1735	BTBCOL	joins open		visible
+204	115v	10	24	7	1839	1551	1985	1735	RBV	joins open		visible
+204	115v	10	24	8	1985	1551	2235	1735	BOTBCLD	joins open		visible
+204	115v	10	24	9	2235	1551	2451	1735	XOTBAhook	joins open		visible
+204	115v	10	25	1	530	1625	835	1787	DPCCRAIIU	joins open		visible
+204	115v	10	25	2	835	1625	1117	1787	OVPKCOLD	joins open	31	visible
+204	115v	10	25	3	1117	1625	1340	1787	XORAIU	joins open		visible
+204	115v	10	25	4	1340	1625	1638	1787	BCOKLAIU	joins open	31	visible
+204	115v	10	25	5	1638	1625	1844	1787	BCPBD	joins open	22	visible
+204	115v	10	25	6	1844	1625	2060	1787	PKBCLD	joins open		visible
+204	115v	10	25	7	2060	1625	2291	1787	XOPCCLD	joins open		visible
+204	115v	10	25	8	2291	1625	2486	1787	VPCCLA?red	possible overlap or loss		uncertain
+204	115v	10	spot2	1	2445	1635	2486	1686	red overlay	joins open		visible
+204	115v	10	26	1	538	1673	748	1839	LBCCKLD	joins open		visible
+204	115v	10	26	2	748	1673	955	1839	PKBCLD	joins open	26	visible
+204	115v	10	26	3	955	1673	1128	1839	VBCCD	joins open		visible
+204	115v	10	26	4	1128	1673	1266	1839	ROR	joins open	17	visible
+204	115v	10	26	5	1266	1673	1375	1839	AV	joins open	28	visible
+204	115v	10	26	6	1375	1673	1614	1839	BOPCCLD	joins open	20	visible
+204	115v	10	26	7	1614	1673	1739	1839	LOV	joins open	22	visible
+204	115v	10	26	8	1739	1673	1983	1839	XOPBCCOR	joins open		visible
+204	115v	10	26	9	1983	1673	2261	1839	XOVPCCLD	joins open	23	visible
+204	115v	10	26	10	2261	1673	2491	1839	XOPARAV	joins open		visible
+204	115v	10	27	1	552	1740	717	1904	OKVAIU	joins open		visible
+204	115v	10	27	2	717	1740	1016	1904	BCOVPAIU	joins open	18	visible
+204	115v	10	27	3	1016	1740	1179	1904	BCCD	joins open	27	visible
+204	115v	10	27	4	1179	1740	1333	1904	XOPJ	joins open	20	visible
+204	115v	10	27	5	1333	1740	1527	1904	BCOLD	joins open		visible
+204	115v	10	27	6	1527	1740	1667	1904	VOR	joins open	22	visible
+204	115v	10	27	7	1667	1740	1799	1904	AIIU	joins open		visible
+204	115v	10	27	8	1799	1740	2014	1904	OPCCKL	joins open	32	visible
+204	115v	10	27	9	2014	1740	2221	1904	BPAV	joins open	31	visible
+204	115v	10	27	10	2221	1740	2471	1904	PBCTAhook	joins open		visible
+204	115v	10	ray7	1	376	1858	501	2036	red hub tail left	joins open		visible
+204	115v	10	28	1	560	1861	722	1947	DBCCD	joins open		visible
+204	115v	10	28	2	722	1861	856	1947	VBCO	joins open		visible
+204	115v	10	28	3	856	1861	995	1947	VOR	joins open	25	visible
+204	115v	10	28	4	995	1861	1141	1947	BCLD	joins open		visible
+204	115v	10	28	5	1141	1861	1274	1947	BOVJ	joins open		visible
+204	115v	10	28	6	1274	1861	1409	1947	BCLD	joins open		visible
+204	115v	10	28	7	1409	1861	1549	1947	BLD	joins open	20	visible
+204	115v	10	29	1	540	1874	724	2039	T W OVOR	joins open		visible
+204	115v	10	29	2	724	1874	907	2039	HBCCLD	joins open		visible
+204	115v	10	29	3	907	1874	1132	2039	XOPKCCLD	joins open	15	visible
+204	115v	10	29	4	1132	1874	1352	2039	XOPBCD	joins open		visible
+204	115v	10	29	5	1352	1874	1545	2039	VRAVAV	joins open		visible
+204	115v	10	29	6	1545	1874	1657	2039	HBCD	joins open		visible
+204	115v	10	29	7	1657	1874	1842	2039	HBCOP	joins open	23	visible
+204	115v	10	29	8	1842	1874	1997	2039	HBCKLD	joins open		visible
+204	115v	10	29	9	1997	1874	2194	2039	BPCCD	joins open	28	visible
+204	115v	10	29	10	2194	1874	2310	2039	VPD	joins open	22	visible
+204	115v	10	29	11	2310	1874	2487	2039	RARAhook	joins open		visible
+204	115v	10	30	1	569	1958	829	2098	DBCLAIIU	joins open		visible
+204	115v	10	30	2	829	1958	1082	2098	OVBJVOR	joins open	30	visible
+204	115v	10	30	3	1082	1958	1316	2098	VPBCLD	joins open		visible
+204	115v	10	30	4	1316	1958	1526	2098	RBLAR	joins open	18	visible
+204	115v	10	30	5	1526	1958	1800	2098	OPKCCLAV	joins open	25	visible
+204	115v	10	30	6	1800	1958	1880	2098	AR	joins open		visible
+204	115v	10	30	7	1880	1958	2012	2098	VPD	joins open		visible
+204	115v	10	ray8	1	375	2041	506	2211	open hub tail left	joins open		visible
+204	115v	10	31	1	528	2020	767	2189	T long double bar BLAIR	joins open		visible
+204	115v	10	31	2	767	2020	974	2189	OTBCCLD	joins open	23	visible
+204	115v	10	31	3	974	2020	1157	2189	XOTOR	joins open	23	visible
+204	115v	10	31	4	1157	2020	1347	2189	IIRBAV	joins open		visible
+204	115v	10	31	5	1347	2020	1508	2189	HBCCD	joins open		visible
+204	115v	10	31	6	1508	2020	1715	2189	XOPAIU	joins open		visible
+204	115v	10	31	7	1715	2020	1881	2189	BCPD	joins open		visible
+204	115v	10	31	8	1881	2020	2101	2189	ROLAIU	joins open		visible
+204	115v	10	31	9	2101	2020	2316	2189	OTBCTD	joins open	31	visible
+204	115v	10	31	10	2316	2020	2494	2189	HBOPBD	joins open		visible
+204	115v	10	32	1	557	2112	773	2249	DPBCLD	joins open		visible
+204	115v	10	32	2	773	2112	930	2249	OPKAR	joins open	18	visible
+204	115v	10	32	3	930	2112	1119	2249	BCLAR	joins open		visible
+204	115v	10	32	4	1119	2112	1393	2249	ROVHBBLD	joins open		visible
+204	115v	10	32	5	1393	2112	1615	2249	VPKBCLD	joins open	30	visible
+204	115v	10	32	6	1615	2112	1787	2249	BLLD	joins open		visible
+204	115v	10	32	7	1787	2112	2033	2249	BCPbarCLD	joins open	25	visible
+204	115v	10	32	8	2033	2112	2197	2249	BCCD	joins open	27	visible
+204	115v	10	32	9	2197	2112	2474	2249	PCCOLAI2U	joins open		visible
+204	115v	10	33	1	570	2214	791	2309	DFBCLAV	joins open		visible
+204	115v	10	33	2	791	2214	992	2309	XOPBD	joins open	25	visible
+204	115v	10	33	3	992	2214	1178	2309	BCPBD	joins open	25	visible
+204	115v	10	33	4	1178	2214	1329	2309	BKLAV	joins open		visible
+204	115v	10	33	5	1329	2214	1508	2309	VBCLD	joins open		visible
+204	115v	10	ray9	1	397	2242	530	2425	red centre sweeping tail	joins open		visible
+204	115v	10	34	1	558	2234	748	2378	PAIIU	joins open		visible
+204	115v	10	34	2	748	2234	960	2378	HKBCCPBD	joins open		visible
+204	115v	10	34	3	960	2234	1193	2378	VBCCPBD	joins open	19	visible
+204	115v	10	34	4	1193	2234	1345	2378	VKLAR	joins open	15	visible
+204	115v	10	34	5	1345	2234	1521	2378	HBLAR	joins open	25	visible
+204	115v	10	34	6	1521	2234	1771	2378	XOPBCLD	joins open		visible
+204	115v	10	34	7	1771	2234	1928	2378	XOPD	joins open		visible
+204	115v	10	34	8	1928	2234	2090	2378	HBCLD	joins open	18	visible
+204	115v	10	34	9	2090	2234	2297	2378	XOPAR	joins open	20	visible
+204	115v	10	34	10	2297	2234	2449	2378	BCPD	joins open	17	visible
+204	115v	10	35	1	580	2305	720	2437	HBOR	joins open		visible
+204	115v	10	35	2	720	2305	830	2437	HBCC	joins open		visible
+204	115v	10	35	3	830	2305	972	2437	OPD	joins open	18	visible
+204	115v	10	35	4	972	2305	1097	2437	BCO dot	joins open		visible
+204	115v	10	35	5	1097	2305	1288	2437	VPAIU	joins open		visible
+204	115v	10	35	6	1288	2305	1502	2437	BCCOR	joins open	24	visible
+204	115v	10	35	7	1502	2305	1715	2437	AVBCR	joins open		visible
+204	115v	10	35	8	1715	2305	1900	2437	PBBCO	joins open	26	visible
+204	115v	10	35	9	1900	2305	2056	2437	RAIU	joins open		visible
+204	115v	10	35	10	2056	2305	2320	2437	BCCPKCD	joins open	25	visible
+204	115v	10	35	11	2320	2305	2479	2437	VBAhook	joins open		visible
+204	115v	10	36	1	580	2404	738	2502	DPAIR	joins open		visible
+204	115v	10	36	2	738	2404	882	2502	AIIU	joins open		visible
+204	115v	10	36	3	882	2404	1123	2502	XOPCCO	joins open	30	visible
+204	115v	10	36	4	1123	2404	1391	2502	VPBCLD	joins open	32	visible
+204	115v	10	ray10	1	405	2450	531	2620	open centre tail left	joins open		visible
+204	115v	10	37	1	580	2448	777	2575	Xshaft HBOR	joins open		visible
+204	115v	10	37	2	777	2448	925	2575	HBOR	joins open	16	visible
+204	115v	10	37	3	925	2448	1189	2575	HBCPKBD	joins open	36	visible
+204	115v	10	37	4	1189	2448	1398	2575	OVPKCCO	joins open	21	visible
+204	115v	10	37	5	1398	2448	1655	2575	VPKCCLOV	joins open	30	visible
+204	115v	10	37	6	1655	2448	1865	2575	VPBCLD	joins open		visible
+204	115v	10	37	7	1865	2448	2146	2575	BPALAR	joins open	31	visible
+204	115v	10	37	8	2146	2448	2285	2575	ARAV	joins open		visible
+204	115v	10	37	9	2285	2448	2463	2575	VPCCKLD	joins open		visible
+204	115v	10	38	1	595	2546	891	2647	OAIUBCCR	joins open		visible
+204	115v	10	38	2	891	2546	1132	2647	OPAIIOR	joins open		visible
+204	115v	10	38	3	1132	2546	1310	2647	VOCLD	joins open		visible
+204	115v	10	38	4	1310	2546	1554	2647	BCOPKCCO	joins open		visible
+204	115v	10	38	5	1554	2546	1720	2647	VVBR	joins open		visible
+204	115v	10	38	6	1720	2546	1899	2647	OVR	joins open	24	visible
+204	115v	10	38	7	1899	2546	2074	2647	AI3U	joins open	22	visible
+204	115v	10	38	8	2074	2546	2288	2647	BPAIU	joins open	27	visible
+204	115v	10	38	9	2288	2546	2450	2647	HBAIhook	joins open	29	visible
+204	115v	10	39	1	594	2610	776	2715	LIRAV	joins open		visible
+204	115v	10	39	2	776	2610	964	2715	BCAIU	joins open	18	visible
+204	115v	10	39	3	964	2610	1190	2715	DPCCLD	joins open	42	visible
+204	115v	10	39	4	1190	2610	1424	2715	XOPKCLD	joins open	23	visible
+204	115v	10	39	5	1424	2610	1653	2715	XOPAIU	joins open	15	visible
+204	115v	10	39	6	1653	2610	1865	2715	VPKCAIIU	joins open	16	visible
+204	115v	10	39	7	1865	2610	2078	2715	VPBD	joins open		visible
+204	115v	10	39	8	2078	2610	2279	2715	VPAIU	joins open	21	visible
+204	115v	10	39	9	2279	2610	2442	2715	VROR	joins open		visible
+204	115v	10	ray11	1	404	2680	541	2937	red hub long left curve	joins open		visible
+204	115v	10	40	1	598	2674	972	2772	DBCCOVPAI2U	joins open		visible
+204	115v	10	40	2	972	2674	1303	2772	HBCLAIIUVJ	joins open	35	visible
+204	115v	10	40	3	1303	2674	1454	2772	BCOR	joins open		visible
+204	115v	10	40	4	1454	2674	1633	2772	OPAR	joins open	20	visible
+204	115v	10	40	5	1633	2674	1820	2772	BCOR	joins open	17	visible
+204	115v	10	40	6	1820	2674	2054	2772	XOPKBD	joins open	16	visible
+204	115v	10	41	1	594	2723	807	2846	LBCOLV	joins open		visible
+204	115v	10	41	2	807	2723	1168	2846	HBOPOVBCD	joins open	23	visible
+204	115v	10	41	3	1168	2723	1428	2846	TBCKLOV	joins open	22	visible
+204	115v	10	41	4	1428	2723	1582	2846	HBCLD	joins open		visible
+204	115v	10	41	5	1582	2723	1944	2846	XOPKOCCPBD	joins open	32	visible
+204	115v	10	41	6	1944	2723	2190	2846	BOTBD	joins open	26	visible
+204	115v	10	41	7	2190	2723	2419	2846	XOMBDR?abrasion	possible overlap or loss		uncertain
+204	115v	10	42	1	597	2821	823	2924	DARAV	joins open		visible
+204	115v	10	42	2	823	2821	967	2924	HBCCD	joins open		visible
+204	115v	10	42	3	967	2821	1169	2924	OPCCOV	joins open	20	visible
+204	115v	10	42	4	1169	2821	1322	2924	PCOLD	joins open		visible
+204	115v	10	42	5	1322	2821	1493	2924	RBCD	joins open		visible
+204	115v	10	42	6	1493	2821	1700	2924	VPBCDJ	joins open	20	visible
+204	115v	10	42	7	1700	2821	1945	2924	XOPKBCD	joins open	24	visible
+204	115v	10	42	8	1945	2821	2144	2924	VPARM?	possible overlap or loss		uncertain
+204	115v	10	42	9	2144	2821	2245	2924	VM?V	possible overlap or loss		uncertain
+204	115v	10	42	10	2245	2821	2452	2924	ROLAIhook	joins open	20	visible
+204	115v	10	43	1	598	2880	947	2997	DFBCCOPAIIR	joins open		visible
+204	115v	10	43	2	947	2880	1228	2997	XOPCCLAV	joins open	22	visible
+204	115v	10	43	3	1228	2880	1436	2997	VPBLD	joins open	20	visible
+204	115v	10	43	4	1436	2880	1669	2997	VPHBCLD	joins open		visible
+204	115v	10	43	5	1669	2880	1862	2997	XOPKAR	joins open		visible
+204	115v	10	43	6	1862	2880	2044	2997	BCOR	joins open	25	visible
+204	115v	10	43	7	2044	2880	2295	2997	XOPAIIU	joins open	23	visible
+204	115v	10	43	8	2295	2880	2425	2997	OPKD	joins open	20	visible
+203	115r	10	ray1	1	135	566	223	746	red hub cut long tail	joins open		visible
+203	115r	10	7	1	254	565	495	691	LARBCLD	joins open		visible
+203	115r	10	7	2	495	565	671	691	XOPBD	joins open		visible
+203	115r	10	7	3	671	565	828	691	BCLD	joins open	18	visible
+203	115r	10	7	4	828	565	1020	691	BCLAR	joins open	24	visible
+203	115r	10	7	5	1020	565	1146	691	HBCD	joins open	22	visible
+203	115r	10	7	6	1146	565	1309	691	OPKAIU	joins open	23	visible
+203	115r	10	7	7	1309	565	1476	691	BORAR	joins open		visible
+203	115r	10	8	1	253	614	415	773	PBCOR	joins open		visible
+203	115r	10	8	2	415	614	567	773	BCOVJ	joins open	21	visible
+203	115r	10	8	3	567	614	730	773	ORAIR	joins open	28	visible
+203	115r	10	8	4	730	614	959	773	OPBCLAR	joins open		visible
+203	115r	10	8	5	959	614	1187	773	VORAIU?J	possible overlap or loss	23	uncertain
+203	115r	10	8	6	1187	614	1396	773	XOPKAIU	joins open	28	visible
+203	115r	10	8	7	1396	614	1620	773	XOPCCOV	joins open	17	visible
+203	115r	10	8	8	1620	614	1743	773	LAR	joins open	30	visible
+203	115r	10	8	9	1743	614	1892	773	ARAV	joins open	22	visible
+203	115r	10	8	10	1892	614	2098	773	OTKBCLD	joins open		visible
+203	115r	10	8	11	2098	614	2268	773	LAROhook	joins open	14	visible
+203	115r	10	9	1	268	697	493	826	LBM?CLAIIU	possible overlap or loss		uncertain
+203	115r	10	9	2	493	697	736	826	XOPCCCLD	joins open	23	visible
+203	115r	10	9	3	736	697	947	826	XOPCCLD	joins open	25	visible
+203	115r	10	9	4	947	697	1113	826	XOPCO	joins open		visible
+203	115r	10	9	5	1113	697	1220	826	VOR	joins open	15	visible
+203	115r	10	9	6	1220	697	1444	826	BCORAR	joins open		visible
+203	115r	10	9	7	1444	697	1576	826	BCOR	joins open		visible
+203	115r	10	9	8	1576	697	1735	826	BCOLD	joins open		visible
+203	115r	10	ray2	1	135	735	249	901	open rays M?lower left tail	possible overlap or loss		uncertain
+203	115r	10	10	1	248	748	433	927	PM?BCLD	possible overlap or loss		uncertain
+203	115r	10	10	2	433	748	630	927	PKCBCLD	joins open	16	visible
+203	115r	10	10	3	630	748	847	927	XOPBCCD	joins open		visible
+203	115r	10	10	4	847	748	995	927	PCLD	joins open	16	visible
+203	115r	10	10	5	995	748	1168	927	XOPOR	joins open		visible
+203	115r	10	10	6	1168	748	1415	927	BCKLAIIU	joins open	30	visible
+203	115r	10	10	7	1415	748	1557	927	LAIR	joins open	25	visible
+203	115r	10	10	8	1557	748	1807	927	XOPBCLD	joins open	22	visible
+203	115r	10	10	9	1807	748	2080	927	XOPKBCCLD	joins open	28	visible
+203	115r	10	10	10	2080	748	2264	927	XCPOR	joins open	21	visible
+203	115r	10	11	1	267	822	388	976	LM?IU	possible overlap or loss		uncertain
+203	115r	10	11	2	388	822	530	976	BCLD	joins open		visible
+203	115r	10	11	3	530	822	660	976	BOV	joins open	23	visible
+203	115r	10	11	4	660	822	799	976	BCLD	joins open	22	visible
+203	115r	10	11	5	799	822	1019	976	XOPAI2U	joins open	21	visible
+203	115r	10	11	6	1019	822	1308	976	XOPBCCLD	joins open		visible
+203	115r	10	11	7	1308	822	1568	976	XOPOPKCD	joins open	21	visible
+203	115r	10	11	8	1568	822	1703	976	RAIU	joins open	20	visible
+203	115r	10	11	9	1703	822	1830	976	BCO	joins open		visible
+203	115r	10	11	10	1830	822	2010	976	BPKAIU	joins open		visible
+203	115r	10	11	11	2010	822	2252	976	BCOVORD	joins open		visible
+203	115r	10	ray3	1	145	913	266	1100	red hub curled tip	joins open		visible
+203	115r	10	12	1	270	872	404	1008	LHBCO	joins open		visible
+203	115r	10	12	2	404	872	688	1008	XOPKCCKLAIU	joins open	27	visible
+203	115r	10	12	3	688	872	952	1008	XOPKBCLD	joins open	28	visible
+203	115r	10	12	4	952	872	1175	1008	XOKLAI2U	joins open	28	visible
+203	115r	10	12	5	1175	872	1290	1008	OR	joins open	42	visible
+203	115r	10	12	6	1290	872	1515	1008	BOVORO	joins open	30	visible
+203	115r	10	12	7	1515	872	1655	1008	BCD	joins open		visible
+203	115r	10	13	1	267	946	456	1115	PBCLD	joins open		visible
+203	115r	10	13	2	456	946	730	1115	XOOVPCCLD	joins open	27	visible
+203	115r	10	13	3	730	946	967	1115	XOPBCLD	joins open	30	visible
+203	115r	10	13	4	967	946	1185	1115	XOPBL	joins open	26	visible
+203	115r	10	13	5	1185	946	1395	1115	VTBCLD	joins open		visible
+203	115r	10	13	6	1395	946	1598	1115	XOPBCO	joins open	21	visible
+203	115r	10	13	7	1598	946	1721	1115	VAR	joins open		visible
+203	115r	10	13	8	1721	946	1866	1115	AROR	joins open		visible
+203	115r	10	13	9	1866	946	1978	1115	VBD	joins open		visible
+203	115r	10	13	10	1978	946	2247	1115	TBOVRORD	joins open		visible
+203	115r	10	14	1	223	1012	452	1160	D long BCCO	joins open		visible
+203	115r	10	14	2	452	1012	617	1160	RBCCO	joins open		visible
+203	115r	10	14	3	617	1012	707	1160	XOJ	joins open		visible
+203	115r	10	14	4	707	1012	871	1160	VPKAIU	joins open		visible
+203	115r	10	14	5	871	1012	1025	1160	BCCD	joins open	28	visible
+203	115r	10	14	6	1025	1012	1187	1160	RAIU	joins open		visible
+203	115r	10	14	7	1187	1012	1383	1160	BCCLD	joins open	25	visible
+203	115r	10	14	8	1383	1012	1545	1160	PBCO	joins open		visible
+203	115r	10	14	9	1545	1012	1722	1160	VOLAR	joins open	16	visible
+203	115r	10	14	10	1722	1012	1911	1160	BPAU	joins open		visible
+203	115r	10	14	11	1911	1012	2138	1160	BRPAIU	joins open		visible
+203	115r	10	14	12	2138	1012	2250	1160	LAhook	joins open		visible
+203	115r	10	15	1	240	1056	431	1192	D long BCO	joins open		visible
+203	115r	10	15	2	431	1056	685	1192	VPCOKLAIU	joins open		visible
+203	115r	10	15	3	685	1056	910	1192	BCPbarCL	joins open	22	visible
+203	115r	10	15	4	910	1056	1096	1192	XOPKAR	joins open		visible
+203	115r	10	15	5	1096	1056	1243	1192	BCLD	joins open		visible
+203	115r	10	15	6	1243	1056	1430	1192	XOPAIU	joins open		visible
+203	115r	10	15	7	1430	1056	1589	1192	BCOKLD	joins open	26	visible
+203	115r	10	15	8	1589	1056	1788	1192	XOPKAIU	joins open	22	visible
+203	115r	10	15	9	1788	1056	1937	1192	BCOV	joins open		visible
+203	115r	10	15	10	1937	1056	2101	1192	VPKAIR	joins open		visible
+203	115r	10	15	11	2101	1056	2251	1192	AIROhook	joins open		visible
+203	115r	10	16	1	277	1114	441	1244	LHBCKLD	joins open		visible
+203	115r	10	16	2	441	1114	699	1244	XOPHBCKLD	joins open		visible
+203	115r	10	16	3	699	1114	817	1244	KLAR	joins open	17	visible
+203	115r	10	16	4	817	1114	1008	1244	OVPCKLD	joins open		visible
+203	115r	10	16	5	1008	1114	1188	1244	XOPAR	joins open	20	visible
+203	115r	10	16	6	1188	1114	1360	1244	BLJLAR	joins open	17	visible
+203	115r	10	16	7	1360	1114	1586	1244	BCOPBD	joins open	30	visible
+203	115r	10	16	8	1586	1114	1720	1244	BLD	joins open	30	visible
+203	115r	10	16	9	1720	1114	1885	1244	XOPOR	joins open		visible
+203	115r	10	16	10	1885	1114	2076	1244	OPBKLD	joins open		visible
+203	115r	10	16	11	2076	1114	2299	1244	XOPOVBL	joins open		visible
+203	115r	10	17	1	267	1170	489	1286	XOVBCCD	joins open		visible
+203	115r	10	17	2	489	1170	669	1286	XOPKBD	joins open		visible
+203	115r	10	17	3	669	1170	835	1286	KLAIU	joins open	34	visible
+203	115r	10	17	4	835	1170	975	1286	LAIIU	joins open	27	visible
+203	115r	10	17	5	975	1170	1193	1286	BCOPBD	joins open		visible
+203	115r	10	17	6	1193	1170	1426	1286	LOVPCCLD	joins open		visible
+203	115r	10	17	7	1426	1170	1627	1286	XOPAIU	joins open		visible
+203	115r	10	17	8	1627	1170	1740	1286	BOV	joins open	22	visible
+203	115r	10	17	9	1740	1170	2014	1286	OPCCLBCCD	joins open		visible
+203	115r	10	17	10	2014	1170	2248	1286	OPCCLAIU	joins open		visible
+203	115r	10	18	1	276	1211	407	1320	BCOVJ	joins open		visible
+203	115r	10	18	2	407	1211	583	1320	VBCCD	joins open		visible
+203	115r	10	18	3	583	1211	750	1320	OPBO	joins open	20	visible
+203	115r	10	18	4	750	1211	907	1320	PKCCLOR	joins open	16	visible
+203	115r	10	18	5	907	1211	1091	1320	DPCBCD	joins open		visible
+203	115r	10	18	6	1091	1211	1248	1320	BCBLD	joins open		visible
+203	115r	10	ray4	1	147	1232	273	1406	red hub many points tail	joins open		visible
+203	115r	10	marks	1	2350	1264	2397	1300	two dark voids	joins open		visible
+203	115r	10	19	1	270	1265	493	1451	TBCOLAIU	joins open		visible
+203	115r	10	19	2	493	1265	688	1451	XOPBCD	joins open	23	visible
+203	115r	10	19	3	688	1265	923	1451	XOPBCLD	joins open	30	visible
+203	115r	10	19	4	923	1265	1237	1451	LARAVBCLD	joins open	28	visible
+203	115r	10	19	5	1237	1265	1455	1451	TOVBCLD	joins open		visible
+203	115r	10	19	6	1455	1265	1580	1451	BOV	joins open	21	visible
+203	115r	10	19	7	1580	1265	1748	1451	TBOLD	joins open		visible
+203	115r	10	19	8	1748	1265	1978	1451	XOPBCLD	joins open	27	visible
+203	115r	10	19	9	1978	1265	2194	1451	XOTBCLD	joins open	22	visible
+203	115r	10	19	10	2194	1265	2286	1451	FRAhook	joins open		visible
+203	115r	10	20	1	260	1334	423	1513	VBCOL	joins open		visible
+203	115r	10	20	2	423	1334	627	1513	VPBCLD	joins open		visible
+203	115r	10	20	3	627	1334	840	1513	BOPKBD	joins open	28	visible
+203	115r	10	20	4	840	1334	1005	1513	BCLD	joins open	30	visible
+203	115r	10	20	5	1005	1334	1234	1513	XOPBCLD	joins open	23	visible
+203	115r	10	20	6	1234	1334	1378	1513	XOPD	joins open		visible
+203	115r	10	20	7	1378	1334	1598	1513	KBORAV	joins open		visible
+203	115r	10	20	8	1598	1334	1740	1513	AVOR	joins open		visible
+203	115r	10	20	9	1740	1334	1869	1513	BCCD	joins open		visible
+203	115r	10	20	10	1869	1334	1980	1513	XOV	joins open		visible
+203	115r	10	20	11	1980	1334	2228	1513	PCORHBCD	joins open		visible
+203	115r	10	21	1	260	1414	426	1545	DKBCR	joins open		visible
+203	115r	10	21	2	426	1414	591	1545	OAI2U	joins open		visible
+203	115r	10	21	3	591	1414	769	1545	ORAV	joins open	33	visible
+203	115r	10	21	4	769	1414	875	1545	BD	joins open		visible
+203	115r	10	21	5	875	1414	1077	1545	BCOLD	joins open	26	visible
+203	115r	10	21	6	1077	1414	1296	1545	ROLAI2UJ	joins open	23	visible
+203	115r	10	21	7	1296	1414	1530	1545	BCOPBD	joins open		visible
+203	115r	10	21	8	1530	1414	1718	1545	OCCOLD	joins open	25	visible
+203	115r	10	ray5	1	135	1469	236	1665	open hub tail left	joins open		visible
+203	115r	10	22	1	255	1468	467	1607	TKHBCOLD	joins open		visible
+203	115r	10	22	2	467	1468	617	1607	BHBO	joins open	22	visible
+203	115r	10	22	3	617	1468	797	1607	PKBKLD	joins open		visible
+203	115r	10	22	4	797	1468	902	1607	KLAR	joins open	17	visible
+203	115r	10	22	5	902	1468	1044	1607	BCLD	joins open		visible
+203	115r	10	22	6	1044	1468	1294	1607	OPKBLAR	joins open	30	visible
+203	115r	10	22	7	1294	1468	1446	1607	BLOR	joins open	17	visible
+203	115r	10	22	8	1446	1468	1618	1607	KBCCLD	joins open		visible
+203	115r	10	23	1	269	1520	394	1665	LBCD	joins open		visible
+203	115r	10	23	2	394	1520	512	1665	PCCD	joins open		visible
+203	115r	10	23	3	512	1520	709	1665	XOPCOL	joins open	21	visible
+203	115r	10	23	4	709	1520	883	1665	BOLD	joins open	31	visible
+203	115r	10	23	5	883	1520	1109	1665	XOPBOR	joins open	19	visible
+203	115r	10	23	6	1109	1520	1287	1665	BCCPBD	joins open		visible
+203	115r	10	23	7	1287	1520	1513	1665	XOPCCCD	joins open	18	visible
+203	115r	10	23	8	1513	1520	1655	1665	PBCD	joins open		visible
+203	115r	10	23	9	1655	1520	1750	1665	XPCO	joins open		visible
+203	115r	10	23	10	1750	1520	1908	1665	BCLD	joins open		visible
+203	115r	10	23	11	1908	1520	2120	1665	XTBCD	joins open	19	visible
+203	115r	10	23	12	2120	1520	2273	1665	VPAloopD	joins open		visible
+203	115r	10	24	1	267	1615	406	1762	LBCOV	joins open		visible
+203	115r	10	24	2	406	1615	607	1762	XOPCOV	joins open	22	visible
+203	115r	10	24	3	607	1615	821	1762	OROR	joins open	39	visible
+203	115r	10	24	4	821	1615	978	1762	AIIU	joins open	29	visible
+203	115r	10	24	5	978	1615	1145	1762	BCCD	joins open	29	visible
+203	115r	10	24	6	1145	1615	1326	1762	OPKCCCO	joins open	29	visible
+203	115r	10	24	7	1326	1615	1509	1762	ARBV	joins open		visible
+203	115r	10	24	8	1509	1615	1649	1762	VOR	joins open	22	visible
+203	115r	10	24	9	1649	1615	1781	1762	VOV	joins open	22	visible
+203	115r	10	24	10	1781	1615	1940	1762	BCLD	joins open	20	visible
+203	115r	10	24	11	1940	1615	2182	1762	XOPBCLD	joins open		visible
+203	115r	10	24	12	2182	1615	2280	1762	VLD	joins open		visible
+203	115r	10	25	1	226	1670	537	1810	D long BCOLAIU	joins open		visible
+203	115r	10	25	2	537	1670	719	1810	BCCD	joins open	24	visible
+203	115r	10	25	3	719	1670	983	1810	XOPBCLD	joins open	24	visible
+203	115r	10	25	4	983	1670	1265	1810	XOPCCOLD	joins open	24	visible
+203	115r	10	25	5	1265	1670	1428	1810	BCOAR	joins open		visible
+203	115r	10	25	6	1428	1670	1585	1810	KBCD	joins open	21	visible
+203	115r	10	25	7	1585	1670	1752	1810	OV	joins open		visible
+203	115r	10	25	8	1752	1670	1994	1810	OPKVAIIUJ	joins open	42	visible
+203	115r	10	25	9	1994	1670	2289	1810	BCCORAKLD	joins open	32	visible
+203	115r	10	ray6	1	135	1748	240	1956	red hub cut long tail	joins open		visible
+203	115r	10	26	1	267	1733	494	1928	PHBCOARD	joins open		visible
+203	115r	10	26	2	494	1733	684	1928	OPBCD	joins open	23	visible
+203	115r	10	26	3	684	1733	946	1928	XOPCCOR	joins open	27	visible
+203	115r	10	26	4	946	1733	1197	1928	ARAI2U	joins open		visible
+203	115r	10	26	5	1197	1733	1455	1928	BOPBLD	joins open	21	visible
+203	115r	10	26	6	1455	1733	1672	1928	XOKLAIR	joins open	29	visible
+203	115r	10	26	7	1672	1733	1838	1928	HBCOV	joins open	23	visible
+203	115r	10	26	8	1838	1733	2020	1928	TBCLD	joins open		visible
+203	115r	10	26	9	2020	1733	2143	1928	LAV	joins open	18	visible
+203	115r	10	26	10	2143	1733	2313	1928	LAVOhook	joins open	20	visible
+203	115r	10	27	1	235	1831	541	1979	DHKBCOVOR	joins open		visible
+203	115r	10	27	2	541	1831	637	1979	AR	joins open	17	visible
+203	115r	10	27	3	637	1831	782	1979	BCD	joins open	26	visible
+203	115r	10	27	4	782	1831	946	1979	XOPD	joins open		visible
+203	115r	10	27	5	946	1831	1099	1979	BCOV	joins open	22	visible
+203	115r	10	27	6	1099	1831	1376	1979	PBCKLHBCLKD	joins open		visible
+203	115r	10	27	7	1376	1831	1587	1979	XOPKAIU	joins open	22	visible
+203	115r	10	27	8	1587	1831	1732	1979	HBCD	joins open	26	visible
+203	115r	10	27	9	1732	1831	1942	1979	XOCPAKhook	joins open	26	visible
+203	115r	10	27	10	1942	1831	2070	1979	BCOV	joins open		visible
+203	115r	10	27	11	2070	1831	2311	1979	XOPARAhook	joins open		visible
+203	115r	10	28	1	257	1892	510	1988	BCOBCOR	joins open		visible
+203	115r	10	28	2	510	1892	800	1988	AVRAIIO	joins open	32	visible
+203	115r	10	28	3	800	1892	1037	1988	BCCOKLD	joins open	31	visible
+203	115r	10	28	4	1037	1892	1226	1988	VVRAU	joins open	30	visible
+203	115r	10	28	5	1226	1892	1410	1988	ARORO	joins open	23	visible
+203	115r	10	28	6	1410	1892	1550	1988	BCCR	joins open		visible
+203	115r	10	ray7	1	135	1960	242	2167	open hub tail left	joins open		visible
+203	115r	10	29	1	237	1940	428	2107	TKHBCLD	joins open		visible
+203	115r	10	29	2	428	1940	683	2107	HBLAVPD	joins open	30	visible
+203	115r	10	29	3	683	1940	911	2107	KBCCLAR	joins open	21	visible
+203	115r	10	29	4	911	1940	1157	2107	XOTBCCLD	joins open	34	visible
+203	115r	10	29	5	1157	1940	1417	2107	XOTBCLDL	joins open	27	visible
+203	115r	10	29	6	1417	1940	1606	2107	VPHBO	joins open	26	visible
+203	115r	10	29	7	1606	1940	1730	2107	ROR	joins open	18	visible
+203	115r	10	29	8	1730	1940	1956	2107	TBOLAR	joins open		visible
+203	115r	10	29	9	1956	1940	2214	2107	OVBCLDO	joins open	20	visible
+203	115r	10	30	1	262	2029	495	2190	LHBCOLAR	joins open		visible
+203	115r	10	30	2	495	2029	643	2190	HKBCO	joins open	26	visible
+203	115r	10	30	3	643	2029	927	2190	XOPCBCOR	joins open	22	visible
+203	115r	10	30	4	927	2029	1111	2190	BCOR	joins open	24	visible
+203	115r	10	30	5	1111	2029	1342	2190	RBAR	joins open	33	visible
+203	115r	10	30	6	1342	2029	1610	2190	XOPBAR	joins open	33	visible
+203	115r	10	30	7	1610	2029	1871	2190	XOVBCCD	joins open		visible
+203	115r	10	30	8	1871	2029	2034	2190	VPCLD	joins open		visible
+203	115r	10	30	9	2034	2029	2217	2190	XOPAV	joins open		visible
+203	115r	10	31	1	259	2107	377	2243	HBOL	joins open		visible
+203	115r	10	31	2	377	2107	582	2243	DPAIIU	joins open	23	visible
+203	115r	10	31	3	582	2107	715	2243	BLD	joins open		visible
+203	115r	10	31	4	715	2107	977	2243	XOPBCLD	joins open	19	visible
+203	115r	10	31	5	977	2107	1155	2243	LBOV	joins open	27	visible
+203	115r	10	31	6	1155	2107	1338	2243	LAI2U	joins open	25	visible
+203	115r	10	31	7	1338	2107	1513	2243	XOTOV	joins open		visible
+203	115r	10	31	8	1513	2107	1762	2243	XOPAIRAR	joins open		visible
+203	115r	10	31	9	1762	2107	1949	2243	VBCA	joins open	20	visible
+203	115r	10	31	10	1949	2107	2258	2243	RAIULVBL	joins open	28	visible
+203	115r	10	32	1	224	2170	482	2336	RORBKCD	joins open		visible
+203	115r	10	32	2	482	2170	695	2336	OPAIIU	joins open	27	visible
+203	115r	10	32	3	695	2170	890	2336	XOPCCD	joins open	19	visible
+203	115r	10	32	4	890	2170	1118	2336	XOPCCLD	joins open		visible
+203	115r	10	32	5	1118	2170	1342	2336	XOAI2U	joins open	33	visible
+203	115r	10	32	6	1342	2170	1503	2336	BCLD	joins open		visible
+203	115r	10	32	7	1503	2170	1749	2336	XOPAI2U	joins open	28	visible
+203	115r	10	32	8	1749	2170	1933	2336	BCPD	joins open	30	visible
+203	115r	10	32	9	1933	2170	2103	2336	VAIU	joins open		visible
+203	115r	10	32	10	2103	2170	2276	2336	BCKLD	joins open	22	visible
+203	115r	10	33	1	255	2231	443	2398	DBCCD	joins open		visible
+203	115r	10	33	2	443	2231	702	2398	XOPAI3U	joins open		visible
+203	115r	10	33	3	702	2231	960	2398	BOPCCCD	joins open	25	visible
+203	115r	10	33	4	960	2231	1175	2398	BCPBDJ	joins open	19	visible
+203	115r	10	33	5	1175	2231	1437	2398	XOPDAIIU	joins open		visible
+203	115r	10	33	6	1437	2231	1604	2398	BCCD	joins open	18	visible
+203	115r	10	33	7	1604	2231	1804	2398	VPCCLD	joins open		visible
+203	115r	10	33	8	1804	2231	1990	2398	OPBD	joins open	26	visible
+203	115r	10	33	9	1990	2231	2276	2398	BOPCCAI2U	joins open	22	visible
+203	115r	10	34	1	260	2276	555	2402	BCOVPCCD	joins open		visible
+203	115r	10	34	2	555	2276	728	2402	OPCCD	joins open	25	visible
+203	115r	10	34	3	728	2276	887	2402	RAIIU	joins open	22	visible
+203	115r	10	34	4	887	2276	1072	2402	BCPD	joins open	35	visible
+203	115r	10	spots	1	2301	2278	2379	2405	orange dot three dark spots	joins open		visible
+203	115r	10	ray8	1	135	2338	207	2482	partial red hub ochre below	joins open		visible
+203	115r	10	35	1	217	2354	439	2600	T left curl OHBCOR	joins open		visible
+203	115r	10	35	2	439	2354	590	2600	ARAV	joins open	28	visible
+203	115r	10	35	3	590	2354	782	2600	BAIIU	joins open	32	visible
+203	115r	10	35	4	782	2354	1050	2600	HBPBCLD	joins open	30	visible
+203	115r	10	35	5	1050	2354	1255	2600	OPAIR	joins open	31	visible
+203	115r	10	35	6	1255	2354	1385	2600	BRA	joins open		visible
+203	115r	10	35	7	1385	2354	1602	2600	BTBAR	joins open		visible
+203	115r	10	35	8	1602	2354	1762	2600	ARAV	joins open		visible
+203	115r	10	35	9	1762	2354	1947	2600	OLAIIU	joins open		visible
+203	115r	10	35	10	1947	2354	2122	2600	BTKBD	joins open		visible
+203	115r	10	35	11	2122	2354	2200	2600	LD	joins open		visible
+203	115r	10	36	1	250	2460	369	2579	LAU	joins open		visible
+203	115r	10	36	2	369	2460	527	2579	BCCD	joins open	25	visible
+203	115r	10	36	3	527	2460	696	2579	XOCP	joins open	20	visible
+203	115r	10	36	4	696	2460	845	2579	BOLD	joins open		visible
+203	115r	10	36	5	845	2460	1067	2579	XOLAIU	joins open	27	visible
+203	115r	10	36	6	1067	2460	1245	2579	HBCCD	joins open	32	visible
+203	115r	10	36	7	1245	2460	1368	2579	LAR	joins open	25	visible
+203	115r	10	36	8	1368	2460	1583	2579	ORAUAV	joins open		visible
+203	115r	10	ray9	1	135	2475	218	2670	open cut hub long tail	joins open		visible
+203	115r	10	37	1	255	2508	430	2674	ROROVR	joins open		visible
+203	115r	10	37	2	430	2508	616	2674	KBCOR	joins open	17	visible
+203	115r	10	37	3	616	2508	822	2674	VPHBD	joins open	32	visible
+203	115r	10	37	4	822	2508	1054	2674	XOPBCO	joins open	26	visible
+203	115r	10	37	5	1054	2508	1227	2674	RAIIU	joins open		visible
+203	115r	10	37	6	1227	2508	1457	2674	BPHBA	joins open	24	visible
+203	115r	10	37	7	1457	2508	1586	2674	XOR	joins open		visible
+203	115r	10	37	8	1586	2508	1725	2674	AIIU	joins open	25	visible
+203	115r	10	37	9	1725	2508	1947	2674	OPBCCD	joins open	30	visible
+203	115r	10	37	10	1947	2508	2140	2674	TKBCAR	joins open		visible
+203	115r	10	38	1	257	2573	506	2745	LORBCOV	joins open		visible
+203	115r	10	38	2	506	2573	665	2745	BOP	joins open		visible
+203	115r	10	38	3	665	2573	851	2745	XOPBD	joins open		visible
+203	115r	10	38	4	851	2573	1060	2745	XOPKBD	joins open	21	visible
+203	115r	10	38	5	1060	2573	1184	2745	ROV	joins open	19	visible
+203	115r	10	38	6	1184	2573	1349	2745	RAIIU	joins open	20	visible
+203	115r	10	38	7	1349	2573	1505	2745	HBCCD	joins open		visible
+203	115r	10	38	8	1505	2573	1697	2745	PKBCLD	joins open	21	visible
+203	115r	10	38	9	1697	2573	1871	2745	KLAIIU	joins open	34	visible
+203	115r	10	38	10	1871	2573	2042	2745	HBCLD	joins open	24	visible
+203	115r	10	38	11	2042	2573	2199	2745	XOPD	joins open		visible
+203	115r	10	39	1	254	2642	515	2760	DBCCDPCCD	joins open		visible
+203	115r	10	39	2	515	2642	752	2760	XOLAIU	joins open	25	visible
+203	115r	10	39	3	752	2642	953	2760	BCOLD	joins open	26	visible
+203	115r	10	39	4	953	2642	1166	2760	XOPAR	joins open	20	visible
+203	115r	10	ray10	1	135	2670	193	2820	red cut hub	joins open		visible
+203	115r	10	40	1	207	2687	494	2886	T long left AIUOLD	joins open		visible
+203	115r	10	40	2	494	2687	706	2886	VPBCO	joins open	26	visible
+203	115r	10	40	3	706	2687	848	2886	VBD	joins open	20	visible
+203	115r	10	40	4	848	2687	1139	2886	XOPBCLD	joins open	28	visible
+203	115r	10	40	5	1139	2687	1300	2886	XOPV	joins open		visible
+203	115r	10	40	6	1300	2687	1497	2886	HBCCLD	joins open	22	visible
+203	115r	10	40	7	1497	2687	1721	2886	XOPAIR	joins open	31	visible
+203	115r	10	40	8	1721	2687	1850	2886	AIIR	joins open		visible
+203	115r	10	40	9	1850	2687	1947	2886	AR	joins open		visible
+203	115r	10	40	10	1947	2687	2204	2886	OTBLAIU	joins open		visible
+203	115r	10	41	1	252	2793	361	2912	LIR	joins open		visible
+203	115r	10	41	2	361	2793	539	2912	OVBDM?	possible overlap or loss	22	uncertain
+203	115r	10	41	3	539	2793	749	2912	OVBCD	joins open	28	visible
+203	115r	10	41	4	749	2793	1049	2912	XOVBCOR	joins open	33	visible
+203	115r	10	41	5	1049	2793	1262	2912	OPBOR	joins open	25	visible
+203	115r	10	ray11	1	135	2827	217	3009	open hub cut	joins open		visible
+203	115r	10	42	1	248	2842	480	2990	PBCOLVM?	possible overlap or loss		uncertain
+203	115r	10	42	2	480	2842	645	2990	RAIIU	joins open		visible
+203	115r	10	42	3	645	2842	848	2990	BPAR	joins open	30	visible
+203	115r	10	42	4	848	2842	1024	2990	XOPOV	joins open		visible
+203	115r	10	42	5	1024	2842	1208	2990	VBLD	joins open	23	visible
+203	115r	10	42	6	1208	2842	1408	2990	XORHBD	joins open		visible
+203	115r	10	42	7	1408	2842	1626	2990	XOPAIU	joins open	26	visible
+203	115r	10	42	8	1626	2842	1817	2990	XOPAIU	joins open		visible
+203	115r	10	42	9	1817	2842	2157	2990	BTBOPBLD	joins open		visible
+203	115r	10	43	1	253	2931	532	3075	LBCOLAIU	joins open		visible
+203	115r	10	43	2	532	2931	709	3075	HBCOV	joins open	27	visible
+203	115r	10	43	3	709	2931	967	3075	XOPBCLD	joins open	23	visible
+203	115r	10	43	4	967	2931	1216	3075	XOPBCKLD	joins open	22	visible
+203	115r	10	43	5	1216	2931	1466	3075	XOPBCLD	joins open		visible
+203	115r	10	43	6	1466	2931	1657	3075	BOPAR	joins open	16	visible
+203	115r	10	43	7	1657	2931	1830	3075	ORAR	joins open	27	visible
+203	115r	10	43	8	1830	2931	1955	3075	AIU	joins open		visible
+203	115r	10	43	9	1955	2931	2144	3075	OVBLD	joins open	20	visible
+202	114v	10	7	1	542	550	819	713	DPKCLHBCLD	joins open		visible
+202	114v	10	7	2	819	550	1038	713	OPKAIIU	joins open	24	visible
+202	114v	10	7	3	1038	550	1248	713	OBJCLAR	joins open	24	visible
+202	114v	10	7	4	1248	550	1387	713	BCCD	joins open		visible
+202	114v	10	7	5	1387	550	1578	713	RAIIU	joins open	23	visible
+202	114v	10	7	6	1578	550	1780	713	BCLPKD	joins open	28	visible
+202	114v	10	7	7	1780	550	2050	713	BCLAIIIU	joins open	23	visible
+202	114v	10	7	8	2050	550	2214	713	HBOL	joins open	32	visible
+202	114v	10	7	9	2214	550	2475	713	BOPBCLA	joins open	18	visible
+202	114v	10	ray1	1	430	682	507	825	partial open hub tail	joins open		visible
+202	114v	10	8	1	523	601	796	787	TBCLBLD	joins open		visible
+202	114v	10	8	2	796	601	1039	787	XOPCCLD	joins open		visible
+202	114v	10	8	3	1039	601	1289	787	XOPCLAIIU	joins open	20	visible
+202	114v	10	8	4	1289	601	1470	787	BLFAIU	joins open		visible
+202	114v	10	8	5	1470	601	1666	787	XOPCLD	joins open	22	visible
+202	114v	10	8	6	1666	601	1892	787	BCLFAIU	joins open		visible
+202	114v	10	8	7	1892	601	2090	787	XOCCLD	joins open		visible
+202	114v	10	8	8	2090	601	2282	787	XOPCD	joins open		visible
+202	114v	10	8	9	2282	601	2509	787	XOPAI2U	joins open		visible
+202	114v	10	9	1	550	674	825	835	ROHBOCCOR	joins open		visible
+202	114v	10	9	2	825	674	949	835	AI3U	joins open		visible
+202	114v	10	9	3	949	674	1164	835	OVPCCD	joins open	26	visible
+202	114v	10	9	4	1164	674	1282	835	PCOV	joins open		visible
+202	114v	10	9	5	1282	674	1553	835	XOPBCCLD	joins open	23	visible
+202	114v	10	9	6	1553	674	1779	835	XOCPCCL	joins open		visible
+202	114v	10	9	7	1779	674	1968	835	RPAIIUJ	joins open		visible
+202	114v	10	9	8	1968	674	2150	835	HBCCLD	joins open		visible
+202	114v	10	9	9	2150	674	2356	835	XOPAV	joins open	22	visible
+202	114v	10	9	10	2356	674	2487	835	BCLD	joins open		visible
+202	114v	10	10	1	563	751	759	911	OVPCCR	joins open		visible
+202	114v	10	10	2	759	751	989	911	BCLAIIU	joins open		visible
+202	114v	10	10	3	989	751	1222	911	XOPKAI2U	joins open		visible
+202	114v	10	10	4	1222	751	1527	911	OVBCLAIIU	joins open	24	visible
+202	114v	10	10	5	1527	751	1777	911	BCLAIIU	joins open	27	visible
+202	114v	10	10	6	1777	751	1924	911	LAIIU	joins open	24	visible
+202	114v	10	10	7	1924	751	2172	911	BCPBLD	joins open	23	visible
+202	114v	10	damage	1	2313	790	2496	878	three dark voids	joins open		visible
+202	114v	10	ray2	1	430	859	522	1003	red partial hub	joins open		visible
+202	114v	10	11	1	561	770	763	969	PBCLD	joins open		visible
+202	114v	10	11	2	763	770	979	969	XOPAIU	joins open	16	visible
+202	114v	10	11	3	979	770	1112	969	FBLD	joins open		visible
+202	114v	10	11	4	1112	770	1341	969	XOPFCLD	joins open	23	visible
+202	114v	10	11	5	1341	770	1559	969	PCLAI3U	joins open		visible
+202	114v	10	11	6	1559	770	1799	969	BCTBCL	joins open	23	visible
+202	114v	10	11	7	1799	770	1982	969	OPOV	joins open	32	visible
+202	114v	10	11	8	1982	770	2206	969	HBCLAIIU	joins open		visible
+202	114v	10	11	9	2206	770	2326	969	TOV	joins open		visible
+202	114v	10	11	10	2326	770	2496	969	OPAhookM?	possible overlap or loss		uncertain
+202	114v	10	12	1	580	891	757	1026	OBCLD	joins open		visible
+202	114v	10	12	2	757	891	969	1026	BOAIIU	joins open	29	visible
+202	114v	10	12	3	969	891	1129	1026	BCPD	joins open		visible
+202	114v	10	12	4	1129	891	1330	1026	BCLAV	joins open	27	visible
+202	114v	10	12	5	1330	891	1481	1026	LAI2U	joins open		visible
+202	114v	10	12	6	1481	891	1648	1026	DPAR	joins open	24	visible
+202	114v	10	12	7	1648	891	1892	1026	OPBCLD	joins open	26	visible
+202	114v	10	12	8	1892	891	2137	1026	XOPAI2U	joins open	21	visible
+202	114v	10	12	9	2137	891	2281	1026	LAIU	joins open		visible
+202	114v	10	12	10	2281	891	2507	1026	LIRFOhook	joins open		visible
+202	114v	10	13	1	580	976	740	1111	HBCLD	joins open		visible
+202	114v	10	13	2	740	976	979	1111	XOPKCCOR	joins open		visible
+202	114v	10	13	3	979	976	1091	1111	OI3U	joins open		visible
+202	114v	10	13	4	1091	976	1347	1111	BCPbarAIU	joins open	20	visible
+202	114v	10	ray3	1	430	1048	531	1220	open hub tail left	joins open		visible
+202	114v	10	14	1	554	998	817	1185	PHBCOLARJ	joins open		visible
+202	114v	10	14	2	817	998	1077	1185	BCAFPAR	joins open		visible
+202	114v	10	14	3	1077	998	1327	1185	XOTKBCLD	joins open		visible
+202	114v	10	14	4	1327	998	1573	1185	XOTKBCKLD	joins open	19	visible
+202	114v	10	14	5	1573	998	1861	1185	XOPBCLD	joins open	30	visible
+202	114v	10	14	6	1861	998	2045	1185	HBOLD	joins open	25	visible
+202	114v	10	14	7	2045	998	2282	1185	XOPAI2U	joins open	21	visible
+202	114v	10	14	8	2282	998	2514	1185	OTBCLR	joins open	16	visible
+202	114v	10	15	1	567	1090	784	1238	OBCLAIU	joins open		visible
+202	114v	10	15	2	784	1090	939	1238	BCKLD	joins open		visible
+202	114v	10	15	3	939	1090	1083	1238	OPAV	joins open	23	visible
+202	114v	10	15	4	1083	1090	1260	1238	BCAI2U	joins open		visible
+202	114v	10	15	5	1260	1090	1459	1238	XOPOLJ	joins open	23	visible
+202	114v	10	15	6	1459	1090	1658	1238	XOPOV	joins open	23	visible
+202	114v	10	15	7	1658	1090	1833	1238	BCCLD	joins open	25	visible
+202	114v	10	15	8	1833	1090	2056	1238	XOPOLD	joins open		visible
+202	114v	10	15	9	2056	1090	2221	1238	BCOV	joins open	21	visible
+202	114v	10	15	10	2221	1090	2396	1238	PBCLD	joins open		visible
+202	114v	10	15	11	2396	1090	2504	1238	VLD	joins open		visible
+202	114v	10	16	1	570	1150	777	1286	DPBCLD	joins open		visible
+202	114v	10	16	2	777	1150	923	1286	XOOV	joins open	23	visible
+202	114v	10	16	3	923	1150	1050	1286	BCD	joins open	24	visible
+202	114v	10	16	4	1050	1150	1248	1286	OVAI2U	joins open	20	visible
+202	114v	10	16	5	1248	1150	1440	1286	BCLARJ	joins open		visible
+202	114v	10	16	6	1440	1150	1638	1286	BLAIIO	joins open	18	visible
+202	114v	10	16	7	1638	1150	1800	1286	BLAV	joins open		visible
+202	114v	10	16	8	1800	1150	2042	1286	XOPAI2U	joins open	27	visible
+202	114v	10	16	9	2042	1150	2225	1286	BOPD	joins open	23	visible
+202	114v	10	16	10	2225	1150	2367	1286	BCOV	joins open	20	visible
+202	114v	10	16	11	2367	1150	2489	1286	LAIhook	joins open		visible
+202	114v	10	17	1	580	1230	764	1353	HKBCOAV	joins open		visible
+202	114v	10	17	2	764	1230	907	1353	BCOR	joins open	17	visible
+202	114v	10	17	3	907	1230	1063	1353	OAIIR	joins open		visible
+202	114v	10	17	4	1063	1230	1261	1353	AVBCLD	joins open		visible
+202	114v	10	17	5	1261	1230	1487	1353	BCTbarCLD	joins open		visible
+202	114v	10	17	6	1487	1230	1668	1353	OPARD	joins open	24	visible
+202	114v	10	ray4	1	430	1314	528	1495	red hub cut tail left	joins open		visible
+202	114v	10	18	1	581	1260	813	1419	LARPBCPD	joins open		visible
+202	114v	10	18	2	813	1260	1027	1419	BCOFAI2U	joins open		visible
+202	114v	10	18	3	1027	1260	1252	1419	XOPAI2U	joins open	24	visible
+202	114v	10	18	4	1252	1260	1432	1419	OPALD	joins open	22	visible
+202	114v	10	18	5	1432	1260	1607	1419	XOPAV	joins open		visible
+202	114v	10	18	6	1607	1260	1764	1419	HBCALD	joins open		visible
+202	114v	10	18	7	1764	1260	1906	1419	BOD	joins open	20	visible
+202	114v	10	18	8	1906	1260	2065	1419	THBCLD	joins open		visible
+202	114v	10	18	9	2065	1260	2237	1419	XOPKO	joins open	22	visible
+202	114v	10	18	10	2237	1260	2467	1419	swept angle HBbarAhook	joins open		visible
+202	114v	10	19	1	578	1373	848	1470	OHHBLAI2U	joins open		visible
+202	114v	10	19	2	848	1373	1068	1470	BOPAIU	joins open		visible
+202	114v	10	19	3	1068	1373	1245	1470	XOPAR	joins open	20	visible
+202	114v	10	ray5	1	434	1466	549	1615	open rays long tail	joins open		visible
+202	114v	10	20	1	567	1436	798	1557	PBCLAIU	joins open		visible
+202	114v	10	20	2	798	1436	1050	1557	XOPBOLD	joins open		visible
+202	114v	10	20	3	1050	1436	1220	1557	XOPAV	joins open		visible
+202	114v	10	20	4	1220	1436	1357	1557	HBCLD	joins open		visible
+202	114v	10	20	5	1357	1436	1611	1557	XOPKBCLD	joins open	18	visible
+202	114v	10	20	6	1611	1436	1776	1557	LAIIU	joins open	27	visible
+202	114v	10	20	7	1776	1436	2047	1557	XOTBLAR	joins open	18	visible
+202	114v	10	20	8	2047	1436	2215	1557	BLOR	joins open		visible
+202	114v	10	20	9	2215	1436	2348	1557	BCLD	joins open		visible
+202	114v	10	20	10	2348	1436	2477	1557	LAIRD	joins open		visible
+202	114v	10	21	1	579	1520	698	1618	KLAIR	joins open		visible
+202	114v	10	21	2	698	1520	842	1618	BCCOJ	joins open		visible
+202	114v	10	21	3	842	1520	958	1618	BCD	joins open		visible
+202	114v	10	21	4	958	1520	1182	1618	BLAIIU	joins open	24	visible
+202	114v	10	21	5	1182	1520	1411	1618	XOPFCLD	joins open	20	visible
+202	114v	10	21	6	1411	1520	1758	1618	OPBCOLAI2U	joins open	29	visible
+202	114v	10	21	7	1758	1520	2003	1618	XOPBLD	joins open		visible
+202	114v	10	21	8	2003	1520	2217	1618	OPCLAV	joins open	23	visible
+202	114v	10	21	9	2217	1520	2477	1618	LAIRARAV	joins open		visible
+202	114v	10	22	1	590	1570	793	1677	DBCLAR	joins open		visible
+202	114v	10	22	2	793	1570	938	1677	HHBOL	joins open	23	visible
+202	114v	10	22	3	938	1570	1169	1677	XOPAIU	joins open	23	visible
+202	114v	10	22	4	1169	1570	1392	1677	XOPBCCD	joins open		visible
+202	114v	10	22	5	1392	1570	1637	1677	BCOPBD	joins open	30	visible
+202	114v	10	22	6	1637	1570	1864	1677	OVPCLD	joins open	37	visible
+202	114v	10	22	7	1864	1570	2067	1677	OPBCCD	joins open	30	visible
+202	114v	10	22	8	2067	1570	2320	1677	DPCLPBD	joins open	24	visible
+202	114v	10	ray6	1	430	1622	546	1778	red centre partial rays	joins open		visible
+202	114v	10	23	1	557	1642	760	1780	T HBCLD	joins open		visible
+202	114v	10	23	2	760	1642	1008	1780	XOTBCOR	joins open		visible
+202	114v	10	23	3	1008	1642	1204	1780	OPAIIU	joins open		visible
+202	114v	10	23	4	1204	1642	1495	1780	XOPKBCCLD	joins open	30	visible
+202	114v	10	23	5	1495	1642	1767	1780	XOPBLAR	joins open		visible
+202	114v	10	23	6	1767	1642	1976	1780	BCCOR	joins open	28	visible
+202	114v	10	23	7	1976	1642	2264	1780	AVPCOLD	joins open	43	visible
+202	114v	10	23	8	2264	1642	2489	1780	OPCDLD	joins open	34	visible
+202	114v	10	24	1	582	1723	803	1839	OVPAIIU	joins open		visible
+202	114v	10	24	2	803	1723	1100	1839	BCCPAIIO	joins open	24	visible
+202	114v	10	24	3	1100	1723	1355	1839	XOPCOLD	joins open	25	visible
+202	114v	10	24	4	1355	1723	1565	1839	XOPOLJ	joins open		visible
+202	114v	10	24	5	1565	1723	1789	1839	HBCOCL	joins open	30	visible
+202	114v	10	24	6	1789	1723	2024	1839	XOLCLD	joins open	24	visible
+202	114v	10	24	7	2024	1723	2249	1839	DPCLD	joins open	30	visible
+202	114v	10	24	8	2249	1723	2466	1839	AIIUOhook	joins open		visible
+202	114v	10	25	1	545	1792	808	1882	R long ARAIU	joins open		visible
+202	114v	10	25	2	808	1792	1026	1882	OPBCLD	joins open	24	visible
+202	114v	10	25	3	1026	1792	1225	1882	OPAI2U	joins open	18	visible
+202	114v	10	25	4	1225	1792	1427	1882	AVPAU	joins open		visible
+202	114v	10	25	5	1427	1792	1630	1882	OPCCLD	joins open	24	visible
+202	114v	10	ray7	1	430	1832	534	1924	clipped tips mask	joins open		visible
+202	114v	10	26	1	566	1850	819	1993	TBCOLAV	joins open		visible
+202	114v	10	26	2	819	1850	1101	1993	BCOTBCFL	joins open	16	visible
+202	114v	10	26	3	1101	1850	1479	1993	XOPORARAI2U	joins open		visible
+202	114v	10	26	4	1479	1850	1699	1993	XOPOV	joins open	29	visible
+202	114v	10	26	5	1699	1850	2017	1993	KBCOTBLAV	joins open		visible
+202	114v	10	26	6	2017	1850	2212	1993	XOCCLD	joins open		visible
+202	114v	10	26	7	2212	1850	2412	1993	BCPBD	joins open	19	visible
+202	114v	10	27	1	601	1940	763	2059	OHBCO	joins open		visible
+202	114v	10	27	2	763	1940	940	2059	VPFBC	joins open	18	visible
+202	114v	10	27	3	940	1940	1090	2059	OPCCD	joins open	19	visible
+202	114v	10	27	4	1090	1940	1326	2059	XOPCOR	joins open	20	visible
+202	114v	10	27	5	1326	1940	1587	2059	BOPAI2U	joins open	23	visible
+202	114v	10	27	6	1587	1940	1741	2059	BLD	joins open		visible
+202	114v	10	27	7	1741	1940	1994	2059	XOPKAI2U	joins open	23	visible
+202	114v	10	27	8	1994	1940	2218	2059	BOPCCD	joins open		visible
+202	114v	10	27	9	2218	1940	2468	2059	PAIUARD	joins open		visible
+202	114v	10	28	1	589	2002	792	2118	PBCLD	joins open		visible
+202	114v	10	28	2	792	2002	942	2118	HBLL	joins open	25	visible
+202	114v	10	28	3	942	2002	1197	2118	XOPBOCCLJ	joins open	20	visible
+202	114v	10	28	4	1197	2002	1354	2118	KBCCR	joins open		visible
+202	114v	10	28	5	1354	2002	1458	2118	ARJ	joins open		visible
+202	114v	10	28	6	1458	2002	1608	2118	AIIU	joins open	26	visible
+202	114v	10	28	7	1608	2002	1862	2118	BCPAhook	joins open	30	visible
+202	114v	10	ray8	1	494	2078	573	2245	red hub cut mask	joins open		visible
+202	114v	10	29	1	571	2072	808	2237	TBLAIR	joins open		visible
+202	114v	10	29	2	808	2072	900	2237	HBO	joins open		visible
+202	114v	10	29	3	900	2072	1123	2237	XOTBCD	joins open	17	visible
+202	114v	10	29	4	1123	2072	1341	2237	OPFCCL	joins open	31	visible
+202	114v	10	29	5	1341	2072	1522	2237	BCKLD	joins open	27	visible
+202	114v	10	29	6	1522	2072	1808	2237	XOTBCOR	joins open	26	visible
+202	114v	10	29	7	1808	2072	2044	2237	OTBCOLD	joins open		visible
+202	114v	10	29	8	2044	2072	2244	2237	OTBLD	joins open	20	visible
+202	114v	10	29	9	2244	2072	2492	2237	XOTAIRAhook	joins open		visible
+202	114v	10	30	1	604	2150	785	2292	DBCCD	joins open		visible
+202	114v	10	30	2	785	2150	974	2292	XOOCCD	joins open		visible
+202	114v	10	30	3	974	2150	1251	2292	XOVKBCCD	joins open	25	visible
+202	114v	10	30	4	1251	2150	1496	2292	XOPCCD	joins open	28	visible
+202	114v	10	30	5	1496	2150	1739	2292	XOPAIIR	joins open		visible
+202	114v	10	30	6	1739	2150	1906	2292	OPAV	joins open		visible
+202	114v	10	30	7	1906	2150	2103	2292	OPCAI2U	joins open		visible
+202	114v	10	30	8	2103	2150	2277	2292	OPCCO	joins open	24	visible
+202	114v	10	30	9	2277	2150	2519	2292	PCCRAU	joins open		visible
+202	114v	10	31	1	593	2212	775	2332	OVAI2U	joins open		visible
+202	114v	10	31	2	775	2212	917	2332	BCO	joins open	28	visible
+202	114v	10	31	3	917	2212	1193	2332	OPKBCOLD	joins open	31	visible
+202	114v	10	31	4	1193	2212	1439	2332	VPBCLD	joins open	21	visible
+202	114v	10	31	5	1439	2212	1623	2332	OPOVJ	joins open	32	visible
+202	114v	10	31	6	1623	2212	1857	2332	OPAI2U	joins open	37	visible
+202	114v	10	31	7	1857	2212	2093	2332	OPAI2U	joins open	36	visible
+202	114v	10	31	8	2093	2212	2263	2332	OPAV	joins open	28	visible
+202	114v	10	31	9	2263	2212	2462	2332	XOPAR	joins open		visible
+202	114v	10	32	1	584	2287	792	2366	DBCOV	joins open		visible
+202	114v	10	32	2	792	2287	972	2366	OVCCD	joins open	24	visible
+202	114v	10	32	3	972	2287	1251	2366	BCOAI2U	joins open	36	visible
+202	114v	10	32	4	1251	2287	1513	2366	BCPAI2U	joins open	28	visible
+202	114v	10	32	5	1513	2287	1817	2366	HBCOLAIU	joins open	24	visible
+202	114v	10	ray9	1	495	2332	567	2488	masked open tips tail	joins open		visible
+202	114v	10	33	1	603	2315	759	2466	PAIIU	joins open		visible
+202	114v	10	33	2	759	2315	904	2466	HBCCD	joins open		visible
+202	114v	10	33	3	904	2315	1074	2466	AI2U?vertical ridge	possible overlap or loss	30	uncertain
+202	114v	10	33	4	1074	2315	1261	2466	HBCOV	joins open	23	visible
+202	114v	10	33	5	1261	2315	1479	2466	XOPCCD	joins open		visible
+202	114v	10	33	6	1479	2315	1749	2466	XOPCCLD	joins open	20	visible
+202	114v	10	33	7	1749	2315	2078	2466	BCCOPBCD	joins open		visible
+202	114v	10	33	8	2078	2315	2323	2466	XOPKCCO	joins open	30	visible
+202	114v	10	33	9	2323	2315	2521	2466	VPCAhookD	joins open		visible
+202	114v	10	34	1	598	2388	829	2509	OVPCCD	joins open		visible
+202	114v	10	34	2	829	2388	920	2509	OV	joins open	22	visible
+202	114v	10	34	3	920	2388	1278	2509	OAIIUAIIU	joins open	61	visible
+202	114v	10	34	4	1278	2388	1581	2509	BCOPBDJ	joins open	33	visible
+202	114v	10	34	5	1581	2388	1858	2509	XOPCLAV	joins open	27	visible
+202	114v	10	34	6	1858	2388	2031	2509	OCPBD	joins open	24	visible
+202	114v	10	34	7	2031	2388	2231	2509	ROPCD	joins open		visible
+202	114v	10	34	8	2231	2388	2391	2509	BCCOR	joins open	22	visible
+202	114v	10	34	9	2391	2388	2492	2509	AIR?ochre	possible overlap or loss		uncertain
+202	114v	10	35	1	613	2473	781	2587	DHBCCD	joins open		visible
+202	114v	10	35	2	781	2473	931	2587	PCAR	joins open	16	visible
+202	114v	10	35	3	931	2473	1133	2587	DPCCD	joins open	35	visible
+202	114v	10	35	4	1133	2473	1368	2587	XOPKAI2U	joins open		visible
+202	114v	10	35	5	1368	2473	1580	2587	BCPBD	joins open	30	visible
+202	114v	10	35	6	1580	2473	1855	2587	BCOLAI2U	joins open	20	visible
+202	114v	10	35	7	1855	2473	2081	2587	OVPAIhook	joins open	23	visible
+202	114v	10	ray10	1	431	2566	573	2710	red hub long points	joins open		visible
+202	114v	10	36	1	599	2529	778	2690	PHBCD	joins open		visible
+202	114v	10	36	2	778	2529	961	2690	OFLAV	joins open	32	visible
+202	114v	10	36	3	961	2529	1058	2690	OT	joins open		visible
+202	114v	10	36	4	1058	2529	1222	2690	HBOPO	joins open		visible
+202	114v	10	36	5	1222	2529	1452	2690	OPBCD	joins open	33	visible
+202	114v	10	36	6	1452	2529	1713	2690	XOTBCOV	joins open	28	visible
+202	114v	10	36	7	1713	2529	1935	2690	XOTAI2U	joins open	22	visible
+202	114v	10	36	8	1935	2529	2163	2690	XOPAR	joins open	26	visible
+202	114v	10	36	9	2163	2529	2465	2690	AVPALRAhook	joins open		visible
+202	114v	10	37	1	608	2611	779	2759	LKBCD	joins open		visible
+202	114v	10	37	2	779	2611	889	2759	OV	joins open	31	visible
+202	114v	10	37	3	889	2611	1227	2759	BCOLAI3U	joins open	22	visible
+202	114v	10	37	4	1227	2611	1445	2759	XOPKAR	joins open		visible
+202	114v	10	37	5	1445	2611	1655	2759	OPAI2U	joins open	18	visible
+202	114v	10	37	6	1655	2611	1837	2759	OPAVJ	joins open	28	visible
+202	114v	10	37	7	1837	2611	2050	2759	OPCAIU	joins open	28	visible
+202	114v	10	37	8	2050	2611	2201	2759	KBCD	joins open		visible
+202	114v	10	37	9	2201	2611	2476	2759	PARAROLD	joins open		visible
+202	114v	10	38	1	625	2663	777	2813	DPCKD	joins open		visible
+202	114v	10	38	2	777	2663	1107	2813	OPCLAIU	joins open	68	visible
+202	114v	10	38	3	1107	2663	1336	2813	OPAIIU	joins open	30	visible
+202	114v	10	38	4	1336	2663	1593	2813	XOPBCD	joins open	30	visible
+202	114v	10	38	5	1593	2663	1886	2813	XOPCCOLD	joins open	19	visible
+202	114v	10	38	6	1886	2663	2117	2813	OPCAI2U	joins open	18	visible
+202	114v	10	38	7	2117	2663	2295	2813	OPAV	joins open	28	visible
+202	114v	10	38	8	2295	2663	2459	2813	LAVR	joins open		visible
+202	114v	10	39	1	623	2740	965	2937	XOVF?ridge BCCLD	possible overlap or loss		uncertain
+202	114v	10	39	2	965	2740	1047	2937	KO	joins open	32	visible
+202	114v	10	39	3	1047	2740	1337	2937	PCBCOPCO	joins open	19	visible
+202	114v	10	39	4	1337	2740	1499	2937	OPCO	joins open	22	visible
+202	114v	10	39	5	1499	2740	1665	2937	LAIIU	joins open		visible
+202	114v	10	39	6	1665	2740	1867	2937	OPKAIU	joins open	21	visible
+202	114v	10	39	7	1867	2740	2045	2937	BOPD	joins open		visible
+202	114v	10	39	8	2045	2740	2276	2937	OLAIIU	joins open	24	visible
+202	114v	10	39	9	2276	2740	2458	2937	OPAhook	joins open	24	visible
+201	114r	10	7	1	224	560	372	687	BCOVJ	joins open		visible
+201	114r	10	7	2	372	560	574	687	LBCLD	joins open	30	visible
+201	114r	10	7	3	574	560	732	687	LPBR	joins open	22	visible
+201	114r	10	7	4	732	560	858	687	AIIU	joins open	17	visible
+201	114r	10	7	5	858	560	1017	687	BLCLD	joins open		visible
+201	114r	10	7	6	1017	560	1245	687	XOLAI2U	joins open	22	visible
+201	114r	10	7	7	1245	560	1538	687	OPBCLAIIU	joins open	28	visible
+201	114r	10	7	8	1538	560	1708	687	BAIU	joins open	20	visible
+201	114r	10	ray1	1	145	629	195	776	cut red hub tail	joins open		visible
+201	114r	10	8	1	205	596	445	742	TBCDLAhook	joins open		visible
+201	114r	10	8	2	445	596	715	742	OPBCLAhook	joins open	34	visible
+201	114r	10	8	3	715	596	1031	742	XOPCCLAI2U	joins open	27	visible
+201	114r	10	8	4	1031	596	1280	742	OPAIRAR	joins open	28	visible
+201	114r	10	8	5	1280	596	1486	742	OPBCKLD	joins open	21	visible
+201	114r	10	8	6	1486	596	1688	742	OPAIIU	joins open	25	visible
+201	114r	10	8	7	1688	596	1880	742	OTBCLOV	joins open		visible
+201	114r	10	8	8	1880	596	2158	742	OTBCLAIR	joins open	28	visible
+201	114r	10	8	9	2158	596	2287	742	OTBD	joins open		visible
+201	114r	10	9	1	217	679	390	797	LBCOL	joins open		visible
+201	114r	10	9	2	390	679	611	797	XOLAIIU	joins open		visible
+201	114r	10	9	3	611	679	771	797	LAIU	joins open	22	visible
+201	114r	10	9	4	771	679	897	797	BCD	joins open		visible
+201	114r	10	9	5	897	679	1124	797	PAOLOLD	joins open		visible
+201	114r	10	9	6	1124	679	1367	797	BCLAIROL	joins open	26	visible
+201	114r	10	9	7	1367	679	1558	797	OPBCKLD	joins open	24	visible
+201	114r	10	9	8	1558	679	1726	797	BOKLD	joins open	24	visible
+201	114r	10	9	9	1726	679	1868	797	KLAIU	joins open	19	visible
+201	114r	10	9	10	1868	679	1989	797	LAR	joins open		visible
+201	114r	10	9	11	1989	679	2292	797	OAIROROVKL	joins open	34	visible
+201	114r	10	10	1	212	742	401	854	XOPCCLD	joins open		visible
+201	114r	10	10	2	401	742	638	854	BLALAIU	joins open		visible
+201	114r	10	10	3	638	742	886	854	XOCLCCD	joins open	27	visible
+201	114r	10	10	4	886	742	1101	854	BLAIIU	joins open	23	visible
+201	114r	10	10	5	1101	742	1358	854	BCLOVAR	joins open	32	visible
+201	114r	10	voids	1	149	786	189	868	two dark openings	joins open		visible
+201	114r	10	11	1	220	790	375	934	LAM?BD	possible overlap or loss		uncertain
+201	114r	10	11	2	375	790	557	934	POVPD	joins open	22	visible
+201	114r	10	11	3	557	790	802	934	XOKLAIIU	joins open	15	visible
+201	114r	10	11	4	802	790	984	934	LOVAR	joins open	23	visible
+201	114r	10	11	5	984	790	1143	934	HKBCLD	joins open		visible
+201	114r	10	11	6	1143	790	1360	934	XOPBCLD	joins open	17	visible
+201	114r	10	11	7	1360	790	1528	934	LTBCLD	joins open		visible
+201	114r	10	11	8	1528	790	1731	934	POVTBD	joins open	18	visible
+201	114r	10	11	9	1731	790	1895	934	LAIIU	joins open	23	visible
+201	114r	10	11	10	1895	790	2115	934	BOTBLD	joins open	19	visible
+201	114r	10	11	11	2115	790	2286	934	OTLAIVO	joins open		visible
+201	114r	10	ray2	1	145	836	205	964	cut open hub	joins open		visible
+201	114r	10	12	1	220	840	450	974	DPJBCHBL	joins open		visible
+201	114r	10	12	2	450	840	621	974	OVAIRJ	joins open	23	visible
+201	114r	10	12	3	621	840	814	974	OPAI2U	joins open	23	visible
+201	114r	10	12	4	814	840	1000	974	OPCLD	joins open	26	visible
+201	114r	10	12	5	1000	840	1338	974	DPCCDPCOR	joins open	19	visible
+201	114r	10	12	6	1338	840	1623	974	VAIRHBCOL	joins open	24	visible
+201	114r	10	12	7	1623	840	1791	974	BOLD	joins open	25	visible
+201	114r	10	12	8	1791	840	2072	974	OPBCLAIR	joins open	22	visible
+201	114r	10	12	9	2072	840	2243	974	OPAhook	joins open	20	visible
+201	114r	10	13	1	219	915	447	1053	XOPBCLD	joins open		visible
+201	114r	10	13	2	447	915	582	1053	LAIIU	joins open		visible
+201	114r	10	13	3	582	915	761	1053	OBPbarLD	joins open	24	visible
+201	114r	10	ray3	1	145	1045	220	1208	red partial hub	joins open		visible
+201	114r	10	14	1	226	935	555	1128	ROVTBLOIIU	joins open		visible
+201	114r	10	14	2	555	935	780	1128	BCPbarCLD	joins open	28	visible
+201	114r	10	14	3	780	935	993	1128	XOLAIR	joins open	29	visible
+201	114r	10	14	4	993	935	1225	1128	OVLAVLD	joins open		visible
+201	114r	10	14	5	1225	935	1458	1128	XOTKLAIR	joins open		visible
+201	114r	10	14	6	1458	935	1675	1128	OTLAIIU	joins open	30	visible
+201	114r	10	14	7	1675	935	1924	1128	OTLAIROLD	joins open	27	visible
+201	114r	10	14	8	1924	935	2151	1128	OTLAILLO	joins open	25	visible
+201	114r	10	14	9	2151	935	2251	1128	ARD	joins open	18	visible
+201	114r	10	15	1	222	1036	381	1179	XOCLD	joins open		visible
+201	114r	10	15	2	381	1036	671	1179	OPAIROPAR	joins open	20	visible
+201	114r	10	15	3	671	1036	809	1179	OPOL	joins open		visible
+201	114r	10	15	4	809	1036	1043	1179	BOLARD	joins open	16	visible
+201	114r	10	15	5	1043	1036	1296	1179	LAVOCCLD	joins open		visible
+201	114r	10	15	6	1296	1036	1600	1179	XOPOVPBLD	joins open	23	visible
+201	114r	10	15	7	1600	1036	1803	1179	LAVOVD	joins open		visible
+201	114r	10	15	8	1803	1036	1985	1179	XOPAIU	joins open		visible
+201	114r	10	15	9	1985	1036	2184	1179	BCLAV	joins open		visible
+201	114r	10	16	1	238	1099	404	1218	BCOAVJ	joins open		visible
+201	114r	10	16	2	404	1099	580	1218	HBCCLO	joins open		visible
+201	114r	10	16	3	580	1099	728	1218	VPOV	joins open		visible
+201	114r	10	16	4	728	1099	995	1218	LAIIRLAIR	joins open		visible
+201	114r	10	16	5	995	1099	1195	1218	BLAIR	joins open	22	visible
+201	114r	10	16	6	1195	1099	1385	1218	KBOPD	joins open		visible
+201	114r	10	16	7	1385	1099	1660	1218	OPKAVBCO	joins open	28	visible
+201	114r	10	16	8	1660	1099	1801	1218	KLAIR	joins open	27	visible
+201	114r	10	16	9	1801	1099	2007	1218	BCPKAR	joins open		visible
+201	114r	10	16	10	2007	1099	2154	1218	OPOV	joins open		visible
+201	114r	10	16	11	2154	1099	2289	1218	BCLD	joins open		visible
+201	114r	10	17	1	239	1152	506	1279	XOPCCLAIU	joins open		visible
+201	114r	10	17	2	506	1152	701	1279	KBCCLD	joins open	33	visible
+201	114r	10	17	3	701	1152	875	1279	XOPCD	joins open		visible
+201	114r	10	17	4	875	1152	1197	1279	XOPCCOLAI2U	joins open	30	visible
+201	114r	10	17	5	1197	1152	1348	1279	LAIIU	joins open	17	visible
+201	114r	10	17	6	1348	1152	1506	1279	OTCL	joins open		visible
+201	114r	10	17	7	1506	1152	1691	1279	APAIIU	joins open	22	visible
+201	114r	10	17	8	1691	1152	1910	1279	OPBCLD	joins open	25	visible
+201	114r	10	17	9	1910	1152	2147	1279	XOPBCLD	joins open		visible
+201	114r	10	17	10	2147	1152	2307	1279	BCPL	joins open		visible
+201	114r	10	18	1	241	1233	384	1329	VBCORJ	joins open		visible
+201	114r	10	18	2	384	1233	548	1329	OPAR	joins open	26	visible
+201	114r	10	18	3	548	1233	694	1329	DKBCO	joins open		visible
+201	114r	10	18	4	694	1233	838	1329	LCCCDJ	joins open		visible
+201	114r	10	18	5	838	1233	1046	1329	XOCCOKLD	joins open		visible
+201	114r	10	18	6	1046	1233	1261	1329	XOLAIU	joins open	19	visible
+201	114r	10	18	7	1261	1233	1510	1329	KLAIVLCCU	joins open	24	visible
+201	114r	10	ray4	1	145	1310	209	1460	open clipped hub	joins open		visible
+201	114r	10	19	1	196	1253	438	1426	T long left AIROLD	joins open		visible
+201	114r	10	19	2	438	1253	621	1426	HBCLAR	joins open		visible
+201	114r	10	19	3	621	1253	816	1426	XOTBLD	joins open		visible
+201	114r	10	19	4	816	1253	992	1426	LBCLD	joins open	22	visible
+201	114r	10	19	5	992	1253	1310	1426	KLOVXOTBCLD	joins open	17	visible
+201	114r	10	19	6	1310	1253	1450	1426	LAIIU	joins open		visible
+201	114r	10	19	7	1450	1253	1710	1426	OT long left BCLAIIU	joins open		visible
+201	114r	10	19	8	1710	1253	1924	1426	BOKLAIIU	joins open	16	visible
+201	114r	10	19	9	1924	1253	2086	1426	OT W AIR	joins open		visible
+201	114r	10	19	10	2086	1253	2262	1426	LAROPD	joins open		visible
+201	114r	10	20	1	250	1325	574	1481	RAIRBCLAIIU	joins open		visible
+201	114r	10	20	2	574	1325	779	1481	LAVBLD	joins open	23	visible
+201	114r	10	20	3	779	1325	958	1481	LAI2LD	joins open	23	visible
+201	114r	10	20	4	958	1325	1148	1481	OVBCLD	joins open		visible
+201	114r	10	20	5	1148	1325	1356	1481	BCLAI2U	joins open	20	visible
+201	114r	10	20	6	1356	1325	1539	1481	OPCCLD	joins open		visible
+201	114r	10	20	7	1539	1325	1812	1481	XOPCLAIIU	joins open		visible
+201	114r	10	20	8	1812	1325	1949	1481	OPAR	joins open		visible
+201	114r	10	20	9	1949	1325	2109	1481	OPKCLD	joins open		visible
+201	114r	10	20	10	2109	1325	2275	1481	LOROV	joins open		visible
+201	114r	10	21	1	239	1432	416	1519	VBCCD long slant	joins open		visible
+201	114r	10	21	2	416	1432	578	1519	VBCLO	joins open		visible
+201	114r	10	21	3	578	1432	717	1519	VBCO	joins open		visible
+201	114r	10	21	4	717	1432	895	1519	LPAIR	joins open	22	visible
+201	114r	10	ray5	1	145	1501	220	1661	red partial tail	joins open		visible
+201	114r	10	22	1	242	1436	441	1598	PBCLAIR	joins open		visible
+201	114r	10	22	2	441	1436	669	1598	HBOLAI2U	joins open	21	visible
+201	114r	10	22	3	669	1436	806	1598	LAIR	joins open	20	visible
+201	114r	10	22	4	806	1436	994	1598	PBCLD	joins open		visible
+201	114r	10	22	5	994	1436	1205	1598	XOTBCLD	joins open	30	visible
+201	114r	10	22	6	1205	1436	1497	1598	BLDTLAI3U	joins open	33	visible
+201	114r	10	22	7	1497	1436	1682	1598	XOPAIR	joins open		visible
+201	114r	10	22	8	1682	1436	1842	1598	OVBLD	joins open		visible
+201	114r	10	22	9	1842	1436	2034	1598	ROLCLD	joins open	20	visible
+201	114r	10	22	10	2034	1436	2240	1598	XTBCLD	joins open		visible
+201	114r	10	23	1	260	1545	419	1655	ORBCCO	joins open		visible
+201	114r	10	23	2	419	1545	631	1655	AVPAIIU	joins open		visible
+201	114r	10	23	3	631	1545	904	1655	XOPCLAIIU	joins open	23	visible
+201	114r	10	23	4	904	1545	1073	1655	OCAIUJ	joins open	31	visible
+201	114r	10	23	5	1073	1545	1227	1655	AVR	joins open	25	visible
+201	114r	10	23	6	1227	1545	1456	1655	AIUBCCR	joins open	24	visible
+201	114r	10	24	1	241	1581	467	1735	P tall KBCLAIIU	joins open		visible
+201	114r	10	24	2	467	1581	620	1735	OVLAV	joins open	14	visible
+201	114r	10	24	3	620	1581	754	1735	BAR	joins open		visible
+201	114r	10	24	4	754	1581	954	1735	BT W BCCD	joins open		visible
+201	114r	10	24	5	954	1581	1129	1735	BTbarBCD	joins open		visible
+201	114r	10	24	6	1129	1581	1347	1735	TKbarBOBD	joins open		visible
+201	114r	10	24	7	1347	1581	1472	1735	BOR	joins open		visible
+201	114r	10	24	8	1472	1581	1594	1735	AIIR	joins open		visible
+201	114r	10	24	9	1594	1581	1736	1735	BPD	joins open		visible
+201	114r	10	24	10	1736	1581	1902	1735	BOT long O	joins open	27	visible
+201	114r	10	24	11	1902	1581	2132	1735	RAIRTBD	joins open		visible
+201	114r	10	24	12	2132	1581	2249	1735	LAIR	joins open		visible
+201	114r	10	ray6	1	145	1700	207	1867	partial open tail	joins open		visible
+201	114r	10	25	1	264	1682	476	1819	OAIVBCD	joins open		visible
+201	114r	10	25	2	476	1682	679	1819	XOPCCLD	joins open	17	visible
+201	114r	10	25	3	679	1682	833	1819	BCLD	joins open	28	visible
+201	114r	10	25	4	833	1682	976	1819	XOCCD	joins open		visible
+201	114r	10	25	5	976	1682	1264	1819	XOPOLAI2U	joins open	20	visible
+201	114r	10	25	6	1264	1682	1612	1819	BCCDPAIRAID	joins open		visible
+201	114r	10	25	7	1612	1682	1861	1819	OPOVAIIR	joins open	23	visible
+201	114r	10	25	8	1861	1682	2215	1819	OPAIRORAIRD	joins open		visible
+201	114r	10	26	1	185	1742	537	1877	D long BCCOLAI2UJ	joins open		visible
+201	114r	10	26	2	537	1742	748	1877	OVPAIIR	joins open	22	visible
+201	114r	10	26	3	748	1742	970	1877	XOPAI2U	joins open		visible
+201	114r	10	26	4	970	1742	1201	1877	BOLAI2U	joins open	28	visible
+201	114r	10	26	5	1201	1742	1352	1877	OPFAR	joins open		visible
+201	114r	10	26	6	1352	1742	1551	1877	OVPAIIU	joins open		visible
+201	114r	10	26	7	1551	1742	1723	1877	OPAIIU	joins open		visible
+201	114r	10	26	8	1723	1742	1904	1877	CBOLD	joins open		visible
+201	114r	10	26	9	1904	1742	2056	1877	AIRD	joins open	18	visible
+201	114r	10	26	10	2056	1742	2208	1877	OVCAIhook	joins open		visible
+201	114r	10	27	1	257	1800	508	1923	BCOLAI2U	joins open		visible
+201	114r	10	27	2	508	1800	685	1923	HBCCLD	joins open	16	visible
+201	114r	10	27	3	685	1800	904	1923	XOLAI2U	joins open		visible
+201	114r	10	27	4	904	1800	1060	1923	PK W RAhook	joins open		visible
+201	114r	10	27	5	1060	1800	1250	1923	BOLAV	joins open		visible
+201	114r	10	27	6	1250	1800	1455	1923	OVBCLD	joins open	23	visible
+201	114r	10	ray7	1	145	1911	211	2064	partial red hub	joins open		visible
+201	114r	10	28	1	219	1859	466	2025	TBCLAIRR	joins open		visible
+201	114r	10	28	2	466	1859	607	2025	OCAIV	joins open		visible
+201	114r	10	28	3	607	1859	811	2025	BOPAIR	joins open	19	visible
+201	114r	10	28	4	811	1859	1064	2025	XOPCCLAIR	joins open		visible
+201	114r	10	28	5	1064	1859	1257	2025	OVPAIIU	joins open		visible
+201	114r	10	28	6	1257	1859	1444	2025	OT W LAIU	joins open		visible
+201	114r	10	28	7	1444	1859	1697	2025	OPOVLAIR	joins open		visible
+201	114r	10	28	8	1697	1859	1807	2025	BLD	joins open		visible
+201	114r	10	28	9	1807	1859	1978	2025	PCLAIR	joins open		visible
+201	114r	10	28	10	1978	1859	2177	2025	AIRAIhook	joins open		visible
+201	114r	10	29	1	242	1927	474	2064	BOVOCCLD	joins open		visible
+201	114r	10	29	2	474	1927	606	2064	PCCLD	joins open	17	visible
+201	114r	10	29	3	606	1927	768	2064	BCCPD	joins open		visible
+201	114r	10	29	4	768	1927	955	2064	BJOLCCD	joins open		visible
+201	114r	10	29	5	955	1927	1164	2064	PCCLCCLD	joins open		visible
+201	114r	10	29	6	1164	1927	1308	2064	LAIIO	joins open		visible
+201	114r	10	29	7	1308	1927	1503	2064	AVLAIR	joins open		visible
+201	114r	10	29	8	1503	1927	1713	2064	ARHBOV	joins open	22	visible
+201	114r	10	29	9	1713	1927	1853	2064	BCLD	joins open	27	visible
+201	114r	10	29	10	1853	1927	2049	2064	OPBCLD	joins open		visible
+201	114r	10	29	11	2049	1927	2164	2064	XOPD	joins open		visible
+201	114r	10	30	1	225	1990	419	2134	DBCLAR	joins open		visible
+201	114r	10	30	2	419	1990	590	2134	OPCCLD	joins open	21	visible
+201	114r	10	30	3	590	1990	749	2134	VPCCLC	joins open		visible
+201	114r	10	30	4	749	1990	866	2134	II2U	joins open		visible
+201	114r	10	30	5	866	1990	1069	2134	OBLAIU	joins open	22	visible
+201	114r	10	30	6	1069	1990	1221	2134	XOAIIU	joins open		visible
+201	114r	10	30	7	1221	1990	1343	2134	DPCLD	joins open		visible
+201	114r	10	30	8	1343	1990	1504	2134	OPAIR	joins open	25	visible
+201	114r	10	30	9	1504	1990	1677	2134	OVPCCLD	joins open		visible
+201	114r	10	30	10	1677	1990	1849	2134	XOAIUJ	joins open		visible
+201	114r	10	30	11	1849	1990	1928	2134	I3U	joins open		visible
+201	114r	10	30	12	1928	1990	2172	2134	OPCDRAhook	joins open		visible
+201	114r	10	31	1	198	2062	447	2172	R long AIRAIU	joins open		visible
+201	114r	10	31	2	447	2062	661	2172	BCCLAIIU	joins open		visible
+201	114r	10	31	3	661	2062	831	2172	OPAI2U	joins open		visible
+201	114r	10	31	4	831	2062	998	2172	OPCLD	joins open		visible
+201	114r	10	31	5	998	2062	1248	2172	XOPCCLAIU	joins open		visible
+201	114r	10	31	6	1248	2062	1426	2172	ORAIU	joins open	20	visible
+201	114r	10	ray8	1	145	2120	205	2275	open cut hub	joins open		visible
+201	114r	10	32	1	224	2116	482	2253	PBCCOLAI2U	joins open		visible
+201	114r	10	32	2	482	2116	649	2253	BAIIU	joins open		visible
+201	114r	10	32	3	649	2116	874	2253	XOPAI2U	joins open		visible
+201	114r	10	32	4	874	2116	1042	2253	OPAI2U	joins open	17	visible
+201	114r	10	32	5	1042	2116	1309	2253	OPAVPAIU	joins open	35	visible
+201	114r	10	32	6	1309	2116	1574	2253	OPBCCLAIU?spot	possible overlap or loss		uncertain
+201	114r	10	32	7	1574	2116	1746	2253	XOPBD?crease	possible overlap or loss		uncertain
+201	114r	10	32	8	1746	2116	1862	2253	BLD	joins open		visible
+201	114r	10	32	9	1862	2116	1987	2253	FLAIU	joins open		visible
+201	114r	10	32	10	1987	2116	2156	2253	XOPKAIR	joins open		visible
+201	114r	10	33	1	239	2181	362	2324	LAIU	joins open		visible
+201	114r	10	33	2	362	2181	637	2324	OPCCLAIIU	joins open	16	visible
+201	114r	10	33	3	637	2181	811	2324	RAIIUJ	joins open	16	visible
+201	114r	10	33	4	811	2181	963	2324	DPCCD	joins open		visible
+201	114r	10	33	5	963	2181	1087	2324	AIIU	joins open		visible
+201	114r	10	33	6	1087	2181	1335	2324	AVOKLAIIU	joins open		visible
+201	114r	10	33	7	1335	2181	1496	2324	BCLAV	joins open		visible
+201	114r	10	33	8	1496	2181	1760	2324	OLAUAIU?fold	possible overlap or loss		uncertain
+201	114r	10	33	9	1760	2181	2005	2324	BCOLAV	joins open	25	visible
+201	114r	10	33	10	2005	2181	2159	2324	BCLD	joins open		visible
+201	114r	10	34	1	1284	2243	1446	2335	DPAIIU	joins open		visible
+201	114r	10	34	2	1446	2243	1645	2335	OVPAIIU	joins open	16	visible
+201	114r	10	34	3	1645	2243	1776	2335	DPAIR?fold	possible overlap or loss		uncertain
+201	114r	10	34	4	1776	2243	1946	2335	BLAR	joins open		visible
+201	114r	10	34	5	1946	2243	2139	2335	AVPAhook	joins open		visible
+201	114r	10	ray9	1	145	2272	211	2447	red cut tail	joins open		visible
+201	114r	10	35	1	194	2280	383	2427	Tleft KBCOR	joins open		visible
+201	114r	10	35	2	383	2280	557	2427	AIROD	joins open		visible
+201	114r	10	35	3	557	2280	717	2427	HBCO	joins open	49	visible
+201	114r	10	35	4	717	2280	960	2427	XOPKBCD	joins open	25	visible
+201	114r	10	35	5	960	2280	1197	2427	HBCPAR	joins open	40	visible
+201	114r	10	35	6	1197	2280	1348	2427	OAR	joins open	35	visible
+201	114r	10	35	7	1348	2280	1528	2427	DPBCL	joins open	23	visible
+201	114r	10	35	8	1528	2280	1663	2427	VPCL	joins open		visible
+201	114r	10	35	9	1663	2280	1899	2427	DPBLAR?fold	possible overlap or loss	24	uncertain
+201	114r	10	35	10	1899	2280	2144	2427	OPAVPAR	joins open		visible
+201	114r	10	36	1	197	2356	435	2484	D long BCLAR	joins open		visible
+201	114r	10	36	2	435	2356	594	2484	AKPbarLD	joins open		visible
+201	114r	10	36	3	594	2356	854	2484	OPARAU	joins open	23	visible
+201	114r	10	36	4	854	2356	1127	2484	DPCOLAIIU	joins open	21	visible
+201	114r	10	36	5	1127	2356	1397	2484	XOCCLAIIU	joins open	28	visible
+201	114r	10	36	6	1397	2356	1699	2484	XOPAVRAIU	joins open		visible
+201	114r	10	36	7	1699	2356	1931	2484	OPBCLD	joins open	30	visible
+201	114r	10	36	8	1931	2356	2096	2484	XOPAR dot	joins open		visible
+201	114r	10	37	1	238	2412	358	2537	OLAR	joins open		visible
+201	114r	10	37	2	358	2412	549	2537	ORAIU	joins open		visible
+201	114r	10	37	3	549	2412	771	2537	OPHBCLD	joins open	30	visible
+201	114r	10	37	4	771	2412	986	2537	OPKAIU	joins open	25	visible
+201	114r	10	37	5	986	2412	1206	2537	DPDOVR	joins open		visible
+201	114r	10	37	6	1206	2412	1305	2537	OV	joins open	33	visible
+201	114r	10	37	7	1305	2412	1478	2537	PAI2UJ	joins open	25	visible
+201	114r	10	37	8	1478	2412	1705	2537	BCRAIU?fold	possible overlap or loss		uncertain
+201	114r	10	37	9	1705	2412	1915	2537	XOPAI2U	joins open	16	visible
+201	114r	10	37	10	1915	2412	2145	2537	BCLAIIU	joins open		visible
+201	114r	10	ray10	1	145	2496	188	2635	open clipped tips	joins open		visible
+201	114r	10	38	1	227	2481	386	2621	XOCCLD	joins open		visible
+201	114r	10	38	2	386	2481	630	2621	XOPKCCLD	joins open	24	visible
+201	114r	10	38	3	630	2481	780	2621	BCCD	joins open	27	visible
+201	114r	10	38	4	780	2481	942	2621	RAIU	joins open		visible
+201	114r	10	38	5	942	2481	1115	2621	ARAU	joins open	21	visible
+201	114r	10	38	6	1115	2481	1246	2621	AIIU	joins open	16	visible
+201	114r	10	38	7	1246	2481	1497	2621	OVBOCA	joins open		visible
+201	114r	10	39	1	218	2496	457	2664	POLAI2UJ	joins open		visible
+201	114r	10	39	2	457	2496	850	2664	BCOVPBCLAI2U	joins open	18	visible
+201	114r	10	39	3	850	2496	1013	2664	LAIIU	joins open	23	visible
+201	114r	10	39	4	1013	2496	1156	2664	OPFAR	joins open		visible
+201	114r	10	39	5	1156	2496	1393	2664	XOCCLAIU	joins open	22	visible
+201	114r	10	39	6	1393	2496	1706	2664	DBOOCLAI?orange	possible overlap or loss	17	uncertain
+201	114r	10	39	7	1706	2496	1934	2664	OTBCLD	joins open	36	visible
+201	114r	10	39	8	1934	2496	2192	2664	FXPBCAR	joins open	25	visible
+201	114r	10	40	1	235	2573	406	2734	DPCCLD	joins open		visible
+201	114r	10	40	2	406	2573	590	2734	XOPFCD	joins open	19	visible
+201	114r	10	40	3	590	2573	830	2734	XOCLAIU	joins open	24	visible
+201	114r	10	40	4	830	2573	1087	2734	XOPFBCLD	joins open		visible
+201	114r	10	40	5	1087	2573	1248	2734	PCLDJ	joins open		visible
+201	114r	10	40	6	1248	2573	1478	2734	XOPCCLD	joins open		visible
+201	114r	10	40	7	1478	2573	1650	2734	XOPAIR	joins open		visible
+201	114r	10	40	8	1650	2573	1838	2734	OPCCR	joins open	33	visible
+201	114r	10	40	9	1838	2573	1992	2734	BOR	joins open		visible
+201	114r	10	40	10	1992	2573	2197	2734	OPBLD	joins open		visible
+201	114r	10	ray11	1	145	2680	195	2813	red cut hub tail	joins open		visible
+201	114r	10	41	1	244	2630	504	2816	OHBCDLAIU	joins open		visible
+201	114r	10	41	2	504	2630	695	2816	HBCCOLD	joins open	17	visible
+201	114r	10	41	3	695	2630	847	2816	XOPD	joins open		visible
+201	114r	10	41	4	847	2630	1162	2816	KBCCDPKAIU	joins open	16	visible
+201	114r	10	41	5	1162	2630	1384	2816	XOPKAIU	joins open	14	visible
+201	114r	10	41	6	1384	2630	1609	2816	XOPCCLD	joins open	17	visible
+201	114r	10	41	7	1609	2630	1895	2816	OXOPAIIU	joins open		visible
+201	114r	10	41	8	1895	2630	2200	2816	OKXOCCORAIU	joins open	31	visible
+201	114r	10	42	1	204	2740	452	2897	T long left OCLAIR	joins open		visible
+201	114r	10	42	2	452	2740	633	2897	XOPOV	joins open	24	visible
+201	114r	10	42	3	633	2740	866	2897	XOLAIIU	joins open	23	visible
+201	114r	10	42	4	866	2740	1061	2897	OPKFAIU	joins open	26	visible
+201	114r	10	42	5	1061	2740	1271	2897	XOPKAR	joins open		visible
+201	114r	10	42	6	1271	2740	1483	2897	XOPBCD	joins open		visible
+201	114r	10	42	7	1483	2740	1686	2897	XOPAIIU	joins open		visible
+201	114r	10	42	8	1686	2740	1856	2897	BCOTD?ridge	possible overlap or loss		uncertain
+201	114r	10	42	9	1856	2740	2055	2897	XOTAIU	joins open		visible
+201	114r	10	42	10	2055	2740	2218	2897	BCALD	joins open		visible
+201	114r	10	43	1	210	2810	433	2961	DBCCLD	joins open		visible
+201	114r	10	43	2	433	2810	670	2961	XOM?OLAI2U	possible overlap or loss		uncertain
+201	114r	10	43	3	670	2810	891	2961	LAIRAV	joins open		visible
+201	114r	10	43	4	891	2810	1060	2961	FBCLAV?ridge	possible overlap or loss		uncertain
+201	114r	10	43	5	1060	2810	1343	2961	BCORARAV	joins open	33	visible
+201	114r	10	43	6	1343	2810	1515	2961	PCLD	joins open		visible
+201	114r	10	43	7	1515	2810	1738	2961	XOPBLD	joins open		visible
+201	114r	10	43	8	1738	2810	1904	2961	XOPAR?fold	possible overlap or loss		uncertain
+201	114r	10	43	9	1904	2810	2148	2961	BCOLAIU	joins open		visible

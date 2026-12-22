@@ -1,0 +1,17 @@
+scan	mode	n	condition	cups	rings	actual	any	tail	total
+139	index	5	all	11	3	0	60	364	364
+139	index	5	shared	11	3	0	37	364	364
+139	index	7	all	11	3	0	4	364	364
+139	index	7	known adjacent	11	3	0	1	66	66
+139	trial	5	all	11	3	0	60	364	364
+139	trial	5	shared	11	3	0	37	364	364
+139	trial	7	all	11	3	0	4	364	364
+139	trial	7	known adjacent	11	3	0	1	66	66
+150	index	5	all	11	4	3	404	65	1365
+150	index	5	shared	11	4	2	203	45	1365
+150	index	7	all	11	4	1	65	65	1365
+150	index	7	known adjacent	11	4	1	23	23	286
+150	trial	5	all	11	4	3	404	65	1365
+150	trial	5	shared	11	4	2	203	45	1365
+150	trial	7	all	11	4	1	65	65	1365
+150	trial	7	known adjacent	11	4	1	23	23	286

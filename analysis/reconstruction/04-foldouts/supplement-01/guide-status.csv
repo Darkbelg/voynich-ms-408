@@ -1,0 +1,864 @@
+scan,panel,sequence,section,hint_x,hint_y,search_left,search_right,near_dark_x,near_dark_y,status,point_status,new_rows
+135,75r,1,left1-01,510,376,380,720,510,376,guide only,both footprints here,3 731
+135,75r,2,left1-02,510,436,380,720,495,436,guide only,both footprints here,5 737
+135,75r,3,left1-03,510,492,380,720,510,492,guide only,both footprints here,9 741
+135,75r,4,left1-04,510,552,380,720,510,552,guide only,both footprints here,12 747
+135,75r,5,left1-05,510,612,380,720,512,612,guide only,both footprints here,189 1095
+135,75r,6,left1-06,510,664,380,720,513,665,guide only,both footprints here,193 1100
+135,75r,7,left1-07,510,724,380,720,510,727,guide only,both footprints here,199 1105
+135,75r,8,left1-08,510,784,380,720,519,786,guide only,both footprints here,204 1111
+135,75r,9,left1-09,510,840,380,720,512,840,guide only,both footprints here,208 1118
+135,75r,10,left1-10,510,892,380,720,518,898,guide only,both footprints here,213 1123
+135,75r,11,left2-01,550,952,380,970,552,952,guide only,only 01,511
+135,75r,12,left2-02,550,1012,380,970,548,1012,guide only,both footprints here,516 1427
+135,75r,13,left2-03,550,1076,380,970,548,1076,guide only,both footprints here,522 1435
+135,75r,14,left2-04,550,1132,380,970,550,1132,guide only,both footprints here,522 528 1445
+135,75r,15,left3-01,575,1188,365,1150,594,1189,guide only,only 02,1451
+135,75r,16,left3-02,575,1248,365,1150,575,1248,guide only,no new footprint here,
+135,75r,17,left3-03,575,1308,365,1150,570,1307,guide only,no new footprint here,
+135,75r,18,left3-04,575,1376,365,1150,575,1376,guide only,no new footprint here,
+135,75r,19,left3-05,575,1432,365,1150,579,1432,guide only,no new footprint here,
+135,75r,20,left3-06,575,1492,365,1150,587,1492,guide only,no new footprint here,
+135,75r,21,left3-07,575,1548,365,1150,570,1543,guide only,no new footprint here,
+135,75r,22,left3-08,575,1604,365,1150,586,1604,guide only,no new footprint here / previous footprint,
+135,75r,23,left3-09,575,1664,365,1150,562,1664,guide only,no new footprint here / previous footprint,
+135,75r,24,left3-10,575,1732,365,1150,577,1733,guide only,no new footprint here,
+135,75r,25,left3-11,575,1800,365,1150,579,1800,guide only,no new footprint here,
+135,75r,26,left3-12,575,1872,365,1150,574,1872,guide only,no new footprint here,
+135,75r,27,right1-01,1940,416,1420,2510,1937,416,guide only,no new footprint here / previous footprint,
+135,75r,28,right1-02,1940,480,1420,2510,1948,485,guide only,no new footprint here,
+135,75r,29,right1-03,1940,540,1420,2510,1941,540,guide only,no new footprint here,
+135,75r,30,right1-04,1940,592,1420,2510,1940,592,guide only,no new footprint here,
+135,75r,31,right1-05,1940,644,1420,2510,1940,644,guide only,no new footprint here,
+135,75r,32,right1-06,1940,704,1420,2510,1921,706,guide only,no new footprint here,
+135,75r,33,right1-07,1940,764,1420,2510,1963,764,guide only,no new footprint here,
+135,75r,34,right1-08,1940,820,1420,2510,1940,825,guide only,no new footprint here,
+135,75r,35,right1-09,1940,876,1420,2510,1941,877,guide only,no new footprint here,
+135,75r,36,right1-10,1940,932,1420,2510,1940,932,guide only,no new footprint here,
+135,75r,37,right1-11,1940,984,1420,2510,1957,985,guide only,no new footprint here,
+135,75r,38,right1-12,1940,1044,1420,2510,1933,1044,guide only,no new footprint here,
+135,75r,39,right1-13,1940,1104,1420,2510,1933,1104,guide only,no new footprint here,
+135,75r,40,right1-14,1940,1160,1420,2510,1943,1164,guide only,no new footprint here,
+135,75r,41,right1-15,1940,1220,1420,2510,1959,1217,guide only,no new footprint here,
+135,75r,42,right2-01,2140,1284,1800,2510,2161,1284,guide only,no new footprint here,
+135,75r,43,right2-02,2140,1348,1800,2510,2138,1346,guide only,no new footprint here,
+135,75r,44,right2-03,2140,1416,1800,2510,2138,1416,guide only,no new footprint here,
+135,75r,45,right2-04,2140,1480,1800,2510,2140,1480,guide only,no new footprint here,
+135,75r,46,right2-05,2140,1528,1800,2510,2137,1528,guide only,no new footprint here,
+135,75r,47,right2-06,2140,1596,1800,2510,2155,1599,guide only,no new footprint here,
+135,75r,48,right2-07,2140,1652,1800,2510,2140,1655,guide only,no new footprint here,
+135,75r,49,right2-08,2140,1704,1800,2510,2148,1708,guide only,no new footprint here,
+135,75r,50,right2-09,2140,1768,1800,2510,2140,1768,guide only,no new footprint here,
+135,75r,51,right2-10,2140,1820,1800,2510,2140,1820,guide only,no new footprint here,
+135,75r,52,bridge-01,850,1980,370,2460,859,1981,guide only,no new footprint here,
+135,75r,53,bridge-02,850,2044,370,2460,864,2047,guide only,no new footprint here,
+135,75r,54,bridge-03,850,2104,370,2460,849,2104,guide only,no new footprint here,
+135,75r,55,bridge-04,850,2164,370,2460,865,2164,guide only,no new footprint here,
+135,75r,56,bridge-05,850,2224,370,2460,838,2226,guide only,no new footprint here,
+135,75r,57,lower1-01,850,2316,390,1960,871,2317,guide only,no new footprint here,
+135,75r,58,lower1-02,850,2380,390,1960,851,2381,guide only,no new footprint here,
+135,75r,59,lower1-03,850,2448,390,1960,850,2448,guide only,no new footprint here,
+135,75r,60,lower1-04,850,2512,390,1960,860,2513,guide only,no new footprint here,
+135,75r,61,lower1-05,850,2572,390,1960,861,2573,guide only,no new footprint here,
+135,75r,62,lower1-06,850,2632,390,1960,848,2630,guide only,no new footprint here,
+135,75r,63,lower1-07,850,2704,390,1960,850,2704,guide only,no new footprint here,
+135,75r,64,lower1-08,850,2772,390,1960,848,2771,guide only,no new footprint here,
+135,75r,65,lower1-09,850,2836,390,1960,850,2838,guide only,no new footprint here / previous footprint,
+135,75r,66,lower1-10,850,2908,390,1960,852,2908,guide only,no new footprint here,
+135,75r,67,lower1-11,850,2972,390,1960,821,2977,guide only,both footprints here,415 1275
+135,75r,68,lower2-01,910,3036,360,2380,910,3039,guide only,both footprints here,388 405 1263
+135,75r,69,lower2-02,910,3100,360,2380,910,3100,guide only,both footprints here,87 388 1249 1263
+135,75r,70,lower2-03,910,3160,360,2380,922,3156,guide only,both footprints here,87 388 1249
+135,75r,71,lower2-04,910,3220,360,2380,906,3223,guide only,both footprints here,87 106 872 893
+136,75v,1,left-01,880,424,500,1530,881,424,guide only,no new footprint here / previous footprint,
+136,75v,2,left-02,880,496,500,1530,880,496,guide only,no new footprint here,
+136,75v,3,left-03,880,548,500,1530,880,548,guide only,no new footprint here,
+136,75v,4,left-04,880,600,500,1530,877,600,guide only,no new footprint here,
+136,75v,5,left-05,880,656,500,1530,885,656,guide only,no new footprint here,
+136,75v,6,left-06,880,716,500,1530,870,716,guide only,no new footprint here,
+136,75v,7,left-07,880,764,500,1530,882,764,guide only,no new footprint here,
+136,75v,8,left-08,880,808,500,1530,869,807,guide only,no new footprint here,
+136,75v,9,left-09,880,864,500,1530,873,864,guide only,no new footprint here,
+136,75v,10,left-10,880,916,500,1530,877,916,guide only,no new footprint here,
+136,75v,11,left-11,880,980,500,1530,852,980,guide only,no new footprint here,
+136,75v,12,right-01,1990,420,1600,2550,1990,420,guide only,both footprints here,17 711
+136,75v,13,right-02,1990,476,1600,2550,1993,476,guide only,both footprints here,25 724
+136,75v,14,right-03,1990,528,1600,2550,1986,528,guide only,both footprints here,219 1057
+136,75v,15,right-04,1990,588,1600,2550,1990,588,guide only,both footprints here,219 227 1069
+136,75v,16,right-05,1990,644,1600,2550,1995,645,guide only,both footprints here,227 234 1078
+136,75v,17,right-06,1990,704,1600,2550,1985,704,guide only,both footprints here,243 1087
+136,75v,18,right-07,1990,772,1600,2550,1972,778,guide only,both footprints here,538 1377
+136,75v,19,right-08,1990,824,1600,2550,1995,824,guide only,both footprints here,547 1388
+136,75v,20,right-09,1990,884,1600,2550,2034,886,guide only,both footprints here,548 557 1399
+136,75v,21,right-10,1990,940,1600,2550,1993,940,guide only,both footprints here,557 567 1399
+136,75v,22,right-11,1990,1012,1600,2550,2010,1013,guide only,both footprints here,567 577 1410 1416
+136,75v,23,below-01,835,1956,435,2550,839,1956,guide only,no new footprint here,
+136,75v,24,below-02,835,2020,435,2550,832,2020,guide only,no new footprint here,
+136,75v,25,below-03,835,2080,435,2550,835,2080,guide only,no new footprint here,
+136,75v,26,below-04,835,2140,435,2550,835,2140,guide only,no new footprint here,
+136,75v,27,below-05,835,2204,435,2550,835,2204,guide only,no new footprint here,
+136,75v,28,below-06,835,2296,435,2550,827,2297,guide only,no new footprint here,
+136,75v,29,below-07,835,2352,435,2550,837,2353,guide only,no new footprint here,
+136,75v,30,below-08,835,2408,435,2550,839,2408,guide only,no new footprint here,
+136,75v,31,below-09,835,2468,435,2550,823,2468,guide only,no new footprint here,
+136,75v,32,below-10,835,2528,435,2550,835,2528,guide only,no new footprint here,
+136,75v,33,below-11,835,2576,435,2550,817,2576,guide only,no new footprint here,
+136,75v,34,below-12,835,2640,435,2550,831,2640,guide only,no new footprint here,
+136,75v,35,leftfoot-01,605,2728,490,1090,618,2729,guide only,no new footprint here,
+136,75v,36,leftfoot-02,605,2820,490,1090,612,2820,guide only,no new footprint here,
+136,75v,37,leftfoot-03,605,2948,490,1090,600,2948,guide only,no new footprint here,
+136,75v,38,leftfoot-04,605,3012,490,1090,605,3012,guide only,no new footprint here,
+136,75v,39,leftfoot-05,605,3060,490,1090,608,3061,guide only,no new footprint here / previous footprint,
+136,75v,40,leftfoot-06,605,3116,490,1090,593,3116,guide only,no new footprint here / previous footprint,
+136,75v,41,leftfoot-07,605,3180,490,1090,601,3180,guide only,no new footprint here / previous footprint,
+136,75v,42,leftfoot-08,605,3232,490,1090,605,3232,guide only,no new footprint here,
+136,75v,43,rightfoot-01,2090,2700,1470,2550,2100,2700,guide only,no new footprint here,
+136,75v,44,rightfoot-02,2090,2752,1470,2550,2096,2752,guide only,no new footprint here,
+136,75v,45,rightfoot-03,2090,2804,1470,2550,2095,2801,guide only,no new footprint here,
+136,75v,46,rightfoot-04,2090,2856,1470,2550,2101,2857,guide only,no new footprint here,
+136,75v,47,rightfoot-05,2090,2912,1470,2550,2104,2912,guide only,no new footprint here,
+136,75v,48,rightfoot-06,2090,2972,1470,2550,2094,2973,guide only,both footprints here,433 441 1209
+136,75v,49,rightfoot-07,2090,3020,1470,2550,2090,3027,guide only,both footprints here,433 441 1219
+136,75v,50,rightfoot-08,2090,3076,1470,2550,2090,3076,guide only,both footprints here,426 433 1219 1228
+136,75v,51,rightfoot-09,2090,3144,1470,2550,2121,3148,guide only,only 01,426
+136,75v,52,rightfoot-10,2090,3208,1470,2550,2074,3208,guide only,both footprints here,119 127 829 840
+136,75v,53,rightfoot-11,2090,3288,1470,2550,2090,3288,guide only,both footprints here,136 137 848 849
+137,76r,1,top-01,900,300,285,2370,900,300,guide only,no new footprint here,
+137,76r,2,top-02,900,380,285,2370,898,380,guide only,no new footprint here,
+137,76r,3,top-03,900,452,285,2370,898,461,guide only,no new footprint here,
+137,76r,4,top-04,900,500,285,2370,900,500,guide only,no new footprint here,
+137,76r,5,top-05,900,552,285,2370,898,552,guide only,no new footprint here,
+137,76r,6,top-06,900,608,285,2370,899,608,guide only,no new footprint here,
+137,76r,7,top-07,900,664,285,2370,897,665,guide only,no new footprint here,
+137,76r,8,top-08,900,716,285,2370,875,715,guide only,no new footprint here,
+137,76r,9,top-09,900,780,285,2370,897,780,guide only,no new footprint here,
+137,76r,10,top-10,900,840,285,2370,891,841,guide only,no new footprint here,
+137,76r,11,top-11,900,892,285,2370,900,896,guide only,no new footprint here,
+137,76r,12,top-12,900,948,285,2370,897,948,guide only,no new footprint here,
+137,76r,13,top-13,900,996,285,2370,900,1000,guide only,no new footprint here,
+137,76r,14,top-14,900,1056,285,2370,902,1056,guide only,no new footprint here,
+137,76r,15,top-15,900,1108,285,2370,891,1108,guide only,no new footprint here,
+137,76r,16,top-16,900,1156,285,2370,900,1156,guide only,no new footprint here,
+137,76r,17,top-17,900,1212,285,2370,899,1212,guide only,no new footprint here,
+137,76r,18,top-18,900,1268,285,2370,900,1268,guide only,no new footprint here,
+137,76r,19,top-19,900,1316,285,2370,889,1319,guide only,no new footprint here,
+137,76r,20,top-20,900,1376,285,2370,900,1376,guide only,no new footprint here,
+137,76r,21,top-21,900,1428,285,2370,901,1428,guide only,no new footprint here,
+137,76r,22,top-22,900,1480,285,2370,900,1480,guide only,no new footprint here,
+137,76r,23,top-23,900,1536,285,2370,900,1536,guide only,no new footprint here,
+137,76r,24,top-24,900,1592,285,2370,909,1592,guide only,no new footprint here,
+137,76r,25,top-25,900,1652,285,2370,921,1652,guide only,no new footprint here,
+137,76r,26,top-26,900,1696,285,2370,903,1695,guide only,no new footprint here,
+137,76r,27,top-27,900,1748,285,2370,900,1748,guide only,no new footprint here,
+137,76r,28,top-28,900,1800,285,2370,900,1800,guide only,no new footprint here,
+137,76r,29,top-29,900,1848,285,2370,907,1848,guide only,no new footprint here,
+137,76r,30,middle-01,900,1940,285,2370,904,1940,guide only,both footprints here,38 690
+137,76r,31,middle-02,900,1992,285,2370,900,1992,guide only,both footprints here,254 987
+137,76r,32,middle-03,900,2052,285,2370,900,2052,guide only,both footprints here,273 1009
+137,76r,33,middle-04,900,2108,285,2370,910,2107,guide only,both footprints here,273 288 1031 1045
+137,76r,34,middle-05,900,2156,285,2370,896,2156,guide only,both footprints here,305 584 1045
+137,76r,35,middle-06,900,2232,285,2370,898,2232,guide only,both footprints here,584 606 1336
+137,76r,36,middle-07,900,2288,285,2370,923,2288,guide only,both footprints here,584 606 1362
+137,76r,37,middle-08,900,2348,285,2370,940,2350,guide only,only 01,606
+137,76r,38,middle-09,900,2412,285,2370,872,2412,guide only,no new footprint here,
+137,76r,39,middle-10,900,2476,285,2370,896,2474,guide only,no new footprint here,
+137,76r,40,middle-11,900,2532,285,2370,888,2534,guide only,no new footprint here,
+137,76r,41,middle-12,900,2600,285,2370,924,2601,guide only,no new footprint here,
+137,76r,42,bottom-01,890,2664,265,2360,909,2664,guide only,no new footprint here,
+137,76r,43,bottom-02,890,2728,265,2360,891,2728,guide only,no new footprint here,
+137,76r,44,bottom-03,890,2796,265,2360,890,2796,guide only,both footprints here,467 1180
+137,76r,45,bottom-04,890,2860,265,2360,889,2860,guide only,both footprints here,450 467 1198
+137,76r,46,bottom-05,890,2924,265,2360,888,2924,guide only,both footprints here,144 803
+137,76r,47,bottom-06,890,2992,265,2360,888,2992,guide only,both footprints here,161 815
+138,76v,1,top-01,1160,364,610,2180,1162,366,guide only,no new footprint here / previous footprint,
+138,76v,2,top-02,1160,428,610,2180,1175,428,guide only,no new footprint here,
+138,76v,3,top-03,1160,496,610,2180,1167,487,guide only,no new footprint here,
+138,76v,4,top-04,1160,552,610,2180,1160,552,guide only,no new footprint here,
+138,76v,5,top-05,1160,620,610,2180,1160,620,guide only,no new footprint here,
+138,76v,6,top-06,1160,680,610,2180,1156,680,guide only,no new footprint here,
+138,76v,7,top-07,1160,744,610,2180,1167,744,guide only,no new footprint here,
+138,76v,8,top-08,1160,804,610,2180,1166,807,guide only,no new footprint here,
+138,76v,9,top-09,1160,876,610,2180,1160,876,guide only,no new footprint here,
+138,76v,10,second-01,1220,976,710,2680,1208,976,guide only,both footprints here,318 914
+138,76v,11,second-02,1220,1040,710,2680,1245,1038,guide only,both footprints here,319 335 933
+138,76v,12,second-03,1220,1096,710,2680,1212,1095,guide only,both footprints here,335 352 933 950 951
+138,76v,13,second-04,1220,1156,710,2680,1216,1156,guide only,both footprints here,352 371 950 968
+138,76v,14,second-05,1220,1220,710,2680,1188,1222,guide only,both footprints here,59 78 371 654
+138,76v,15,second-06,1220,1276,710,2680,1220,1280,guide only,both footprints here,78 665
+138,76v,16,third-01,1190,1436,720,2680,1184,1435,guide only,no new footprint here,
+138,76v,17,third-02,1190,1496,720,2680,1181,1496,guide only,no new footprint here,
+138,76v,18,third-03,1190,1556,720,2680,1190,1556,guide only,no new footprint here,
+138,76v,19,third-04,1190,1608,720,2680,1184,1608,guide only,no new footprint here,
+138,76v,20,third-05,1190,1668,720,2680,1199,1670,guide only,no new footprint here,
+138,76v,21,third-06,1190,1736,720,2680,1196,1736,guide only,no new footprint here,
+138,76v,22,third-07,1190,1792,720,2680,1188,1792,guide only,no new footprint here,
+138,76v,23,third-08,1190,1848,720,2680,1193,1848,guide only,no new footprint here,
+138,76v,24,third-09,1190,1908,720,2680,1190,1908,guide only,no new footprint here,
+138,76v,25,fourth-01,1200,2064,745,2680,1200,2064,guide only,no new footprint here,
+138,76v,26,fourth-02,1200,2128,745,2680,1222,2127,guide only,no new footprint here,
+138,76v,27,fourth-03,1200,2180,745,2680,1201,2180,guide only,no new footprint here,
+138,76v,28,fourth-04,1200,2248,745,2680,1202,2242,guide only,no new footprint here,
+138,76v,29,fourth-05,1200,2312,745,2680,1199,2312,guide only,no new footprint here,
+138,76v,30,fourth-06,1200,2376,745,2680,1204,2382,guide only,no new footprint here,
+138,76v,31,fourth-07,1200,2440,745,2680,1218,2438,guide only,no new footprint here,
+138,76v,32,fourth-08,1200,2508,745,2680,1175,2508,guide only,no new footprint here,
+138,76v,33,fourth-09,1200,2572,745,2680,1206,2572,guide only,only 01,481
+138,76v,34,fifth-01,1300,2664,860,2710,1300,2664,guide only,both footprints here,482 1139
+138,76v,35,fifth-02,1300,2720,860,2710,1292,2720,guide only,both footprints here,498 1163
+138,76v,36,fifth-03,1300,2788,860,2710,1331,2788,guide only,both footprints here,619 1295
+138,76v,37,fifth-04,1300,2848,860,2710,1323,2849,guide only,no new footprint here / previous footprint,
+138,76v,38,fifth-05,1300,2904,860,2710,1297,2900,guide only,no new footprint here / previous footprint,
+138,76v,39,fifth-06,1300,2964,860,2710,1304,2964,guide only,only 01 / previous footprint,167
+138,76v,40,fifth-07,1300,3016,860,2710,1302,3016,guide only,both footprints here,167 765
+138,76v,41,fifth-08,1300,3076,860,2710,1300,3076,guide only,both footprints here,167 181 781
+141,78r,1,high-01,740,504,320,1800,725,505,guide only,both footprints here,1462 2618
+141,78r,2,high-02,740,568,320,1800,740,568,guide only,both footprints here,1469 2623
+141,78r,3,high-03,740,636,320,1800,739,636,guide only,only 04,2623
+141,78r,4,high-04,740,692,320,1800,732,690,guide only,no new footprint here,
+141,78r,5,high-05,740,756,320,1800,740,756,guide only,no new footprint here,
+141,78r,6,high-06,740,824,320,1800,733,824,guide only,no new footprint here,
+141,78r,7,high-07,740,888,320,1800,740,888,guide only,no new footprint here,
+141,78r,8,high-08,740,956,320,1800,740,956,guide only,no new footprint here,
+141,78r,9,high-09,740,1012,320,1800,740,1012,guide only,no new footprint here,
+141,78r,10,high-10,740,1072,320,1800,741,1072,guide only,no new footprint here,
+141,78r,11,high-11,740,1144,320,1800,740,1143,guide only,no new footprint here,
+141,78r,12,high-12,740,1212,320,1800,745,1212,guide only,no new footprint here,
+141,78r,13,high-13,740,1280,320,1800,740,1280,guide only,no new footprint here,
+141,78r,14,side-01,720,1348,320,1290,711,1348,guide only,both footprints here,2013 3055
+141,78r,15,side-02,720,1412,320,1290,720,1415,guide only,both footprints here,2013 3055
+141,78r,16,side-03,720,1476,320,1290,720,1476,guide only,both footprints here,2023 3055 3061
+141,78r,17,side-04,720,1544,320,1290,685,1544,guide only,both footprints here,2022 2030 3069
+141,78r,18,side-05,720,1604,320,1290,700,1604,guide only,both footprints here,2263 3203
+141,78r,19,side-06,720,1668,320,1290,757,1670,guide only,both footprints here,2263 2273 3203 3209
+141,78r,20,side-07,720,1740,320,1290,727,1741,guide only,both footprints here / previous footprint,2273 2282 3209 3216
+141,78r,21,side-08,720,1804,320,1290,703,1804,guide only,both footprints here / previous footprint,2282 2292 3216
+141,78r,22,side-09,720,1880,320,1290,712,1879,guide only,no new footprint here,
+141,78r,23,side-10,720,1948,320,1290,720,1948,guide only,no new footprint here,
+141,78r,24,side-11,720,2020,320,1290,718,2020,guide only,no new footprint here,
+141,78r,25,side-12,720,2072,320,1290,722,2072,guide only,no new footprint here,
+141,78r,26,below-01,780,2136,320,2000,780,2136,guide only,no new footprint here,
+141,78r,27,below-02,780,2196,320,2000,776,2200,guide only,no new footprint here,
+141,78r,28,below-03,780,2264,320,2000,785,2264,guide only,no new footprint here,
+141,78r,29,below-04,780,2328,320,2000,780,2328,guide only,no new footprint here,
+141,78r,30,below-05,780,2392,320,2000,780,2392,guide only,no new footprint here,
+141,78r,31,below-06,780,2452,320,2000,780,2452,guide only,no new footprint here,
+141,78r,32,below-07,780,2516,320,2000,785,2516,guide only,no new footprint here,
+141,78r,33,below-08,780,2584,320,2000,801,2582,guide only,no new footprint here,
+141,78r,34,below-09,780,2648,320,2000,780,2656,guide only,only 04,2879
+141,78r,35,low-01,695,2720,320,1360,691,2719,guide only,both footprints here,1796 2886
+141,78r,36,low-02,695,2788,320,1360,695,2788,guide only,both footprints here,1804 2893
+141,78r,37,low-03,695,2856,320,1360,701,2860,guide only,both footprints here / previous footprint,1813 2899
+141,78r,38,low-04,695,2920,320,1360,703,2920,guide only,both footprints here,1613 2725 2899
+141,78r,39,low-05,695,2992,320,1360,695,2992,guide only,both footprints here,1613 1624 1633 2732 2739
+141,78r,40,low-06,695,3076,320,1360,692,3076,guide only,both footprints here,1633 2739
+141,78r,41,low-07,695,3148,320,1360,693,3148,guide only,both footprints here,1642 2745
+142,78v,1,top-01,1510,416,930,2630,1481,412,guide only,no new footprint here / previous footprint,
+142,78v,2,top-02,1510,504,930,2630,1485,504,guide only,no new footprint here / previous footprint,
+142,78v,3,top-03,1510,568,930,2630,1509,568,guide only,no new footprint here,
+142,78v,4,top-04,1510,628,930,2630,1489,628,guide only,no new footprint here,
+142,78v,5,top-05,1510,688,930,2630,1525,688,guide only,no new footprint here,
+142,78v,6,top-06,1510,752,930,2630,1510,752,guide only,no new footprint here,
+142,78v,7,top-07,1510,808,930,2630,1512,809,guide only,no new footprint here,
+142,78v,8,top-08,1510,860,930,2630,1510,860,guide only,no new footprint here,
+142,78v,9,top-09,1510,908,930,2630,1502,911,guide only,no new footprint here,
+142,78v,10,top-10,1510,964,930,2630,1508,964,guide only,no new footprint here,
+142,78v,11,top-11,1510,1012,930,2630,1487,1015,guide only,no new footprint here,
+142,78v,12,top-12,1510,1068,930,2630,1513,1068,guide only,no new footprint here,
+142,78v,13,top-13,1510,1124,930,2630,1497,1117,guide only,no new footprint here,
+142,78v,14,top-14,1510,1184,930,2630,1503,1183,guide only,no new footprint here,
+142,78v,15,top-15,1510,1232,930,2630,1517,1232,guide only,no new footprint here,
+142,78v,16,top-16,1510,1288,930,2630,1499,1287,guide only,no new footprint here,
+142,78v,17,top-17,1510,1336,930,2630,1513,1335,guide only,no new footprint here / previous footprint,
+142,78v,18,top-18,1510,1388,930,2630,1511,1388,guide only,both footprints here / previous footprint,1492 2609
+142,78v,19,top-19,1510,1444,930,2630,1516,1444,guide only,both footprints here,1478 1492 2596 2609
+142,78v,20,low-01,1400,2232,940,2640,1391,2238,guide only,both footprints here,1825 2861
+142,78v,21,low-02,1400,2292,940,2640,1384,2297,guide only,both footprints here,1824 1825 1840 2861 2874 3032
+142,78v,22,low-03,1400,2348,940,2640,1387,2348,guide only,both footprints here,1840 2039 2874 3032
+142,78v,23,low-04,1400,2400,940,2640,1406,2400,guide only,both footprints here,2055 3042
+142,78v,24,low-05,1400,2456,940,2640,1416,2459,guide only,both footprints here,2055 3042
+142,78v,25,low-06,1400,2508,940,2640,1388,2507,guide only,both footprints here,2303 2318 3176 3186
+142,78v,26,low-07,1400,2556,940,2640,1400,2556,guide only,both footprints here,2319 3186 3196
+142,78v,27,low-08,1400,2612,940,2640,1410,2612,guide only,both footprints here,2336 3196
+142,78v,28,low-09,1400,2668,940,2640,1402,2668,guide only,only 04,3196
+142,78v,29,low-10,1400,2732,940,2640,1386,2732,guide only,no new footprint here / previous footprint,
+142,78v,30,low-11,1400,2792,940,2640,1391,2797,guide only,no new footprint here,
+142,78v,31,low-12,1400,2852,940,2640,1412,2852,guide only,no new footprint here,
+142,78v,32,low-13,1400,2912,940,2640,1423,2914,guide only,both footprints here,1651 2710
+142,78v,33,low-14,1400,2984,940,2640,1390,2983,guide only,both footprints here,1665 2719
+143,79r,1,first-01,825,348,420,2210,825,348,guide only,no new footprint here / previous footprint,
+143,79r,2,first-02,825,428,420,2210,809,428,guide only,no new footprint here / previous footprint,
+143,79r,3,first-03,825,476,420,2210,819,476,guide only,no new footprint here,
+143,79r,4,first-04,825,532,420,2210,825,532,guide only,no new footprint here,
+143,79r,5,first-05,825,592,420,2210,825,592,guide only,no new footprint here,
+143,79r,6,first-06,825,648,420,2210,818,643,guide only,no new footprint here,
+143,79r,7,first-07,825,700,420,2210,825,700,guide only,no new footprint here,
+143,79r,8,first-08,825,756,420,2210,836,756,guide only,no new footprint here,
+143,79r,9,first-09,825,812,420,2210,825,812,guide only,no new footprint here,
+143,79r,10,first-10,825,868,420,2210,825,868,guide only,no new footprint here,
+143,79r,11,first-11,825,924,420,2210,828,924,guide only,both footprints here,1503 2580
+143,79r,12,first-12,825,976,420,2210,825,976,guide only,both footprints here,1519 2588
+143,79r,13,second-01,812,1072,395,2240,812,1072,guide only,no new footprint here,
+143,79r,14,second-02,812,1128,395,2240,811,1129,guide only,no new footprint here,
+143,79r,15,second-03,812,1176,395,2240,809,1182,guide only,no new footprint here,
+143,79r,16,second-04,812,1240,395,2240,812,1240,guide only,no new footprint here,
+143,79r,17,second-05,812,1292,395,2240,812,1292,guide only,no new footprint here,
+143,79r,18,second-06,812,1352,395,2240,811,1358,guide only,no new footprint here,
+143,79r,19,second-07,812,1412,395,2240,814,1416,guide only,no new footprint here,
+143,79r,20,second-08,812,1476,395,2240,832,1486,guide only,no new footprint here,
+143,79r,21,third-01,819,1564,398,2180,817,1564,guide only,no new footprint here,
+143,79r,22,third-02,819,1628,398,2180,810,1631,guide only,no new footprint here,
+143,79r,23,third-03,819,1696,398,2180,819,1698,guide only,no new footprint here,
+143,79r,24,third-04,819,1748,398,2180,817,1748,guide only,no new footprint here,
+143,79r,25,third-05,819,1808,398,2180,817,1808,guide only,no new footprint here,
+143,79r,26,third-06,819,1884,398,2180,803,1884,guide only,no new footprint here,
+143,79r,27,third-07,819,1940,398,2180,821,1940,guide only,no new footprint here,
+143,79r,28,third-08,819,2000,398,2180,811,2000,guide only,no new footprint here,
+143,79r,29,third-09,819,2060,398,2180,819,2060,guide only,no new footprint here,
+143,79r,30,third-10,819,2124,398,2180,822,2124,guide only,no new footprint here,
+143,79r,31,fourth-01,780,2212,400,2060,785,2212,guide only,both footprints here,1857 2837
+143,79r,32,fourth-02,780,2268,400,2060,780,2268,guide only,both footprints here,1857 1874 2837 2848
+143,79r,33,fourth-03,780,2332,400,2060,781,2332,guide only,both footprints here,2352 3158
+143,79r,34,fourth-04,780,2392,400,2060,776,2394,guide only,both footprints here,2352 2370 3158 3165
+143,79r,35,fourth-05,780,2488,400,2060,781,2492,guide only,both footprints here,2073 3011
+143,79r,36,fourth-06,780,2544,400,2060,738,2544,guide only,both footprints here,2073 2089 3011 3023
+143,79r,37,fourth-07,780,2616,400,2060,803,2618,guide only,no new footprint here,
+143,79r,38,fourth-08,780,2684,400,2060,745,2686,guide only,no new footprint here,
+143,79r,39,foot-01,772,2760,385,2060,802,2760,guide only,no new footprint here,
+143,79r,40,foot-02,772,2828,385,2060,772,2828,guide only,no new footprint here,
+143,79r,41,foot-03,772,2892,385,2060,771,2892,guide only,no new footprint here,
+143,79r,42,foot-04,772,2948,385,2060,772,2948,guide only,no new footprint here,
+143,79r,43,foot-05,772,3004,385,2060,772,3004,guide only,both footprints here,1676 2694
+143,79r,44,foot-06,772,3056,385,2060,746,3055,guide only,both footprints here,1675 1691 2694 2699
+144,79v,1,top-01,1530,396,1010,2540,1524,395,guide only,no new footprint here / previous footprint,
+144,79v,2,top-02,1530,460,1010,2540,1533,460,guide only,no new footprint here,
+144,79v,3,top-03,1530,520,1010,2540,1525,520,guide only,no new footprint here,
+144,79v,4,top-04,1530,572,1010,2540,1521,568,guide only,no new footprint here,
+144,79v,5,top-05,1530,640,1010,2540,1501,640,guide only,no new footprint here,
+144,79v,6,top-06,1530,696,1010,2540,1508,691,guide only,no new footprint here,
+144,79v,7,top-07,1530,752,1010,2540,1530,752,guide only,no new footprint here,
+144,79v,8,top-08,1530,808,1010,2540,1530,808,guide only,no new footprint here,
+144,79v,9,top-09,1530,876,1010,2540,1527,872,guide only,no new footprint here,
+144,79v,10,top-10,1530,944,1010,2540,1515,944,guide only,no new footprint here,
+144,79v,11,top-11,1530,1000,1010,2540,1529,999,guide only,no new footprint here,
+144,79v,12,long-01,1490,1092,925,2575,1485,1095,guide only,no new footprint here,
+144,79v,13,long-02,1490,1152,925,2575,1491,1152,guide only,no new footprint here,
+144,79v,14,long-03,1490,1208,925,2575,1492,1208,guide only,no new footprint here,
+144,79v,15,long-04,1490,1272,925,2575,1490,1272,guide only,no new footprint here,
+144,79v,16,long-05,1490,1328,925,2575,1491,1329,guide only,no new footprint here,
+144,79v,17,long-06,1490,1388,925,2575,1496,1389,guide only,no new footprint here,
+144,79v,18,long-07,1490,1448,925,2575,1496,1448,guide only,no new footprint here,
+144,79v,19,long-08,1490,1500,925,2575,1471,1503,guide only,no new footprint here,
+144,79v,20,long-09,1490,1556,925,2575,1469,1556,guide only,no new footprint here,
+144,79v,21,long-10,1490,1616,925,2575,1482,1616,guide only,no new footprint here,
+144,79v,22,long-11,1490,1672,925,2575,1490,1672,guide only,no new footprint here / previous footprint,
+144,79v,23,long-12,1490,1736,925,2575,1490,1736,guide only,no new footprint here,
+144,79v,24,long-13,1490,1796,925,2575,1489,1796,guide only,no new footprint here,
+144,79v,25,long-14,1490,1860,925,2575,1495,1860,guide only,no new footprint here,
+144,79v,26,long-15,1490,1928,925,2575,1491,1928,guide only,both footprints here,1533 2555
+144,79v,27,long-16,1490,1988,925,2575,1488,1988,guide only,both footprints here,1548 2565
+144,79v,28,lower-01,1380,2076,919,2580,1390,2077,guide only,both footprints here,1892 2813
+144,79v,29,lower-02,1380,2152,919,2580,1383,2152,guide only,both footprints here,1911 2826
+144,79v,30,lower-03,1380,2204,919,2580,1417,2202,guide only,both footprints here,2105 2826 2979
+144,79v,31,lower-04,1380,2272,919,2580,1367,2273,guide only,both footprints here,2121 2990
+144,79v,32,lower-05,1380,2328,919,2580,1385,2328,guide only,both footprints here,2121 2137 2990 2999
+144,79v,33,lower-06,1380,2436,919,2580,1392,2437,guide only,both footprints here,2387 3134
+144,79v,34,lower-07,1380,2492,919,2580,1390,2493,guide only,both footprints here,2387 2405 3146
+144,79v,35,lower-08,1380,2552,919,2580,1361,2560,guide only,both footprints here,2404 3146
+144,79v,36,lower-09,1380,2608,919,2580,1328,2610,guide only,no new footprint here,
+144,79v,37,lower-10,1380,2660,919,2580,1397,2659,guide only,no new footprint here,
+144,79v,38,lower-11,1380,2728,919,2580,1380,2728,guide only,no new footprint here,
+144,79v,39,lower-12,1380,2780,919,2580,1405,2785,guide only,no new footprint here / previous footprint,
+144,79v,40,lower-13,1380,2844,919,2580,1354,2848,guide only,no new footprint here / previous footprint,
+144,79v,41,lower-14,1380,2904,919,2580,1391,2904,guide only,no new footprint here / previous footprint,
+144,79v,42,lower-15,1380,2976,919,2580,1369,2977,guide only,both footprints here,1701 2683
+144,79v,43,lower-16,1380,3040,919,2580,1380,3040,guide only,both footprints here,1719 2672
+145,80r,1,top-01,775,548,210,2220,780,548,guide only,no new footprint here / previous footprint,
+145,80r,2,top-02,775,608,210,2220,774,608,guide only,no new footprint here,
+145,80r,3,top-03,775,664,210,2220,775,664,guide only,no new footprint here,
+145,80r,4,top-04,775,724,210,2220,775,724,guide only,no new footprint here,
+145,80r,5,top-05,775,776,210,2220,769,781,guide only,no new footprint here,
+145,80r,6,top-06,775,840,210,2220,758,840,guide only,no new footprint here,
+145,80r,7,top-07,775,896,210,2220,758,895,guide only,no new footprint here,
+145,80r,8,top-08,775,940,210,2220,818,941,guide only,no new footprint here,
+145,80r,9,top-09,775,996,210,2220,782,996,guide only,no new footprint here,
+145,80r,10,top-10,775,1044,210,2220,760,1042,guide only,no new footprint here,
+145,80r,11,top-11,775,1096,210,2220,776,1094,guide only,no new footprint here,
+145,80r,12,top-12,775,1148,210,2220,765,1147,guide only,no new footprint here,
+145,80r,13,top-13,775,1192,210,2220,760,1192,guide only,no new footprint here,
+145,80r,14,top-14,775,1248,210,2220,771,1247,guide only,no new footprint here,
+145,80r,15,top-15,775,1296,210,2220,775,1296,guide only,no new footprint here,
+145,80r,16,top-16,775,1348,210,2220,794,1349,guide only,no new footprint here,
+145,80r,17,top-17,775,1400,210,2220,775,1400,guide only,no new footprint here,
+145,80r,18,top-18,775,1452,210,2220,775,1452,guide only,no new footprint here,
+145,80r,19,side-01,850,1516,390,1950,850,1514,guide only,no new footprint here / previous footprint,
+145,80r,20,side-02,850,1564,390,1950,850,1563,guide only,no new footprint here / previous footprint,
+145,80r,21,side-03,850,1620,390,1950,859,1620,guide only,no new footprint here,
+145,80r,22,side-04,850,1684,390,1950,850,1684,guide only,both footprints here,1558 2532 2544
+145,80r,23,side-05,850,1736,390,1950,846,1736,guide only,both footprints here,1572 2544
+145,80r,24,middle-01,785,1928,215,2220,791,1930,guide only,both footprints here,1930 1950 2785 2800
+145,80r,25,middle-02,785,1984,215,2220,785,1984,guide only,both footprints here,1930 1950 2153 2800 2932
+145,80r,26,middle-03,785,2036,215,2220,789,2036,guide only,both footprints here,2153 2174 2932 2946
+145,80r,27,middle-04,785,2092,215,2220,785,2092,guide only,both footprints here,2153 2174 2198 2946 2960
+145,80r,28,middle-05,785,2152,215,2220,790,2152,guide only,both footprints here,2198 2219 2960 2969
+145,80r,29,middle-06,785,2212,215,2220,785,2212,guide only,both footprints here,2219 2969
+145,80r,30,low-01,990,2300,485,2120,988,2300,guide only,both footprints here,2425 3111
+145,80r,31,low-02,990,2360,485,2120,992,2360,guide only,both footprints here,2445 3123
+145,80r,32,low-03,990,2420,485,2120,990,2420,guide only,both footprints here,2445 3123
+145,80r,33,low-04,990,2492,485,2120,990,2492,guide only,no new footprint here,
+145,80r,34,low-05,990,2556,485,2120,1015,2556,guide only,no new footprint here,
+145,80r,35,low-06,990,2620,485,2120,990,2620,guide only,no new footprint here,
+145,80r,36,low-07,990,2676,485,2120,998,2680,guide only,no new footprint here,
+145,80r,37,bottom-01,912,2768,295,2190,922,2767,guide only,no new footprint here,
+145,80r,38,bottom-02,912,2824,295,2190,912,2824,guide only,no new footprint here,
+145,80r,39,bottom-03,912,2892,295,2190,913,2892,guide only,no new footprint here / previous footprint,
+145,80r,40,bottom-04,912,2944,295,2190,909,2944,guide only,no new footprint here,
+145,80r,41,bottom-05,912,2996,295,2190,912,2996,guide only,no new footprint here,
+145,80r,42,bottom-06,912,3064,295,2190,912,3064,guide only,both footprints here,1734 2653
+145,80r,43,bottom-07,912,3128,295,2190,914,3128,guide only,both footprints here,1753 2663
+146,80v,1,first-01,1370,412,918,2570,1370,412,guide only,no new footprint here / previous footprint,
+146,80v,2,first-02,1370,476,918,2570,1374,476,guide only,no new footprint here / previous footprint,
+146,80v,3,first-03,1370,532,918,2570,1370,532,guide only,no new footprint here / previous footprint,
+146,80v,4,first-04,1370,584,918,2570,1351,584,guide only,no new footprint here,
+146,80v,5,first-05,1370,652,918,2570,1370,652,guide only,no new footprint here,
+146,80v,6,first-06,1370,712,918,2570,1355,710,guide only,no new footprint here,
+146,80v,7,first-07,1370,756,918,2570,1374,759,guide only,no new footprint here,
+146,80v,8,first-08,1370,812,918,2570,1383,812,guide only,no new footprint here,
+146,80v,9,first-09,1370,872,918,2570,1369,866,guide only,no new footprint here,
+146,80v,10,first-10,1370,940,918,2570,1378,941,guide only,no new footprint here,
+146,80v,11,first-11,1370,1000,918,2570,1370,1000,guide only,no new footprint here,
+146,80v,12,first-12,1370,1056,918,2570,1370,1056,guide only,no new footprint here,
+146,80v,13,first-13,1370,1116,918,2570,1377,1116,guide only,no new footprint here,
+146,80v,14,first-14,1370,1172,918,2570,1346,1172,guide only,no new footprint here,
+146,80v,15,first-15,1370,1236,918,2570,1373,1236,guide only,no new footprint here,
+146,80v,16,first-16,1370,1288,918,2570,1370,1288,guide only,no new footprint here,
+146,80v,17,first-17,1370,1356,918,2570,1349,1353,guide only,no new footprint here,
+146,80v,18,first-18,1370,1412,918,2570,1373,1412,guide only,both footprints here,1587 2508
+146,80v,19,first-19,1370,1464,918,2570,1385,1463,guide only,both footprints here,1604 2508 2518
+146,80v,20,second-01,1330,1572,880,2570,1319,1572,guide only,no new footprint here,
+146,80v,21,second-02,1330,1632,880,2570,1329,1632,guide only,no new footprint here,
+146,80v,22,second-03,1330,1692,880,2570,1321,1694,guide only,no new footprint here / previous footprint,
+146,80v,23,second-04,1330,1752,880,2570,1335,1752,guide only,no new footprint here,
+146,80v,24,second-05,1330,1852,880,2570,1330,1852,guide only,both footprints here,1970 2759
+146,80v,25,second-06,1330,1908,880,2570,1330,1908,guide only,both footprints here,1970 1986 2759 2773
+146,80v,26,second-07,1330,1976,880,2570,1330,1976,guide only,both footprints here,1986 2234 2773 2910
+146,80v,27,second-08,1330,2032,880,2570,1330,2032,guide only,both footprints here,2251 2910 2917
+146,80v,28,third-01,1300,2108,790,2520,1309,2108,guide only,both footprints here,2463 3081
+146,80v,29,third-02,1300,2168,790,2520,1281,2167,guide only,both footprints here,2463 2482 3081 3098
+146,80v,30,third-03,1300,2216,790,2520,1314,2213,guide only,both footprints here,2483 3097
+146,80v,31,third-04,1300,2284,790,2520,1303,2284,guide only,no new footprint here,
+146,80v,32,third-05,1300,2340,790,2520,1291,2339,guide only,no new footprint here,
+146,80v,33,third-06,1300,2400,790,2520,1300,2400,guide only,no new footprint here,
+146,80v,34,third-07,1300,2456,790,2520,1313,2456,guide only,no new footprint here,
+146,80v,35,third-08,1300,2528,790,2520,1298,2528,guide only,no new footprint here,
+146,80v,36,third-09,1300,2584,790,2520,1299,2584,guide only,no new footprint here,
+146,80v,37,third-10,1300,2632,790,2520,1307,2636,guide only,no new footprint here,
+146,80v,38,third-11,1300,2688,790,2520,1301,2689,guide only,no new footprint here,
+146,80v,39,foot-01,1290,2748,775,2440,1292,2749,guide only,no new footprint here,
+146,80v,40,foot-02,1290,2808,775,2440,1281,2807,guide only,no new footprint here,
+146,80v,41,foot-03,1290,2884,775,2440,1286,2884,guide only,no new footprint here,
+146,80v,42,foot-04,1290,2940,775,2440,1284,2938,guide only,no new footprint here,
+146,80v,43,foot-05,1290,3000,775,2440,1309,3000,guide only,only 03,1766
+146,80v,44,foot-06,1290,3056,775,2440,1283,3057,guide only,both footprints here,1766 1780 2638
+146,80v,45,foot-07,1290,3116,775,2440,1280,3115,guide only,both footprints here,1780 2638
+149,82r,1,left-01,634,444,255,1060,634,444,guide only,both footprints here,3229 4407
+149,82r,2,left-02,634,500,255,1060,633,498,guide only,both footprints here,3237 4417
+149,82r,3,left-03,634,548,255,1060,635,548,guide only,both footprints here,3237 3247 4417 4426
+149,82r,4,left-04,634,612,255,1060,614,612,guide only,both footprints here,3247 3622 4426 4801
+149,82r,5,left-05,634,676,255,1060,610,676,guide only,both footprints here,3622 3630 4801 4809
+149,82r,6,left-06,634,736,255,1060,658,737,guide only,both footprints here,3631 3639 4808 4818
+149,82r,7,left-07,634,792,255,1060,604,792,guide only,both footprints here,3639 3649 4818 5241 5242
+149,82r,8,left-08,634,852,255,1060,634,852,guide only,both footprints here,3650 3658 5241 5256
+149,82r,9,left-09,634,920,255,1060,628,920,guide only,both footprints here,3658 3668 5256 5270
+149,82r,10,right-01,1550,480,1170,2010,1548,480,guide only,no new footprint here / previous footprint,
+149,82r,11,right-02,1550,528,1170,2010,1549,522,guide only,no new footprint here / previous footprint,
+149,82r,12,right-03,1550,588,1170,2010,1548,588,guide only,no new footprint here,
+149,82r,13,right-04,1550,644,1170,2010,1529,645,guide only,no new footprint here,
+149,82r,14,right-05,1550,704,1170,2010,1542,704,guide only,no new footprint here,
+149,82r,15,right-06,1550,772,1170,2010,1556,772,guide only,only 06,5233
+149,82r,16,right-07,1550,824,1170,2010,1551,822,guide only,both footprints here,4070 5233 5248
+149,82r,17,right-08,1550,884,1170,2010,1550,884,guide only,both footprints here,4070 4078 5233 5248 5261
+149,82r,18,right-09,1550,956,1170,2010,1550,956,guide only,both footprints here,4078 4086 5248 5261 5283
+149,82r,19,right-10,1550,1004,1170,2010,1550,1004,guide only,both footprints here,4078 4086 5261 5283
+149,82r,20,centre-01,800,1268,295,2130,797,1268,guide only,both footprints here,3854 5018
+149,82r,21,centre-02,800,1316,295,2130,807,1318,guide only,both footprints here,3854 3871 5018 5036
+149,82r,22,centre-03,800,1372,295,2130,801,1372,guide only,both footprints here,3871 5036
+149,82r,23,centre-04,800,1428,295,2130,794,1425,guide only,no new footprint here,
+149,82r,24,centre-05,800,1500,295,2130,801,1500,guide only,no new footprint here,
+149,82r,25,centre-06,800,1564,295,2130,802,1564,guide only,no new footprint here,
+149,82r,26,centre-07,800,1628,295,2130,786,1622,guide only,no new footprint here,
+149,82r,27,centre-08,800,1672,295,2130,800,1672,guide only,no new footprint here,
+149,82r,28,low-01,795,1772,270,2170,794,1772,guide only,no new footprint here,
+149,82r,29,low-02,795,1840,270,2170,795,1840,guide only,no new footprint here,
+149,82r,30,low-03,795,1900,270,2170,800,1900,guide only,no new footprint here,
+149,82r,31,low-04,795,1960,270,2170,798,1960,guide only,no new footprint here,
+149,82r,32,low-05,795,2024,270,2170,795,2024,guide only,no new footprint here,
+149,82r,33,low-06,795,2084,270,2170,792,2084,guide only,no new footprint here,
+149,82r,34,low-07,795,2144,270,2170,792,2144,guide only,no new footprint here,
+149,82r,35,low-08,795,2208,270,2170,795,2208,guide only,no new footprint here,
+149,82r,36,low-09,795,2264,270,2170,793,2264,guide only,no new footprint here,
+149,82r,37,low-10,795,2324,270,2170,793,2324,guide only,no new footprint here,
+149,82r,38,low-11,795,2368,270,2170,808,2377,guide only,no new footprint here,
+149,82r,39,low-12,795,2416,270,2170,803,2416,guide only,no new footprint here,
+149,82r,40,low-13,795,2476,270,2170,788,2473,guide only,only 05,3428
+149,82r,41,low-14,795,2540,270,2170,795,2540,guide only,both footprints here,3428 3448 4626
+150,82v,1,top-01,1470,668,850,2630,1477,678,guide only,both footprints here / previous footprint,3681 3700 4771
+150,82v,2,top-02,1470,720,850,2630,1470,718,guide only,only 05,3700
+150,82v,3,top-03,1470,776,850,2630,1481,776,guide only,only 05,3700
+150,82v,4,top-04,1470,840,850,2630,1454,840,guide only,no new footprint here,
+150,82v,5,top-05,1470,896,850,2630,1470,896,guide only,no new footprint here,
+150,82v,6,top-06,1470,940,850,2630,1465,941,guide only,no new footprint here,
+150,82v,7,top-07,1470,992,850,2630,1476,998,guide only,no new footprint here,
+150,82v,8,top-08,1470,1044,850,2630,1434,1045,guide only,no new footprint here,
+150,82v,9,top-09,1470,1088,850,2630,1452,1088,guide only,no new footprint here,
+150,82v,10,top-10,1470,1140,850,2630,1470,1140,guide only,no new footprint here,
+150,82v,11,mid-01,1390,1212,885,2560,1401,1211,guide only,no new footprint here,
+150,82v,12,mid-02,1390,1268,885,2560,1390,1268,guide only,no new footprint here,
+150,82v,13,mid-03,1390,1316,885,2560,1393,1316,guide only,no new footprint here,
+150,82v,14,mid-04,1390,1372,885,2560,1390,1372,guide only,no new footprint here,
+150,82v,15,mid-05,1390,1424,885,2560,1391,1424,guide only,no new footprint here,
+150,82v,16,mid-06,1390,1468,885,2560,1375,1469,guide only,no new footprint here,
+150,82v,17,mid-07,1390,1524,885,2560,1368,1525,guide only,no new footprint here,
+150,82v,18,mid-08,1390,1568,885,2560,1398,1568,guide only,no new footprint here,
+150,82v,19,mid-09,1390,1624,885,2560,1393,1624,guide only,no new footprint here / previous footprint,
+150,82v,20,mid-10,1390,1676,885,2560,1401,1673,guide only,no new footprint here / previous footprint,
+150,82v,21,mid-11,1390,1744,885,2560,1382,1742,guide only,no new footprint here,
+150,82v,22,mid-12,1390,1792,885,2560,1390,1792,guide only,only 06,4987
+150,82v,23,mid-13,1390,1836,885,2560,1390,1836,guide only,only 06,4987
+150,82v,24,mid-14,1390,1892,885,2560,1390,1892,guide only,both footprints here,3888 5002
+150,82v,25,bottom-01,1300,1960,800,2580,1296,1960,guide only,both footprints here,3903 4093 5196 5226
+150,82v,26,bottom-02,1300,2012,800,2580,1300,2012,guide only,both footprints here,3903 4093 5196 5226
+150,82v,27,bottom-03,1300,2068,800,2580,1274,2069,guide only,both footprints here,4093 4108 5196 5212
+150,82v,28,bottom-04,1300,2132,800,2580,1302,2132,guide only,only 05,4109
+150,82v,29,bottom-05,1300,2184,800,2580,1307,2185,guide only,no new footprint here,
+150,82v,30,bottom-06,1300,2236,800,2580,1314,2228,guide only,no new footprint here,
+150,82v,31,bottom-07,1300,2300,800,2580,1255,2299,guide only,no new footprint here,
+150,82v,32,bottom-08,1300,2360,800,2580,1304,2352,guide only,no new footprint here,
+150,82v,33,bottom-09,1300,2416,800,2580,1287,2419,guide only,no new footprint here,
+150,82v,34,bottom-10,1300,2472,800,2580,1300,2472,guide only,both footprints here / previous footprint,3458 4581
+150,82v,35,bottom-11,1300,2548,800,2580,1299,2548,guide only,both footprints here / previous footprint,3458 3476 4581 4599
+150,82v,36,bottom-12,1300,2620,800,2580,1306,2620,guide only,no new footprint here / previous footprint,
+151,83r,1,upper-01,945,304,350,2260,952,304,guide only,no new footprint here,
+151,83r,2,upper-02,945,380,350,2260,945,380,guide only,no new footprint here,
+151,83r,3,upper-03,945,452,350,2260,947,452,guide only,no new footprint here,
+151,83r,4,upper-04,945,508,350,2260,945,508,guide only,no new footprint here,
+151,83r,5,upper-05,945,580,350,2260,944,580,guide only,no new footprint here,
+151,83r,6,upper-06,945,644,350,2260,945,644,guide only,no new footprint here,
+151,83r,7,upper-07,945,704,350,2260,939,704,guide only,both footprints here,3919 4960
+151,83r,8,upper-08,945,764,350,2260,944,764,guide only,both footprints here,3919 3940 4971
+151,83r,9,mid-01,875,856,350,2290,868,858,guide only,no new footprint here,
+151,83r,10,mid-02,875,912,350,2290,877,913,guide only,no new footprint here,
+151,83r,11,mid-03,875,976,350,2290,875,976,guide only,no new footprint here,
+151,83r,12,mid-04,875,1036,350,2290,869,1036,guide only,no new footprint here,
+151,83r,13,mid-05,875,1104,350,2290,882,1105,guide only,no new footprint here,
+151,83r,14,mid-06,875,1164,350,2290,869,1164,guide only,no new footprint here,
+151,83r,15,mid-07,875,1236,350,2290,876,1236,guide only,no new footprint here,
+151,83r,16,mid-08,875,1288,350,2290,879,1288,guide only,no new footprint here,
+151,83r,17,mid-09,875,1352,350,2290,875,1352,guide only,no new footprint here,
+151,83r,18,mid-10,875,1452,350,2290,875,1452,guide only,no new footprint here,
+151,83r,19,mid-11,875,1520,350,2290,875,1520,guide only,no new footprint here,
+151,83r,20,mid-12,875,1580,350,2290,875,1580,guide only,no new footprint here,
+151,83r,21,mid-13,875,1640,350,2290,842,1642,guide only,no new footprint here,
+151,83r,22,mid-14,875,1704,350,2290,874,1704,guide only,no new footprint here,
+151,83r,23,mid-15,875,1776,350,2290,907,1776,guide only,no new footprint here / previous footprint,
+151,83r,24,mid-16,875,1852,350,2290,872,1852,guide only,no new footprint here / previous footprint,
+151,83r,25,side-01,1690,1920,1120,2290,1695,1916,guide only,both footprints here,4128 4141 5153 5154
+151,83r,26,side-02,1690,1964,1120,2290,1695,1964,guide only,both footprints here,4128 4141 5153 5154 5166
+151,83r,27,side-03,1690,2020,1120,2290,1673,2023,guide only,both footprints here,4140 4152 5179
+151,83r,28,side-04,1690,2080,1120,2290,1695,2080,guide only,both footprints here,4152 5179
+151,83r,29,side-05,1690,2164,1120,2290,1701,2168,guide only,no new footprint here,
+151,83r,30,side-06,1690,2240,1120,2290,1690,2240,guide only,no new footprint here,
+151,83r,31,side-07,1690,2320,1120,2290,1690,2320,guide only,no new footprint here,
+151,83r,32,side-08,1690,2392,1120,2290,1696,2398,guide only,no new footprint here,
+151,83r,33,side-09,1690,2452,1120,2290,1694,2452,guide only,no new footprint here,
+151,83r,34,side-10,1690,2516,1120,2290,1686,2516,guide only,no new footprint here,
+151,83r,35,side-11,1690,2572,1120,2290,1688,2572,guide only,no new footprint here,
+151,83r,36,side-12,1690,2628,1120,2290,1687,2630,guide only,no new footprint here,
+151,83r,37,side-13,1690,2688,1120,2290,1690,2688,guide only,no new footprint here,
+151,83r,38,side-14,1690,2732,1120,2290,1692,2731,guide only,no new footprint here,
+151,83r,39,side-15,1690,2804,1120,2290,1690,2804,guide only,no new footprint here / previous footprint,
+151,83r,40,side-16,1690,2856,1120,2290,1690,2856,guide only,no new footprint here / previous footprint,
+151,83r,41,side-17,1690,2916,1120,2290,1673,2920,guide only,no new footprint here / previous footprint,
+151,83r,42,side-18,1690,2976,1120,2290,1700,2977,guide only,only 06,4545
+151,83r,43,side-19,1690,3028,1120,2290,1691,3028,guide only,both footprints here,3496 4545
+151,83r,44,side-20,1690,3096,1120,2290,1683,3098,guide only,both footprints here,3496 3505 4545 4555
+151,83r,45,side-21,1690,3160,1120,2290,1690,3160,guide only,both footprints here,3496 3505 4555 4563
+151,83r,46,foot-01,500,2912,145,1080,526,2912,guide only,both footprints here,3272 4371
+151,83r,47,foot-02,500,2984,145,1080,465,2983,guide only,only 05,3271 3279
+151,83r,48,foot-03,500,3052,145,1080,503,3053,guide only,both footprints here,3279 3716 3726 4751 4757
+151,83r,49,foot-04,500,3112,145,1080,496,3112,guide only,both footprints here,3716 3726 4751 4757
+152,83v,1,top-01,1210,352,730,2620,1208,351,guide only,both footprints here / previous footprint,3737 4721
+152,83v,2,top-02,1210,420,730,2620,1212,420,guide only,both footprints here,3737 3758 4721 4740
+152,83v,3,top-03,1210,480,730,2620,1206,478,guide only,both footprints here,3758 4740
+152,83v,4,top-04,1210,540,730,2620,1210,539,guide only,no new footprint here,
+152,83v,5,top-05,1210,584,730,2620,1205,585,guide only,no new footprint here,
+152,83v,6,top-06,1210,652,730,2620,1197,649,guide only,no new footprint here / previous footprint,
+152,83v,7,top-07,1210,704,730,2620,1210,704,guide only,no new footprint here / previous footprint,
+152,83v,8,top-08,1210,756,730,2620,1206,755,guide only,no new footprint here / previous footprint,
+152,83v,9,mid-01,1190,1452,615,2640,1185,1452,guide only,both footprints here,3954 4925
+152,83v,10,mid-02,1190,1520,615,2640,1190,1520,guide only,both footprints here,3974 4943
+152,83v,11,mid-03,1190,1576,615,2640,1189,1576,guide only,both footprints here,3974 4164 4184 4943 5122
+152,83v,12,mid-04,1190,1632,615,2640,1191,1632,guide only,both footprints here,4164 4184 5141
+152,83v,13,mid-05,1190,1692,615,2640,1190,1692,guide only,no new footprint here,
+152,83v,14,mid-06,1190,1764,615,2640,1187,1764,guide only,no new footprint here,
+152,83v,15,mid-07,1190,1832,615,2640,1190,1832,guide only,no new footprint here,
+152,83v,16,mid-08,1190,1884,615,2640,1190,1884,guide only,no new footprint here,
+152,83v,17,mid-09,1190,1960,615,2640,1190,1960,guide only,both footprints here,3289 4343
+152,83v,18,low-01,1060,2056,665,2070,1057,2056,guide only,both footprints here,3306 4361
+152,83v,19,low-02,1060,2120,665,2070,1061,2120,guide only,both footprints here,3306 4361
+152,83v,20,low-03,1060,2180,665,2070,1060,2180,guide only,no new footprint here,
+152,83v,21,low-04,1060,2240,665,2070,1055,2240,guide only,no new footprint here,
+152,83v,22,low-05,1060,2312,665,2070,1065,2312,guide only,no new footprint here,
+152,83v,23,low-06,1060,2376,665,2070,1045,2374,guide only,no new footprint here,
+152,83v,24,low-07,1060,2440,665,2070,1056,2441,guide only,no new footprint here,
+152,83v,25,low-08,1060,2500,665,2070,1047,2500,guide only,no new footprint here,
+152,83v,26,low-09,1060,2572,665,2070,1064,2572,guide only,no new footprint here,
+152,83v,27,low-10,1060,2632,665,2070,1054,2633,guide only,no new footprint here,
+152,83v,28,low-11,1060,2688,665,2070,1052,2689,guide only,both footprints here,3518 4529
+152,83v,29,low-12,1060,2744,665,2070,1060,2744,guide only,both footprints here,3518 4529
+152,83v,30,low-13,1060,2812,665,2070,1059,2812,guide only,both footprints here / previous footprint,3527 4529 4539
+152,83v,31,low-14,1060,2876,665,2070,1060,2876,guide only,both footprints here,3527 4539
+153,84r,1,top-01,797,900,220,2370,795,900,guide only,no new footprint here,
+153,84r,2,top-02,797,972,220,2370,797,972,guide only,no new footprint here,
+153,84r,3,top-03,797,1032,220,2370,830,1034,guide only,no new footprint here,
+153,84r,4,top-04,797,1096,220,2370,788,1096,guide only,no new footprint here,
+153,84r,5,top-05,797,1148,220,2370,802,1148,guide only,no new footprint here,
+153,84r,6,top-06,797,1204,220,2370,818,1205,guide only,no new footprint here,
+153,84r,7,top-07,797,1260,220,2370,791,1259,guide only,no new footprint here,
+153,84r,8,top-08,797,1316,220,2370,785,1315,guide only,no new footprint here,
+153,84r,9,top-09,797,1364,220,2370,784,1364,guide only,no new footprint here,
+153,84r,10,top-10,797,1416,220,2370,806,1417,guide only,no new footprint here,
+153,84r,11,top-11,797,1476,220,2370,798,1479,guide only,both footprints here,3781 4684 4685
+153,84r,12,top-12,797,1528,220,2370,796,1529,guide only,both footprints here,3781 4684 4685
+153,84r,13,top-13,797,1600,220,2370,786,1600,guide only,both footprints here,3781 3804 4701
+153,84r,14,mid-01,790,2112,233,2290,790,2112,guide only,both footprints here,3996 4017 4882 4905
+153,84r,15,mid-02,790,2172,233,2290,784,2172,guide only,both footprints here,4017 4204 4905 5079
+153,84r,16,mid-03,790,2224,233,2290,790,2222,guide only,both footprints here,4204 4227 5079 5103
+153,84r,17,mid-04,790,2288,233,2290,779,2290,guide only,both footprints here,4227 5079 5103
+153,84r,18,mid-05,790,2336,233,2290,824,2339,guide only,no new footprint here,
+153,84r,19,mid-06,790,2388,233,2290,789,2389,guide only,no new footprint here,
+153,84r,20,mid-07,790,2440,233,2290,787,2440,guide only,no new footprint here,
+153,84r,21,mid-08,790,2500,233,2290,792,2500,guide only,only 05,3327
+153,84r,22,mid-09,790,2556,233,2290,778,2558,guide only,only 05,3327 3343
+153,84r,23,low-01,1530,2616,1050,2300,1531,2617,guide only,both footprints here,3352 3365 4299 4320 4321
+153,84r,24,low-02,1530,2664,1050,2300,1532,2659,guide only,both footprints here,3365 4299 4320 4321
+153,84r,25,low-03,1530,2724,1050,2300,1548,2724,guide only,no new footprint here,
+153,84r,26,low-04,1530,2780,1050,2300,1518,2780,guide only,no new footprint here,
+153,84r,27,low-05,1530,2844,1050,2300,1520,2838,guide only,no new footprint here,
+153,84r,28,low-06,1530,2892,1050,2300,1530,2892,guide only,no new footprint here / previous footprint,
+153,84r,29,low-07,1530,2948,1050,2300,1537,2948,guide only,no new footprint here / previous footprint,
+153,84r,30,low-08,1530,3000,1050,2300,1530,3000,guide only,only 05,3540
+153,84r,31,low-09,1530,3060,1050,2300,1537,3048,guide only,both footprints here,3540 4491
+153,84r,32,low-10,1530,3116,1050,2300,1542,3116,guide only,both footprints here,3540 3552 4491 4505
+153,84r,33,low-11,1530,3164,1050,2300,1501,3165,guide only,both footprints here,3552 3564 4505 4517
+153,84r,34,low-12,1530,3220,1050,2300,1528,3220,guide only,both footprints here,3564 4517
+154,84v,1,top-01,1100,580,565,1840,1116,581,guide only,no new footprint here / previous footprint,
+154,84v,2,top-02,1100,632,565,1840,1098,632,guide only,both footprints here,3820 4639
+154,84v,3,top-03,1100,696,565,1840,1100,696,guide only,both footprints here,3820 3833 4652
+154,84v,4,top-04,1100,760,565,1840,1107,761,guide only,both footprints here,3844 4663
+154,84v,5,top-05,1100,816,565,1840,1098,815,guide only,both footprints here,3844 4663
+154,84v,6,top-06,1100,884,565,1840,1096,884,guide only,no new footprint here,
+154,84v,7,top-07,1100,936,565,1840,1105,936,guide only,no new footprint here,
+154,84v,8,top-08,1100,996,565,1840,1081,996,guide only,no new footprint here,
+154,84v,9,top-09,1100,1044,565,1840,1102,1042,guide only,no new footprint here,
+154,84v,10,mid-01,1110,1100,560,2520,1110,1100,guide only,only 05,3388
+154,84v,11,mid-02,1110,1160,560,2520,1093,1152,guide only,both footprints here,3388 3406 4287
+154,84v,12,mid-03,1110,1216,560,2520,1120,1216,guide only,both footprints here,3406 4287
+154,84v,13,mid-04,1110,1276,560,2520,1121,1271,guide only,no new footprint here,
+154,84v,14,mid-05,1110,1324,560,2520,1096,1324,guide only,no new footprint here,
+154,84v,15,mid-06,1110,1380,560,2520,1108,1380,guide only,no new footprint here,
+154,84v,16,mid-07,1110,1436,560,2520,1131,1436,guide only,no new footprint here,
+154,84v,17,mid-08,1110,1488,560,2520,1108,1491,guide only,no new footprint here,
+154,84v,18,mid-09,1110,1548,560,2520,1125,1548,guide only,no new footprint here,
+154,84v,19,mid-10,1110,1612,560,2520,1110,1612,guide only,no new footprint here / previous footprint,
+154,84v,20,mid-11,1110,1688,560,2520,1102,1689,guide only,no new footprint here,
+154,84v,21,mid-12,1110,1752,560,2520,1125,1750,guide only,no new footprint here,
+154,84v,22,mid-13,1110,1792,560,2520,1129,1793,guide only,no new footprint here,
+154,84v,23,side-01,990,1856,551,1700,997,1851,guide only,no new footprint here,
+154,84v,24,side-02,990,1912,551,1700,995,1908,guide only,only 06,5051
+154,84v,25,side-03,990,1976,551,1700,990,1977,guide only,both footprints here,4247 5051 5060
+154,84v,26,side-04,990,2024,551,1700,977,2022,guide only,both footprints here,4247 5060
+154,84v,27,side-05,990,2084,551,1700,990,2084,guide only,both footprints here,4258 4828
+154,84v,28,side-06,990,2152,551,1700,995,2152,guide only,both footprints here,4038 4840
+154,84v,29,side-07,990,2212,551,1700,989,2215,guide only,both footprints here,4047 4851
+154,84v,30,side-08,990,2268,551,1700,983,2268,guide only,both footprints here,4047 4058 4851 4863
+154,84v,31,side-09,990,2320,551,1700,990,2320,guide only,only 05,4058
+154,84v,32,side-10,990,2388,551,1700,984,2386,guide only,no new footprint here,
+154,84v,33,side-11,990,2444,551,1700,1006,2446,guide only,no new footprint here,
+154,84v,34,foot-01,1050,2488,545,2280,1050,2488,guide only,no new footprint here,
+154,84v,35,foot-02,1050,2548,545,2280,1056,2545,guide only,no new footprint here,
+154,84v,36,foot-03,1050,2604,545,2280,1053,2604,guide only,no new footprint here,
+154,84v,37,foot-04,1050,2664,545,2280,1064,2663,guide only,no new footprint here,
+154,84v,38,foot-05,1050,2724,545,2280,1056,2724,guide only,no new footprint here / previous footprint,
+154,84v,39,foot-06,1050,2776,545,2280,1048,2776,guide only,only 05 / previous footprint,3574
+154,84v,40,foot-07,1050,2828,545,2280,1062,2829,guide only,both footprints here,3575 4439 4457
+154,84v,41,foot-08,1050,2884,545,2280,1058,2884,guide only,both footprints here,3575 3605 4439 4457
+154,84v,42,foot-09,1050,2960,545,2280,1043,2959,guide only,both footprints here,3605 3613 4477
+155,85r1,1,high-01,902,472,270,2210,896,472,guide only,no new footprint here,
+155,85r1,2,high-02,902,532,270,2210,914,527,guide only,no new footprint here,
+155,85r1,3,high-03,902,592,270,2210,909,593,guide only,no new footprint here,
+155,85r1,4,high-04,902,644,270,2210,916,641,guide only,no new footprint here,
+155,85r1,5,high-05,902,712,270,2210,923,703,guide only,no new footprint here,
+155,85r1,6,high-06,902,768,270,2210,914,775,guide only,only 07,5290
+155,85r1,7,high-07,902,824,270,2210,898,824,guide only,both footprints here,5290 6641
+155,85r1,8,high-08,902,904,270,2210,906,903,guide only,both footprints here,5300 6657
+155,85r1,9,high-09,902,960,270,2210,911,958,guide only,both footprints here,5684 6924
+155,85r1,10,high-10,902,1016,270,2210,931,1016,guide only,both footprints here,5704 6924 6938
+155,85r1,11,high-11,902,1068,270,2210,872,1075,guide only,both footprints here,5726 6944
+155,85r1,12,high-12,902,1144,270,2210,865,1156,guide only,both footprints here,5900 7142
+155,85r1,13,high-13,902,1200,270,2210,912,1204,guide only,both footprints here,5901 5922 7157
+155,85r1,14,high-14,902,1260,270,2210,876,1257,guide only,both footprints here,5922 6234 7157
+155,85r1,15,high-15,902,1312,270,2210,904,1310,guide only,both footprints here,6234 6254 7300
+155,85r1,16,high-16,902,1372,270,2210,877,1371,guide only,both footprints here,6254 7314 7329
+155,85r1,17,high-17,902,1428,270,2210,903,1422,guide only,both footprints here,6273 7329 7333
+155,85r1,18,lower-01,866,1560,247,2250,871,1560,guide only,no new footprint here,
+155,85r1,19,lower-02,866,1616,247,2250,850,1617,guide only,no new footprint here,
+155,85r1,20,lower-03,866,1680,247,2250,901,1673,guide only,no new footprint here,
+155,85r1,21,lower-04,866,1752,247,2250,838,1753,guide only,no new footprint here,
+155,85r1,22,lower-05,866,1800,247,2250,870,1800,guide only,no new footprint here,
+155,85r1,23,lower-06,866,1848,247,2250,864,1848,guide only,no new footprint here,
+155,85r1,24,lower-07,866,1920,247,2250,866,1920,guide only,no new footprint here,
+155,85r1,25,lower-08,866,1988,247,2250,878,1990,guide only,no new footprint here,
+155,85r1,26,lower-09,866,2060,247,2250,828,2063,guide only,no new footprint here,
+155,85r1,27,lower-10,866,2108,247,2250,863,2108,guide only,no new footprint here,
+155,85r1,28,lower-11,866,2172,247,2250,858,2172,guide only,no new footprint here / previous footprint,
+155,85r1,29,lower-12,866,2244,247,2250,863,2244,guide only,no new footprint here / previous footprint,
+155,85r1,30,lower-13,866,2308,247,2250,862,2308,guide only,no new footprint here / previous footprint,
+155,85r1,31,lower-14,866,2372,247,2250,865,2372,guide only,no new footprint here,
+155,85r1,32,lower-15,866,2472,247,2250,878,2473,guide only,no new footprint here,
+155,85r1,33,lower-16,866,2532,247,2250,874,2534,guide only,no new footprint here,
+155,85r1,34,lower-17,866,2600,247,2250,866,2600,guide only,no new footprint here,
+155,85r1,35,lower-18,866,2660,247,2250,868,2659,guide only,both footprints here,5500 6797
+155,85r1,36,lower-19,866,2732,247,2250,849,2732,guide only,both footprints here,5515 6786
+156,85r2,1,wedge-01,1930,860,1310,2300,1921,852,guide only,both footprints here,5322 6609
+156,85r2,2,wedge-02,1930,932,1310,2300,1920,928,guide only,both footprints here,5329 6618
+156,85r2,3,wedge-03,1930,1000,1310,2300,1928,993,guide only,both footprints here,5336 6626
+156,85r2,4,wedge-04,1930,1092,1310,2300,1933,1092,guide only,both footprints here,5342 6632
+156,85r2,5,wedge-05,1930,1160,1310,2300,1914,1158,guide only,both footprints here,5345 6637
+156,85r2,6,inverted-01,1840,2480,1330,2320,1832,2482,guide only,both footprints here,5939 7099 7104 7111
+156,85r2,7,inverted-02,1840,2544,1330,2320,1841,2546,guide only,only 08,7104
+156,85r2,8,inverted-03,1840,2616,1330,2320,1849,2623,guide only,both footprints here / previous footprint,5964 7116
+156,85r2,9,inverted-04,1840,2672,1330,2320,1840,2672,guide only,both footprints here / previous footprint,5964 5973 7116 7121
+156,85r2,10,inverted-05,1840,2736,1330,2320,1840,2736,guide only,both footprints here,5980 7121 7127
+156,86v4,1,below-01,3930,2848,3170,5230,3936,2853,guide only,no new footprint here / previous footprint,
+156,86v4,2,below-02,3930,2916,3170,5230,3930,2916,guide only,no new footprint here,
+156,86v4,3,below-03,3930,2976,3170,5230,3934,2976,guide only,no new footprint here / previous footprint,
+156,86v4,4,below-04,3930,3016,3170,5230,3906,3014,guide only,no new footprint here,
+156,86v4,5,below-05,3930,3068,3170,5230,3927,3072,guide only,only 07,6349
+156,86v6,1,upper-01,6170,480,5500,7510,6164,480,guide only,no new footprint here,
+156,86v6,2,upper-02,6170,540,5500,7510,6168,540,guide only,no new footprint here,
+156,86v6,3,upper-03,6170,608,5500,7510,6165,607,guide only,no new footprint here,
+156,86v6,4,upper-04,6170,664,5500,7510,6170,664,guide only,no new footprint here,
+156,86v6,5,upper-05,6170,720,5500,7510,6174,719,guide only,no new footprint here,
+156,86v6,6,upper-06,6170,784,5500,7510,6170,784,guide only,no new footprint here,
+156,86v6,7,upper-07,6170,836,5500,7510,6166,836,guide only,no new footprint here,
+156,86v6,8,upper-08,6170,896,5500,7510,6189,891,guide only,no new footprint here,
+156,86v6,9,upper-09,6170,948,5500,7510,6147,947,guide only,no new footprint here,
+156,86v6,10,upper-10,6170,992,5500,7510,6170,992,guide only,no new footprint here,
+156,86v6,11,upper-11,6170,1040,5500,7510,6163,1041,guide only,no new footprint here,
+156,86v6,12,upper-12,6170,1096,5500,7510,6174,1096,guide only,both footprints here,5385 6560
+156,86v6,13,second-01,6170,1196,5500,7510,6161,1197,guide only,both footprints here,5397 6576
+156,86v6,14,second-02,6170,1264,5500,7510,6170,1264,guide only,both footprints here,5789 6860 6875
+156,86v6,15,second-03,6170,1312,5500,7510,6169,1312,guide only,both footprints here,5811 6875
+156,86v6,16,second-04,6170,1376,5500,7510,6161,1376,guide only,both footprints here,6023 6044 7033 7046
+156,86v6,17,second-05,6170,1432,5500,7510,6169,1432,guide only,both footprints here,6044 6065 7046
+156,86v6,18,second-06,6170,1492,5500,7510,6169,1492,guide only,both footprints here,6065 7061
+156,86v6,19,second-07,6170,1548,5500,7510,6150,1547,guide only,both footprints here,6086 7070
+156,86v6,20,third-01,6170,1644,5500,7510,6176,1644,guide only,both footprints here / previous footprint,6360 6384 7224 7241
+156,86v6,21,third-02,6170,1696,5500,7510,6166,1696,guide only,both footprints here / previous footprint,6384 7241
+156,86v6,22,third-03,6170,1756,5500,7510,6170,1756,guide only,no new footprint here,
+156,86v6,23,third-04,6170,1812,5500,7510,6166,1812,guide only,no new footprint here,
+156,86v6,24,third-05,6170,1872,5500,7510,6170,1872,guide only,no new footprint here,
+156,86v6,25,third-06,6170,1924,5500,7510,6170,1924,guide only,no new footprint here,
+156,86v6,26,third-07,6170,1976,5500,7510,6168,1976,guide only,no new footprint here,
+156,86v6,27,third-08,6170,2032,5500,7510,6174,2032,guide only,no new footprint here,
+156,86v6,28,third-09,6170,2088,5500,7510,6163,2087,guide only,no new footprint here / previous footprint,
+156,86v6,29,third-10,6170,2136,5500,7510,6162,2136,guide only,no new footprint here / previous footprint,
+156,86v6,30,third-11,6170,2192,5500,7510,6192,2190,guide only,no new footprint here / previous footprint,
+156,86v6,31,last-01,6170,2284,5500,7510,6172,2284,guide only,no new footprint here / previous footprint,
+156,86v6,32,last-02,6170,2340,5500,7510,6170,2335,guide only,no new footprint here,
+156,86v6,33,last-03,6170,2404,5500,7510,6177,2405,guide only,no new footprint here,
+156,86v6,34,last-04,6170,2464,5500,7510,6170,2464,guide only,no new footprint here,
+156,86v6,35,last-05,6170,2512,5500,7510,6176,2512,guide only,no new footprint here,
+156,86v6,36,last-06,6170,2572,5500,7510,6182,2572,guide only,no new footprint here,
+156,86v6,37,last-07,6170,2620,5500,7510,6175,2621,guide only,no new footprint here,
+156,86v6,38,last-08,6170,2676,5500,7510,6154,2687,guide only,no new footprint here,
+156,86v6,39,last-09,6170,2736,5500,7510,6147,2731,guide only,no new footprint here,
+156,86v6,40,last-10,6170,2788,5500,7510,6180,2788,guide only,no new footprint here / previous footprint,
+156,86v6,41,last-11,6170,2840,5500,7510,6170,2840,guide only,no new footprint here / previous footprint,
+156,86v6,42,last-12,6170,2880,5500,7510,6181,2884,guide only,no new footprint here / previous footprint,
+156,86v6,43,last-13,6170,2936,5500,7510,6163,2935,guide only,no new footprint here,
+156,86v6,44,last-14,6170,2988,5500,7510,6170,2985,guide only,no new footprint here,
+156,86v6,45,last-15,6170,3044,5500,7510,6178,3045,guide only,both footprints here,5601 6724
+156,86v6,46,last-16,6170,3088,5500,7510,6140,3086,guide only,only 08,6724
+156,86v6,47,last-17,6170,3132,5500,7510,6186,3131,guide only,both footprints here,5615 6710
+157,86v5,1,first-01,915,536,380,2120,915,536,guide only,no new footprint here / previous footprint,
+157,86v5,2,first-02,915,604,380,2120,923,604,guide only,no new footprint here,
+157,86v5,3,first-03,915,648,380,2120,917,648,guide only,no new footprint here,
+157,86v5,4,first-04,915,704,380,2120,918,704,guide only,no new footprint here,
+157,86v5,5,first-05,915,760,380,2120,915,760,guide only,no new footprint here,
+157,86v5,6,first-06,915,812,380,2120,927,813,guide only,both footprints here,5418 6534
+157,86v5,7,first-07,915,916,380,2120,922,915,guide only,both footprints here,5432 6550 6831
+157,86v5,8,first-08,915,972,380,2120,903,965,guide only,both footprints here,5832 6831 6845
+157,86v5,9,first-09,915,1024,380,2120,902,1022,guide only,only 08,6845 6996
+157,86v5,10,first-10,915,1076,380,2120,930,1076,guide only,both footprints here,6100 6996 7009
+157,86v5,11,first-11,915,1132,380,2120,929,1133,guide only,both footprints here,6118 7009
+157,86v5,12,middle-01,956,1196,390,2120,982,1197,guide only,both footprints here,6136 7021
+157,86v5,13,middle-02,956,1252,390,2120,956,1252,guide only,both footprints here,6406 7021 7198
+157,86v5,14,middle-03,956,1304,390,2120,954,1304,guide only,both footprints here,6406 6426 7198 7210
+157,86v5,15,middle-04,956,1356,390,2120,966,1362,guide only,no new footprint here,
+157,86v5,16,middle-05,956,1428,390,2120,957,1428,guide only,no new footprint here,
+157,86v5,17,middle-06,956,1492,390,2120,961,1492,guide only,no new footprint here,
+157,86v5,18,middle-07,956,1576,390,2120,956,1576,guide only,no new footprint here,
+157,86v5,19,middle-08,956,1636,390,2120,966,1636,guide only,no new footprint here,
+157,86v5,20,middle-09,956,1696,390,2120,957,1696,guide only,no new footprint here / previous footprint,
+157,86v5,21,middle-10,956,1748,390,2120,970,1752,guide only,no new footprint here / previous footprint,
+157,86v5,22,middle-11,956,1808,390,2120,936,1807,guide only,no new footprint here,
+157,86v5,23,middle-12,956,1860,390,2120,956,1860,guide only,no new footprint here / previous footprint,
+157,86v5,24,middle-13,956,1928,390,2120,956,1928,guide only,no new footprint here / previous footprint,
+157,86v5,25,middle-14,956,1996,390,2120,954,1996,guide only,no new footprint here,
+157,86v5,26,lower-01,1120,2068,420,2120,1121,2073,guide only,no new footprint here,
+157,86v5,27,lower-02,1120,2132,420,2120,1099,2131,guide only,no new footprint here,
+157,86v5,28,lower-03,1120,2200,420,2120,1120,2199,guide only,no new footprint here,
+157,86v5,29,lower-04,1120,2248,420,2120,1117,2248,guide only,no new footprint here,
+157,86v5,30,lower-05,1120,2308,420,2120,1100,2309,guide only,no new footprint here,
+157,86v5,31,lower-06,1120,2364,420,2120,1134,2364,guide only,no new footprint here,
+157,86v5,32,lower-07,1120,2416,420,2120,1104,2413,guide only,no new footprint here,
+157,86v5,33,lower-08,1120,2468,420,2120,1105,2468,guide only,no new footprint here,
+157,86v5,34,lower-09,1120,2524,420,2120,1132,2533,guide only,no new footprint here,
+157,86v5,35,lower-10,1120,2584,420,2120,1119,2587,guide only,no new footprint here,
+157,86v5,36,lower-11,1120,2636,420,2120,1143,2638,guide only,no new footprint here / previous footprint,
+157,86v5,37,lower-12,1120,2696,420,2120,1126,2696,guide only,no new footprint here / previous footprint,
+157,86v5,38,lower-13,1120,2760,420,2120,1114,2760,guide only,both footprints here,5630 6698
+157,86v5,39,lower-14,1120,2816,420,2120,1192,2821,guide only,both footprints here,5639 6690
+157,86v3,1,top-01,3300,348,2980,4240,3301,349,guide only,no new footprint here / previous footprint,
+157,86v3,2,top-02,3300,400,2980,4240,3300,401,guide only,no new footprint here,
+157,86v3,3,top-03,3300,460,2980,4240,3300,460,guide only,no new footprint here,
+157,86v3,4,top-04,3300,520,2980,4240,3300,516,guide only,no new footprint here,
+157,86v3,5,top-05,3300,580,2980,4240,3303,580,guide only,no new footprint here,
+157,86v3,6,top-06,3300,628,2980,4240,3295,628,guide only,no new footprint here,
+157,86v3,7,top-07,3300,692,2980,4240,3298,692,guide only,no new footprint here,
+157,86v3,8,top-08,3300,744,2980,4240,3298,744,guide only,no new footprint here,
+157,86v3,9,centre-01,3110,1148,2760,4300,3110,1150,guide only,both footprints here,6444 7170
+157,86v3,10,centre-02,3110,1208,2760,4300,3114,1208,guide only,both footprints here,6457 7170 7180
+157,86v3,11,centre-03,3110,1268,2760,4300,3110,1268,guide only,both footprints here,6470 7188
+157,86v3,12,centre-04,3110,1400,2760,4300,3114,1402,guide only,no new footprint here,
+157,86v3,13,centre-05,3110,1460,2760,4300,3114,1460,guide only,no new footprint here,
+157,86v3,14,centre-06,3110,1520,2760,4300,3110,1520,guide only,no new footprint here / previous footprint,
+157,86v3,15,centre-07,3110,1580,2760,4300,3097,1580,guide only,no new footprint here,
+157,86v3,16,centre-08,3110,1644,2760,4300,3110,1644,guide only,no new footprint here,
+157,86v3,17,inverted-01,3500,3124,2950,4150,3521,3125,guide only,no new footprint here,
+157,86v3,18,inverted-02,3500,3172,2950,4150,3490,3174,guide only,no new footprint here,
+157,86v3,19,inverted-03,3500,3236,2950,4150,3495,3236,guide only,no new footprint here,
+157,86v3,20,inverted-04,3500,3304,2950,4150,3500,3304,guide only,no new footprint here / previous footprint,
+157,86v3,21,inverted-05,3500,3364,2950,4150,3501,3364,guide only,no new footprint here / previous footprint,
+157,86v3,22,inverted-06,3500,3432,2950,4150,3500,3432,guide only,only 08,6680
+157,86v3,23,inverted-07,3500,3492,2950,4150,3482,3490,guide only,only 08,6669 6680
+157,86v3,24,inverted-08,3500,3560,2950,4150,3502,3546,guide only,both footprints here,5669 6669
+158,85v2,1,margin-01,935,1260,771,1080,935,1260,guide only,no new footprint here / previous footprint,
+158,85v2,2,margin-02,935,1308,771,1080,950,1308,guide only,no new footprint here / previous footprint,
+158,85v2,3,margin-03,935,1368,771,1080,938,1368,guide only,no new footprint here / previous footprint,
+158,85v2,4,margin-04,935,1444,771,1080,936,1444,guide only,no new footprint here / previous footprint,
+158,85v2,5,margin-05,935,1564,771,1080,935,1564,guide only,no new footprint here / previous footprint,
+158,85v2,6,margin-06,935,1620,771,1080,932,1620,guide only,no new footprint here / previous footprint,
+158,85v2,7,margin-07,935,1692,771,1080,946,1692,guide only,no new footprint here / previous footprint,
+158,85v2,8,margin-08,935,1772,771,1080,940,1772,guide only,no new footprint here / previous footprint,

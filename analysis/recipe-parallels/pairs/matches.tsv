@@ -1,0 +1,308 @@
+mode	width	a	b	same_work	S1_adjacent	family	shared_distinct	identical_list	distinct	only_two	joins	J19_J20_J21
+botanical	7	english-059	english-129	1	0	0	2	0	0	0	5>7 rose water | 6>5 clove	
+botanical	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+botanical	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+botanical	7	english-066	english-314	1	0	0	2	0	0	0	5>6 chamomile | 6>5 melilot	
+botanical	7	english-094	english-204	1	0	0	2	0	0	0	6>7 raisins | 7>6 licorice	
+botanical	7	english-094	english-230	1	0	0	3	0	0	0	4>5 anise | 5>4 polypody fern | 6>7 raisins	
+botanical	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage flowers | 2>2 violet flowers | 6>3 raisins | 7>4 licorice	
+botanical	7	english-094	roots-01	0	0	0	1	0	0	0	4>4 anise	
+botanical	7	english-129	english-144	1	0	0	1	0	0	0	4>4 frankincense	
+botanical	7	english-129	english-201	1	0	0	2	0	0	0	3>6 mastic resin | 4>7 frankincense	
+botanical	7	english-129	english-204	1	0	0	4	0	1	0	1>1 storax resin? | 2>5 labdanum | 3>3 mastic resin | 4>4 frankincense	
+botanical	7	english-142	roots-16	0	0	0	1	0	0	0	4>4 squirting cucumber root	
+botanical	7	english-142	roots-18	0	0	0	1	0	0	0	4>4 squirting cucumber root	
+botanical	7	english-144	english-204	1	0	0	1	0	0	0	4>4 frankincense	
+botanical	7	english-144	english-221	1	0	0	2	0	0	0	5>2 tragacanth gum | 6>3 gum arabic	
+botanical	7	english-144	english-253	1	0	0	2	0	0	0	4>1 frankincense | 7>4 dragon's blood resin?	
+botanical	7	english-191	english-230	1	0	0	2	0	0	0	1>1 myrrh | 2>2 frankincense	
+botanical	7	english-191	english-253	1	0	0	2	0	0	0	2>1 frankincense | 5>6 saffron	
+botanical	7	english-201	english-204	1	0	0	4	0	0	0	3>6 licorice | 4>2 cypress cones? | 6>3 mastic resin | 7>4 frankincense	
+botanical	7	english-201	english-230	1	0	0	2	0	0	0	2>6 hyssop | 7>2 frankincense	
+botanical	7	english-204	english-230	1	0	0	2	0	0	0	4>2 frankincense | 7>7 raisins	
+botanical	7	english-204	english-277	1	0	0	2	0	0	0	6>4 licorice | 7>3 raisins	
+botanical	7	english-221	english-314	1	0	0	2	0	0	0	4>1 fenugreek | 5>2 flax seeds	
+botanical	7	german-27	trotula-09	0	0	0	3	0	0	0	2>3 pennyroyal | 6>5 wormwood | 7>6 mugwort	
+botanical	7	german-27	trotula-24	0	0	0	2	0	0	0	6>2 wormwood | 7>6 mugwort	
+botanical	7	german-27	trotula-25	0	0	0	2	0	0	0	6>2 wormwood | 7>6 mugwort	
+botanical	7	roots-01	roots-19	0	0	1	3	0	0	0	1>2 celery root | 2>1 fennel root | 7>7 endive seed	
+botanical	7	roots-04	roots-05	1	0	1	7	1	1	0	1>1 celery root bark | 2>2 fennel root bark | 3>3 parsley root bark | 4>4 asparagus root bark | 5>5 butcher's broom root bark | 6>6 celery seed | 7>7 fennel seed	
+botanical	7	roots-04	roots-09	1	0	1	7	1	1	0	1>1 celery root bark | 2>2 fennel root bark | 3>3 parsley root bark | 4>4 asparagus root bark | 5>5 butcher's broom root bark | 6>6 celery seed | 7>7 fennel seed	
+botanical	7	roots-04	roots-19	0	0	0	2	0	0	0	6>6 celery seed | 7>5 fennel seed	
+botanical	7	roots-05	roots-09	1	0	1	7	1	1	0	1>1 celery root bark | 2>2 fennel root bark | 3>3 parsley root bark | 4>4 asparagus root bark | 5>5 butcher's broom root bark | 6>6 celery seed | 7>7 fennel seed	
+botanical	7	roots-05	roots-19	0	0	0	2	0	0	0	6>6 celery seed | 7>5 fennel seed	
+botanical	7	roots-09	roots-19	0	0	0	2	0	0	0	6>6 celery seed | 7>5 fennel seed	
+botanical	7	roots-16	roots-18	1	0	1	7	1	1	0	1>1 bryony root | 2>2 dwarf elder root | 3>3 sea caltrop (?) | 4>4 squirting cucumber root | 5>5 squill | 6>6 iris | 7>7 fern root	
+botanical	7	roots-16	roots-20	0	0	1	6	0	0	0	1>1 bryony root | 2>2 dwarf elder root | 3>3 sea caltrop (?) | 5>5 squill | 6>6 iris | 7>7 fern root	
+botanical	7	roots-18	roots-20	0	0	1	6	0	0	0	1>1 bryony root | 2>2 dwarf elder root | 3>3 sea caltrop (?) | 5>5 squill | 6>6 iris | 7>7 fern root	
+botanical	7	trotula-09	trotula-24	1	0	0	2	0	0	0	5>2 wormwood | 6>6 mugwort	
+botanical	7	trotula-09	trotula-25	1	0	0	2	0	0	0	5>2 wormwood | 6>6 mugwort	
+botanical	7	trotula-24	trotula-25	1	0	1	6	1	0	0	1>1 marsh mallow | 1>4 marsh mallow | 2>2 wormwood | 3>3 vervain | 4>1 marsh mallow | 4>4 marsh mallow | 5>5 henbane | 6>6 mugwort | 7>7 cabbage	
+botanical	6	eastern-31	eastern-54	1	0	0	4	0	0	0	2>5 cinnamon | 4>3 ginger | 5>2 cubeb | 6>4 long pepper	
+botanical	6	english-066	english-055	1	0	0	3	0	0	0	5>5 chamomile | 6>6 melilot | 7>1 fumitory	
+botanical	6	english-066	english-238	1	0	0	2	0	0	0	5>4 chamomile | 6>5 melilot	
+botanical	6	english-066	english-278	1	0	0	1	0	0	0	1>1 borage flowers	
+botanical	6	english-094	english-278	1	0	0	3	0	0	0	1>1 borage flowers | 6>5 raisins | 7>4 licorice	
+botanical	6	english-129	english-148	1	0	0	2	0	0	0	4>2 frankincense | 7>5 rose water	
+botanical	6	english-129	english-238	1	0	0	3	0	0	0	2>3 labdanum | 3>1 mastic resin | 4>2 frankincense	
+botanical	6	english-129	english-310	1	0	0	2	0	0	0	1>3 storax resin? | 4>2 frankincense	
+botanical	6	english-144	english-148	1	0	0	4	0	0	0	2>1 aloes | 4>2 frankincense | 6>6 gum arabic | 7>3 dragon's blood resin?	
+botanical	6	english-144	english-310	1	0	0	3	0	0	0	4>2 frankincense | 5>5 tragacanth gum | 6>6 gum arabic	
+botanical	6	english-144	english-312	1	0	0	2	0	0	0	1>2 sarcocolla gum? | 4>4 frankincense	
+botanical	6	english-191	english-259	1	0	0	2	0	0	0	1>5 myrrh | 5>6 saffron	
+botanical	6	english-191	english-310	1	0	0	2	0	0	0	1>1 myrrh | 2>2 frankincense	
+botanical	6	english-191	english-312	1	0	0	2	0	0	0	1>1 myrrh | 2>4 frankincense	
+botanical	6	english-199	english-223	1	0	0	2	0	0	0	2>5 roses | 5>6 barley	
+botanical	6	english-199	english-385	1	0	0	3	0	0	0	3>1 lettuce | 5>6 barley | 6>3 water lily	
+botanical	6	english-201	english-223	1	0	0	2	0	0	0	2>1 hyssop | 3>3 licorice	
+botanical	6	english-201	english-238	1	0	0	3	0	0	0	3>6 licorice | 6>1 mastic resin | 7>2 frankincense	
+botanical	6	english-204	english-238	1	0	0	4	0	0	0	3>1 mastic resin | 4>2 frankincense | 5>3 labdanum | 6>6 licorice	
+botanical	6	english-204	english-278	1	0	0	2	0	0	0	6>4 licorice | 7>5 raisins	
+botanical	6	english-204	english-310	1	0	0	2	0	0	0	1>3 storax resin? | 4>2 frankincense	
+botanical	6	english-221	english-207	1	0	0	2	0	0	0	1>5 psyllium | 2>6 tragacanth gum	
+botanical	6	english-221	english-259	1	0	0	2	0	0	0	4>3 fenugreek | 5>4 flax seeds	
+botanical	6	english-221	english-310	1	0	0	2	0	0	0	2>5 tragacanth gum | 3>6 gum arabic	
+botanical	6	english-230	english-206	1	0	0	2	0	0	0	3>5 fig | 7>1 raisins	
+botanical	6	english-230	english-264	1	0	0	3	0	0	0	3>4 fig | 6>3 hyssop | 7>5 raisins	
+botanical	6	english-230	english-310	1	0	0	2	0	0	0	1>1 myrrh | 2>2 frankincense	
+botanical	6	english-230	english-312	1	0	0	2	0	0	0	1>1 myrrh | 2>4 frankincense	
+botanical	6	english-253	eastern-08	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+botanical	6	english-253	eastern-12	0	0	0	2	0	0	0	5>6 opium | 6>4 saffron	
+botanical	6	english-253	eastern-13	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+botanical	6	english-253	english-148	1	0	0	2	0	0	0	1>2 frankincense | 4>3 dragon's blood resin?	
+botanical	6	english-253	english-203	1	0	0	3	0	0	0	2>2 purslane seeds | 5>5 opium | 6>6 saffron	
+botanical	6	english-253	english-310	1	0	0	2	0	0	0	1>2 frankincense | 5>4 opium	
+botanical	6	english-277	english-223	1	0	0	1	0	0	0	4>3 licorice	
+botanical	6	english-277	english-278	1	1	0	3	0	0	0	1>1 borage flowers | 3>5 raisins | 4>4 licorice	
+botanical	6	english-314	english-055	1	0	0	2	0	0	0	5>6 melilot | 6>5 chamomile	
+botanical	6	english-314	english-238	1	0	0	2	0	0	0	5>5 melilot | 6>4 chamomile	
+botanical	6	english-314	english-259	1	0	0	2	0	0	0	1>3 fenugreek | 2>4 flax seeds	
+botanical	6	english-343	english-286	1	0	0	6	0	0	0	2>1 fennel root | 3>2 parsley | 4>4 butcher's broom | 5>5 asparagus | 6>6 grass? | 7>3 smallage?	
+botanical	6	english-360	english-349	1	0	0	2	0	0	0	3>2 spikenard | 7>3 wormwood leaves	
+botanical	6	english-360	english-354	1	0	0	2	0	0	0	3>3 spikenard | 4>4 camel grass?	
+botanical	6	roots-01	eastern-37	0	0	0	2	0	0	0	4>5 anise | 5>4 fennel	
+botanical	6	roots-01	english-318	0	0	0	2	0	0	0	4>1 anise | 5>3 fennel	
+botanical	6	roots-01	english-329	0	0	0	2	0	0	0	4>4 anise | 5>5 fennel	
+botanical	6	roots-19	english-286	0	0	0	1	0	0	0	1>1 fennel root	
+botanical	6	roots-19	english-354	0	0	0	1	0	0	0	1>1 fennel root	
+botanical	6	trotula-24	trotula-12	1	0	0	2	0	0	0	1>1 marsh mallow | 3>5 vervain | 4>1 marsh mallow	
+botanical	6	trotula-24	trotula-13	1	0	0	2	0	0	0	1>1 marsh mallow | 3>5 vervain | 4>1 marsh mallow	
+botanical	6	trotula-24	trotula-21	1	0	0	2	0	0	0	1>5 marsh mallow | 4>5 marsh mallow | 6>4 mugwort	
+botanical	6	trotula-25	trotula-12	1	0	0	2	0	0	0	1>1 marsh mallow | 3>5 vervain | 4>1 marsh mallow	
+botanical	6	trotula-25	trotula-13	1	0	0	2	0	0	0	1>1 marsh mallow | 3>5 vervain | 4>1 marsh mallow	
+botanical	6	trotula-25	trotula-21	1	0	0	2	0	0	0	1>5 marsh mallow | 4>5 marsh mallow | 6>4 mugwort	
+botanical_reduced	7	english-059	english-129	1	0	0	2	0	0	0	5>7 rose water | 6>5 clove	
+botanical_reduced	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+botanical_reduced	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+botanical_reduced	7	english-066	english-314	1	0	0	2	0	0	0	5>6 chamomile | 6>5 melilot	
+botanical_reduced	7	english-094	english-204	1	0	0	2	0	0	0	6>7 raisins | 7>6 licorice	
+botanical_reduced	7	english-094	english-230	1	0	0	3	0	0	0	4>5 anise | 5>4 polypody fern | 6>7 raisins	
+botanical_reduced	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage flowers | 2>2 violet flowers | 6>3 raisins | 7>4 licorice	
+botanical_reduced	7	english-094	roots-01	0	0	0	1	0	0	0	4>4 anise	
+botanical_reduced	7	english-129	english-144	1	0	0	1	0	0	0	4>4 frankincense	
+botanical_reduced	7	english-129	english-201	1	0	0	2	0	0	0	3>6 mastic resin | 4>7 frankincense	
+botanical_reduced	7	english-129	english-204	1	0	0	4	0	1	0	1>1 storax resin? | 2>5 labdanum | 3>3 mastic resin | 4>4 frankincense	
+botanical_reduced	7	english-142	roots-16	0	0	0	1	0	0	0	4>4 squirting cucumber root	
+botanical_reduced	7	english-144	english-204	1	0	0	1	0	0	0	4>4 frankincense	
+botanical_reduced	7	english-144	english-221	1	0	0	2	0	0	0	5>2 tragacanth gum | 6>3 gum arabic	
+botanical_reduced	7	english-144	english-253	1	0	0	2	0	0	0	4>1 frankincense | 7>4 dragon's blood resin?	
+botanical_reduced	7	english-191	english-230	1	0	0	2	0	0	0	1>1 myrrh | 2>2 frankincense	
+botanical_reduced	7	english-191	english-253	1	0	0	2	0	0	0	2>1 frankincense | 5>6 saffron	
+botanical_reduced	7	english-201	english-204	1	0	0	4	0	0	0	3>6 licorice | 4>2 cypress cones? | 6>3 mastic resin | 7>4 frankincense	
+botanical_reduced	7	english-201	english-230	1	0	0	2	0	0	0	2>6 hyssop | 7>2 frankincense	
+botanical_reduced	7	english-204	english-230	1	0	0	2	0	0	0	4>2 frankincense | 7>7 raisins	
+botanical_reduced	7	english-204	english-277	1	0	0	2	0	0	0	6>4 licorice | 7>3 raisins	
+botanical_reduced	7	english-221	english-314	1	0	0	2	0	0	0	4>1 fenugreek | 5>2 flax seeds	
+botanical_reduced	7	german-27	trotula-09	0	0	0	3	0	0	0	2>3 pennyroyal | 6>5 wormwood | 7>6 mugwort	
+botanical_reduced	7	german-27	trotula-24	0	0	0	2	0	0	0	6>2 wormwood | 7>6 mugwort	
+botanical_reduced	7	trotula-09	trotula-24	1	0	0	2	0	0	0	5>2 wormwood | 6>6 mugwort	
+whole	7	eastern-05	eastern-07	1	0	0	4	0	1	0	1>1 gum arabic | 2>2 tragacanth gum | 3>3 starch | 4>4 lead white	
+whole	7	eastern-32	english-382	0	0	0	1	0	0	0	4>4 clove	
+whole	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+whole	7	english-066	english-238	1	0	0	2	0	0	0	5>4 chamomile | 6>5 melilot	
+whole	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+whole	7	english-066	english-278	1	0	0	1	0	0	0	1>1 borage flowers	
+whole	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage flowers | 2>2 violet flowers | 6>3 raisins | 7>4 licorice	
+whole	7	english-094	english-278	1	0	0	3	0	0	0	1>1 borage flowers | 6>5 raisins | 7>4 licorice	
+whole	7	english-094	english-329	1	0	0	1	0	0	0	4>4 anise	
+whole	7	english-169	trotula-02	0	0	0	2	0	0	0	4>3 rose oil | 6>5 human milk	
+whole	7	english-181	english-238	1	0	0	2	0	0	0	3>3 labdanum | 5>2 frankincense	
+whole	7	english-181	english-312	1	0	0	2	0	0	0	4>1 myrrh | 5>4 frankincense	
+whole	7	english-181	english-339	1	0	0	2	0	0	0	4>1 myrrh | 5>5 frankincense	
+whole	7	english-238	english-339	1	0	0	2	0	0	0	1>4 mastic resin | 2>5 frankincense	
+whole	7	english-264	english-329	1	0	0	2	0	0	0	6>5 fennel | 7>7 honey	
+whole	7	english-277	english-278	1	1	0	3	0	1	0	1>1 borage flowers | 3>5 raisins | 4>4 licorice	
+whole	7	english-286	english-354	1	0	0	1	0	0	0	1>1 fennel root	
+whole	7	english-312	english-339	1	0	0	2	0	0	0	1>1 myrrh | 4>5 frankincense	
+whole	7	english-318	english-329	1	0	0	3	0	0	0	1>4 anise | 3>5 fennel | 4>6 rue seeds	
+whole	7	english-385	german-06	0	0	0	2	0	0	0	5>7 vinegar | 7>3 barley	
+whole	6	eastern-05	eastern-14	0	0	0	2	0	0	0	1>2 gum arabic | 5>1 burnt copper	
+whole	6	eastern-05	eastern-18	0	0	0	2	0	0	0	5>3 burnt copper | 6>1 hematite	
+whole	6	eastern-05	english-154	0	0	0	2	0	0	0	1>3 gum arabic | 2>2 tragacanth gum	
+whole	6	eastern-07	eastern-14	0	0	0	2	0	0	0	1>2 gum arabic | 5>6 opium	
+whole	6	eastern-07	english-154	0	0	0	4	0	0	0	1>3 gum arabic | 2>2 tragacanth gum | 5>4 opium | 6>5 egg white	
+whole	6	eastern-07	english-157	0	0	0	3	0	0	0	3>2 starch | 5>3 opium | 6>4 egg white	
+whole	6	eastern-32	eastern-25	1	0	0	3	0	0	0	4>6 clove | 5>2 water | 6>3 sugar	
+whole	6	english-066	english-013	1	0	0	3	0	0	0	1>1 borage flowers | 2>2 violet flowers | 4>4 dodder?	
+whole	6	english-066	english-055	1	0	0	3	0	0	0	5>5 chamomile | 6>6 melilot | 7>1 fumitory	
+whole	6	english-094	english-013	1	0	0	3	0	0	0	1>1 borage flowers | 2>2 violet flowers | 7>3 licorice	
+whole	6	english-146	english-148	1	0	0	2	0	0	0	6>3 dragon's blood resin? | 7>5 rose water	
+whole	6	english-169	english-007	1	0	0	2	0	0	0	4>1 rose oil | 6>6 human milk	
+whole	6	english-169	english-335	1	0	0	2	0	0	0	3>4 egg yolk | 4>6 rose oil	
+whole	6	english-181	english-302	1	0	0	2	0	0	0	4>1 myrrh | 5>5 frankincense	
+whole	6	english-238	english-001	1	0	0	2	0	0	0	4>2 chamomile | 7>6 water	
+whole	6	english-238	english-055	1	0	0	2	0	0	0	4>5 chamomile | 5>6 melilot	
+whole	6	english-238	english-302	1	0	0	2	0	0	0	1>4 mastic resin | 2>5 frankincense	
+whole	6	english-238	english-421	1	0	0	1	0	0	0	4>3 chamomile	
+whole	6	english-244	english-054	1	0	0	2	0	0	0	4>3 castoreum? | 5>6 wax	
+whole	6	english-244	english-367	1	0	0	1	0	0	0	4>3 castoreum?	
+whole	6	english-253	eastern-08	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+whole	6	english-253	eastern-12	0	0	0	2	0	0	0	5>6 opium | 6>4 saffron	
+whole	6	english-253	eastern-13	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+whole	6	english-253	eastern-14	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+whole	6	english-253	english-081	1	0	0	2	0	0	0	1>2 frankincense | 4>4 dragon's blood resin?	
+whole	6	english-253	english-148	1	0	0	2	0	0	0	1>2 frankincense | 4>3 dragon's blood resin?	
+whole	6	english-253	english-157	1	0	0	2	0	0	0	5>3 opium | 7>5 tragacanth gum mucilage	
+whole	6	english-277	english-013	1	0	0	4	0	1	0	1>1 borage flowers | 2>2 violet flowers | 4>3 licorice | 6>6 indian myrobalan rind	
+whole	6	english-278	english-013	1	0	0	2	0	1	1	1>1 borage flowers | 4>3 licorice	
+whole	6	english-286	english-328	1	0	0	5	0	1	0	1>1 fennel root | 2>2 parsley | 3>5 smallage? | 4>3 butcher's broom | 5>4 asparagus	
+whole	6	english-312	english-302	1	0	0	3	0	0	0	1>1 myrrh | 2>2 sarcocolla gum? | 4>5 frankincense	
+whole	6	english-312	salerno-18	0	0	0	1	0	0	0	4>3 frankincense	
+whole	6	english-312	salerno-27	0	0	0	1	0	0	0	4>3 frankincense	
+whole	6	english-339	english-148	1	0	0	2	0	0	0	5>2 frankincense | 7>4 sumac	
+whole	6	english-339	english-302	1	0	0	4	0	0	0	1>1 myrrh | 2>3 mummy substance? | 4>4 mastic resin | 5>5 frankincense	
+whole	6	english-339	english-401	1	0	0	2	0	0	0	6>1 bile? | 7>2 sumac	
+whole	6	english-354	english-328	1	0	0	1	0	0	0	1>1 fennel root	
+whole	6	english-385	english-002	1	0	0	2	0	0	0	2>6 purslane | 5>4 vinegar	
+whole	6	english-385	english-421	1	0	0	2	0	0	0	5>5 vinegar | 7>2 barley	
+whole	6	german-06	english-421	0	0	0	2	0	0	0	3>2 barley | 7>5 vinegar	
+whole	6	trotula-02	english-007	0	0	0	3	0	0	0	3>1 rose oil | 4>5 egg white | 5>6 human milk	
+whole	6	trotula-02	english-154	0	0	0	2	0	0	0	4>5 egg white | 5>6 human milk	
+whole	6	trotula-02	english-394	0	0	0	2	0	0	0	4>5 egg white | 5>6 human milk	
+whole	6	trotula-13	trotula-12	1	0	1	6	0	0	0	1>1 marsh mallow | 2>2 violet herb | 3>3 bramble tips | 4>4 dried roses | 5>5 vervain | 6>6 sermountain	
+whole_reduced	7	eastern-05	eastern-07	1	0	0	4	0	1	0	1>1 gum arabic | 2>2 tragacanth gum | 3>3 starch | 4>4 lead white	
+whole_reduced	7	eastern-32	english-382	0	0	0	1	0	0	0	4>4 clove	
+whole_reduced	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+whole_reduced	7	english-066	english-238	1	0	0	2	0	0	0	5>4 chamomile | 6>5 melilot	
+whole_reduced	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+whole_reduced	7	english-066	english-278	1	0	0	1	0	0	0	1>1 borage flowers	
+whole_reduced	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage flowers | 2>2 violet flowers | 6>3 raisins | 7>4 licorice	
+whole_reduced	7	english-094	english-278	1	0	0	3	0	0	0	1>1 borage flowers | 6>5 raisins | 7>4 licorice	
+whole_reduced	7	english-094	english-329	1	0	0	1	0	0	0	4>4 anise	
+whole_reduced	7	english-169	trotula-02	0	0	0	2	0	0	0	4>3 rose oil | 6>5 human milk	
+whole_reduced	7	english-181	english-238	1	0	0	2	0	0	0	3>3 labdanum | 5>2 frankincense	
+whole_reduced	7	english-181	english-312	1	0	0	2	0	0	0	4>1 myrrh | 5>4 frankincense	
+whole_reduced	7	english-181	english-339	1	0	0	2	0	0	0	4>1 myrrh | 5>5 frankincense	
+whole_reduced	7	english-238	english-339	1	0	0	2	0	0	0	1>4 mastic resin | 2>5 frankincense	
+whole_reduced	7	english-264	english-329	1	0	0	2	0	0	0	6>5 fennel | 7>7 honey	
+whole_reduced	7	english-277	english-278	1	1	0	3	0	1	0	1>1 borage flowers | 3>5 raisins | 4>4 licorice	
+whole_reduced	7	english-286	english-354	1	0	0	1	0	0	0	1>1 fennel root	
+whole_reduced	7	english-312	english-339	1	0	0	2	0	0	0	1>1 myrrh | 4>5 frankincense	
+whole_reduced	7	english-318	english-329	1	0	0	3	0	0	0	1>4 anise | 3>5 fennel | 4>6 rue seeds	
+whole_reduced	7	english-385	german-06	0	0	0	2	0	0	0	5>7 vinegar | 7>3 barley	
+all_botanical	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+all_botanical	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage flowers | 2>2 violet flowers	
+all_botanical	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage flowers | 2>2 violet flowers | 6>3 raisins | 7>4 licorice	
+all_botanical	6	english-066	english-055	1	0	0	3	0	0	0	5>5 chamomile | 6>6 melilot | 7>1 fumitory	
+all_botanical	6	english-253	eastern-08	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+all_botanical	6	english-253	eastern-12	0	0	0	2	0	0	0	5>6 opium | 6>4 saffron	
+all_botanical	6	english-253	eastern-13	0	0	0	2	0	0	0	5>6 opium | 6>5 saffron	
+all_botanical	6	english-253	english-148	1	0	0	2	0	0	0	1>2 frankincense | 4>3 dragon's blood resin?	
+S1_raw	7	english-066	english-094	1	0	0	2	0	0	0	1>1 floures of borage | 2>2 floures of violet	
+S1_raw	7	english-066	english-238	1	0	0	2	0	0	0	5>4 camomille | 6>5 mellilote	
+S1_raw	7	english-066	english-277	1	0	0	2	0	0	0	1>1 floures of borage | 2>2 floures of violet	
+S1_raw	7	english-066	english-278	1	0	0	1	0	0	0	1>1 floures of borage	
+S1_raw	7	english-094	english-277	1	0	0	4	0	0	0	1>1 floures of borage | 2>2 floures of violet | 6>3 uva passe | 7>4 liquirice	
+S1_raw	7	english-094	english-278	1	0	0	3	0	0	0	1>1 floures of borage | 6>5 uva passe | 7>4 liquirice	
+S1_raw	7	english-094	english-329	1	0	0	1	0	0	0	4>4 anis	
+S1_raw	7	english-181	english-238	1	0	0	2	0	0	0	3>3 lapdanum | 5>2 olibanum	
+S1_raw	7	english-181	english-312	1	0	0	2	0	0	0	4>1 mirre | 5>4 olibanum	
+S1_raw	7	english-181	english-339	1	0	0	2	0	0	0	4>1 mirre | 5>5 olibanum	
+S1_raw	7	english-202	english-244	1	0	0	1	0	0	0	1>1 stercus columbinum	
+S1_raw	7	english-202	english-318	1	0	0	1	0	0	0	4>4 sedes of ruta	
+S1_raw	7	english-238	english-339	1	0	0	2	0	0	0	1>4 mastic | 2>5 olibanum	
+S1_raw	7	english-264	english-329	1	0	0	2	0	0	0	6>5 fenel | 7>7 hony	
+S1_raw	7	english-277	english-278	1	1	0	3	0	1	0	1>1 floures of borage | 3>5 uva passe | 4>4 liquirice	
+S1_raw	7	english-286	english-354	1	0	0	1	0	0	0	1>1 rote of fenel	
+S1_raw	7	english-312	english-339	1	0	0	2	0	0	0	1>1 mirre | 4>5 olibanum	
+S1_raw	7	english-318	english-329	1	0	0	3	0	0	0	1>4 anis | 3>5 fenel | 4>6 sedes of ruta	
+parts_dropped	7	english-059	english-129	1	0	0	2	0	0	0	5>7 rose | 6>5 clove	
+parts_dropped	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage | 2>2 violet	
+parts_dropped	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage | 2>2 violet	
+parts_dropped	7	english-066	english-314	1	0	0	2	0	0	0	5>6 chamomile | 6>5 melilot	
+parts_dropped	7	english-094	english-204	1	0	0	2	0	0	0	6>7 raisins | 7>6 licorice	
+parts_dropped	7	english-094	english-230	1	0	0	3	0	0	0	4>5 anise | 5>4 polypody fern | 6>7 raisins	
+parts_dropped	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage | 2>2 violet | 6>3 raisins | 7>4 licorice	
+parts_dropped	7	english-094	roots-01	0	0	0	1	0	0	0	4>4 anise	
+parts_dropped	7	english-094	roots-19	0	0	0	1	0	0	0	4>4 anise	
+parts_dropped	7	english-129	english-144	1	0	0	1	0	0	0	4>4 frankincense	
+parts_dropped	7	english-129	english-191	1	0	0	2	0	0	0	4>2 frankincense | 7>7 rose	
+parts_dropped	7	english-129	english-201	1	0	0	2	0	0	0	3>6 mastic | 4>7 frankincense	
+parts_dropped	7	english-129	english-204	1	0	0	4	0	1	0	1>1 storax | 2>5 labdanum | 3>3 mastic | 4>4 frankincense	
+parts_dropped	7	english-142	roots-16	0	0	0	1	0	0	0	4>4 squirting cucumber	
+parts_dropped	7	english-142	roots-18	0	0	0	1	0	0	0	4>4 squirting cucumber	
+parts_dropped	7	english-142	roots-20	0	0	0	1	0	0	0	4>4 squirting cucumber	
+parts_dropped	7	english-144	english-204	1	0	0	1	0	0	0	4>4 frankincense	
+parts_dropped	7	english-144	english-221	1	0	0	2	0	0	0	5>2 tragacanth gum | 6>3 gum arabic	
+parts_dropped	7	english-144	english-253	1	0	0	2	0	0	0	4>1 frankincense | 7>4 dragon's blood	
+parts_dropped	7	english-191	english-230	1	0	0	2	0	0	0	1>1 myrrh | 2>2 frankincense	
+parts_dropped	7	english-191	english-253	1	0	0	2	0	0	0	2>1 frankincense | 5>6 saffron	
+parts_dropped	7	english-199	english-342	1	0	0	3	0	0	0	3>4 lettuce | 4>2 sandalwood | 5>6 barley | 7>6 barley	
+parts_dropped	7	english-201	english-204	1	0	0	4	0	0	0	3>6 licorice | 4>2 cypress | 5>2 cypress | 6>3 mastic | 7>4 frankincense	
+parts_dropped	7	english-201	english-230	1	0	0	2	0	0	0	2>6 hyssop | 7>2 frankincense	
+parts_dropped	7	english-204	english-230	1	0	0	2	0	0	0	4>2 frankincense | 7>7 raisins	
+parts_dropped	7	english-204	english-277	1	0	0	2	0	0	0	6>4 licorice | 7>3 raisins	
+parts_dropped	7	english-221	english-314	1	0	0	3	0	0	0	4>1 fenugreek | 5>2 flax | 6>3 mallow	
+parts_dropped	7	english-277	english-360	1	0	0	2	0	0	0	5>7 wormwood | 7>2 aloes	
+parts_dropped	7	english-343	roots-04	0	0	0	4	0	0	0	2>2 fennel | 2>7 fennel | 3>3 parsley | 4>5 butcher's broom | 5>4 asparagus	
+parts_dropped	7	english-343	roots-05	0	0	0	4	0	0	0	2>2 fennel | 2>7 fennel | 3>3 parsley | 4>5 butcher's broom | 5>4 asparagus	
+parts_dropped	7	english-343	roots-09	0	0	0	4	0	0	0	2>2 fennel | 2>7 fennel | 3>3 parsley | 4>5 butcher's broom | 5>4 asparagus	
+parts_dropped	7	german-27	trotula-09	0	0	0	3	0	0	0	2>3 pennyroyal | 6>5 wormwood | 7>6 mugwort	
+parts_dropped	7	german-27	trotula-24	0	0	0	2	0	0	0	6>2 wormwood | 7>6 mugwort	
+parts_dropped	7	german-27	trotula-25	0	0	0	2	0	0	0	6>2 wormwood | 7>6 mugwort	
+parts_dropped	7	roots-01	roots-04	1	0	0	2	0	0	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 5>2 fennel | 5>7 fennel | 6>1 celery | 6>6 celery	
+parts_dropped	7	roots-01	roots-05	1	0	0	2	0	0	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 5>2 fennel | 5>7 fennel | 6>1 celery | 6>6 celery	
+parts_dropped	7	roots-01	roots-09	1	0	0	2	0	0	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 5>2 fennel | 5>7 fennel | 6>1 celery | 6>6 celery	
+parts_dropped	7	roots-01	roots-19	0	0	1	4	0	0	0	1>2 celery | 1>6 celery | 2>1 fennel | 2>5 fennel | 3>3 endive | 3>7 endive | 4>4 anise | 5>1 fennel | 5>5 fennel | 6>2 celery | 6>6 celery | 7>3 endive | 7>7 endive	
+parts_dropped	7	roots-04	roots-05	1	0	1	5	1	1	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 3>3 parsley | 4>4 asparagus | 5>5 butcher's broom | 6>1 celery | 6>6 celery | 7>2 fennel | 7>7 fennel	
+parts_dropped	7	roots-04	roots-09	1	0	1	5	1	1	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 3>3 parsley | 4>4 asparagus | 5>5 butcher's broom | 6>1 celery | 6>6 celery | 7>2 fennel | 7>7 fennel	
+parts_dropped	7	roots-04	roots-19	0	0	0	2	0	0	0	1>2 celery | 1>6 celery | 2>1 fennel | 2>5 fennel | 6>2 celery | 6>6 celery | 7>1 fennel | 7>5 fennel	
+parts_dropped	7	roots-05	roots-09	1	0	1	5	1	1	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 3>3 parsley | 4>4 asparagus | 5>5 butcher's broom | 6>1 celery | 6>6 celery | 7>2 fennel | 7>7 fennel	
+parts_dropped	7	roots-05	roots-19	0	0	0	2	0	0	0	1>2 celery | 1>6 celery | 2>1 fennel | 2>5 fennel | 6>2 celery | 6>6 celery | 7>1 fennel | 7>5 fennel	
+parts_dropped	7	roots-09	roots-19	0	0	0	2	0	0	0	1>2 celery | 1>6 celery | 2>1 fennel | 2>5 fennel | 6>2 celery | 6>6 celery | 7>1 fennel | 7>5 fennel	
+parts_dropped	7	roots-16	roots-18	1	0	1	7	1	1	0	1>1 bryony | 2>2 dwarf elder | 3>3 sea caltrop | 4>4 squirting cucumber | 5>5 squill | 6>6 iris | 7>7 fern	
+parts_dropped	7	roots-16	roots-20	0	0	1	7	1	1	0	1>1 bryony | 2>2 dwarf elder | 3>3 sea caltrop | 4>4 squirting cucumber | 5>5 squill | 6>6 iris | 7>7 fern	
+parts_dropped	7	roots-18	roots-20	0	0	1	7	1	1	0	1>1 bryony | 2>2 dwarf elder | 3>3 sea caltrop | 4>4 squirting cucumber | 5>5 squill | 6>6 iris | 7>7 fern	
+parts_dropped	7	trotula-09	trotula-24	1	0	0	2	0	0	0	5>2 wormwood | 6>6 mugwort	
+parts_dropped	7	trotula-09	trotula-25	1	0	0	2	0	0	0	5>2 wormwood | 6>6 mugwort	
+parts_dropped	7	trotula-24	trotula-25	1	0	1	6	1	0	0	1>1 marsh mallow | 1>4 marsh mallow | 2>2 wormwood | 3>3 vervain | 4>1 marsh mallow | 4>4 marsh mallow | 5>5 henbane | 6>6 mugwort | 7>7 cabbage	
+parts_dropped_reduced	7	english-059	english-129	1	0	0	2	0	0	0	5>7 rose | 6>5 clove	
+parts_dropped_reduced	7	english-066	english-094	1	0	0	2	0	0	0	1>1 borage | 2>2 violet	
+parts_dropped_reduced	7	english-066	english-277	1	0	0	2	0	0	0	1>1 borage | 2>2 violet	
+parts_dropped_reduced	7	english-066	english-314	1	0	0	2	0	0	0	5>6 chamomile | 6>5 melilot	
+parts_dropped_reduced	7	english-094	english-204	1	0	0	2	0	0	0	6>7 raisins | 7>6 licorice	
+parts_dropped_reduced	7	english-094	english-230	1	0	0	3	0	0	0	4>5 anise | 5>4 polypody fern | 6>7 raisins	
+parts_dropped_reduced	7	english-094	english-277	1	0	0	4	0	0	0	1>1 borage | 2>2 violet | 6>3 raisins | 7>4 licorice	
+parts_dropped_reduced	7	english-094	roots-01	0	0	0	1	0	0	0	4>4 anise	
+parts_dropped_reduced	7	english-129	english-144	1	0	0	1	0	0	0	4>4 frankincense	
+parts_dropped_reduced	7	english-129	english-191	1	0	0	2	0	0	0	4>2 frankincense | 7>7 rose	
+parts_dropped_reduced	7	english-129	english-201	1	0	0	2	0	0	0	3>6 mastic | 4>7 frankincense	
+parts_dropped_reduced	7	english-129	english-204	1	0	0	4	0	1	0	1>1 storax | 2>5 labdanum | 3>3 mastic | 4>4 frankincense	
+parts_dropped_reduced	7	english-142	roots-16	0	0	0	1	0	0	0	4>4 squirting cucumber	
+parts_dropped_reduced	7	english-144	english-204	1	0	0	1	0	0	0	4>4 frankincense	
+parts_dropped_reduced	7	english-144	english-221	1	0	0	2	0	0	0	5>2 tragacanth gum | 6>3 gum arabic	
+parts_dropped_reduced	7	english-144	english-253	1	0	0	2	0	0	0	4>1 frankincense | 7>4 dragon's blood	
+parts_dropped_reduced	7	english-191	english-230	1	0	0	2	0	0	0	1>1 myrrh | 2>2 frankincense	
+parts_dropped_reduced	7	english-191	english-253	1	0	0	2	0	0	0	2>1 frankincense | 5>6 saffron	
+parts_dropped_reduced	7	english-199	english-342	1	0	0	3	0	0	0	3>4 lettuce | 4>2 sandalwood | 5>6 barley | 7>6 barley	
+parts_dropped_reduced	7	english-201	english-204	1	0	0	4	0	0	0	3>6 licorice | 4>2 cypress | 5>2 cypress | 6>3 mastic | 7>4 frankincense	
+parts_dropped_reduced	7	english-201	english-230	1	0	0	2	0	0	0	2>6 hyssop | 7>2 frankincense	
+parts_dropped_reduced	7	english-204	english-230	1	0	0	2	0	0	0	4>2 frankincense | 7>7 raisins	
+parts_dropped_reduced	7	english-204	english-277	1	0	0	2	0	0	0	6>4 licorice | 7>3 raisins	
+parts_dropped_reduced	7	english-221	english-314	1	0	0	3	0	0	0	4>1 fenugreek | 5>2 flax | 6>3 mallow	
+parts_dropped_reduced	7	english-277	english-360	1	0	0	2	0	0	0	5>7 wormwood | 7>2 aloes	
+parts_dropped_reduced	7	english-343	roots-04	0	0	0	4	0	0	0	2>2 fennel | 2>7 fennel | 3>3 parsley | 4>5 butcher's broom | 5>4 asparagus	
+parts_dropped_reduced	7	german-27	trotula-09	0	0	0	3	0	0	0	2>3 pennyroyal | 6>5 wormwood | 7>6 mugwort	
+parts_dropped_reduced	7	german-27	trotula-24	0	0	0	2	0	0	0	6>2 wormwood | 7>6 mugwort	
+parts_dropped_reduced	7	roots-01	roots-04	1	0	0	2	0	0	0	1>1 celery | 1>6 celery | 2>2 fennel | 2>7 fennel | 5>2 fennel | 5>7 fennel | 6>1 celery | 6>6 celery	
+parts_dropped_reduced	7	trotula-09	trotula-24	1	0	0	2	0	0	0	5>2 wormwood | 6>6 mugwort	

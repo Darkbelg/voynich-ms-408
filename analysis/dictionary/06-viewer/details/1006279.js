@@ -1,0 +1,1 @@
+document.currentScript.payload = {"scan":213,"traces":{},"index":{"f213-1444-1930":{"parent":"s213","scale":"site","box":[1328,1874,1560,1986],"rect":[0,0,232,112],"ccw":null,"flags":[],"block":"site-query","padding":null,"offset":916306}},"joins":{"f213-1444-1930":{"cells":[],"runs":[],"evidence":[]}}};

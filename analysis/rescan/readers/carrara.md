@@ -1,0 +1,21 @@
+# Carrara herbal and MS 408
+
+I screened [British Library Egerton MS 2020](https://searcharchives.bl.uk/catalog/032-001982947) ([local catalogue](../../garda-languages/books/originals/carrara.html)) images 001–600 and ordinary Yale scans 003–206 in sequence on contact sheets, then checked the examples below in the local scans. I opened the dictionary definitions and both illustrated sheets before inspection. Selection was visual. Boxes give left, top, right, bottom in the linked files, using the 1024-pixel-high Carrara copies and original Yale TIFFs. [Carrara source log](../../garda-languages/books/sources.csv) and [Yale index](../../../index.csv) give image URLs and checksums.
+
+## Strongest comparison
+
+The heading on [Carrara f31v, 073](../../garda-languages/books/originals/carrara-073.jpg) ([BL](https://bl.digirati.io/images/ark:/81055/vdc_100165354197.0x00003e/full/776,1024/0/default.jpg), 120,162,526,975) reads *De la uigna negra*. A narrow climbing stem has coils, pointed heart-shaped leaves mostly to the right and three bunches to the left, two red. A thin side connection leads to a tapering, finely haired swelling at the foot.
+
+* [MS 408 f96v](../../../images/174_96v_1006245.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006245), 925,385,2780,3620) has a single tapering hairy base and sharper, arrow-shaped leaves. Two arches end in five and six groups of red-centred circles beyond the leaves. Carrara puts its bunches among the leaves.
+* [f99r, bottom](../../../images/175_99r_1006246.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006246), 570,2300,2600,3580) repeats the pointed, notched leaves and two hanging bunches near a wavy tip. The long striped, fringed base bends back beneath the stalk. Neither drawing shows Carrara’s series of tight lateral coils.
+* [f17v](../../../images/034_17v_1006107.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006107), 430,150,2720,3665) also has red-centred clusters and a curling tip, but three hairy swellings in sequence.
+
+The preceding [*uigna biancha* heading, f30v](../../garda-languages/books/originals/carrara-071.jpg) ([BL](https://bl.digirati.io/images/ark:/81055/vdc_100165354197.0x00003c/full/788,1024/0/default.jpg), 350,400,592,427) leads to [f31r](../../garda-languages/books/originals/carrara-072.jpg) ([BL](https://bl.digirati.io/images/ark:/81055/vdc_100165354197.0x00003d/full/736,1024/0/default.jpg), 62,270,672,980). It too has red fruit and coils, with deeply lobed leaves and a forked base. Colour cannot select a name.
+
+## Weaker parallels
+
+* [Carrara f169v](../../garda-languages/books/originals/carrara-349.jpg) ([BL](https://bl.digirati.io/images/ark:/81055/vdc_100165354197.0x000152/full/752,1024/0/default.jpg), 199,420,647,956) shares the round leaf with a deep basal notch and horizontal root on [f2v](../../../images/006_2v_1006079.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006079), 320,115,2620,3625). Carrara shows five leaves on separate stalks. Yale shows one large leaf, a flower above it and a base covered in circles.
+* [Carrara f61r](../../garda-languages/books/originals/carrara-132.jpg) ([BL](https://bl.digirati.io/images/ark:/81055/vdc_100165354197.0x000079/full/734,1024/0/default.jpg), 170,390,649,962) and [f45v](../../../images/090_45v_1006163.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006163), 335,525,2650,3660) share spaced circular marks on a horizontal base. Carrara’s blue clusters hang beneath leaves on one shoot. On f45v the blue clusters crown three shoots.
+* [Carrara f50v](../../garda-languages/books/originals/carrara-111.jpg) ([BL](https://bl.digirati.io/images/ark:/81055/vdc_100165354197.0x000064/full/789,1024/0/default.jpg), 330,450,630,963) shows a shrub growing in a single broad footed bowl. [f88r](../../../images/161_88r_1037112.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1037112), 170,180,2540,3400) sets tall vessels beside successive rows of separate specimens. I saw no such arrangement in Carrara.
+
+The isolated writing above the root bend on f99r (610,2440,887,2605) is worth checking against f96v and f17v and unrelated plants. Its placement alone does not establish a name. I found no secure plant identification, copied sequence or translated word.

@@ -1,0 +1,3 @@
+Scan 178 x3970–4610 y2320–2550, the second row in the short block just above green leaves. The row above itself has repeated bowls. I would separate the middle double shaft on the left and after the bowl, with a possible weaker break between the open hook and the two lobes. Scan 43 x845–1180 y1980–2090, the bottom row to the left of the plant above faint green wash. I would keep the two descending pockets separate at the substantial gap. A split after the crossed eye is much weaker.
+
+I previously inspected the plant drawings on scan 178 and read the writing higher up scan 43 near x1107 y1890. The lower lines of 43 were visible as context then. I do not recall a focused reading of these exact groups. No book lookup or other reports used for this record.

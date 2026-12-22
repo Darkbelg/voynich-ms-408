@@ -1,0 +1,15 @@
+{"id":"absent","box":[8,8,72,64],"feature":"faint mark","expected":"absent","details":"Paper above the base.","site_id":"demo-01"}
+{"id":"faint","box":[88,8,152,64],"feature":"faint mark","expected":"present","details":"Nine pixels at y=17, x=28..36.","site_id":"demo-02"}
+{"id":"raised-gap","box":[168,8,232,64],"feature":"raised contact","expected":"one blank row","details":"Only (32,28) changes.","site_id":"demo-03"}
+{"id":"raised-touch","box":[248,8,312,64],"feature":"raised contact","expected":"one dark contact","details":"Only (32,28) changes.","site_id":"demo-04"}
+{"id":"raised-weak","box":[328,8,392,64],"feature":"raised contact","expected":"faint link, contact uncertain","details":"Only (32,28) changes.","site_id":"demo-05"}
+{"id":"edge","box":[0,80,64,136],"feature":"clipping","expected":"continuation unknown","details":"Stroke exits at x=0.","site_id":"demo-06"}
+{"id":"slants-two","box":[88,80,152,136],"feature":"short slants","expected":"2","details":"Compare the middle at (32,31).","site_id":"demo-07"}
+{"id":"slants-three","box":[168,80,232,136],"feature":"short slants","expected":"3","details":"Compare the middle at (32,31).","site_id":"demo-08"}
+{"id":"return-short","box":[248,80,312,136],"feature":"return","expected":"ends at x=31","details":"Lower arm at y=44.","site_id":"demo-09"}
+{"id":"return-long","box":[328,80,392,136],"feature":"return","expected":"ends at x=19","details":"Lower arm at y=44.","site_id":"demo-10"}
+{"id":"cross","box":[8,152,72,208],"feature":"junction","expected":"pairing unknown","details":"Two straight paths.","site_id":"demo-11"}
+{"id":"bends","box":[88,152,152,208],"feature":"junction","expected":"pairing unknown","details":"Left to top, bottom to right.","site_id":"demo-12"}
+{"id":"lost","box":[168,152,232,208],"feature":"break","expected":"cause unknown","details":"One column erased at x=31.","site_id":"demo-13"}
+{"id":"gap","box":[248,152,312,208],"feature":"break","expected":"cause unknown","details":"Two paths omit x=31.","site_id":"demo-14"}
+{"id":"neighbor","box":[328,152,392,208],"feature":"context","expected":"continues beyond box","details":"Raised line meets outside stroke.","site_id":"demo-15"}

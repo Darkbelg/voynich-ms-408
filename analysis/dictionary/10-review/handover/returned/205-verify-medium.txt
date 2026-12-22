@@ -1,0 +1,115 @@
+I'll start by reading VERIFY.md to understand the task.
+FIRST LOOK (before signs.png)
+
+- Page = text only, no illustration. Folio number "116" in dark pencil/ink at top right, approx x1770–1900, y175–235 (not part of the text block).
+- Two text blocks:
+  - Block A: y≈260–1930, left edge x≈265, right edge reaching x≈2000 max. 10 star markers in the left margin at x≈175–245, y≈275, 405, 565, 770, 880, 1005, 1190, 1395, 1570, 1690. Several stars have red centres (405, 1005, 1395, 1690 clearly red; 770/880 reddish-brown; 275, 565, 1190, 1570 plain ink).
+  - Block B: y≈2040–3195, same left edge, NO star markers at all. First line begins with a tall gallows at x≈330.
+- Row counts by hand: Block A = 30 rows, grouped by the stars as 3,3,3,2,3,3,3,3,2,5. Block B = 21 rows, single unbroken paragraph. Page total 51 rows. Last row (y≈3190) is short, ending x≈1500; rest of the lower third (y>3200) is blank.
+- Row baselines Block A (approx): 265, 315, 360, 405, 460, 512, 565, 628, 690, 765, 820, 865, 910, 950, 1005, 1060, 1110, 1190, 1255, 1310, 1390, 1450, 1510, 1570, 1630, 1690, 1745, 1800, 1855, 1905.
+- Row baselines Block B (approx): 2055, 2110, 2165, 2215, 2270, 2320, 2375, 2445, 2500, 2555, 2610, 2670, 2730, 2790, 2850, 2905, 2965, 3025, 3085, 3140, 3190.
+- Unexplained ink: an isolated long horizontal stroke with a looped/crossed left end at x≈320–540, y≈1945–2005, sitting alone in the gap between the two blocks, over a brown stain. It is not on any row baseline and has no companion signs — a stray/trial stroke or a deleted line start.
+- Reaches over gaps / long tails: several line-final shapes have long flat tails reaching right (e.g. row y≈265 end x≈1900; y≈565 end x≈1960; y≈2055 end x≈2000). The last row of each paragraph is consistently short.
+- Marginal writing at the far left, x≈35–140, running the whole height (views 1, 3, 5): a column of small script in the same hand-style. This is the exposed edge of the adjacent leaf/stub lying under this folio, in a different plane and partly in shadow, NOT writing on this page. I will not transcribe or link it.
+- Damage / illegible areas I cannot read:
+  - Dark brown blots at x≈300–370, y≈765–805 and x≈165–255, y≈800–905, and a small blot x≈230–260, y≈860–880, which overlap the start of rows 765, 820, 865 (left of x≈280 lost).
+  - Large brown blot x≈395–470, y≈2690–2805 covering the start of rows 2730 and 2790, and a second blot x≈510–600, y≈2845–2900 covering 1–2 signs inside row 2850.
+  - Vellum hole/thinning at x≈2040–2160, y≈370–530 (view2), to the right of the written area — no text lost.
+  - Stain x≈420–530, y≈1840–1990 under the end of row 1855 and under the stray stroke.
+  - Long faint diagonal crease from about (1150,1400) to (2130,2270) crossing rows 1450–2270; ink still readable through it.
+  - Gutter shadow x<265 on every row; nothing of the text block is cut off there, but letters left of x≈270 in rows 765–910 are blot-covered.
+- Nothing is cropped by the six views: horizontal overlap x1139–1419, vertical overlaps y1150–1374 and y2412–2636, so every row was followed across in a single view or in two overlapping ones.
+
+Now reading signs.png and the sheets.
+REVIEW — proof sheets 1–3
+
+Structure check: proof rows run 1–51 but the page has 50 physical lines. Rows 1 and 2 are the two halves of one and the same line (page line 1, y≈225–300): row 1 = x265–1160, row 2 = x1190–1900. From row 3 on, row N = physical line N−1 (verified at both ends: 3.1–3.13 = line 2 at y≈315; 51.1–51.7 = last line at y≈3140). Propose merging rows 1+2 into a single row, or recording an explicit split note; otherwise every later row number is off by one against the sheet.
+
+- 1.4 (·87 3 57 ?Marked ?54 ?75) — JOIN error. The crop spans two clearly separated groups: an "ollaʾ"-type group at x≈745–880 and a Marked+296+75 group at x≈890–1010, with a full word gap between them. Propose splitting into 1.4 (rect ≈ x740–885, y225–300) and a new 1.4b (rect ≈ x885–1015, y225–300). The "?Marked ?54 ?75" tail belongs to the second group only.
+- 1.5 (Held aside, ?1 +4) — this is ordinary ink on line 1 at x≈1020–1160, y≈225–300, same size and baseline as its neighbours, only faint/greyer. It should be a word candidate, not held aside. Reading uncertain; closest alternatives gallows+Bare+75 or 1+3+75. The "+4" is doubtful: I can see only one post crossing the low bar, so +Crossed is the better alternative if the bar reading is kept.
+- 1.1 (?3 Bare 64 ?3 75) — the opening glyph at x≈270–350 has two shafts reaching the base line, so 3 rather than 7 is right; the query can be dropped. The second ?3 is not supported: between the 64 and the final 75 I see only the bowl and tail, no second two-shaft gallows. Propose deleting the second ?3 (read ?3 Bare 64 75) or marking it as doubtful ink.
+- 2.3 (87 ?1 54 54 87 63 75) — longest group of line 1 right half (x≈1430–1610). The two 54s are plausible by eye (two stacked loop forms), but the boundary with the following 2.4 is tight; the final 75 tail runs into the gap. Second editor should confirm the 2.3/2.4 boundary at x≈1610.
+- 3.8 (296 63 57 36005026 36005026 36005026 63) — I count only two separate minims between the arch leg and the final bowl here, not three. Propose 36005026 ×2.
+- 3.2 (Bare 296 ?63) vs 3.10 (Bare 57 63) — both crops show the same word shape ("cccal"-type) in different halves of line 2. One of the two sign readings must be wrong; the raised-bar form is the same in each. Propose harmonising after a direct look; I favour Bare 296 57 63 for both.
+- 3.9 (·2400601) and 6.10 (·2400601) are the same word image, consistent use of the existing cover. 3.11 (·79), 6.4 (·45) carry covers I cannot check (word sheets skipped by request).
+- Held-aside block 951.1–983.1 (proof2 tail + proof3, 33 strips): correctly held aside. All are narrow vertical slivers from the far-left strip x≈35–140, which is the exposed edge of the leaf lying under this folio, in a different plane. None of them is ink on this page. Recommend they stay out of the word list entirely rather than being carried as "?" readings.
+- 901.1 (9001 9001 9006) is the folio number "116" at x≈1770–1900, y≈175–235 — a late numeral, correctly separated from the word candidates.
+- 47.9 (?87) is a single isolated small ring at x≈1690–1730 (line 46). It is a real separate group, not a fragment; the query can be dropped.
+- 49.3 (·60 64 +13(4)) — counting the separate slants between the arch's right leg and the start of the final rounded bowl I get 3, not 4. Propose +13(3).
+
+Reading proof sheets 4–6.
+REVIEW — proof sheets 4–6 (rows 6.12–22.7 = page lines 5–21)
+
+- 11.1 (Held aside, Bare 64 ?36005026 63) — real ink on line 10, x≈290–470, y≈745–805, but its middle is crossed by the large brown blot (x≈300–370, y≈765–805). Correct to hold, but record it as blot-damaged rather than unreadable; closest alternatives Bare 64 36005026 63 or Bare 64 13.
+- 12.2 (Held aside, 57 36005026 36005026 ?63) — same cause: line 11 opening word, x≈270–430, y≈800–860, overrun by the blot at x≈165–255/230–260. Visible part supports 57 + two minims + 63.
+- 13.1 (Held aside, 1 ?87 ?36005026 36005026 87) — line 12 opening word, x≈270–470, y≈850–915; the blot covers the second and third signs. Hold is right; note that the first sign is clearly a 1 with full tail, so the "1" need not be queried.
+- 14.1 (?63 87 63 57 36005026 63) — NOT fully clean: the top of the second and third signs is clipped by the same blot edge (y≈905). It is treated as a normal candidate while 13.1 next to it is held; the two should be given the same status. Propose marking 14.1 doubtful with alternative ?63 87 63 57 13.
+- 11.9 (+4 87 54) — only one post passes through the low bar; the second upright stops above it. Propose +Crossed 87 54.
+- 17.6 (?Marked +4 75) — the raised mark above is clearly present and separate from the bar; the bar does pass through both shafts. Propose dropping both queries: Marked +4 75.
+- 21.13 (63 ?7 ?75) — sits on a brown ink spot (line 20 right end). I can see one shaft only, which supports 7 over 3, but the tail is lost in the spot. Keep doubtful, and record the obscuring spot so a second editor does not read it as ink.
+- 12.5 (87 3 296 87 54 ?Marked 75) — unusually long run; by eye there is a wider-than-letter gap after the 54, and the Marked+75 tail sits slightly higher. Possible JOIN of two groups. Propose checking the boundary and, if confirmed, splitting into 87 3 296 87 54 and Marked 75.
+- 19.11 (Bare 296 63 57 63 75) and 20.1 (?4 87 63 Bare 296 75) — these two adjacent crops overlap the same stretch of ink at the line 18/19 right end; one of them includes a sign already counted in the other. Second editor should re-cut both rectangles.
+- 13.9 (?1 87 ?3 57 36005026 ?63) — the queried 3 has two shafts to the base, so 3 is right, not 7; and the initial is a plain 1. Propose 1 87 3 57 36005026 63.
+- 8.5 (1 87 ?799) — 799 is a rare form; the crop shows only a short hook, which looks the same as the 54 used in 7.2/12.1. Propose 1 87 54 unless the cover forces 799.
+- 9.6 (·54) and 17.3 (·45) carry existing covers I cannot check here (word sheets skipped at your request).
+- No missing-word gaps found in lines 5–21: every stretch of ink between x265 and the line end is accounted for by a crop, except the left-blot area of lines 10–12 which is covered by the held-aside items above.
+
+Reading proof sheets 7–9.
+REVIEW — proof sheets 7–9 (rows 22.8–36.10 = page lines 21–35)
+
+- Correction to my earlier note on +13(n): having now seen 28.1 (·60 64 +13(4)) beside the dictionary picture of Group 13, n counts the arch and bowl as well as the slants, so 2 slants = +13(4). My proof-2 remark on 49.3 was wrong — 49.3 also shows 2 slants and +13(4) is correct there. Withdraw that proposed change.
+- MISSING ITEM (most important finding): the isolated stroke at x≈320–540, y≈1945–2005 — a long horizontal bar with a looped, crossed left end, standing alone in the gap between block A and block B, over the brown stain — has no crop anywhere in proof1–9 and is not accounted for. Row 32.1 (first word of block B, x≈330–520, y≈2010–2085) is a separate, lower shape. Propose adding a held-aside entry for the stray stroke, rect ≈ x315–545, y1940–2010, described as a trial/cancelled pen stroke, so it is not later mistaken for a lost word.
+- 32.1 (?7 Bare 57 54 54 57 63 87 63) — the opening gallows has a single shaft running to the base line with a long flat top arm, so 7 is right; drop the query.
+- Vellum crease, not ink: a hairline crease runs diagonally across the right half of lines 23–30 and shows inside crops 24.6, 25.6, 25.7 and 30.1. In 24.6 it cuts straight through the group and could be read as an extra slant. Confirm that no sign in 24.6 / 25.6 / 25.7 was derived from it; the "?296" query in 24.6 is probably caused by it.
+- 35.4 (Marked 296 3) — the crop looks clipped at its right edge: the final gallows loses its right-hand stroke at the rectangle boundary, and there is ink continuing. Propose widening the rectangle by about 40px to the right and re-reading; likely Marked 296 3 + a further sign.
+- 29.5 (54 Marked 57 54 Marked 75) — two raised marks in one group is unusual. The second mark sits very close to the descender of the line above. Second editor should confirm it belongs to this group and is not bleed from the previous line.
+- 26.12 (799) — a single-sign group standing alone at the line end. Check it is a word and not a clipped fragment of 26.11; if it is a fragment, merge into 26.11 (57 54 87 799).
+- 30.11 and 31.1 are the same word image (line-end and next line-start), identical shape; 31.1's leading query can be dropped.
+- 23.12 (?54 296 ?799) — the first shape is the same loop form read as plain 54 elsewhere (e.g. 23.1, 24.3); propose 54 296 ?799.
+- Star markers: none of the ten red/ink stars in the left margin (x≈175–245) has a crop, which is correct — they are decoration, not ink groups. Block B has no star and no marker crop, also correct.
+- Lines 21–35 otherwise show no gaps: every ink run between the left edge x≈265 and the line end is covered by a crop.
+
+Reading proof sheets 10–11.
+FIRST LOOK and REVIEW sets 1–3 were given above. Final set and summary:
+
+REVIEW — proof sheets 10–11 (rows 36.11–47.6 = page lines 36–46)
+
+- 44.1 (Held aside, ?87 ?63 ?87), 46.2 (Held aside, ?Marked 296 75) — both correctly held: they sit under the large brown blot x≈395–470, y≈2690–2805 and the smaller blot x≈510–600, y≈2845–2900.
+- 45.1 (?63 296 296 ?87 36005026 36005026 Bare 64 75) — INCONSISTENT STATUS. Its left third is under the same big blot as 44.1, yet nine signs are read from it as a normal candidate. Propose either holding it aside like its neighbours, or splitting it: by eye there is a word gap after the blotted head, giving a short group (x≈395–500) plus "Bare 64 75" (x≈500–640) at y≈2770–2825.
+- 40.9 (54 3 Bare 54 63 87 63) — JOIN. The crop shows a clear word gap before the last two signs. Propose splitting into 40.9 (54 3 Bare 54 63) and a new 40.9b (87 63), boundary at the gap about two thirds across the rectangle.
+- 37.10 (1 296 +4 296 75) — the opening is the usual 1+87 pair elsewhere (cf. 37.1, 39.2); a bare 1 before 296 occurs nowhere else on the page. Propose re-reading as 1 87 +4 296 75, or confirm the missing 87.
+- 37.6 (54) — single sign standing alone. Check whether it is a word or a clipped fragment of 37.5/37.7.
+- 38.11 (Marked 296 36005026 799) and 39.1 (64 57 36005026 36005026 ?63) are both crossed by a vellum crease; confirm the final slant in 38.11 and the queried 63 in 39.1 are ink, not crease.
+- 42.1 / 42.2 / 42.3 — three near-identical short groups in a row on line 41. This is genuine in the ink (I see three separate runs at y≈2600–2650), not a duplicated crop; 42.1 begins with 64 and the other two do not.
+- 51.3 / 51.4 (Bare +4 75 twice) — likewise a genuine adjacent repetition on the last line.
+- 44.5 (?3 Bare 75) — the gallows has two shafts to the base; drop the query.
+
+LINKS (within this page only; word sheets 1–9 skipped at your request, so no cover numbers are claimed and all links are "=" repetitions)
+
+LINK =1.2 5.2 31.2 33.5 39.6 41.2 41.4 42.7 43.8 44.11 47.3 50.2
+LINK =15.2 25.11 30.2 35.8 37.8 40.2 45.8 49.7 50.5
+LINK =2.2 3.3 15.4 24.9 31.6 40.4 48.4 51.6
+LINK =3.4 3.5 7.9 10.5 13.8 14.5 18.4 20.10 37.4 48.8
+LINK =8.7 9.4 10.1 17.7 25.6 26.4 36.4 37.1 39.2 50.3
+LINK =10.4 12.6 22.3 23.4 26.7 31.3 34.5 36.3 39.4 40.6 41.5 43.2 43.4 43.9
+LINK =4.1 17.8 18.1 24.1 37.7
+LINK =6.5 7.4 7.6 9.3 18.8 23.5 23.11 29.9 41.9
+LINK =11.4 23.2 24.4 25.5 26.3 43.7
+LINK =17.9 19.9 21.7 23.6 31.5 47.10
+LINK =20.8 25.3 31.4 42.9 44.6 48.5 51.3 51.4
+LINK =17.6 22.9 23.3 23.8 26.6 34.4 35.10 36.9 41.6 43.3 45.3 47.7
+LINK =7.2 12.1 17.4 21.3 33.6 41.8 45.4 50.11
+LINK =18.7 22.5 34.7 35.7 45.9 50.6 51.5
+LINK =30.11 31.1
+LINK =42.2 42.3
+LINK =3.9 6.10
+LINK =28.1 49.3
+
+LIMITS
+
+- Covered: source.txt, page.png, view1–view6, signs.png, proof1–proof11 (every crop on each sheet) and all 51 proof rows, 1.1 through 51.7, plus 901.1 and the held-aside block 951.1–983.1. draft.txt was not in the packet (not listed in source.txt and not supplied), so the proposed readings were checked only against the sheet labels and the unmarked views.
+- Skipped by your instruction: words1.png–words9.png. Therefore no whole-word match to a reference cover is asserted, no cover number is confirmed or disputed, and the dot-covers appearing in labels (45, 54, 60, 79, 2400601) are left entirely to your cross-page pass. Links above are page-internal repeats only.
+- Page lines 1–50 were each followed across by hand in the views; row 1 and row 2 of the sheets are the two halves of physical line 1, so sheet rows 3–51 correspond to physical lines 2–50.
+- Not read / not judged: the left-edge strip x≈35–140 (the underlying leaf's edge, 33 held-aside items); the ten margin stars; the folio number "116".
+- Ink I could not resolve: the blot-covered openings of lines 10–12 (items 11.1, 12.2, 13.1, 14.1), the blotted areas of lines 43–45 (44.1, 45.1, 46.2), the ink spot at the line-20 end (21.13), and the stray stroke at x≈315–545, y≈1940–2010, which has no crop at all.
+- All judgements by eye from the supplied colour images; no tools, measurements, transcription or outside sources were used, and no files were changed.

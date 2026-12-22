@@ -1,0 +1,7 @@
+# Does the space above interior writing explain the pattern?
+
+Exploratory follow-up on the same passages, after seeing the high counts in positions 7–30, and the critic's observation that many G7s occur beyond the previous right edge. The comparisons are descriptive. No search for replacement groups.
+
+Use positions 7–30 on rows of at least 30 indexed shapes, with the same line pairs as the local width study. Count G7 among all these positions, both where the current guide starts to the right of the previous row's writing and elsewhere. Treat positions as opportunities even when uncertain. A repeated effect among positions underneath writing would challenge the explanation that the writer only needs bare space above a sign.
+
+For a stricter comparison require the previous line to extend at least 100 px beyond the current x, and boxes in both halves of those 100 px on the line above. Estimate the local vertical clearance from the median centre of the adjacent three indexed shapes on either side, excluding the candidate itself, to the lowest guide bottom above it within those 100 px. Match each opportunity on a wider row with one on an ordinary row on that page, without reuse, within 100 px horizontally and 15 px vertically. Sort by vertical difference then horizontal difference then line and position. Report the rows as well as positions. Repeat on the no-interruption subset. Current sign widths, sliding baselines, drawings and index gaps can still affect these estimates. Neither this test nor the preceding matches can establish what a sign meant.

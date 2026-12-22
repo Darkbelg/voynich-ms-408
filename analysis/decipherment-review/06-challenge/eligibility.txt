@@ -1,0 +1,23 @@
+herbal P0 identical unspaced clean lines 578
+ZL3b f35v.12 8 dchaiin d daiin
+ZL3b f35v.12 12 d aiin daiin
+ZL3b f35v.12 13 aiin d daiin
+ZL3b Counter({'opportunities': 2339, 'daiin': 135, 'correct': 127, 'aiin': 17})
+IT2a f35v.12 12 dchaiin daiin daiin
+IT2a f35v.12 17 daiin daiin daiin
+IT2a f35v.12 20 daiin dal daiin
+IT2a f35v.12 21 dal s daiin
+IT2a Counter({'opportunities': 2842, 'daiin': 161, 'correct': 152, 'aiin': 22})
+ZL only, IT only, shared, disagreements 1 32 151 [('f35v.12', 12)]
+ZL3b f100r.16 <!126/1st half>okeeos
+strict ['f102v2.19']
+optional ['f102v2.19']
+IT2a f100r.16 okeeos
+strict []
+optional []
+ZL3b f100r.18 <!126/2nd half>orol
+strict []
+optional ['f101v.22', 'f102v2.19']
+IT2a f100r.18 orol
+strict []
+optional ['f101v.22', 'f102v2.19']

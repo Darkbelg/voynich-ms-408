@@ -1,0 +1,13 @@
+mode	variants	shared	rarest	longest	controls	as_many	as_rare	as_long	both	rarest_both	controls_with_any_both	controls_with_rare_both	control_pairs	top
+index	recorded	11	1	4	12	0	2	12	1	75	139	116	142	G5 G3 G75
+index	pooled	13	2	5	12	0	2	4	1	75	139	122	142	G5 G3 G75
+trial	recorded	11	1	4	12	0	2	12	2	52	139	62	142	G5 G3 G75
+trial	pooled	13	2	5	12	0	2	4	2	52	139	65	142	G5 G3 G75
+line	recorded	30	2	6	12	10	7	12	1	63	138	126	142	G63 G64 G57 G8 G63
+line	pooled	38	2	6	12	11	7	12	4	21	139	14	142	G63 G64 G57 G8 G63
+segment	recorded	28	6	6	12	11	10	12	1	61	138	126	142	G5 G87 G54 G1 G87 G3
+segment	pooled	35	8	6	12	10	12	12	4	21	139	13	142	G3 G2 G87 G63 G5
+pair	recorded	0		0	12	12		12	0		0		142	
+pair	pooled	0		0	12	12		12	0		0		142	
+qualifier	recorded	10	20	4	12	2	11	11	1	74	137	107	142	G64 G57 G8 G63
+qualifier	pooled	12	20	5	12	0	11	6	1	74	137	115	142	G64 G57 G8 G63

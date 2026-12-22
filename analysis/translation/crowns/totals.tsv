@@ -1,0 +1,25 @@
+mode	style	corpus	pairs	same3	tail3	same4	near4	close	exact	within_scan_expected	distinct	linked	random_expected
+index	strict	HF	40	0	1	0	1	1	0	0.0004625515597401774	1	1	0.0027359781121751026
+index	strict	rest	430	12	10	5	10	0	0				
+index	strict	all	470	12	11	5	11	1	0				
+index	tips	HF	45	0	1	0	1	1	0	0.0005064497160176138	1	1	0.0027359781121751026
+index	tips	rest	604	17	15	6	13	0	0				
+index	tips	all	649	17	16	6	14	1	0				
+index	pooled	HF	45	0	1	0	1	1	0	0.0005064497160176138	1	1	0.0027359781121751026
+index	pooled	rest	747	19	17	10	17	0	0				
+index	pooled	all	792	19	18	10	18	1	0				
+index	expanded	HF	46	0	1	0	1	1	0	0.0029689757968598234	1	1	0.0027359781121751026
+index	expanded	rest	478	12	11	6	13	0	0				
+index	expanded	all	524	12	12	6	14	1	0				
+trial	strict	HF	36	0	1	0	1	1	0	0.00042575359213473736	1	1	0.0027359781121751026
+trial	strict	rest	398	10	10	6	12	0	0				
+trial	strict	all	434	10	11	6	13	1	0				
+trial	tips	HF	41	0	1	0	1	1	0	0.0004708779096294352	1	1	0.0027359781121751026
+trial	tips	rest	563	15	15	7	15	0	0				
+trial	tips	all	604	15	16	7	16	1	0				
+trial	pooled	HF	41	0	1	0	1	1	0	0.0004708779096294352	1	1	0.0027359781121751026
+trial	pooled	rest	706	17	17	11	19	0	0				
+trial	pooled	all	747	17	18	11	20	1	0				
+trial	expanded	HF	42	0	1	0	1	1	0	0.0020744764120520986	1	1	0.0027359781121751026
+trial	expanded	rest	446	10	11	7	15	0	0				
+trial	expanded	all	488	10	12	7	16	1	0				

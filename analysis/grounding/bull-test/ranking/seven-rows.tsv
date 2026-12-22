@@ -1,0 +1,50 @@
+A	B	errors	max_errors	variants	source_order	reverse_order	rank
+favourable	May	2	2	favourable + May			1
+favourable	neck or throat	2	2	favourable + neck | favourable + throat			1
+favourable	planting	2	2	favourable + planting	H54b		1
+favourable	Venus	3	3	favourable + Venus		H53d H57	4
+cold or dry	May	3	5	cold + May | dry + May			4
+cold or dry	neck or throat	3	5	cold + neck | cold + throat | dry + neck | dry + throat			4
+cold or dry	planting	3	5	cold + planting | dry + planting			4
+Moon	May	4	4	Moon + May			8
+Moon	neck or throat	4	4	Moon + neck | Moon + throat			8
+Moon	planting	4	4	Moon + planting			8
+cold or dry	Venus	4	6	cold + Venus | dry + Venus		H4b	8
+May	May	5	5	May + May			12
+May	neck or throat	5	5	May + neck | May + throat			12
+May	planting	5	5	May + planting			12
+neck or throat	May	5	5	neck + May | throat + May			12
+neck or throat	neck or throat	5	5	neck + neck | neck + throat | throat + neck | throat + throat	H7 S1	H7 S1	12
+neck or throat	planting	5	5	neck + planting | throat + planting			12
+planting	May	5	5	planting + May			12
+planting	neck or throat	5	5	planting + neck | planting + throat			12
+planting	planting	5	5	planting + planting			12
+Moon	Venus	5	5	Moon + Venus	H53d H67	H75b	12
+May	Venus	6	6	May + Venus			22
+neck or throat	Venus	6	6	neck + Venus | throat + Venus			22
+planting	Venus	6	6	planting + Venus			22
+favourable	cold or dry	6	6	favourable + cold | favourable + dry			22
+Venus	May	6	6	Venus + May			22
+Venus	neck or throat	6	6	Venus + neck | Venus + throat			22
+Venus	planting	6	6	Venus + planting			22
+favourable	favourable	7	7	favourable + favourable			29
+Venus	Venus	7	7	Venus + Venus			29
+cold or dry	cold or dry	7	9	cold + cold | cold + dry | dry + cold | dry + dry	G1 H4a H5	G1 H4a H5	29
+Moon	cold or dry	8	8	Moon + cold | Moon + dry	H4c		32
+cold or dry	favourable	8	10	cold + favourable | dry + favourable			32
+May	cold or dry	9	9	May + cold | May + dry			34
+neck or throat	cold or dry	9	9	neck + cold | neck + dry | throat + cold | throat + dry			34
+planting	cold or dry	9	9	planting + cold | planting + dry			34
+Moon	favourable	9	9	Moon + favourable			34
+May	favourable	10	10	May + favourable			38
+neck or throat	favourable	10	10	neck + favourable | throat + favourable			38
+planting	favourable	10	10	planting + favourable		H54b	38
+Venus	cold or dry	10	10	Venus + cold | Venus + dry	H4b		38
+favourable	Moon	11	11	favourable + Moon			42
+Venus	favourable	11	11	Venus + favourable	H53d H57		42
+cold or dry	Moon	12	14	cold + Moon | dry + Moon		H4c	44
+Moon	Moon	13	13	Moon + Moon			45
+May	Moon	14	14	May + Moon			46
+neck or throat	Moon	14	14	neck + Moon | throat + Moon			46
+planting	Moon	14	14	planting + Moon			46
+Venus	Moon	15	15	Venus + Moon	H75b	H53d H67	49

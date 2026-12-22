@@ -1,0 +1,41 @@
+mode	base	test	pairs	changed	expected	p
+index	G63	same entry	18	1	5.1214	0.0134274
+index	G63	same line	3	0	1.869	0.0515873
+index	G63	at most one line	11	0	3.5714	0.0046296
+index	G63	at most three lines	34	6	12.3048	0.0069133
+index	G63	next	75	21	30.4992	0.0008667
+index	G64	same entry	30	13	10.167	0.9226561
+index	G64	same line	12	6	4.6924	0.880871
+index	G64	at most one line	34	15	13.5289	0.7742317
+index	G64	at most three lines	82	28	28.6709	0.4708117
+index	G64	next	118	38	36.8367	0.683249
+index	bare	same entry	59	12	13.747	0.327794
+index	bare	same line	19	2	4.087	0.1381716
+index	bare	at most one line	70	16	16.8916	0.4545037
+index	bare	at most three lines	138	28	34.2882	0.098979
+index	bare	next	170	45	48.5081	0.2164635
+index	all other	same entry	305	101	105.259	0.3047897
+index	all other	same line	114	33	41.5638	0.0519709
+index	all other	at most one line	361	118	126.2401	0.1746005
+index	all other	at most three lines	793	263	280.7606	0.07538
+index	all other	next	846	271	284.4865	0.080647
+trial	G63	same entry	17	1	4.4548	0.0322108
+trial	G63	same line	2	0	1.2024	0.1547619
+trial	G63	at most one line	10	0	2.9048	0.0138889
+trial	G63	at most three lines	33	6	11.6381	0.0129051
+trial	G63	next	73	20	29.4992	0.0005463
+trial	G64	same entry	28	11	8.8995	0.870648
+trial	G64	same line	11	5	4.0971	0.8329017
+trial	G64	at most one line	30	11	11.2972	0.5319946
+trial	G64	at most three lines	77	24	25.6613	0.3659685
+trial	G64	next	115	35	34.4939	0.6172745
+trial	bare	same entry	56	11	12.7953	0.3089465
+trial	bare	same line	19	2	4.0032	0.147781
+trial	bare	at most one line	69	16	16.4169	0.5161588
+trial	bare	at most three lines	137	29	33.6946	0.1730802
+trial	bare	next	169	45	47.4752	0.3007173
+trial	all other	same entry	299	97	102.4604	0.2509926
+trial	all other	same line	113	32	40.5991	0.0495122
+trial	all other	at most one line	355	113	122.8153	0.1299636
+trial	all other	at most three lines	786	259	277.317	0.0689482
+trial	all other	next	845	267	281.1576	0.0695097

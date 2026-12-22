@@ -1,0 +1,1089 @@
+mask	sample	test	match	score	distinct_positive	scans	pairs	win	tie	loss	pct	page_pct
+original	dev	edge	scan	left	388	110	9685	6113	17	3555	63.21	59.74
+original	dev	edge	scan	right	388	110	9685	7196	15	2474	74.38	76.62
+original	dev	edge	scan	joint	388	110	9685	7369	0	2316	76.09	76.72
+original	dev	edge	scan	pool_left	388	110	9685	6173	27	3485	63.88	60.5
+original	dev	edge	scan	pool_right	388	110	9685	7047	21	2617	72.87	73.47
+original	dev	edge	scan	pool_joint	388	110	9685	7264	0	2421	75.0	74.2
+original	dev	edge	scan	both_strict	388	110	9685	4577			47.26	
+original	dev	edge	scan	pool_both_strict	388	110	9685	4544			46.92	
+original	dev	either	scan+initial	left	101	40	194	127	0	67	65.46	68.0
+original	dev	either	scan+initial	right	101	40	194	119	0	75	61.34	61.15
+original	dev	either	scan+initial	joint	101	40	194	130	0	64	67.01	68.53
+original	dev	either	scan+initial	pool_left	101	40	194	126	0	68	64.95	67.39
+original	dev	either	scan+initial	pool_right	101	40	194	104	0	90	53.61	46.03
+original	dev	either	scan+initial	pool_joint	101	40	194	126	0	68	64.95	68.56
+original	dev	either	scan+initial	both_strict	101	40	194	79			40.72	
+original	dev	either	scan+initial	pool_both_strict	101	40	194	69			35.57	
+original	dev	shafts	scan+initial	left	59	31	132	94	0	38	71.21	69.94
+original	dev	shafts	scan+initial	right	59	31	132	85	0	47	64.39	63.45
+original	dev	shafts	scan+initial	joint	59	31	132	92	0	40	69.7	64.85
+original	dev	shafts	scan+initial	pool_left	59	31	132	93	0	39	70.45	68.95
+original	dev	shafts	scan+initial	pool_right	59	31	132	75	0	57	56.82	48.61
+original	dev	shafts	scan+initial	pool_joint	59	31	132	91	0	41	68.94	66.68
+original	dev	shafts	scan+initial	both_strict	59	31	132	60			45.45	
+original	dev	shafts	scan+initial	pool_both_strict	59	31	132	55			41.67	
+original	dev	return	scan+initial	left	42	17	62	33	0	29	53.23	51.76
+original	dev	return	scan+initial	right	42	17	62	34	0	28	54.84	60.29
+original	dev	return	scan+initial	joint	42	17	62	38	0	24	61.29	72.35
+original	dev	return	scan+initial	pool_left	42	17	62	33	0	29	53.23	51.76
+original	dev	return	scan+initial	pool_right	42	17	62	29	0	33	46.77	49.22
+original	dev	return	scan+initial	pool_joint	42	17	62	35	0	27	56.45	69.31
+original	dev	return	scan+initial	both_strict	42	17	62	19			30.65	
+original	dev	return	scan+initial	pool_both_strict	42	17	62	14			22.58	
+original	dev	ordinary_wide	scan	left	3	3	10	3	0	7	30.0	33.33
+original	dev	ordinary_wide	scan	right	3	3	10	6	0	4	60.0	61.11
+original	dev	ordinary_wide	scan	joint	3	3	10	5	0	5	50.0	52.78
+original	dev	ordinary_wide	scan	pool_left	3	3	10	5	0	5	50.0	50.0
+original	dev	ordinary_wide	scan	pool_right	3	3	10	6	0	4	60.0	61.11
+original	dev	ordinary_wide	scan	pool_joint	3	3	10	6	0	4	60.0	61.11
+original	dev	ordinary_wide	scan	both_strict	3	3	10	3			30.0	
+original	dev	ordinary_wide	scan	pool_both_strict	3	3	10	4			40.0	
+original	dev	ordinary_all	scan	left	110	50	8389	4448	181	3760	54.1	56.65
+original	dev	ordinary_all	scan	right	110	50	8389	6104	12	2273	72.83	67.87
+original	dev	ordinary_all	scan	joint	110	50	8389	5949	0	2440	70.91	68.68
+original	dev	ordinary_all	scan	pool_left	110	50	8389	4425	192	3772	53.89	55.67
+original	dev	ordinary_all	scan	pool_right	110	50	8389	5996	23	2370	71.61	66.82
+original	dev	ordinary_all	scan	pool_joint	110	50	8389	5669	0	2720	67.58	65.59
+original	dev	ordinary_all	scan	both_strict	110	50	8389	3117			37.16	
+original	dev	ordinary_all	scan	pool_both_strict	110	50	8389	3128			37.29	
+original	dev	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+original	dev	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+original	dev	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+original	dev	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+original	dev	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+original	dev	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+original	dev	ordinary_wide	scan+row	both_strict	0	0	0	0				
+original	dev	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+original	dev	ordinary_all	scan+row	left	97	45	278	161	8	109	59.35	63.78
+original	dev	ordinary_all	scan+row	right	97	45	278	181	1	96	65.29	62.43
+original	dev	ordinary_all	scan+row	joint	97	45	278	185	0	93	66.55	66.45
+original	dev	ordinary_all	scan+row	pool_left	97	45	278	159	9	110	58.81	61.91
+original	dev	ordinary_all	scan+row	pool_right	97	45	278	187	2	89	67.63	66.77
+original	dev	ordinary_all	scan+row	pool_joint	97	45	278	184	0	94	66.19	66.48
+original	dev	ordinary_all	scan+row	both_strict	97	45	278	99			35.61	
+original	dev	ordinary_all	scan+row	pool_both_strict	97	45	278	102			36.69	
+original	dev	ordinary_wide	scan+prev	left	3	3	4	0	0	4	0.0	0.0
+original	dev	ordinary_wide	scan+prev	right	3	3	4	2	0	2	50.0	66.67
+original	dev	ordinary_wide	scan+prev	joint	3	3	4	1	0	3	25.0	33.33
+original	dev	ordinary_wide	scan+prev	pool_left	3	3	4	0	0	4	0.0	0.0
+original	dev	ordinary_wide	scan+prev	pool_right	3	3	4	2	0	2	50.0	66.67
+original	dev	ordinary_wide	scan+prev	pool_joint	3	3	4	2	0	2	50.0	66.67
+original	dev	ordinary_wide	scan+prev	both_strict	3	3	4	0			0.0	
+original	dev	ordinary_wide	scan+prev	pool_both_strict	3	3	4	0			0.0	
+original	dev	ordinary_all	scan+prev	left	101	44	3507	1700	181	1626	51.06	57.81
+original	dev	ordinary_all	scan+prev	right	101	44	3507	2674	6	827	76.33	72.06
+original	dev	ordinary_all	scan+prev	joint	101	44	3507	2504	0	1003	71.4	71.18
+original	dev	ordinary_all	scan+prev	pool_left	101	44	3507	1650	192	1665	49.79	55.3
+original	dev	ordinary_all	scan+prev	pool_right	101	44	3507	2610	10	887	74.57	69.41
+original	dev	ordinary_all	scan+prev	pool_joint	101	44	3507	2318	0	1189	66.1	68.58
+original	dev	ordinary_all	scan+prev	both_strict	101	44	3507	1258			35.87	
+original	dev	ordinary_all	scan+prev	pool_both_strict	101	44	3507	1208			34.45	
+original	dev	opening_wide	scan	left	5	5	9	8	0	1	88.89	95.0
+original	dev	opening_wide	scan	right	5	5	9	5	0	4	55.56	65.0
+original	dev	opening_wide	scan	joint	5	5	9	8	0	1	88.89	95.0
+original	dev	opening_wide	scan	pool_left	5	5	9	8	0	1	88.89	95.0
+original	dev	opening_wide	scan	pool_right	5	5	9	3	0	6	33.33	35.0
+original	dev	opening_wide	scan	pool_joint	5	5	9	8	0	1	88.89	95.0
+original	dev	opening_wide	scan	both_strict	5	5	9	4			44.44	
+original	dev	opening_wide	scan	pool_both_strict	5	5	9	2			22.22	
+original	dev	opening_all	scan	left	376	64	11907	5582	178	6147	47.63	48.35
+original	dev	opening_all	scan	right	376	64	11907	8116	42	3749	68.34	65.49
+original	dev	opening_all	scan	joint	376	64	11907	7321	0	4586	61.48	59.29
+original	dev	opening_all	scan	pool_left	376	64	11907	5507	195	6205	47.07	46.11
+original	dev	opening_all	scan	pool_right	376	64	11907	7970	61	3876	67.19	67.84
+original	dev	opening_all	scan	pool_joint	376	64	11907	7041	0	4866	59.13	60.69
+original	dev	opening_all	scan	both_strict	376	64	11907	3848			32.32	
+original	dev	opening_all	scan	pool_both_strict	376	64	11907	3670			30.82	
+original	dev	opening_wide	scan+row	left	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+row	right	1	1	1	0	0	1	0.0	0.0
+original	dev	opening_wide	scan+row	joint	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+row	pool_left	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+row	pool_right	1	1	1	0	0	1	0.0	0.0
+original	dev	opening_wide	scan+row	pool_joint	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+row	both_strict	1	1	1	0			0.0	
+original	dev	opening_wide	scan+row	pool_both_strict	1	1	1	0			0.0	
+original	dev	opening_all	scan+row	left	345	61	976	452	17	507	47.18	46.43
+original	dev	opening_all	scan+row	right	345	61	976	635	3	338	65.22	63.45
+original	dev	opening_all	scan+row	joint	345	61	976	556	0	420	56.97	55.65
+original	dev	opening_all	scan+row	pool_left	345	61	976	440	19	517	46.06	45.43
+original	dev	opening_all	scan+row	pool_right	345	61	976	663	7	306	68.29	68.44
+original	dev	opening_all	scan+row	pool_joint	345	61	976	565	0	411	57.89	58.06
+original	dev	opening_all	scan+row	both_strict	345	61	976	309			31.66	
+original	dev	opening_all	scan+row	pool_both_strict	345	61	976	308			31.56	
+original	dev	opening_wide	scan+prev	left	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+prev	right	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+prev	joint	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+prev	pool_left	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+prev	pool_right	1	1	1	0	0	1	0.0	0.0
+original	dev	opening_wide	scan+prev	pool_joint	1	1	1	1	0	0	100.0	100.0
+original	dev	opening_wide	scan+prev	both_strict	1	1	1	1			100.0	
+original	dev	opening_wide	scan+prev	pool_both_strict	1	1	1	0			0.0	
+original	dev	opening_all	scan+prev	left	313	51	5053	1975	178	2900	40.85	44.17
+original	dev	opening_all	scan+prev	right	313	51	5053	3439	24	1590	68.3	69.29
+original	dev	opening_all	scan+prev	joint	313	51	5053	2879	0	2174	56.98	56.87
+original	dev	opening_all	scan+prev	pool_left	313	51	5053	1927	195	2931	40.07	40.42
+original	dev	opening_all	scan+prev	pool_right	313	51	5053	3429	31	1593	68.17	69.25
+original	dev	opening_all	scan+prev	pool_joint	313	51	5053	2776	0	2277	54.94	55.97
+original	dev	opening_all	scan+prev	both_strict	313	51	5053	1330			26.32	
+original	dev	opening_all	scan+prev	pool_both_strict	313	51	5053	1285			25.43	
+original	dev	extent	scan	left	78	43	819	421	1	397	51.47	54.18
+original	dev	extent	scan	right	78	43	819	486	0	333	59.34	68.19
+original	dev	extent	scan	joint	78	43	819	461	0	358	56.29	65.49
+original	dev	extent	scan	pool_left	78	43	819	429	1	389	52.44	54.26
+original	dev	extent	scan	pool_right	78	43	819	479	0	340	58.49	69.91
+original	dev	extent	scan	pool_joint	78	43	819	458	0	361	55.92	65.44
+original	dev	extent	scan	both_strict	78	43	819	258			31.5	
+original	dev	extent	scan	pool_both_strict	78	43	819	262			31.99	
+original	reserve	edge	scan	left	85	18	2341	1694	7	640	72.51	70.72
+original	reserve	edge	scan	right	85	18	2341	1728	5	608	73.92	70.87
+original	reserve	edge	scan	joint	85	18	2341	1948	0	393	83.21	78.82
+original	reserve	edge	scan	pool_left	85	18	2341	1704	8	629	72.96	69.98
+original	reserve	edge	scan	pool_right	85	18	2341	1703	8	630	72.92	69.2
+original	reserve	edge	scan	pool_joint	85	18	2341	1924	0	417	82.19	77.07
+original	reserve	edge	scan	both_strict	85	18	2341	1255			53.61	
+original	reserve	edge	scan	pool_both_strict	85	18	2341	1240			52.97	
+original	reserve	either	scan+initial	left	31	10	78	60	0	18	76.92	75.45
+original	reserve	either	scan+initial	right	31	10	78	57	0	21	73.08	64.68
+original	reserve	either	scan+initial	joint	31	10	78	66	0	12	84.62	69.92
+original	reserve	either	scan+initial	pool_left	31	10	78	61	0	17	78.21	75.92
+original	reserve	either	scan+initial	pool_right	31	10	78	56	0	22	71.79	65.04
+original	reserve	either	scan+initial	pool_joint	31	10	78	65	0	13	83.33	69.25
+original	reserve	either	scan+initial	both_strict	31	10	78	44			56.41	
+original	reserve	either	scan+initial	pool_both_strict	31	10	78	44			56.41	
+original	reserve	shafts	scan+initial	left	25	9	72	56	0	16	77.78	72.35
+original	reserve	shafts	scan+initial	right	25	9	72	55	0	17	76.39	71.31
+original	reserve	shafts	scan+initial	joint	25	9	72	62	0	10	86.11	66.57
+original	reserve	shafts	scan+initial	pool_left	25	9	72	57	0	15	79.17	72.88
+original	reserve	shafts	scan+initial	pool_right	25	9	72	54	0	18	75.0	72.35
+original	reserve	shafts	scan+initial	pool_joint	25	9	72	61	0	11	84.72	65.83
+original	reserve	shafts	scan+initial	both_strict	25	9	72	42			58.33	
+original	reserve	shafts	scan+initial	pool_both_strict	25	9	72	42			58.33	
+original	reserve	return	scan+initial	left	6	3	6	4	0	2	66.67	66.67
+original	reserve	return	scan+initial	right	6	3	6	2	0	4	33.33	33.33
+original	reserve	return	scan+initial	joint	6	3	6	4	0	2	66.67	66.67
+original	reserve	return	scan+initial	pool_left	6	3	6	4	0	2	66.67	66.67
+original	reserve	return	scan+initial	pool_right	6	3	6	2	0	4	33.33	33.33
+original	reserve	return	scan+initial	pool_joint	6	3	6	4	0	2	66.67	66.67
+original	reserve	return	scan+initial	both_strict	6	3	6	2			33.33	
+original	reserve	return	scan+initial	pool_both_strict	6	3	6	2			33.33	
+original	reserve	ordinary_wide	scan	left	2	2	5	3	0	2	60.0	66.67
+original	reserve	ordinary_wide	scan	right	2	2	5	5	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan	joint	2	2	5	5	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan	pool_left	2	2	5	3	0	2	60.0	66.67
+original	reserve	ordinary_wide	scan	pool_right	2	2	5	5	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan	pool_joint	2	2	5	5	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan	both_strict	2	2	5	3			60.0	
+original	reserve	ordinary_wide	scan	pool_both_strict	2	2	5	3			60.0	
+original	reserve	ordinary_all	scan	left	18	9	1929	913	27	989	48.03	54.76
+original	reserve	ordinary_all	scan	right	18	9	1929	1635	1	293	84.78	83.17
+original	reserve	ordinary_all	scan	joint	18	9	1929	1467	0	462	76.05	76.41
+original	reserve	ordinary_all	scan	pool_left	18	9	1929	973	27	929	51.14	57.28
+original	reserve	ordinary_all	scan	pool_right	18	9	1929	1605	1	323	83.23	81.94
+original	reserve	ordinary_all	scan	pool_joint	18	9	1929	1438	0	491	74.55	76.29
+original	reserve	ordinary_all	scan	both_strict	18	9	1929	809			41.94	
+original	reserve	ordinary_all	scan	pool_both_strict	18	9	1929	864			44.79	
+original	reserve	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+original	reserve	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+original	reserve	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+original	reserve	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+original	reserve	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+original	reserve	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+original	reserve	ordinary_wide	scan+row	both_strict	0	0	0	0				
+original	reserve	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+original	reserve	ordinary_all	scan+row	left	15	7	64	33	1	30	52.34	53.91
+original	reserve	ordinary_all	scan+row	right	15	7	64	48	0	16	75.0	65.59
+original	reserve	ordinary_all	scan+row	joint	15	7	64	48	0	16	75.0	74.08
+original	reserve	ordinary_all	scan+row	pool_left	15	7	64	36	1	27	57.03	56.77
+original	reserve	ordinary_all	scan+row	pool_right	15	7	64	51	0	13	79.69	73.76
+original	reserve	ordinary_all	scan+row	pool_joint	15	7	64	48	0	16	75.0	73.67
+original	reserve	ordinary_all	scan+row	both_strict	15	7	64	26			40.62	
+original	reserve	ordinary_all	scan+row	pool_both_strict	15	7	64	32			50.0	
+original	reserve	ordinary_wide	scan+prev	left	2	2	3	1	0	2	33.33	50.0
+original	reserve	ordinary_wide	scan+prev	right	2	2	3	3	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan+prev	joint	2	2	3	3	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan+prev	pool_left	2	2	3	1	0	2	33.33	50.0
+original	reserve	ordinary_wide	scan+prev	pool_right	2	2	3	3	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan+prev	pool_joint	2	2	3	3	0	0	100.0	100.0
+original	reserve	ordinary_wide	scan+prev	both_strict	2	2	3	1			33.33	
+original	reserve	ordinary_wide	scan+prev	pool_both_strict	2	2	3	1			33.33	
+original	reserve	ordinary_all	scan+prev	left	16	9	596	168	27	401	30.45	48.74
+original	reserve	ordinary_all	scan+prev	right	16	9	596	479	1	116	80.45	81.98
+original	reserve	ordinary_all	scan+prev	joint	16	9	596	386	0	210	64.77	71.52
+original	reserve	ordinary_all	scan+prev	pool_left	16	9	596	190	27	379	34.14	48.68
+original	reserve	ordinary_all	scan+prev	pool_right	16	9	596	472	1	123	79.28	79.91
+original	reserve	ordinary_all	scan+prev	pool_joint	16	9	596	380	0	216	63.76	71.07
+original	reserve	ordinary_all	scan+prev	both_strict	16	9	596	145			24.33	
+original	reserve	ordinary_all	scan+prev	pool_both_strict	16	9	596	163			27.35	
+original	reserve	opening_wide	scan	left	4	4	14	9	0	5	64.29	76.79
+original	reserve	opening_wide	scan	right	4	4	14	11	0	3	78.57	81.25
+original	reserve	opening_wide	scan	joint	4	4	14	11	0	3	78.57	81.25
+original	reserve	opening_wide	scan	pool_left	4	4	14	9	0	5	64.29	76.79
+original	reserve	opening_wide	scan	pool_right	4	4	14	12	0	2	85.71	87.5
+original	reserve	opening_wide	scan	pool_joint	4	4	14	11	0	3	78.57	81.25
+original	reserve	opening_wide	scan	both_strict	4	4	14	7			50.0	
+original	reserve	opening_wide	scan	pool_both_strict	4	4	14	8			57.14	
+original	reserve	opening_all	scan	left	98	14	5380	2977	56	2347	55.86	54.89
+original	reserve	opening_all	scan	right	98	14	5380	3341	19	2020	62.28	56.31
+original	reserve	opening_all	scan	joint	98	14	5380	3338	0	2042	62.04	55.39
+original	reserve	opening_all	scan	pool_left	98	14	5380	2950	60	2370	55.39	53.57
+original	reserve	opening_all	scan	pool_right	98	14	5380	3523	22	1835	65.69	59.62
+original	reserve	opening_all	scan	pool_joint	98	14	5380	3400	0	1980	63.2	55.11
+original	reserve	opening_all	scan	both_strict	98	14	5380	1814			33.72	
+original	reserve	opening_all	scan	pool_both_strict	98	14	5380	1867			34.7	
+original	reserve	opening_wide	scan+row	left	2	2	2	2	0	0	100.0	100.0
+original	reserve	opening_wide	scan+row	right	2	2	2	1	0	1	50.0	50.0
+original	reserve	opening_wide	scan+row	joint	2	2	2	2	0	0	100.0	100.0
+original	reserve	opening_wide	scan+row	pool_left	2	2	2	2	0	0	100.0	100.0
+original	reserve	opening_wide	scan+row	pool_right	2	2	2	2	0	0	100.0	100.0
+original	reserve	opening_wide	scan+row	pool_joint	2	2	2	2	0	0	100.0	100.0
+original	reserve	opening_wide	scan+row	both_strict	2	2	2	1			50.0	
+original	reserve	opening_wide	scan+row	pool_both_strict	2	2	2	2			100.0	
+original	reserve	opening_all	scan+row	left	98	14	373	213	5	155	57.77	57.71
+original	reserve	opening_all	scan+row	right	98	14	373	204	1	168	54.83	55.91
+original	reserve	opening_all	scan+row	joint	98	14	373	217	0	156	58.18	49.22
+original	reserve	opening_all	scan+row	pool_left	98	14	373	205	6	162	55.76	56.58
+original	reserve	opening_all	scan+row	pool_right	98	14	373	236	1	136	63.4	64.02
+original	reserve	opening_all	scan+row	pool_joint	98	14	373	228	0	145	61.13	53.03
+original	reserve	opening_all	scan+row	both_strict	98	14	373	109			29.22	
+original	reserve	opening_all	scan+row	pool_both_strict	98	14	373	123			32.98	
+original	reserve	opening_wide	scan+prev	left	2	2	4	1	0	3	25.0	16.67
+original	reserve	opening_wide	scan+prev	right	2	2	4	4	0	0	100.0	100.0
+original	reserve	opening_wide	scan+prev	joint	2	2	4	3	0	1	75.0	50.0
+original	reserve	opening_wide	scan+prev	pool_left	2	2	4	1	0	3	25.0	16.67
+original	reserve	opening_wide	scan+prev	pool_right	2	2	4	4	0	0	100.0	100.0
+original	reserve	opening_wide	scan+prev	pool_joint	2	2	4	3	0	1	75.0	50.0
+original	reserve	opening_wide	scan+prev	both_strict	2	2	4	1			25.0	
+original	reserve	opening_wide	scan+prev	pool_both_strict	2	2	4	1			25.0	
+original	reserve	opening_all	scan+prev	left	85	12	2087	981	56	1050	48.35	47.48
+original	reserve	opening_all	scan+prev	right	85	12	2087	1422	4	661	68.23	52.34
+original	reserve	opening_all	scan+prev	joint	85	12	2087	1311	0	776	62.82	49.01
+original	reserve	opening_all	scan+prev	pool_left	85	12	2087	973	60	1054	48.06	42.56
+original	reserve	opening_all	scan+prev	pool_right	85	12	2087	1518	4	565	72.83	57.94
+original	reserve	opening_all	scan+prev	pool_joint	85	12	2087	1328	0	759	63.63	50.83
+original	reserve	opening_all	scan+prev	both_strict	85	12	2087	627			30.04	
+original	reserve	opening_all	scan+prev	pool_both_strict	85	12	2087	680			32.58	
+original	reserve	extent	scan	left	14	9	64	36	0	28	56.25	55.6
+original	reserve	extent	scan	right	14	9	64	51	0	13	79.69	82.18
+original	reserve	extent	scan	joint	14	9	64	51	0	13	79.69	84.35
+original	reserve	extent	scan	pool_left	14	9	64	34	0	30	53.12	52.13
+original	reserve	extent	scan	pool_right	14	9	64	47	0	17	73.44	77.73
+original	reserve	extent	scan	pool_joint	14	9	64	47	0	17	73.44	81.53
+original	reserve	extent	scan	both_strict	14	9	64	28			43.75	
+original	reserve	extent	scan	pool_both_strict	14	9	64	26			40.62	
+detached	dev	edge	scan	left	388	110	9681	6110	17	3554	63.2	59.78
+detached	dev	edge	scan	right	388	110	9681	7196	15	2470	74.41	76.79
+detached	dev	edge	scan	joint	388	110	9681	7363	0	2318	76.06	76.64
+detached	dev	edge	scan	pool_left	388	110	9681	6168	27	3486	63.85	60.86
+detached	dev	edge	scan	pool_right	388	110	9681	7045	21	2615	72.88	73.43
+detached	dev	edge	scan	pool_joint	388	110	9681	7262	0	2419	75.01	74.23
+detached	dev	edge	scan	both_strict	388	110	9681	4583			47.34	
+detached	dev	edge	scan	pool_both_strict	388	110	9681	4543			46.93	
+detached	dev	either	scan+initial	left	100	39	193	126	0	67	65.28	67.18
+detached	dev	either	scan+initial	right	100	39	193	119	0	74	61.66	62.72
+detached	dev	either	scan+initial	joint	100	39	193	129	0	64	66.84	67.73
+detached	dev	either	scan+initial	pool_left	100	39	193	125	0	68	64.77	66.56
+detached	dev	either	scan+initial	pool_right	100	39	193	104	0	89	53.89	47.21
+detached	dev	either	scan+initial	pool_joint	100	39	193	125	0	68	64.77	67.75
+detached	dev	either	scan+initial	both_strict	100	39	193	79			40.93	
+detached	dev	either	scan+initial	pool_both_strict	100	39	193	69			35.75	
+detached	dev	shafts	scan+initial	left	59	31	132	94	0	38	71.21	69.94
+detached	dev	shafts	scan+initial	right	59	31	132	85	0	47	64.39	63.45
+detached	dev	shafts	scan+initial	joint	59	31	132	92	0	40	69.7	64.85
+detached	dev	shafts	scan+initial	pool_left	59	31	132	93	0	39	70.45	68.95
+detached	dev	shafts	scan+initial	pool_right	59	31	132	75	0	57	56.82	48.61
+detached	dev	shafts	scan+initial	pool_joint	59	31	132	91	0	41	68.94	66.68
+detached	dev	shafts	scan+initial	both_strict	59	31	132	60			45.45	
+detached	dev	shafts	scan+initial	pool_both_strict	59	31	132	55			41.67	
+detached	dev	return	scan+initial	left	41	16	61	32	0	29	52.46	48.75
+detached	dev	return	scan+initial	right	41	16	61	34	0	27	55.74	64.06
+detached	dev	return	scan+initial	joint	41	16	61	37	0	24	60.66	70.62
+detached	dev	return	scan+initial	pool_left	41	16	61	32	0	29	52.46	48.75
+detached	dev	return	scan+initial	pool_right	41	16	61	29	0	32	47.54	52.29
+detached	dev	return	scan+initial	pool_joint	41	16	61	34	0	27	55.74	67.4
+detached	dev	return	scan+initial	both_strict	41	16	61	19			31.15	
+detached	dev	return	scan+initial	pool_both_strict	41	16	61	14			22.95	
+detached	dev	ordinary_wide	scan	left	3	3	10	3	0	7	30.0	33.33
+detached	dev	ordinary_wide	scan	right	3	3	10	6	0	4	60.0	61.11
+detached	dev	ordinary_wide	scan	joint	3	3	10	5	0	5	50.0	52.78
+detached	dev	ordinary_wide	scan	pool_left	3	3	10	5	0	5	50.0	50.0
+detached	dev	ordinary_wide	scan	pool_right	3	3	10	6	0	4	60.0	61.11
+detached	dev	ordinary_wide	scan	pool_joint	3	3	10	6	0	4	60.0	61.11
+detached	dev	ordinary_wide	scan	both_strict	3	3	10	3			30.0	
+detached	dev	ordinary_wide	scan	pool_both_strict	3	3	10	4			40.0	
+detached	dev	ordinary_all	scan	left	107	50	8138	4260	134	3744	53.17	56.46
+detached	dev	ordinary_all	scan	right	107	50	8138	5853	12	2273	72.0	67.5
+detached	dev	ordinary_all	scan	joint	107	50	8138	5698	0	2440	70.02	68.3
+detached	dev	ordinary_all	scan	pool_left	107	50	8138	4239	144	3755	52.97	55.49
+detached	dev	ordinary_all	scan	pool_right	107	50	8138	5746	23	2369	70.75	66.5
+detached	dev	ordinary_all	scan	pool_joint	107	50	8138	5429	0	2709	66.71	65.37
+detached	dev	ordinary_all	scan	both_strict	107	50	8138	2934			36.05	
+detached	dev	ordinary_all	scan	pool_both_strict	107	50	8138	2943			36.16	
+detached	dev	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+detached	dev	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+detached	dev	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+detached	dev	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+detached	dev	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+detached	dev	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+detached	dev	ordinary_wide	scan+row	both_strict	0	0	0	0				
+detached	dev	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+detached	dev	ordinary_all	scan+row	left	94	45	275	158	8	109	58.91	63.64
+detached	dev	ordinary_all	scan+row	right	94	45	275	176	1	98	64.18	62.0
+detached	dev	ordinary_all	scan+row	joint	94	45	275	182	0	93	66.18	66.21
+detached	dev	ordinary_all	scan+row	pool_left	94	45	275	156	9	110	58.36	61.53
+detached	dev	ordinary_all	scan+row	pool_right	94	45	275	183	2	90	66.91	66.7
+detached	dev	ordinary_all	scan+row	pool_joint	94	45	275	181	0	94	65.82	66.0
+detached	dev	ordinary_all	scan+row	both_strict	94	45	275	95			34.55	
+detached	dev	ordinary_all	scan+row	pool_both_strict	94	45	275	99			36.0	
+detached	dev	ordinary_wide	scan+prev	left	3	3	4	0	0	4	0.0	0.0
+detached	dev	ordinary_wide	scan+prev	right	3	3	4	2	0	2	50.0	66.67
+detached	dev	ordinary_wide	scan+prev	joint	3	3	4	1	0	3	25.0	33.33
+detached	dev	ordinary_wide	scan+prev	pool_left	3	3	4	0	0	4	0.0	0.0
+detached	dev	ordinary_wide	scan+prev	pool_right	3	3	4	2	0	2	50.0	66.67
+detached	dev	ordinary_wide	scan+prev	pool_joint	3	3	4	2	0	2	50.0	66.67
+detached	dev	ordinary_wide	scan+prev	both_strict	3	3	4	0			0.0	
+detached	dev	ordinary_wide	scan+prev	pool_both_strict	3	3	4	0			0.0	
+detached	dev	ordinary_all	scan+prev	left	98	44	3356	1624	134	1598	50.39	56.32
+detached	dev	ordinary_all	scan+prev	right	98	44	3356	2522	6	828	75.24	71.75
+detached	dev	ordinary_all	scan+prev	joint	98	44	3356	2350	0	1006	70.02	71.06
+detached	dev	ordinary_all	scan+prev	pool_left	98	44	3356	1571	144	1641	48.96	53.76
+detached	dev	ordinary_all	scan+prev	pool_right	98	44	3356	2457	10	889	73.36	69.37
+detached	dev	ordinary_all	scan+prev	pool_joint	98	44	3356	2171	0	1185	64.69	68.61
+detached	dev	ordinary_all	scan+prev	both_strict	98	44	3356	1183			35.25	
+detached	dev	ordinary_all	scan+prev	pool_both_strict	98	44	3356	1128			33.61	
+detached	dev	opening_wide	scan	left	5	5	9	8	0	1	88.89	95.0
+detached	dev	opening_wide	scan	right	5	5	9	5	0	4	55.56	65.0
+detached	dev	opening_wide	scan	joint	5	5	9	8	0	1	88.89	95.0
+detached	dev	opening_wide	scan	pool_left	5	5	9	9	0	0	100.0	100.0
+detached	dev	opening_wide	scan	pool_right	5	5	9	3	0	6	33.33	35.0
+detached	dev	opening_wide	scan	pool_joint	5	5	9	8	0	1	88.89	95.0
+detached	dev	opening_wide	scan	both_strict	5	5	9	4			44.44	
+detached	dev	opening_wide	scan	pool_both_strict	5	5	9	3			33.33	
+detached	dev	opening_all	scan	left	376	64	11907	5577	178	6152	47.59	47.54
+detached	dev	opening_all	scan	right	376	64	11907	8114	42	3751	68.32	65.53
+detached	dev	opening_all	scan	joint	376	64	11907	7310	0	4597	61.39	59.27
+detached	dev	opening_all	scan	pool_left	376	64	11907	5492	195	6220	46.94	45.96
+detached	dev	opening_all	scan	pool_right	376	64	11907	7962	61	3884	67.12	67.8
+detached	dev	opening_all	scan	pool_joint	376	64	11907	7024	0	4883	58.99	60.52
+detached	dev	opening_all	scan	both_strict	376	64	11907	3837			32.22	
+detached	dev	opening_all	scan	pool_both_strict	376	64	11907	3641			30.58	
+detached	dev	opening_wide	scan+row	left	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+row	right	1	1	1	0	0	1	0.0	0.0
+detached	dev	opening_wide	scan+row	joint	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+row	pool_left	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+row	pool_right	1	1	1	0	0	1	0.0	0.0
+detached	dev	opening_wide	scan+row	pool_joint	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+row	both_strict	1	1	1	0			0.0	
+detached	dev	opening_wide	scan+row	pool_both_strict	1	1	1	0			0.0	
+detached	dev	opening_all	scan+row	left	345	61	976	450	17	509	46.98	45.57
+detached	dev	opening_all	scan+row	right	345	61	976	635	3	338	65.22	63.44
+detached	dev	opening_all	scan+row	joint	345	61	976	557	0	419	57.07	55.68
+detached	dev	opening_all	scan+row	pool_left	345	61	976	442	19	515	46.26	45.33
+detached	dev	opening_all	scan+row	pool_right	345	61	976	663	7	306	68.29	68.34
+detached	dev	opening_all	scan+row	pool_joint	345	61	976	563	0	413	57.68	57.97
+detached	dev	opening_all	scan+row	both_strict	345	61	976	307			31.45	
+detached	dev	opening_all	scan+row	pool_both_strict	345	61	976	310			31.76	
+detached	dev	opening_wide	scan+prev	left	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+prev	right	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+prev	joint	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+prev	pool_left	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+prev	pool_right	1	1	1	0	0	1	0.0	0.0
+detached	dev	opening_wide	scan+prev	pool_joint	1	1	1	1	0	0	100.0	100.0
+detached	dev	opening_wide	scan+prev	both_strict	1	1	1	1			100.0	
+detached	dev	opening_wide	scan+prev	pool_both_strict	1	1	1	0			0.0	
+detached	dev	opening_all	scan+prev	left	313	51	5053	1975	178	2900	40.85	44.15
+detached	dev	opening_all	scan+prev	right	313	51	5053	3439	24	1590	68.3	69.32
+detached	dev	opening_all	scan+prev	joint	313	51	5053	2878	0	2175	56.96	56.89
+detached	dev	opening_all	scan+prev	pool_left	313	51	5053	1926	195	2932	40.05	40.39
+detached	dev	opening_all	scan+prev	pool_right	313	51	5053	3429	31	1593	68.17	69.25
+detached	dev	opening_all	scan+prev	pool_joint	313	51	5053	2774	0	2279	54.9	55.97
+detached	dev	opening_all	scan+prev	both_strict	313	51	5053	1329			26.3	
+detached	dev	opening_all	scan+prev	pool_both_strict	313	51	5053	1282			25.37	
+detached	dev	extent	scan	left	78	43	819	421	1	397	51.47	54.1
+detached	dev	extent	scan	right	78	43	819	487	0	332	59.46	68.21
+detached	dev	extent	scan	joint	78	43	819	461	0	358	56.29	65.51
+detached	dev	extent	scan	pool_left	78	43	819	428	1	390	52.32	54.14
+detached	dev	extent	scan	pool_right	78	43	819	477	0	342	58.24	69.87
+detached	dev	extent	scan	pool_joint	78	43	819	459	0	360	56.04	65.45
+detached	dev	extent	scan	both_strict	78	43	819	259			31.62	
+detached	dev	extent	scan	pool_both_strict	78	43	819	260			31.75	
+detached	reserve	edge	scan	left	85	18	2333	1690	7	636	72.59	70.72
+detached	reserve	edge	scan	right	85	18	2333	1725	5	603	74.05	71.0
+detached	reserve	edge	scan	joint	85	18	2333	1942	0	391	83.24	78.83
+detached	reserve	edge	scan	pool_left	85	18	2333	1702	8	623	73.12	70.08
+detached	reserve	edge	scan	pool_right	85	18	2333	1700	8	625	73.04	69.23
+detached	reserve	edge	scan	pool_joint	85	18	2333	1923	0	410	82.43	77.21
+detached	reserve	edge	scan	both_strict	85	18	2333	1253			53.71	
+detached	reserve	edge	scan	pool_both_strict	85	18	2333	1238			53.06	
+detached	reserve	either	scan+initial	left	29	10	76	60	0	16	78.95	77.2
+detached	reserve	either	scan+initial	right	29	10	76	57	0	19	75.0	65.43
+detached	reserve	either	scan+initial	joint	29	10	76	66	0	10	86.84	71.17
+detached	reserve	either	scan+initial	pool_left	29	10	76	60	0	16	78.95	77.2
+detached	reserve	either	scan+initial	pool_right	29	10	76	56	0	20	73.68	65.54
+detached	reserve	either	scan+initial	pool_joint	29	10	76	65	0	11	85.53	70.5
+detached	reserve	either	scan+initial	both_strict	29	10	76	44			57.89	
+detached	reserve	either	scan+initial	pool_both_strict	29	10	76	43			56.58	
+detached	reserve	shafts	scan+initial	left	25	9	72	56	0	16	77.78	72.35
+detached	reserve	shafts	scan+initial	right	25	9	72	55	0	17	76.39	71.31
+detached	reserve	shafts	scan+initial	joint	25	9	72	62	0	10	86.11	66.57
+detached	reserve	shafts	scan+initial	pool_left	25	9	72	56	0	16	77.78	72.35
+detached	reserve	shafts	scan+initial	pool_right	25	9	72	54	0	18	75.0	72.35
+detached	reserve	shafts	scan+initial	pool_joint	25	9	72	61	0	11	84.72	65.83
+detached	reserve	shafts	scan+initial	both_strict	25	9	72	42			58.33	
+detached	reserve	shafts	scan+initial	pool_both_strict	25	9	72	41			56.94	
+detached	reserve	return	scan+initial	left	4	2	4	4	0	0	100.0	100.0
+detached	reserve	return	scan+initial	right	4	2	4	2	0	2	50.0	50.0
+detached	reserve	return	scan+initial	joint	4	2	4	4	0	0	100.0	100.0
+detached	reserve	return	scan+initial	pool_left	4	2	4	4	0	0	100.0	100.0
+detached	reserve	return	scan+initial	pool_right	4	2	4	2	0	2	50.0	50.0
+detached	reserve	return	scan+initial	pool_joint	4	2	4	4	0	0	100.0	100.0
+detached	reserve	return	scan+initial	both_strict	4	2	4	2			50.0	
+detached	reserve	return	scan+initial	pool_both_strict	4	2	4	2			50.0	
+detached	reserve	ordinary_wide	scan	left	2	2	5	3	0	2	60.0	66.67
+detached	reserve	ordinary_wide	scan	right	2	2	5	5	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan	joint	2	2	5	5	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan	pool_left	2	2	5	3	0	2	60.0	66.67
+detached	reserve	ordinary_wide	scan	pool_right	2	2	5	5	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan	pool_joint	2	2	5	5	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan	both_strict	2	2	5	3			60.0	
+detached	reserve	ordinary_wide	scan	pool_both_strict	2	2	5	3			60.0	
+detached	reserve	ordinary_all	scan	left	16	9	1597	776	6	815	48.78	54.59
+detached	reserve	ordinary_all	scan	right	16	9	1597	1322	1	274	82.81	82.15
+detached	reserve	ordinary_all	scan	joint	16	9	1597	1180	0	417	73.89	75.12
+detached	reserve	ordinary_all	scan	pool_left	16	9	1597	842	6	749	52.91	57.26
+detached	reserve	ordinary_all	scan	pool_right	16	9	1597	1290	1	306	80.81	80.66
+detached	reserve	ordinary_all	scan	pool_joint	16	9	1597	1162	0	435	72.76	75.26
+detached	reserve	ordinary_all	scan	both_strict	16	9	1597	678			42.45	
+detached	reserve	ordinary_all	scan	pool_both_strict	16	9	1597	735			46.02	
+detached	reserve	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+detached	reserve	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+detached	reserve	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+detached	reserve	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+detached	reserve	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+detached	reserve	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+detached	reserve	ordinary_wide	scan+row	both_strict	0	0	0	0				
+detached	reserve	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+detached	reserve	ordinary_all	scan+row	left	13	7	56	26	0	30	46.43	50.75
+detached	reserve	ordinary_all	scan+row	right	13	7	56	40	0	16	71.43	64.62
+detached	reserve	ordinary_all	scan+row	joint	13	7	56	40	0	16	71.43	72.37
+detached	reserve	ordinary_all	scan+row	pool_left	13	7	56	29	0	27	51.79	53.61
+detached	reserve	ordinary_all	scan+row	pool_right	13	7	56	43	0	13	76.79	73.03
+detached	reserve	ordinary_all	scan+row	pool_joint	13	7	56	40	0	16	71.43	72.21
+detached	reserve	ordinary_all	scan+row	both_strict	13	7	56	19			33.93	
+detached	reserve	ordinary_all	scan+row	pool_both_strict	13	7	56	25			44.64	
+detached	reserve	ordinary_wide	scan+prev	left	2	2	3	1	0	2	33.33	50.0
+detached	reserve	ordinary_wide	scan+prev	right	2	2	3	3	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan+prev	joint	2	2	3	3	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan+prev	pool_left	2	2	3	1	0	2	33.33	50.0
+detached	reserve	ordinary_wide	scan+prev	pool_right	2	2	3	3	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan+prev	pool_joint	2	2	3	3	0	0	100.0	100.0
+detached	reserve	ordinary_wide	scan+prev	both_strict	2	2	3	1			33.33	
+detached	reserve	ordinary_wide	scan+prev	pool_both_strict	2	2	3	1			33.33	
+detached	reserve	ordinary_all	scan+prev	left	15	9	484	146	6	332	30.79	48.25
+detached	reserve	ordinary_all	scan+prev	right	15	9	484	374	1	109	77.38	81.12
+detached	reserve	ordinary_all	scan+prev	joint	15	9	484	291	0	193	60.12	69.99
+detached	reserve	ordinary_all	scan+prev	pool_left	15	9	484	168	6	310	35.33	48.18
+detached	reserve	ordinary_all	scan+prev	pool_right	15	9	484	366	1	117	75.72	78.45
+detached	reserve	ordinary_all	scan+prev	pool_joint	15	9	484	289	0	195	59.71	69.78
+detached	reserve	ordinary_all	scan+prev	both_strict	15	9	484	125			25.83	
+detached	reserve	ordinary_all	scan+prev	pool_both_strict	15	9	484	140			28.93	
+detached	reserve	opening_wide	scan	left	4	4	14	9	0	5	64.29	76.79
+detached	reserve	opening_wide	scan	right	4	4	14	11	0	3	78.57	81.25
+detached	reserve	opening_wide	scan	joint	4	4	14	11	0	3	78.57	81.25
+detached	reserve	opening_wide	scan	pool_left	4	4	14	9	0	5	64.29	76.79
+detached	reserve	opening_wide	scan	pool_right	4	4	14	12	0	2	85.71	87.5
+detached	reserve	opening_wide	scan	pool_joint	4	4	14	11	0	3	78.57	81.25
+detached	reserve	opening_wide	scan	both_strict	4	4	14	7			50.0	
+detached	reserve	opening_wide	scan	pool_both_strict	4	4	14	8			57.14	
+detached	reserve	opening_all	scan	left	98	14	5380	2982	56	2342	55.95	54.92
+detached	reserve	opening_all	scan	right	98	14	5380	3340	19	2021	62.26	56.41
+detached	reserve	opening_all	scan	joint	98	14	5380	3345	0	2035	62.17	54.65
+detached	reserve	opening_all	scan	pool_left	98	14	5380	2963	60	2357	55.63	53.54
+detached	reserve	opening_all	scan	pool_right	98	14	5380	3513	22	1845	65.5	59.45
+detached	reserve	opening_all	scan	pool_joint	98	14	5380	3402	0	1978	63.23	55.02
+detached	reserve	opening_all	scan	both_strict	98	14	5380	1810			33.64	
+detached	reserve	opening_all	scan	pool_both_strict	98	14	5380	1872			34.8	
+detached	reserve	opening_wide	scan+row	left	2	2	2	2	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+row	right	2	2	2	1	0	1	50.0	50.0
+detached	reserve	opening_wide	scan+row	joint	2	2	2	2	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+row	pool_left	2	2	2	2	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+row	pool_right	2	2	2	2	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+row	pool_joint	2	2	2	2	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+row	both_strict	2	2	2	1			50.0	
+detached	reserve	opening_wide	scan+row	pool_both_strict	2	2	2	2			100.0	
+detached	reserve	opening_all	scan+row	left	98	14	373	213	5	155	57.77	57.71
+detached	reserve	opening_all	scan+row	right	98	14	373	206	1	166	55.36	56.62
+detached	reserve	opening_all	scan+row	joint	98	14	373	216	0	157	57.91	48.2
+detached	reserve	opening_all	scan+row	pool_left	98	14	373	207	6	160	56.3	56.76
+detached	reserve	opening_all	scan+row	pool_right	98	14	373	236	1	136	63.4	63.82
+detached	reserve	opening_all	scan+row	pool_joint	98	14	373	228	0	145	61.13	53.03
+detached	reserve	opening_all	scan+row	both_strict	98	14	373	110			29.49	
+detached	reserve	opening_all	scan+row	pool_both_strict	98	14	373	125			33.51	
+detached	reserve	opening_wide	scan+prev	left	2	2	4	1	0	3	25.0	16.67
+detached	reserve	opening_wide	scan+prev	right	2	2	4	4	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+prev	joint	2	2	4	3	0	1	75.0	50.0
+detached	reserve	opening_wide	scan+prev	pool_left	2	2	4	1	0	3	25.0	16.67
+detached	reserve	opening_wide	scan+prev	pool_right	2	2	4	4	0	0	100.0	100.0
+detached	reserve	opening_wide	scan+prev	pool_joint	2	2	4	3	0	1	75.0	50.0
+detached	reserve	opening_wide	scan+prev	both_strict	2	2	4	1			25.0	
+detached	reserve	opening_wide	scan+prev	pool_both_strict	2	2	4	1			25.0	
+detached	reserve	opening_all	scan+prev	left	85	12	2087	977	56	1054	48.16	47.4
+detached	reserve	opening_all	scan+prev	right	85	12	2087	1426	4	657	68.42	52.41
+detached	reserve	opening_all	scan+prev	joint	85	12	2087	1313	0	774	62.91	48.13
+detached	reserve	opening_all	scan+prev	pool_left	85	12	2087	976	60	1051	48.2	42.61
+detached	reserve	opening_all	scan+prev	pool_right	85	12	2087	1514	4	569	72.64	56.51
+detached	reserve	opening_all	scan+prev	pool_joint	85	12	2087	1330	0	757	63.73	50.86
+detached	reserve	opening_all	scan+prev	both_strict	85	12	2087	627			30.04	
+detached	reserve	opening_all	scan+prev	pool_both_strict	85	12	2087	681			32.63	
+detached	reserve	extent	scan	left	14	9	64	36	0	28	56.25	55.6
+detached	reserve	extent	scan	right	14	9	64	51	0	13	79.69	82.18
+detached	reserve	extent	scan	joint	14	9	64	51	0	13	79.69	84.35
+detached	reserve	extent	scan	pool_left	14	9	64	34	0	30	53.12	52.13
+detached	reserve	extent	scan	pool_right	14	9	64	48	0	16	75.0	78.43
+detached	reserve	extent	scan	pool_joint	14	9	64	47	0	17	73.44	81.53
+detached	reserve	extent	scan	both_strict	14	9	64	28			43.75	
+detached	reserve	extent	scan	pool_both_strict	14	9	64	26			40.62	
+ambiguous	dev	edge	scan	left	388	110	9685	6113	17	3555	63.21	59.74
+ambiguous	dev	edge	scan	right	388	110	9685	7196	15	2474	74.38	76.62
+ambiguous	dev	edge	scan	joint	388	110	9685	7369	0	2316	76.09	76.72
+ambiguous	dev	edge	scan	pool_left	388	110	9685	6173	27	3485	63.88	60.5
+ambiguous	dev	edge	scan	pool_right	388	110	9685	7047	21	2617	72.87	73.47
+ambiguous	dev	edge	scan	pool_joint	388	110	9685	7264	0	2421	75.0	74.2
+ambiguous	dev	edge	scan	both_strict	388	110	9685	4577			47.26	
+ambiguous	dev	edge	scan	pool_both_strict	388	110	9685	4544			46.92	
+ambiguous	dev	either	scan+initial	left	101	40	194	127	0	67	65.46	68.0
+ambiguous	dev	either	scan+initial	right	101	40	194	119	0	75	61.34	61.15
+ambiguous	dev	either	scan+initial	joint	101	40	194	130	0	64	67.01	68.53
+ambiguous	dev	either	scan+initial	pool_left	101	40	194	126	0	68	64.95	67.39
+ambiguous	dev	either	scan+initial	pool_right	101	40	194	104	0	90	53.61	46.03
+ambiguous	dev	either	scan+initial	pool_joint	101	40	194	126	0	68	64.95	68.56
+ambiguous	dev	either	scan+initial	both_strict	101	40	194	79			40.72	
+ambiguous	dev	either	scan+initial	pool_both_strict	101	40	194	69			35.57	
+ambiguous	dev	shafts	scan+initial	left	59	31	132	94	0	38	71.21	69.94
+ambiguous	dev	shafts	scan+initial	right	59	31	132	85	0	47	64.39	63.45
+ambiguous	dev	shafts	scan+initial	joint	59	31	132	92	0	40	69.7	64.85
+ambiguous	dev	shafts	scan+initial	pool_left	59	31	132	93	0	39	70.45	68.95
+ambiguous	dev	shafts	scan+initial	pool_right	59	31	132	75	0	57	56.82	48.61
+ambiguous	dev	shafts	scan+initial	pool_joint	59	31	132	91	0	41	68.94	66.68
+ambiguous	dev	shafts	scan+initial	both_strict	59	31	132	60			45.45	
+ambiguous	dev	shafts	scan+initial	pool_both_strict	59	31	132	55			41.67	
+ambiguous	dev	return	scan+initial	left	42	17	62	33	0	29	53.23	51.76
+ambiguous	dev	return	scan+initial	right	42	17	62	34	0	28	54.84	60.29
+ambiguous	dev	return	scan+initial	joint	42	17	62	38	0	24	61.29	72.35
+ambiguous	dev	return	scan+initial	pool_left	42	17	62	33	0	29	53.23	51.76
+ambiguous	dev	return	scan+initial	pool_right	42	17	62	29	0	33	46.77	49.22
+ambiguous	dev	return	scan+initial	pool_joint	42	17	62	35	0	27	56.45	69.31
+ambiguous	dev	return	scan+initial	both_strict	42	17	62	19			30.65	
+ambiguous	dev	return	scan+initial	pool_both_strict	42	17	62	14			22.58	
+ambiguous	dev	ordinary_wide	scan	left	3	3	10	3	0	7	30.0	33.33
+ambiguous	dev	ordinary_wide	scan	right	3	3	10	6	0	4	60.0	61.11
+ambiguous	dev	ordinary_wide	scan	joint	3	3	10	5	0	5	50.0	52.78
+ambiguous	dev	ordinary_wide	scan	pool_left	3	3	10	5	0	5	50.0	50.0
+ambiguous	dev	ordinary_wide	scan	pool_right	3	3	10	6	0	4	60.0	61.11
+ambiguous	dev	ordinary_wide	scan	pool_joint	3	3	10	6	0	4	60.0	61.11
+ambiguous	dev	ordinary_wide	scan	both_strict	3	3	10	3			30.0	
+ambiguous	dev	ordinary_wide	scan	pool_both_strict	3	3	10	4			40.0	
+ambiguous	dev	ordinary_all	scan	left	104	49	8275	4377	180	3718	53.98	56.52
+ambiguous	dev	ordinary_all	scan	right	104	49	8275	6026	12	2237	72.89	67.85
+ambiguous	dev	ordinary_all	scan	joint	104	49	8275	5877	0	2398	71.02	68.79
+ambiguous	dev	ordinary_all	scan	pool_left	104	49	8275	4345	191	3739	53.66	55.36
+ambiguous	dev	ordinary_all	scan	pool_right	104	49	8275	5946	23	2306	71.99	67.29
+ambiguous	dev	ordinary_all	scan	pool_joint	104	49	8275	5607	0	2668	67.76	65.82
+ambiguous	dev	ordinary_all	scan	both_strict	104	49	8275	3071			37.11	
+ambiguous	dev	ordinary_all	scan	pool_both_strict	104	49	8275	3089			37.33	
+ambiguous	dev	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+ambiguous	dev	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+ambiguous	dev	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+ambiguous	dev	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+ambiguous	dev	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+ambiguous	dev	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+ambiguous	dev	ordinary_wide	scan+row	both_strict	0	0	0	0				
+ambiguous	dev	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+ambiguous	dev	ordinary_all	scan+row	left	91	44	272	158	8	106	59.56	64.09
+ambiguous	dev	ordinary_all	scan+row	right	91	44	272	180	1	91	66.36	63.47
+ambiguous	dev	ordinary_all	scan+row	joint	91	44	272	184	0	88	67.65	67.58
+ambiguous	dev	ordinary_all	scan+row	pool_left	91	44	272	155	9	108	58.64	61.8
+ambiguous	dev	ordinary_all	scan+row	pool_right	91	44	272	187	2	83	69.12	68.29
+ambiguous	dev	ordinary_all	scan+row	pool_joint	91	44	272	183	0	89	67.28	67.61
+ambiguous	dev	ordinary_all	scan+row	both_strict	91	44	272	98			36.03	
+ambiguous	dev	ordinary_all	scan+row	pool_both_strict	91	44	272	102			37.5	
+ambiguous	dev	ordinary_wide	scan+prev	left	3	3	4	0	0	4	0.0	0.0
+ambiguous	dev	ordinary_wide	scan+prev	right	3	3	4	2	0	2	50.0	66.67
+ambiguous	dev	ordinary_wide	scan+prev	joint	3	3	4	1	0	3	25.0	33.33
+ambiguous	dev	ordinary_wide	scan+prev	pool_left	3	3	4	0	0	4	0.0	0.0
+ambiguous	dev	ordinary_wide	scan+prev	pool_right	3	3	4	2	0	2	50.0	66.67
+ambiguous	dev	ordinary_wide	scan+prev	pool_joint	3	3	4	2	0	2	50.0	66.67
+ambiguous	dev	ordinary_wide	scan+prev	both_strict	3	3	4	0			0.0	
+ambiguous	dev	ordinary_wide	scan+prev	pool_both_strict	3	3	4	0			0.0	
+ambiguous	dev	ordinary_all	scan+prev	left	95	43	3457	1676	180	1601	51.08	58.01
+ambiguous	dev	ordinary_all	scan+prev	right	95	43	3457	2632	6	819	76.22	71.78
+ambiguous	dev	ordinary_all	scan+prev	joint	95	43	3457	2473	0	984	71.54	71.39
+ambiguous	dev	ordinary_all	scan+prev	pool_left	95	43	3457	1621	191	1645	49.65	55.21
+ambiguous	dev	ordinary_all	scan+prev	pool_right	95	43	3457	2587	10	860	74.98	69.96
+ambiguous	dev	ordinary_all	scan+prev	pool_joint	95	43	3457	2292	0	1165	66.3	68.97
+ambiguous	dev	ordinary_all	scan+prev	both_strict	95	43	3457	1237			35.78	
+ambiguous	dev	ordinary_all	scan+prev	pool_both_strict	95	43	3457	1190			34.42	
+ambiguous	dev	opening_wide	scan	left	5	5	9	8	0	1	88.89	95.0
+ambiguous	dev	opening_wide	scan	right	5	5	9	5	0	4	55.56	65.0
+ambiguous	dev	opening_wide	scan	joint	5	5	9	8	0	1	88.89	95.0
+ambiguous	dev	opening_wide	scan	pool_left	5	5	9	8	0	1	88.89	95.0
+ambiguous	dev	opening_wide	scan	pool_right	5	5	9	3	0	6	33.33	35.0
+ambiguous	dev	opening_wide	scan	pool_joint	5	5	9	8	0	1	88.89	95.0
+ambiguous	dev	opening_wide	scan	both_strict	5	5	9	4			44.44	
+ambiguous	dev	opening_wide	scan	pool_both_strict	5	5	9	2			22.22	
+ambiguous	dev	opening_all	scan	left	376	64	11907	5582	178	6147	47.63	48.35
+ambiguous	dev	opening_all	scan	right	376	64	11907	8116	42	3749	68.34	65.49
+ambiguous	dev	opening_all	scan	joint	376	64	11907	7321	0	4586	61.48	59.29
+ambiguous	dev	opening_all	scan	pool_left	376	64	11907	5507	195	6205	47.07	46.11
+ambiguous	dev	opening_all	scan	pool_right	376	64	11907	7970	61	3876	67.19	67.84
+ambiguous	dev	opening_all	scan	pool_joint	376	64	11907	7041	0	4866	59.13	60.69
+ambiguous	dev	opening_all	scan	both_strict	376	64	11907	3848			32.32	
+ambiguous	dev	opening_all	scan	pool_both_strict	376	64	11907	3670			30.82	
+ambiguous	dev	opening_wide	scan+row	left	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+row	right	1	1	1	0	0	1	0.0	0.0
+ambiguous	dev	opening_wide	scan+row	joint	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+row	pool_left	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+row	pool_right	1	1	1	0	0	1	0.0	0.0
+ambiguous	dev	opening_wide	scan+row	pool_joint	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+row	both_strict	1	1	1	0			0.0	
+ambiguous	dev	opening_wide	scan+row	pool_both_strict	1	1	1	0			0.0	
+ambiguous	dev	opening_all	scan+row	left	345	61	976	452	17	507	47.18	46.43
+ambiguous	dev	opening_all	scan+row	right	345	61	976	635	3	338	65.22	63.45
+ambiguous	dev	opening_all	scan+row	joint	345	61	976	556	0	420	56.97	55.65
+ambiguous	dev	opening_all	scan+row	pool_left	345	61	976	440	19	517	46.06	45.43
+ambiguous	dev	opening_all	scan+row	pool_right	345	61	976	663	7	306	68.29	68.44
+ambiguous	dev	opening_all	scan+row	pool_joint	345	61	976	565	0	411	57.89	58.06
+ambiguous	dev	opening_all	scan+row	both_strict	345	61	976	309			31.66	
+ambiguous	dev	opening_all	scan+row	pool_both_strict	345	61	976	308			31.56	
+ambiguous	dev	opening_wide	scan+prev	left	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+prev	right	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+prev	joint	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+prev	pool_left	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+prev	pool_right	1	1	1	0	0	1	0.0	0.0
+ambiguous	dev	opening_wide	scan+prev	pool_joint	1	1	1	1	0	0	100.0	100.0
+ambiguous	dev	opening_wide	scan+prev	both_strict	1	1	1	1			100.0	
+ambiguous	dev	opening_wide	scan+prev	pool_both_strict	1	1	1	0			0.0	
+ambiguous	dev	opening_all	scan+prev	left	313	51	5053	1975	178	2900	40.85	44.17
+ambiguous	dev	opening_all	scan+prev	right	313	51	5053	3439	24	1590	68.3	69.29
+ambiguous	dev	opening_all	scan+prev	joint	313	51	5053	2879	0	2174	56.98	56.87
+ambiguous	dev	opening_all	scan+prev	pool_left	313	51	5053	1927	195	2931	40.07	40.42
+ambiguous	dev	opening_all	scan+prev	pool_right	313	51	5053	3429	31	1593	68.17	69.25
+ambiguous	dev	opening_all	scan+prev	pool_joint	313	51	5053	2776	0	2277	54.94	55.97
+ambiguous	dev	opening_all	scan+prev	both_strict	313	51	5053	1330			26.32	
+ambiguous	dev	opening_all	scan+prev	pool_both_strict	313	51	5053	1285			25.43	
+ambiguous	dev	extent	scan	left	78	43	819	421	1	397	51.47	54.18
+ambiguous	dev	extent	scan	right	78	43	819	486	0	333	59.34	68.19
+ambiguous	dev	extent	scan	joint	78	43	819	461	0	358	56.29	65.49
+ambiguous	dev	extent	scan	pool_left	78	43	819	429	1	389	52.44	54.26
+ambiguous	dev	extent	scan	pool_right	78	43	819	479	0	340	58.49	69.91
+ambiguous	dev	extent	scan	pool_joint	78	43	819	458	0	361	55.92	65.44
+ambiguous	dev	extent	scan	both_strict	78	43	819	258			31.5	
+ambiguous	dev	extent	scan	pool_both_strict	78	43	819	262			31.99	
+ambiguous	reserve	edge	scan	left	85	18	2341	1694	7	640	72.51	70.72
+ambiguous	reserve	edge	scan	right	85	18	2341	1728	5	608	73.92	70.87
+ambiguous	reserve	edge	scan	joint	85	18	2341	1948	0	393	83.21	78.82
+ambiguous	reserve	edge	scan	pool_left	85	18	2341	1704	8	629	72.96	69.98
+ambiguous	reserve	edge	scan	pool_right	85	18	2341	1703	8	630	72.92	69.2
+ambiguous	reserve	edge	scan	pool_joint	85	18	2341	1924	0	417	82.19	77.07
+ambiguous	reserve	edge	scan	both_strict	85	18	2341	1255			53.61	
+ambiguous	reserve	edge	scan	pool_both_strict	85	18	2341	1240			52.97	
+ambiguous	reserve	either	scan+initial	left	31	10	78	60	0	18	76.92	75.45
+ambiguous	reserve	either	scan+initial	right	31	10	78	57	0	21	73.08	64.68
+ambiguous	reserve	either	scan+initial	joint	31	10	78	66	0	12	84.62	69.92
+ambiguous	reserve	either	scan+initial	pool_left	31	10	78	61	0	17	78.21	75.92
+ambiguous	reserve	either	scan+initial	pool_right	31	10	78	56	0	22	71.79	65.04
+ambiguous	reserve	either	scan+initial	pool_joint	31	10	78	65	0	13	83.33	69.25
+ambiguous	reserve	either	scan+initial	both_strict	31	10	78	44			56.41	
+ambiguous	reserve	either	scan+initial	pool_both_strict	31	10	78	44			56.41	
+ambiguous	reserve	shafts	scan+initial	left	25	9	72	56	0	16	77.78	72.35
+ambiguous	reserve	shafts	scan+initial	right	25	9	72	55	0	17	76.39	71.31
+ambiguous	reserve	shafts	scan+initial	joint	25	9	72	62	0	10	86.11	66.57
+ambiguous	reserve	shafts	scan+initial	pool_left	25	9	72	57	0	15	79.17	72.88
+ambiguous	reserve	shafts	scan+initial	pool_right	25	9	72	54	0	18	75.0	72.35
+ambiguous	reserve	shafts	scan+initial	pool_joint	25	9	72	61	0	11	84.72	65.83
+ambiguous	reserve	shafts	scan+initial	both_strict	25	9	72	42			58.33	
+ambiguous	reserve	shafts	scan+initial	pool_both_strict	25	9	72	42			58.33	
+ambiguous	reserve	return	scan+initial	left	6	3	6	4	0	2	66.67	66.67
+ambiguous	reserve	return	scan+initial	right	6	3	6	2	0	4	33.33	33.33
+ambiguous	reserve	return	scan+initial	joint	6	3	6	4	0	2	66.67	66.67
+ambiguous	reserve	return	scan+initial	pool_left	6	3	6	4	0	2	66.67	66.67
+ambiguous	reserve	return	scan+initial	pool_right	6	3	6	2	0	4	33.33	33.33
+ambiguous	reserve	return	scan+initial	pool_joint	6	3	6	4	0	2	66.67	66.67
+ambiguous	reserve	return	scan+initial	both_strict	6	3	6	2			33.33	
+ambiguous	reserve	return	scan+initial	pool_both_strict	6	3	6	2			33.33	
+ambiguous	reserve	ordinary_wide	scan	left	2	2	5	3	0	2	60.0	66.67
+ambiguous	reserve	ordinary_wide	scan	right	2	2	5	5	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan	joint	2	2	5	5	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan	pool_left	2	2	5	3	0	2	60.0	66.67
+ambiguous	reserve	ordinary_wide	scan	pool_right	2	2	5	5	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan	pool_joint	2	2	5	5	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan	both_strict	2	2	5	3			60.0	
+ambiguous	reserve	ordinary_wide	scan	pool_both_strict	2	2	5	3			60.0	
+ambiguous	reserve	ordinary_all	scan	left	18	9	1929	913	27	989	48.03	54.76
+ambiguous	reserve	ordinary_all	scan	right	18	9	1929	1635	1	293	84.78	83.17
+ambiguous	reserve	ordinary_all	scan	joint	18	9	1929	1467	0	462	76.05	76.41
+ambiguous	reserve	ordinary_all	scan	pool_left	18	9	1929	973	27	929	51.14	57.28
+ambiguous	reserve	ordinary_all	scan	pool_right	18	9	1929	1605	1	323	83.23	81.94
+ambiguous	reserve	ordinary_all	scan	pool_joint	18	9	1929	1438	0	491	74.55	76.29
+ambiguous	reserve	ordinary_all	scan	both_strict	18	9	1929	809			41.94	
+ambiguous	reserve	ordinary_all	scan	pool_both_strict	18	9	1929	864			44.79	
+ambiguous	reserve	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+ambiguous	reserve	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+ambiguous	reserve	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+ambiguous	reserve	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+ambiguous	reserve	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+ambiguous	reserve	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+ambiguous	reserve	ordinary_wide	scan+row	both_strict	0	0	0	0				
+ambiguous	reserve	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+ambiguous	reserve	ordinary_all	scan+row	left	15	7	64	33	1	30	52.34	53.91
+ambiguous	reserve	ordinary_all	scan+row	right	15	7	64	48	0	16	75.0	65.59
+ambiguous	reserve	ordinary_all	scan+row	joint	15	7	64	48	0	16	75.0	74.08
+ambiguous	reserve	ordinary_all	scan+row	pool_left	15	7	64	36	1	27	57.03	56.77
+ambiguous	reserve	ordinary_all	scan+row	pool_right	15	7	64	51	0	13	79.69	73.76
+ambiguous	reserve	ordinary_all	scan+row	pool_joint	15	7	64	48	0	16	75.0	73.67
+ambiguous	reserve	ordinary_all	scan+row	both_strict	15	7	64	26			40.62	
+ambiguous	reserve	ordinary_all	scan+row	pool_both_strict	15	7	64	32			50.0	
+ambiguous	reserve	ordinary_wide	scan+prev	left	2	2	3	1	0	2	33.33	50.0
+ambiguous	reserve	ordinary_wide	scan+prev	right	2	2	3	3	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan+prev	joint	2	2	3	3	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan+prev	pool_left	2	2	3	1	0	2	33.33	50.0
+ambiguous	reserve	ordinary_wide	scan+prev	pool_right	2	2	3	3	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan+prev	pool_joint	2	2	3	3	0	0	100.0	100.0
+ambiguous	reserve	ordinary_wide	scan+prev	both_strict	2	2	3	1			33.33	
+ambiguous	reserve	ordinary_wide	scan+prev	pool_both_strict	2	2	3	1			33.33	
+ambiguous	reserve	ordinary_all	scan+prev	left	16	9	596	168	27	401	30.45	48.74
+ambiguous	reserve	ordinary_all	scan+prev	right	16	9	596	479	1	116	80.45	81.98
+ambiguous	reserve	ordinary_all	scan+prev	joint	16	9	596	386	0	210	64.77	71.52
+ambiguous	reserve	ordinary_all	scan+prev	pool_left	16	9	596	190	27	379	34.14	48.68
+ambiguous	reserve	ordinary_all	scan+prev	pool_right	16	9	596	472	1	123	79.28	79.91
+ambiguous	reserve	ordinary_all	scan+prev	pool_joint	16	9	596	380	0	216	63.76	71.07
+ambiguous	reserve	ordinary_all	scan+prev	both_strict	16	9	596	145			24.33	
+ambiguous	reserve	ordinary_all	scan+prev	pool_both_strict	16	9	596	163			27.35	
+ambiguous	reserve	opening_wide	scan	left	4	4	14	9	0	5	64.29	76.79
+ambiguous	reserve	opening_wide	scan	right	4	4	14	11	0	3	78.57	81.25
+ambiguous	reserve	opening_wide	scan	joint	4	4	14	11	0	3	78.57	81.25
+ambiguous	reserve	opening_wide	scan	pool_left	4	4	14	9	0	5	64.29	76.79
+ambiguous	reserve	opening_wide	scan	pool_right	4	4	14	12	0	2	85.71	87.5
+ambiguous	reserve	opening_wide	scan	pool_joint	4	4	14	11	0	3	78.57	81.25
+ambiguous	reserve	opening_wide	scan	both_strict	4	4	14	7			50.0	
+ambiguous	reserve	opening_wide	scan	pool_both_strict	4	4	14	8			57.14	
+ambiguous	reserve	opening_all	scan	left	98	14	5380	2977	56	2347	55.86	54.89
+ambiguous	reserve	opening_all	scan	right	98	14	5380	3341	19	2020	62.28	56.31
+ambiguous	reserve	opening_all	scan	joint	98	14	5380	3338	0	2042	62.04	55.39
+ambiguous	reserve	opening_all	scan	pool_left	98	14	5380	2950	60	2370	55.39	53.57
+ambiguous	reserve	opening_all	scan	pool_right	98	14	5380	3523	22	1835	65.69	59.62
+ambiguous	reserve	opening_all	scan	pool_joint	98	14	5380	3400	0	1980	63.2	55.11
+ambiguous	reserve	opening_all	scan	both_strict	98	14	5380	1814			33.72	
+ambiguous	reserve	opening_all	scan	pool_both_strict	98	14	5380	1867			34.7	
+ambiguous	reserve	opening_wide	scan+row	left	2	2	2	2	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+row	right	2	2	2	1	0	1	50.0	50.0
+ambiguous	reserve	opening_wide	scan+row	joint	2	2	2	2	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+row	pool_left	2	2	2	2	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+row	pool_right	2	2	2	2	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+row	pool_joint	2	2	2	2	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+row	both_strict	2	2	2	1			50.0	
+ambiguous	reserve	opening_wide	scan+row	pool_both_strict	2	2	2	2			100.0	
+ambiguous	reserve	opening_all	scan+row	left	98	14	373	213	5	155	57.77	57.71
+ambiguous	reserve	opening_all	scan+row	right	98	14	373	204	1	168	54.83	55.91
+ambiguous	reserve	opening_all	scan+row	joint	98	14	373	217	0	156	58.18	49.22
+ambiguous	reserve	opening_all	scan+row	pool_left	98	14	373	205	6	162	55.76	56.58
+ambiguous	reserve	opening_all	scan+row	pool_right	98	14	373	236	1	136	63.4	64.02
+ambiguous	reserve	opening_all	scan+row	pool_joint	98	14	373	228	0	145	61.13	53.03
+ambiguous	reserve	opening_all	scan+row	both_strict	98	14	373	109			29.22	
+ambiguous	reserve	opening_all	scan+row	pool_both_strict	98	14	373	123			32.98	
+ambiguous	reserve	opening_wide	scan+prev	left	2	2	4	1	0	3	25.0	16.67
+ambiguous	reserve	opening_wide	scan+prev	right	2	2	4	4	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+prev	joint	2	2	4	3	0	1	75.0	50.0
+ambiguous	reserve	opening_wide	scan+prev	pool_left	2	2	4	1	0	3	25.0	16.67
+ambiguous	reserve	opening_wide	scan+prev	pool_right	2	2	4	4	0	0	100.0	100.0
+ambiguous	reserve	opening_wide	scan+prev	pool_joint	2	2	4	3	0	1	75.0	50.0
+ambiguous	reserve	opening_wide	scan+prev	both_strict	2	2	4	1			25.0	
+ambiguous	reserve	opening_wide	scan+prev	pool_both_strict	2	2	4	1			25.0	
+ambiguous	reserve	opening_all	scan+prev	left	85	12	2087	981	56	1050	48.35	47.48
+ambiguous	reserve	opening_all	scan+prev	right	85	12	2087	1422	4	661	68.23	52.34
+ambiguous	reserve	opening_all	scan+prev	joint	85	12	2087	1311	0	776	62.82	49.01
+ambiguous	reserve	opening_all	scan+prev	pool_left	85	12	2087	973	60	1054	48.06	42.56
+ambiguous	reserve	opening_all	scan+prev	pool_right	85	12	2087	1518	4	565	72.83	57.94
+ambiguous	reserve	opening_all	scan+prev	pool_joint	85	12	2087	1328	0	759	63.63	50.83
+ambiguous	reserve	opening_all	scan+prev	both_strict	85	12	2087	627			30.04	
+ambiguous	reserve	opening_all	scan+prev	pool_both_strict	85	12	2087	680			32.58	
+ambiguous	reserve	extent	scan	left	14	9	64	36	0	28	56.25	55.6
+ambiguous	reserve	extent	scan	right	14	9	64	51	0	13	79.69	82.18
+ambiguous	reserve	extent	scan	joint	14	9	64	51	0	13	79.69	84.35
+ambiguous	reserve	extent	scan	pool_left	14	9	64	34	0	30	53.12	52.13
+ambiguous	reserve	extent	scan	pool_right	14	9	64	47	0	17	73.44	77.73
+ambiguous	reserve	extent	scan	pool_joint	14	9	64	47	0	17	73.44	81.53
+ambiguous	reserve	extent	scan	both_strict	14	9	64	28			43.75	
+ambiguous	reserve	extent	scan	pool_both_strict	14	9	64	26			40.62	
+both	dev	edge	scan	left	388	110	9681	6110	17	3554	63.2	59.78
+both	dev	edge	scan	right	388	110	9681	7196	15	2470	74.41	76.79
+both	dev	edge	scan	joint	388	110	9681	7363	0	2318	76.06	76.64
+both	dev	edge	scan	pool_left	388	110	9681	6168	27	3486	63.85	60.86
+both	dev	edge	scan	pool_right	388	110	9681	7045	21	2615	72.88	73.43
+both	dev	edge	scan	pool_joint	388	110	9681	7262	0	2419	75.01	74.23
+both	dev	edge	scan	both_strict	388	110	9681	4583			47.34	
+both	dev	edge	scan	pool_both_strict	388	110	9681	4543			46.93	
+both	dev	either	scan+initial	left	100	39	193	126	0	67	65.28	67.18
+both	dev	either	scan+initial	right	100	39	193	119	0	74	61.66	62.72
+both	dev	either	scan+initial	joint	100	39	193	129	0	64	66.84	67.73
+both	dev	either	scan+initial	pool_left	100	39	193	125	0	68	64.77	66.56
+both	dev	either	scan+initial	pool_right	100	39	193	104	0	89	53.89	47.21
+both	dev	either	scan+initial	pool_joint	100	39	193	125	0	68	64.77	67.75
+both	dev	either	scan+initial	both_strict	100	39	193	79			40.93	
+both	dev	either	scan+initial	pool_both_strict	100	39	193	69			35.75	
+both	dev	shafts	scan+initial	left	59	31	132	94	0	38	71.21	69.94
+both	dev	shafts	scan+initial	right	59	31	132	85	0	47	64.39	63.45
+both	dev	shafts	scan+initial	joint	59	31	132	92	0	40	69.7	64.85
+both	dev	shafts	scan+initial	pool_left	59	31	132	93	0	39	70.45	68.95
+both	dev	shafts	scan+initial	pool_right	59	31	132	75	0	57	56.82	48.61
+both	dev	shafts	scan+initial	pool_joint	59	31	132	91	0	41	68.94	66.68
+both	dev	shafts	scan+initial	both_strict	59	31	132	60			45.45	
+both	dev	shafts	scan+initial	pool_both_strict	59	31	132	55			41.67	
+both	dev	return	scan+initial	left	41	16	61	32	0	29	52.46	48.75
+both	dev	return	scan+initial	right	41	16	61	34	0	27	55.74	64.06
+both	dev	return	scan+initial	joint	41	16	61	37	0	24	60.66	70.62
+both	dev	return	scan+initial	pool_left	41	16	61	32	0	29	52.46	48.75
+both	dev	return	scan+initial	pool_right	41	16	61	29	0	32	47.54	52.29
+both	dev	return	scan+initial	pool_joint	41	16	61	34	0	27	55.74	67.4
+both	dev	return	scan+initial	both_strict	41	16	61	19			31.15	
+both	dev	return	scan+initial	pool_both_strict	41	16	61	14			22.95	
+both	dev	ordinary_wide	scan	left	3	3	10	3	0	7	30.0	33.33
+both	dev	ordinary_wide	scan	right	3	3	10	6	0	4	60.0	61.11
+both	dev	ordinary_wide	scan	joint	3	3	10	5	0	5	50.0	52.78
+both	dev	ordinary_wide	scan	pool_left	3	3	10	5	0	5	50.0	50.0
+both	dev	ordinary_wide	scan	pool_right	3	3	10	6	0	4	60.0	61.11
+both	dev	ordinary_wide	scan	pool_joint	3	3	10	6	0	4	60.0	61.11
+both	dev	ordinary_wide	scan	both_strict	3	3	10	3			30.0	
+both	dev	ordinary_wide	scan	pool_both_strict	3	3	10	4			40.0	
+both	dev	ordinary_all	scan	left	101	49	8024	4188	133	3703	53.02	56.31
+both	dev	ordinary_all	scan	right	101	49	8024	5776	12	2236	72.06	67.5
+both	dev	ordinary_all	scan	joint	101	49	8024	5627	0	2397	70.13	68.43
+both	dev	ordinary_all	scan	pool_left	101	49	8024	4159	143	3722	52.72	55.19
+both	dev	ordinary_all	scan	pool_right	101	49	8024	5697	23	2304	71.14	66.98
+both	dev	ordinary_all	scan	pool_joint	101	49	8024	5367	0	2657	66.89	65.59
+both	dev	ordinary_all	scan	both_strict	101	49	8024	2888			35.99	
+both	dev	ordinary_all	scan	pool_both_strict	101	49	8024	2904			36.19	
+both	dev	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+both	dev	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+both	dev	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+both	dev	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+both	dev	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+both	dev	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+both	dev	ordinary_wide	scan+row	both_strict	0	0	0	0				
+both	dev	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+both	dev	ordinary_all	scan+row	left	88	44	269	155	8	106	59.11	63.95
+both	dev	ordinary_all	scan+row	right	88	44	269	176	1	92	65.61	63.41
+both	dev	ordinary_all	scan+row	joint	88	44	269	181	0	88	67.29	67.34
+both	dev	ordinary_all	scan+row	pool_left	88	44	269	152	9	108	58.18	61.41
+both	dev	ordinary_all	scan+row	pool_right	88	44	269	183	2	84	68.4	68.22
+both	dev	ordinary_all	scan+row	pool_joint	88	44	269	180	0	89	66.91	67.13
+both	dev	ordinary_all	scan+row	both_strict	88	44	269	95			35.32	
+both	dev	ordinary_all	scan+row	pool_both_strict	88	44	269	99			36.8	
+both	dev	ordinary_wide	scan+prev	left	3	3	4	0	0	4	0.0	0.0
+both	dev	ordinary_wide	scan+prev	right	3	3	4	2	0	2	50.0	66.67
+both	dev	ordinary_wide	scan+prev	joint	3	3	4	1	0	3	25.0	33.33
+both	dev	ordinary_wide	scan+prev	pool_left	3	3	4	0	0	4	0.0	0.0
+both	dev	ordinary_wide	scan+prev	pool_right	3	3	4	2	0	2	50.0	66.67
+both	dev	ordinary_wide	scan+prev	pool_joint	3	3	4	2	0	2	50.0	66.67
+both	dev	ordinary_wide	scan+prev	both_strict	3	3	4	0			0.0	
+both	dev	ordinary_wide	scan+prev	pool_both_strict	3	3	4	0			0.0	
+both	dev	ordinary_all	scan+prev	left	92	43	3306	1600	133	1573	50.41	56.49
+both	dev	ordinary_all	scan+prev	right	92	43	3306	2480	6	820	75.11	71.47
+both	dev	ordinary_all	scan+prev	joint	92	43	3306	2320	0	986	70.18	71.31
+both	dev	ordinary_all	scan+prev	pool_left	92	43	3306	1542	143	1621	48.81	53.64
+both	dev	ordinary_all	scan+prev	pool_right	92	43	3306	2435	10	861	73.81	69.96
+both	dev	ordinary_all	scan+prev	pool_joint	92	43	3306	2145	0	1161	64.88	68.99
+both	dev	ordinary_all	scan+prev	both_strict	92	43	3306	1162			35.15	
+both	dev	ordinary_all	scan+prev	pool_both_strict	92	43	3306	1110			33.58	
+both	dev	opening_wide	scan	left	5	5	9	8	0	1	88.89	95.0
+both	dev	opening_wide	scan	right	5	5	9	5	0	4	55.56	65.0
+both	dev	opening_wide	scan	joint	5	5	9	8	0	1	88.89	95.0
+both	dev	opening_wide	scan	pool_left	5	5	9	9	0	0	100.0	100.0
+both	dev	opening_wide	scan	pool_right	5	5	9	3	0	6	33.33	35.0
+both	dev	opening_wide	scan	pool_joint	5	5	9	8	0	1	88.89	95.0
+both	dev	opening_wide	scan	both_strict	5	5	9	4			44.44	
+both	dev	opening_wide	scan	pool_both_strict	5	5	9	3			33.33	
+both	dev	opening_all	scan	left	376	64	11907	5577	178	6152	47.59	47.54
+both	dev	opening_all	scan	right	376	64	11907	8114	42	3751	68.32	65.53
+both	dev	opening_all	scan	joint	376	64	11907	7310	0	4597	61.39	59.27
+both	dev	opening_all	scan	pool_left	376	64	11907	5492	195	6220	46.94	45.96
+both	dev	opening_all	scan	pool_right	376	64	11907	7962	61	3884	67.12	67.8
+both	dev	opening_all	scan	pool_joint	376	64	11907	7024	0	4883	58.99	60.52
+both	dev	opening_all	scan	both_strict	376	64	11907	3837			32.22	
+both	dev	opening_all	scan	pool_both_strict	376	64	11907	3641			30.58	
+both	dev	opening_wide	scan+row	left	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+row	right	1	1	1	0	0	1	0.0	0.0
+both	dev	opening_wide	scan+row	joint	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+row	pool_left	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+row	pool_right	1	1	1	0	0	1	0.0	0.0
+both	dev	opening_wide	scan+row	pool_joint	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+row	both_strict	1	1	1	0			0.0	
+both	dev	opening_wide	scan+row	pool_both_strict	1	1	1	0			0.0	
+both	dev	opening_all	scan+row	left	345	61	976	450	17	509	46.98	45.57
+both	dev	opening_all	scan+row	right	345	61	976	635	3	338	65.22	63.44
+both	dev	opening_all	scan+row	joint	345	61	976	557	0	419	57.07	55.68
+both	dev	opening_all	scan+row	pool_left	345	61	976	442	19	515	46.26	45.33
+both	dev	opening_all	scan+row	pool_right	345	61	976	663	7	306	68.29	68.34
+both	dev	opening_all	scan+row	pool_joint	345	61	976	563	0	413	57.68	57.97
+both	dev	opening_all	scan+row	both_strict	345	61	976	307			31.45	
+both	dev	opening_all	scan+row	pool_both_strict	345	61	976	310			31.76	
+both	dev	opening_wide	scan+prev	left	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+prev	right	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+prev	joint	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+prev	pool_left	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+prev	pool_right	1	1	1	0	0	1	0.0	0.0
+both	dev	opening_wide	scan+prev	pool_joint	1	1	1	1	0	0	100.0	100.0
+both	dev	opening_wide	scan+prev	both_strict	1	1	1	1			100.0	
+both	dev	opening_wide	scan+prev	pool_both_strict	1	1	1	0			0.0	
+both	dev	opening_all	scan+prev	left	313	51	5053	1975	178	2900	40.85	44.15
+both	dev	opening_all	scan+prev	right	313	51	5053	3439	24	1590	68.3	69.32
+both	dev	opening_all	scan+prev	joint	313	51	5053	2878	0	2175	56.96	56.89
+both	dev	opening_all	scan+prev	pool_left	313	51	5053	1926	195	2932	40.05	40.39
+both	dev	opening_all	scan+prev	pool_right	313	51	5053	3429	31	1593	68.17	69.25
+both	dev	opening_all	scan+prev	pool_joint	313	51	5053	2774	0	2279	54.9	55.97
+both	dev	opening_all	scan+prev	both_strict	313	51	5053	1329			26.3	
+both	dev	opening_all	scan+prev	pool_both_strict	313	51	5053	1282			25.37	
+both	dev	extent	scan	left	78	43	819	421	1	397	51.47	54.1
+both	dev	extent	scan	right	78	43	819	487	0	332	59.46	68.21
+both	dev	extent	scan	joint	78	43	819	461	0	358	56.29	65.51
+both	dev	extent	scan	pool_left	78	43	819	428	1	390	52.32	54.14
+both	dev	extent	scan	pool_right	78	43	819	477	0	342	58.24	69.87
+both	dev	extent	scan	pool_joint	78	43	819	459	0	360	56.04	65.45
+both	dev	extent	scan	both_strict	78	43	819	259			31.62	
+both	dev	extent	scan	pool_both_strict	78	43	819	260			31.75	
+both	reserve	edge	scan	left	85	18	2333	1690	7	636	72.59	70.72
+both	reserve	edge	scan	right	85	18	2333	1725	5	603	74.05	71.0
+both	reserve	edge	scan	joint	85	18	2333	1942	0	391	83.24	78.83
+both	reserve	edge	scan	pool_left	85	18	2333	1702	8	623	73.12	70.08
+both	reserve	edge	scan	pool_right	85	18	2333	1700	8	625	73.04	69.23
+both	reserve	edge	scan	pool_joint	85	18	2333	1923	0	410	82.43	77.21
+both	reserve	edge	scan	both_strict	85	18	2333	1253			53.71	
+both	reserve	edge	scan	pool_both_strict	85	18	2333	1238			53.06	
+both	reserve	either	scan+initial	left	29	10	76	60	0	16	78.95	77.2
+both	reserve	either	scan+initial	right	29	10	76	57	0	19	75.0	65.43
+both	reserve	either	scan+initial	joint	29	10	76	66	0	10	86.84	71.17
+both	reserve	either	scan+initial	pool_left	29	10	76	60	0	16	78.95	77.2
+both	reserve	either	scan+initial	pool_right	29	10	76	56	0	20	73.68	65.54
+both	reserve	either	scan+initial	pool_joint	29	10	76	65	0	11	85.53	70.5
+both	reserve	either	scan+initial	both_strict	29	10	76	44			57.89	
+both	reserve	either	scan+initial	pool_both_strict	29	10	76	43			56.58	
+both	reserve	shafts	scan+initial	left	25	9	72	56	0	16	77.78	72.35
+both	reserve	shafts	scan+initial	right	25	9	72	55	0	17	76.39	71.31
+both	reserve	shafts	scan+initial	joint	25	9	72	62	0	10	86.11	66.57
+both	reserve	shafts	scan+initial	pool_left	25	9	72	56	0	16	77.78	72.35
+both	reserve	shafts	scan+initial	pool_right	25	9	72	54	0	18	75.0	72.35
+both	reserve	shafts	scan+initial	pool_joint	25	9	72	61	0	11	84.72	65.83
+both	reserve	shafts	scan+initial	both_strict	25	9	72	42			58.33	
+both	reserve	shafts	scan+initial	pool_both_strict	25	9	72	41			56.94	
+both	reserve	return	scan+initial	left	4	2	4	4	0	0	100.0	100.0
+both	reserve	return	scan+initial	right	4	2	4	2	0	2	50.0	50.0
+both	reserve	return	scan+initial	joint	4	2	4	4	0	0	100.0	100.0
+both	reserve	return	scan+initial	pool_left	4	2	4	4	0	0	100.0	100.0
+both	reserve	return	scan+initial	pool_right	4	2	4	2	0	2	50.0	50.0
+both	reserve	return	scan+initial	pool_joint	4	2	4	4	0	0	100.0	100.0
+both	reserve	return	scan+initial	both_strict	4	2	4	2			50.0	
+both	reserve	return	scan+initial	pool_both_strict	4	2	4	2			50.0	
+both	reserve	ordinary_wide	scan	left	2	2	5	3	0	2	60.0	66.67
+both	reserve	ordinary_wide	scan	right	2	2	5	5	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan	joint	2	2	5	5	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan	pool_left	2	2	5	3	0	2	60.0	66.67
+both	reserve	ordinary_wide	scan	pool_right	2	2	5	5	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan	pool_joint	2	2	5	5	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan	both_strict	2	2	5	3			60.0	
+both	reserve	ordinary_wide	scan	pool_both_strict	2	2	5	3			60.0	
+both	reserve	ordinary_all	scan	left	16	9	1597	776	6	815	48.78	54.59
+both	reserve	ordinary_all	scan	right	16	9	1597	1322	1	274	82.81	82.15
+both	reserve	ordinary_all	scan	joint	16	9	1597	1180	0	417	73.89	75.12
+both	reserve	ordinary_all	scan	pool_left	16	9	1597	842	6	749	52.91	57.26
+both	reserve	ordinary_all	scan	pool_right	16	9	1597	1290	1	306	80.81	80.66
+both	reserve	ordinary_all	scan	pool_joint	16	9	1597	1162	0	435	72.76	75.26
+both	reserve	ordinary_all	scan	both_strict	16	9	1597	678			42.45	
+both	reserve	ordinary_all	scan	pool_both_strict	16	9	1597	735			46.02	
+both	reserve	ordinary_wide	scan+row	left	0	0	0	0	0	0		
+both	reserve	ordinary_wide	scan+row	right	0	0	0	0	0	0		
+both	reserve	ordinary_wide	scan+row	joint	0	0	0	0	0	0		
+both	reserve	ordinary_wide	scan+row	pool_left	0	0	0	0	0	0		
+both	reserve	ordinary_wide	scan+row	pool_right	0	0	0	0	0	0		
+both	reserve	ordinary_wide	scan+row	pool_joint	0	0	0	0	0	0		
+both	reserve	ordinary_wide	scan+row	both_strict	0	0	0	0				
+both	reserve	ordinary_wide	scan+row	pool_both_strict	0	0	0	0				
+both	reserve	ordinary_all	scan+row	left	13	7	56	26	0	30	46.43	50.75
+both	reserve	ordinary_all	scan+row	right	13	7	56	40	0	16	71.43	64.62
+both	reserve	ordinary_all	scan+row	joint	13	7	56	40	0	16	71.43	72.37
+both	reserve	ordinary_all	scan+row	pool_left	13	7	56	29	0	27	51.79	53.61
+both	reserve	ordinary_all	scan+row	pool_right	13	7	56	43	0	13	76.79	73.03
+both	reserve	ordinary_all	scan+row	pool_joint	13	7	56	40	0	16	71.43	72.21
+both	reserve	ordinary_all	scan+row	both_strict	13	7	56	19			33.93	
+both	reserve	ordinary_all	scan+row	pool_both_strict	13	7	56	25			44.64	
+both	reserve	ordinary_wide	scan+prev	left	2	2	3	1	0	2	33.33	50.0
+both	reserve	ordinary_wide	scan+prev	right	2	2	3	3	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan+prev	joint	2	2	3	3	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan+prev	pool_left	2	2	3	1	0	2	33.33	50.0
+both	reserve	ordinary_wide	scan+prev	pool_right	2	2	3	3	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan+prev	pool_joint	2	2	3	3	0	0	100.0	100.0
+both	reserve	ordinary_wide	scan+prev	both_strict	2	2	3	1			33.33	
+both	reserve	ordinary_wide	scan+prev	pool_both_strict	2	2	3	1			33.33	
+both	reserve	ordinary_all	scan+prev	left	15	9	484	146	6	332	30.79	48.25
+both	reserve	ordinary_all	scan+prev	right	15	9	484	374	1	109	77.38	81.12
+both	reserve	ordinary_all	scan+prev	joint	15	9	484	291	0	193	60.12	69.99
+both	reserve	ordinary_all	scan+prev	pool_left	15	9	484	168	6	310	35.33	48.18
+both	reserve	ordinary_all	scan+prev	pool_right	15	9	484	366	1	117	75.72	78.45
+both	reserve	ordinary_all	scan+prev	pool_joint	15	9	484	289	0	195	59.71	69.78
+both	reserve	ordinary_all	scan+prev	both_strict	15	9	484	125			25.83	
+both	reserve	ordinary_all	scan+prev	pool_both_strict	15	9	484	140			28.93	
+both	reserve	opening_wide	scan	left	4	4	14	9	0	5	64.29	76.79
+both	reserve	opening_wide	scan	right	4	4	14	11	0	3	78.57	81.25
+both	reserve	opening_wide	scan	joint	4	4	14	11	0	3	78.57	81.25
+both	reserve	opening_wide	scan	pool_left	4	4	14	9	0	5	64.29	76.79
+both	reserve	opening_wide	scan	pool_right	4	4	14	12	0	2	85.71	87.5
+both	reserve	opening_wide	scan	pool_joint	4	4	14	11	0	3	78.57	81.25
+both	reserve	opening_wide	scan	both_strict	4	4	14	7			50.0	
+both	reserve	opening_wide	scan	pool_both_strict	4	4	14	8			57.14	
+both	reserve	opening_all	scan	left	98	14	5380	2982	56	2342	55.95	54.92
+both	reserve	opening_all	scan	right	98	14	5380	3340	19	2021	62.26	56.41
+both	reserve	opening_all	scan	joint	98	14	5380	3345	0	2035	62.17	54.65
+both	reserve	opening_all	scan	pool_left	98	14	5380	2963	60	2357	55.63	53.54
+both	reserve	opening_all	scan	pool_right	98	14	5380	3513	22	1845	65.5	59.45
+both	reserve	opening_all	scan	pool_joint	98	14	5380	3402	0	1978	63.23	55.02
+both	reserve	opening_all	scan	both_strict	98	14	5380	1810			33.64	
+both	reserve	opening_all	scan	pool_both_strict	98	14	5380	1872			34.8	
+both	reserve	opening_wide	scan+row	left	2	2	2	2	0	0	100.0	100.0
+both	reserve	opening_wide	scan+row	right	2	2	2	1	0	1	50.0	50.0
+both	reserve	opening_wide	scan+row	joint	2	2	2	2	0	0	100.0	100.0
+both	reserve	opening_wide	scan+row	pool_left	2	2	2	2	0	0	100.0	100.0
+both	reserve	opening_wide	scan+row	pool_right	2	2	2	2	0	0	100.0	100.0
+both	reserve	opening_wide	scan+row	pool_joint	2	2	2	2	0	0	100.0	100.0
+both	reserve	opening_wide	scan+row	both_strict	2	2	2	1			50.0	
+both	reserve	opening_wide	scan+row	pool_both_strict	2	2	2	2			100.0	
+both	reserve	opening_all	scan+row	left	98	14	373	213	5	155	57.77	57.71
+both	reserve	opening_all	scan+row	right	98	14	373	206	1	166	55.36	56.62
+both	reserve	opening_all	scan+row	joint	98	14	373	216	0	157	57.91	48.2
+both	reserve	opening_all	scan+row	pool_left	98	14	373	207	6	160	56.3	56.76
+both	reserve	opening_all	scan+row	pool_right	98	14	373	236	1	136	63.4	63.82
+both	reserve	opening_all	scan+row	pool_joint	98	14	373	228	0	145	61.13	53.03
+both	reserve	opening_all	scan+row	both_strict	98	14	373	110			29.49	
+both	reserve	opening_all	scan+row	pool_both_strict	98	14	373	125			33.51	
+both	reserve	opening_wide	scan+prev	left	2	2	4	1	0	3	25.0	16.67
+both	reserve	opening_wide	scan+prev	right	2	2	4	4	0	0	100.0	100.0
+both	reserve	opening_wide	scan+prev	joint	2	2	4	3	0	1	75.0	50.0
+both	reserve	opening_wide	scan+prev	pool_left	2	2	4	1	0	3	25.0	16.67
+both	reserve	opening_wide	scan+prev	pool_right	2	2	4	4	0	0	100.0	100.0
+both	reserve	opening_wide	scan+prev	pool_joint	2	2	4	3	0	1	75.0	50.0
+both	reserve	opening_wide	scan+prev	both_strict	2	2	4	1			25.0	
+both	reserve	opening_wide	scan+prev	pool_both_strict	2	2	4	1			25.0	
+both	reserve	opening_all	scan+prev	left	85	12	2087	977	56	1054	48.16	47.4
+both	reserve	opening_all	scan+prev	right	85	12	2087	1426	4	657	68.42	52.41
+both	reserve	opening_all	scan+prev	joint	85	12	2087	1313	0	774	62.91	48.13
+both	reserve	opening_all	scan+prev	pool_left	85	12	2087	976	60	1051	48.2	42.61
+both	reserve	opening_all	scan+prev	pool_right	85	12	2087	1514	4	569	72.64	56.51
+both	reserve	opening_all	scan+prev	pool_joint	85	12	2087	1330	0	757	63.73	50.86
+both	reserve	opening_all	scan+prev	both_strict	85	12	2087	627			30.04	
+both	reserve	opening_all	scan+prev	pool_both_strict	85	12	2087	681			32.63	
+both	reserve	extent	scan	left	14	9	64	36	0	28	56.25	55.6
+both	reserve	extent	scan	right	14	9	64	51	0	13	79.69	82.18
+both	reserve	extent	scan	joint	14	9	64	51	0	13	79.69	84.35
+both	reserve	extent	scan	pool_left	14	9	64	34	0	30	53.12	52.13
+both	reserve	extent	scan	pool_right	14	9	64	48	0	16	75.0	78.43
+both	reserve	extent	scan	pool_joint	14	9	64	47	0	17	73.44	81.53
+both	reserve	extent	scan	both_strict	14	9	64	28			43.75	
+both	reserve	extent	scan	pool_both_strict	14	9	64	26			40.62	

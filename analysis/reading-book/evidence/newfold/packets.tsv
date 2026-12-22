@@ -1,0 +1,146 @@
+path	sha256	sites	rows	scans
+./analysis/reading-book/evidence/arms/early0/locations.tsv	7811bf0a1ebfd1ec6bc85be4bad0b57984a134d0cf51b6084d15a58b8bfdbcbf	54	23	4 7 16 20 24 27 28 30 31 34 38 40 43 46 47 48 50 51 54 57
+./analysis/reading-book/evidence/arms/early1/locations.tsv	166002ceb93afb3486da608258b2ecae16c9f7d7feb7650025b6aa13ad178081	54	26	61 62 65 66 67 80 83 84 85 86 91 93 97 102 106 109 115 116 119
+./analysis/reading-book/evidence/arms/early2/locations.tsv	4b9ae7f855423dd6e10ad02833af99ad58b2280b0af4f6537749695fb15d5598	54	22	120 123 126 135 136 137 138 139 140 143
+./analysis/reading-book/evidence/arms/early3/locations.tsv	9dd291239232d91bd3cb1aa43f6202bc11b21819a3a1a268bf44cc647926d797	54	21	143 144 145 146 147 148 149
+./analysis/reading-book/evidence/arms/early4/locations.tsv	81f1b979eb176f2568beee51ab1aa3e12197730436ccf095937ddf2e03265851	56	21	150 152 153 154 155 156 157
+./analysis/reading-book/evidence/arms/late0/locations.tsv	486c4e969663e0cbabd755fb500146dc745e27ef4f5b41921d5650e448a44f6a	60	24	159 161 162 163 164 165 167 168 170 175 176 177 178 179 180
+./analysis/reading-book/evidence/arms/late1/locations.tsv	f3efaf219152ad69d61cf9d39048b41154670ec19792715bef574180f34fca6d	60	24	181 183 184 186 187 188 189
+./analysis/reading-book/evidence/arms/late2/locations.tsv	a43d7c50f8c14542b18ceb0a1ca6be9879683aaf5d120ebf86d511302eb05cf4	62	28	189 190 191 192 193 194
+./analysis/reading-book/evidence/arms/late3/locations.tsv	193dce9ffd136c5469d1d667a5a6269b07300b4d2f9a1144b4d9de6056992c8b	60	25	195 196 197 198 199
+./analysis/reading-book/evidence/arms/late4/locations.tsv	ec906ff58042011d36f19eb2fab2d6bd00fcdc5e7862b3ab89ab26fd24d6683a	62	27	199 200 201 202 203 204 205
+./analysis/reading-book/evidence/carry/double/locations.tsv	fe283a308fa16c0e225fd98963919de8b35f1495c26fd31ede464c0a5d51bac8	16	2	191
+./analysis/reading-book/evidence/carry/earlier/locations.tsv	fe906c3d897700511d2f92f2d0bd823afef736f9098f734d57c1aae49e8b9a45	20	4	135 138 139
+./analysis/reading-book/evidence/carry/last/locations.tsv	e05db54f79d5e70b5e2f93d33e800df14aa0381b1dde6a931ca46893618d23f3	17	2	202 205
+./analysis/reading-book/evidence/carry/later/locations.tsv	7a1ea05e0e5abdf0959d43d9bc5f10644f64eefd4d8ee8e1618a398f420457a3	15	3	187 192 196
+./analysis/reading-book/evidence/carry/new/locations.tsv	7348ceca328fcbd7e6a3c0709a0012ae9e6ddc7f71f0c033d8c799ae8edf3fdb	18	2	188 193
+./analysis/reading-book/evidence/carry/old/locations.tsv	f6f1b9011bba2e1fd1f7ff3a2e75770021d792a459b8ba84d00300c0bc20ee3b	18	2	80 110
+./analysis/reading-book/evidence/carry/pair/locations.tsv	948c4adc0b8f936d87ff62bd49676acad475b932b863003a758bdc9e0f74780a	16	2	197
+./analysis/reading-book/evidence/carry/s140/locations.tsv	a3e81adff364e6fa468f7471ac96e278e8712866f8412b1ce6ab46aab4232591	18	1	140
+./analysis/reading-book/evidence/carry/s146/locations.tsv	23cb5efab641ef327664d0670fe9d7157ed75daaa1b3d0a54e2528c630b8a974	19	2	146
+./analysis/reading-book/evidence/carry/s152/locations.tsv	daba6737e012cd819ffc16941a6d096fc7b06f783207d70cdeeed14c3e8dc09c	18	1	152
+./analysis/reading-book/evidence/cloze/early/locations.tsv	306b8ada26f45e0c630c8e3708bd906382d3fe20ccc2b578f567798ba8f10753	18	6	17 76 91 140 146
+./analysis/reading-book/evidence/cloze/ink/locations.tsv	f511fe6f5417a8949225e0eb33f771ae253de879a47c29543c0dc6bef50e1ff4	48	5	135 145
+./analysis/reading-book/evidence/cloze/late/locations.tsv	8ac2b9e2fa1c11c5d4292a171454d2f958baef747052c7f92e6e219cf0edfa1d	12	4	187 201 204
+./analysis/reading-book/evidence/cloze/set0/locations.tsv	8370b94b9ad6b6da2267cd64265ae3e87d2cb9c780fcb3b7a9e9479338f7c870	20	9	19 21 22 41 44 46 49 62
+./analysis/reading-book/evidence/cloze/set1/locations.tsv	720dc86e85d26b11fef18a9f64bddf274905ea664d5c9e193e65c1f23a5f6d04	18	9	73 76 78 92 120 136 138 144 155
+./analysis/reading-book/evidence/cloze/set2/locations.tsv	f7372824af8471c2110a3fe0325e19d05c9c2e1b9cd480dde30bbff9baaa49cb	6	3	166 186
+./analysis/reading-book/evidence/cupend/alder/locations.tsv	1faed8f79fa8ad94a5cf76f602d6de55cd9f4dcfa514bc01c1b2b7aea47dc088	36	6	19 25 27 41 47
+./analysis/reading-book/evidence/cupend/apple/locations.tsv	a27c41917506c36933904f6ed3d20b5e4b450e0fd40e6bdc8323dc2082f234b3	29	5	70 88 92 94 95
+./analysis/reading-book/evidence/cupend/ash/locations.tsv	f11a606822ea3c42266c04720b7c2b960f437f562d53b5362d03030c15bd5b3a	40	6	190 192 200 204
+./analysis/reading-book/evidence/cupend/bay/locations.tsv	a18154f384a0ff0faf4305d450ea4c45b05192ab43e290572e129fe19750fd91	39	4	172 196 200 201
+./analysis/reading-book/evidence/cupend/beech/locations.tsv	54be8dc3dc5331fa4e38b81851b2e38c6179eab7cd2519bbc95812250488a54e	39	4	149 154 184
+./analysis/reading-book/evidence/cupend/birch/locations.tsv	bd27aa2095e6980e5ae5577f144c0339bfac34ce2f75fe31e86a207c305efd27	36	6	96 100
+./analysis/reading-book/evidence/cupend/bud/locations.tsv	061e90d585db043838a3fcaa8033ef5f159321b353308b7e3bb80ecc8d0444bc	14	6	98 119 126 134
+./analysis/reading-book/evidence/cupend/elm/locations.tsv	e86f65e8572cb6469c759c762745bacb03e2116af7c2d08d41ff8ba123c3b552	23	4	102 109 118 135
+./analysis/reading-book/evidence/cupend/fern/locations.tsv	bf2489f41890ba9a5fc83c17470d878c174eabf3f7a47484e404f6f3f3e04664	40	6	34 48 81
+./analysis/reading-book/evidence/cupend/fig/locations.tsv	4f1b4a43884bdf247f297882c501b38269e0ba1aef1281b7507d1fc05ee90c0b	28	4	140 141 142
+./analysis/reading-book/evidence/cupend/fruit/locations.tsv	d069a8aeefeb13c53f03e74edf27c89a97615edefac040619ffec187dc8da6d8	39	5	162 163 172
+./analysis/reading-book/evidence/cupend/lime/locations.tsv	29dd62e852e69c44dc2912df9cf2077e8827dae0197d1861b2332ce8edee09e5	40	6	105 113 120 123
+./analysis/reading-book/evidence/cupend/moss/locations.tsv	c6e5131d029457449792e40aebe45de01961e1b083c84bc76fabd36f22c258b7	23	3	188 197 204
+./analysis/reading-book/evidence/cupend/oak/locations.tsv	54e789ba01f58c6df8b90df29acc170a755d3db97eec2d4a6b430b2bd245f190	40	7	167 172 194
+./analysis/reading-book/evidence/cupend/pear/locations.tsv	019918257d7a40de77a9109ffdf37827789e31269db3abe309935aa66e408e3a	24	4	143 151 155 157
+./analysis/reading-book/evidence/cupend/pine/locations.tsv	fce837fc6527f56f54aff6a246a6851f7fce83bee98bb8336471db2c0b08a1ae	36	4	77 112 137
+./analysis/reading-book/evidence/cupend/plum/locations.tsv	f8da5a194a799bf9a49eec5c18f4fef9247fb4e752ae1c18a1faec0b0900be16	17	3	195 199 202
+./analysis/reading-book/evidence/cupend/pod/locations.tsv	1f3f96f6c50dace41deca382e2b2048e67e428cbecd52a263b4fca9915752580	35	7	174 178 179 181
+./analysis/reading-book/evidence/cupend/rose/locations.tsv	3dab64bba08dd5a45c537eb6c22c06ff188fe88eedcf69c488a5748506ce6c04	40	4	39 119 148 153
+./analysis/reading-book/evidence/cupend/twig/locations.tsv	e263b95997caeb31a0f583bfd53ca20bee7760579e25d2345e032135ee3d975e	40	6	180 185
+./analysis/reading-book/evidence/cupend/vine/locations.tsv	ef3a963313ab764c57c923acaac1110966492cf604b3cb5961f874b68d0be89f	39	6	86 91 97
+./analysis/reading-book/evidence/distances/ash/locations.tsv	ff2edf008a516ae5747f19454951be52f9d2940ef63ff5a209ac015caad63465	53	6	154
+./analysis/reading-book/evidence/distances/bark/locations.tsv	121e6ef3ef5ad9965efe8ea7a583554c417470ace30700b020c25d1f3a9542e9	42	7	150 152 153 154 155
+./analysis/reading-book/evidence/distances/birch/locations.tsv	ae957aa541267db854dc6f84d0d36636515581bbb551ca7c140c8add42a9988a	47	7	180 193
+./analysis/reading-book/evidence/distances/bud/locations.tsv	ecc7debb936606a61ca1ed1d721474a1a460d5513955140962b10bdc79f91b75	42	7	65 68 77 78 79 80
+./analysis/reading-book/evidence/distances/elm/locations.tsv	d498988b140988708fa65065d1459ef7a915364f603975dd03e4806dd734f979	54	8	26 28
+./analysis/reading-book/evidence/distances/fern/locations.tsv	da5d495eca14c4da8edc31bb3b4306d733f9b15c292ea02b4ef107c979e66391	22	5	90 92 100 115 119
+./analysis/reading-book/evidence/distances/fir/locations.tsv	e5764ed53b2d6327d75bbdfcf85e204713123ccff48ba94415452d97deff8f27	34	6	44 112
+./analysis/reading-book/evidence/distances/ivy/locations.tsv	72f38cf2f1e9bc4e56827751bc0a9406d939649d541ba61b935fc12474806c97	30	3	37 44 45
+./analysis/reading-book/evidence/distances/leaf/locations.tsv	1d51c78822a36348d01e356087878010d4dc2b1131c08d1b351da17e52042f3b	23	4	21 23 24 27
+./analysis/reading-book/evidence/distances/lily/locations.tsv	aa87c7fa74070da8eb487084132231af594c217490fca101262975c7221bdb3b	48	8	74 194
+./analysis/reading-book/evidence/distances/maple/locations.tsv	b80c18cff1d4a56f44ff95305ddbe885df8614722279f1c4519a49fcd3ca8fc5	45	6	142
+./analysis/reading-book/evidence/distances/nut/locations.tsv	113b7aaf2b97811fa43050b4f6ad72bb57f86960ad201fd4d0ec5496d70e0063	32	6	162 169 175 182 184 193
+./analysis/reading-book/evidence/distances/oak/locations.tsv	2b6d12487e4c1a684ac98200efc3944bbddbb080f031565c3df8f4a970595b6e	33	6	136 137
+./analysis/reading-book/evidence/distances/pine/locations.tsv	381a89fcc492817144fcaf2d3ef25e4f61b81ba6fa876b40dab099ed9fd3cb60	41	6	154
+./analysis/reading-book/evidence/distances/pod/locations.tsv	d24777b8468d1b4988ebe96dfb7e0eb74c18b06b3746ee79c487e10b55be2289	42	7	109 135 137 139 140
+./analysis/reading-book/evidence/distances/reed/locations.tsv	1d4985f76df7f1fa8dfcfdf5471a5eb394f977e54fbee1c88c6073725fd35dcb	31	6	19 23 28 34 52 66
+./analysis/reading-book/evidence/distances/root/locations.tsv	ea8395def2eab8f75a9fb39b72b97b684f41f401306a7c7800635a10b2edd1ad	39	6	28 51 52
+./analysis/reading-book/evidence/distances/rose/locations.tsv	fb5055e1a7314af0792fca0b90f430514019cb66092e07cc366ed66e0981a0b8	24	4	183
+./analysis/reading-book/evidence/distances/rush/locations.tsv	3207ebf29b8c1d779d0d8dc53ee4a43e990b676c901885ad6d50c98ace932729	25	5	135 148 157 184 205
+./analysis/reading-book/evidence/distances/seed/locations.tsv	a3bbf1b6666d2a32dfc1eb62be7bff9fffc94a37ea98a8d457c34ddf0e5c8e4b	47	7	85 90 91 96
+./analysis/reading-book/evidence/distances/teak/locations.tsv	e95037ed784e0ab585641450a381aa95427e33f94df6c6cb9fdc9f0ad055ff71	64	11	203 205
+./analysis/reading-book/evidence/distances/tree/locations.tsv	c6a604d8f508ab943c619a968d09a49a42624f72ff2f7e5b65496572fe49affb	43	8	141 142 147 148 149
+./analysis/reading-book/evidence/isolation/blue0/locations.tsv	f60f940c184f5350347631da9ef471f3c53e421e9a7177fbda621e3eec908efb	39	6	126 127
+./analysis/reading-book/evidence/isolation/blue1/locations.tsv	4d9ffde3083d18c30e8edb5ca56109761732a82dc0ba798f336932643a039048	40	6	129 130
+./analysis/reading-book/evidence/isolation/blue2/locations.tsv	6f2c90b9d2de19d95c5c9675e349b9fdff137fcd62b5f6f233b0f34c1e30457d	42	6	130
+./analysis/reading-book/evidence/isolation/blue3/locations.tsv	8ca23cf295fe93f5e5a931e43f720fb88ee1c6fe20a016166b9f782ff3ea9fc7	37	6	130
+./analysis/reading-book/evidence/isolation/blue4/locations.tsv	013e77be9c1ecafd5831580f171e607273fe9422bae681e1f9e60d37e8fac6eb	10	2	130 131
+./analysis/reading-book/evidence/isolation/detached/locations.tsv	4d93abcc808969c8ccda751a10333f3f62a32fbc2224cd5e92e618059ae03b03	26	5	133 136 150
+./analysis/reading-book/evidence/isolation/diagrams/locations.tsv	9fdd36877573c1683e53c59e20e92197916bbb1abe9d896663afe69a01ac2855	13	2	123 129
+./analysis/reading-book/evidence/isolation/earlyline/locations.tsv	505bff698a9963b78c41f98f14fb8424dd30a6ee7fe22c74f0f1a8858bd2cbf4	12	1	149
+./analysis/reading-book/evidence/isolation/earlytext/locations.tsv	74a5a32137938d8157b1d518e3f51565aad117ebc45465acd015086d8c4166c3	18	2	119 146
+./analysis/reading-book/evidence/isolation/latejoint0/locations.tsv	df28cb0d3736b43f48ca183566bb3644efada92234adc0111b666790b6cba3f7	43	6	162 180
+./analysis/reading-book/evidence/isolation/latejoint1/locations.tsv	8729b9ad6799e840e6aac1b504680a2d1613805d66b9d4b2641a9cf0832aca36	12	2	180
+./analysis/reading-book/evidence/isolation/lateline/locations.tsv	8d754bfeff363eedae1f1024c38106c003ca0fc20e4e289c0980c745342ba7a6	12	1	162
+./analysis/reading-book/evidence/isolation/lateplant/locations.tsv	5320acd39bb1d51a6cb8b7e149cb28cbd0b51af827a4d621b4f83ef3fed03cc9	25	4	162 176
+./analysis/reading-book/evidence/isolation/lateprose/locations.tsv	47c5fcdb515015edf1fbb579aae2dee2a43df71ecada24124f8f07327dfc6c5f	25	3	162 168 176
+./analysis/reading-book/evidence/isolation/latestars/locations.tsv	31b35f84ac38d0ef80c17cfba0b7e3f44f797da36fef00c590de28526e3b178a	28	3	191 199
+./analysis/reading-book/evidence/isolation/latetext/locations.tsv	015ba64f2e135190b156bd03ec8fe7636f5fe11459fba5e3d9503a9ec098a45a	18	2	176 192
+./analysis/reading-book/evidence/isolation/long/locations.tsv	7f809a7c1c88961d9553bb0d52e0d2d7340ab066efbbdac5a91ac1fd3029af68	21	2	184 199
+./analysis/reading-book/evidence/isolation/mid0/locations.tsv	37aedf6e40e77b623024d649d7c0b7199877a1ca4239975bf17fc6e79f720542	37	6	140 141 149 153
+./analysis/reading-book/evidence/isolation/radial/locations.tsv	3e2ddf8d9968fefe9810b6cd6ba8ac934c095768a0c1941d21ba16901c0729b5	16	2	121
+./analysis/reading-book/evidence/isolation/repeats/locations.tsv	7a3011ca584e8fe72111da70d810f104cbc3a105bdaec18f84f8411bbc651533	37	3	149 150
+./analysis/reading-book/evidence/isolation/short/locations.tsv	339cd5b75e2543863ba15b65266d8a5443cf311556543976a4d1272da567b8fb	9	1	155
+./analysis/reading-book/evidence/pivot/early/locations.tsv	d51bddf9a5c41bb68dbdac4b429c6da3903b91b7d89eac689f8ec38867cb98f5	43	3	39 40
+./analysis/reading-book/evidence/pivot/folio/locations.tsv	b68b5b48b7e0725b3bfbd24fc4cbbf408341f5ef7142ef8aad09d61afad6d984	44	4	139 140
+./analysis/reading-book/evidence/pivot/leaf/locations.tsv	f57b52b8365004105ee88cc0181a05733843d6458a06eceb7e3f0e7f213f54ee	44	4	119 120
+./analysis/reading-book/evidence/pivot/long/locations.tsv	4cf586b1af4b80fcfcf906b8d313ce542597b8eb6048be69a24356aab442bc24	36	3	191 197 201
+./analysis/reading-book/evidence/pivot/low/locations.tsv	ea823421777ba3ac5c7c7e925f9c50a7cd72393ee0ab5f1f350b2cbf4b0f111f	44	4	82 125 155
+./analysis/reading-book/evidence/pivot/outer/locations.tsv	c0939d0f3a6878caa0bf38f08873e1613209781afb3899307f21f9495e49fc80	33	3	41 48
+./analysis/reading-book/evidence/pivot/pairA/locations.tsv	dcc805fd5d535bcb8015e632033868dad23cb24b80fb295d95dc19300848a200	32	2	140 149
+./analysis/reading-book/evidence/pivot/pairB/locations.tsv	d67cc83ad8d1686ca685d961d3908d631d1180453587c9613db5eb2fac2fe039	32	2	151
+./analysis/reading-book/evidence/pivot/pairC/locations.tsv	1c1d2dc36d3d5d9805b09ab751fb8db8d009bb34325b361c7ebbd19d97dd6afe	46	3	186 189
+./analysis/reading-book/evidence/pivot/pairD/locations.tsv	0bc9b52d7aeb743a45a6907b4686ccb1313411dd78ce295662a283ef92c852e9	32	2	194 203
+./analysis/reading-book/evidence/pivot/pairE/locations.tsv	4332d90973411fc768795d71c9eb448a81b8b01984bc20413cc09bd31e7bdd3c	32	2	204
+./analysis/reading-book/evidence/pivot/seam/locations.tsv	b0377d34923fa00bbc4bb188147cb2c29ddfe774a7eac004ee4b361abe54f05b	36	6	82 139 145
+./analysis/reading-book/evidence/pivot/star/locations.tsv	14c4474fe9729e106f99f9cba27ae7aecf9265e6675158f500b2f69dfc8547b9	37	4	184 188 189 194
+./analysis/reading-book/evidence/pivot/water/locations.tsv	f7b60c5b7f0b6ab89ab91d562473c7c9e4510fb36e9bcca30fc5300db18fa249	45	4	145 157
+./analysis/reading-book/evidence/pockets/adjacent/locations.tsv	1ecd1a0157fa72c5c4706c75cb177e1348db943afcc96dfa847142234c8c19af	22	1	189
+./analysis/reading-book/evidence/pockets/bath/locations.tsv	f7a66dea3dcc61c4ddfe610cebd04c7e0790195cec2936f65980a45120df9d18	50	10	138 139 143 148 153
+./analysis/reading-book/evidence/pockets/end/locations.tsv	24bb6480531771e22537e620e3b67001f0ae9f5e325a9a8c3919b425de979239	40	8	162 186 197 203
+./analysis/reading-book/evidence/pockets/first/locations.tsv	0a222509b05cb0629685a0d1733bb89f693d30cb5a04bba1b6bbd7bc03919801	34	7	10 31 57 90
+./analysis/reading-book/evidence/pockets/long/locations.tsv	4c9ba31a06f6e527807dbd44d72442698f55fa1534bc46e344ff65380c968a63	39	4	201 203
+./analysis/reading-book/evidence/pockets/plant/locations.tsv	faa1c9c893d98e7cb3adc2e3d99a018575f072cc9d243bdc1c51e293ec2ff0e0	45	8	91 92 102 109
+./analysis/reading-book/evidence/pockets/ring/locations.tsv	045d4634ba5dc7ce86f62ab2497ecdc5bc2d6546ce1a8d52d635624fa2fe9eb7	30	3	189 190
+./analysis/reading-book/evidence/pockets/root/locations.tsv	d2de02068727c80a208192a23748d763354e8add998f942481bd16d390c2a33b	35	7	110 118 119 120
+./analysis/reading-book/evidence/pockets/short/locations.tsv	20ebc4e7b2e9b299219336d3dd0730cdfb80cc7e6df164836aa72d0ec898f989	30	3	136 137
+./analysis/reading-book/evidence/restarts/ink/locations.tsv	3982b01ab8bcf2624b00cd6360d228c8b48923829d5f117ba39f778061cb17ce	65	7	183 192 193 195 196
+./analysis/reading-book/evidence/tipcheck/early0/locations.tsv	49109e8b262de34db4c607b08c364448a1c3c31acd171392a27d86d89fae4f71	18	17	136 137 138
+./analysis/reading-book/evidence/tipcheck/early1/locations.tsv	dfce2ab22642e5beda7b02d653efdc4e82f14d0116033e54a5f6f1bf5707b33e	18	15	140 143 144
+./analysis/reading-book/evidence/tipcheck/early2/locations.tsv	f739a3deadb4d2eaae2952bb87302be5f43beba2df18af9c41c93cfa2e060aae	18	17	146 148 149
+./analysis/reading-book/evidence/tipcheck/early3/locations.tsv	3f646c1b191517d2bba05005b12737417396d1f1a6b105a83a84d273b597e961	18	15	150 151 153
+./analysis/reading-book/evidence/tipcheck/early4/locations.tsv	a5f98e2a645a5b1ee07120b51f9094533022d01d5444c10e4c35762da4984fbb	12	11	154 157
+./analysis/reading-book/evidence/tipcheck/late0/locations.tsv	62f03a7e9344942fb606f7d2c502d4b199670b7038f390795bd04e34a70e7989	18	13	170 183 184
+./analysis/reading-book/evidence/tipcheck/late1/locations.tsv	4124989bddb93d77242e3dd2962f7101b040b6b70bb86e074d942d4a816a4244	18	18	186 192 199
+./analysis/reading-book/evidence/tipcheck/late2/locations.tsv	71078578c00fb73453a9e2cb1430f3da181f34c78a94b50fd720b1c9f12c1f0a	6	5	203
+./analysis/reading-book/evidence/completion/locations.tsv	934bb2b5cd8b385890cfa0e10fdab34b48525c3e87f4b13cc8efb68dfa9e8684	12	4	36 81 183
+./analysis/reading-book/evidence/challenge/115.tsv	825eae48f1e1e3bc0b4a7384a69652ccf032ea2c243f7df1529e2f902f4d31e4	32	11	115
+./analysis/reading-book/evidence/challenge/143.tsv	0d432ba7f396471c629456a3f65ad661bc219d71ab5d4ad92df6282876d7266c	38	16	143
+./analysis/reading-book/evidence/challenge/188.tsv	ea525cf1eec7476f4e3ac3e61d3cf643c642846622a0011389240f8fc8e78579	44	16	188
+./analysis/reading-book/evidence/challenge/83.tsv	f180a8c6300eac28ea25a2201c64c913d77e6119f983177e392f56f88f2b2179	20	9	83
+./analysis/reading-book/evidence/inspection/0.tsv	109e64eda77f93b0e9c137656af81ea32022ac7f2e436cf64247f475e1a73d2a	140	66	3 4 5 6 7 8 9 10 11 13 14 16 17 19 20 21 22 23 24 25 26 27 28 29 32 33 34
+./analysis/reading-book/evidence/inspection/1.tsv	556c8c1b07214b0e743aa76754619df47e469c4e11523324be6e7dba2cd376c7	140	65	35 36 37 38 39 40 41 42 43 44 45 47 48 51 52 53 54 56 57 59 60 61 62 63 65 67 69 70 71 73 74 75 76 77 78 79
+./analysis/reading-book/evidence/inspection/2.tsv	29b8d3f093731b6c75f3a32a33f4248c812c50675f107ee607bcb7f7bf044e00	139	60	79 80 81 83 84 85 86 88 89 90 91 92 93 94 95 96 98 99 100 102 103 104 105 106 107 108 109
+./analysis/reading-book/evidence/inspection/3.tsv	14ef366f68db2f24f5c788a669848e85a4ac9ec709e5fac8e1e30f4d90a9c0de	140	47	109 110 111 112 113 115 116 118
+./analysis/reading-book/evidence/inspection/4.tsv	82f74abb95e2a00ee7b23d1dd49ad0efae3d2f1f3551352685031e05accb3db8	140	57	119 120 121 122 123 126 135 136 137 138 140 141 142 143 144
+./analysis/reading-book/evidence/inspection/5.tsv	9226ee9200eb87f07ee3f0a9cccd99cf6d524f184e71df45a202172bd9d216b2	139	64	144 145 146 147 148 149 150 152 153 154 155 156 157 159 160 161 162
+./analysis/reading-book/evidence/inspection/6.tsv	fb37e4c58c60ff441b3ec5af19829edd444f2670180583f9bcafc0db59f8040f	140	59	162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 178 180
+./analysis/reading-book/evidence/inspection/7.tsv	31cdd46a44b5fc7d66fd9c82ae8d0d9fe5bfb8aa52e79a00bcda51e63c1a7a01	140	61	180 181 182 183 184 185 186 187 188
+./analysis/reading-book/evidence/inspection/8.tsv	077ecd1b0538714f875c651a52cf3bbd9e2138199588aaeca64824a8961600e0	139	60	188 189 190 191 192 193 194 195
+./analysis/reading-book/evidence/inspection/9.tsv	cfdd4c1b95c93340fdd4fdb9dabff14a9ac27ffc257ae5f6bfb351f351f0bbe9	140	64	195 196 197 198 199 200 201 202 203 204 205
+./analysis/reading-book/evidence/carry/hooks.tsv	f5d8d19a75562c9a8649a91bfc5433eca6b7d43156168a2323f0e205575e725b	8	4	80 138 193 197
+./analysis/reading-book/evidence/ink/119.tsv	31d5468dfc119ea6379a68918e52219d47fd6eb640b11c93c6a302a6d1287f22	283	6	119
+./analysis/reading-book/evidence/ink/131.tsv	00361c6a6f7da522b2cd06a7e08766082ffb2240c7cfadd941636b61ae59697e	356	2	131
+./analysis/reading-book/evidence/ink/146.tsv	95c31fe24d73c648cc1391c4253665ee007e6c70b634904155dece0362c7842e	250	7	146
+./analysis/reading-book/evidence/ink/175.tsv	5b8ac1bc313c371025807b96408f6fdd43250939f9210f9f9c7fef4a72dc6b8f	239	6	175
+./analysis/reading-book/evidence/ink/191.tsv	9368d1da470a1f6adf3408f10a5672a6bdde47b497d0ac0ddaab4ae6f45c7cf4	505	10	191
+./analysis/reading-book/evidence/ink/39.tsv	c46dfdba76532190a2db2d7e3f0bd84129b53a7a7e3a467595bb50b27b3d74ff	171	6	39
+./analysis/reading-book/evidence/pivot/units.tsv	7e9e67289d29855ee11f9efa930705910242b7fc76d6c8160941354a566cd1d8	120	68	44 63 66 82 135 136 139 145 158 176

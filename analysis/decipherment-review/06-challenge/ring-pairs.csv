@@ -1,0 +1,91 @@
+edition,left,right,lines,same_scan,adjacent,same_leaf,longest_group,longest_doublet,n8_joined,max_joined,longest_joined
+ZL3b,f70v2.1,f70v1.1,3470/3519,0,1,1,oteeody,,1,8,aiinotee
+ZL3b,f70v2.1,f71r.1,3470/3552,0,0,0,oteody,,2,8,aroteody eodarote
+ZL3b,f70v2.1,f71v.1,3470/3593,0,0,0,aiin,,2,8,alalotee laiinote
+ZL3b,f70v2.1,f72r1.1,3470/3622,0,0,0,aiin chol,,2,9,aiinoteeo
+ZL3b,f70v2.1,f72r2.6,3470/3661,0,0,0,otees,,0,6,aiinch aiinot laiino odaiin ykeeyt
+ZL3b,f70v2.1,f72r3.1,3470/3702,0,0,0,choteey,,5,10,olaiinotee
+ZL3b,f70v2.1,f72v3.1,3470/3749,0,0,0,oteody,,1,8,aroteody
+ZL3b,f70v2.1,f72v2.1,3470/3796,0,0,0,aiin,,0,6,aiinch aiinot eosoke lsheeo teeych ychote
+ZL3b,f70v2.1,f72v1.1,3470/3844,0,0,0,oteody,,1,8,daiincho
+ZL3b,f70v1.1,f71r.1,3519/3552,0,1,0,oteody,,0,7,aiinoto eeodyok eodyoke odyokee yoteody
+ZL3b,f70v1.1,f71v.1,3519/3593,0,0,0,daiin,,1,8,daiinote
+ZL3b,f70v1.1,f72r1.1,3519/3622,0,0,0,oteedy,,1,8,aiinotee
+ZL3b,f70v1.1,f72r2.6,3519/3661,0,0,0,otaiin,,2,8,eodaiino ycheokeo
+ZL3b,f70v1.1,f72r3.1,3519/3702,0,0,0,oteedy oteody,,3,9,oteedyche
+ZL3b,f70v1.1,f72v3.1,3519/3749,0,0,0,oteody,,5,10,oteodysheo
+ZL3b,f70v1.1,f72v2.1,3519/3796,0,0,0,cheey,,0,7,aiinoto eedyche
+ZL3b,f70v1.1,f72v1.1,3519/3844,0,0,0,oteody,,1,8,eodyokch
+ZL3b,f71r.1,f71v.1,3552/3593,0,1,1,aiin,,0,7,eodarch
+ZL3b,f71r.1,f72r1.1,3552/3622,0,0,0,aiin okeo,,1,8,dyokeoda
+ZL3b,f71r.1,f72r2.6,3552/3661,0,0,0,aiin okeo,,1,8,saiinoto
+ZL3b,f71r.1,f72r3.1,3552/3702,0,0,0,oteody,,6,10,aroteodyot okeodaroke
+ZL3b,f71r.1,f72v3.1,3552/3749,0,0,0,oteody,,6,11,daroteodyot
+ZL3b,f71r.1,f72v2.1,3552/3796,0,0,0,aiin,,2,8,eeeyokeo saiinoto
+ZL3b,f71r.1,f72v1.1,3552/3844,0,0,0,oteody,,1,8,yoteodyo
+ZL3b,f71v.1,f72r1.1,3593/3622,1,1,0,okeodaly,al.oteey,1,8,okeodaly
+ZL3b,f71v.1,f72r2.6,3593/3661,1,0,0,daiin,,4,10,eeydaiinot
+ZL3b,f71v.1,f72r3.1,3593/3702,1,0,0,oteey,,1,8,laiinote
+ZL3b,f71v.1,f72v3.1,3593/3749,0,0,0,daiin,,2,9,eeydaiino
+ZL3b,f71v.1,f72v2.1,3593/3796,0,0,0,aiin teey,,0,7,eeyteey
+ZL3b,f71v.1,f72v1.1,3593/3844,0,0,0,otar,,0,6,alyote cheyot ydaiin
+ZL3b,f72r1.1,f72r2.6,3622/3661,1,1,1,aiin chol okeo,,0,7,aiinota kaiinot okeodal saiinot
+ZL3b,f72r1.1,f72r3.1,3622/3702,1,0,1,oteedy,ar.aiin,10,12,aiinoteeyoka
+ZL3b,f72r1.1,f72v3.1,3622/3749,0,0,1,cheor,,1,8,ycholcho
+ZL3b,f72r1.1,f72v2.1,3622/3796,0,0,1,okeedy,,1,8,aiinchek
+ZL3b,f72r1.1,f72v1.1,3622/3844,0,0,1,ar,,0,7,aiinche aiinyda
+ZL3b,f72r2.6,f72r3.1,3661/3702,1,1,1,okeey,,6,10,inokeeyche
+ZL3b,f72r2.6,f72v3.1,3661/3749,0,0,1,daiin okeey oteos,,2,9,eeydaiino
+ZL3b,f72r2.6,f72v2.1,3661/3796,0,0,1,okeey oteos,r.aiin,2,9,lsaiinoto
+ZL3b,f72r2.6,f72v1.1,3661/3844,0,0,1,oteos,,0,6,aiinch alchol eyteyo oteosa ydaiin
+ZL3b,f72r3.1,f72v3.1,3702/3749,0,1,1,oteody,,5,11,aroteodyote
+ZL3b,f72r3.1,f72v2.1,3702/3796,0,0,1,cheey okeey,,3,10,raiincheka
+ZL3b,f72r3.1,f72v1.1,3702/3844,0,0,1,oteody,s.ar,2,9,araiinche
+ZL3b,f72v3.1,f72v2.1,3749/3796,1,1,1,cheey okeey oteos,,2,8,eorcheey okeedych
+ZL3b,f72v3.1,f72v1.1,3749/3844,0,0,1,oteody,,1,8,cheedyot
+ZL3b,f72v2.1,f72v1.1,3796/3844,0,1,1,oteos,,1,8,raiinche
+IT2a,f70v2.1,f70v1.1,2179/2213,0,1,1,oteeody,,1,8,aiinotee
+IT2a,f70v2.1,f71r.1,2179/2231,0,0,0,oteody,,2,8,aroteody eodarote
+IT2a,f70v2.1,f71v.1,2179/2250,0,0,0,aiin,,1,8,laiinote
+IT2a,f70v2.1,f72r1.1,2179/2269,0,0,0,aiin,,2,8,aiinotee iinoteeo
+IT2a,f70v2.1,f72r2.6,2179/2293,0,0,0,otees,,0,7,aiinote
+IT2a,f70v2.1,f72r3.1,2179/2321,0,0,0,choteey,,6,10,olaiinotee
+IT2a,f70v2.1,f72v3.1,2179/2356,0,0,0,oteody,,1,8,aroteody
+IT2a,f70v2.1,f72v2.1,2179/2390,0,0,0,aiin shey tchy,,2,8,keeytchy lolsheeo
+IT2a,f70v2.1,f72v1.1,2179/2424,0,0,0,oteody,,1,8,daiincho
+IT2a,f70v1.1,f71r.1,2213/2231,0,1,0,oteody,,0,7,aiinoto eeodyok eodyoke odyokch yoteody
+IT2a,f70v1.1,f71v.1,2213/2250,0,0,0,daiin,,1,8,daiinote
+IT2a,f70v1.1,f72r1.1,2213/2269,0,0,0,oteedy,,1,8,aiinotee
+IT2a,f70v1.1,f72r2.6,2213/2293,0,0,0,otaiin,,4,9,eodalcheo
+IT2a,f70v1.1,f72r3.1,2213/2321,0,0,0,oteedy oteody,,5,11,oteedycheka
+IT2a,f70v1.1,f72v3.1,2213/2356,0,0,0,oteody,,3,9,eodyoteod
+IT2a,f70v1.1,f72v2.1,2213/2390,0,0,0,cheey,,0,6,cheeyo dycheo edyche raiino yoteos
+IT2a,f70v1.1,f72v1.1,2213/2424,0,0,0,oteody,,1,8,eodyokch
+IT2a,f71r.1,f71v.1,2231/2250,0,1,1,oteey,,0,7,eeeyoke eodarch
+IT2a,f71r.1,f72r1.1,2231/2269,0,0,0,oteey,,1,8,dyokeoda
+IT2a,f71r.1,f72r2.6,2231/2293,0,0,0,aiin,,0,6,aiinot eokeod okeoda raiina saiino
+IT2a,f71r.1,f72r3.1,2231/2321,0,0,0,oteody,,3,10,aroteodyot
+IT2a,f71r.1,f72v3.1,2231/2356,0,0,0,oteody,,6,11,daroteodyot
+IT2a,f71r.1,f72v2.1,2231/2390,0,0,0,aiin,,0,6,eeyoke raiina
+IT2a,f71r.1,f72v1.1,2231/2424,0,0,0,oteody,,3,8,odyokche yokchedy yoteodyo
+IT2a,f71v.1,f72r1.1,2250/2269,1,1,0,okeodaly,otar.otam,2,8,okeodaly otarotam
+IT2a,f71v.1,f72r2.6,2250/2293,1,0,0,cheol daiin okeey,,3,10,eeydaiinot
+IT2a,f71v.1,f72r3.1,2250/2321,1,0,0,okeey oteey,,1,8,laiinote
+IT2a,f71v.1,f72v3.1,2250/2356,0,0,0,okeey,,0,6,aiinsh eyteey keeysh oteoda teeyte
+IT2a,f71v.1,f72v2.1,2250/2390,0,0,0,okeey,,1,8,eeyokeey
+IT2a,f71v.1,f72v1.1,2250/2424,0,0,0,otar,,0,6,alaiin alyote ydaiin
+IT2a,f72r1.1,f72r2.6,2269/2293,1,1,1,cheol,,1,8,aiinotar
+IT2a,f72r1.1,f72r3.1,2269/2321,1,0,1,oteedy,,9,11,aiinoteeyok
+IT2a,f72r1.1,f72v3.1,2269/2356,0,0,1,shol,,0,6,arokee dalote dysheo
+IT2a,f72r1.1,f72v2.1,2269/2390,0,0,1,aiin,,1,8,aiinchek
+IT2a,f72r1.1,f72v1.1,2269/2424,0,0,1,otar,,2,9,alaiinche
+IT2a,f72r2.6,f72r3.1,2293/2321,1,1,1,okeey,,5,10,inokeeyche
+IT2a,f72r2.6,f72v3.1,2293/2356,0,0,1,okeey oteos,,0,5,eesot eeyda eeyte eodal laiin okeey oteos yotee
+IT2a,f72r2.6,f72v2.1,2293/2390,0,0,1,okeey oteos,,0,6,aiinch chekai hyotee keolol raiina
+IT2a,f72r2.6,f72v1.1,2293/2424,0,0,1,oteos,,0,6,aiinch alaiin eyteyo oteosa ydaiin yokala
+IT2a,f72r3.1,f72v3.1,2321/2356,0,1,1,olaiin oteody,,4,11,aroteodyote
+IT2a,f72r3.1,f72v2.1,2321/2390,0,0,1,cheey okeey,,4,11,raiinchekai
+IT2a,f72r3.1,f72v1.1,2321/2424,0,0,1,oteody,,0,7,aiinche oteodyo
+IT2a,f72v3.1,f72v2.1,2356/2390,1,1,1,cheey okeey oteos,,0,7,orcheey oteosot
+IT2a,f72v3.1,f72v1.1,2356/2424,0,0,1,oteody,,1,8,cheedyot
+IT2a,f72v2.1,f72v1.1,2390/2424,0,1,1,oteos,,0,7,aiinche

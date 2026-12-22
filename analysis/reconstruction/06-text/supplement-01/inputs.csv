@@ -1,0 +1,9 @@
+local,sha256,role
+../../../../index.csv,8e5713aa5957e0f4a761845e11b1a6d39e5d63b5000e59abbed43a84740b1bcc,Yale index
+../../10-checks/split.csv,06799b9c9c5f1d5704b4c8aba68c00dd1ee65d4331aca14ea866b03172631749,partition
+../frozen.sha256,42f6853904d419e1021b6103eb651a76d0cba32072317e1683dcd73d038ced03,accepted V1
+../coverage.csv,cd9a46f0de9c7b91ee172f6c3b25980a1dec7cfad24828cd628f9715a2f78289,previous sampling
+../assignment.csv,09ae51d0d4fabd865d7d6750db11f69c5fc541bea7b120750c063694edb6a90b,reader order
+../sources.csv,0bd100d2aee4a288c1e1f424a03019b438db55a4918d8ccda5f0f5da5d5ba62d,source metadata
+../lines.csv,660a52c77867e764646fd849a40150213782e34e050c9557606adff22ffeef71,earlier envelopes only
+../lead/queue.csv,2df79edc9ace57576d3e0313673f5374140eb7d6457862756db0f87bc861504c,navigation suggestions only

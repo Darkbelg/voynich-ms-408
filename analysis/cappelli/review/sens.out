@@ -1,0 +1,12 @@
+comparable runs 34453 | G8 2594 run-final 23 | G9 477 final 470 | G13 5062 final 4947 | G75 15719 final 14006
+unresolved sign runs 4552 | G8 529 run-final 1 | G9 27 final 27 | G13 375 final 357 | G75 1333 final 1092
+   after G8: [('?', 224), ('G8', 155), ('G63', 100), ('G9', 24), ('G799', 9), ('G4', 4)]
+held run runs 2147 | G8 105 run-final 3 | G9 12 final 11 | G13 45 final 31 | G75 274 final 177
+   after G8: [('G8', 34), ('G63', 31), ('?', 17), ('G9', 8), ('G799', 7), ('$', 3)]
+high link runs 16 | G8 1 run-final 0 | G9 0 final 0 | G13 1 final 1 | G75 7 final 7
+   after G8: [('G87', 1)]
+variant runs 1 | G8 0 run-final 0 | G9 0 final 0 | G13 1 final 1 | G75 0 final 0
+   after G8: []
+all runs 41169 last token resolved 37341 ending G75 15282 40.9%
+G8 all statuses 3229 run-final 27 followed by ? 241
+G9 all statuses 516 final 508

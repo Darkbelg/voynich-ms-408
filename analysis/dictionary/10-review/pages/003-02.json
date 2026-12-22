@@ -1,0 +1,50 @@
+{
+  "scan":"3", "line":2, "strip":[455,406,2590,805],
+  "question":{
+    "title":"Where does the upper curve of 106 belong?",
+    "prompt":"In 106 a small gap separates the arc from a single curl. Compare the return in 108 and 114 with the raised marks over two bends in 89 and 123.",
+    "compare":[114,108,106,89,123],
+    "targets":[106],
+    "choices":[["With Group 63",["Group 63"]],["With Marked",["Marked"]],["Separate group",["Group 106"]],["Hold aside",["Held aside"]]]
+  },
+  "forms":[
+    [106,1,[556,606,622,666],"","Broad arc above one low curl. A narrow light interval at the right makes it unclear whether the two strokes meet."],
+    [107,1,[626,632,659,664],"Group 87","Dark ring, no clear projecting leg."],
+    [108,1,[657,601,690,669],"Group 63","Narrow arc with a slight interruption above its angular foot."],
+    [109,2,[688,634,730,694],"Group 75","Small loop, right tail descending below the row."],
+    [110,3,[764,576,869,672],"Group 4","A low line between bends appears to cross the bases of two uprights. Loop on the upper right."],
+    [111,3,[866,629,905,664],"Group 57","Angular low loop and short right leg. Thin link towards the foot of 112."],
+    [112,3,[876,603,947,667],"Group 63","Broad arc above the adjacent low loop, returning to a heavy angled foot."],
+    [113,4,[967,628,1004,661],"Group 87","Small ring with light centre."],
+    [114,4,[1002,601,1048,666],"Group 63","High rounded curve, short thick diagonal foot."],
+    [115,5,[1051,636,1096,686],"Group 75","Faint opening with thin descending tail."],
+    [116,6,[1124,566,1187,648],"Group 3","Tall pair with right loop, two clear bases."],
+    [117,6,[1160,619,1198,650],"Group 57","Angular low loop with right leg. A loop rising from the following row touches or nearly touches its lower edge."],
+    [118,6,[1193,618,1216,649],"Held aside","One short slant. Narrow loop from below makes the lower join unclear."],
+    [119,6,[1193,589,1248,650],"Group 63","Broad top turns back to an angled foot. Upper arc projects above 118."],
+    [120,7,[1274,616,1340,645],"Bare","Two low turns linked at the top. No raised arch visible. Short gap to the uprights at body height."],
+    [121,7,[1327,555,1417,642],"Group 3","Two outside loops. Upright feet clear of the low link to their left."],
+    [122,7,[1392,579,1528,647],"Group 13","Low loop, two short slants and a scoop under a broad high return. Compare 85."],
+    [123,8,[1555,561,1623,633],"Marked","Separate arch above a clear low bar joining two bends. Roughly 18 to 20 pixels clear."],
+    [124,8,[1623,606,1659,632],"Group 87","Small angular ring. Right edge short."],
+    [125,8,[1660,578,1710,633],"Group 63","Rounded upper arc with a thick right-facing foot."],
+    [126,9,[1719,604,1758,641],"Group 87","Sloping low loop against green pigment."],
+    [127,9,[1758,574,1820,645],"Held aside","Two low bends below a shallow arch. Surface wear obscures the right bend and any low link."],
+    [128,10,[1845,554,1964,648],"Group 4","High paired loops and a low link crossing both stems. The bar is faint towards the right bend."],
+    [129,10,[1963,615,2011,645],"Held aside","Low angular bend and short slant. Unclear whether the left side belongs to the preceding bar."],
+    [130,10,[2003,589,2053,648],"Group 63","High return into a kinked foot. The falling tail at 98 above comes close to the top."],
+    [131,11,[2075,558,2189,652],"Group 4","Two high loops. A dark low curl at left, a broken bar across the feet and a low angular curl at right. Contact uncertain."],
+    [132,12,[2190,616,2235,650],"Group 57","Low loop with projecting foot."],
+    [133,12,[2226,590,2280,650],"Group 63","Wide curve ends in a thick angled foot."],
+    [134,13,[2288,598,2326,649],"Group 64","Two pockets pinched together. Compare 105."],
+    [135,14,[2330,604,2411,650],"Group 13","Short arch then one clear slant and a faint upturn. Similar to 59. A full overhead return is unclear."],
+    [136,15,[2406,628,2454,666],"Group 57","Low angular loop with right leg, below most of the row."],
+    [137,15,[2464,568,2514,666],"Held aside","Low cup and broken curve below the red marks. Unclear how much of the upper trace belongs to this line."]
+  ],
+  "parts":{"122":[[1394,616,1438,642],[1446,616,1465,642],[1468,618,1488,642],[1450,580,1527,644]]},
+  "other":[
+    [[1160,638,1207,678],"Top of the pair on line 3 beneath 117–118"],
+    [[2114,636,2148,650],"Flecks below the uprights of 131"],
+    [[2480,568,2513,627],"Indistinct vertical trace below the red margin marks near 137"]
+  ]
+}

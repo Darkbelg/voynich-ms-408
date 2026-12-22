@@ -1,0 +1,31 @@
+# The row of small plants on scan 162
+
+## First observations
+
+I find **four isolated inscriptions** in or crossing x5950–7310 y1910–2410. The regular lines that skim the tops and run below the roots continue across several drawings. I would test the short inscriptions with the plant immediately to their right. There is no visible line joining a sign to a plant. Pixel gaps are estimates at the level of the low bodies.
+
+| Approximate x | What I can read | Placement and competing attachment |
+|---|---|---|
+| A · 5900–6065 | Five or six groups. G63 has a curved free tip and broad angled foot. Then an enclosed G87 and offset lobes G64, the top filled with a tiny separate fleck above. A low curl and downward stroke could be G57, but I see a light break and slightly prefer G296 followed by one free G8. Last G63 has a broad open return with the foot sticking out below. No paired bridge. Gaps roughly 3–9 px. | Most likely the upright stalk with three green blades on its right and a bent reddish root. Writing stops about 35–45 px before the stalk. The other end is about as close to the neck of the tan intertwined root on the left. That drawing has a separate inscription on its left. |
+| B · 6295–6440 | Four groups. Two cups under a common bar, G2, no secure raised mark. One additional open cup G296. A pocket with a faint low right descent favours G75, possibly G57 if the thin line is lost in the ground. Then G63 with pale high open arc and bent foot. No clear separate slant. Most gaps under 8 px, roughly 10–14 before the hook. | Probably the yellow bulb with long fine roots and a single broad notched green blade overhead. The short inscription lies to its left. Its beginning is only about 35 px from the lowest green blade on the previous plant. Their root tips nearly meet well below the writing. A label for the three blades is possible. |
+| C · 6625–6790 | Five groups. Three right opening low cups, first two under a pale shared bar G2, third separate G296. No secure raised curl. If the bar is interrupted, count three separate cups. Then G87 with a weak upper left edge, about 10–13 px clear, a low cupped foot under a raised eye, then G75 with a descending right edge. I favour G64 for the penultimate body but cannot close the lower pocket confidently. A hooked foot G63 remains possible. | Best located under the green round part with six projections. A double line curves from its upper right to the crown of the red three pronged root on the right. The round part and root probably belong together. The writing also begins very close to the yellow bulb on the left. A separate round specimen resting against the arch would weaken the root association. |
+| D · 7010–7245 | Four clearer groups then three faint ones. G87 under a long left sweep, G7 with one full shaft, short free left point and pale right turn returning across the shaft. There is no second foot below the return. Then G87 and G63 with high open hook and projecting foot. About 16–22 px to a faint low arch G57, one free short G8 and what looks like a returning bowl G9. Tip unclear. This last trio is counted separately. I cannot securely follow the rise past a break. No shared low bar. | Directly above the tan root with parallel pointed lobes sweeping left. The upright fork at its right continues into a long toothed green blade across the fold. The high tip in the inscription is also just beneath the forked extension from the red root on the left. I see a gap there. One caption for each side of the gap within the writing is less convincing but possible. |
+
+The wider row at x5510–8460 y1795–2590 is important. There is a short inscription before the tan intertwined root at far left. Beyond the fold another lies to the left of the paired spiny green part joined by a long line to a large red root. That inscription also lies directly under the toothed blade. The repeated order makes a useful placement test. The pairing is still an inference, especially at B and D. None of these observations identifies a species or translates a word.
+
+## Locations added after the visual reading
+
+[Current locations](../../dictionary/10-review/visual/symbols/current/locations.tsv) supplied only ink IDs and original boxes. Each box gives left, top, right, bottom. Read each row in the same order as the numbers. A starts just outside the requested window.
+
+| Run | Ink numbers | Original boxes |
+|---|---|---|
+| A | 162308001–005 | 5900 2071 5946 2134 · 5939 2095 5966 2134 · 5965 2080 5999 2134 · 5994 2095 6033 2134 · 6033 2068 6068 2134 |
+| B | 162309001–004 | 6295 2121 6351 2157 · 6351 2121 6373 2157 · 6370 2123 6406 2168 · 6405 2099 6445 2154 |
+| C | 162310001–005 | 6623 2141 6680 2177 · 6680 2141 6696 2177 · 6696 2141 6727 2177 · 6730 2122 6767 2177 · 6760 2136 6796 2193 |
+| D | 162311001–005 | 7020 2133 7057 2175 · 7006 2084 7109 2175 · 7076 2133 7112 2175 · 7112 2106 7152 2175 · 7151 2109 7249 2169 |
+
+A's possible extra slant is within 162308004. D's final trio is within 162311005. I expand the possible G13 there and count it only once. The neighbours used for placement are 162307001–005 at x5552–5755 y2068–2178 and 162312001–007 at x7379–7667 y2127–2215.
+
+I recall no prior direct reading of this target. Earlier work included plant comparisons elsewhere and manuscript-wide searches. I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [labelled examples](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png), [late key](../../parallel/review/late-guide/key.png) and [late definitions](../../parallel/review/late-guide/definitions.tsv) from the start. No earlier report or transcription of these inscriptions was consulted.
+
+[Local ordinary TIFF](../../../images/162_88v_and_89r_1006233.tif) · [Yale original](https://collections.library.yale.edu/download/tiff/1006233) · [Source record](../../dictionary/10-review/corpus/sources.csv#L163). Yale University Library, Beinecke MS 408, f88v and f89r, photograph 1006233, 9078 × 3777, retrieved 18 December 2026. Target in the right part of the spread. SHA-256 verified as `bf4c648d2150c1a50cdaeb4f1b23d980ad2d653e4223b5d342d83cd522a54e6f`.

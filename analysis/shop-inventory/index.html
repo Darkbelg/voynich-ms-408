@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mathieu Roux’s shop · Marseille, 1478</title>
+<link rel="stylesheet" href="../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#202b28;font:16px/1.5 system-ui,sans-serif}
+header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:18px 3vw;background:#173d35;color:white;justify-content:space-between}
+h1,h2{font:normal 30px Georgia,serif;margin:0}h2{font-size:25px}p{margin:.5em 0}
+small,footer,.sub{font-size:13px;color:#52625b}header small{color:#ebd6ab;text-transform:uppercase;letter-spacing:1.6px}
+button,input,select{font:inherit;color:inherit;padding:7px 10px;border:1px solid #bbc6bd;background:#fffefa;border-radius:4px;max-width:100%}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{color:white;background:#22584b}
+header button{background:transparent;color:inherit}header button[aria-pressed=true]{background:#f8f6ef;color:#173d35}
+a{color:#175449;text-underline-offset:3px}
+main{display:grid;grid-template-columns: minmax(355px,42%) minmax(0,1fr);gap:2.5vw;padding:22px 3vw 8px;max-width:1650px;margin:auto}
+#desk{position:sticky;top:10px;align-self:start;min-width:0}#desk nav{justify-content:space-between;margin-bottom:8px}
+#window{height:calc(100vh - 218px);min-height:390px;overflow:auto;background:#292d29;text-align:center;border-radius:4px;overscroll-behavior:contain}
+img{vertical-align:top}#photo{height:100%;width:auto;max-width:100%;object-fit:contain}
+#window.enlarge #photo{width:180%;height:auto;max-width:none}#photo{cursor:zoom-in}#window.enlarge #photo{cursor:zoom-out}
+#options{gap:6px;margin:12px 0}#options button{font-size:14px}#query{width:100%;margin-top:5px}
+#list{border-block:1px solid #c9c4b8;max-height:47vh;overflow:auto;margin-top:8px}
+#list button{display:grid;grid-template-columns:62px 1fr;width:100%;border:0;border-bottom:1px solid #dcd9d0;border-radius:0;text-align:left;background:transparent;color:inherit;gap:6px;padding:10px}
+#list button:hover,#list button[aria-pressed=true]{background:#e2ece4;box-shadow:inset 4px 0 #22584b}
+#list b{font-size:14px;color:#924623}#list span{overflow-wrap:anywhere}
+#list small{display:block}.term{font:bold 18px Georgia,serif}
+footer{padding:8px 3vw 20px;gap:15px}#counts{margin-top:10px}#counts button{display:flex;gap:14px;align-items:center;width:100%;margin:3px 0;text-align:left}
+#counts b{flex:1}#counts span{width:110px;text-align:right}.sub{padding-top:6px}#bands[hidden],#stock[hidden]{display:none}
+@media(max-width:820px){main{grid-template-columns:1fr}#desk{position:relative;top:0}#window{min-height:300px;height:60vh}#list{max-height:35vh}h1{font-size:25px}#counts button{font-size:14px;gap:4px}#counts span{width:auto}header nav{gap:5px}}
+</style>
+<header><div><small>Marseille · 24 October 1478</small><h1>Mathieu Roux’s apothecary shop</h1></div>
+<nav><button id="s">Explore the inventory</button><button id="b">Compare MS 408</button></nav></header>
+<main><div>
+<section id="stock"><h2>One plant, four products</h2>
+<p>Find water lily among the conserves, syrups, waters and oils. Select an entry to open its page. The number after the dot counts lines in the edited text.</p>
+<nav id="options"><button data-q="nenupharis">Water lily</button><button data-q="borraginis">Borage</button><button data-q="viol">Violet</button><button data-q="balance">Balances</button><button data-q="pument">Pument</button><button data-q="">All entries</button></nav>
+<label for="query" class="sub">Search the edited wording, folio, category or available English gloss</label>
+<input id="query" type="search" value="nenupharis">
+<div class="sub" id="results" role="status"></div><div id="list"></div>
+<p class="sub">DALME expands abbreviations. Brackets mark supplied zeros. A vertical bar marks a second leader line. English equipment glosses and categories are interpretations. The quantities describe stock.</p>
+</section>
+<section id="bands" hidden><h2>How much writing follows each group?</h2>
+<p>Compare the four bands from top to bottom on each face of f99. The last band has a single connected plant. The writing still fills a substantial block.</p>
+<div id="counts"></div>
+<p id="note"></p>
+<p class="sub">Counts cover the longer writing only. Each position comes from the current visual book with G13 whole. Drawings can show more than one part. Neither count measures ingredients or words.</p>
+<a id="book">Inspect the first line in the reading book</a></section>
+</div>
+<section id="desk"><nav><b id="page"></b><button id="zoom">Enlarge</button><a id="original" target="_blank">Full photograph ↗</a></nav>
+<div id="window"><img id="photo" alt=""></div><div id="credit" class="sub"></div></section>
+</main>
+<footer><a href="README.md">Study</a><a href="stock/entries.tsv">558 entries</a><a href="equipment/equipment.tsv">Equipment</a><a href="transcriptions.txt">Edited lines</a><a href="date/README.md">Date evidence</a><a href="bands/README.md">Counting method</a><a href="sources.tsv">Sources</a></footer>
+<script src="data.js"></script><script src="viewer.js"></script></html>

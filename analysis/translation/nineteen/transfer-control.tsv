@@ -1,0 +1,13 @@
+mode	style	rule	base	with_lupin	trials	ge	positive	other_bases
+index	strict	all	0	0	16002	16002	13	16
+index	strict	fixed	0	0	16002	16002	0	0
+index	tips	all	0	0	16002	16002	15	16
+index	tips	fixed	0	0	16002	16002	0	0
+index	pooled	all	0	0	16002	16002	15	16
+index	pooled	fixed	0	0	16002	16002	0	0
+trial	strict	all	0	0	16002	16002	13	16
+trial	strict	fixed	0	0	16002	16002	0	0
+trial	tips	all	0	0	16002	16002	15	16
+trial	tips	fixed	0	0	16002	16002	0	0
+trial	pooled	all	0	0	16002	16002	15	16
+trial	pooled	fixed	0	0	16002	16002	0	0

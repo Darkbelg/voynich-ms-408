@@ -1,0 +1,257 @@
+area	mode	strict	expanded	name	shared	only	trials	ge	unique	terms
+prose	index	1	0	scrofula	0	0	35	35		
+prose	index	1	0	honey	0	0	21	21		
+prose	index	1	0	including_eye	0	0	35	35		
+prose	index	1	0	both	0	0	21	21		
+prose	index	1	1	scrofula	0	0	35	35		
+prose	index	1	1	honey	0	0	21	21		
+prose	index	1	1	including_eye	0	0	35	35		
+prose	index	1	1	both	0	0	21	21		
+prose	index	0	0	scrofula	0	0	35	35		
+prose	index	0	0	honey	0	0	21	21		
+prose	index	0	0	including_eye	0	0	35	35		
+prose	index	0	0	both	0	0	21	21		
+prose	index	0	1	scrofula	0	0	35	35		
+prose	index	0	1	honey	0	0	21	21		
+prose	index	0	1	including_eye	0	0	35	35		
+prose	index	0	1	both	0	0	21	21		
+prose	trial	1	0	scrofula	0	0	35	35		
+prose	trial	1	0	honey	0	0	21	21		
+prose	trial	1	0	including_eye	0	0	35	35		
+prose	trial	1	0	both	0	0	21	21		
+prose	trial	1	1	scrofula	0	0	35	35		
+prose	trial	1	1	honey	0	0	21	21		
+prose	trial	1	1	including_eye	0	0	35	35		
+prose	trial	1	1	both	0	0	21	21		
+prose	trial	0	0	scrofula	0	0	35	35		
+prose	trial	0	0	honey	0	0	21	21		
+prose	trial	0	0	including_eye	0	0	35	35		
+prose	trial	0	0	both	0	0	21	21		
+prose	trial	0	1	scrofula	0	0	35	35		
+prose	trial	0	1	honey	0	0	21	21		
+prose	trial	0	1	including_eye	0	0	35	35		
+prose	trial	0	1	both	0	0	21	21		
+prose	window	1	0	scrofula	3	2	35	1	G3 G87|G75 G3	G3 G87|G75 G3|G87 G64
+prose	window	1	0	honey	4	0	21	21		G57 G54|G64 G75|G87 G63|G87 G64
+prose	window	1	0	including_eye	2	0	35	35		G57 G54|G87 G64
+prose	window	1	0	both	7	1	21	12	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G64 G75|G87 G63|G87 G64|G87 G64 G75
+prose	window	1	1	scrofula	9	2	35	5	G3 G87|G75 G3	G3 G87|G57 G8|G57 G8 G8|G57 G8 G8 G9|G75 G3|G8 G8|G8 G8 G9|G8 G9|G87 G64
+prose	window	1	1	honey	11	0	21	21		G57 G54|G57 G8|G63 G57|G63 G57 G8|G64 G75|G8 G9|G8 G9 G57|G87 G63|G87 G63 G57|G87 G64|G9 G57
+prose	window	1	1	including_eye	4	0	35	35		G57 G54|G57 G8|G8 G9|G87 G64
+prose	window	1	1	both	15	1	21	11	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G57 G8|G57 G8 G8|G57 G8 G8 G9|G63 G57|G64 G75|G8 G8|G8 G8 G9|G8 G9|G87 G63|G87 G63 G57|G87 G64|G87 G64 G75
+prose	window	0	0	scrofula	3	2	35	3	G3 G87|G75 G3	G3 G87|G75 G3|G87 G64
+prose	window	0	0	honey	7	0	21	21		G13 G57|G57 G54|G63 G13|G63 G13 G57|G64 G75|G87 G63|G87 G64
+prose	window	0	0	including_eye	2	0	35	35		G57 G54|G87 G64
+prose	window	0	0	both	7	1	21	12	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G64 G75|G87 G63|G87 G64|G87 G64 G75
+prose	window	0	1	scrofula	9	2	35	5	G3 G87|G75 G3	G3 G87|G57 G8|G57 G8 G8|G57 G8 G8 G9|G75 G3|G8 G8|G8 G8 G9|G8 G9|G87 G64
+prose	window	0	1	honey	11	0	21	21		G57 G54|G57 G8|G63 G57|G63 G57 G8|G64 G75|G8 G9|G8 G9 G57|G87 G63|G87 G63 G57|G87 G64|G9 G57
+prose	window	0	1	including_eye	4	0	35	35		G57 G54|G57 G8|G8 G9|G87 G64
+prose	window	0	1	both	15	1	21	11	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G57 G8|G57 G8 G8|G57 G8 G8 G9|G63 G57|G64 G75|G8 G8|G8 G8 G9|G8 G9|G87 G63|G87 G63 G57|G87 G64|G87 G64 G75
+prose	one	1	0	scrofula	5	0	35	35		G13.2|G3|G64|G75|G87
+prose	one	1	0	honey	6	0	21	21		G54|G57|G63|G64|G75|G87
+prose	one	1	0	including_eye	5	0	35	35		G54|G57|G64|G75|G87
+prose	one	1	0	both	8	0	21	21		G13.2|G296|G3|G57|G63|G64|G75|G87
+prose	one	1	1	scrofula	7	0	35	35		G3|G57|G64|G75|G8|G87|G9
+prose	one	1	1	honey	8	0	21	21		G54|G57|G63|G64|G75|G8|G87|G9
+prose	one	1	1	including_eye	7	0	35	35		G54|G57|G64|G75|G8|G87|G9
+prose	one	1	1	both	9	0	21	21		G296|G3|G57|G63|G64|G75|G8|G87|G9
+prose	one	0	0	scrofula	5	0	35	35		G13|G3|G64|G75|G87
+prose	one	0	0	honey	7	0	21	21		G13|G54|G57|G63|G64|G75|G87
+prose	one	0	0	including_eye	6	0	35	35		G13|G54|G57|G64|G75|G87
+prose	one	0	0	both	8	0	21	21		G13|G296|G3|G57|G63|G64|G75|G87
+prose	one	0	1	scrofula	7	0	35	35		G3|G57|G64|G75|G8|G87|G9
+prose	one	0	1	honey	8	0	21	21		G54|G57|G63|G64|G75|G8|G87|G9
+prose	one	0	1	including_eye	7	0	35	35		G54|G57|G64|G75|G8|G87|G9
+prose	one	0	1	both	9	0	21	21		G296|G3|G57|G63|G64|G75|G8|G87|G9
+captions	index	1	0	scrofula	0	0	35	35		
+captions	index	1	0	honey	0	0	21	21		
+captions	index	1	0	including_eye	0	0	35	35		
+captions	index	1	0	both	0	0	21	21		
+captions	index	1	1	scrofula	0	0	35	35		
+captions	index	1	1	honey	0	0	21	21		
+captions	index	1	1	including_eye	0	0	35	35		
+captions	index	1	1	both	0	0	21	21		
+captions	index	0	0	scrofula	0	0	35	35		
+captions	index	0	0	honey	0	0	21	21		
+captions	index	0	0	including_eye	0	0	35	35		
+captions	index	0	0	both	0	0	21	21		
+captions	index	0	1	scrofula	0	0	35	35		
+captions	index	0	1	honey	0	0	21	21		
+captions	index	0	1	including_eye	0	0	35	35		
+captions	index	0	1	both	0	0	21	21		
+captions	trial	1	0	scrofula	0	0	35	35		
+captions	trial	1	0	honey	0	0	21	21		
+captions	trial	1	0	including_eye	0	0	35	35		
+captions	trial	1	0	both	0	0	21	21		
+captions	trial	1	1	scrofula	0	0	35	35		
+captions	trial	1	1	honey	0	0	21	21		
+captions	trial	1	1	including_eye	0	0	35	35		
+captions	trial	1	1	both	0	0	21	21		
+captions	trial	0	0	scrofula	0	0	35	35		
+captions	trial	0	0	honey	0	0	21	21		
+captions	trial	0	0	including_eye	0	0	35	35		
+captions	trial	0	0	both	0	0	21	21		
+captions	trial	0	1	scrofula	0	0	35	35		
+captions	trial	0	1	honey	0	0	21	21		
+captions	trial	0	1	including_eye	0	0	35	35		
+captions	trial	0	1	both	0	0	21	21		
+captions	window	1	0	scrofula	0	0	35	35		
+captions	window	1	0	honey	1	1	21	4	G87 G3	G87 G3
+captions	window	1	0	including_eye	0	0	35	35		
+captions	window	1	0	both	0	0	21	21		
+captions	window	1	1	scrofula	0	0	35	35		
+captions	window	1	1	honey	3	3	21	1	G3 G57|G87 G3|G87 G3 G57	G3 G57|G87 G3|G87 G3 G57
+captions	window	1	1	including_eye	0	0	35	35		
+captions	window	1	1	both	3	1	21	7	G57 G8 G9	G57 G8|G57 G8 G9|G8 G9
+captions	window	0	0	scrofula	0	0	35	35		
+captions	window	0	0	honey	1	1	21	4	G87 G3	G87 G3
+captions	window	0	0	including_eye	0	0	35	35		
+captions	window	0	0	both	0	0	21	21		
+captions	window	0	1	scrofula	0	0	35	35		
+captions	window	0	1	honey	3	3	21	1	G3 G57|G87 G3|G87 G3 G57	G3 G57|G87 G3|G87 G3 G57
+captions	window	0	1	including_eye	0	0	35	35		
+captions	window	0	1	both	3	1	21	7	G57 G8 G9	G57 G8|G57 G8 G9|G8 G9
+captions	one	1	0	scrofula	1	0	35	35		G87
+captions	one	1	0	honey	3	0	21	21		G3|G57|G87
+captions	one	1	0	including_eye	2	1	35	2	G3	G3|G87
+captions	one	1	0	both	1	1	21	1	G13.1	G13.1
+captions	one	1	1	scrofula	1	0	35	35		G87
+captions	one	1	1	honey	3	0	21	21		G3|G57|G87
+captions	one	1	1	including_eye	3	1	35	3	G3	G3|G57|G87
+captions	one	1	1	both	3	0	21	21		G57|G8|G9
+captions	one	0	0	scrofula	1	0	35	35		G87
+captions	one	0	0	honey	3	0	21	21		G3|G57|G87
+captions	one	0	0	including_eye	2	1	35	2	G3	G3|G87
+captions	one	0	0	both	1	0	21	21		G13
+captions	one	0	1	scrofula	1	0	35	35		G87
+captions	one	0	1	honey	3	0	21	21		G3|G57|G87
+captions	one	0	1	including_eye	3	1	35	3	G3	G3|G57|G87
+captions	one	0	1	both	3	0	21	21		G57|G8|G9
+inside	index	1	0	scrofula	0	0	35	35		
+inside	index	1	0	honey	0	0	21	21		
+inside	index	1	0	including_eye	0	0	35	35		
+inside	index	1	0	both	0	0	21	21		
+inside	index	1	1	scrofula	0	0	35	35		
+inside	index	1	1	honey	0	0	21	21		
+inside	index	1	1	including_eye	0	0	35	35		
+inside	index	1	1	both	0	0	21	21		
+inside	index	0	0	scrofula	0	0	35	35		
+inside	index	0	0	honey	0	0	21	21		
+inside	index	0	0	including_eye	0	0	35	35		
+inside	index	0	0	both	0	0	21	21		
+inside	index	0	1	scrofula	0	0	35	35		
+inside	index	0	1	honey	0	0	21	21		
+inside	index	0	1	including_eye	0	0	35	35		
+inside	index	0	1	both	0	0	21	21		
+inside	trial	1	0	scrofula	0	0	35	35		
+inside	trial	1	0	honey	0	0	21	21		
+inside	trial	1	0	including_eye	0	0	35	35		
+inside	trial	1	0	both	0	0	21	21		
+inside	trial	1	1	scrofula	0	0	35	35		
+inside	trial	1	1	honey	0	0	21	21		
+inside	trial	1	1	including_eye	0	0	35	35		
+inside	trial	1	1	both	0	0	21	21		
+inside	trial	0	0	scrofula	0	0	35	35		
+inside	trial	0	0	honey	0	0	21	21		
+inside	trial	0	0	including_eye	0	0	35	35		
+inside	trial	0	0	both	0	0	21	21		
+inside	trial	0	1	scrofula	0	0	35	35		
+inside	trial	0	1	honey	0	0	21	21		
+inside	trial	0	1	including_eye	0	0	35	35		
+inside	trial	0	1	both	0	0	21	21		
+inside	window	1	0	scrofula	0	0	35	35		
+inside	window	1	0	honey	1	1	21	6	G64 G64	G64 G64
+inside	window	1	0	including_eye	0	0	35	35		
+inside	window	1	0	both	3	1	21	6	G3 G87 G64	G3 G87|G3 G87 G64|G87 G64
+inside	window	1	1	scrofula	0	0	35	35		
+inside	window	1	1	honey	3	2	21	2	G64 G64|G64 G64 G57	G64 G57|G64 G64|G64 G64 G57
+inside	window	1	1	including_eye	0	0	35	35		
+inside	window	1	1	both	3	1	21	6	G3 G87 G64	G3 G87|G3 G87 G64|G87 G64
+inside	window	0	0	scrofula	0	0	35	35		
+inside	window	0	0	honey	1	1	21	6	G64 G64	G64 G64
+inside	window	0	0	including_eye	0	0	35	35		
+inside	window	0	0	both	3	1	21	6	G3 G87 G64	G3 G87|G3 G87 G64|G87 G64
+inside	window	0	1	scrofula	0	0	35	35		
+inside	window	0	1	honey	3	2	21	2	G64 G64|G64 G64 G57	G64 G57|G64 G64|G64 G64 G57
+inside	window	0	1	including_eye	0	0	35	35		
+inside	window	0	1	both	3	1	21	6	G3 G87 G64	G3 G87|G3 G87 G64|G87 G64
+inside	one	1	0	scrofula	3	0	35	35		G3|G64|G87
+inside	one	1	0	honey	1	0	21	21		G64
+inside	one	1	0	including_eye	1	0	35	35		G64
+inside	one	1	0	both	3	0	21	21		G3|G64|G87
+inside	one	1	1	scrofula	3	0	35	35		G3|G64|G87
+inside	one	1	1	honey	2	0	21	21		G57|G64
+inside	one	1	1	including_eye	1	0	35	35		G64
+inside	one	1	1	both	3	0	21	21		G3|G64|G87
+inside	one	0	0	scrofula	3	0	35	35		G3|G64|G87
+inside	one	0	0	honey	1	0	21	21		G64
+inside	one	0	0	including_eye	1	0	35	35		G64
+inside	one	0	0	both	3	0	21	21		G3|G64|G87
+inside	one	0	1	scrofula	3	0	35	35		G3|G64|G87
+inside	one	0	1	honey	2	0	21	21		G57|G64
+inside	one	0	1	including_eye	1	0	35	35		G64
+inside	one	0	1	both	3	0	21	21		G3|G64|G87
+combined	index	1	0	scrofula	0	0	35	35		
+combined	index	1	0	honey	0	0	21	21		
+combined	index	1	0	including_eye	0	0	35	35		
+combined	index	1	0	both	0	0	21	21		
+combined	index	1	1	scrofula	0	0	35	35		
+combined	index	1	1	honey	0	0	21	21		
+combined	index	1	1	including_eye	0	0	35	35		
+combined	index	1	1	both	0	0	21	21		
+combined	index	0	0	scrofula	0	0	35	35		
+combined	index	0	0	honey	0	0	21	21		
+combined	index	0	0	including_eye	0	0	35	35		
+combined	index	0	0	both	0	0	21	21		
+combined	index	0	1	scrofula	0	0	35	35		
+combined	index	0	1	honey	0	0	21	21		
+combined	index	0	1	including_eye	0	0	35	35		
+combined	index	0	1	both	0	0	21	21		
+combined	trial	1	0	scrofula	0	0	35	35		
+combined	trial	1	0	honey	0	0	21	21		
+combined	trial	1	0	including_eye	0	0	35	35		
+combined	trial	1	0	both	0	0	21	21		
+combined	trial	1	1	scrofula	0	0	35	35		
+combined	trial	1	1	honey	0	0	21	21		
+combined	trial	1	1	including_eye	0	0	35	35		
+combined	trial	1	1	both	0	0	21	21		
+combined	trial	0	0	scrofula	0	0	35	35		
+combined	trial	0	0	honey	0	0	21	21		
+combined	trial	0	0	including_eye	0	0	35	35		
+combined	trial	0	0	both	0	0	21	21		
+combined	trial	0	1	scrofula	0	0	35	35		
+combined	trial	0	1	honey	0	0	21	21		
+combined	trial	0	1	including_eye	0	0	35	35		
+combined	trial	0	1	both	0	0	21	21		
+combined	window	1	0	scrofula	13	3	35	1	G3 G57 G54|G75 G3|G75 G3 G87	G3 G57|G3 G57 G54|G3 G87|G3 G87 G64|G57 G54|G64 G64|G64 G75|G75 G3|G75 G3 G87|G87 G3|G87 G64|G87 G64 G64|G87 G64 G75
+combined	window	1	0	honey	8	0	21	21		G13.1 G57|G3 G57|G57 G54|G64 G64|G64 G75|G87 G3|G87 G63|G87 G64
+combined	window	1	0	including_eye	6	0	35	35		G3 G57|G57 G54|G64 G64|G64 G75|G87 G3|G87 G64
+combined	window	1	0	both	11	1	21	16	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G3 G87|G3 G87 G64|G64 G13.2|G64 G75|G87 G3|G87 G63|G87 G64|G87 G64 G75
+combined	window	1	1	scrofula	19	3	35	2	G3 G57 G54|G75 G3|G75 G3 G87	G3 G57|G3 G57 G54|G3 G87|G3 G87 G64|G57 G54|G57 G8|G57 G8 G8|G57 G8 G8 G9|G64 G64|G64 G75|G75 G3|G75 G3 G87|G8 G8|G8 G8 G9|G8 G9|G87 G3|G87 G64|G87 G64 G64|G87 G64 G75
+combined	window	1	1	honey	19	0	21	21		G3 G57|G57 G54|G57 G8|G57 G8 G9|G57 G8 G9 G57|G63 G57|G63 G57 G8|G64 G57|G64 G64|G64 G64 G57|G64 G75|G8 G9|G8 G9 G57|G87 G3|G87 G3 G57|G87 G63|G87 G63 G57|G87 G64|G9 G57
+combined	window	1	1	including_eye	9	0	35	35		G3 G57|G57 G54|G57 G8|G64 G57|G64 G64|G64 G75|G8 G9|G87 G3|G87 G64
+combined	window	1	1	both	23	1	21	16	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G3 G87|G3 G87 G64|G57 G8|G57 G8 G8|G57 G8 G8 G9|G57 G8 G9|G63 G57|G64 G57|G64 G57 G8|G64 G57 G8 G8|G64 G57 G8 G8 G9|G64 G75|G8 G8|G8 G8 G9|G8 G9|G87 G3|G87 G63|G87 G63 G57|G87 G64|G87 G64 G75
+combined	window	0	0	scrofula	13	3	35	1	G3 G57 G54|G75 G3|G75 G3 G87	G3 G57|G3 G57 G54|G3 G87|G3 G87 G64|G57 G54|G64 G64|G64 G75|G75 G3|G75 G3 G87|G87 G3|G87 G64|G87 G64 G64|G87 G64 G75
+combined	window	0	0	honey	10	0	21	21		G13 G57|G3 G57|G57 G54|G63 G13|G63 G13 G57|G64 G64|G64 G75|G87 G3|G87 G63|G87 G64
+combined	window	0	0	including_eye	6	0	35	35		G3 G57|G57 G54|G64 G64|G64 G75|G87 G3|G87 G64
+combined	window	0	0	both	11	1	21	15	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G3 G87|G3 G87 G64|G64 G13|G64 G75|G87 G3|G87 G63|G87 G64|G87 G64 G75
+combined	window	0	1	scrofula	19	3	35	2	G3 G57 G54|G75 G3|G75 G3 G87	G3 G57|G3 G57 G54|G3 G87|G3 G87 G64|G57 G54|G57 G8|G57 G8 G8|G57 G8 G8 G9|G64 G64|G64 G75|G75 G3|G75 G3 G87|G8 G8|G8 G8 G9|G8 G9|G87 G3|G87 G64|G87 G64 G64|G87 G64 G75
+combined	window	0	1	honey	19	0	21	21		G3 G57|G57 G54|G57 G8|G57 G8 G9|G57 G8 G9 G57|G63 G57|G63 G57 G8|G64 G57|G64 G64|G64 G64 G57|G64 G75|G8 G9|G8 G9 G57|G87 G3|G87 G3 G57|G87 G63|G87 G63 G57|G87 G64|G9 G57
+combined	window	0	1	including_eye	9	0	35	35		G3 G57|G57 G54|G57 G8|G64 G57|G64 G64|G64 G75|G8 G9|G87 G3|G87 G64
+combined	window	0	1	both	23	1	21	16	G296 G87 G64 G75	G296 G87|G296 G87 G64|G296 G87 G64 G75|G3 G87|G3 G87 G64|G57 G8|G57 G8 G8|G57 G8 G8 G9|G57 G8 G9|G63 G57|G64 G57|G64 G57 G8|G64 G57 G8 G8|G64 G57 G8 G8 G9|G64 G75|G8 G8|G8 G8 G9|G8 G9|G87 G3|G87 G63|G87 G63 G57|G87 G64|G87 G64 G75
+combined	one	1	0	scrofula	7	0	35	35		G13.2|G3|G54|G57|G64|G75|G87
+combined	one	1	0	honey	8	0	21	21		G13.1|G3|G54|G57|G63|G64|G75|G87
+combined	one	1	0	including_eye	6	0	35	35		G3|G54|G57|G64|G75|G87
+combined	one	1	0	both	10	0	21	21		G13.1|G13.2|G296|G3|G54|G57|G63|G64|G75|G87
+combined	one	1	1	scrofula	8	0	35	35		G3|G54|G57|G64|G75|G8|G87|G9
+combined	one	1	1	honey	9	0	21	21		G3|G54|G57|G63|G64|G75|G8|G87|G9
+combined	one	1	1	including_eye	8	0	35	35		G3|G54|G57|G64|G75|G8|G87|G9
+combined	one	1	1	both	10	0	21	21		G296|G3|G54|G57|G63|G64|G75|G8|G87|G9
+combined	one	0	0	scrofula	7	0	35	35		G13|G3|G54|G57|G64|G75|G87
+combined	one	0	0	honey	8	0	21	21		G13|G3|G54|G57|G63|G64|G75|G87
+combined	one	0	0	including_eye	7	0	35	35		G13|G3|G54|G57|G64|G75|G87
+combined	one	0	0	both	9	0	21	21		G13|G296|G3|G54|G57|G63|G64|G75|G87
+combined	one	0	1	scrofula	8	0	35	35		G3|G54|G57|G64|G75|G8|G87|G9
+combined	one	0	1	honey	9	0	21	21		G3|G54|G57|G63|G64|G75|G8|G87|G9
+combined	one	0	1	including_eye	8	0	35	35		G3|G54|G57|G64|G75|G8|G87|G9
+combined	one	0	1	both	10	0	21	21		G296|G3|G54|G57|G63|G64|G75|G8|G87|G9

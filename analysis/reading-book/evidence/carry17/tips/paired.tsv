@@ -1,0 +1,31 @@
+sample	matching	pairs	favours	opposes	tie
+all	any	632	214	82	336
+all	left	306	110	36	160
+all	right	153	53	26	74
+all	third	271	82	37	152
+all	left right	68	28	10	30
+all	left right third	31	8	5	18
+new	any	393	113	64	216
+new	left	185	55	27	103
+new	right	93	24	20	49
+new	third	165	38	30	97
+new	left right	34	8	7	19
+new	left right third	17	2	3	12
+strict	any	365	121	54	190
+strict	left	193	60	28	105
+strict	right	97	32	20	45
+strict	third	152	40	23	89
+strict	left right	46	18	8	20
+strict	left right third	20	4	3	13
+tail	any	463	143	72	248
+tail	left	224	74	32	118
+tail	right	121	36	24	61
+tail	third	212	58	34	120
+tail	left right	52	19	9	24
+tail	left right third	23	5	5	13
+combined	any	156	28	37	91
+combined	left	81	13	18	50
+combined	right	46	7	13	26
+combined	third	64	5	16	43
+combined	left right	18	3	5	10
+combined	left right third	6	0	1	5

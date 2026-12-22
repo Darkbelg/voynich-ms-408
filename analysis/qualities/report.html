@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testing medieval plant qualities · MS 408</title>
+<style>
+*{box-sizing:border-box}body{max-width:1070px;margin:auto;padding:30px 4%;background:#faf8f0;color:#173830;font:16px/1.53 system-ui,sans-serif}
+h1,h2{font:normal clamp(38px,5vw,58px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:12px 0}h2{font-size:31px;margin-top:27px}small{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:bold;color:#815533}
+p{max-width:88ch;margin:9px 0}a,summary{color:#145c53;text-underline-offset:3px}summary{cursor:pointer;font-weight:600}details{padding:10px 0;border-top:1px solid #d6d4c6}
+header{border-top:4px solid #145c53;padding-top:18px}.note{font-size:14px;color:#51605b}.lead{font:22px/1.45 Georgia,serif}
+select,input{font:inherit;max-width:100%;padding:8px;color:inherit;background:#fffef8;border:1px solid #bfbcae;border-radius:6px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:17px 0}.tools label{display:flex;align-items:center;gap:8px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:7px 8px;white-space:nowrap;border-bottom:1px solid #d6d4c6}th{font-size:12px;background:#ebece2}td:first-child{padding-left:0}code{font-size:1.04em;font-weight:600}
+.bar{width:125px;display:inline-block;height:10px;margin-right:8px;background:linear-gradient(to right,#e5e4d9 49.5%,#83877b 49.5% 50.5%,#e5e4d9 50.5%);position:relative}
+.bar i{position:absolute;height:100%}.line{background:#fffef9;padding:14px 18px;border-left:3px solid #c49768;margin:15px 0}
+.card{padding:12px 0;border-top:1px solid #ccc9b9}.card p{margin:5px 0}.card ul{padding-left:21px;font-size:14px}
+li{margin:7px 0}footer{margin-top:24px;padding-top:14px;border-top:1px solid #ccc9b9;font-size:14px}
+</style><main><header><small>Beinecke MS 408 &nbsp; / &nbsp; historical botany</small>
+<h1>Do the words track medicinal qualities?</h1>
+<p class="lead">No association passed the test on separate leaves. The results leave open whether the manuscript discusses medieval medicine.</p>
+<p>The study compared plant candidates with historical descriptions of heat, cold, moisture and dryness. Three subagents independently compiled evidence from different texts. The manuscript’s words were then tested against the combined ratings.</p></header>
+<h2>What carried over to new leaves?</h2>
+<p>Each row shows how strongly a form tracked a property, after allowing for paragraph length and Currier A or B. Positive values favour the named property or a higher degree. Negative values favour the opposite direction. A change of sign means the relationship reversed.</p>
+<div class="tools"><label>Comparison <select id="mode"><option value="reserved">Reserved leaves</option><option value="equal">Equal candidate weights</option><option value="direct">Direct source matches only</option><option value="lead">First historical candidate only</option><option value="western">Omit Paul of Aegina</option><option value="join">Join uncertain spaces</option><option value="fragment">Fragment panels</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Property</th><th>EVA form</th><th>Discovery r</th><th>Comparison r</th><th>Panels</th><th>Raw p</th><th>Holm p</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="note" id="caption"></p>
+<p class="note">The first eight rows come from the discovery search. The last five test earlier proposals. For <code>oteey</code> a negative correlation is predicted, since higher heat scores mean hotter. Endings use the fraction of words ending in that letter. All other tests use whether a form occurs at least once. Panels are counts for the comparison column. A dash means insufficient data or variation.</p>
+<div class="line"><strong>Why the earlier result is fragile</strong>
+<p>The <a href="https://github.com/Workwrite-Niidome/voynich-manuscript-analysis/blob/master/analysis/illustration/plant_triangulation.md">five-leaf comparison</a> assigned one plant to both sides of each leaf. In <a href="https://www.voynich.nu/data/ZL3b-n.txt">ZL3b</a> the reported hot form <code>ckhy</code> occurs on f2r, f3v and f9v. The proposed cold form <code>oteey</code> occurs on f41r but does not appear as a standalone word on either side of f47 in this reading. Alternate transcriptions can differ.</p>
+<p>On f2r the leading proposed plant has no rating in our sources. The other two candidates contribute warm ratings. On f2v the available water-lily ratings are cold. Treating the two sides as one peony would obscure that distinction.</p></div>
+<h2>Trace a page to its sources</h2>
+<p>Of 351 distinct candidate names, 143 have a source link and 142 have at least one usable quality. This covers at least one candidate for 101 of 134 large drawings and 206 of 238 fragments. Missing entries remain unknown.</p>
+<div class="tools"><label>Page <select id="folio"></select></label><input id="plant" type="search" placeholder="Find a taxon on all pages" aria-label="Search all candidate taxa"></div>
+<div id="lookup"></div>
+<h2>How to read the test</h2>
+<details open><summary>Historical evidence and weighting</summary>
+<p>The five books represent different periods and genres. They do not form a reconstruction of a single library in 1420. The ratings record historical classifications, with no claims about efficacy. Direct matches refer to a source or editor’s plant name. They do not authenticate an identification of a Voynich drawing.</p>
+<p>Entries for the same taxon within each work shared a vote. Plausible links received half the weight of direct links. We averaged across works, then combined candidate ratings in proportion to visual resemblance. Unrated candidates reduce the page’s evidence weight. A page with several drawings averages their contributions. Visual scores are judgments, not probabilities.</p>
+<p>Temperature runs from −1 for cold to +1 for hot and moisture from −1 for dry to +1 for moist. Explicit neutral ratings are zero. Pairs use only entries with both qualities. For example, a hot and dry entry scores 1 for that pair and 0 for each other pair. Each degree test uses stated magnitudes 1–4, regardless of polarity. The three prior endings are tested only among entries explicitly graded hot.</p>
+<p>Part, ripeness or preparation can change the rating. The notes flag such qualifications, but the drawings rarely establish the preparation. Compare <a href="https://ancientlibrary.net/macer-floridus-de-viribus-herbarum/19/">Macer on purslane</a> with <a href="https://www.gutenberg.org/files/70533/70533-h/70533-h.htm#Page_44">Paul on purslane</a>. They reverse the cold and moisture grades. Some source traditions share material, so agreement need not be independent.</p></details>
+<details><summary>Discovery and validation</summary>
+<p>A fixed leaf split preceded the comparison. The five leaves used in the earlier study remained in discovery. Both sides and all panels of each leaf stayed together. Of 129 herbal sides or panels, f65r and f65v lacked Currier assignments. This left 86 discovery and 41 reserved panels. Plant names can recur across the split. These pages were previously used for other research, including the green comparison.</p>
+<p>The Zandbergen–Landini 3b EVA transcription supplied paragraph text only. We split at apparent or uncertain spaces and drawing interruptions and discarded words with unresolved readings. Of 2,403 forms in discovery, each had to occur on at least four rated pages and be absent on at least four. Some outcomes had many fewer rated pages. For each outcome we froze the form with the largest absolute weighted partial correlation and its direction. Discovery magnitudes are inflated by selection.</p>
+<p>We required at least 12 rated discovery and eight reserved panels, with at least two presences and two absences for word tests in validation. The correlations account for text length on a logarithmic scale and Currier group. The one-sided permutation test shuffled the residual text feature 20,000 times within Currier groups. Holm adjustment covers 13 planned tests, including two unavailable tests counted as p = 1 for adjustment. The adjacent sides of a leaf can still be related, so treat p values as approximate.</p>
+<p>Only one of 23 reserved panels with paired ratings contained <code>chees</code>. No first-degree hot example was available among 11 reserved panels with explicit hot grades. Neither test could be assessed. All other adjusted p values were 1. This cannot exclude different spellings or grammatical patterns.</p>
+<p>Alternative weightings keep the original form fixed. The 16 pharmaceutical panels are a separate descriptive check. They contain many fragments, so a word cannot be assigned to an individual drawing. The unscored shape #217 is excluded throughout.</p></details>
+<footer><a href="analysis/qualities/design.md">Test plan</a> · <a href="analysis/qualities/evidence.csv">Historical evidence</a> · <a href="analysis/qualities/candidates.csv">All candidates</a> · <a href="analysis/qualities/inventory.csv">Vocabulary</a> · <a href="analysis/qualities/panels.csv">Panel data</a> · <a href="analysis/qualities/tests.csv">Results</a> · <a href="analysis/qualities/test_qualities.py">Analysis code</a> · <a href="https://www.voynich.nu/transcr.html">Transcription notes</a>
+<p>Sources include Hildegard’s <i>Physica</i>, Konrad’s <i>Buch der Natur</i>, the <i>Tacuinum sanitatis</i> (BnF Latin 9333), Macer’s <i>De viribus herbarum</i> (Corpus Corporum via Ancient Library), and Book VII of Paul of Aegina in Francis Adams’s translation. The source links above each note point to the edition or chapter used.</p></footer></main>
+<script>
+const {tests,candidates,evidence,panels}=@@DATA@@;
+const el=id=>document.getElementById(id);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const bar=v=>v===''?'—':'<span class="bar"><i style="left:'+Math.min(50,50+v*50)+'%;width:'+Math.abs(v*50)+'%;background:'+(v<0?'#ab5326':'#136d64')+'"></i></span>'+Number(v).toFixed(2);
+function table(){
+ const m=el('mode').value;
+ el('results').innerHTML=tests.map(t=>'<tr><td>'+t.outcome+'</td><td><code>'+t.form+'</code></td><td>'+bar(t.discovery_r)+'</td><td>'+bar(t[m+'_r'])+'</td><td>'+t[(m==='join'?'reserved':m)+'_n']+'</td>'+['p','holm'].map(k=>'<td>'+(m==='reserved'&&t[k]!==''?Number(t[k]).toFixed(3):'—')+'</td>').join('')+'</tr>').join('');
+ el('caption').textContent=m==='reserved'?'Only the reserved comparison determines statistical support. None passed the adjusted 0.05 threshold.':'Descriptive comparison only. The original discovery column stays fixed.'
+}
+function lookup(){
+ const q=el('plant').value.toLowerCase().trim(),f=el('folio').value;
+ const p=panels.find(x=>x.folio===f);
+ const group=candidates.filter(r=>q?r.taxon.toLowerCase().includes(q):r.folio===f);
+ const heading=q?group.length+(group.length===1?' candidate record':' candidate records'):f+' · '+p.split+' · '+(p.eligible==='True'?'Currier '+p.currier+' · '+p.tokens+' paragraph tokens':'excluded from tests');
+ const words=Object.keys(p).filter(k=>k.startsWith('form ')&&!k.includes('-')&&+p[k]>0).map(k=>k.slice(5));
+ el('lookup').innerHTML='<p><b>'+esc(heading)+'</b></p>'+(!q&&p.eligible==='True'?'<p class="note">Tested whole forms present · '+(words.join(', ')||'none')+'</p>':'')+group.map(r=>{
+ const src=evidence.filter(e=>e.taxon===r.taxon);
+ return '<div class="card"><small>'+r.folio+' · '+esc(r.drawing)+'</small><p><b><i>'+esc(r.taxon)+'</i></b> · visual '+r.visual+'% · historical rank '+r.rank+'</p>'+(src.length?'<ul>'+src.map(e=>'<li><a href="'+esc(e.url)+'">'+esc(e.source)+' · '+esc(e.entry)+'</a> · '+e.match+'<br><b>'+([e.heat+' '+e.heat_degree,e.moisture+' '+e.moisture_degree].map(s=>s.trim()).filter(Boolean).join(', ')||'No assigned quality')+'</b> · '+esc(e.note)+'</li>').join('')+'</ul>':'<span class="note">No rating found in the selected texts.</span>')+'</div>'
+ }).join('')
+}
+for(const p of panels)el('folio').add(new Option(p.folio,p.folio));
+el('folio').value='f2r';el('folio').onchange=()=>{el('plant').value='';lookup()};el('plant').oninput=lookup;el('mode').onchange=table;
+table();lookup();
+</script></html>

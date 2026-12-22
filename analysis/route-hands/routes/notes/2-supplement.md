@@ -1,0 +1,3 @@
+Repeated views 2. Detail clarifies P r1 left fine loop legs but W r1 left remains faint. Coarse obscures small interiors especially 26 r2 and merges thin joins in 45. Group spacing remains useful. No changes to prior scores or nearest choices.
+
+83 partial with P, W and U, low confidence. Large gaps and r2 left high loop beside small bumps recall P, r2 right of center hanging returns recall W, r3 center right high dark loop and short uprights recall U. Long heavy horizontal extensions particularly r3 center, very compressed bodies and few clear paired poles weaken all three comparisons. Fine joins and even separation from background traces hard to judge. No further recognition.

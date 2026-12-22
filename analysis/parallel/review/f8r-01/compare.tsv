@@ -1,0 +1,63 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+17	1700103	17001011	control	G57	G57	G57	firm match	1
+17	1700103	17001012	target	?	G54	G54	firm match	-
+17	1700104	17001014	control	G87	G87	G87	firm match	1
+17	1700104	17001016	target	?	G75	G75	firm match	-
+17	1700201	17002003	target	?	G87 + G54	G54	different	-
+17	1700202	17002005	target	?	[G87]	[G87]	tentative match	-
+17	1700202	17002006	control	G64	G64	G64	firm match	1
+17	1700205	17002015	target	?	G5	G5	firm match	-
+17	1700205	17002017	target	?	G63	G63	firm match	-
+17	1700302	17003004	target	?	G75	G75	firm match	-
+17	1700304	17003010	target	?	G54	G54	firm match	-
+17	1700403	17004008	target	?	[G63]	[G63]	tentative match	-
+17	1700502	17005005	target	?	G64	G64	firm match	-
+17	1700502	17005006	target	?	[G87]	[G87]	tentative match	-
+17	1700504	17005009	target	?	G75	G75	firm match	-
+17	1700505	17005010	target	?	G64	G64	firm match	-
+17	1700506	17005013	target	?	G54	G54	firm match	-
+17	1700702	17007005	target	?	[G5]	G5	tentative match	-
+17	1700702	17007006	control	G87	G87	G87	firm match	1
+17	1700702	17007008	target	?	G2	G2	firm match	-
+17	1700704	17007013	target	?	G64	G64	firm match	-
+17	1700704	17007014	target	?	G75	G75	firm match	-
+17	1700805	17008014	target	?	G64	G64	firm match	-
+17	1700806	17008016	target	?	[G3]	[G3]	tentative match	-
+17	1700806	17008017	target	?	G75	G75	firm match	-
+17	1700901	17009001	target	?	G64	G64	firm match	-
+17	1700901	17009002	control	G2	G2	G2	firm match	1
+17	1700901	17009004	target	?	G54	G54	firm match	-
+17	1700902	17009005	target	?	G5	G5	firm match	-
+17	1700902	17009006	target	?	G296 + [G63]	G296+[G63]	tentative match	-
+17	1700902	17009008	target	?	G64	G64	firm match	-
+17	1700904	17009012	target	?	G2	G2	firm match	-
+17	1700904	17009013	target	?	G75	G75	firm match	-
+17	1700905	17009014	target	?	G64	G64	firm match	-
+17	1700905	17009016	target	?	G799	G799	firm match	-
+17	1701002	17010004	target	?	G296	G296	firm match	-
+17	1701002	17010009	target	?	G75	G75	firm match	-
+17	1701003	17010011	control	G87	G87	G87	firm match	1
+17	1701003	17010012	target	?	G54	G54	firm match	-
+17	1701004	17010015	target	?	[G54]	[G54]	tentative match	-
+17	1701005	17010017	target	?	G75	G75	firm match	-
+17	1701101	17011001	target	?	[G63]	[G63]	tentative match	-
+17	1701101	17011002	control	G2	G2	G2	firm match	1
+17	1701102	17011006	target	?	[G75]	G75	tentative match	-
+17	1701103	17011007	target	?	G296	G296	firm match	-
+17	1701103	17011008	target	?	G3	G3	firm match	-
+17	1701201	17012002	control	G87	G87	G87	firm match	1
+17	1701201	17012003	control	G3	G3	G3	firm match	1
+17	1701201	17012004	target	?	G87	G87	firm match	-
+17	1701202	17012008	control	G57	[G296] + [G8]	[G57]	different	0
+17	1701202	17012009	target	?	G9a	G9a	firm match	-
+17	1701204	17012015	target	?	G57	G57	firm match	-
+17	1701204	17012017	target	?	G8 + G9a	G8+G9a	firm match	-
+17	1701301	17013001	target	?	[G5]	[G2]	different	-
+17	1701301	17013002	target	?	G75	G75	firm match	-
+17	1701302	17013003	control	G2	G2	G2	firm match	1
+17	1701302	17013006	target	?	G3	G3	firm match	-
+17	1701302	17013007	target	?	G75	G75	firm match	-
+17	1701303	17013012	target	?	G64	G64	firm match	-
+17	1701303	17013013	target	?	G75	[G75]	tentative match	-
+17	1701304	17013014	target	?	[G63]	[G63]	tentative match	-
+17	1701304	17013016	target	?	G54	G54	firm match	-

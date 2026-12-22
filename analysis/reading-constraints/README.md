@@ -1,0 +1,37 @@
+# What can we already read in MS 408?
+
+17 December 2026 · Assessment after five independent assignments
+
+**We have good grounds to reject some specific readings. We still lack an independent meaning, sound or numerical value for even one identified stretch of the main script.** The most useful constraint concerns two inscriptions taken together. The closest positive clue tells us which row someone counted third. It leaves the meaning of the writing on that row open.
+
+## The strongest constraint belongs to a pair
+
+On [f69v](../../images/126_69v_and_70r_1006199.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006199)), compare the radial inscriptions **.18 near (2438,1848) and .27 near (1526,2214)**. Read from the outer ends toward the painted tips for comparison only. I see a small round enclosure, two taller linked strokes, low curves and a bent end in both. The resemblance is credible even leaving aside the fainter .14. I cannot tell whether every difference is immaterial.
+
+Agrippa's printed list gives different full names for different lunar stations, including the variants as collated by Bouchard. **If the two inscriptions are the same and have a fixed reading, they cannot give two different full names from that list.** Turning the wheel, reversing it or changing the alphabet cannot help. This restricts the pair without choosing a name for either one. A meaningful difference in the ink would remove the objection. A shared abbreviation or property could perfectly well recur. Nothing establishes that this is a lunar diagram or that its maker used this list.
+
+The editions suggested the match before two masked readers saw selected details. Both grouped this pair, but they differed about another pair. Their votes check resemblance on one photograph. The independent fact comes from the proposed list. See [votes and reservations](../bouchard-overlap/originals/research/2026-11-17-f69v-mansions/lectures.md), [report, lines 3–19](../bouchard-overlap/originals/research/2026-11-17-f69v-mansions/RAPPORT.md) ([original](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-17-f69v-mansions/RAPPORT.md#L3-L19)) and [analysis of the alternatives](05-challenge.md).
+
+## The strongest alignment and one prediction
+
+On [f49v](../../images/098_49v_1006171.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006171)), follow the [whole left margin](views03/098a.png). The apparent 3 at (712,814) faces a tailed loop at (892,807) **and** the fourth physical line. The apparent 1–5 start below the top line. I favour someone numbering selected entries or lines. A person unable to read the script could have made exactly these marks.
+
+The best counterexample to treating this as a key is lower on the same page. Similar runs begin on rows 10 and 17, eight rows then seven after the preceding start. The second form changes at its foot. No second clear numbering settles its identity. Even an exact repeat would put the loop third under either explanation. [Coordinates, rows 1–21](../bouchard-overlap/originals/research/2026-11-18-nombres-et-reperes/marge/positions-f49v.tsv) · [Bouchard's comparison](../bouchard-overlap/originals/research/2026-11-18-nombres-et-reperes/marge/README.md) ([original](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-nombres-et-reperes/marge/README.md)).
+
+**One untested prediction.** If the isolated loop is a fixed numeral for three, in an independently identifiable quantity field using the same notation it should specify three even in first or fourth position. A securely different quantity for that same isolated form in such a field would disprove this reading. We have no such independent assignment here. I would leave the loop untranslated.
+
+## Other possible ways into the text
+
+| Passage | What the existing evidence allows |
+|---|---|
+| [f1r.1 and f8r.2](02-bouchard.md) | Currier's first and seventh groups require two shared letters under the proposed substitution. The printed 2016 Hebrew example has one. The 2018 variant removes that conflict. On [f8r](../../images/017_8r_1006090.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006090)), x260–960 y1120–1435, two fitted keys require two final nuns in one ordinary word. A lost division or different treatment of final letters removes that objection. Neither surviving key earns a reading. |
+| [f1r right margin and line 10](01-project.md) | The offset alphabets in [Davis's table](../../multispectral/references/davis-2024/screenshot-696.png) ([original](https://manuscriptroadtrip.wordpress.com/2024/09/08/multispectral-imaging-and-the-voynich-manuscript/)) allow both `abf` and `bcg` for the opening under one recoding. Neither side has priority. Even a faithful reconstruction could recover a reader's unsuccessful trial. |
+| [f116v last line](views04/transition.png) and [f104r.28](views04/104close.png) | The wider gap on f116v suggests a possible division on f104r around x1070, y2040. The proposed match already relaxed spacing and the first shape. A copyist could respace a specimen. The cursive need not translate it. [Other marginalia, corrections and medieval parallels](04-margins.md) supply no aligned replacement or shared text. |
+| [Zodiac centres](03-objects.md) and [f67r2](02-bouchard.md) | Both rams have apparent April labels. The narrow band is blank on [f70v1](views03/128a.png) and written on [f71r](views03/129a.png). That defeats a compulsory name there. Likewise sector walls pair heading .1 with .15 and .52 on f67r2 but cannot require synonyms. |
+| [f88v.3 and f96r.1](02-bouchard.md), [vessels, properties and repeated series](01-project.md) | The picture readers preferred the neighbouring plant to the one selected by recurring writing. Moving the label to rescue the match assumes the link at issue. Colour, warmth and repeated wheel positions supply no independently required word. |
+
+## Record and limits
+
+Stage 1 paired [01 · project history and failures](01-project.md) with [02 · Bouchard](02-bouchard.md). Stage 2 paired fresh readers [03 · ordered objects](03-objects.md) and [04 · margins and comparisons](04-margins.md). They recorded ink before consulting prior readings. Stage 3 was [05 · challenge to all four](05-challenge.md). Each stage finished before the next. My assessment uses those observations and selected source images. No new experiment, survey or external retrieval was made.
+
+Coordinates are original pixels from upper left. The notes supply further original links and locations. [Yale index and hashes](../../index.csv) ([catalogue](https://collections.library.yale.edu/catalog/2002046)) lack independent acquisition dates. See [multispectral credits and registers](../../multispectral/README.md) and [Bouchard checksums](../bouchard-overlap/sources.csv) ([revision 816e49d](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41)). For [Agrippa, II.33, pp. CLXXV–CLXXVII](https://doi.org/10.3931/e-rara-4309) the archive supplies [page references and hashes](../bouchard-overlap/originals/research/2026-11-17-f69v-mansions/agrippa_sources.json) and [reported comparison](../bouchard-overlap/originals/research/2026-11-17-f69v-mansions/comparison.json). I relied on the report for the name list, without the printed page images or full collation. The Hebrew variants, Anton comparison and Sloane parallel likewise rely on archived reports.

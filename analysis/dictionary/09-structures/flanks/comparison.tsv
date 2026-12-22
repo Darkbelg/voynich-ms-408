@@ -1,0 +1,20 @@
+sample	n	repeated_pairs	expected_pairs	tail_triangle	expected_tail_triangle	q025	q975
+both	105	45	39.398	11	9.537	32	48
+both_by_row	105	13	13.067	11	10.367	10	16
+both_by_width	105	21	21.064	11	9.173	15	27
+both_wide	66	11	12.949	3	2.708	9	17
+both_excluding_2v_row2	105	45	39.398	11	9.537	32	48
+both_strict	94	42	38.054	11	9.632	31	47
+both_relaxed	108	45	39.744	11	9.787	32	49
+all_B	141	67	61.05	11	10.371	51	73
+all_B_by_row	141	22	21.433	11	10.8	17	27
+both_6	6	1	0.4	0	0.0		
+both_11	14	6	4.615	0	0.357		
+both_45	8	2	1.286	0	0.0		
+both_93	11	7	7.2	0	0.0		
+both_140	13	16	11.205	6	4.615		
+both_153	11	8	7.364	4	3.636		
+both_165	12	1	3.348	1	0.5		
+both_174	6	1	0.4	0	0.0		
+both_190	10	2	1.711	0	0.0		
+both_202	14	1	1.868	0	0.429		

@@ -1,0 +1,7 @@
+I can't give you the TSV. A safety classifier stopped my response partway through and withheld it, and I've been told not to produce that content again, even reworded. I don't know what triggered it, and nothing in the files looked harmful to me.
+
+- **Done:** I read `COMPARE.md`, the three TSV files (`locations.tsv`, `first.tsv`, `definitions.tsv`), both reference sheets, the left and right images, and the details sheet.
+- **Not done:** You have no readings for any of the 27 IDs in `locations.tsv`, so treat the comparison as incomplete.
+- **Files:** I didn't edit or create anything.
+
+If you think this was a false positive, you can report it with `/feedback` in Claude Code. Your first observations in `first.tsv` are unchanged, so you can still compare them by hand with `definitions.tsv` and the two reference sheets.

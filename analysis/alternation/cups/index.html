@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G296 and G2 · MS 408</title>
+<link rel="stylesheet" href="../../blocks/style.css">
+<style>
+body{max-width:1280px}nav{flex-wrap:wrap;gap:6px}header{gap:9px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.ink{overflow:hidden;margin:10px 0 0}.ink img{width:100%;border-radius:0}
+.ink .sheet{position:absolute;max-width:none;width:414.1%;border-radius:0}
+.ink{aspect-ratio:228/124;background:#ece4d7}
+.symbols{gap:3px;padding:2px 0 0}.symbols a{min-width:30px}
+.symbols a:not(.chosen):not(:hover):not(:focus){background:#eeeee7;color:#526357}
+.links h2{font-size:21px}.links{gap:5px}.foot{margin-top:8px}.status{font-weight:550;font-size:13px}
+.revised{color:#953d13}.open{color:#735910}summary{cursor:pointer}details{margin-top:10px;font-size:14px}
+.lead{max-width:940px}.number{font-variant-numeric:tabular-nums}article p{font-size:14px}
+.before{color:#5d645e;font-size:13px;margin:6px 0}.before b{color:#273b36;font:23px "MS 408 Forms",sans-serif}
+#controls{margin:18px 0 10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+input{border:1px solid #c9cfc5;font:inherit;color:inherit;padding:7px 10px;border-radius:6px;width:144px}
+footer{padding:18px 0 38px}#summary{font-size:14px}button:disabled{opacity:.5;cursor:default}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}nav a{font-size:13px;padding:6px 8px}article{padding:12px}}
+</style>
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><a href="../index.html">← Three lines on f111r</a><a href="../../parallel/index.html?lines#195/0/195038015/1">Visual book</a><a href="README.md">How we checked the ink ↗</a></header>
+<main>
+<h1>One joined pair or two cups?</h1>
+<p class="lead">Look for a stroke across both tops <b>◆ G2</b>. Two cups can touch at the bottom and still have separate tips <b>● ● G296 G296</b>. A raised mark over a pair is recorded separately as <b>◉ G5</b>.</p>
+<p><b>Dictionary recheck</b> · Of 148 open cases, 90 retained their reading, 16 changed and 42 remain open. One more changed in the comparison set. <a href="recheck/README.md">See the evidence</a></p>
+<nav aria-label="Review sets">
+<a href="#latest">17 new corrections</a><a href="#recheck">148 rechecked</a><a href="#pending">42 still open</a><a href="#raised">19 beside G5</a><a href="#controls">44 comparisons</a>
+<a href="#passage">Lines 36–38</a><a href="#revised">All 41 corrections</a><a href="#open">45 open</a><a href="#all">All 681</a>
+</nav>
+<div id="controls"><div id="summary" aria-live="polite"></div><div class="select"><input type="search" id="search" placeholder="Find ink number" aria-label="Find an ink number across all sets" inputmode="numeric"><button id="prev" aria-label="Previous six">←</button><button id="next" aria-label="Next six">→</button></div></div>
+<p class="caption">Gold marks the stretch under review. Hover or focus a sign to see its ink. Select it to open the book.</p>
+<div class="grid" id="gallery"></div>
+<p><a href="../../cup-audit/index.html">Check all 21,739 stretches of G2 and G296 →</a></p>
+<footer class="links"><span><a href="results/checks.tsv">First readings</a> · <a href="results/decisions.tsv">First decisions</a> · <a href="recheck/results/paired.tsv">Dictionary readings</a> · <a href="recheck/results/verdicts.tsv">Outcomes</a> · <a href="recheck/design/sources.tsv">Yale scans</a></span><a href="#controls" id="top">Back to controls ↑</a></footer>
+</main>
+</body></html>

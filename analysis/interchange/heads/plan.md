@@ -1,0 +1,7 @@
+# Does the top vary with the low writing?
+
+The illustrated guide pools both heads under G3. Our immediate question is whether the purported reversal survives keeping a left curl separate, and whether a trace survives where it appears absent. Check the two examples in the last answer and all three f77r strips with neighbouring lines visible.
+
+Use every mapped row containing both indexed lengths from curve-sites.tsv after the existing cup exclusions, every eligible occurrence in that row. The one-cup and two-cup labels stay hidden during the first guided rating of the heads. Include the three previously inspected three-cup cases for comparison. Record a left projection with a return, a bare shaft with no visible projection, an incomplete or filled projection, and a doubtful reading separately. Score right returns separately too. Review the nine original passages for context.
+
+Compare the proportion with a left return among definite bare or returned forms for the two cup counts within the same row. Count directions once per informative row. Repeat keeping only agreement and excluding the rows used to find the original passage. Check whether concentrating on a single page could create an impression that fails elsewhere. Correlation with cup count would favour a systematic distinction but could reflect neighbouring strokes. Lack of correlation would not prove identity. The photographed examples motivated the question. This is exploratory.

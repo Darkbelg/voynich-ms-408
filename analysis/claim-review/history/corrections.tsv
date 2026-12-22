@@ -1,0 +1,303 @@
+area	correction
+extract:plants-25-48	PLANTS.md:61 (f7v) reverses the project's earlier treatment of the one-mark-per-blade pattern as 'merely too regular for mottling' (analysis/herbal-index/voynich.tsv:14).
+extract:plants-25-48	PLANTS.md:65 (f31r) replaces the earlier preference for leopard's bane with elecampane.
+extract:plants-25-48	PLANTS.md:64 (f29r, burdock) names a drawing that analysis/medieval-plant-calibration-independent/README.md:5 and :57-65 said to leave unnamed; analysis/medieval-plant-calibration/README.md:74 withdrew the stable foxglove lead. Burdock was not among the options in either test.
+extract:plants-25-48	analysis/root-to-page/report.md:24 corrects the older 'red-capped' description of f29r. PLANTS.md:64 still says 'small red caps'.
+extract:plants-25-48	PLANTS.md:53 credits Tucker and Talbert with the genus Petasites, but the notebook table gives Petersen 'Tussilago petronites' (analysis/plant-label-index/first-leaf/originals/extra.html:283). The Garden lists Petersen under coltsfoot.
+extract:plants-25-48	PLANTS.md:55 credits the Finnish contributor with Mercurialis; Petersen's note already includes it (extra.html:461).
+extract:plants-25-48	PLANTS.md:53 uses marciana-0311 for butterbur and PLANTS.md:339 uses it for coltsfoot.
+extract:plants-25-48	PLANTS.md:83 names F117 nettle, while analysis/plant-label-index/visual_c.tsv:24 grades its leaves a strong match to f90v1, named bittercress at PLANTS.md:63.
+extract:plants-25-48	Atlas first choices changed for f16v (sundew to eryngo), f18r (zinnia to arnica), f26v (fiddleneck to Jacob's ladder), f29r (aloe to foxglove), f36v (woodruff to white lupin), f43v right (woodrush to marsh marigold), f52r (wood anemone to creeping buttercup) and f54r (great burnet to greater knapweed): Historical plant matches.csv lines 89, 98, 151, 170, 216, 270, 322, 334.
+extract:plants-25-48	PLANTS.md departs from the current atlas first choice for f7v, f10v, f18r, f26v, f27r small, f29r, f31r, f43v right, f47r, f51v, f52r, f54r and f95r2.
+extract:plants-25-48	H123: the index calls scan 165 f90v2, the Yale filename and earlier gallery f90r (analysis/herbal-index/README.md:35).
+extract:plants-25-48	f95r2: the moss proposal was made for a foldout with unresolved panel order and was placed on this panel by the project (PLANTS.md:60; analysis/herbal-index/choices.tsv garden-8219).
+extract:plants-49-71	H131 f95v2: PLANTS.md:77 links jac-0064 as the main baneberry comparison, but analysis/herbal-index/plants.tsv:2081 files it as akte, black elder (Sambucus nigra), the entry's own named rival.
+extract:plants-49-71	H132 f95v1: the older atlas led with forget-me-not (49%), then larkspur (46%), then wormwood (45%) (Historical plant matches.csv:540-542). PLANTS.md:78 adopts wormwood at group level.
+extract:plants-49-71	F198 f101v: older atlas lead bistort (Historical plant matches.csv:810; herbal-index/voynich.tsv:332) replaced by tuberous orchid after the second reader's observation (PLANTS.md:86).
+extract:plants-49-71	F006 f88r: older atlas lead greater celandine (Historical plant matches.csv:384) replaced by columbine (PLANTS.md:90).
+extract:plants-49-71	F173 f101v: older atlas lead cranesbill (Historical plant matches.csv:760) replaced by cinquefoil, tormentil type (PLANTS.md:93).
+extract:plants-49-71	F160 f101r: older atlas lead campion (Historical plant matches.csv:734) replaced by cowslip (PLANTS.md:96).
+extract:plants-49-71	F117 f100r: PLANTS.md:83 relies on there being no terminal leaflet, while visualize-roots/botanical-index.tsv:51 and across/records/visual-d.md:7 record a short upright shape above the top pair.
+extract:plants-49-71	F143 f100v: PLANTS.md:97 describes a short bare trunk; botanical-index.tsv:77 describes a short green stem over two joined swellings.
+extract:plants-49-71	F231 f102v2: PLANTS.md:92 describes a creeping stock with several stalks; botanical-index.tsv:163 describes one tapering body.
+extract:plants-49-71	F237 f102v1: PLANTS.md:98 describes a broad tuber with a flat upper face; botanical-index.tsv:169 and voynich.tsv:369 describe a striped barrel or cup with a scalloped or open rim.
+extract:plants-49-71	F042 f89r2: PLANTS.md:100 describes separate clubs meeting at one neck; Historical plant matches.csv:454 says the root fingers merge into one body.
+extract:plants-49-71	F196 f101v: PLANTS.md:99 and botanical-index.tsv:130 record smooth or entire margins; Historical plant matches.csv:806 counts toothed blades in favour of mint.
+extract:plants-49-71	F213 f102r2: PLANTS.md:94 counts circular end marks as evidence; Historical plant matches.csv:840 calls the circular stem scars uncertain.
+extract:plants-49-71	F071 f99r: scales are pointed in herbal-index/voynich.tsv:205 but rounded or blunt in botanical-index.tsv:5 and vessel-comparison/rows/roots-a.md:7.
+extract:plants-49-71	F036 f89r2: the inventory crop stops at y2145, but the root continues towards #45 (root-to-page/audit/report.md:32).
+extract:plants-49-71	f45r attribution: the Garden credits Petersen with liquorice (proposals.tsv:531), but his column is blank in Zandbergen's table (proposals/early.tsv:257).
+extract:plants-49-71	f95v1 attribution: the Garden credits Ethel Voynich with wormwood at folio level (garden-8324), but her column is blank for f95v1 in Zandbergen's table (proposals/early.tsv:381).
+extract:plants-49-71	Atlas scores are resemblance judgments without calibrated odds: 'I found no defensible cutoff for turning a winner into a plant name' (medieval-plant-calibration/README.md:5; session-review/plants.md:7-9).
+extract:bathing	analysis/figures/observations.md:18 withdraws the earlier claim that the middle woman on f77v connects the tubes.
+extract:bathing	analysis/provenance/README.md:20 and analysis/provenance/baths/README.md:25: Toresella's reported Italian comparison is qualified. He is quoted as calling the resemblance very tenuous, and retellings count once.
+extract:bathing	analysis/provenance/baths/README.md:23: Reeds acknowledged that his narrow 1450-1460 dating was unwarranted.
+extract:bathing	analysis/feely/README.md:204 calls f78r 'a human anatomical diagram', while analysis/session-review/proposals.md:17 says the alleged ovary reading cannot serve as separate evidence for reproductive medicine. The two records disagree on how far the drawing is anatomical.
+extract:bathing	f82r beside the blue star: Bouchard (bains-texte-clair/RAPPORT.md:20) sees a small disc marked with black. The project sees a hole in the leaf (star-pages/readers/pools.md:7) showing fragments of f83r (HANDOFF.md:57).
+extract:bathing	analysis/medieval-reference/METHODOLOGY.md:51 withdraws the reading XXXVI under Sudori in the Valencia index, but analysis/medieval-reference/cases/baths/notes.md:22 still describes XXXVI as an unresolved pointer.
+extract:bathing	analysis/reproductive-tests/02-illustrations uses 'Sulphatura' where the Valencia title reads Sulphatara (cases/baths/notes.md:19).
+extract:bathing	Bath numbering differs: Valencia XIX (Salviana) corresponds to XVIII Silvia in the ALIM electronic text, and the second fertility clause differs there (cases/baths/notes.md:38). The edition must not replace the manuscript.
+extract:bathing	analysis/medieval-reference/FERTILITY.md:3 marks the later Ghent evidence as an addition and says the comparisons below it describe only the initial nine-manuscript pilot.
+extract:bathing	analysis/medieval-reference/FERTILITY.md:37 withdraws the reading 'freda' on Wellcome MS.418 27r.
+extract:bathing	HANDOFF.md:15 says the two reproductive parallels for black henbane were earlier given too much weight.
+extract:bathing	analysis/session-review/README.md, section 'Why I changed my mind about vessel 38', says the earlier answer overstated the fertility evidence.
+extract:bathing	analysis/session-review/sessions.md:12 notes that the reproductive studies' questions predate the later decision to take fertility as given for a working interpretation.
+extract:bathing	analysis/grounding/README.md:5: no proposed meaning passed. Arch, rainbow, pipe and water are left out of the dictionary.
+extract:bathing	f84r overhang is variously called arches (session-review reader B), a scalloped canopy (readers/a.md:17), a roof (q13.html:1762) and an umbrella form (McLean). rescan/README.md:29 says it differs from the solid arcade in Valencia.
+extract:bathing	f84r left channel: Zandbergen says it leads from the top pool to the middle pool, project readers say it need not feed the middle pool and that flow direction is unclear.
+extract:bathing	McLean's page says five pages have interconnected baths but lists six (green-history/originals/baths.html:97-98).
+extract:bathing	analysis/decipherment-review/01-attempts/report.md:7 corrects the count of errors in Levitov's reading. The bath-death interpretation itself stays unsupported.
+extract:plants-01-24	Root evidence for f3r as vervain withdrawn: 'I overstated the value of the roots after the first comparison' (analysis/rescan/README.md:44). Mugwort and henbane in the same Cotton volume have the same root fringe.
+extract:plants-01-24	f3r: the older atlas lead was hard fern and the register note still favours a fern (analysis/herbal-index/voynich.tsv:5). The old polypody-based prediction is to be discarded for the vervain test (analysis/rescan/f3r/README.md, paragraph after the source table).
+extract:plants-01-24	HYPOTHESES.md:15 and rescan/README.md:42 hold vervain fixed; rescan/README.md:46 says the resemblance alone does not settle it. Both stand together: a premise, not a finding.
+extract:plants-01-24	F204/f1v name changed from black nightshade (earlier vessel 38 test; nightshade/index.html) to deadly nightshade on 20 December 2026 (HYPOTHESES.md:13).
+extract:plants-01-24	analysis/herbal-index/README.md:5 says three plant names are in use; PLANTS.md:3 now lists 71 (HANDOFF.md:7 names PLANTS.md as current).
+extract:plants-01-24	f37v leads in order: bilberry, blue honeysuckle (atlas), black henbane (premise). Both picture readers call the henbane comparison weak (look-a.md:27; observations.tsv:5).
+extract:plants-01-24	F203 to f37v is strong and F204 to f1v is contested: root-to-page/report.md:28 says neither blind search proposed 204 for f1v, while evidence/readers/reverse3.md:25 calls it the strongest joint resemblance.
+extract:plants-01-24	f65r: original atlas dropwort, revised atlas tuberous cranesbill, PLANTS.md:41 back to dropwort.
+extract:plants-01-24	f45v: original atlas germander speedwell, revised atlas bugle, PLANTS.md:112 back to speedwell.
+extract:plants-01-24	f90r1: original atlas opium poppy, revised atlas globe thistle, PLANTS.md:110 back to poppy.
+extract:plants-01-24	f6r: tropical pitcher plant replaced by poppy in the revised atlas; PLANTS.md:108 keeps poppy at moderate with the second reader open.
+extract:plants-01-24	f56r: round-leaved sundew replaced by viper's bugloss; PLANTS.md:109 widens to the borage family.
+extract:plants-01-24	f30r: tufted vetch replaced by bogbean.
+extract:plants-01-24	F153: atlas spear thistle replaced by poppy in batch 33 (PLANTS.md:118).
+extract:plants-01-24	f6v attribution: PLANTS.md:28 credits Ethel Voynich; rescan/README.md:19 credits J.K. Petersen. The register holds both, plus T.C. Petersen and Anonymous (Finland).
+extract:plants-01-24	f2v: PLANTS.md:30 credits floating heart to J.K. Petersen; the register also gives it to Ethel Voynich (Limnanthemum) and Dana Scott (Nymphoides).
+extract:plants-01-24	f6v leaf attachment: PLANTS.md:28 says stalks reach into the star blades; voynich.tsv:12 says the drawing does not establish where stalks enter; plantcheck.md:10 says the stars join the main stem by narrower stalks.
+extract:plants-01-24	f42v: PLANTS.md:29 reads five separate blades in one whorl; blind readers A and B saw one overlapping fan with five tips (A/notes.md:10; B/notes.md:21).
+extract:plants-01-24	f43v: T.C. Petersen's bistort note does not say which drawing (proposals.tsv, early-petersen-f43v); PLANTS.md:49 assigns it to the left one. Three reader notes say the root match fails above ground.
+extract:plants-01-24	f21r: first reader pool lacked rupturewort 275r and picked thyme; with both plates two readers preferred 275r (reproductive-tests/01-plants/report.md:24-26).
+extract:plants-01-24	F162: register box and features show two cups; PLANTS.md:116 counts three capsules with a wider box.
+extract:plants-01-24	Comparison pictures cited as plant models but with open or later names: Auslasser 130r (Paris), 170r (bistort), 197r (Viola), 283r (Atropa), 275r (Herniaria), Sloane 25r (hemp), Morgan M.652 f. 31r (Geranium or Erodium).
+extract:repeats	PLANTS.md:117 corrects the atlas description of F150 from two or three blades to five leaflets.
+extract:repeats	PLANTS.md:373 corrects F119 to three pointed blue tips, one on each green structure, which weakens the arum reading.
+extract:repeats	PLANTS.md:86 F198 was first read as bistort and changed to tuberous orchid after the second reader saw two fingered bodies.
+extract:repeats	PLANTS.md:115 names F205 a tuberous orchid while Zandbergen's catalogue (RAPPORT.md:32) and the saved pair treat it as the same plant as f47v, which is Open (PLANTS.md:158).
+extract:repeats	PLANTS.md:114 names F133 asarabacca with f27r while the catalogue (RAPPORT.md:28) and one A-grade reader (comparisons.csv:312) pair it with f13v.
+extract:repeats	PLANTS.md:117 names F150 cinquefoil with F173 while the catalogue (RAPPORT.md:29) pairs it with f30v and f55v.
+extract:repeats	PLANTS.md:108 names f6r a poppy while analysis/herbal-index/voynich.tsv:11 says poppy fits poorly there.
+extract:repeats	analysis/root-to-page/report.md:28 records that neither search proposed 204 for f1v, while a later reverse search (reverse3.md:25) calls it the strongest joint resemblance.
+extract:repeats	analysis/visualize-roots/nightshade/README.md:10 and analysis/session-review/README.md:62 withdraw the lower label under 204, which sits on f103r.
+extract:repeats	analysis/rescan/README.md:44 says the root evidence for vervain on f3r was overstated.
+extract:repeats	analysis/vessel-comparison/rows/README.md:36 retracts calling the other drawings in the two f99r rows 'different ingredients'.
+extract:repeats	analysis/root-to-page/report.md:24 says the older description of f29r as 'red-capped' assumes too much.
+extract:repeats	The f102r1-pineapple README line 14 corrects F201 from four to five stalks and drops the pineapple reading.
+extract:repeats	analysis/visualize-roots/README.md:91 corrects the description of the f41r ending in the 69 with f41r pair.
+extract:repeats	The reverse-c reader notes, line 21, withdraw a head comparison linked to 191 and f22v.
+extract:repeats	PLANTS.md:341 says the second reader 'spotted' the F212 with f18v match; analysis/root-to-page/report.md:21 and BIFEUILLET.md credit earlier observers.
+extract:repeats	The assignment names 'H021/H039-H041'. No comparison involving H021 (f11v) was found in PLANTS.md; the recorded pair is H039 f21v with H041 f22v (PLANTS.md:192).
+extract:layout	Label below F204 reassigned from f102r1 to f103r: analysis/recipe-reverse/v38/README.md:19 and HANDOFF.md:23 supersede analysis/plant-label-index/ink_e.tsv:5.
+extract:layout	F203 and F204 'inscriptions' withdrawn: analysis/shelf-study/decisions.tsv:3-4.
+extract:layout	The nearest-object label model knew only the first eight vessel inscriptions; results/placements.tsv reconciles the last eleven and the duplicated f103r strip: analysis/shelf-study/README.md:17.
+extract:layout	Nearest-rim rule gives the wrong vessel for the V23 inscription and for the lower line of V42: analysis/vessel-comparison/canisters.md:49 and inscriptions.tsv.
+extract:layout	'Different ingredients' inference withdrawn: analysis/vessel-comparison/rows/README.md:36. Preference for finished preparations withdrawn: analysis/session-review/vessels.md:8.
+extract:layout	Fertility inference from the V38 pair withdrawn: analysis/session-review/vessels.md:31, analysis/session-review/README.md:60, HANDOFF.md:15.
+extract:layout	Names tried for the V38 pair changed over time; the black nightshade version is kept separately from the current pair table (deadly nightshade): analysis/recipe-reverse/README.md:20, HYPOTHESES.md:13. Placement does not depend on the names.
+extract:layout	F201 stalk count changed from four to five: analysis/session-review/plants.md:12 against analysis/herbal-index/voynich.tsv.
+extract:layout	F120/V27 run: 'clear' for F120 in analysis/plant-label-index/ink_c.tsv:27 but low confidence for the vessel and unsettled in analysis/shelf-study/vessels.md:11 and vessels.tsv:28.
+extract:layout	F217 line: assigned to the block in analysis/shelf-study/vessels-late.tsv:21 but to F218 (alternative F216) in analysis/shelf-study/results/placements.tsv:212.
+extract:layout	F192/F193 line: assigned to F193 in placements.tsv, preferred for F192 in analysis/visualize-roots/evidence/readers/ink179.md:18.
+extract:layout	Source of the strip exposed on scans 160-180 was called uncertain in analysis/reconstruction/10-checks/private/02.md:40 and later linked to scan 157 (analysis/dictionary/10-review/visual/overlaps.json:26, 119, 409).
+extract:layout	Source of the ink seen through the f72r1 hole was called unresolved in analysis/reconstruction/10-checks/private/02.md:39 and later linked to f73r (overlaps.json:851).
+extract:layout	f107r opening: accepted as f108r in analysis/parallel/review/scope/README.md:76-93, while Bouchard's study 94 declined the recto attribution (analysis/physical-evidence/README.md:90).
+extract:layout	Set-aside total grew from 564 to 590 and then 591: analysis/parallel/review/scope/README.md:5.
+extract:layout	Lunar-aspects reading of the foldout corner diagram withdrawn: analysis/session-review/README.md:41 and book-and-place.md:43 against analysis/foldout-corner/words/README.md:3.
+extract:layout	Scan 165 is labelled 90r by Yale but treated as f90v2: analysis/root-to-page/audit/report.md:47.
+extract:layout	Panel limits differ slightly between records: f102r1/f102r2 at x5200 (v38/README.md:17) or x5230 (inventory/panels.csv); f101r fold at x5130 (audit/report.md:22) or x5200 (panels.csv); scan 164 panels at x2962/x5348 (audit:47) or x2990/x5370 (panels.csv).
+extract:layout	analysis/shelf-study/vessels-late.md:8 says V36-V41 are 'all on f102r'; inscriptions.tsv and panels/README.md:13 split them into f102r1 (V36-V38) and f102r2 (V39-V41).
+extract:layout	Line counts for f78v were corrected from 21 and 14 to 19 and 13: analysis/dictionary/10-review/CLAUDE-HANDOVER.md:74.
+extract:vessels	analysis/vessel-comparison/identification/README.md:7 and analysis/session-review/vessels.md:8: the preference for a finished preparation, drawn from the picture count beside V25 and V26, is withdrawn.
+extract:vessels	analysis/recipe-reverse/README.md:5: describing the Rome MS 459 vessel pictures as finished preparations was too definite.
+extract:vessels	analysis/session-review/vessels.md:31: the inference that the V38 henbane and nightshade pair independently supports a fertility reading is withdrawn.
+extract:vessels	analysis/vessel-comparison/canisters.md:43 calls one row per recipe an unsafe starting assumption, against the earlier analysis/vessel-comparison/README.md:17-19.
+extract:vessels	analysis/vessel-comparison/canisters.md:49: assigning writing to the nearest vessel top is wrong for V23 (its line was given to V24) and misses all 11 f102 lines; enclosure should come first.
+extract:vessels	analysis/vessel-comparison/rows/README.md:36: an earlier description of other drawings as 'different ingredients' is retracted.
+extract:vessels	analysis/recipe-reverse/v38/README.md:19 and HANDOFF.md:23: the apparent label below F204 belongs to f103r.
+extract:vessels	analysis/canister-parallels/README.md:56 and liturgical/README.md:13: the Turku ciborium match moves from V8 to V13.
+extract:vessels	analysis/canister-parallels/README.md:57 and glass/README.md:14: the Hall goblet match moves from V17 to V14; both readers also chose V16 over V13 for the Chantilly cup.
+extract:vessels	analysis/shelf-study/README.md:17: the label model first knew only eight internal inscriptions; the eight on f102 were reconciled later.
+extract:vessels	analysis/shelf-study/vessels-late.md:24: vessel edges at the left of scans 179 and 181 repeat V31 and V36 and add no vessel.
+extract:vessels	analysis/shelf-study/vessels.md:15 against vessels.tsv:10: V9 counted once, but may be two vessels.
+extract:vessels	analysis/canister-parallels/README.md:41 against analysis/shelf-study/vessels-late.md:18: whether the lower drums of V42, V44 and V45 are second containers is open, though each is counted once.
+extract:vessels	analysis/canister-parallels/wood/README.md:12: the Heidelberg 'Gothic' painted boxes are modern forgeries and are excluded.
+extract:vessels	analysis/canister-parallels/liturgical/README.md:21: the Tuulos ciborium's accession number is given as 3303:5 in one publication and 3305:5 in another.
+extract:vessels	analysis/decipherment-review/03-plants/report.md:15: an automated study sampled the writing inside V22 instead of the neighbouring plant label.
+extract:vessels	analysis/session-review/vessels.md:7: the rule that internal writing means roots fails on V42-V45.
+extract:vessels	Vessel label attachment disagrees between records for f88-89: Bouchard's editions list vessel labels there and call V11's 'well supported' (pot89/NOTE.md:3), while the project register gives V11 low confidence (analysis/shelf-study/vessels.tsv:12).
+extract:vessels	analysis/voynich-ninja/vessels/forum/406.txt:1461: Antonio Garcia Jimenez drops his censer reading for perfume vessels.
+extract:vessels	analysis/vessel-comparison/kit.txt:237-243: Pelling is reported to have moved away from the cosmetics idea.
+extract:sources	analysis/rescan/README.md:44 withdraws the weight earlier given to the roots in the f3r and Cotton f. 23r comparison, because Cotton mugwort and ff. 22v and 23v have the same fringe.
+extract:sources	analysis/rescan/README.md:7 changes the ranking of an earlier table in which castor and globe thistle had equal visual scores for f6v. Castor is now first. Line 19 credits J. K. Petersen with the earlier castor proposal.
+extract:sources	analysis/provenance/baths/README.md:23 records that Jim Reeds acknowledged in 1997 that his narrow dating from the humanist hand was unwarranted.
+extract:sources	analysis/provenance/baths/README.md:25 records a passage attributed to Toresella calling the bathing resemblance very tenuous, which qualifies the 1995 report at line 22.
+extract:sources	analysis/session-review/book-and-place.md:43 withdraws the 24 hours or stars reading and the 'aspect of the Moon' reading of the corner device. analysis/session-review/README.md:41 repeats that the linked curls supply no such translation.
+extract:sources	analysis/foldout-corner/words/README.md:23 drops an identification of a Libra label used for the corner device.
+extract:sources	analysis/medieval-plant-calibration/README.md:72-74 leaves f1v unresolved and withdraws the foxglove lead on f29r in favour of aloe.
+extract:sources	analysis/medieval-plant-calibration/monkshood/README.md:21 corrects an over-literal contrast between the fan on f41v and the Greek aconite pictures.
+extract:sources	Disagreement: analysis/rescan/readers/baths.md:3 and 5 call the Valencia arches the closest parallel for f84r, while analysis/rescan/README.md:29 says the overhead structures differ from the solid Valencia arcade.
+extract:sources	Disagreement: analysis/rescan/readers/us.md:7 would test f17v first as the large counterpart of the lowest f99r plant, while carrara.md:9-10 and greek.md:9-11 start from f96v.
+extract:sources	Disagreement: greek.md:11 counts three short sprays on the lowest f99r plant, carrara.md:10 and us.md:7 count two hanging bunches or clusters.
+extract:sources	Disagreement: analysis/herbal-index/README.md:33 gives 5 Naples gaps in the Purdue set, analysis/rescan/readers/greek.md:5 gives four.
+extract:sources	Naming: analysis/herbal-index/README.md:35 says the index calls H123 (scan 165) f90v2 while the Yale filename and earlier gallery call it f90r. Use the scan number.
+extract:sources	Naming: in analysis/rescan/README.md:44 the Cotton scans 053 and 055 are ff. 22v and 23v, both with the root fringe.
+extract:sources	Date conflict: Ernesto Riva puts Trento MS 1591 in the fourteenth century, Lupo and Paolini in the late fifteenth (analysis/garda-followup/books/README.md:19).
+extract:sources	Date correction: the Trento council account is 1414, not 1416 (analysis/garda-languages/north/README.md:21).
+extract:sources	analysis/garda-followup/history/README.md:43 weakens the idea of a medical circle at Riva, since the same men appear in a 1436 purchase of a bull.
+extract:sources	analysis/foldout-castle/README.md:3 adds a 1614 view and a painting of the 1703 withdrawal showing a shallow cap on the likely Riva keep, which counts against a lost spire there.
+extract:sources	analysis/north-italy/origins/findings.md:21 notes that a catalogue statement about Montpellier f. 30 being blank conflicts with the scan.
+extract:sources	Spencer MS 65 is given as Ferrara (uncertain) in analysis/provenance/baths/plants/README.md:5 and as Ferrara or Lodi elsewhere in the provenance notes.
+extract:sources	Panofsky changed his opinion from Spain (1932) to Germany (1954), analysis/folio-numbers/originals/origin.html:537 and 559.
+extract:sources	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/RAPPORT.md:20 corrects one Florence heading (image 131) to uncertain. The matches and six forecasts did not change.
+extract:sky	analysis/sky/README.md:28: the project's earlier suggestion of Pleiades and Aldebaran on f68r3 is withdrawn to 'possible' and 'unnamed', because the lone star also fits as first in a 1-2-3-4 series. analysis/sky/aldebaran-medieval/report.md:5 keeps Aldebaran only as a conditional first candidate.
+extract:sky	analysis/sky/README.md:30: the f68r3 count pattern failed to transfer to f68v2 (9, 8, 9, 9 and four singles).
+extract:sky	analysis/grounding/centres/README.md:17: 'thirty people per sign would overstate the evidence', since Pisces has 29 people and a further label by a central star.
+extract:sky	analysis/grounding/dial/README.md:47: the fold is no longer described as an established reason for the missing caption on Gemini (compare analysis/grounding/zodiac130/README.md:18).
+extract:sky	analysis/grounding/lunar-actions/README.md:5: withdraws the implication that a 'recurring astronomical expression' established the function of the writing on the wheels.
+extract:sky	analysis/grounding/dial/previous.md:20: corrects Bouchard's statement that wheels mixing clothed and unclothed figures were exhausted; f72r2 has four clothed figures.
+extract:sky	analysis/grounding/zodiac130/README.md:16-18 disagrees with Zandbergen (sources/q11.html:711) on whether every Cancer figure has a star.
+extract:sky	analysis/reproductive-tests/04-astronomy/readers/a.md:12 (six stars and a possible seventh) disagrees with readers/b.md:41 and analysis/sky/challenge.md:27 (seven) on the f68r3 group.
+extract:sky	analysis/reproductive-tests/04-astronomy/rosettes/report.md:26 (seven blue wedges) disagrees with readers/b.md:66 (eight) on the lower-middle foldout wheel.
+extract:sky	analysis/dictionary/09-structures/rings/report.md:28-30 and Bouchard 2026-11-18-secteurs-rouges/RAPPORT.md:32 use different numberings for the seven isolated inscriptions on f67r2, and the project reader has a doubtful eighth. The two lists need aligning before use.
+extract:sky	analysis/dictionary/09-structures/rings/report.md:42 calls the 30/31 body count on f73 'a serious rival' to degrees; analysis/reproductive-tests/04-astronomy/timing/report.md:35 later weakens the literal civil calendar because May, July and December do not fit.
+extract:sky	analysis/sky/moon-faces/twelve-moons.html (Averyanov) withdraws Stolfi's table of strictly alternating face colours on f67r2; analysis/sky/moon-faces/README.md:9 records the same order as Averyanov.
+extract:sky	analysis/reproductive-tests/04-astronomy/report.md:94: the earlier 'warmth' reading was withdrawn and the bath recipe did not separate fertility from its control.
+extract:sky	analysis/reproductive-tests/04-astronomy/fixed/report.md:27 and surrounding text: Teague revised his own star identifications between papers.
+extract:sky	analysis/star-pages/README.md:5: the project no longer assumes that a star between two stretches of writing stands for a word.
+extract:sky	analysis/star-pages/README.md:32 calls the few coloured stars on f67v1 green; Zandbergen (analysis/sky/moon-faces/q09.html:408) calls three of them blue.
+extract:sky	analysis/blocks/README.md:51: the link between a particular opening shape and entry starts reverses on f111v.
+extract:sky	analysis/decipherment-review/05-strategies/strategies.csv:8,13,19 give later statuses: numbered margin blocked, tripartite discs blocked, f57v band as lookup order rejected.
+extract:names	analysis/herbal-index/names/README.md:14 leaves the bare label palma christi out of the keys because Wagner gives an orchid and Morgan gives castor.
+extract:names	analysis/herbal-index/names/README.md:13 withdraws any one-to-one use of 'water lily'. PLANTS.md:30 keeps white versus yellow open.
+extract:names	analysis/herbal-index/names/keys.tsv:145-146 maps Camedreos to Teucrium chamaedrys, while PLANTS.md:112 uses Morgan's Camedreos (Veronica chamaedrys) for speedwell on f45v. Neither file notes the difference.
+extract:names	analysis/herbal-index/names/keys.tsv:10,12 maps Adianthos and Adiantos to Adiantum, while the labelled pictures with a species (m873-019-02, jac-0031, nap-0027) are maidenhair spleenwort.
+extract:names	analysis/medieval-plant-calibration/votes/decisions.txt keeps these Munich captions open against the Commons plant names that PLANTS.md uses: P03 (f124r Bethonica on Primula veris), P14 (f202r Primula veris on Orchis latifolia), P17 (f110r), P20 (f264r), P23 (f170r snake names on bistort), P28 (f283r), P41 (f130r Umbilicus veneris on Paris).
+extract:names	analysis/herbal-index/inputs/plates/README.md also records that label and index disagree at Munich f124r and f202r.
+extract:names	PLANTS.md:61 reverses the project's earlier treatment of the marks on f7v as merely too regular for mottling.
+extract:names	PLANTS.md:41 changes the older atlas order for f65r in favour of dropwort.
+extract:names	PLANTS.md:51 states that Riva's 'lingua canis' cannot distinguish plantain from hound's tongue.
+extract:names	PLANTS.md:71: the second reader read the crescent leaves of f43v right as Lunaria; the project kept teasel.
+extract:names	analysis/recipe-reverse/v38/properties/README.md and HYPOTHESES.md: #204 was first tested as black nightshade and later as deadly nightshade. The earlier test is kept separately. Green translates morella as deadly nightshade, O Conchubhair as black nightshade.
+extract:names	The collected proposals list f49v as 'lunaria' at L154-155 but as Honesty or Lunaria annua at L560 and L563, with the note 'Check the original wording'.
+extract:names	analysis/garda-followup/books/derived/creberg.txt:201-202 describes Bergamo MA 592 f57r as 'Polygonum persicaria o Bistorta', which are two plants. The index row ma592-057r keeps the label Bistorta with the taxon Polygonum persicaria.
+extract:names	Cotton 067 'Hart clover|Chamedrys' is Medicago in Cockayne's table, but his footnote gives Teucrium chamaedrys (leechdomswortcun01cock_djvu.txt:13899-13920).
+extract:corrections	f41v: 'Keep monkshood as the first hypothesis' (analysis/medieval-plant-calibration-independent/README.md:5) and 'remains worth testing' (analysis/session-review/plants.md:11) versus Open, fine canopy rays argue against monkshood (PLANTS.md:141).
+extract:corrections	f41v: the project's own contrast of a fan with an upright flowering stem 'treated the visible silhouette too literally' (analysis/medieval-plant-calibration/monkshood/README.md:21), correcting analysis/medieval-plant-calibration/README.md:76.
+extract:corrections	f29r: original atlas aloe, revised atlas foxglove 44 (Historical plant matches.csv:170), then 'no longer has a stable foxglove lead' (analysis/medieval-plant-calibration/README.md:74), then 'leave f29r unnamed' (analysis/medieval-plant-calibration-independent/README.md:5), then burdock, moderate (PLANTS.md:64).
+extract:corrections	f29r: the older description 'red-capped' assumes too much (analysis/root-to-page/report.md:24) versus atlas feature text (Historical plant matches.csv:170) and 'small red caps' (PLANTS.md:64).
+extract:corrections	f28v: sunflower first at 56 (Plant matches.csv:161) versus fourth at 34 (Historical plant matches.csv:169) versus Open (PLANTS.md:194).
+extract:corrections	f93r: sunflower 44 (Plant matches.csv:508) versus 27 (Historical plant matches.csv:521) versus Open with sorghum preferred to millet (PLANTS.md:197). Carline thistle and great yellow gentian are the atlas leads and are not adopted either.
+extract:corrections	f3r: atlas first choice hard fern (Historical plant matches.csv:12) versus vervain (HYPOTHESES.md:15; PLANTS.md:22).
+extract:corrections	f3r: 'I overstated the value of the roots' (analysis/rescan/README.md:44) versus root tuft still cited as evidence (PLANTS.md:22).
+extract:corrections	f37v: atlas first choice blue honeysuckle 44, henbane 40 (Historical plant matches.csv:222-223) versus black henbane premise (HYPOTHESES.md:13), with 'I give this resemblance little weight' (analysis/herbal-index/README.md:25).
+extract:corrections	f1v: deadly nightshade premise (HYPOTHESES.md:13) versus 'remains unresolved' (analysis/medieval-plant-calibration/README.md:72).
+extract:corrections	F204 to f1v: fixed premise (HYPOTHESES.md:13) versus 'I would keep the published suggestion 204 open' and counter-evidence (analysis/root-to-page/report.md:5, :28).
+extract:corrections	F204 and F203 older names mandrake and cuckoo-pint came from a different table (analysis/session-review/README.md:58) versus their use in the only vessel-38 list match (analysis/session-review/vessels.md:18).
+extract:corrections	f6v: castor and globe thistle tied at 57 (Historical plant matches.csv:33-34) versus castor first after picture and name checks (analysis/rescan/README.md:7) versus high confidence (PLANTS.md:28).
+extract:corrections	f2v: water lily high confidence (PLANTS.md:30) versus comparison kept tentative because of separate stalks (analysis/rescan/README.md:25).
+extract:corrections	'High confidence' and 'moderate confidence' labels (PLANTS.md:13) versus 'no defensible cutoff for turning a winner into a plant name' (analysis/medieval-plant-calibration/README.md:5) and 'no calibrated probability' (analysis/session-review/plants.md:7).
+extract:corrections	Three plants in use (HANDOFF.md:9; analysis/herbal-index/README.md:5) versus 71 working names (PLANTS.md:3).
+extract:corrections	f65r: tuberous cranesbill 70 (Historical plant matches.csv:356) versus dropwort (PLANTS.md:41).
+extract:corrections	f47r: lady's mantle 57 (Historical plant matches.csv:291) versus houseleek (PLANTS.md:56).
+extract:corrections	f54r: greater knapweed 60 (Historical plant matches.csv:334) versus thistle (PLANTS.md:57).
+extract:corrections	f95r2: lily of the valley 60 (Historical plant matches.csv:534) versus moss (PLANTS.md:60).
+extract:corrections	f7v: spotted hawkweed 54 (Historical plant matches.csv:40) versus spotted persicaria, 'reverses my earlier treatment' of the leaf marks (PLANTS.md:61).
+extract:corrections	f26v: Jacob's ladder 61 (Historical plant matches.csv:151) versus burnet (PLANTS.md:62).
+extract:corrections	f31r: leopard's bane 60 (Historical plant matches.csv:182) versus elecampane (PLANTS.md:65).
+extract:corrections	f18r: mountain arnica 53 (Historical plant matches.csv:98) versus pot marigold (PLANTS.md:66).
+extract:corrections	f10v: willow gentian 57 (Historical plant matches.csv:59) versus twinflower (PLANTS.md:69).
+extract:corrections	f27r lower right: sweet violet 47 (Historical plant matches.csv:157) versus asarabacca (PLANTS.md:70).
+extract:corrections	f43v right: marsh marigold 42 (Historical plant matches.csv:270) versus teasel (PLANTS.md:71).
+extract:corrections	f52r: creeping buttercup 54 (Historical plant matches.csv:322) versus wood anemone, the original lead (PLANTS.md:73).
+extract:corrections	f51v: garden privet 54 (Historical plant matches.csv:319) versus comfrey (PLANTS.md:74).
+extract:corrections	f95v1: forget-me-not 49 (Historical plant matches.csv:540) versus wormwood (PLANTS.md:78).
+extract:corrections	F198: bistort 58 (Historical plant matches.csv:810) versus tuberous orchid after two fingered bodies were seen (PLANTS.md:86).
+extract:corrections	F006: greater celandine 48 (Historical plant matches.csv:384) versus columbine (PLANTS.md:90).
+extract:corrections	F173: cranesbill 46 (Historical plant matches.csv:760) versus cinquefoil (PLANTS.md:93).
+extract:corrections	F160: campion 41 (Historical plant matches.csv:734) versus cowslip (PLANTS.md:96).
+extract:corrections	f90r1: globe thistle 60 (Historical plant matches.csv:506) versus poppy (PLANTS.md:110).
+extract:corrections	f22r: red valerian 45 (Historical plant matches.csv:124) versus vervain (PLANTS.md:111).
+extract:corrections	f45v: bugle 59 (Historical plant matches.csv:282) versus speedwell (PLANTS.md:112).
+extract:corrections	f90r2: maidenhair 47 (Historical plant matches.csv:509) versus burnet (PLANTS.md:113).
+extract:corrections	F133: maidenhair 47 (Historical plant matches.csv:680) versus asarabacca (PLANTS.md:114).
+extract:corrections	F150: atlas saw two or three nettle blades (Historical plant matches.csv:714) versus five toothed leaflets of cinquefoil (PLANTS.md:117).
+extract:corrections	F153: spear thistle 40 (Historical plant matches.csv:720) versus poppy (PLANTS.md:118).
+extract:corrections	F201: four stalks (Historical plant matches.csv:816) versus five stalk ends (analysis/session-review/plants.md:12).
+extract:corrections	F201: pineapple idea rejected (analysis/visualize-roots/f102r1-pineapple/README.md:5; analysis/session-review/plants.md:12).
+extract:corrections	F201 and F237 same arrangement (analysis/session-review/plants.md:12) versus cyclamen for F237 only (PLANTS.md:98) and F201 open (PLANTS.md:260).
+extract:corrections	F119: older feature note changed to three separate blue tips, weakening the arum idea (PLANTS.md:373).
+extract:corrections	F213 linked to f23r (analysis/root-to-page/report.md:16) versus F213 Solomon's seal (PLANTS.md:94) and f23r open with cranesbill favoured (PLANTS.md:156).
+extract:corrections	F240 to f19r called recovered in both directions with leaf and root details (analysis/visualize-roots/across/README.md:11) versus F240 lacks intact foliage (PLANTS.md:393).
+extract:corrections	F206 to f32v supported (analysis/visualize-roots/across/README.md:11) versus different open leads, borage or chicory (PLANTS.md:309) and bellflower (PLANTS.md:148).
+extract:corrections	F117 to f90v1 strong for leaves (analysis/visualize-roots/across/README.md:11; across/pairs.tsv:8) versus nettle (PLANTS.md:83) and bittercress (PLANTS.md:63).
+extract:corrections	F094 to f96v 'best-supported drawing match' (analysis/decipherment-review/03-plants/bouchard/notes.md:3) versus 'hardest tie' (analysis/root-to-page/report.md:43), split readers (analysis/visualize-roots/README.md:92) and root favouring f44r (analysis/session-review/plants.md:19).
+extract:corrections	F094 caption: vessel writing used by the published study versus the run above the bend (analysis/decipherment-review/README.md:27; analysis/visualize-roots/f99r-96v/README.md:11).
+extract:corrections	F069 to f41r: corrected f41r ending weakens the earlier textual support (analysis/visualize-roots/README.md:91).
+extract:corrections	F184: face makes mandrake possible but cannot establish it (analysis/rescan/README.md:26) versus F184 left open with no mention of the face (PLANTS.md:381).
+extract:corrections	f99r rows: 'different ingredients' retracted (analysis/vessel-comparison/rows/README.md:36), correcting analysis/vessel-comparison/identification/README.md.
+extract:corrections	Vessels 25 and 26: finished-preparation preference unwarranted (analysis/session-review/vessels.md:8), correcting analysis/vessel-comparison/identification/README.md:7.
+extract:corrections	Vessel 23 inscription: nearest-rim rule gave no. 24 (analysis/grounding/evaluate.py:73) versus enclosure in no. 23 (analysis/vessel-comparison/canisters.md:49).
+extract:corrections	Label under F204 belongs to f103r and the inscription by F203 is on V38 (analysis/shelf-study/decisions.tsv:3-4; HANDOFF.md:23), correcting earlier label tests.
+extract:corrections	Eight inscriptions physically inside vessels (analysis/shelf-study/vessels.md:3) covers only the first eight scans; whole-section figure is 19 lines in 16 vessels (analysis/session-review/vessels.md:9).
+extract:corrections	Vessel 38 as fertility evidence: 'I previously gave the two reproductive parallels too much weight' (HANDOFF.md:15), 'I would withdraw the inference' (analysis/session-review/vessels.md:31), 'overstated' (analysis/session-review/README.md:60) versus premise kept in HYPOTHESES.md:8-13.
+extract:corrections	f77v: claim that the middle woman connects the tubes corrected (analysis/figures/observations.md:18; analysis/session-review/README.md:25).
+extract:corrections	f71v and f72r1: 'same foldout' corrected to different numbered leaves in one photograph (analysis/decipherment-review/README.md:13) versus 'share a spread' (analysis/session-review/body-and-sky.md:28).
+extract:corrections	Thirty per sign: degrees or days fit thirty (analysis/session-review/body-and-sky.md:22) versus 29 people for Pisces, so thirty people per sign would overstate (analysis/grounding/centres/README.md:17).
+extract:corrections	Linked curls: 'aspect of the Moon' withdrawn (analysis/session-review/README.md:41; analysis/session-review/book-and-place.md:43), correcting analysis/foldout-corner notes.
+extract:corrections	Verona bridge weakened by the lack of piers and link (analysis/session-review/book-and-place.md:37) versus the northern Italian motive in analysis/provenance/README.md:3-9.
+extract:corrections	Riva: the 1703 attack as the reason for a lost spire is contradicted by a 1614 view (analysis/foldout-castle/fire/README.md:19-24), while analysis/foldout-castle/README.md:5 still puts Riva first.
+extract:corrections	Toresella: confident Italian origin and 1450-1460 (analysis/provenance/baths/README.md:22) versus unwarranted dating (analysis/provenance/baths/README.md:23) versus very tenuous resemblance (analysis/provenance/baths/README.md:25) versus parchment 1404-1438 (analysis/session-review/book-and-place.md:7).
+extract:corrections	Aquario on Spencer 65 f96r: Sirmione or Quara in Ramazzina, Quara favoured (analysis/provenance/baths/README.md:39).
+extract:corrections	Venetian handwriting preference on f103r weakened on fresh rows (analysis/session-review/book-and-place.md:53).
+extract:corrections	Earlier conclusion against a root reading was too strong because the part used was the part selected (analysis/session-review/plants.md:40).
+extract:corrections	Base evidence: 'avoid letting it settle the name by itself' (analysis/medieval-plant-calibration/README.md:58) versus root-led links such as F212 to f18v (PLANTS.md:341), F240 and F234.
+extract:corrections	H123 page name: f90v2 in the index versus f90r in the Yale filename and earlier gallery (analysis/herbal-index/README.md:35).
+extract:corrections	Primula veris on Auslasser 202r excluded as conflicting (analysis/medieval-plant-calibration/README.md:13) versus the same page used as the orchid comparison for F198 (PLANTS.md:86).
+extract:corrections	Palma Christi: castor in Morgan M.873 (analysis/rescan/README.md:17) versus used as an orchid parallel from Bologna for F205 (PLANTS.md:115).
+extract:corrections	Second-reader disagreements left standing in the running list: f23v (PLANTS.md:38), f87v right (PLANTS.md:44), f28r (PLANTS.md:58), f7v (PLANTS.md:61), f43v right (PLANTS.md:71), f5v (PLANTS.md:107), f6r (PLANTS.md:108).
+extract:passages	analysis/recipe-reverse/README.md:5 withdraws the earlier description of the Rome 459 vessels as finished preparations ('too definite'), against analysis/recipe-parallels/README.md:25-27.
+extract:passages	analysis/recipe-reverse/v38/properties/black-nightshade.md:3 records that the species for F204/f1v was changed from black to deadly nightshade; properties/README.md:52 says this was chosen after seeing Trotula 66.
+extract:passages	analysis/recipe-reverse/v38/properties/black-nightshade.md:11 calls the earlier black nightshade choice circular.
+extract:passages	analysis/recipe-reverse/v38/properties/README.md:40 corrects the Falcucci folio from 52 to 32.
+extract:passages	analysis/recipe-reverse/coverage/README.md:23 notes that two name sources conflict for V38: atlas (mandrake, arum) against saved comparisons (henbane, nightshade).
+extract:passages	analysis/recipe-reverse/v38/README.md:19 excludes the apparent label below F204, which belongs to f103r.
+extract:passages	analysis/rescan/README.md:44 'I overstated the value of the roots' for the f3r vervain comparison.
+extract:passages	analysis/rescan/f3r/README.md:35 discards the polypody-based prediction for f3r in analysis/qualities/candidates.csv rows 12-14.
+extract:passages	analysis/rescan/f3r/README.md:53 withdraws one line on f3r as evidence for a repeated word 'root' (writing, out of scope).
+extract:passages	analysis/medieval-reference/FERTILITY.md:37 withdraws the reading 'freda' on Wellcome MS.418 f.27r.
+extract:passages	analysis/medieval-reference/cases/obstetrics/notes.md:9 corrects a catalogue reference (f.49 against 45r).
+extract:passages	The ALIM edition of the bath poem swaps baths XVIII and XIX against Valencia BH Ms. 838 (analysis/medieval-reference/cases/baths/notes.md).
+extract:passages	analysis/shelf-study/hours/README.md:7 corrects a reader note on LJS 463 view 9 (month mistaken).
+extract:passages	The Fish wheel is kept at 29 people and 31 stars, with no thirtieth person added (analysis/shelf-study/hours/README.md:32).
+extract:passages	Drawing count rose from 237 to 238 after an extra plant near vessel 3 was recognised (analysis/recipe-reverse/README.md:26-28 against analysis/recipe-parallels/README.md:39).
+extract:passages	analysis/shelf-study/transmission/README.md:15 excludes two misplaced captions on Canon. Misc. 408 f.59v (Sticados, Centaura maior) from henbane synonyms.
+extract:passages	analysis/canister-parallels/README.md:55-57 records that readers' first choices often differ from the proposed vessel pairings.
+extract:passages	analysis/reproductive-tests/05-recipes/parts.md:15 notes the renumbering of Cotton Vitellius C III f.60r / 64r.
+extract:passages	analysis/recipe-parallels/tacuinum/README.md:35 corrects the MediManus witness to Paris BnF lat. 9333, not NAL 1673.
+extract:passages	analysis/recipe-parallels/salerno/README.md:17 notes that Unguentum aureum is not in the early Latin Antidotarium version used.
+extract:passages	The task placed the Rome MS 459 oil vessels under analysis/canister-parallels. A text search there found no mention of Casanatense or MS 459. They are recorded in analysis/recipe-parallels/simples, analysis/recipe-reverse (rome-text, rome-visual) and analysis/rescan/README.md:27.
+gaps:drawings	E108 (f76v spray crosses onto f83r) says no project check is recorded. A check exists and the junction did not meet the criterion: analysis/bouchard-overlap/originals/research/2026-12-15-les-deux-moities/RAPPORT.md:17.
+gaps:drawings	E107 (f78v tubes continue on f81r) says no project check is recorded. A check exists and calls it plausible with height differences of several tens of pixels and unknown flow direction: analysis/bouchard-overlap/originals/research/2026-12-15-les-deux-moities/RAPPORT.md:3,13-15.
+gaps:drawings	E211 and E296 (F204 with f1v): neither blind search proposed 204 for f1v, and one new reader chose f96v instead: analysis/root-to-page/report.md:28; analysis/root-to-page/comparisons.csv:486.
+gaps:drawings	E1166 (F094 black bryony) records only the second reader's choice. PLANTS.md:241 gives bindweed for the leaves and hops for the hanging cones as further open leads.
+gaps:drawings	E1114 and E1115 (f41v monkshood, carrot): PLANTS.md:141 also keeps Bax's coriander open.
+gaps:drawings	E1119 and E1120 (sunflower on f28v and f93r): PLANTS.md:194 and :197 now set carline thistle and sorghum or millet against them.
+gaps:drawings	E1175 (f51r mandrake): PLANTS.md:225 also tests prickly lettuce and objects that the horned blades sit away from the root crown.
+gaps:drawings	E1171 (f96r peony): PLANTS.md:240 says the divided fans and hood recall monkshood; Ethel Voynich hesitated between birthwort and gourd (analysis/bouchard-overlap/originals/research/2026-11-18-fragment-f88v/RAPPORT.md:39).
+gaps:drawings	E1238 (f88v label of the second plant belongs with f96r) concerns F014. The same test produced a positive drawing match for the third plant, F015, with f96r: analysis/bouchard-overlap/originals/research/2026-11-18-fragment-f88v/RAPPORT.md:13-14.
+gaps:drawings	E1188 (F069 with f41r weakened): the drawing match was repeated by two fresh readers, but only one part of one side of the f41r root fits; what was withdrawn is the sign-match claim (analysis/grounding/f99r/README.md:17,33).
+gaps:drawings	E1172 (F119 arum): PLANTS.md:373 corrects the older feature note; there are three pointed blue tips with pale collars, one on each green structure.
+gaps:drawings	E224 (F132 with f3r): PLANTS.md:329 keeps F132 open with daisy as lead.
+gaps:drawings	E034 (F159 or F124 with f29r): the later report says f37v is at least as good for F124 (analysis/root-to-page/report.md#The two requested pages).
+gaps:drawings	E1377 covers brust/brusti only; the Florentine form brusci is modelled as Ruscus aculeatus with R. hypoglossum as alternative (analysis/recipe-reverse/predictions/README.md).
+gaps:drawings	Disagreement between records: Bouchard's two readers doubt the attachment of about half the readable vessel labels (analysis/bouchard-overlap/originals/research/2026-12-12-recipients-fin-r/RAPPORT.md:5), while E423 and E691 give high confidence for the inscriptions inside V19-V26.
+gaps:drawings	Niidome's five 'botanically identified' folios (analysis/decipherment-review/01-attempts/comparisons/niidome/analysis/illustration/plant_triangulation.md:9-13) conflict with this project's names for those leaves.
+gaps:uses	E107 records no separate check of the f78v to f81r tubes. Bouchard study 150 checked it and found it plausible, without a line that can be followed: analysis/bouchard-overlap/originals/research/2026-12-15-les-deux-moities/RAPPORT.md:3,13,15
+gaps:uses	E850 (f78v and f81r as one design) needs Zandbergen's own reservation that it may be a doodle: analysis/folio-numbers/originals/extra/sp_origin.html:360-362
+gaps:uses	E108 records no separate check of the f76v to f83r spray. Bouchard study 150 finds it fails the criterion: analysis/bouchard-overlap/originals/research/2026-12-15-les-deux-moities/RAPPORT.md:17
+gaps:uses	E965 and E1274 (Pleiades on f68r3) omit the failed prediction test and the warning that this test cannot exclude the identification: analysis/bouchard-overlap/originals/research/2026-11-18-carte-sept-etoiles/RAPPORT.md:3,22,24,28; analysis/decipherment-review/05-strategies/contributions/sky.md:3,7
+gaps:uses	E851 (f33v and f40r on one open sheet): study 150 says the scale fits but the fragments do not all match one by one, analysis/bouchard-overlap/originals/research/2026-12-15-les-deux-moities/RAPPORT.md:11; Zandbergen infers painting before the present binding, analysis/folio-numbers/originals/extra/sp_origin.html:258
+gaps:uses	E110 (quire 13 as two parts): Zandbergen calls the argument a bit more speculative, analysis/folio-numbers/originals/extra/sp_origin.html:139-142
+gaps:uses	The project's blanket criticism of Levitov about two arbitrary A signs was withdrawn: analysis/pinkosand/README.md:24; analysis/session-review/proposals.md:22
+gaps:uses	Handwriting link to Michael of Rhodes was weakened by a second round of readers: analysis/route-hands/report.md:3 against analysis/route-hands/routes/report.md:3; analysis/session-review/book-and-place.md:53
+gaps:uses	The f66r column as key to f57v is marked withdrawn in analysis/decipherment-review/01-attempts/attempts.csv row 73 (out06), while analysis/bystroushaak/wheel.html:4138-4142 still states the connection
+gaps:uses	Newbold labels his spiral 68r; the project matches it to the left circle of Yale f68v: analysis/decipherment-review/01-attempts/early/notes.md:3

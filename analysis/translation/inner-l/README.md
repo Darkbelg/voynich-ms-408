@@ -1,0 +1,30 @@
+# f51v and f95v · Raised hooks and adjacent strokes
+
+[First observations with original coordinates](first.tsv) · [Frozen digest](first.sha256) · [Mapped book positions](positions.tsv) · [Close comparisons](checks.png)
+
+**I favour G63 at 102001013, 172006041 and 172007045.** In each, a fine curve rises from the upper side of a heavy foot that projects beyond the junction. The tip turns back to the left and appears free. Compare the crossed upright loops [102002014](../../parallel/index.html#102/0/102002014) and [172007036](../../parallel/index.html#172/0/172007036) in the right column of the [comparison sheet](checks.png). Each has a separate fine diagonal below and left of the crossing, a much better match for G54. The three G63 locations agree with the book and provide checks for testing a recurring ending. At 172007045 two further forms follow before the blank margin, so the hook alone is a poor boundary marker. The photographs supply no word meaning.
+
+## Scan 102 · f51v · x1080–1530, y430–585
+
+[Leaf](102.jpg) · [Continuous rows](102-rows.png) · [Neighbours](102-near.png) · [Measured detail](102-window.png) · [Left](102-part1.png) · [Right](102-part2.png)
+
+- The top line runs toward the blue heads on the branching stem. At [102001007](../../parallel/index.html#102/0/102001007) a triangular left head reaches toward the next ring and a thin upright drops close to the right eye of 102002006 below. At 102001009 two independent shafts meet a high bar. The left tip rises freely despite a small spur, favouring G3a. The right eye has a break in its rim.
+- At 102001010 the low oval has a gap near its upper left. Two offset lobes follow at 011. At 012 a curl and short oblique almost meet near x1356 y517. I provisionally retain G57 with the book. A real gap leaves an open G296 and one separate G8. The next angled foot belongs to the G63 ending at 013.
+- About 31 px of clear space precede the triangular head and roughly 38 px follow the final hook. The book calls the first division clear and the second possible. The following two cups at 014 have a rising top link with a raised curl, probably G5. Its attachment is faint.
+
+## Scan 172 · f95v · x2170–2580, y810–970
+
+[Leaf](172.jpg) · [Continuous rows](172-rows.png) · [Neighbours](172-near.png) · [Measured detail](172-window.png) · [Left](172-part1.png) · [Right](172-part2.png) · [Lower edge](172-part3.png)
+
+- In the upper row the double lobe, short-legged pocket and open hook at [172006039–041](../../parallel/index.html#172/0/172006039) resemble the last three forms at 102001011–013. About 22 px separate the low bodies at 041 and 042. The next cluster ends at 045 with an extra eye over a short curl and a long right descent, G799. Its thin lower end reaches the high right bend of the hook one row below. Contact is uncertain.
+- At 172007037 the left shaft ends freely, probably G3a. The low cup at 038 appears separate from **two** independent slants at 039–040. The final low stroke continues into the right rim of 041, returning left to an open tip. A faint top join at 038 would instead make a pocket with a leg, leaving one intervening slant. The book lists the cup, slants and return separately. G13 was kept whole and no G13 occurs in the mapped windows.
+- A [small isolated stroke](checks.png) at **x2282–2298 y865–878** falls between the boxes of 172007041 and 042. It rises to the right, opposite the short slants. It may be stray ink or a separate mark. I found no indexed location there and would leave the division open.
+- In the [last group of the middle row](../../parallel/index.html#172/0/172007042) the ring precedes a pair of tall shafts with a triangular left loop, G3b at 043. A dark upper-right hook seems separated from the shaft by a pale break. The pocket at 044 has a joined leg, with no free slant before 045. The upper return at 045 is interrupted where the descent from above approaches. A small gap at body level leads to the two lobes at 046, then a long-tailed pocket at 047.
+
+## Record
+
+I opened the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and the alternate [key](../../parallel/review/late-guide/key.png) and [definitions](../../parallel/review/late-guide/definitions.tsv) for 172 before the photographs. I previously saw f95v as a whole and studied other groups on that leaf, including around x1538–1708 y655–758. I recall no prior focused reading of these two windows. Earlier reviews of hooks on the f67r wheel may have influenced the distinctions I checked. I used no earlier results on these targets.
+
+I saved the first observations before checking [locations](../../dictionary/10-review/visual/symbols/current/locations.tsv), [runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [held cases](../../dictionary/10-review/visual/symbols/current/held.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv) and the [102](../../parallel/data/102.js) and [172](../../parallel/data/172.js) source records. All indexed positions in the windows have working assignments. Blank first-reading references are edge positions from adjacent rows. The comparison table preserves the book's tags, including absent tip tags. No book edits.
+
+Yale University Library, Beinecke MS 408, ordinary colour TIFFs retrieved 18 December 2026. [f51v local](../../../images/102_51v_1006175.tif) · [Yale 1006175](https://collections.library.yale.edu/download/tiff/1006175) · [f95v local](../../../images/172_95v_1006243.tif) · [Yale 1006243](https://collections.library.yale.edu/download/tiff/1006243). [Source records, archive and verified SHA-256](sources.csv) from [the register](../../dictionary/10-review/corpus/sources.csv) and [index](../../../index.csv). [Photo script](views.py) and [mapping script](compare.py) use Python 3 and Pillow. Details are enlarged by nearest neighbour with rulers in original TIFF pixels.

@@ -1,0 +1,397 @@
+a	b	comparison	strict	role	forms	matched	as_many	rank
+H010	H089	repeat	1	introduction	0	143	143	1.0
+H010	H089	repeat	1	prefix	0	143	143	1.0
+H010	H089	repeat	1	ending	11	143	110	0.7708333333333334
+H010	H089	repeat	1	edit	1	143	138	0.9652777777777778
+H010	H089	repeat	1	adjacent	0	143	143	1.0
+H010	H089	repeat	1	reversed	0	143	143	1.0
+H089	H121	repeat	1	introduction	0	140	140	1.0
+H089	H121	repeat	1	prefix	67	140	1	0.014184397163120567
+H089	H121	repeat	1	ending	35	140	24	0.1773049645390071
+H089	H121	repeat	1	edit	20	140	7	0.05673758865248227
+H089	H121	repeat	1	adjacent	0	140	140	1.0
+H089	H121	repeat	1	reversed	0	140	140	1.0
+H010	H121	repeat	1	introduction	0	142	142	1.0
+H010	H121	repeat	1	prefix	5	142	134	0.9440559440559441
+H010	H121	repeat	1	ending	15	142	87	0.6153846153846154
+H010	H121	repeat	1	edit	2	142	137	0.965034965034965
+H010	H121	repeat	1	adjacent	1	142	8	0.06293706293706294
+H010	H121	repeat	1	reversed	0	142	142	1.0
+H004	H040	repeat	1	introduction	0	142	142	1.0
+H004	H040	repeat	1	prefix	60	142	11	0.08391608391608392
+H004	H040	repeat	1	ending	36	142	51	0.36363636363636365
+H004	H040	repeat	1	edit	17	142	23	0.16783216783216784
+H004	H040	repeat	1	adjacent	0	142	142	1.0
+H004	H040	repeat	1	reversed	0	142	142	1.0
+H048	H091	repeat	1	introduction	0	142	142	1.0
+H048	H091	repeat	1	prefix	20	142	108	0.7622377622377622
+H048	H091	repeat	1	ending	6	142	140	0.986013986013986
+H048	H091	repeat	1	edit	2	142	142	1.0
+H048	H091	repeat	1	adjacent	0	142	142	1.0
+H048	H091	repeat	1	reversed	0	142	142	1.0
+H049	H122	repeat	1	introduction	0	143	143	1.0
+H049	H122	repeat	1	prefix	17	143	89	0.625
+H049	H122	repeat	1	ending	33	143	30	0.2152777777777778
+H049	H122	repeat	1	edit	8	143	53	0.375
+H049	H122	repeat	1	adjacent	0	143	143	1.0
+H049	H122	repeat	1	reversed	0	143	143	1.0
+H009	H114	repeat	1	introduction	0	143	143	1.0
+H009	H114	repeat	1	prefix	5	143	133	0.9305555555555556
+H009	H114	repeat	1	ending	4	143	142	0.9930555555555556
+H009	H114	repeat	1	edit	0	143	143	1.0
+H009	H114	repeat	1	adjacent	0	143	143	1.0
+H009	H114	repeat	1	reversed	0	143	143	1.0
+H002	H037	repeat	1	introduction	0	139	139	1.0
+H002	H037	repeat	1	prefix	8	139	134	0.9642857142857143
+H002	H037	repeat	1	ending	10	139	136	0.9785714285714285
+H002	H037	repeat	1	edit	3	139	138	0.9928571428571429
+H002	H037	repeat	1	adjacent	0	139	139	1.0
+H002	H037	repeat	1	reversed	0	139	139	1.0
+H043	H112	family	1	introduction	0	143	143	1.0
+H043	H112	family	1	prefix	34	143	42	0.2986111111111111
+H043	H112	family	1	ending	30	143	63	0.4444444444444444
+H043	H112	family	1	edit	18	143	9	0.06944444444444445
+H043	H112	family	1	adjacent	0	143	143	1.0
+H043	H112	family	1	reversed	0	143	143	1.0
+H003	H010	other	1	introduction	0	143	143	1.0
+H003	H010	other	1	prefix	1	143	140	0.9791666666666666
+H003	H010	other	1	ending	14	143	69	0.4861111111111111
+H003	H010	other	1	edit	1	143	135	0.9444444444444444
+H003	H010	other	1	adjacent	0	143	143	1.0
+H003	H010	other	1	reversed	0	143	143	1.0
+H003	H089	other	1	introduction	0	144	144	1.0
+H003	H089	other	1	prefix	17	144	57	0.4
+H003	H089	other	1	ending	19	144	45	0.31724137931034485
+H003	H089	other	1	edit	5	144	83	0.5793103448275863
+H003	H089	other	1	adjacent	0	144	144	1.0
+H003	H089	other	1	reversed	0	144	144	1.0
+H003	H121	other	1	introduction	0	144	144	1.0
+H003	H121	other	1	prefix	26	144	44	0.3103448275862069
+H003	H121	other	1	ending	25	144	24	0.1724137931034483
+H003	H121	other	1	edit	4	144	102	0.7103448275862069
+H003	H121	other	1	adjacent	0	144	144	1.0
+H003	H121	other	1	reversed	0	144	144	1.0
+H090	H048	other	1	introduction	0	142	142	1.0
+H090	H048	other	1	prefix	27	142	79	0.5594405594405595
+H090	H048	other	1	ending	10	142	133	0.9370629370629371
+H090	H048	other	1	edit	4	142	129	0.9090909090909091
+H090	H048	other	1	adjacent	0	142	142	1.0
+H090	H048	other	1	reversed	0	142	142	1.0
+H090	H091	other	1	introduction	0	135	135	1.0
+H090	H091	other	1	prefix	30	135	38	0.2867647058823529
+H090	H091	other	1	ending	17	135	88	0.6544117647058824
+H090	H091	other	1	edit	12	135	44	0.33088235294117646
+H090	H091	other	1	adjacent	0	135	135	1.0
+H090	H091	other	1	reversed	0	135	135	1.0
+H072	H010	other	1	introduction	0	140	140	1.0
+H072	H010	other	1	prefix	4	140	126	0.900709219858156
+H072	H010	other	1	ending	15	140	100	0.7163120567375887
+H072	H010	other	1	edit	3	140	128	0.9148936170212766
+H072	H010	other	1	adjacent	1	140	13	0.09929078014184398
+H072	H010	other	1	reversed	0	140	140	1.0
+H072	H089	other	1	introduction	0	140	140	1.0
+H072	H089	other	1	prefix	44	140	5	0.0425531914893617
+H072	H089	other	1	ending	23	140	61	0.4397163120567376
+H072	H089	other	1	edit	8	140	68	0.48936170212765956
+H072	H089	other	1	adjacent	0	140	140	1.0
+H072	H089	other	1	reversed	0	140	140	1.0
+H072	H121	other	1	introduction	0	144	144	1.0
+H072	H121	other	1	prefix	64	144	1	0.013793103448275862
+H072	H121	other	1	ending	27	144	37	0.2620689655172414
+H072	H121	other	1	edit	16	144	14	0.10344827586206896
+H072	H121	other	1	adjacent	1	144	14	0.10344827586206896
+H072	H121	other	1	reversed	0	144	144	1.0
+H119	H103	other	1	introduction	0	141	141	1.0
+H119	H103	other	1	prefix	48	141	25	0.18309859154929578
+H119	H103	other	1	ending	89	141	12	0.09154929577464789
+H119	H103	other	1	edit	18	141	28	0.20422535211267606
+H119	H103	other	1	adjacent	0	141	141	1.0
+H119	H103	other	1	reversed	0	141	141	1.0
+H053	H059	other	1	introduction	0	144	144	1.0
+H053	H059	other	1	prefix	36	144	42	0.296551724137931
+H053	H059	other	1	ending	25	144	37	0.2620689655172414
+H053	H059	other	1	edit	4	144	124	0.8620689655172413
+H053	H059	other	1	adjacent	0	144	144	1.0
+H053	H059	other	1	reversed	0	144	144	1.0
+H047	H086	other	1	introduction	0	144	144	1.0
+H047	H086	other	1	prefix	35	144	46	0.32413793103448274
+H047	H086	other	1	ending	16	144	76	0.5310344827586206
+H047	H086	other	1	edit	4	144	95	0.6620689655172414
+H047	H086	other	1	adjacent	0	144	144	1.0
+H047	H086	other	1	reversed	0	144	144	1.0
+H029	H049	other	1	introduction	0	144	144	1.0
+H029	H049	other	1	prefix	13	144	129	0.896551724137931
+H029	H049	other	1	ending	10	144	118	0.8206896551724138
+H029	H049	other	1	edit	1	144	141	0.9793103448275862
+H029	H049	other	1	adjacent	0	144	144	1.0
+H029	H049	other	1	reversed	0	144	144	1.0
+H029	H122	other	1	introduction	0	144	144	1.0
+H029	H122	other	1	prefix	17	144	52	0.36551724137931035
+H029	H122	other	1	ending	6	144	131	0.9103448275862069
+H029	H122	other	1	edit	3	144	117	0.8137931034482758
+H029	H122	other	1	adjacent	1	144	18	0.1310344827586207
+H029	H122	other	1	reversed	0	144	144	1.0
+H029	H046	other	1	introduction	0	144	144	1.0
+H029	H046	other	1	prefix	2	144	137	0.9517241379310345
+H029	H046	other	1	ending	3	144	144	1.0
+H029	H046	other	1	edit	1	144	137	0.9517241379310345
+H029	H046	other	1	adjacent	0	144	144	1.0
+H029	H046	other	1	reversed	0	144	144	1.0
+H046	H049	other	1	introduction	0	143	143	1.0
+H046	H049	other	1	prefix	15	143	81	0.5694444444444444
+H046	H049	other	1	ending	9	143	107	0.75
+H046	H049	other	1	edit	0	143	143	1.0
+H046	H049	other	1	adjacent	0	143	143	1.0
+H046	H049	other	1	reversed	0	143	143	1.0
+H046	H122	other	1	introduction	0	136	136	1.0
+H046	H122	other	1	prefix	0	136	136	1.0
+H046	H122	other	1	ending	2	136	135	0.9927007299270073
+H046	H122	other	1	edit	0	136	136	1.0
+H046	H122	other	1	adjacent	0	136	136	1.0
+H046	H122	other	1	reversed	0	136	136	1.0
+H010	F153+162	mixed	1	introduction	0	0		
+H010	F153+162	mixed	1	prefix	12	0		
+H010	F153+162	mixed	1	ending	37	0		
+H010	F153+162	mixed	1	edit	11	0		
+H010	F153+162	mixed	1	adjacent	0	0		
+H010	F153+162	mixed	1	reversed	0	0		
+H089	F153+162	mixed	1	introduction	0	0		
+H089	F153+162	mixed	1	prefix	61	0		
+H089	F153+162	mixed	1	ending	80	0		
+H089	F153+162	mixed	1	edit	25	0		
+H089	F153+162	mixed	1	adjacent	2	0		
+H089	F153+162	mixed	1	reversed	0	0		
+H121	F153+162	mixed	1	introduction	0	0		
+H121	F153+162	mixed	1	prefix	112	0		
+H121	F153+162	mixed	1	ending	129	0		
+H121	F153+162	mixed	1	edit	44	0		
+H121	F153+162	mixed	1	adjacent	0	0		
+H121	F153+162	mixed	1	reversed	0	0		
+F198	F205	mixed	1	introduction	0	0		
+F198	F205	mixed	1	prefix	32	0		
+F198	F205	mixed	1	ending	32	0		
+F198	F205	mixed	1	edit	10	0		
+F198	F205	mixed	1	adjacent	0	0		
+F198	F205	mixed	1	reversed	0	0		
+H011	F198	mixed	1	introduction	0	0		
+H011	F198	mixed	1	prefix	24	0		
+H011	F198	mixed	1	ending	30	0		
+H011	F198	mixed	1	edit	8	0		
+H011	F198	mixed	1	adjacent	0	0		
+H011	F198	mixed	1	reversed	0	0		
+H011	F205	mixed	1	introduction	0	0		
+H011	F205	mixed	1	prefix	7	0		
+H011	F205	mixed	1	ending	10	0		
+H011	F205	mixed	1	edit	7	0		
+H011	F205	mixed	1	adjacent	0	0		
+H011	F205	mixed	1	reversed	0	0		
+H072	V38	mixed	1	introduction	0	0		
+H072	V38	mixed	1	prefix	28	0		
+H072	V38	mixed	1	ending	15	0		
+H072	V38	mixed	1	edit	5	0		
+H072	V38	mixed	1	adjacent	0	0		
+H072	V38	mixed	1	reversed	0	0		
+H001	V38	mixed	1	introduction	0	0		
+H001	V38	mixed	1	prefix	2	0		
+H001	V38	mixed	1	ending	31	0		
+H001	V38	mixed	1	edit	3	0		
+H001	V38	mixed	1	adjacent	0	0		
+H001	V38	mixed	1	reversed	0	0		
+H010	H089	repeat	0	introduction	0	143	143	1.0
+H010	H089	repeat	0	prefix	7	143	138	0.9652777777777778
+H010	H089	repeat	0	ending	12	143	110	0.7708333333333334
+H010	H089	repeat	0	edit	2	143	139	0.9722222222222222
+H010	H089	repeat	0	adjacent	0	143	143	1.0
+H010	H089	repeat	0	reversed	0	143	143	1.0
+H089	H121	repeat	0	introduction	0	140	140	1.0
+H089	H121	repeat	0	prefix	75	140	3	0.028368794326241134
+H089	H121	repeat	0	ending	34	140	28	0.20567375886524822
+H089	H121	repeat	0	edit	24	140	1	0.014184397163120567
+H089	H121	repeat	0	adjacent	0	140	140	1.0
+H089	H121	repeat	0	reversed	0	140	140	1.0
+H010	H121	repeat	0	introduction	0	142	142	1.0
+H010	H121	repeat	0	prefix	10	142	140	0.986013986013986
+H010	H121	repeat	0	ending	14	142	91	0.6433566433566433
+H010	H121	repeat	0	edit	4	142	129	0.9090909090909091
+H010	H121	repeat	0	adjacent	1	142	8	0.06293706293706294
+H010	H121	repeat	0	reversed	0	142	142	1.0
+H004	H040	repeat	0	introduction	0	142	142	1.0
+H004	H040	repeat	0	prefix	66	142	12	0.09090909090909091
+H004	H040	repeat	0	ending	36	142	51	0.36363636363636365
+H004	H040	repeat	0	edit	18	142	22	0.16083916083916083
+H004	H040	repeat	0	adjacent	0	142	142	1.0
+H004	H040	repeat	0	reversed	0	142	142	1.0
+H048	H091	repeat	0	introduction	0	142	142	1.0
+H048	H091	repeat	0	prefix	20	142	124	0.8741258741258742
+H048	H091	repeat	0	ending	6	142	140	0.986013986013986
+H048	H091	repeat	0	edit	2	142	142	1.0
+H048	H091	repeat	0	adjacent	0	142	142	1.0
+H048	H091	repeat	0	reversed	0	142	142	1.0
+H049	H122	repeat	0	introduction	0	143	143	1.0
+H049	H122	repeat	0	prefix	21	143	92	0.6458333333333334
+H049	H122	repeat	0	ending	35	143	29	0.20833333333333334
+H049	H122	repeat	0	edit	9	143	53	0.375
+H049	H122	repeat	0	adjacent	0	143	143	1.0
+H049	H122	repeat	0	reversed	0	143	143	1.0
+H009	H114	repeat	0	introduction	0	143	143	1.0
+H009	H114	repeat	0	prefix	13	143	137	0.9583333333333334
+H009	H114	repeat	0	ending	5	143	142	0.9930555555555556
+H009	H114	repeat	0	edit	2	143	133	0.9305555555555556
+H009	H114	repeat	0	adjacent	0	143	143	1.0
+H009	H114	repeat	0	reversed	0	143	143	1.0
+H002	H037	repeat	0	introduction	0	139	139	1.0
+H002	H037	repeat	0	prefix	10	139	139	1.0
+H002	H037	repeat	0	ending	12	139	133	0.9571428571428572
+H002	H037	repeat	0	edit	3	139	138	0.9928571428571429
+H002	H037	repeat	0	adjacent	0	139	139	1.0
+H002	H037	repeat	0	reversed	0	139	139	1.0
+H043	H112	family	0	introduction	0	143	143	1.0
+H043	H112	family	0	prefix	51	143	32	0.22916666666666666
+H043	H112	family	0	ending	31	143	64	0.4513888888888889
+H043	H112	family	0	edit	22	143	6	0.04861111111111111
+H043	H112	family	0	adjacent	0	143	143	1.0
+H043	H112	family	0	reversed	0	143	143	1.0
+H003	H010	other	0	introduction	0	143	143	1.0
+H003	H010	other	0	prefix	6	143	143	1.0
+H003	H010	other	0	ending	14	143	74	0.5208333333333334
+H003	H010	other	0	edit	3	143	131	0.9166666666666666
+H003	H010	other	0	adjacent	0	143	143	1.0
+H003	H010	other	0	reversed	0	143	143	1.0
+H003	H089	other	0	introduction	0	144	144	1.0
+H003	H089	other	0	prefix	21	144	69	0.4827586206896552
+H003	H089	other	0	ending	18	144	57	0.4
+H003	H089	other	0	edit	7	144	72	0.503448275862069
+H003	H089	other	0	adjacent	0	144	144	1.0
+H003	H089	other	0	reversed	0	144	144	1.0
+H003	H121	other	0	introduction	0	144	144	1.0
+H003	H121	other	0	prefix	29	144	53	0.3724137931034483
+H003	H121	other	0	ending	22	144	36	0.25517241379310346
+H003	H121	other	0	edit	8	144	61	0.42758620689655175
+H003	H121	other	0	adjacent	0	144	144	1.0
+H003	H121	other	0	reversed	0	144	144	1.0
+H090	H048	other	0	introduction	0	142	142	1.0
+H090	H048	other	0	prefix	28	142	92	0.6503496503496503
+H090	H048	other	0	ending	10	142	133	0.9370629370629371
+H090	H048	other	0	edit	4	142	131	0.9230769230769231
+H090	H048	other	0	adjacent	0	142	142	1.0
+H090	H048	other	0	reversed	0	142	142	1.0
+H090	H091	other	0	introduction	0	135	135	1.0
+H090	H091	other	0	prefix	34	135	38	0.2867647058823529
+H090	H091	other	0	ending	17	135	89	0.6617647058823529
+H090	H091	other	0	edit	12	135	48	0.3602941176470588
+H090	H091	other	0	adjacent	0	135	135	1.0
+H090	H091	other	0	reversed	0	135	135	1.0
+H072	H010	other	0	introduction	0	140	140	1.0
+H072	H010	other	0	prefix	7	140	140	1.0
+H072	H010	other	0	ending	15	140	97	0.6950354609929078
+H072	H010	other	0	edit	4	140	134	0.9574468085106383
+H072	H010	other	0	adjacent	1	140	16	0.12056737588652482
+H072	H010	other	0	reversed	0	140	140	1.0
+H072	H089	other	0	introduction	0	140	140	1.0
+H072	H089	other	0	prefix	50	140	9	0.07092198581560284
+H072	H089	other	0	ending	22	140	65	0.46808510638297873
+H072	H089	other	0	edit	10	140	69	0.49645390070921985
+H072	H089	other	0	adjacent	0	140	140	1.0
+H072	H089	other	0	reversed	0	140	140	1.0
+H072	H121	other	0	introduction	0	144	144	1.0
+H072	H121	other	0	prefix	79	144	1	0.013793103448275862
+H072	H121	other	0	ending	22	144	65	0.45517241379310347
+H072	H121	other	0	edit	20	144	7	0.05517241379310345
+H072	H121	other	0	adjacent	1	144	15	0.1103448275862069
+H072	H121	other	0	reversed	0	144	144	1.0
+H119	H103	other	0	introduction	0	141	141	1.0
+H119	H103	other	0	prefix	51	141	25	0.18309859154929578
+H119	H103	other	0	ending	91	141	12	0.09154929577464789
+H119	H103	other	0	edit	18	141	29	0.2112676056338028
+H119	H103	other	0	adjacent	0	141	141	1.0
+H119	H103	other	0	reversed	0	141	141	1.0
+H053	H059	other	0	introduction	0	144	144	1.0
+H053	H059	other	0	prefix	40	144	37	0.2620689655172414
+H053	H059	other	0	ending	24	144	43	0.30344827586206896
+H053	H059	other	0	edit	5	144	110	0.7655172413793103
+H053	H059	other	0	adjacent	0	144	144	1.0
+H053	H059	other	0	reversed	0	144	144	1.0
+H047	H086	other	0	introduction	0	144	144	1.0
+H047	H086	other	0	prefix	44	144	48	0.33793103448275863
+H047	H086	other	0	ending	16	144	83	0.5793103448275863
+H047	H086	other	0	edit	4	144	124	0.8620689655172413
+H047	H086	other	0	adjacent	0	144	144	1.0
+H047	H086	other	0	reversed	0	144	144	1.0
+H029	H049	other	0	introduction	0	144	144	1.0
+H029	H049	other	0	prefix	19	144	107	0.7448275862068966
+H029	H049	other	0	ending	10	144	119	0.8275862068965517
+H029	H049	other	0	edit	1	144	141	0.9793103448275862
+H029	H049	other	0	adjacent	0	144	144	1.0
+H029	H049	other	0	reversed	0	144	144	1.0
+H029	H122	other	0	introduction	0	144	144	1.0
+H029	H122	other	0	prefix	17	144	88	0.6137931034482759
+H029	H122	other	0	ending	6	144	135	0.9379310344827586
+H029	H122	other	0	edit	3	144	133	0.9241379310344827
+H029	H122	other	0	adjacent	1	144	23	0.16551724137931034
+H029	H122	other	0	reversed	0	144	144	1.0
+H029	H046	other	0	introduction	0	144	144	1.0
+H029	H046	other	0	prefix	24	144	44	0.3103448275862069
+H029	H046	other	0	ending	8	144	132	0.9172413793103448
+H029	H046	other	0	edit	9	144	53	0.3724137931034483
+H029	H046	other	0	adjacent	0	144	144	1.0
+H029	H046	other	0	reversed	0	144	144	1.0
+H046	H049	other	0	introduction	0	143	143	1.0
+H046	H049	other	0	prefix	26	143	51	0.3611111111111111
+H046	H049	other	0	ending	9	143	108	0.7569444444444444
+H046	H049	other	0	edit	2	143	127	0.8888888888888888
+H046	H049	other	0	adjacent	0	143	143	1.0
+H046	H049	other	0	reversed	0	143	143	1.0
+H046	H122	other	0	introduction	0	136	136	1.0
+H046	H122	other	0	prefix	21	136	40	0.29927007299270075
+H046	H122	other	0	ending	2	136	136	1.0
+H046	H122	other	0	edit	0	136	136	1.0
+H046	H122	other	0	adjacent	0	136	136	1.0
+H046	H122	other	0	reversed	0	136	136	1.0
+H010	F153+162	mixed	0	introduction	0	0		
+H010	F153+162	mixed	0	prefix	24	0		
+H010	F153+162	mixed	0	ending	38	0		
+H010	F153+162	mixed	0	edit	13	0		
+H010	F153+162	mixed	0	adjacent	0	0		
+H010	F153+162	mixed	0	reversed	0	0		
+H089	F153+162	mixed	0	introduction	0	0		
+H089	F153+162	mixed	0	prefix	64	0		
+H089	F153+162	mixed	0	ending	80	0		
+H089	F153+162	mixed	0	edit	29	0		
+H089	F153+162	mixed	0	adjacent	2	0		
+H089	F153+162	mixed	0	reversed	0	0		
+H121	F153+162	mixed	0	introduction	0	0		
+H121	F153+162	mixed	0	prefix	121	0		
+H121	F153+162	mixed	0	ending	128	0		
+H121	F153+162	mixed	0	edit	49	0		
+H121	F153+162	mixed	0	adjacent	0	0		
+H121	F153+162	mixed	0	reversed	0	0		
+F198	F205	mixed	0	introduction	0	0		
+F198	F205	mixed	0	prefix	32	0		
+F198	F205	mixed	0	ending	32	0		
+F198	F205	mixed	0	edit	10	0		
+F198	F205	mixed	0	adjacent	0	0		
+F198	F205	mixed	0	reversed	0	0		
+H011	F198	mixed	0	introduction	0	0		
+H011	F198	mixed	0	prefix	24	0		
+H011	F198	mixed	0	ending	31	0		
+H011	F198	mixed	0	edit	8	0		
+H011	F198	mixed	0	adjacent	0	0		
+H011	F198	mixed	0	reversed	0	0		
+H011	F205	mixed	0	introduction	0	0		
+H011	F205	mixed	0	prefix	7	0		
+H011	F205	mixed	0	ending	10	0		
+H011	F205	mixed	0	edit	7	0		
+H011	F205	mixed	0	adjacent	0	0		
+H011	F205	mixed	0	reversed	0	0		
+H072	V38	mixed	0	introduction	0	0		
+H072	V38	mixed	0	prefix	32	0		
+H072	V38	mixed	0	ending	15	0		
+H072	V38	mixed	0	edit	5	0		
+H072	V38	mixed	0	adjacent	0	0		
+H072	V38	mixed	0	reversed	0	0		
+H001	V38	mixed	0	introduction	0	0		
+H001	V38	mixed	0	prefix	2	0		
+H001	V38	mixed	0	ending	31	0		
+H001	V38	mixed	0	edit	3	0		
+H001	V38	mixed	0	adjacent	0	0		
+H001	V38	mixed	0	reversed	0	0		

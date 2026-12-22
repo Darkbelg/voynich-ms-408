@@ -1,0 +1,109 @@
+set	placement	first	query	division	labels	anywhere_prose	own_scan	distinct_scans	drawings	shifts	mean_shifted	tied_or_better
+development	clear	ring	bare	index	16	7	1	1	36	15	1	13
+development	clear	ring	bare	trial	16	7	1	1	36	15	1	13
+development	clear	ring	bare	row	16	8	1	1	36	15	1.267	13
+development	clear	ring	triangle	index	16	5	0	0		15	0.267	15
+development	clear	ring	triangle	trial	16	5	0	0		15	0.267	15
+development	clear	ring	triangle	row	16	6	0	0		15	0.533	15
+development	clear	ring	triangle-ring	index	16	1	0	0		15	0	15
+development	clear	ring	triangle-ring	trial	16	1	0	0		15	0	15
+development	clear	ring	triangle-ring	row	16	1	0	0		15	0	15
+development	clear	other	bare	index	12	2	1	1	53	11	0.909	10
+development	clear	other	bare	trial	12	2	1	1	53	11	0.909	10
+development	clear	other	bare	row	12	5	1	1	53	11	1	11
+development	clear	other	triangle	index	12	0	0	0		11	0	11
+development	clear	other	triangle	trial	12	0	0	0		11	0	11
+development	clear	other	triangle	row	12	0	0	0		11	0	11
+development	clear	other	triangle-ring	index	12	0	0	0		11	0	11
+development	clear	other	triangle-ring	trial	12	0	0	0		11	0	11
+development	clear	other	triangle-ring	row	12	1	0	0		11	0	11
+development	clear	all	bare	index	28	9	2	2	36 53	27	1.815	15
+development	clear	all	bare	trial	28	9	2	2	36 53	27	1.815	15
+development	clear	all	bare	row	28	13	2	2	36 53	27	2.185	20
+development	clear	all	triangle	index	28	5	0	0		27	0.185	27
+development	clear	all	triangle	trial	28	5	0	0		27	0.185	27
+development	clear	all	triangle	row	28	6	0	0		27	0.37	27
+development	clear	all	triangle-ring	index	28	1	0	0		27	0	27
+development	clear	all	triangle-ring	trial	28	1	0	0		27	0	27
+development	clear	all	triangle-ring	row	28	2	0	0		27	0	27
+development	uncertain	ring	bare	index	15	5	1	1	25	14	0.643	8
+development	uncertain	ring	bare	trial	15	5	1	1	25	14	0.929	9
+development	uncertain	ring	bare	row	15	10	3	2	1 24 25	14	3.5	11
+development	uncertain	ring	triangle	index	15	4	0	0		14	0.071	14
+development	uncertain	ring	triangle	trial	15	4	0	0		14	0.071	14
+development	uncertain	ring	triangle	row	15	8	0	0		14	0.071	14
+development	uncertain	ring	triangle-ring	index	15	0	0	0		14	0	14
+development	uncertain	ring	triangle-ring	trial	15	0	0	0		14	0	14
+development	uncertain	ring	triangle-ring	row	15	0	0	0		14	0	14
+development	uncertain	other	bare	index	12	5	1	1	42	11	0.909	10
+development	uncertain	other	bare	trial	12	5	1	1	42	11	0.909	10
+development	uncertain	other	bare	row	12	7	2	1	41 42	11	1.818	9
+development	uncertain	other	triangle	index	12	0	0	0		11	0	11
+development	uncertain	other	triangle	trial	12	0	0	0		11	0	11
+development	uncertain	other	triangle	row	12	0	0	0		11	0	11
+development	uncertain	other	triangle-ring	index	12	0	0	0		11	0	11
+development	uncertain	other	triangle-ring	trial	12	0	0	0		11	0	11
+development	uncertain	other	triangle-ring	row	12	0	0	0		11	0	11
+development	uncertain	all	bare	index	27	10	2	1	25 42	26	1.654	16
+development	uncertain	all	bare	trial	27	10	2	1	25 42	26	1.846	18
+development	uncertain	all	bare	row	27	17	5	2	1 24 25 41 42	26	5.346	22
+development	uncertain	all	triangle	index	27	4	0	0		26	0.038	26
+development	uncertain	all	triangle	trial	27	4	0	0		26	0.038	26
+development	uncertain	all	triangle	row	27	8	0	0		26	0.038	26
+development	uncertain	all	triangle-ring	index	27	0	0	0		26	0	26
+development	uncertain	all	triangle-ring	trial	27	0	0	0		26	0	26
+development	uncertain	all	triangle-ring	row	27	0	0	0		26	0	26
+reserve	clear	ring	bare	index	31	18	4	3	87 95 97 234	30	4.7	26
+reserve	clear	ring	bare	trial	31	18	4	3	87 95 97 234	30	4.367	24
+reserve	clear	ring	bare	row	31	25	9	5	70 77 84 87 95 97 177 187 234	30	7.7	7
+reserve	clear	ring	triangle	index	31	16	4	3	70 84 177 234	30	3.067	12
+reserve	clear	ring	triangle	trial	31	16	4	3	70 84 177 234	30	3.067	12
+reserve	clear	ring	triangle	row	31	21	5	3	70 77 84 177 234	30	3.567	8
+reserve	clear	ring	triangle-ring	index	31	1	0	0		30	0	30
+reserve	clear	ring	triangle-ring	trial	31	1	0	0		30	0	30
+reserve	clear	ring	triangle-ring	row	31	2	1	1	187	30	0.067	2
+reserve	clear	other	bare	index	34	12	1	1	113	33	0.758	20
+reserve	clear	other	bare	trial	34	12	1	1	113	33	0.576	19
+reserve	clear	other	bare	row	34	17	4	3	101 113 141 222	33	1.636	0
+reserve	clear	other	triangle	index	34	0	0	0		33	0	33
+reserve	clear	other	triangle	trial	34	0	0	0		33	0	33
+reserve	clear	other	triangle	row	34	0	0	0		33	0	33
+reserve	clear	other	triangle-ring	index	34	1	0	0		33	0	33
+reserve	clear	other	triangle-ring	trial	34	1	0	0		33	0	33
+reserve	clear	other	triangle-ring	row	34	2	0	0		33	0	33
+reserve	clear	all	bare	index	65	30	5	3	87 95 97 113 234	64	4.844	36
+reserve	clear	all	bare	trial	65	30	5	3	87 95 97 113 234	64	4.453	29
+reserve	clear	all	bare	row	65	42	13	7	70 77 84 87 95 97 101 113 141 177 187 222 234	64	9.391	3
+reserve	clear	all	triangle	index	65	16	4	3	70 84 177 234	64	2.969	26
+reserve	clear	all	triangle	trial	65	16	4	3	70 84 177 234	64	2.969	26
+reserve	clear	all	triangle	row	65	21	5	3	70 77 84 177 234	64	3.484	15
+reserve	clear	all	triangle-ring	index	65	2	0	0		64	0	64
+reserve	clear	all	triangle-ring	trial	65	2	0	0		64	0	64
+reserve	clear	all	triangle-ring	row	65	4	1	1	187	64	0.125	8
+reserve	uncertain	ring	bare	index	20	14	4	4	85 110 130 235	19	4.053	11
+reserve	uncertain	ring	bare	trial	20	14	4	4	85 110 130 235	19	3.895	11
+reserve	uncertain	ring	bare	row	20	16	8	6	79 85 110 130 175 188 194 235	19	6.263	4
+reserve	uncertain	ring	triangle	index	20	11	3	3	130 175 235	19	3.263	12
+reserve	uncertain	ring	triangle	trial	20	11	3	3	130 175 235	19	3.263	12
+reserve	uncertain	ring	triangle	row	20	15	4	4	130 175 188 235	19	3.316	9
+reserve	uncertain	ring	triangle-ring	index	20	0	0	0		19	0	19
+reserve	uncertain	ring	triangle-ring	trial	20	0	0	0		19	0	19
+reserve	uncertain	ring	triangle-ring	row	20	1	0	0		19	0.105	19
+reserve	uncertain	other	bare	index	14	3	1	1	88	13	0.769	10
+reserve	uncertain	other	bare	trial	14	3	1	1	88	13	0.769	10
+reserve	uncertain	other	bare	row	14	5	1	1	88	13	0.846	11
+reserve	uncertain	other	triangle	index	14	0	0	0		13	0	13
+reserve	uncertain	other	triangle	trial	14	0	0	0		13	0	13
+reserve	uncertain	other	triangle	row	14	0	0	0		13	0	13
+reserve	uncertain	other	triangle-ring	index	14	2	0	0		13	0.077	13
+reserve	uncertain	other	triangle-ring	trial	14	2	0	0		13	0.077	13
+reserve	uncertain	other	triangle-ring	row	14	3	0	0		13	0.077	13
+reserve	uncertain	all	bare	index	34	17	5	4	85 88 110 130 235	33	4.848	16
+reserve	uncertain	all	bare	trial	34	17	5	4	85 88 110 130 235	33	4.606	14
+reserve	uncertain	all	bare	row	34	21	9	6	79 85 88 110 130 175 188 194 235	33	7.303	7
+reserve	uncertain	all	triangle	index	34	11	3	3	130 175 235	33	3.242	20
+reserve	uncertain	all	triangle	trial	34	11	3	3	130 175 235	33	3.242	20
+reserve	uncertain	all	triangle	row	34	15	4	4	130 175 188 235	33	3.273	15
+reserve	uncertain	all	triangle-ring	index	34	2	0	0		33	0.03	33
+reserve	uncertain	all	triangle-ring	trial	34	2	0	0		33	0.03	33
+reserve	uncertain	all	triangle-ring	row	34	4	0	0		33	0.091	33

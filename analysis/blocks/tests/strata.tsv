@@ -1,0 +1,5 @@
+sample	short	test	hits	starts	false_hits	others	recall	precision	other_rate	leaves_hit	leaves_favour	leaves
+fit	True	first	55	101	16	30	0.54455	0.77465	0.53333	6	2	6
+fit	False	first	6	59	7	355	0.10169	0.46154	0.01972	5	5	6
+held	True	first	40	62	12	37	0.64516	0.76923	0.32432	6	4	6
+held	False	first	7	57	5	266	0.12281	0.58333	0.0188	3	3	6

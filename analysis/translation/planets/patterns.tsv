@@ -1,0 +1,1641 @@
+area	mode	strict	expanded	pattern	n	juice	root
+prose	window	1	0	-----12	2	G57 G54	G64 G75
+prose	window	1	0	-----21	2	G64 G75	G57 G54
+prose	window	1	0	----1-2	1	G3 G87	G64 G75
+prose	window	1	0	----12-	2	G64 G75	G2 G87
+prose	window	1	0	----2-1	1	G64 G75	G3 G87
+prose	window	1	0	----21-	2	G2 G87	G64 G75
+prose	window	1	0	---1-2-	5	G64 G75	G57 G8
+prose	window	1	0	---1-21	1	G64 G75	G87 G63
+prose	window	1	0	---2-1-	5	G63 G57	G57 G8
+prose	window	1	0	---2-12	1	G87 G63	G64 G75
+prose	window	1	0	--1---2	8	G296 G87	G75 G3
+prose	window	1	0	--1-2-2	1	G87 G64	G75 G3
+prose	window	1	0	--2---1	8	G75 G3	G296 G87
+prose	window	1	0	--2-1-1	1	G75 G3	G87 G64
+prose	window	1	0	-1---2-	5	G57 G54 G57	G87 G64
+prose	window	1	0	-12----	1	G64 G13.2	G87 G3
+prose	window	1	0	-12---1	1	G57 G54	G87 G3
+prose	window	1	0	-12--22	1	G57 G54	G87 G64
+prose	window	1	0	-2---1-	5	G87 G64	G57 G54 G57
+prose	window	1	0	-21----	1	G87 G3	G64 G13.2
+prose	window	1	0	-21---2	1	G87 G3	G57 G54
+prose	window	1	0	-21--11	1	G87 G64	G57 G54
+prose	window	1	0	1--2---	18	G87 G64	G75 G64
+prose	window	1	0	1--2--1	1	G296 G87	G64 G75
+prose	window	1	0	1--2-1-	2	G87 G64	G64 G75
+prose	window	1	0	1--2-2-	1	G57 G64	G64 G75
+prose	window	1	0	1-2----	2	G87 G64	G296 G296
+prose	window	1	0	11-2---	1	G57 G64	G87 G296
+prose	window	1	0	12-----	3	G87 G64	G64 G57
+prose	window	1	0	12-2---	1	G87 G296	G64 G13.2
+prose	window	1	0	2--1---	18	G64 G75	G296 G87 G64
+prose	window	1	0	2--1--2	1	G64 G75	G296 G87
+prose	window	1	0	2--1-1-	1	G64 G75	G57 G64
+prose	window	1	0	2--1-2-	2	G64 G75	G87 G64
+prose	window	1	0	2-1----	2	G296 G296	G87 G64
+prose	window	1	0	21-----	3	G64 G57	G87 G64
+prose	window	1	0	21-1---	1	G64 G13.2	G87 G296
+prose	window	1	0	22-1---	1	G87 G296	G57 G64
+prose	window	1	1	-----12	2	G57 G54	G64 G75
+prose	window	1	1	-----21	2	G64 G75	G57 G54
+prose	window	1	1	----1-2	1	G3 G87	G64 G75
+prose	window	1	1	----12-	8	G63 G57	G2 G87
+prose	window	1	1	----2-1	1	G64 G75	G3 G87
+prose	window	1	1	----21-	8	G57 G8	G75 G63
+prose	window	1	1	---1--2	6	G57 G8 G8	G87 G63
+prose	window	1	1	---1-2-	1	G57 G8	G87 G63 G57
+prose	window	1	1	---1-21	2	G64 G75	G87 G63
+prose	window	1	1	---1-22	3	G57 G8	G87 G63
+prose	window	1	1	---2--1	6	G87 G63	G57 G8 G8
+prose	window	1	1	---2-1-	1	G87 G63 G57	G57 G8
+prose	window	1	1	---2-11	3	G87 G63	G57 G8
+prose	window	1	1	---2-12	2	G87 G63	G64 G75
+prose	window	1	1	--1---2	11	G296 G87	G75 G3
+prose	window	1	1	--1-2--	1	G8 G8	G3 G87 G64
+prose	window	1	1	--1-2-2	3	G87 G64	G75 G3
+prose	window	1	1	--2---1	11	G3 G57	G87 G3
+prose	window	1	1	--2-1--	1	G3 G87 G64	G8 G8
+prose	window	1	1	--2-1-1	3	G3 G87	G8 G8
+prose	window	1	1	-1----2	10	G63 G57	G87 G3
+prose	window	1	1	-1---2-	9	G57 G54 G57	G87 G64
+prose	window	1	1	-1-2---	4	G8 G9	G57 G8 G8
+prose	window	1	1	-11---2	2	G8 G8	G87 G3
+prose	window	1	1	-12----	9	G64 G57	G87 G3
+prose	window	1	1	-12---1	2	G57 G54	G8 G8
+prose	window	1	1	-12---2	10	G57 G8	G87 G3
+prose	window	1	1	-12--22	1	G57 G54	G87 G64
+prose	window	1	1	-122---	1	G8 G9	G8 G8
+prose	window	1	1	-2----1	10	G57 G8 G8	G9 G57
+prose	window	1	1	-2---1-	9	G87 G64	G57 G54 G57
+prose	window	1	1	-2-1---	4	G57 G8	G87 G64 G57
+prose	window	1	1	-21----	9	G8 G8	G57 G8
+prose	window	1	1	-21---1	10	G87 G3	G57 G8
+prose	window	1	1	-21---2	2	G8 G8	G57 G54
+prose	window	1	1	-21--11	1	G87 G64	G57 G54
+prose	window	1	1	-211---	1	G8 G8	G8 G9
+prose	window	1	1	-22---1	2	G87 G3	G8 G8
+prose	window	1	1	1--1121	1	G64 G75	G57 G8
+prose	window	1	1	1--2---	32	G87 G64	G75 G64
+prose	window	1	1	1--2--1	1	G296 G87	G64 G75
+prose	window	1	1	1--2-1-	2	G87 G64	G64 G75
+prose	window	1	1	1--2-2-	1	G57 G64	G64 G75
+prose	window	1	1	1--2212	1	G63 G57	G64 G75
+prose	window	1	1	1-2----	12	G87 G64	G296 G296
+prose	window	1	1	11-2---	13	G63 G57	G87 G296
+prose	window	1	1	11-21-1	2	G63 G57	G8 G8
+prose	window	1	1	11-2111	1	G63 G57	G8 G9
+prose	window	1	1	1122---	1	G64 G57	G8 G8
+prose	window	1	1	12-----	14	G57 G64 G57	G57 G8
+prose	window	1	1	12-2---	10	G63 G57	G64 G57
+prose	window	1	1	12-2-1-	1	G57 G64	G8 G9
+prose	window	1	1	12-2-2-	1	G57 G64	G57 G8
+prose	window	1	1	1211---	2	G87 G64	G64 G57
+prose	window	1	1	2--1---	32	G64 G75	G296 G87 G64
+prose	window	1	1	2--1--2	1	G64 G75	G296 G87
+prose	window	1	1	2--1-1-	1	G64 G75	G57 G64
+prose	window	1	1	2--1-2-	2	G64 G75	G87 G64
+prose	window	1	1	2--1121	1	G64 G75	G63 G57
+prose	window	1	1	2--2212	1	G57 G8	G64 G75
+prose	window	1	1	2-1----	12	G296 G296	G87 G64
+prose	window	1	1	21-----	14	G87 G296	G64 G57 G64
+prose	window	1	1	21-1---	10	G64 G57	G63 G57
+prose	window	1	1	21-1-1-	1	G57 G8	G57 G64
+prose	window	1	1	21-1-2-	1	G8 G9	G57 G64
+prose	window	1	1	2122---	2	G64 G57	G87 G64
+prose	window	1	1	22-1---	13	G87 G296	G63 G57
+prose	window	1	1	22-12-2	2	G8 G8	G63 G57
+prose	window	1	1	22-1222	1	G8 G9	G63 G57
+prose	window	1	1	2211---	1	G8 G8	G64 G57
+prose	window	0	0	-----12	2	G57 G54	G64 G75
+prose	window	0	0	-----21	2	G64 G75	G57 G54
+prose	window	0	0	----1-2	1	G3 G87	G64 G75
+prose	window	0	0	----12-	3	G64 G75	G2 G87
+prose	window	0	0	----2-1	1	G64 G75	G3 G87
+prose	window	0	0	----21-	3	G2 G87	G64 G75
+prose	window	0	0	---1-2-	8	G87 G7	G57 G8
+prose	window	0	0	---1-21	1	G64 G75	G87 G63
+prose	window	0	0	---2-1-	8	G63 G57	G57 G8
+prose	window	0	0	---2-12	1	G87 G63	G64 G75
+prose	window	0	0	--1---2	8	G296 G87	G75 G3
+prose	window	0	0	--1-2-2	1	G87 G64	G75 G3
+prose	window	0	0	--2---1	8	G75 G3	G296 G87
+prose	window	0	0	--2-1-1	1	G75 G3	G87 G64
+prose	window	0	0	-1----2	3	G63 G13	G87 G3
+prose	window	0	0	-1---2-	5	G57 G54 G57	G87 G64
+prose	window	0	0	-12----	1	G64 G13	G87 G3
+prose	window	0	0	-12---1	1	G57 G54	G87 G3
+prose	window	0	0	-12--22	1	G57 G54	G87 G64
+prose	window	0	0	-2----1	3	G87 G3	G63 G13
+prose	window	0	0	-2---1-	5	G87 G64	G57 G54 G57
+prose	window	0	0	-21----	1	G87 G3	G64 G13
+prose	window	0	0	-21---2	1	G87 G3	G57 G54
+prose	window	0	0	-21--11	1	G87 G64	G57 G54
+prose	window	0	0	1--1-2-	3	G87 G7	G87 G64
+prose	window	0	0	1--2---	18	G87 G64	G75 G64
+prose	window	0	0	1--2--1	1	G296 G87	G64 G75
+prose	window	0	0	1--2-1-	2	G87 G64	G64 G75
+prose	window	0	0	1--2-2-	1	G57 G64	G64 G75
+prose	window	0	0	1-2----	2	G87 G64	G296 G296
+prose	window	0	0	11-2---	1	G57 G64	G87 G296
+prose	window	0	0	12-----	4	G87 G64	G64 G57
+prose	window	0	0	12-2---	1	G87 G296	G64 G13
+prose	window	0	0	2--1---	18	G64 G75	G296 G87 G64
+prose	window	0	0	2--1--2	1	G64 G75	G296 G87
+prose	window	0	0	2--1-1-	1	G64 G75	G57 G64
+prose	window	0	0	2--1-2-	2	G64 G75	G87 G64
+prose	window	0	0	2--2-1-	3	G87 G64	G87 G7
+prose	window	0	0	2-1----	2	G296 G296	G87 G64
+prose	window	0	0	21-----	4	G64 G57	G87 G64
+prose	window	0	0	21-1---	1	G64 G13	G87 G296
+prose	window	0	0	22-1---	1	G87 G296	G57 G64
+prose	window	0	1	-----12	2	G57 G54	G64 G75
+prose	window	0	1	-----21	2	G64 G75	G57 G54
+prose	window	0	1	----1-2	1	G3 G87	G64 G75
+prose	window	0	1	----12-	8	G63 G57	G2 G87
+prose	window	0	1	----2-1	1	G64 G75	G3 G87
+prose	window	0	1	----21-	8	G57 G8	G75 G63
+prose	window	0	1	---1--2	6	G57 G8 G8	G87 G63
+prose	window	0	1	---1-2-	3	G87 G7	G87 G63
+prose	window	0	1	---1-21	2	G64 G75	G87 G63
+prose	window	0	1	---1-22	3	G57 G8	G87 G63
+prose	window	0	1	---2--1	6	G87 G63	G57 G8 G8
+prose	window	0	1	---2-1-	3	G87 G63	G87 G7
+prose	window	0	1	---2-11	3	G87 G63	G57 G8
+prose	window	0	1	---2-12	2	G87 G63	G64 G75
+prose	window	0	1	--1---2	17	G296 G87	G75 G3
+prose	window	0	1	--1-2--	3	G8 G8	G3 G87 G64
+prose	window	0	1	--1-2-2	7	G87 G64	G75 G3
+prose	window	0	1	--12---	1	G8 G8 G9	G57 G8 G8
+prose	window	0	1	--2---1	17	G3 G57	G87 G3
+prose	window	0	1	--2-1--	3	G3 G87 G64	G8 G8
+prose	window	0	1	--2-1-1	7	G3 G87	G8 G8
+prose	window	0	1	--21---	1	G57 G8 G8	G8 G8 G9
+prose	window	0	1	-1----2	10	G63 G57	G87 G3
+prose	window	0	1	-1---2-	9	G57 G54 G57	G87 G64
+prose	window	0	1	-1-2---	4	G8 G9	G8 G8
+prose	window	0	1	-11---2	6	G8 G8	G87 G3
+prose	window	0	1	-112---	1	G8 G9	G57 G8 G8
+prose	window	0	1	-12----	19	G64 G57	G87 G3
+prose	window	0	1	-12---1	3	G57 G54	G8 G8
+prose	window	0	1	-12---2	6	G57 G8	G87 G3
+prose	window	0	1	-12--11	1	G57 G54	G8 G9
+prose	window	0	1	-12--22	1	G57 G54	G87 G64
+prose	window	0	1	-121---	1	G57 G8	G8 G8 G9
+prose	window	0	1	-2----1	10	G57 G8 G8	G9 G57
+prose	window	0	1	-2---1-	9	G87 G64	G57 G54 G57
+prose	window	0	1	-2-1---	4	G57 G8	G87 G64 G57
+prose	window	0	1	-21----	19	G8 G8	G57 G8
+prose	window	0	1	-21---1	6	G87 G3	G57 G8
+prose	window	0	1	-21---2	3	G8 G8	G57 G54
+prose	window	0	1	-21--11	1	G87 G64	G57 G54
+prose	window	0	1	-21--22	1	G8 G9	G57 G54
+prose	window	0	1	-212---	1	G8 G8 G9	G57 G8
+prose	window	0	1	-22---1	6	G87 G3	G8 G8
+prose	window	0	1	-221---	1	G57 G8 G8	G8 G9
+prose	window	0	1	1--1-2-	4	G87 G7	G87 G64
+prose	window	0	1	1--1121	1	G64 G75	G57 G8
+prose	window	0	1	1--2---	32	G87 G64	G75 G64
+prose	window	0	1	1--2--1	1	G296 G87	G64 G75
+prose	window	0	1	1--2-1-	2	G87 G64	G64 G75
+prose	window	0	1	1--2-2-	1	G57 G64	G64 G75
+prose	window	0	1	1--2212	1	G63 G57	G64 G75
+prose	window	0	1	1-2----	13	G87 G64	G296 G296
+prose	window	0	1	1-21111	1	G57 G8	G8 G9
+prose	window	0	1	11-2---	13	G63 G57	G87 G296
+prose	window	0	1	11-21-1	2	G63 G57	G8 G8
+prose	window	0	1	11-2111	1	G63 G57	G8 G9
+prose	window	0	1	112----	8	G64 G57	G8 G9 G87
+prose	window	0	1	1121---	2	G64 G57	G8 G8 G9
+prose	window	0	1	1122---	1	G64 G57	G8 G8
+prose	window	0	1	12-----	14	G57 G64 G57	G57 G8
+prose	window	0	1	12-2---	10	G63 G57	G64 G57
+prose	window	0	1	12-2-1-	1	G57 G64	G8 G9
+prose	window	0	1	12-2-2-	1	G57 G64	G57 G8
+prose	window	0	1	1211---	1	G87 G64	G64 G57
+prose	window	0	1	1221---	1	G64 G57 G8	G8 G9
+prose	window	0	1	2--1---	32	G64 G75	G296 G87 G64
+prose	window	0	1	2--1--2	1	G64 G75	G296 G87
+prose	window	0	1	2--1-1-	1	G64 G75	G57 G64
+prose	window	0	1	2--1-2-	2	G64 G75	G87 G64
+prose	window	0	1	2--1121	1	G64 G75	G63 G57
+prose	window	0	1	2--2-1-	4	G87 G64	G87 G7
+prose	window	0	1	2--2212	1	G57 G8	G64 G75
+prose	window	0	1	2-1----	13	G296 G296	G87 G64
+prose	window	0	1	2-12222	1	G8 G9	G57 G8
+prose	window	0	1	21-----	14	G87 G296	G64 G57 G64
+prose	window	0	1	21-1---	10	G64 G57	G63 G57
+prose	window	0	1	21-1-1-	1	G57 G8	G57 G64
+prose	window	0	1	21-1-2-	1	G8 G9	G57 G64
+prose	window	0	1	2112---	1	G8 G9	G64 G57 G8
+prose	window	0	1	2122---	1	G64 G57	G87 G64
+prose	window	0	1	22-1---	13	G87 G296	G63 G57
+prose	window	0	1	22-12-2	2	G8 G8	G63 G57
+prose	window	0	1	22-1222	1	G8 G9	G63 G57
+prose	window	0	1	221----	8	G8 G9 G87	G64 G57
+prose	window	0	1	2211---	1	G8 G8	G64 G57
+prose	window	0	1	2212---	2	G8 G8 G9	G64 G57
+prose	one	1	0	---1-2-	3	G57	G2
+prose	one	1	0	---112-	1	G75	G2
+prose	one	1	0	---12--	2	G2	G13.2
+prose	one	1	0	---121-	1	G2	G63
+prose	one	1	0	---2-1-	3	G63	G8
+prose	one	1	0	---21--	2	G13.2	G2
+prose	one	1	0	---212-	1	G63	G2
+prose	one	1	0	---221-	1	G2	G75
+prose	one	1	0	--1--2-	1	G8	G54
+prose	one	1	0	--1--21	1	G75	G54
+prose	one	1	0	--12-1-	1	G8	G75
+prose	one	1	0	--12-2-	1	G8	G57
+prose	one	1	0	--122-2	1	G3	G75
+prose	one	1	0	--2--1-	1	G54	G8
+prose	one	1	0	--2--12	1	G54	G75
+prose	one	1	0	--21-1-	1	G57	G8
+prose	one	1	0	--21-2-	1	G75	G8
+prose	one	1	0	--211-1	1	G75	G3
+prose	one	1	0	-1---21	1	G54	G63
+prose	one	1	0	-1-12-2	1	G63	G3
+prose	one	1	0	-1112-2	2	G87	G3
+prose	one	1	0	-12---2	2	G54	G296
+prose	one	1	0	-12--22	1	G54	G87
+prose	one	1	0	-121--2	1	G57	G3
+prose	one	1	0	-1212-2	1	G13.2	G3
+prose	one	1	0	-122--1	1	G3	G296
+prose	one	1	0	-2---12	1	G63	G54
+prose	one	1	0	-2-21-1	1	G3	G63
+prose	one	1	0	-21---1	2	G296	G54
+prose	one	1	0	-21--11	1	G87	G54
+prose	one	1	0	-211--2	1	G296	G3
+prose	one	1	0	-212--1	1	G3	G57
+prose	one	1	0	-2121-1	1	G3	G13.2
+prose	one	1	0	-2221-1	2	G3	G87
+prose	one	1	0	1--2212	1	G63	G75
+prose	one	1	0	1-11212	1	G87	G75
+prose	one	1	0	1-12--2	1	G296	G75
+prose	one	1	0	1-12212	1	G64	G75
+prose	one	1	0	1-22-12	1	G57	G75
+prose	one	1	0	1121--2	2	G87	G296
+prose	one	1	0	12-1--1	1	G296	G63
+prose	one	1	0	12-2-12	1	G63	G57
+prose	one	1	0	1211--1	2	G296	G57
+prose	one	1	0	1211-11	1	G87	G57
+prose	one	1	0	1211111	1	G87	G64
+prose	one	1	0	2--1121	1	G75	G63
+prose	one	1	0	2-11-21	1	G75	G57
+prose	one	1	0	2-21--1	1	G75	G296
+prose	one	1	0	2-21121	1	G75	G64
+prose	one	1	0	2-22121	1	G75	G87
+prose	one	1	0	21-1-21	1	G57	G63
+prose	one	1	0	21-2--2	1	G63	G296
+prose	one	1	0	2122--2	2	G57	G296
+prose	one	1	0	2122-22	1	G57	G87
+prose	one	1	0	2122222	1	G64	G87
+prose	one	1	0	2212--1	2	G296	G87
+prose	one	1	1	---112-	3	G57	G2
+prose	one	1	1	---12--	1	G2	G3
+prose	one	1	1	---121-	2	G2	G63
+prose	one	1	1	---21--	1	G3	G2
+prose	one	1	1	---212-	2	G63	G2
+prose	one	1	1	---221-	3	G2	G57
+prose	one	1	1	--1--21	1	G75	G54
+prose	one	1	1	--122-2	1	G3	G75
+prose	one	1	1	--2--12	1	G54	G75
+prose	one	1	1	--211-1	1	G75	G3
+prose	one	1	1	-1---21	1	G54	G63
+prose	one	1	1	-1-12-2	1	G63	G3
+prose	one	1	1	-1112-2	3	G87	G3
+prose	one	1	1	-12---2	2	G54	G296
+prose	one	1	1	-12--11	1	G54	G8
+prose	one	1	1	-12--22	1	G54	G87
+prose	one	1	1	-1212-2	2	G57	G3
+prose	one	1	1	-122--1	1	G3	G296
+prose	one	1	1	-2---12	1	G63	G54
+prose	one	1	1	-2-21-1	1	G3	G63
+prose	one	1	1	-21---1	2	G296	G54
+prose	one	1	1	-21--11	1	G87	G54
+prose	one	1	1	-21--22	1	G8	G54
+prose	one	1	1	-211--2	1	G296	G3
+prose	one	1	1	-2121-1	2	G3	G57
+prose	one	1	1	-2221-1	3	G3	G87
+prose	one	1	1	1--2212	1	G63	G75
+prose	one	1	1	1-11212	1	G87	G75
+prose	one	1	1	1-12--2	1	G296	G75
+prose	one	1	1	1-12212	1	G64	G75
+prose	one	1	1	1-21121	1	G75	G8
+prose	one	1	1	1-22212	1	G57	G75
+prose	one	1	1	11-2111	1	G63	G8
+prose	one	1	1	1121--2	2	G87	G296
+prose	one	1	1	1121111	1	G57	G8
+prose	one	1	1	12-1--1	1	G296	G63
+prose	one	1	1	12-2112	1	G63	G57
+prose	one	1	1	1211--1	3	G296	G57
+prose	one	1	1	1211111	2	G87	G64
+prose	one	1	1	2--1121	1	G75	G63
+prose	one	1	1	2-11121	1	G75	G57
+prose	one	1	1	2-12212	1	G8	G75
+prose	one	1	1	2-21--1	1	G75	G296
+prose	one	1	1	2-21121	1	G75	G64
+prose	one	1	1	2-22121	1	G75	G87
+prose	one	1	1	21-1221	1	G57	G63
+prose	one	1	1	21-2--2	1	G63	G296
+prose	one	1	1	2122--2	3	G57	G296
+prose	one	1	1	2122222	2	G64	G87
+prose	one	1	1	22-1222	1	G8	G63
+prose	one	1	1	2212--1	2	G296	G87
+prose	one	1	1	2212222	1	G8	G57
+prose	one	0	0	---1-2-	5	G7	G8
+prose	one	0	0	---112-	1	G75	G2
+prose	one	0	0	---12--	1	G2	G3
+prose	one	0	0	---121-	2	G2	G63
+prose	one	0	0	---2-1-	5	G63	G8
+prose	one	0	0	---21--	1	G3	G2
+prose	one	0	0	---212-	2	G63	G2
+prose	one	0	0	---221-	1	G2	G75
+prose	one	0	0	--1--2-	1	G8	G54
+prose	one	0	0	--1--21	1	G75	G54
+prose	one	0	0	--12-1-	1	G8	G75
+prose	one	0	0	--12-2-	1	G8	G57
+prose	one	0	0	--122-2	1	G3	G75
+prose	one	0	0	--2--1-	1	G54	G8
+prose	one	0	0	--2--12	1	G54	G75
+prose	one	0	0	--21-1-	1	G57	G8
+prose	one	0	0	--21-2-	1	G75	G8
+prose	one	0	0	--211-1	1	G75	G3
+prose	one	0	0	-1---21	1	G54	G63
+prose	one	0	0	-1-12-2	1	G63	G3
+prose	one	0	0	-1112-2	2	G87	G3
+prose	one	0	0	-12---2	2	G54	G296
+prose	one	0	0	-12--22	1	G54	G87
+prose	one	0	0	-121--2	1	G57	G3
+prose	one	0	0	-1212-2	1	G13	G3
+prose	one	0	0	-122--1	1	G3	G296
+prose	one	0	0	-2---12	1	G63	G54
+prose	one	0	0	-2-21-1	1	G3	G63
+prose	one	0	0	-21---1	2	G296	G54
+prose	one	0	0	-21--11	1	G87	G54
+prose	one	0	0	-211--2	1	G296	G3
+prose	one	0	0	-212--1	1	G3	G57
+prose	one	0	0	-2121-1	1	G3	G13
+prose	one	0	0	-2221-1	2	G3	G87
+prose	one	0	0	1--1-2-	4	G7	G64
+prose	one	0	0	1--2212	1	G63	G75
+prose	one	0	0	1-11212	1	G87	G75
+prose	one	0	0	1-12--2	1	G296	G75
+prose	one	0	0	1-12212	1	G64	G75
+prose	one	0	0	1-22-12	1	G57	G75
+prose	one	0	0	1121--2	2	G87	G296
+prose	one	0	0	12-1--1	1	G296	G63
+prose	one	0	0	12-2-12	1	G63	G57
+prose	one	0	0	1211--1	2	G296	G57
+prose	one	0	0	1211-11	1	G87	G57
+prose	one	0	0	1211111	1	G87	G64
+prose	one	0	0	2--1121	1	G75	G63
+prose	one	0	0	2--2-1-	4	G64	G7
+prose	one	0	0	2-11-21	1	G75	G57
+prose	one	0	0	2-21--1	1	G75	G296
+prose	one	0	0	2-21121	1	G75	G64
+prose	one	0	0	2-22121	1	G75	G87
+prose	one	0	0	21-1-21	1	G57	G63
+prose	one	0	0	21-2--2	1	G63	G296
+prose	one	0	0	2122--2	2	G57	G296
+prose	one	0	0	2122-22	1	G57	G87
+prose	one	0	0	2122222	1	G64	G87
+prose	one	0	0	2212--1	2	G296	G87
+prose	one	0	1	---1-2-	1	G7	G2
+prose	one	0	1	---112-	3	G57	G2
+prose	one	0	1	---12--	1	G2	G3
+prose	one	0	1	---121-	2	G2	G63
+prose	one	0	1	---2-1-	1	G2	G7
+prose	one	0	1	---21--	1	G3	G2
+prose	one	0	1	---212-	2	G63	G2
+prose	one	0	1	---221-	3	G2	G57
+prose	one	0	1	--1--21	1	G75	G54
+prose	one	0	1	--122-2	1	G3	G75
+prose	one	0	1	--2--12	1	G54	G75
+prose	one	0	1	--211-1	1	G75	G3
+prose	one	0	1	-1---21	1	G54	G63
+prose	one	0	1	-1-12-2	1	G63	G3
+prose	one	0	1	-1112-2	4	G87	G3
+prose	one	0	1	-12---2	2	G54	G296
+prose	one	0	1	-12--11	2	G54	G8
+prose	one	0	1	-12--22	1	G54	G87
+prose	one	0	1	-1212-2	1	G57	G3
+prose	one	0	1	-122--1	1	G3	G296
+prose	one	0	1	-2---12	1	G63	G54
+prose	one	0	1	-2-21-1	1	G3	G63
+prose	one	0	1	-21---1	2	G296	G54
+prose	one	0	1	-21--11	1	G87	G54
+prose	one	0	1	-21--22	2	G8	G54
+prose	one	0	1	-211--2	1	G296	G3
+prose	one	0	1	-2121-1	1	G3	G57
+prose	one	0	1	-2221-1	4	G3	G87
+prose	one	0	1	1--1-2-	5	G7	G64
+prose	one	0	1	1--2212	1	G63	G75
+prose	one	0	1	1-11212	1	G87	G75
+prose	one	0	1	1-12--2	1	G296	G75
+prose	one	0	1	1-12212	1	G64	G75
+prose	one	0	1	1-21111	1	G75	G9
+prose	one	0	1	1-21121	1	G75	G8
+prose	one	0	1	1-22212	1	G57	G75
+prose	one	0	1	11-2111	1	G63	G8
+prose	one	0	1	1121--2	2	G87	G296
+prose	one	0	1	1121111	2	G57	G8
+prose	one	0	1	12-1--1	1	G296	G63
+prose	one	0	1	12-2112	1	G63	G57
+prose	one	0	1	1211--1	3	G296	G57
+prose	one	0	1	1211111	2	G87	G64
+prose	one	0	1	2--1121	1	G75	G63
+prose	one	0	1	2--2-1-	5	G64	G7
+prose	one	0	1	2-11121	1	G75	G57
+prose	one	0	1	2-12212	1	G8	G75
+prose	one	0	1	2-12222	1	G9	G75
+prose	one	0	1	2-21--1	1	G75	G296
+prose	one	0	1	2-21121	1	G75	G64
+prose	one	0	1	2-22121	1	G75	G87
+prose	one	0	1	21-1221	1	G57	G63
+prose	one	0	1	21-2--2	1	G63	G296
+prose	one	0	1	2122--2	3	G57	G296
+prose	one	0	1	2122222	2	G64	G87
+prose	one	0	1	22-1222	1	G8	G63
+prose	one	0	1	2212--1	2	G296	G87
+prose	one	0	1	2212222	2	G8	G57
+captions	window	1	1	12-----	1	G64 G57	G87 G64
+captions	window	1	1	21-----	1	G87 G64	G64 G57
+captions	window	0	1	12-----	1	G64 G57	G87 G64
+captions	window	0	1	21-----	1	G87 G64	G64 G57
+captions	one	1	0	---12--	1	G75	G7a
+captions	one	1	0	---21--	1	G7a	G75
+captions	one	1	0	--1--22	1	G3	G87
+captions	one	1	0	--2--11	1	G87	G3
+captions	one	1	0	-1--2--	2	G64	G7a
+captions	one	1	0	-2--1--	2	G87	G7a
+captions	one	1	0	1-2-1--	1	G87	G75
+captions	one	1	0	11---2-	1	G64	G57
+captions	one	1	0	11---22	1	G57	G87
+captions	one	1	0	11--22-	1	G64	G87
+captions	one	1	0	2-1-2--	1	G75	G87
+captions	one	1	0	22---1-	1	G57	G64
+captions	one	1	0	22---11	1	G87	G57
+captions	one	1	0	22--11-	1	G87	G64
+captions	one	1	1	---12--	1	G75	G7a
+captions	one	1	1	---21--	1	G7a	G75
+captions	one	1	1	--1--22	1	G3	G87
+captions	one	1	1	--2--11	1	G87	G3
+captions	one	1	1	-1--2--	2	G64	G7a
+captions	one	1	1	-2--1--	2	G87	G7a
+captions	one	1	1	1-2-1--	1	G87	G75
+captions	one	1	1	1-22---	1	G57	G75
+captions	one	1	1	11---2-	1	G64	G57
+captions	one	1	1	11--22-	1	G64	G87
+captions	one	1	1	112--22	1	G57	G87
+captions	one	1	1	2-1-2--	1	G75	G87
+captions	one	1	1	2-11---	1	G75	G57
+captions	one	1	1	22---1-	1	G57	G64
+captions	one	1	1	22--11-	1	G87	G64
+captions	one	1	1	221--11	1	G87	G57
+captions	one	0	0	---12--	1	G75	G7
+captions	one	0	0	---21--	1	G7	G75
+captions	one	0	0	--1--22	1	G3	G87
+captions	one	0	0	--2--11	1	G87	G3
+captions	one	0	0	-1----2	1	G57	G13
+captions	one	0	0	-1--2--	2	G64	G7
+captions	one	0	0	-2----1	1	G13	G57
+captions	one	0	0	-2--1--	2	G87	G7
+captions	one	0	0	1-2-1--	1	G87	G75
+captions	one	0	0	11---2-	1	G64	G57
+captions	one	0	0	11---22	1	G57	G87
+captions	one	0	0	11--22-	1	G64	G87
+captions	one	0	0	2-1-2--	1	G75	G87
+captions	one	0	0	22---1-	1	G57	G64
+captions	one	0	0	22---11	1	G87	G57
+captions	one	0	0	22--11-	1	G87	G64
+captions	one	0	1	---12--	1	G75	G7
+captions	one	0	1	---21--	1	G7	G75
+captions	one	0	1	--1--22	1	G3	G87
+captions	one	0	1	--2--11	1	G87	G3
+captions	one	0	1	-1--2--	2	G64	G7
+captions	one	0	1	-2--1--	2	G87	G7
+captions	one	0	1	1-2-1--	1	G87	G75
+captions	one	0	1	1-22---	1	G57	G75
+captions	one	0	1	11---2-	1	G64	G57
+captions	one	0	1	11--22-	1	G64	G87
+captions	one	0	1	112--22	1	G57	G87
+captions	one	0	1	2-1-2--	1	G75	G87
+captions	one	0	1	2-11---	1	G75	G57
+captions	one	0	1	22---1-	1	G57	G64
+captions	one	0	1	22--11-	1	G87	G64
+captions	one	0	1	221--11	1	G87	G57
+inside	one	1	0	----12-	1	G57	G75
+inside	one	1	0	----21-	1	G75	G57
+inside	one	1	0	---12--	1	G64	G54
+inside	one	1	0	---21--	1	G54	G64
+inside	one	1	0	--1-2--	2	G75	G87
+inside	one	1	0	--1-21-	1	G75	G64
+inside	one	1	0	--2-1--	2	G87	G75
+inside	one	1	0	--2-12-	1	G64	G75
+inside	one	1	0	1-211-2	1	G87	G3
+inside	one	1	0	12--11-	1	G57	G64
+inside	one	1	0	2-122-1	1	G3	G87
+inside	one	1	0	21--22-	1	G64	G57
+inside	one	1	1	----12-	1	G57	G75
+inside	one	1	1	----21-	1	G75	G57
+inside	one	1	1	---12--	1	G64	G54
+inside	one	1	1	---21--	1	G54	G64
+inside	one	1	1	--1-2--	2	G75	G87
+inside	one	1	1	--1-21-	1	G75	G64
+inside	one	1	1	--2-1--	2	G87	G75
+inside	one	1	1	--2-12-	1	G64	G75
+inside	one	1	1	1-211-2	1	G87	G3
+inside	one	1	1	12--112	1	G57	G64
+inside	one	1	1	2-122-1	1	G3	G87
+inside	one	1	1	21--221	1	G64	G57
+inside	one	0	0	----12-	1	G57	G75
+inside	one	0	0	----21-	1	G75	G57
+inside	one	0	0	---12--	1	G64	G54
+inside	one	0	0	---21--	1	G54	G64
+inside	one	0	0	--1-2--	2	G75	G87
+inside	one	0	0	--1-21-	1	G75	G64
+inside	one	0	0	--2-1--	2	G87	G75
+inside	one	0	0	--2-12-	1	G64	G75
+inside	one	0	0	1-211-2	1	G87	G3
+inside	one	0	0	12--11-	1	G57	G64
+inside	one	0	0	2-122-1	1	G3	G87
+inside	one	0	0	21--22-	1	G64	G57
+inside	one	0	1	----12-	1	G57	G75
+inside	one	0	1	----21-	1	G75	G57
+inside	one	0	1	---12--	1	G64	G54
+inside	one	0	1	---21--	1	G54	G64
+inside	one	0	1	--1-2--	2	G75	G87
+inside	one	0	1	--1-21-	1	G75	G64
+inside	one	0	1	--2-1--	2	G87	G75
+inside	one	0	1	--2-12-	1	G64	G75
+inside	one	0	1	1-211-2	1	G87	G3
+inside	one	0	1	12--112	1	G57	G64
+inside	one	0	1	2-122-1	1	G3	G87
+inside	one	0	1	21--221	1	G64	G57
+combined	window	1	0	-----12	3	G13.1 G57	G3 G57
+combined	window	1	0	-----21	3	G57 G54	G87 G63
+combined	window	1	0	----1-2	6	G3 G87 G64	G87 G3
+combined	window	1	0	----12-	3	G64 G64	G87 G3 G57
+combined	window	1	0	----2-1	6	G87 G3	G3 G87 G64
+combined	window	1	0	----21-	3	G57 G54	G75 G63
+combined	window	1	0	---1--2	2	G64 G13.2	G87 G63
+combined	window	1	0	---1-12	1	G87 G63	G87 G3
+combined	window	1	0	---1-2-	5	G64 G75	G57 G8
+combined	window	1	0	---1-21	1	G64 G75	G87 G63
+combined	window	1	0	---12--	5	G87 G7a	G64 G87
+combined	window	1	0	---2--1	2	G3 G87	G87 G63
+combined	window	1	0	---2-1-	5	G63 G57	G57 G8
+combined	window	1	0	---2-12	1	G87 G63	G64 G75
+combined	window	1	0	---2-21	1	G87 G3	G87 G63
+combined	window	1	0	---21--	5	G64 G87	G87 G7a
+combined	window	1	0	--1---2	22	G296 G87	G75 G3
+combined	window	1	0	--1-1-2	6	G64 G64	G3 G57 G54
+combined	window	1	0	--1-122	1	G64 G64	G3 G57
+combined	window	1	0	--1-2--	20	G64 G64	G3 G87 G64
+combined	window	1	0	--1-2-2	14	G87 G64	G75 G3
+combined	window	1	0	--1-21-	1	G2 G87	G64 G75
+combined	window	1	0	--1-212	1	G57 G54	G64 G75
+combined	window	1	0	--1-22-	1	G3 G57	G2 G87
+combined	window	1	0	--1-222	2	G64 G64	G64 G75
+combined	window	1	0	--12---	7	G8 G8	G64 G75
+combined	window	1	0	--12--1	1	G3 G87 G64	G64 G13.2
+combined	window	1	0	--12--2	2	G3 G87 G64	G64 G75
+combined	window	1	0	--2---1	22	G64 G75	G75 G3 G57
+combined	window	1	0	--2-1--	20	G64 G75	G3 G57 G54 G64
+combined	window	1	0	--2-1-1	14	G64 G75	G3 G57 G54
+combined	window	1	0	--2-11-	1	G2 G87	G3 G57
+combined	window	1	0	--2-111	2	G64 G75	G64 G64
+combined	window	1	0	--2-12-	1	G64 G75	G2 G87
+combined	window	1	0	--2-121	1	G64 G75	G57 G54
+combined	window	1	0	--2-2-1	6	G57 G54	G3 G87 G64
+combined	window	1	0	--2-211	1	G3 G57	G64 G64
+combined	window	1	0	--21---	7	G64 G75	G8 G8
+combined	window	1	0	--21--1	2	G64 G75	G3 G87 G64
+combined	window	1	0	--21--2	1	G64 G13.2	G3 G87 G64
+combined	window	1	0	-1----2	8	G64 G13.2	G87 G3 G13.1
+combined	window	1	0	-1---12	1	G13.1 G57	G87 G3
+combined	window	1	0	-1---2-	21	G57 G64	G2 G87
+combined	window	1	0	-1--2--	2	G57 G54	G64 G87
+combined	window	1	0	-1-2---	3	G64 G87	G296 G87
+combined	window	1	0	-11-2--	5	G64 G64	G2 G87 G64
+combined	window	1	0	-11-22-	3	G64 G64	G2 G87
+combined	window	1	0	-12----	3	G64 G13.2	G296 G87 G64 G64
+combined	window	1	0	-12---2	2	G57 G54	G296 G87
+combined	window	1	0	-12-2-1	1	G57 G54	G87 G64 G64
+combined	window	1	0	-12-211	2	G57 G54	G64 G64
+combined	window	1	0	-12-222	1	G57 G54	G87 G64
+combined	window	1	0	-2----1	8	G296 G87	G13.1 G57
+combined	window	1	0	-2---1-	21	G87 G64	G57 G54 G57
+combined	window	1	0	-2---21	1	G87 G3	G13.1 G57
+combined	window	1	0	-2--1--	2	G64 G87	G57 G54
+combined	window	1	0	-2-1---	3	G296 G87	G64 G87
+combined	window	1	0	-21----	3	G296 G87 G64 G64	G64 G13.2
+combined	window	1	0	-21---1	2	G296 G87	G57 G54
+combined	window	1	0	-21-1-2	1	G87 G64 G64	G57 G54
+combined	window	1	0	-21-111	1	G87 G64	G57 G54
+combined	window	1	0	-21-122	2	G64 G64	G57 G54
+combined	window	1	0	-22-1--	5	G2 G87	G87 G64 G64
+combined	window	1	0	-22-11-	3	G2 G87	G64 G64
+combined	window	1	0	1----2-	3	G64 G57	G64 G75
+combined	window	1	0	1---2--	4	G64 G64 G75	G87 G64 G75
+combined	window	1	0	1--1-2-	1	G63 G57 G64	G87 G3
+combined	window	1	0	1--12--	4	G87 G7a	G87 G64
+combined	window	1	0	1--2---	21	G87 G64	G75 G64
+combined	window	1	0	1--2-1-	1	G63 G57	G64 G75
+combined	window	1	0	1--2-2-	2	G63 G57 G64	G64 G75
+combined	window	1	0	1-1-2-2	4	G64 G64	G87 G64 G75
+combined	window	1	0	1-12---	1	G296 G87 G64	G64 G75
+combined	window	1	0	1-12--1	1	G296 G87	G64 G75
+combined	window	1	0	1-12--2	1	G64 G13.2	G87 G64 G75
+combined	window	1	0	1-12-1-	1	G87 G64	G64 G75
+combined	window	1	0	1-2----	9	G87 G64	G296 G296
+combined	window	1	0	1-2-1-1	1	G64 G75	G87 G64 G64
+combined	window	1	0	1-21---	3	G64 G75	G87 G3 G87
+combined	window	1	0	1-21--1	2	G64 G75	G64 G13.2
+combined	window	1	0	1-21--2	1	G64 G13.2	G3 G87
+combined	window	1	0	1-211-1	1	G87 G64 G75	G87 G3
+combined	window	1	0	1-21111	1	G64 G75	G87 G3
+combined	window	1	0	1-212-1	1	G64 G75	G3 G87
+combined	window	1	0	11---2-	1	G64 G57	G87 G3
+combined	window	1	0	11-2---	1	G57 G64	G87 G296
+combined	window	1	0	112----	1	G64 G13.2	G87 G64 G64
+combined	window	1	0	1121--2	1	G64 G13.2	G87 G3
+combined	window	1	0	12-----	17	G296 G87	G64 G57
+combined	window	1	0	12---1-	1	G87 G64	G64 G57
+combined	window	1	0	12---2-	1	G64 G57 G64	G87 G3
+combined	window	1	0	12-1---	5	G296 G87	G57 G64
+combined	window	1	0	12-2---	1	G87 G296	G64 G13.2
+combined	window	1	0	121----	1	G64 G64	G64 G13.2
+combined	window	1	0	121-1-2	1	G87 G64 G64	G87 G3
+combined	window	1	0	121-122	1	G64 G64	G87 G3
+combined	window	1	0	1211--1	4	G296 G87	G64 G13.2
+combined	window	1	0	2----1-	3	G64 G75	G64 G57
+combined	window	1	0	2---1--	4	G87 G64 G75	G64 G64 G75
+combined	window	1	0	2--1---	21	G63 G87	G63 G57
+combined	window	1	0	2--1-1-	2	G64 G75	G63 G57 G64
+combined	window	1	0	2--1-2-	1	G64 G75	G63 G57
+combined	window	1	0	2--2-1-	1	G87 G3	G63 G57 G64
+combined	window	1	0	2--21--	4	G87 G64	G87 G7a
+combined	window	1	0	2-1----	9	G296 G296	G87 G64
+combined	window	1	0	2-1-2-2	1	G87 G64 G64	G64 G75
+combined	window	1	0	2-12---	3	G87 G3 G87	G64 G75
+combined	window	1	0	2-12--1	1	G3 G87	G64 G13.2
+combined	window	1	0	2-12--2	2	G64 G13.2	G64 G75
+combined	window	1	0	2-121-2	1	G3 G87	G64 G75
+combined	window	1	0	2-122-2	1	G87 G3	G87 G64 G75
+combined	window	1	0	2-12222	1	G87 G3	G64 G75
+combined	window	1	0	2-2-1-1	4	G87 G64 G75	G64 G64
+combined	window	1	0	2-21---	1	G64 G75	G296 G87 G64
+combined	window	1	0	2-21--1	1	G87 G64 G75	G64 G13.2
+combined	window	1	0	2-21--2	1	G64 G75	G296 G87
+combined	window	1	0	2-21-2-	1	G64 G75	G87 G64
+combined	window	1	0	21-----	17	G64 G57	G296 G87
+combined	window	1	0	21---1-	1	G87 G3	G64 G57 G64
+combined	window	1	0	21---2-	1	G64 G57	G87 G64
+combined	window	1	0	21-1---	1	G64 G13.2	G87 G296
+combined	window	1	0	21-2---	5	G57 G64	G296 G87
+combined	window	1	0	212----	1	G64 G13.2	G64 G64
+combined	window	1	0	212-2-1	1	G87 G3	G87 G64 G64
+combined	window	1	0	212-211	1	G87 G3	G64 G64
+combined	window	1	0	2122--2	4	G64 G13.2	G296 G87
+combined	window	1	0	22---1-	1	G87 G3	G64 G57
+combined	window	1	0	22-1---	1	G87 G296	G57 G64
+combined	window	1	0	221----	1	G87 G64 G64	G64 G13.2
+combined	window	1	0	2212--1	1	G87 G3	G64 G13.2
+combined	window	1	1	-----12	3	G87 G63	G57 G54
+combined	window	1	1	-----21	3	G57 G54	G87 G63
+combined	window	1	1	----1-2	15	G63 G57	G3 G57 G54
+combined	window	1	1	----12-	5	G75 G63	G57 G8
+combined	window	1	1	----2-1	15	G87 G3	G3 G87 G64
+combined	window	1	1	----21-	5	G57 G8	G75 G63
+combined	window	1	1	---1--2	15	G64 G57 G8	G87 G63
+combined	window	1	1	---1-12	2	G87 G63	G87 G3
+combined	window	1	1	---1-2-	3	G63 G57 G64	G57 G8 G9
+combined	window	1	1	---1-21	2	G64 G75	G87 G63
+combined	window	1	1	---1-22	5	G64 G57	G87 G63
+combined	window	1	1	---12--	5	G87 G7a	G64 G87
+combined	window	1	1	---12-1	1	G63 G57	G3 G87 G64
+combined	window	1	1	---2--1	15	G3 G87	G57 G8 G9
+combined	window	1	1	---2-1-	3	G63 G57 G64	G64 G57
+combined	window	1	1	---2-11	5	G87 G63	G64 G57
+combined	window	1	1	---2-12	2	G87 G63	G64 G75
+combined	window	1	1	---2-21	2	G87 G3	G87 G63
+combined	window	1	1	---21--	5	G64 G87	G87 G7a
+combined	window	1	1	---21-2	1	G3 G87 G64	G63 G57
+combined	window	1	1	--1---2	27	G296 G87	G75 G3
+combined	window	1	1	--1-1-2	6	G64 G64	G3 G57 G54
+combined	window	1	1	--1-2--	34	G64 G64	G3 G87 G64
+combined	window	1	1	--1-2-1	5	G3 G57 G54	G57 G8
+combined	window	1	1	--1-2-2	21	G87 G64	G75 G3
+combined	window	1	1	--1-21-	1	G2 G87	G64 G75
+combined	window	1	1	--1-212	1	G57 G54	G64 G75
+combined	window	1	1	--1-222	2	G64 G64	G64 G75
+combined	window	1	1	--112-1	1	G8 G8	G3 G87 G64
+combined	window	1	1	--12---	13	G87 G3 G87 G64	G64 G57
+combined	window	1	1	--12--1	4	G3 G87 G64	G64 G57
+combined	window	1	1	--12--2	2	G3 G87 G64	G64 G75
+combined	window	1	1	--121-2	5	G3 G87 G64	G57 G8
+combined	window	1	1	--2---1	27	G64 G75	G75 G3 G57
+combined	window	1	1	--2-1--	34	G64 G75	G3 G57 G54 G64
+combined	window	1	1	--2-1-1	21	G64 G75	G3 G57 G54
+combined	window	1	1	--2-1-2	5	G57 G8	G3 G57 G54
+combined	window	1	1	--2-111	2	G64 G75	G64 G64
+combined	window	1	1	--2-12-	1	G64 G75	G2 G87
+combined	window	1	1	--2-121	1	G64 G75	G57 G54
+combined	window	1	1	--2-2-1	6	G57 G54	G3 G87 G64
+combined	window	1	1	--21---	13	G64 G57	G87 G3 G87 G64
+combined	window	1	1	--21--1	2	G64 G75	G3 G87 G64
+combined	window	1	1	--21--2	4	G64 G57	G3 G87 G64
+combined	window	1	1	--212-1	5	G57 G8	G3 G87 G64
+combined	window	1	1	--221-2	1	G3 G87 G64	G8 G8
+combined	window	1	1	-1----2	43	G64 G57	G87 G3 G57 G8
+combined	window	1	1	-1---12	7	G57 G8 G9	G3 G57
+combined	window	1	1	-1---2-	25	G57 G64	G2 G87
+combined	window	1	1	-1---22	5	G64 G57	G63 G57 G8
+combined	window	1	1	-1--112	3	G63 G57	G3 G57
+combined	window	1	1	-1--12-	2	G63 G57	G2 G87
+combined	window	1	1	-1--2--	3	G57 G54	G64 G87
+combined	window	1	1	-1--2-1	2	G57 G54	G63 G57
+combined	window	1	1	-1--211	2	G57 G54	G63 G57 G8
+combined	window	1	1	-1--22-	1	G87 G3 G57	G2 G87
+combined	window	1	1	-1-1-12	1	G57 G8 G9	G87 G3
+combined	window	1	1	-1-1-2-	1	G64 G57	G57 G64
+combined	window	1	1	-1-1-22	1	G64 G57	G57 G8 G9
+combined	window	1	1	-1-2---	14	G8 G9	G57 G8 G8
+combined	window	1	1	-1-2--1	3	G57 G8 G9	G64 G57 G8
+combined	window	1	1	-1-2--2	6	G57 G8 G9	G296 G87
+combined	window	1	1	-1-2-2-	1	G57 G8 G9	G57 G64
+combined	window	1	1	-11--2-	1	G64 G57	G2 G87
+combined	window	1	1	-11-1-2	1	G8 G8	G3 G57
+combined	window	1	1	-11-12-	2	G57 G8	G2 G87
+combined	window	1	1	-11-2--	6	G64 G64	G2 G87 G64
+combined	window	1	1	-11-2-1	3	G57 G54	G57 G8 G8
+combined	window	1	1	-11-211	2	G57 G54	G57 G8
+combined	window	1	1	-11-22-	4	G64 G64	G2 G87
+combined	window	1	1	-12----	18	G64 G57	G296 G87 G64 G64
+combined	window	1	1	-12---2	7	G64 G57 G8	G3 G57
+combined	window	1	1	-12--22	1	G64 G57	G3 G57
+combined	window	1	1	-12-1-2	3	G57 G8 G8	G3 G57
+combined	window	1	1	-12-112	2	G57 G8	G3 G57
+combined	window	1	1	-12-2-1	3	G57 G54	G8 G8
+combined	window	1	1	-12-211	3	G57 G54	G64 G64
+combined	window	1	1	-12-222	1	G57 G54	G87 G64
+combined	window	1	1	-122---	1	G8 G9	G8 G8
+combined	window	1	1	-2----1	43	G296 G87	G63 G57 G8
+combined	window	1	1	-2---1-	25	G87 G64	G57 G54 G57
+combined	window	1	1	-2---11	5	G63 G57 G8	G64 G57
+combined	window	1	1	-2---21	7	G87 G3	G57 G8 G9 G57
+combined	window	1	1	-2--1--	3	G64 G87	G57 G54
+combined	window	1	1	-2--1-2	2	G63 G57	G57 G54
+combined	window	1	1	-2--11-	1	G2 G87	G87 G3 G57
+combined	window	1	1	-2--122	2	G64 G64	G87 G3 G57
+combined	window	1	1	-2--21-	2	G2 G87	G63 G57
+combined	window	1	1	-2--221	3	G87 G3	G63 G57 G8
+combined	window	1	1	-2-1---	14	G296 G87	G87 G64 G57
+combined	window	1	1	-2-1--1	6	G296 G87	G57 G8 G9
+combined	window	1	1	-2-1--2	3	G64 G57 G8	G57 G8 G9
+combined	window	1	1	-2-1-1-	1	G57 G64	G57 G8 G9
+combined	window	1	1	-2-2-1-	1	G57 G64	G64 G57
+combined	window	1	1	-2-2-11	1	G57 G8 G9	G64 G57
+combined	window	1	1	-2-2-21	1	G87 G3	G57 G8 G9
+combined	window	1	1	-21----	18	G8 G8	G57 G8
+combined	window	1	1	-21---1	7	G296 G87	G57 G54
+combined	window	1	1	-21--11	1	G3 G57	G64 G57
+combined	window	1	1	-21-1-2	3	G8 G8	G57 G54
+combined	window	1	1	-21-111	1	G87 G64	G57 G54
+combined	window	1	1	-21-122	3	G64 G64	G57 G54
+combined	window	1	1	-21-2-1	3	G3 G57	G57 G8 G8
+combined	window	1	1	-21-221	2	G3 G57	G57 G8
+combined	window	1	1	-211---	1	G8 G8	G8 G9
+combined	window	1	1	-22--1-	1	G2 G87	G64 G57
+combined	window	1	1	-22-1--	6	G2 G87	G87 G64 G64
+combined	window	1	1	-22-1-2	3	G57 G8 G8	G57 G54
+combined	window	1	1	-22-11-	4	G2 G87	G64 G64
+combined	window	1	1	-22-122	2	G57 G8	G57 G54
+combined	window	1	1	-22-2-1	1	G3 G57	G8 G8
+combined	window	1	1	-22-21-	2	G2 G87	G57 G8
+combined	window	1	1	1----2-	4	G64 G57 G64	G64 G75
+combined	window	1	1	1---2--	10	G64 G64 G75	G57 G8
+combined	window	1	1	1--1-2-	1	G63 G57 G64	G87 G3
+combined	window	1	1	1--12--	11	G87 G7a	G87 G64
+combined	window	1	1	1--12-2	1	G63 G57	G3 G87
+combined	window	1	1	1--2---	31	G87 G64	G75 G64
+combined	window	1	1	1--2-1-	1	G63 G57	G57 G8
+combined	window	1	1	1--2-2-	4	G63 G57 G64	G64 G75
+combined	window	1	1	1--22-2	1	G63 G57	G87 G64 G75
+combined	window	1	1	1--2212	1	G63 G57	G64 G75
+combined	window	1	1	1-1-2-2	4	G64 G64	G87 G64 G75
+combined	window	1	1	1-112-2	1	G8 G8	G3 G87
+combined	window	1	1	1-12---	1	G296 G87 G64	G64 G75
+combined	window	1	1	1-12--1	1	G296 G87	G64 G75
+combined	window	1	1	1-12--2	4	G64 G57	G87 G64 G75
+combined	window	1	1	1-12-1-	1	G87 G64	G64 G75
+combined	window	1	1	1-12-22	1	G64 G57	G64 G75
+combined	window	1	1	1-122-2	6	G57 G8	G87 G64 G75
+combined	window	1	1	1-2----	19	G87 G64	G296 G296
+combined	window	1	1	1-2-1-1	1	G64 G75	G87 G64 G64
+combined	window	1	1	1-21---	11	G64 G57	G87 G3 G87
+combined	window	1	1	1-21--1	4	G64 G75	G64 G57 G8
+combined	window	1	1	1-21--2	4	G64 G57	G3 G87
+combined	window	1	1	1-211-1	5	G64 G75	G57 G8 G8
+combined	window	1	1	1-21111	2	G64 G75	G8 G9
+combined	window	1	1	1-21121	1	G64 G75	G57 G8
+combined	window	1	1	1-212-1	1	G64 G75	G3 G87
+combined	window	1	1	1-212-2	5	G57 G8	G3 G87
+combined	window	1	1	11----2	1	G64 G57	G57 G8 G8 G9
+combined	window	1	1	11-1112	1	G63 G57	G87 G3
+combined	window	1	1	11-2---	8	G63 G57	G87 G296
+combined	window	1	1	11-2--1	3	G63 G57	G64 G57 G8
+combined	window	1	1	11-2--2	1	G64 G57	G57 G8 G8
+combined	window	1	1	11-2-22	1	G64 G57	G57 G8
+combined	window	1	1	11-21-1	2	G63 G57	G8 G8
+combined	window	1	1	11-2111	1	G63 G57	G8 G9
+combined	window	1	1	1111--2	1	G64 G57	G8 G8 G9
+combined	window	1	1	1111-22	1	G64 G57	G8 G9
+combined	window	1	1	11111-2	1	G8 G8	G87 G3
+combined	window	1	1	112----	5	G64 G57	G64 G64
+combined	window	1	1	112-1-1	6	G57 G8	G87 G64 G64
+combined	window	1	1	1121--2	3	G64 G57 G8	G87 G3
+combined	window	1	1	1121-22	1	G64 G57	G87 G3
+combined	window	1	1	11211-2	3	G57 G8 G8	G87 G3
+combined	window	1	1	1121112	2	G57 G8	G87 G3
+combined	window	1	1	1122--2	1	G64 G57	G8 G8
+combined	window	1	1	12-----	27	G296 G87	G57 G64 G57
+combined	window	1	1	12---2-	3	G64 G57 G64	G57 G8
+combined	window	1	1	12-1---	5	G296 G87	G57 G64
+combined	window	1	1	12-1--1	2	G296 G87	G63 G57
+combined	window	1	1	12-2---	9	G87 G296	G64 G57 G8
+combined	window	1	1	12-2-1-	1	G57 G64	G8 G9
+combined	window	1	1	12-2-11	1	G63 G57	G64 G57
+combined	window	1	1	12-2-2-	1	G57 G64	G57 G8
+combined	window	1	1	121----	9	G296 G87	G8 G9 G87
+combined	window	1	1	121-1-2	1	G87 G64 G64	G87 G3
+combined	window	1	1	121-122	1	G64 G64	G87 G3
+combined	window	1	1	121-2-2	4	G64 G64	G57 G8 G8
+combined	window	1	1	121-222	2	G64 G64	G57 G8
+combined	window	1	1	1211--1	22	G296 G87	G64 G57
+combined	window	1	1	1211--2	1	G64 G57 G8	G8 G9
+combined	window	1	1	1211-11	1	G87 G64	G64 G57
+combined	window	1	1	122----	2	G8 G9 G87	G87 G3
+combined	window	1	1	2----1-	4	G64 G75	G64 G57 G64
+combined	window	1	1	2---1--	10	G57 G8	G64 G64 G75
+combined	window	1	1	2--1---	31	G63 G87	G63 G57
+combined	window	1	1	2--1-1-	4	G64 G75	G63 G57 G64
+combined	window	1	1	2--1-2-	1	G57 G8	G63 G57
+combined	window	1	1	2--11-1	1	G87 G64 G75	G63 G57
+combined	window	1	1	2--1121	1	G64 G75	G63 G57
+combined	window	1	1	2--2-1-	1	G87 G3	G63 G57 G64
+combined	window	1	1	2--21--	11	G87 G64	G87 G7a
+combined	window	1	1	2--21-1	1	G3 G87	G63 G57
+combined	window	1	1	2-1----	19	G296 G296	G87 G64
+combined	window	1	1	2-1-2-2	1	G87 G64 G64	G64 G75
+combined	window	1	1	2-12---	11	G87 G3 G87	G64 G57
+combined	window	1	1	2-12--1	4	G3 G87	G64 G57
+combined	window	1	1	2-12--2	4	G64 G57 G8	G64 G75
+combined	window	1	1	2-121-1	5	G3 G87	G57 G8
+combined	window	1	1	2-121-2	1	G3 G87	G64 G75
+combined	window	1	1	2-122-2	5	G57 G8 G8	G64 G75
+combined	window	1	1	2-12212	1	G57 G8	G64 G75
+combined	window	1	1	2-12222	2	G8 G9	G64 G75
+combined	window	1	1	2-2-1-1	4	G87 G64 G75	G64 G64
+combined	window	1	1	2-21---	1	G64 G75	G296 G87 G64
+combined	window	1	1	2-21--1	4	G87 G64 G75	G64 G57
+combined	window	1	1	2-21--2	1	G64 G75	G296 G87
+combined	window	1	1	2-21-11	1	G64 G75	G64 G57
+combined	window	1	1	2-21-2-	1	G64 G75	G87 G64
+combined	window	1	1	2-211-1	6	G87 G64 G75	G57 G8
+combined	window	1	1	2-221-1	1	G3 G87	G8 G8
+combined	window	1	1	21-----	27	G57 G64 G57	G296 G87
+combined	window	1	1	21---1-	3	G57 G8	G64 G57 G64
+combined	window	1	1	21-1---	9	G64 G57 G8	G87 G296
+combined	window	1	1	21-1-1-	1	G57 G8	G57 G64
+combined	window	1	1	21-1-2-	1	G8 G9	G57 G64
+combined	window	1	1	21-1-22	1	G64 G57	G63 G57
+combined	window	1	1	21-2---	5	G57 G64	G296 G87
+combined	window	1	1	21-2--2	2	G63 G57	G296 G87
+combined	window	1	1	211----	2	G87 G3	G8 G9 G87
+combined	window	1	1	212----	9	G64 G57 G8	G64 G64
+combined	window	1	1	212-1-1	4	G57 G8 G8	G64 G64
+combined	window	1	1	212-111	2	G57 G8	G64 G64
+combined	window	1	1	212-2-1	1	G87 G3	G87 G64 G64
+combined	window	1	1	212-211	1	G87 G3	G64 G64
+combined	window	1	1	2122--1	1	G8 G9	G64 G57 G8
+combined	window	1	1	2122--2	22	G64 G57	G296 G87
+combined	window	1	1	2122-22	1	G64 G57	G87 G64
+combined	window	1	1	22----1	1	G57 G8 G8 G9	G64 G57
+combined	window	1	1	22-1---	8	G87 G296	G63 G57
+combined	window	1	1	22-1--1	1	G57 G8 G8	G64 G57
+combined	window	1	1	22-1--2	3	G64 G57 G8	G63 G57
+combined	window	1	1	22-1-11	1	G57 G8	G64 G57
+combined	window	1	1	22-12-2	2	G8 G8	G63 G57
+combined	window	1	1	22-1222	1	G8 G9	G63 G57
+combined	window	1	1	22-2221	1	G87 G3	G63 G57
+combined	window	1	1	221----	5	G64 G64	G64 G57
+combined	window	1	1	221-2-2	6	G87 G64 G64	G57 G8
+combined	window	1	1	2211--1	1	G8 G8	G64 G57
+combined	window	1	1	2212--1	3	G87 G3	G64 G57 G8
+combined	window	1	1	2212-11	1	G87 G3	G64 G57
+combined	window	1	1	22122-1	3	G87 G3	G57 G8 G8
+combined	window	1	1	2212221	2	G87 G3	G57 G8
+combined	window	1	1	2222--1	1	G8 G8 G9	G64 G57
+combined	window	1	1	2222-11	1	G8 G9	G64 G57
+combined	window	1	1	22222-1	1	G87 G3	G8 G8
+combined	window	0	0	-----12	4	G63 G13 G57	G3 G57
+combined	window	0	0	-----21	4	G57 G54	G87 G63
+combined	window	0	0	----1-2	3	G63 G13	G3 G57 G54
+combined	window	0	0	----112	1	G63 G13	G3 G57
+combined	window	0	0	----12-	12	G87 G7	G57 G54
+combined	window	0	0	----2-1	3	G87 G3	G3 G87 G64
+combined	window	0	0	----21-	12	G87 G7	G63 G13
+combined	window	0	0	----221	1	G3 G57	G63 G13
+combined	window	0	0	---1--2	2	G64 G13	G87 G63
+combined	window	0	0	---1-12	1	G87 G63	G87 G3
+combined	window	0	0	---1-2-	8	G87 G7	G57 G8
+combined	window	0	0	---1-21	1	G64 G75	G87 G63
+combined	window	0	0	---12--	5	G87 G7	G64 G87
+combined	window	0	0	---2--1	2	G3 G87	G87 G63
+combined	window	0	0	---2-1-	8	G63 G57	G57 G8
+combined	window	0	0	---2-12	1	G87 G63	G64 G75
+combined	window	0	0	---2-21	1	G87 G3	G87 G63
+combined	window	0	0	---21--	5	G64 G87	G87 G7
+combined	window	0	0	--1---2	22	G296 G87	G75 G3
+combined	window	0	0	--1-1-2	6	G64 G64	G3 G57 G54
+combined	window	0	0	--1-122	1	G64 G64	G3 G57
+combined	window	0	0	--1-2--	20	G64 G64	G3 G87 G64
+combined	window	0	0	--1-2-2	14	G87 G64	G75 G3
+combined	window	0	0	--1-21-	1	G2 G87	G64 G75
+combined	window	0	0	--1-212	1	G57 G54	G64 G75
+combined	window	0	0	--1-22-	1	G3 G57	G2 G87
+combined	window	0	0	--1-222	2	G64 G64	G64 G75
+combined	window	0	0	--12---	7	G8 G8	G64 G75
+combined	window	0	0	--12--1	1	G3 G87 G64	G64 G13
+combined	window	0	0	--12--2	2	G3 G87 G64	G64 G75
+combined	window	0	0	--2---1	22	G64 G75	G75 G3 G57
+combined	window	0	0	--2-1--	20	G64 G75	G3 G57 G54 G64
+combined	window	0	0	--2-1-1	14	G64 G75	G3 G57 G54
+combined	window	0	0	--2-11-	1	G2 G87	G3 G57
+combined	window	0	0	--2-111	2	G64 G75	G64 G64
+combined	window	0	0	--2-12-	1	G64 G75	G2 G87
+combined	window	0	0	--2-121	1	G64 G75	G57 G54
+combined	window	0	0	--2-2-1	6	G57 G54	G3 G87 G64
+combined	window	0	0	--2-211	1	G3 G57	G64 G64
+combined	window	0	0	--21---	7	G64 G75	G8 G8
+combined	window	0	0	--21--1	2	G64 G75	G3 G87 G64
+combined	window	0	0	--21--2	1	G64 G13	G3 G87 G64
+combined	window	0	0	-1----2	12	G64 G13	G87 G3 G13
+combined	window	0	0	-1---12	2	G63 G13 G57	G87 G3
+combined	window	0	0	-1---2-	20	G57 G64	G2 G87
+combined	window	0	0	-1--112	1	G63 G13	G87 G3
+combined	window	0	0	-1--12-	1	G63 G13	G2 G87
+combined	window	0	0	-1--2--	2	G57 G54	G64 G87
+combined	window	0	0	-1--211	1	G57 G54	G63 G13
+combined	window	0	0	-1-2---	3	G64 G87	G296 G87
+combined	window	0	0	-11-2--	5	G64 G64	G2 G87 G64
+combined	window	0	0	-11-22-	3	G64 G64	G2 G87
+combined	window	0	0	-12----	5	G64 G13	G296 G87 G64 G64
+combined	window	0	0	-12---2	2	G57 G54	G296 G87
+combined	window	0	0	-12-2-1	1	G57 G54	G87 G64 G64
+combined	window	0	0	-12-211	2	G57 G54	G64 G64
+combined	window	0	0	-12-222	1	G57 G54	G87 G64
+combined	window	0	0	-2----1	12	G296 G87	G63 G13
+combined	window	0	0	-2---1-	20	G87 G64	G57 G54 G57
+combined	window	0	0	-2---21	2	G87 G3	G63 G13 G57
+combined	window	0	0	-2--1--	2	G64 G87	G57 G54
+combined	window	0	0	-2--122	1	G63 G13	G57 G54
+combined	window	0	0	-2--21-	1	G2 G87	G63 G13
+combined	window	0	0	-2--221	1	G87 G3	G63 G13
+combined	window	0	0	-2-1---	3	G296 G87	G64 G87
+combined	window	0	0	-21----	5	G87 G64 G64	G13 G87
+combined	window	0	0	-21---1	2	G296 G87	G57 G54
+combined	window	0	0	-21-1-2	1	G87 G64 G64	G57 G54
+combined	window	0	0	-21-111	1	G87 G64	G57 G54
+combined	window	0	0	-21-122	2	G64 G64	G57 G54
+combined	window	0	0	-22-1--	5	G2 G87	G87 G64 G64
+combined	window	0	0	-22-11-	3	G2 G87	G64 G64
+combined	window	0	0	1----2-	3	G64 G57	G64 G75
+combined	window	0	0	1---2--	4	G64 G64 G75	G87 G64 G75
+combined	window	0	0	1--1-2-	2	G87 G7	G63 G57
+combined	window	0	0	1--12--	2	G87 G7	G87 G64 G75
+combined	window	0	0	1--122-	2	G87 G7	G87 G64
+combined	window	0	0	1--2---	21	G87 G64	G75 G64
+combined	window	0	0	1--2-1-	1	G63 G57	G64 G75
+combined	window	0	0	1--2-2-	2	G63 G57 G64	G64 G75
+combined	window	0	0	1-1-2-2	4	G64 G64	G87 G64 G75
+combined	window	0	0	1-12---	1	G296 G87 G64	G64 G75
+combined	window	0	0	1-12--1	1	G296 G87	G64 G75
+combined	window	0	0	1-12--2	1	G64 G13	G87 G64 G75
+combined	window	0	0	1-12-1-	1	G87 G64	G64 G75
+combined	window	0	0	1-2----	8	G87 G64	G296 G296
+combined	window	0	0	1-2-1-1	1	G64 G75	G87 G64 G64
+combined	window	0	0	1-21---	3	G64 G75	G87 G3 G87
+combined	window	0	0	1-21--1	2	G64 G75	G64 G13
+combined	window	0	0	1-21--2	1	G64 G13	G3 G87
+combined	window	0	0	1-211-1	1	G87 G64 G75	G87 G3
+combined	window	0	0	1-21111	1	G64 G75	G87 G3
+combined	window	0	0	1-212-1	1	G64 G75	G3 G87
+combined	window	0	0	11---2-	1	G64 G57	G87 G3
+combined	window	0	0	11-2---	1	G57 G64	G87 G296
+combined	window	0	0	112----	1	G64 G13	G87 G64 G64
+combined	window	0	0	1121--2	1	G64 G13	G87 G3
+combined	window	0	0	12-----	18	G296 G87	G64 G57
+combined	window	0	0	12---1-	1	G87 G64	G64 G57
+combined	window	0	0	12---2-	1	G64 G57 G64	G87 G3
+combined	window	0	0	12-1---	5	G296 G87	G57 G64
+combined	window	0	0	12-2---	1	G87 G296	G64 G13
+combined	window	0	0	121----	4	G296 G87	G13 G87
+combined	window	0	0	121-1-2	1	G87 G64 G64	G87 G3
+combined	window	0	0	121-122	1	G64 G64	G87 G3
+combined	window	0	0	1211--1	4	G296 G87	G64 G13
+combined	window	0	0	122----	1	G13 G87	G87 G3
+combined	window	0	0	2----1-	3	G64 G75	G64 G57
+combined	window	0	0	2---1--	4	G87 G64 G75	G64 G64 G75
+combined	window	0	0	2--1---	21	G63 G87	G63 G57
+combined	window	0	0	2--1-1-	2	G64 G75	G63 G57 G64
+combined	window	0	0	2--1-2-	1	G64 G75	G63 G57
+combined	window	0	0	2--2-1-	2	G63 G57	G87 G7
+combined	window	0	0	2--21--	2	G87 G64 G75	G87 G7
+combined	window	0	0	2--211-	2	G87 G64	G87 G7
+combined	window	0	0	2-1----	8	G296 G296	G87 G64
+combined	window	0	0	2-1-2-2	1	G87 G64 G64	G64 G75
+combined	window	0	0	2-12---	3	G87 G3 G87	G64 G75
+combined	window	0	0	2-12--1	1	G3 G87	G64 G13
+combined	window	0	0	2-12--2	2	G64 G13	G64 G75
+combined	window	0	0	2-121-2	1	G3 G87	G64 G75
+combined	window	0	0	2-122-2	1	G87 G3	G87 G64 G75
+combined	window	0	0	2-12222	1	G87 G3	G64 G75
+combined	window	0	0	2-2-1-1	4	G87 G64 G75	G64 G64
+combined	window	0	0	2-21---	1	G64 G75	G296 G87 G64
+combined	window	0	0	2-21--1	1	G87 G64 G75	G64 G13
+combined	window	0	0	2-21--2	1	G64 G75	G296 G87
+combined	window	0	0	2-21-2-	1	G64 G75	G87 G64
+combined	window	0	0	21-----	18	G64 G57	G296 G87
+combined	window	0	0	21---1-	1	G87 G3	G64 G57 G64
+combined	window	0	0	21---2-	1	G64 G57	G87 G64
+combined	window	0	0	21-1---	1	G64 G13	G87 G296
+combined	window	0	0	21-2---	5	G57 G64	G296 G87
+combined	window	0	0	211----	1	G87 G3	G13 G87
+combined	window	0	0	212----	4	G64 G13	G64 G64
+combined	window	0	0	212-2-1	1	G87 G3	G87 G64 G64
+combined	window	0	0	212-211	1	G87 G3	G64 G64
+combined	window	0	0	2122--2	4	G64 G13	G296 G87
+combined	window	0	0	22---1-	1	G87 G3	G64 G57
+combined	window	0	0	22-1---	1	G87 G296	G57 G64
+combined	window	0	0	221----	1	G87 G64 G64	G64 G13
+combined	window	0	0	2212--1	1	G87 G3	G64 G13
+combined	window	0	1	-----12	3	G87 G63	G57 G54
+combined	window	0	1	-----21	3	G57 G54	G87 G63
+combined	window	0	1	----1-2	15	G63 G57	G3 G57 G54
+combined	window	0	1	----12-	19	G87 G7	G57 G54
+combined	window	0	1	----2-1	15	G87 G3	G3 G87 G64
+combined	window	0	1	----21-	19	G87 G7	G63 G57 G8
+combined	window	0	1	---1--2	15	G64 G57 G8	G87 G63
+combined	window	0	1	---1-12	2	G87 G63	G87 G3
+combined	window	0	1	---1-2-	5	G87 G7	G87 G63
+combined	window	0	1	---1-21	2	G64 G75	G87 G63
+combined	window	0	1	---1-22	5	G64 G57	G87 G63
+combined	window	0	1	---12--	5	G87 G7	G64 G87
+combined	window	0	1	---12-1	1	G63 G57	G3 G87 G64
+combined	window	0	1	---2--1	15	G3 G87	G57 G8 G9
+combined	window	0	1	---2-1-	5	G63 G57 G64	G64 G57
+combined	window	0	1	---2-11	5	G87 G63	G64 G57
+combined	window	0	1	---2-12	2	G87 G63	G64 G75
+combined	window	0	1	---2-21	2	G87 G3	G87 G63
+combined	window	0	1	---21--	5	G64 G87	G87 G7
+combined	window	0	1	---21-2	1	G3 G87 G64	G63 G57
+combined	window	0	1	--1---2	31	G296 G87	G75 G3
+combined	window	0	1	--1-1-2	8	G64 G64	G3 G57 G54
+combined	window	0	1	--1-2--	28	G64 G64	G3 G87 G64
+combined	window	0	1	--1-2-1	3	G3 G57 G54	G57 G8
+combined	window	0	1	--1-2-2	23	G87 G64	G75 G3
+combined	window	0	1	--1-21-	1	G2 G87	G64 G75
+combined	window	0	1	--1-212	1	G57 G54	G64 G75
+combined	window	0	1	--1-222	2	G64 G64	G64 G75
+combined	window	0	1	--112-1	3	G8 G8	G3 G87 G64
+combined	window	0	1	--12---	12	G8 G8 G9	G57 G8 G8
+combined	window	0	1	--12--1	4	G3 G87 G64	G64 G57
+combined	window	0	1	--12--2	2	G3 G87 G64	G64 G75
+combined	window	0	1	--121-2	3	G3 G87 G64	G57 G8
+combined	window	0	1	--2---1	31	G64 G75	G75 G3 G57
+combined	window	0	1	--2-1--	28	G64 G75	G3 G57 G54 G64
+combined	window	0	1	--2-1-1	23	G64 G75	G3 G57 G54
+combined	window	0	1	--2-1-2	3	G57 G8	G3 G57 G54
+combined	window	0	1	--2-111	2	G64 G75	G64 G64
+combined	window	0	1	--2-12-	1	G64 G75	G2 G87
+combined	window	0	1	--2-121	1	G64 G75	G57 G54
+combined	window	0	1	--2-2-1	8	G57 G54	G3 G87 G64
+combined	window	0	1	--21---	12	G64 G57	G87 G3 G87 G64
+combined	window	0	1	--21--1	2	G64 G75	G3 G87 G64
+combined	window	0	1	--21--2	4	G64 G57	G3 G87 G64
+combined	window	0	1	--212-1	3	G57 G8	G3 G87 G64
+combined	window	0	1	--221-2	3	G3 G87 G64	G8 G8
+combined	window	0	1	-1----2	43	G64 G57	G87 G3 G57 G8
+combined	window	0	1	-1---12	7	G57 G8 G9	G3 G57
+combined	window	0	1	-1---2-	25	G57 G64	G2 G87
+combined	window	0	1	-1---22	5	G64 G57	G63 G57 G8
+combined	window	0	1	-1--112	3	G63 G57	G3 G57
+combined	window	0	1	-1--12-	2	G63 G57	G2 G87
+combined	window	0	1	-1--2--	3	G57 G54	G64 G87
+combined	window	0	1	-1--2-1	2	G57 G54	G63 G57
+combined	window	0	1	-1--211	2	G57 G54	G63 G57 G8
+combined	window	0	1	-1--22-	1	G87 G3 G57	G2 G87
+combined	window	0	1	-1-1-12	1	G57 G8 G9	G87 G3
+combined	window	0	1	-1-1-2-	1	G64 G57	G57 G64
+combined	window	0	1	-1-1-22	1	G64 G57	G57 G8 G9
+combined	window	0	1	-1-2---	14	G8 G9	G8 G8
+combined	window	0	1	-1-2--1	3	G57 G8 G9	G64 G57 G8
+combined	window	0	1	-1-2--2	6	G57 G8 G9	G296 G87
+combined	window	0	1	-1-2-2-	1	G57 G8 G9	G57 G64
+combined	window	0	1	-11--2-	1	G64 G57	G2 G87
+combined	window	0	1	-11-1-2	2	G8 G8	G3 G57
+combined	window	0	1	-11-112	1	G8 G9	G3 G57
+combined	window	0	1	-11-12-	2	G57 G8	G2 G87
+combined	window	0	1	-11-2--	6	G64 G64	G2 G87 G64
+combined	window	0	1	-11-2-1	2	G57 G54	G57 G8 G8
+combined	window	0	1	-11-211	1	G57 G54	G57 G8
+combined	window	0	1	-11-22-	4	G64 G64	G2 G87
+combined	window	0	1	-112---	1	G8 G9	G57 G8 G8
+combined	window	0	1	-12----	28	G64 G57	G296 G87 G64 G64
+combined	window	0	1	-12---2	7	G64 G57 G8	G3 G57
+combined	window	0	1	-12--22	1	G64 G57	G3 G57
+combined	window	0	1	-12-1-2	2	G57 G8 G8	G3 G57
+combined	window	0	1	-12-112	1	G57 G8	G3 G57
+combined	window	0	1	-12-2-1	4	G57 G54	G8 G8
+combined	window	0	1	-12-211	4	G57 G54	G64 G64
+combined	window	0	1	-12-222	1	G57 G54	G87 G64
+combined	window	0	1	-121---	1	G57 G8	G8 G8 G9
+combined	window	0	1	-2----1	43	G296 G87	G63 G57 G8
+combined	window	0	1	-2---1-	25	G87 G64	G57 G54 G57
+combined	window	0	1	-2---11	5	G63 G57 G8	G64 G57
+combined	window	0	1	-2---21	7	G87 G3	G57 G8 G9 G57
+combined	window	0	1	-2--1--	3	G64 G87	G57 G54
+combined	window	0	1	-2--1-2	2	G63 G57	G57 G54
+combined	window	0	1	-2--11-	1	G2 G87	G87 G3 G57
+combined	window	0	1	-2--122	2	G64 G64	G87 G3 G57
+combined	window	0	1	-2--21-	2	G2 G87	G63 G57
+combined	window	0	1	-2--221	3	G87 G3	G63 G57 G8
+combined	window	0	1	-2-1---	14	G296 G87	G87 G64 G57
+combined	window	0	1	-2-1--1	6	G296 G87	G57 G8 G9
+combined	window	0	1	-2-1--2	3	G64 G57 G8	G57 G8 G9
+combined	window	0	1	-2-1-1-	1	G57 G64	G57 G8 G9
+combined	window	0	1	-2-2-1-	1	G57 G64	G64 G57
+combined	window	0	1	-2-2-11	1	G57 G8 G9	G64 G57
+combined	window	0	1	-2-2-21	1	G87 G3	G57 G8 G9
+combined	window	0	1	-21----	28	G8 G8	G57 G8
+combined	window	0	1	-21---1	7	G296 G87	G57 G54
+combined	window	0	1	-21--11	1	G3 G57	G64 G57
+combined	window	0	1	-21-1-2	4	G8 G8	G57 G54
+combined	window	0	1	-21-111	1	G87 G64	G57 G54
+combined	window	0	1	-21-122	4	G64 G64	G57 G54
+combined	window	0	1	-21-2-1	2	G3 G57	G57 G8 G8
+combined	window	0	1	-21-221	1	G3 G57	G57 G8
+combined	window	0	1	-212---	1	G8 G8 G9	G57 G8
+combined	window	0	1	-22--1-	1	G2 G87	G64 G57
+combined	window	0	1	-22-1--	6	G2 G87	G87 G64 G64
+combined	window	0	1	-22-1-2	2	G57 G8 G8	G57 G54
+combined	window	0	1	-22-11-	4	G2 G87	G64 G64
+combined	window	0	1	-22-122	1	G57 G8	G57 G54
+combined	window	0	1	-22-2-1	2	G3 G57	G8 G8
+combined	window	0	1	-22-21-	2	G2 G87	G57 G8
+combined	window	0	1	-22-221	1	G3 G57	G8 G9
+combined	window	0	1	-221---	1	G57 G8 G8	G8 G9
+combined	window	0	1	1----2-	4	G64 G57 G64	G64 G75
+combined	window	0	1	1---2--	10	G64 G64 G75	G57 G8
+combined	window	0	1	1--1-2-	1	G63 G57 G64	G87 G3
+combined	window	0	1	1--12--	6	G87 G7	G57 G8 G8
+combined	window	0	1	1--12-2	1	G63 G57	G3 G87
+combined	window	0	1	1--121-	1	G87 G7	G8 G9
+combined	window	0	1	1--122-	4	G87 G7	G87 G64
+combined	window	0	1	1--2---	31	G87 G64	G75 G64
+combined	window	0	1	1--2-1-	1	G63 G57	G57 G8
+combined	window	0	1	1--2-2-	4	G63 G57 G64	G64 G75
+combined	window	0	1	1--22-2	1	G63 G57	G87 G64 G75
+combined	window	0	1	1--2212	1	G63 G57	G64 G75
+combined	window	0	1	1-1-2-2	4	G64 G64	G87 G64 G75
+combined	window	0	1	1-112-2	3	G8 G8	G3 G87
+combined	window	0	1	1-12---	1	G296 G87 G64	G64 G75
+combined	window	0	1	1-12--1	1	G296 G87	G64 G75
+combined	window	0	1	1-12--2	4	G64 G57	G87 G64 G75
+combined	window	0	1	1-12-1-	1	G87 G64	G64 G75
+combined	window	0	1	1-12-22	1	G64 G57	G64 G75
+combined	window	0	1	1-122-2	6	G57 G8	G87 G64 G75
+combined	window	0	1	1-2----	13	G87 G64	G296 G296
+combined	window	0	1	1-2-1-1	1	G64 G75	G87 G64 G64
+combined	window	0	1	1-21---	9	G64 G57	G87 G3 G87
+combined	window	0	1	1-21--1	4	G64 G75	G64 G57 G8
+combined	window	0	1	1-21--2	4	G64 G57	G3 G87
+combined	window	0	1	1-211-1	5	G64 G75	G57 G8 G8
+combined	window	0	1	1-21111	3	G64 G75	G8 G9
+combined	window	0	1	1-21121	1	G64 G75	G57 G8
+combined	window	0	1	1-212-1	1	G64 G75	G3 G87
+combined	window	0	1	1-212-2	3	G57 G8	G3 G87
+combined	window	0	1	11----2	1	G64 G57	G57 G8 G8 G9
+combined	window	0	1	11-1112	1	G63 G57	G87 G3
+combined	window	0	1	11-2---	8	G63 G57	G87 G296
+combined	window	0	1	11-2--1	3	G63 G57	G64 G57 G8
+combined	window	0	1	11-2--2	1	G64 G57	G57 G8 G8
+combined	window	0	1	11-2-22	1	G64 G57	G57 G8
+combined	window	0	1	11-21-1	2	G63 G57	G8 G8
+combined	window	0	1	11-2111	1	G63 G57	G8 G9
+combined	window	0	1	11111-2	2	G8 G8	G87 G3
+combined	window	0	1	1111112	1	G8 G9	G87 G3
+combined	window	0	1	112----	13	G64 G57	G64 G64
+combined	window	0	1	112-1-1	6	G57 G8	G87 G64 G64
+combined	window	0	1	1121--2	4	G64 G57	G8 G8 G9
+combined	window	0	1	1121-22	2	G64 G57	G8 G9
+combined	window	0	1	11211-2	2	G57 G8 G8	G87 G3
+combined	window	0	1	1121112	1	G57 G8	G87 G3
+combined	window	0	1	1122--2	1	G64 G57	G8 G8
+combined	window	0	1	12-----	29	G296 G87	G57 G64 G57
+combined	window	0	1	12---2-	3	G64 G57 G64	G57 G8
+combined	window	0	1	12-1---	5	G296 G87	G57 G64
+combined	window	0	1	12-1--1	2	G296 G87	G63 G57
+combined	window	0	1	12-2---	9	G87 G296	G64 G57 G8
+combined	window	0	1	12-2-1-	1	G57 G64	G8 G9
+combined	window	0	1	12-2-11	1	G63 G57	G64 G57
+combined	window	0	1	12-2-2-	1	G57 G64	G57 G8
+combined	window	0	1	121----	9	G296 G87	G8 G9 G87
+combined	window	0	1	121-1-2	1	G87 G64 G64	G87 G3
+combined	window	0	1	121-122	1	G64 G64	G87 G3
+combined	window	0	1	121-2-2	4	G64 G64	G57 G8 G8
+combined	window	0	1	121-222	2	G64 G64	G57 G8
+combined	window	0	1	1211--1	22	G296 G87	G64 G57
+combined	window	0	1	1211-11	1	G87 G64	G64 G57
+combined	window	0	1	1221--2	1	G64 G57 G8	G8 G9
+combined	window	0	1	2----1-	4	G64 G75	G64 G57 G64
+combined	window	0	1	2---1--	10	G57 G8	G64 G64 G75
+combined	window	0	1	2--1---	31	G63 G87	G63 G57
+combined	window	0	1	2--1-1-	4	G64 G75	G63 G57 G64
+combined	window	0	1	2--1-2-	1	G57 G8	G63 G57
+combined	window	0	1	2--11-1	1	G87 G64 G75	G63 G57
+combined	window	0	1	2--1121	1	G64 G75	G63 G57
+combined	window	0	1	2--2-1-	1	G87 G3	G63 G57 G64
+combined	window	0	1	2--21--	6	G57 G8 G8	G87 G7
+combined	window	0	1	2--21-1	1	G3 G87	G63 G57
+combined	window	0	1	2--211-	4	G87 G64	G87 G7
+combined	window	0	1	2--212-	1	G8 G9	G87 G7
+combined	window	0	1	2-1----	13	G296 G296	G87 G64
+combined	window	0	1	2-1-2-2	1	G87 G64 G64	G64 G75
+combined	window	0	1	2-12---	9	G87 G3 G87	G64 G57
+combined	window	0	1	2-12--1	4	G3 G87	G64 G57
+combined	window	0	1	2-12--2	4	G64 G57 G8	G64 G75
+combined	window	0	1	2-121-1	3	G3 G87	G57 G8
+combined	window	0	1	2-121-2	1	G3 G87	G64 G75
+combined	window	0	1	2-122-2	5	G57 G8 G8	G64 G75
+combined	window	0	1	2-12212	1	G57 G8	G64 G75
+combined	window	0	1	2-12222	3	G8 G9	G64 G75
+combined	window	0	1	2-2-1-1	4	G87 G64 G75	G64 G64
+combined	window	0	1	2-21---	1	G64 G75	G296 G87 G64
+combined	window	0	1	2-21--1	4	G87 G64 G75	G64 G57
+combined	window	0	1	2-21--2	1	G64 G75	G296 G87
+combined	window	0	1	2-21-11	1	G64 G75	G64 G57
+combined	window	0	1	2-21-2-	1	G64 G75	G87 G64
+combined	window	0	1	2-211-1	6	G87 G64 G75	G57 G8
+combined	window	0	1	2-221-1	3	G3 G87	G8 G8
+combined	window	0	1	21-----	29	G57 G64 G57	G296 G87
+combined	window	0	1	21---1-	3	G57 G8	G64 G57 G64
+combined	window	0	1	21-1---	9	G64 G57 G8	G87 G296
+combined	window	0	1	21-1-1-	1	G57 G8	G57 G64
+combined	window	0	1	21-1-2-	1	G8 G9	G57 G64
+combined	window	0	1	21-1-22	1	G64 G57	G63 G57
+combined	window	0	1	21-2---	5	G57 G64	G296 G87
+combined	window	0	1	21-2--2	2	G63 G57	G296 G87
+combined	window	0	1	2112--1	1	G8 G9	G64 G57 G8
+combined	window	0	1	212----	9	G64 G57 G8	G64 G64
+combined	window	0	1	212-1-1	4	G57 G8 G8	G64 G64
+combined	window	0	1	212-111	2	G57 G8	G64 G64
+combined	window	0	1	212-2-1	1	G87 G3	G87 G64 G64
+combined	window	0	1	212-211	1	G87 G3	G64 G64
+combined	window	0	1	2122--2	22	G64 G57	G296 G87
+combined	window	0	1	2122-22	1	G64 G57	G87 G64
+combined	window	0	1	22----1	1	G57 G8 G8 G9	G64 G57
+combined	window	0	1	22-1---	8	G87 G296	G63 G57
+combined	window	0	1	22-1--1	1	G57 G8 G8	G64 G57
+combined	window	0	1	22-1--2	3	G64 G57 G8	G63 G57
+combined	window	0	1	22-1-11	1	G57 G8	G64 G57
+combined	window	0	1	22-12-2	2	G8 G8	G63 G57
+combined	window	0	1	22-1222	1	G8 G9	G63 G57
+combined	window	0	1	22-2221	1	G87 G3	G63 G57
+combined	window	0	1	221----	13	G64 G64	G64 G57
+combined	window	0	1	221-2-2	6	G87 G64 G64	G57 G8
+combined	window	0	1	2211--1	1	G8 G8	G64 G57
+combined	window	0	1	2212--1	4	G8 G8 G9	G64 G57
+combined	window	0	1	2212-11	2	G8 G9	G64 G57
+combined	window	0	1	22122-1	2	G87 G3	G57 G8 G8
+combined	window	0	1	2212221	1	G87 G3	G57 G8
+combined	window	0	1	22222-1	2	G87 G3	G8 G8
+combined	window	0	1	2222221	1	G87 G3	G8 G9
+combined	one	1	0	---1-2-	1	G8	G63
+combined	one	1	0	---2-1-	1	G63	G8
+combined	one	1	0	--11-2-	2	G8	G54
+combined	one	1	0	--1112-	1	G75	G2
+combined	one	1	0	--11121	1	G75	G54
+combined	one	1	0	--12-1-	1	G8	G75
+combined	one	1	0	--12-2-	1	G8	G57
+combined	one	1	0	--21-1-	1	G57	G8
+combined	one	1	0	--21-2-	1	G75	G8
+combined	one	1	0	--22-1-	2	G54	G8
+combined	one	1	0	--2221-	1	G2	G75
+combined	one	1	0	--22212	1	G54	G75
+combined	one	1	0	-1----2	1	G13.1	G799
+combined	one	1	0	-1-12--	1	G7a	G2
+combined	one	1	0	-1-2---	1	G13.1	G7a
+combined	one	1	0	-1-2--2	2	G13.1	G296
+combined	one	1	0	-1-2-11	1	G54	G13.1
+combined	one	1	0	-1-2-12	1	G13.1	G3
+combined	one	1	0	-1-2-2-	1	G13.1	G2
+combined	one	1	0	-1-212-	1	G63	G2
+combined	one	1	0	-1-22--	1	G54	G7a
+combined	one	1	0	-1-2221	1	G54	G63
+combined	one	1	0	-11122-	1	G57	G2
+combined	one	1	0	-1121--	1	G13.2	G2
+combined	one	1	0	-11212-	1	G3	G2
+combined	one	1	0	-1122-1	1	G54	G13.2
+combined	one	1	0	-11222-	1	G54	G2
+combined	one	1	0	-122--2	1	G54	G296
+combined	one	1	0	-122212	1	G54	G3
+combined	one	1	0	-122222	1	G54	G87
+combined	one	1	0	-2----1	1	G799	G13.1
+combined	one	1	0	-2-1---	1	G7a	G13.1
+combined	one	1	0	-2-1--1	2	G296	G13.1
+combined	one	1	0	-2-1-1-	1	G2	G13.1
+combined	one	1	0	-2-1-21	1	G3	G13.1
+combined	one	1	0	-2-1-22	1	G13.1	G54
+combined	one	1	0	-2-11--	1	G7a	G54
+combined	one	1	0	-2-1112	1	G63	G54
+combined	one	1	0	-2-121-	1	G2	G63
+combined	one	1	0	-2-21--	1	G2	G7a
+combined	one	1	0	-211--1	1	G296	G54
+combined	one	1	0	-211111	1	G87	G54
+combined	one	1	0	-211121	1	G3	G54
+combined	one	1	0	-2211-2	1	G13.2	G54
+combined	one	1	0	-22111-	1	G2	G54
+combined	one	1	0	-2212--	1	G2	G13.2
+combined	one	1	0	-22121-	1	G2	G3
+combined	one	1	0	-22211-	1	G2	G57
+combined	one	1	0	1--12--	1	G7a	G75
+combined	one	1	0	1--2---	4	G296	G5
+combined	one	1	0	1--2212	1	G63	G75
+combined	one	1	0	1-11212	1	G87	G75
+combined	one	1	0	1-12--2	1	G296	G75
+combined	one	1	0	1-12212	1	G64	G75
+combined	one	1	0	1-21111	1	G75	G3
+combined	one	1	0	1-22212	1	G57	G75
+combined	one	1	0	11-1212	1	G63	G3
+combined	one	1	0	11112-1	1	G57	G13.2
+combined	one	1	0	1111212	2	G87	G3
+combined	one	1	0	1121--2	2	G87	G296
+combined	one	1	0	11212-2	1	G13.2	G3
+combined	one	1	0	1121212	1	G57	G3
+combined	one	1	0	12-1---	1	G7a	G296
+combined	one	1	0	12-1--1	1	G296	G63
+combined	one	1	0	12-11--	1	G7a	G57
+combined	one	1	0	12-12--	4	G7a	G64
+combined	one	1	0	12-2112	1	G63	G57
+combined	one	1	0	1211--1	2	G296	G57
+combined	one	1	0	1211--2	1	G296	G3
+combined	one	1	0	1211111	2	G87	G64
+combined	one	1	0	2--1---	4	G5	G296
+combined	one	1	0	2--1121	1	G75	G63
+combined	one	1	0	2--21--	1	G75	G7a
+combined	one	1	0	2-11121	1	G75	G57
+combined	one	1	0	2-12222	1	G3	G75
+combined	one	1	0	2-21--1	1	G75	G296
+combined	one	1	0	2-21121	1	G75	G64
+combined	one	1	0	2-22121	1	G75	G87
+combined	one	1	0	21-1221	1	G57	G63
+combined	one	1	0	21-2---	1	G296	G7a
+combined	one	1	0	21-2--2	1	G63	G296
+combined	one	1	0	21-21--	4	G64	G7a
+combined	one	1	0	21-22--	1	G57	G7a
+combined	one	1	0	2122--1	1	G3	G296
+combined	one	1	0	2122--2	2	G57	G296
+combined	one	1	0	2122222	2	G64	G87
+combined	one	1	0	22-2121	1	G3	G63
+combined	one	1	0	2212--1	2	G296	G87
+combined	one	1	0	22121-1	1	G3	G13.2
+combined	one	1	0	2212121	1	G3	G57
+combined	one	1	0	22221-2	1	G13.2	G57
+combined	one	1	0	2222121	2	G3	G87
+combined	one	1	1	--1112-	1	G75	G2
+combined	one	1	1	--11121	1	G75	G54
+combined	one	1	1	--2221-	1	G2	G75
+combined	one	1	1	--22212	1	G54	G75
+combined	one	1	1	-1-12--	1	G7a	G2
+combined	one	1	1	-1-212-	1	G63	G2
+combined	one	1	1	-1-22--	1	G54	G7a
+combined	one	1	1	-1-2221	1	G54	G63
+combined	one	1	1	-11112-	2	G57	G2
+combined	one	1	1	-11212-	2	G9	G2
+combined	one	1	1	-112211	1	G54	G9
+combined	one	1	1	-11222-	1	G54	G2
+combined	one	1	1	-122--2	1	G54	G296
+combined	one	1	1	-122211	1	G54	G8
+combined	one	1	1	-122212	1	G54	G3
+combined	one	1	1	-122222	1	G54	G87
+combined	one	1	1	-2-11--	1	G7a	G54
+combined	one	1	1	-2-1112	1	G63	G54
+combined	one	1	1	-2-121-	1	G2	G63
+combined	one	1	1	-2-21--	1	G2	G7a
+combined	one	1	1	-211--1	1	G296	G54
+combined	one	1	1	-211111	1	G87	G54
+combined	one	1	1	-211121	1	G3	G54
+combined	one	1	1	-211122	1	G8	G54
+combined	one	1	1	-22111-	1	G2	G54
+combined	one	1	1	-221122	1	G9	G54
+combined	one	1	1	-22121-	2	G2	G9
+combined	one	1	1	-22221-	2	G2	G57
+combined	one	1	1	1--12--	1	G7a	G75
+combined	one	1	1	1--2---	5	G296	G5
+combined	one	1	1	1--2212	1	G63	G75
+combined	one	1	1	1-11212	1	G87	G75
+combined	one	1	1	1-12--2	1	G296	G75
+combined	one	1	1	1-12212	1	G64	G75
+combined	one	1	1	1-21111	1	G75	G3
+combined	one	1	1	1-21121	1	G75	G8
+combined	one	1	1	1-22212	1	G57	G75
+combined	one	1	1	11-1212	1	G63	G3
+combined	one	1	1	11-2111	1	G63	G8
+combined	one	1	1	1111212	3	G87	G3
+combined	one	1	1	1121--2	2	G87	G296
+combined	one	1	1	1121111	1	G57	G8
+combined	one	1	1	1121212	2	G57	G3
+combined	one	1	1	12-1---	1	G7a	G296
+combined	one	1	1	12-1--1	1	G296	G63
+combined	one	1	1	12-12--	6	G7a	G64
+combined	one	1	1	12-2112	1	G63	G57
+combined	one	1	1	1211--1	3	G296	G57
+combined	one	1	1	1211--2	1	G296	G3
+combined	one	1	1	1211111	2	G87	G64
+combined	one	1	1	2--1---	5	G5	G296
+combined	one	1	1	2--1121	1	G75	G63
+combined	one	1	1	2--21--	1	G75	G7a
+combined	one	1	1	2-11121	1	G75	G57
+combined	one	1	1	2-12212	1	G8	G75
+combined	one	1	1	2-12222	1	G3	G75
+combined	one	1	1	2-21--1	1	G75	G296
+combined	one	1	1	2-21121	1	G75	G64
+combined	one	1	1	2-22121	1	G75	G87
+combined	one	1	1	21-1221	1	G57	G63
+combined	one	1	1	21-2---	1	G296	G7a
+combined	one	1	1	21-2--2	1	G63	G296
+combined	one	1	1	21-21--	6	G64	G7a
+combined	one	1	1	2122--1	1	G3	G296
+combined	one	1	1	2122--2	3	G57	G296
+combined	one	1	1	2122222	2	G64	G87
+combined	one	1	1	22-1222	1	G8	G63
+combined	one	1	1	22-2121	1	G3	G63
+combined	one	1	1	2212--1	2	G296	G87
+combined	one	1	1	2212121	2	G3	G57
+combined	one	1	1	2212222	1	G8	G57
+combined	one	1	1	2222121	3	G3	G87
+combined	one	0	0	---1-2-	2	G7	G8
+combined	one	0	0	---2-1-	2	G63	G8
+combined	one	0	0	--11-2-	2	G8	G54
+combined	one	0	0	--1112-	1	G75	G2
+combined	one	0	0	--11121	1	G75	G54
+combined	one	0	0	--12-1-	1	G8	G75
+combined	one	0	0	--12-2-	1	G8	G57
+combined	one	0	0	--21-1-	1	G57	G8
+combined	one	0	0	--21-2-	1	G75	G8
+combined	one	0	0	--22-1-	2	G54	G8
+combined	one	0	0	--2221-	1	G2	G75
+combined	one	0	0	--22212	1	G54	G75
+combined	one	0	0	-1-122-	1	G7	G2
+combined	one	0	0	-1-212-	1	G63	G2
+combined	one	0	0	-1-221-	1	G54	G7
+combined	one	0	0	-1-2221	1	G54	G63
+combined	one	0	0	-11122-	1	G57	G2
+combined	one	0	0	-11212-	2	G13	G2
+combined	one	0	0	-112211	1	G54	G13
+combined	one	0	0	-11222-	1	G54	G2
+combined	one	0	0	-122--2	1	G54	G296
+combined	one	0	0	-122212	1	G54	G3
+combined	one	0	0	-122222	1	G54	G87
+combined	one	0	0	-2-1112	1	G63	G54
+combined	one	0	0	-2-112-	1	G7	G54
+combined	one	0	0	-2-121-	1	G2	G63
+combined	one	0	0	-2-211-	1	G2	G7
+combined	one	0	0	-211--1	1	G296	G54
+combined	one	0	0	-211111	1	G87	G54
+combined	one	0	0	-211121	1	G3	G54
+combined	one	0	0	-22111-	1	G2	G54
+combined	one	0	0	-221122	1	G13	G54
+combined	one	0	0	-22121-	2	G2	G13
+combined	one	0	0	-22211-	1	G2	G57
+combined	one	0	0	1--122-	1	G7	G75
+combined	one	0	0	1--2---	4	G296	G5
+combined	one	0	0	1--2212	1	G63	G75
+combined	one	0	0	1-11212	1	G87	G75
+combined	one	0	0	1-12--2	1	G296	G75
+combined	one	0	0	1-12212	1	G64	G75
+combined	one	0	0	1-21111	1	G75	G3
+combined	one	0	0	1-22212	1	G57	G75
+combined	one	0	0	11-1212	1	G63	G3
+combined	one	0	0	1111211	1	G57	G13
+combined	one	0	0	1111212	2	G87	G3
+combined	one	0	0	1121--2	2	G87	G296
+combined	one	0	0	1121212	2	G57	G3
+combined	one	0	0	12-1---	1	G7	G296
+combined	one	0	0	12-1--1	1	G296	G63
+combined	one	0	0	12-112-	1	G7	G57
+combined	one	0	0	12-121-	2	G7	G13
+combined	one	0	0	12-122-	2	G7	G64
+combined	one	0	0	12-2112	1	G63	G57
+combined	one	0	0	1211--1	2	G296	G57
+combined	one	0	0	1211--2	1	G296	G3
+combined	one	0	0	1211111	2	G87	G64
+combined	one	0	0	2--1---	4	G5	G296
+combined	one	0	0	2--1121	1	G75	G63
+combined	one	0	0	2--211-	1	G75	G7
+combined	one	0	0	2-11121	1	G75	G57
+combined	one	0	0	2-12222	1	G3	G75
+combined	one	0	0	2-21--1	1	G75	G296
+combined	one	0	0	2-21121	1	G75	G64
+combined	one	0	0	2-22121	1	G75	G87
+combined	one	0	0	21-1221	1	G57	G63
+combined	one	0	0	21-2---	1	G296	G7
+combined	one	0	0	21-2--2	1	G63	G296
+combined	one	0	0	21-211-	2	G64	G7
+combined	one	0	0	21-212-	2	G13	G7
+combined	one	0	0	21-221-	1	G57	G7
+combined	one	0	0	2122--1	1	G3	G296
+combined	one	0	0	2122--2	2	G57	G296
+combined	one	0	0	2122222	2	G64	G87
+combined	one	0	0	22-2121	1	G3	G63
+combined	one	0	0	2212--1	2	G296	G87
+combined	one	0	0	2212121	2	G3	G57
+combined	one	0	0	2222121	2	G3	G87
+combined	one	0	0	2222122	1	G13	G57
+combined	one	0	1	--1112-	1	G75	G2
+combined	one	0	1	--11121	1	G75	G54
+combined	one	0	1	--2221-	1	G2	G75
+combined	one	0	1	--22212	1	G54	G75
+combined	one	0	1	-1-122-	1	G7	G2
+combined	one	0	1	-1-212-	1	G63	G2
+combined	one	0	1	-1-221-	1	G54	G7
+combined	one	0	1	-1-2221	1	G54	G63
+combined	one	0	1	-11112-	2	G57	G2
+combined	one	0	1	-11212-	2	G9	G2
+combined	one	0	1	-11222-	1	G54	G2
+combined	one	0	1	-122--2	1	G54	G296
+combined	one	0	1	-122211	2	G54	G8
+combined	one	0	1	-122212	1	G54	G3
+combined	one	0	1	-122222	1	G54	G87
+combined	one	0	1	-2-1112	1	G63	G54
+combined	one	0	1	-2-112-	1	G7	G54
+combined	one	0	1	-2-121-	1	G2	G63
+combined	one	0	1	-2-211-	1	G2	G7
+combined	one	0	1	-211--1	1	G296	G54
+combined	one	0	1	-211111	1	G87	G54
+combined	one	0	1	-211121	1	G3	G54
+combined	one	0	1	-211122	2	G8	G54
+combined	one	0	1	-22111-	1	G2	G54
+combined	one	0	1	-22121-	2	G2	G9
+combined	one	0	1	-22221-	2	G2	G57
+combined	one	0	1	1--122-	1	G7	G75
+combined	one	0	1	1--2---	5	G296	G5
+combined	one	0	1	1--2212	1	G63	G75
+combined	one	0	1	1-11212	1	G87	G75
+combined	one	0	1	1-12--2	1	G296	G75
+combined	one	0	1	1-12212	1	G64	G75
+combined	one	0	1	1-21111	2	G75	G9
+combined	one	0	1	1-21121	1	G75	G8
+combined	one	0	1	1-22212	1	G57	G75
+combined	one	0	1	11-1212	1	G63	G3
+combined	one	0	1	11-2111	1	G63	G8
+combined	one	0	1	1111212	4	G87	G3
+combined	one	0	1	1121--2	2	G87	G296
+combined	one	0	1	1121111	2	G57	G8
+combined	one	0	1	1121212	1	G57	G3
+combined	one	0	1	12-1---	1	G7	G296
+combined	one	0	1	12-1--1	1	G296	G63
+combined	one	0	1	12-121-	2	G7	G9
+combined	one	0	1	12-122-	4	G7	G64
+combined	one	0	1	12-2112	1	G63	G57
+combined	one	0	1	1211--1	3	G296	G57
+combined	one	0	1	1211--2	1	G296	G3
+combined	one	0	1	1211111	2	G87	G64
+combined	one	0	1	2--1---	5	G5	G296
+combined	one	0	1	2--1121	1	G75	G63
+combined	one	0	1	2--211-	1	G75	G7
+combined	one	0	1	2-11121	1	G75	G57
+combined	one	0	1	2-12212	1	G8	G75
+combined	one	0	1	2-12222	2	G9	G75
+combined	one	0	1	2-21--1	1	G75	G296
+combined	one	0	1	2-21121	1	G75	G64
+combined	one	0	1	2-22121	1	G75	G87
+combined	one	0	1	21-1221	1	G57	G63
+combined	one	0	1	21-2---	1	G296	G7
+combined	one	0	1	21-2--2	1	G63	G296
+combined	one	0	1	21-211-	4	G64	G7
+combined	one	0	1	21-212-	2	G9	G7
+combined	one	0	1	2122--1	1	G3	G296
+combined	one	0	1	2122--2	3	G57	G296
+combined	one	0	1	2122222	2	G64	G87
+combined	one	0	1	22-1222	1	G8	G63
+combined	one	0	1	22-2121	1	G3	G63
+combined	one	0	1	2212--1	2	G296	G87
+combined	one	0	1	2212121	1	G3	G57
+combined	one	0	1	2212222	2	G8	G57
+combined	one	0	1	2222121	4	G3	G87

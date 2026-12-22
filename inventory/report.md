@@ -1,0 +1,66 @@
+# What counts as a written sign in MS 408?
+
+17 December 2026 · [Open the visual inventory](index.html) · [Coverage](coverage.csv) · [Method and reader reports](method.md)
+
+**I would reconstruct a common set of recurring shapes, with separate records for how they combine and where they occur. I would leave the number of characters open.** A compact line beside a bather, a rotated diagram label and an ordinary paragraph can all contain the same combination of tall paired stems, low cups and loops. That makes a shared repertoire plausible. The evidence is much weaker for giving every visible mark in the volume a place in one alphabet.
+
+The [catalogue](inventory.csv) is an index of contrasts. Each entry describes a visible form, an alternative interpretation and source examples. Some entries are components of others. Some deliberately show how a stain, a neighbouring line or a painted pattern could mislead us. Counting the entries would not count letters.
+
+## What the survey covers
+
+All 213 records in the [Yale index](../index.csv) received full-frame visual review at reduced scale. Records 3–206 contain the manuscript leaves. The other nine show covers, flyleaf, binding or edges. The [244 mapped areas](panel_review.csv) include subdivisions of foldouts and non-page objects. They are navigation aids. The numbers 12, 59–64, 74, 91–92, 97–98 and 109–110 have no separate leaves in this set. The numbering gaps alone cannot tell us what was once written.
+
+Ten independent AI readers recorded [1,259 regional observations](regions.csv), including 1,211 cited detail boxes. Seven scans had a second reader. I drew together 55 comparisons with 139 source references. The viewer starts with the catalogue. Choose **All scans** to see a scan on its own, then clear **Ink only** to show notes and open either edition.
+
+**The regional survey is complete. Detailed identification remains open on every written side.** The readers examined selected passages at full resolution. A record can describe many labels or an entire ring. Fading, folds, clipping and covered surfaces limit what can be recovered. The [map of areas outside cited details](outside_details.csv) marks the area outside cited reader crops, including blank parchment and illustrations. The [follow-up audit](audit.md) checks some of the automatic detections beyond the readers’ regional outlines. Neither measure establishes how many signs were missed.
+
+## The strongest comparison
+
+Look first at the [opening of f8v](examples/wide.png). A long upper line joins stems roughly 255 pixels apart. Each stem meets a different low horizontal pair. Between them sit a small round, a stacked loop, a high turn and two rounds. To the right on that same row the two tall stems stand much closer. [The other side, f8r](examples/wide2.png), shows a related wide construction with fainter ink. On [f42r](examples/double.png) the high lines even overlap in two levels, above smaller upright forms.
+
+There are at least three readings. One long sign could contain smaller ones, two lower groups could share a flourish, or the upper structure could act on the passage below. The first-line setting makes decoration a serious possibility. The [expanded hollow outline on f76r](examples/outline.png) and [dots inside loops on f42v](examples/ornament.png) strengthen that alternative. A plain connected-component rule loses the difference. On f8v the two printed editions even make different choices for the ends of the long span.
+
+| f8v.1, up to and including the break at the illustration | Reading |
+|---|---|
+| Zandbergen–Landini 3b | `<%>{c@216;h}od.soo{c@196;h}<->` |
+| Takahashi 2a | `<%>cthod.soocth<->` |
+
+Neither string alone tells a reader how far the upper stroke reaches. Compare both against the [Yale image](https://collections.library.yale.edu/download/tiff/1006091).
+
+## When a connection crosses the line
+
+In the [lower left of f113r](examples/stack.png), look beside the pale star, then the red star below it. A small stacked loop sits on the left end of a much broader double bar in each place. The upper one aligns with a row of slants. The lower one aligns with a detached cap and low curves. Both broad bars reach down to the beginning of a new row. Reader 10 had already noted the first broad link. The [edge audit](audit.md) led me to the second and to this comparison.
+
+I would split the small loops from the tall forms for a first reading. The upper neighbours continue along the same baseline as each small loop, and the two large forms occupy the same position beside stars. A deliberate link between rows remains possible. Enlarging the scan shows contact but gives no pen order. On [f111r](examples/near.png) the relation reverses. A thin shaft approaches a double loop **from above** beside the red star. The apparent join there is especially sensitive to the contrast rule.
+
+The two transcriptions put the breaks in the same places. On f113r.38–39 both open the successive rows with `daiin` and `<%>pcheockhy`. On .41–42 ZL starts `dsheo.oin` and `<%>pcheodaiin`, while IT starts `dsheo.ain` and `<%>pcheodaiin`. These readings reflect a decision to follow rows. At the lower detection threshold, components 6614 and 7204 in [scan 199](traces/199.csv) each include ink from two rows. At the higher one they break into ten and fourteen pieces. Neither result defines the units of writing.
+
+## Does the distinction travel?
+
+- **Between contexts.** On [f77r](examples/bath.png) follow the short line beside the figure. A small ring precedes two outward loops on uprights, then a linked pair of cups, a double lobe and a falling curve. On the [rosettes foldout](examples/rosette.png), turned a quarter turn, some of the same components recur with additional signs. Compare the [outer wheel on f68r3](examples/stararc.png), [two short tiers by the figures on f70v2](examples/zodiac.png), the [painted vessel on f99r](examples/vessel.png) and [the side of f87v](examples/edge.png). These are resemblances in construction. They establish neither identical words nor identical functions.
+- **Around a ring.** On f57v compare the [top](examples/north.png), [right](examples/east.png), [bottom](examples/south.png) and [left](examples/west.png) of the second written ring, turned to the same local orientation. Look for an angle, a fork with a short cap, paired shafts, a hooked descending stroke, a taller crossed form, then a little loop with an angular neighbour. The tall form changes while the order around it survives. The last two small parts could occupy one position or two. Repetition alone does not choose a segmentation.
+- **Joined or separate.** A [detached cap on f96r](examples/pale.png), a [joined example on f76r](examples/joined.png) and a [disputed hairline on the same page](examples/dispute.png) support recording position and contact separately. The [six-window pilot](../analysis/placement/report.md) picked its spacing examples after inspection. Its 9 and 57 pixel left gaps are an illustration of possible variation. On [f41v](examples/float.png) a cap above a chain of small bends has a less obvious two-foot support. This is a useful check on a definition that requires a continuous bar.
+- **Slants and turns.** Compare [different run lengths on f76v](examples/longrun.png) with the separate little arches on [f2r.10](examples/arc1.png) and [f49r.15](examples/arc2.png). The [two endings on f19v.4](examples/noarc.png) lack the same clear extra arch. The earlier cases were selected using the transcription. ZL gives `e'a'iin` and `da'iin` where IT gives `saiin` and `daiin`. Preserve the apostrophes, the number of visible slants and the sweep of the return as different observations. There is still no established reading of `aiin` as “hot” or as a suffix.
+- **A challenge to a single inventory.** In [the upper writing of f116v](examples/last.png), crosses separate strings of narrow humps, tall angular strokes and loops. A small elevated loop over low cups occurs at the left of the lowest row. ZL includes `oror.sheey<!valsch vbren so nim gaf mich o>`. IT has no page heading for this side. Different-looking forms can coexist in one passage. Another writer, a different script or a change of task could explain this. Neither ink tone nor position dates an intervention.
+
+## What should stay separate
+
+On [f1r](examples/fork.png) the two red forks stand at openings. On [f67r2](examples/red.png) red ink forms extended runs with familiar small bodies. Colour does not do one job throughout the book. Compare the [striped red centre on f35r](examples/flower.png) and the [hatched band on f70v2](examples/hatches.png) before treating short bars or dots as characters.
+
+The [column at f49v](examples/column.png), [isolated series on f66r](examples/list.png), [tiny vertical group at f4r](examples/root.png), [dark group between fish](examples/fish.png), [branched mark on f2v](examples/branch.png) and [low mark on f8v](examples/foot.png) each have their own context. ZL explicitly comments `kchor<!mark above o>` at f2v.5. Zandbergen [identifies the quire mark on f8v](https://www.voynich.nu/q01/). A catch-all list of unusual characters would mix these functions. The [separate review table](separate.csv) includes uncertain and potentially later marks without treating their dates as settled.
+
+On [f50r](examples/opening.png) a tall loop, linked cups and the lower part of a double lobe seem to sit inside a flower. [The next leaf](examples/below.png) supplies the same configuration at the right spacing. The rim cuts through the writing. My judgment is that this is a probable view of f51r through a hole. A separate label would double-count the ink. The [opening on f72r1](examples/wheelhole.png) also reveals writing on another surface. Its exact source remains unresolved.
+
+## What other readers and prior work change
+
+The seven double readings were preserved separately. Readers 01 and 05 both identified a fork and small angular shape in the second written ring on f57v. They grouped the interior differently. Readers 03 and 06 split f67r into 21 and 11 records respectively. Both saw red and brown writing. Readers 02 and 10 called the top line of f116v marginal and prose respectively. They agree more closely on its visible strokes. On f1r the red forks were put under margin or other. The f76r opening, f99r vessel and f104r opening provide additional overlapping observations. These differences in the size and category of a region are why record counts cannot estimate sign frequencies.
+
+I checked the [Bouchard repository at revision 816e49d](https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41). These comparisons have precedents.
+
+- The [four arcs of f57v](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-nombres-et-reperes/roue/RAPPORT.md) were already compared position by position, with references to D’Imperio, Grove and Stolfi. Bouchard explicitly discusses counting 17 groups or separately counting the adjacent angle to get 18 units. Our readers found the shapes independently. I selected the four matching arc details after seeing the ZL line. This is a visual check of a known comparison.
+- [The colour study](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-consignes-de-couleur/RAPPORT.md) already records the three marks on f4r. Its readers differed over the outer forms. The [earlier arch study](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-petit-arc/RAPPORT.md) includes the marked and unmarked comparisons above. [Petersen’s discussion](https://voynichportal.com/2016/02/03/on-the-bench/) also documents different caps and broken low links.
+- [Study 89](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-14-gestes-du-scribe/RAPPORT.md) compares geometry of uprights in different settings. [Study 156](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-15-formes-et-legendes/RAPPORT.md) compares isolated forms in labels and paragraphs using transcribed units. Its [foldout correction](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-15-formes-et-legendes/LECTURE.md) shows how a numeric folio filter loses fRos. These analyses cannot independently determine the units they start from. No priority claim is made here.
+
+## What would change my judgment
+
+The strongest rival to a common repertoire is that similar pen movements produce similar shapes in otherwise different systems. A stricter test would learn the possible combinations from ordinary rows, then predict the neighbours and attachment of forms in withheld labels and diagrams, with local rotation fixed independently. Repeated failures concentrated in one setting would favour a separate inventory. To test the opposite bias, classify lower strokes before revealing anything above them. This survey provides locations for those tests. It does not report them as completed.

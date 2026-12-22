@@ -1,0 +1,49 @@
+strict	observed	test	sample	total	actual	expected	p	adjusted
+1	0	short_only	fit	53	18	17.517		
+1	0	short_only	check	51	14	14.269		
+1	0	short_only	pilot	6	2	2.667		
+1	0	short_only	all	110	34	34.452	0.6139	1.0
+1	0	long_only	fit	53	2	0.728		
+1	0	long_only	check	51	1	0.771		
+1	0	long_only	pilot	6	0	0.0		
+1	0	long_only	all	110	3	1.499	0.1783	1.0
+1	0	either	fit	53	24	22.0		
+1	0	either	check	51	19	18.437		
+1	0	either	pilot	6	3	3.0		
+1	0	either	all	110	46	43.437	0.259	1.0
+1	1	short_only	fit	21	4	4.25		
+1	1	short_only	check	15	6	3.833		
+1	1	short_only	pilot	5	1	1.0		
+1	1	short_only	all	41	11	9.083	0.1937	1.0
+1	1	long_only	fit	21	1	0.5		
+1	1	long_only	check	15	1	0.5		
+1	1	long_only	pilot	5	1	1.333		
+1	1	long_only	all	41	3	2.333	0.4021	1.0
+1	1	either	fit	21	6	5.75		
+1	1	either	check	15	8	5.333		
+1	1	either	pilot	5	2	2.333		
+1	1	either	all	41	16	13.417	0.0927	1.0
+0	0	short_only	fit	53	18	18.822		
+0	0	short_only	check	51	15	15.804		
+0	0	short_only	pilot	6	2	2.667		
+0	0	short_only	all	110	35	37.293	0.7969	1.0
+0	0	long_only	fit	53	2	0.728		
+0	0	long_only	check	51	1	0.66		
+0	0	long_only	pilot	6	0	0.0		
+0	0	long_only	all	110	3	1.388	0.1427	1.0
+0	0	either	fit	53	25	23.972		
+0	0	either	check	51	21	20.639		
+0	0	either	pilot	6	3	3.0		
+0	0	either	all	110	49	47.611	0.3944	1.0
+0	1	short_only	fit	21	5	4.5		
+0	1	short_only	check	15	6	3.833		
+0	1	short_only	pilot	5	1	1.0		
+0	1	short_only	all	41	12	9.333	0.1038	1.0
+0	1	long_only	fit	21	1	0.5		
+0	1	long_only	check	15	1	0.5		
+0	1	long_only	pilot	5	1	1.333		
+0	1	long_only	all	41	3	2.333	0.4021	1.0
+0	1	either	fit	21	7	6.25		
+0	1	either	check	15	8	5.333		
+0	1	either	pilot	5	2	2.333		
+0	1	either	all	41	17	13.917	0.059	0.708

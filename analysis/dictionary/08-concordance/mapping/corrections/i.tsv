@@ -1,0 +1,236 @@
+scan	action	x0	y0	x1	y1	turn	visible	caution
+170	remove	0	0	705	3801	0	exposed edge and angled hatching	replace sideways row, lower row mostly hidden
+170	remove	5260	500	5510	1000	0	crease between panels	no visible writing
+170	remove	1980	650	2310	784	0	petal and central disk	no writing seen
+170	remove	2150	965	2240	1250	0	green oval edge	between left sections
+170	remove	2450	1900	2980	3600	0	scratches on dark root and faint pale lines beside leaves	no clear text
+170	add	487	920	548	1009	90	three small shapes at upper end of sideways row	underlying leaf
+170	add	487	1010	548	1158	90	upright above small joined curves	underlying leaf
+170	add	465	1183	548	1317	90	high crossed loops and small rounds	underlying leaf
+170	add	475	1330	550	1510	90	series of short curves and high dark loop	underlying leaf
+170	add	480	1515	555	1631	90	low row with crossed tail	underlying leaf
+170	add	476	1670	550	1786	90	dark double curve between small forms	underlying leaf
+170	add	488	1800	548	1968	90	pale paired groups	underlying leaf, break unclear
+170	add	456	1990	546	2197	90	tall pair rising from pale sequence	underlying leaf
+170	add	461	2230	551	2446	90	high joined top and three low forms	underlying leaf
+170	add	455	2490	556	2700	90	tall crossed loop near green stain	underlying leaf
+170	add	479	2702	564	2842	90	paired ascenders and lower curves	underlying leaf
+170	add	484	2848	570	3006	90	paired ascenders at bottom of sideways strip	underlying leaf
+170	note	0	0	7642	3801	0	three panels and sideways strip checked	wide overlap at first and last rows, several high loops cut close, underlying strip repeats in later views
+171	remove	0	0	110	1800	0	clipped neighbouring line ends	visible on 170
+171	remove	1968	740	2060	840	0	upper right bud rim	between groups
+171	remove	1858	778	1925	817	0	brown tip under paired loops	bud rim only
+171	remove	2061	787	2110	907	0	right bud	adjacent ink starts to right
+171	remove	1189	885	1350	978	0	two bud tips between lowest groups	circular rims
+171	remove	1060	968	1860	2250	0	outlines below last row	pale plant detail
+171	note	0	0	2731	3750	0	seven rows and upper number present	several boxes combine ink at two heights, faint ends uncertain
+172	remove	0	0	409	3697	0	partial sideways writing and hatching	already on 170
+172	remove	2590	300	2770	500	0	speck by gutter	no clear strokes
+172	remove	1820	1240	2070	1400	0	high blue flower edge	beneath penultimate row
+172	remove	500	1329	2400	2920	0	blue flowers and leaves	below last row
+172	note	0	0	2838	3697	0	both blocks including long opening stroke present	many repeated short boxes at last two rows
+173	remove	0	0	126	1650	0	far left facing ends	seen on 172
+173	remove	1570	394	1640	470	0	flower outline	outside row ends
+173	remove	1446	482	1780	927	0	green veins by flower	right edge of rows
+173	remove	1557	1020	1670	1141	0	stalk edge	below row end
+173	remove	934	1082	1386	1350	0	tips of lower green leaf with trapped marks	replace separate groups
+173	remove	1386	1220	1600	1340	0	last leaf tip	below text
+173	remove	2246	1275	2285	1345	0	draft over single brown hook beneath flower	replace with hand box
+173	add	1143	1038	1196	1098	0	single open curve with upper hook	isolated between pointed tips
+173	add	1241	1052	1376	1119	0	short run of slants	before wider group
+173	add	1262	1113	1343	1177	0	two short curves and high hook	near pointed tip
+173	add	1151	1118	1198	1178	0	small vertical pair of loops	between pointed tips
+173	add	1030	1130	1108	1206	0	two small joined loops	between pointed tips
+173	add	2246	1275	2285	1345	0	single brown hook beneath flower	possibly stray mark
+173	note	0	0	2699	3745	0	upper left block and number checked	pigment interrupts right side, single hook far right possible stray
+174	remove	0	0	419	3697	0	partial sideways writing beneath leaf	seen on 170
+174	remove	1550	433	1647	520	0	leaf edge	beside small group
+174	remove	1785	441	2020	629	0	inner leaf edges	right group begins farther right
+174	remove	1290	780	1650	1500	0	green leaf tips and stems	below last group at this width
+174	remove	1200	1252	1270	1340	0	green tip	right of text
+174	remove	2800	1830	2858	2300	0	other leaf	outside main page
+174	remove	2454	3415	2635	3603	0	draft over slender stroke and angular form ending in dark hook	replace with hand box
+174	remove	2600	3490	2760	3670	0	dark lower fold	adjacent to notation
+174	add	2454	3415	2635	3603	0	slender stroke and angular form ending in dark hook	possibly later notation
+174	note	0	0	2858	3697	0	taper and right groups present, lower notation retained	upper bar and isolated crossed group may share boxes with leaf margins
+175	remove	0	0	122	3765	0	clipped previous leaf	see 174
+175	remove	2305	104	2505	232	0	clipped number behind	seen on 177
+175	remove	410	120	889	147	0	top edge	above labels
+175	remove	1053	124	1230	250	0	pale label between two stems	replace split boxes
+175	remove	1280	239	1420	360	0	two small rows	separate vertically
+175	remove	284	290	515	369	0	draft over looped row inside upper green oval	replace with hand box
+175	remove	677	712	2490	798	0	roots above first block	spines, hole and long sweep
+175	remove	340	1308	498	1419	0	draft over raised stem and short strokes on red band	replace with hand box
+175	remove	490	1380	2515	1440	0	root contours under second tier	above next block
+175	remove	312	1968	501	2071	0	draft over high double loop with smaller forms in white window	replace with hand box
+175	remove	626	2003	744	2118	0	root end	above third block
+175	remove	2160	2380	2430	2500	0	leaf tips	below third block
+175	remove	296	2662	487	2756	0	draft over round and tall then short dark strokes in white window	replace with hand box
+175	remove	925	2940	1450	3066	0	horizontal root edge and dangling curves	above lower text
+175	remove	1783	2940	2105	3021	0	right root tip and leaf	above lower text
+175	remove	1910	3290	2180	3560	0	red fruit strokes	outside lower text
+175	remove	1600	3348	1885	3550	0	stem contours	below text
+175	add	1095	144	1197	228	0	small dark curve above short faint row	transfer obscures left
+175	add	1305	254	1385	306	0	short oval and hook row	stacked between root tips
+175	add	284	290	515	369	0	looped row inside upper green oval	on vessel
+175	add	1311	307	1386	349	0	shorter row of slants	under hook row
+175	add	340	1308	498	1419	0	raised stem and short strokes on red band	second vessel, paint masks ink
+175	add	312	1968	501	2071	0	high double loop with smaller forms in white window	third vessel
+175	add	296	2662	487	2756	0	round and tall then short dark strokes in white window	fourth vessel
+175	note	0	0	2702	3765	0	all four tiers, vessel labels and numeral checked	first two tiers tightly crowded, tiny groups near upper roots may touch contours
+176	remove	2700	0	2802	3697	0	neighbouring page	partial
+176	remove	1900	546	2500	615	0	broad hooked root	above first row
+176	remove	700	560	1250	638	0	brown root ends	above first row
+176	remove	1740	710	1854	841	0	hole and spots	between groups
+176	remove	400	710	604	800	0	draft over pale pair of tall forms with dark tail	replace with hand box
+176	remove	455	1227	628	1338	0	draft over long upright above dark little strokes	replace with hand box
+176	remove	700	1307	2177	1346	0	roots under second tier	above next text
+176	remove	2308	1567	2560	1661	0	blue root rim	above labels
+176	remove	480	1892	676	1982	0	draft over low sequence and detached marks	replace with hand box
+176	remove	1830	2090	2366	2187	0	red root tips and curve	over first row
+176	remove	810	2092	1570	2142	0	root points	above third block
+176	remove	1890	2430	2490	2525	0	green leaf upper edge	above right text
+176	remove	492	2621	666	2718	0	draft over dark low rising row	replace with hand box
+176	remove	1918	2637	1970	2714	0	scallop on leaf	between groups
+176	remove	2030	2700	2460	2892	0	scalloped leaf edge	right of short groups
+176	remove	1150	3040	2220	3200	0	blue stems	below last left row
+176	add	400	710	604	800	0	pale pair of tall forms with dark tail	top vessel red band
+176	add	455	1227	628	1338	0	long upright above dark little strokes	second vessel red band
+176	add	480	1892	676	1982	0	low sequence and detached marks	third vessel red band
+176	add	492	2621	666	2718	0	dark low rising row	lowest vessel red band
+176	note	0	0	2802	3697	0	all tiers and split lower block present including low right group	vessel tops ornamental, paint on bands limits detail
+177	remove	0	0	104	3756	0	facing ends and root	see 176
+177	remove	700	65	902	119	0	upper edge	above label
+177	remove	280	1180	2300	1260	0	root tips above first full row	small strokes
+177	remove	1890	1560	2200	1700	0	serrated leaves	right of text
+177	remove	492	2238	1969	2326	0	root tips below labels	above lower text
+177	add	2121	1322	2172	1405	0	isolated hook at right of first full row	before leaf
+177	note	0	0	2676	3756	0	checked three labelled tiers, two blocks, number, blank lower area	faint marks over first label and near roots uncertain
+178	remove	0	0	520	3715	0	sideways remnants under left page	seen on 170
+178	remove	3200	1600	3520	1724	0	horizontal root	before first long row
+178	remove	5740	1670	6000	1730	0	curved stalk edge	above first row
+178	remove	6420	1675	7200	1728	0	horizontal root and pale accents	above first row
+178	remove	2740	1680	2877	1960	0	stem detail	right of left panel
+178	remove	2377	2280	2750	2493	0	long curved foot and root	above first row end
+178	remove	6416	2447	7200	2710	0	blue flowers and leaves	under ending
+178	remove	6000	2524	6280	2700	0	serrated tip	below text
+178	remove	5160	2590	5480	2680	0	leaf in fold	below text
+178	remove	4180	2609	4440	2680	0	faint lower plant tips	under long last row
+178	note	0	0	7486	3715	0	left labels and rows, two blocks across extended right checked	faint rightmost endings crowded near crease, some high forms clipped
+179	remove	0	0	120	3000	0	facing plant	neighbouring page
+179	remove	2271	355	2340	429	0	draft over upper curved angle to right of green leaf	replace with hand box
+179	remove	2261	436	2328	501	0	draft over small lower hook with tail	replace with hand box
+179	remove	2275	1035	2344	1107	0	draft over small pair of curves by star points	replace with hand box
+179	remove	2202	1945	2294	2026	0	draft over nested hooks by crack above first block	replace with hand box
+179	remove	1310	2100	1510	2160	0	root base	above opening row
+179	remove	550	2110	910	2182	0	root ends above opening	avoid high paired strokes
+179	remove	700	3400	960	3600	0	crease at foot	mark from underlying leaf
+179	add	2271	355	2340	429	0	upper curved angle to right of green leaf	cut by fold
+179	add	2261	436	2328	501	0	small lower hook with tail	cut by fold
+179	add	2275	1035	2344	1107	0	small pair of curves by star points	cut by fold
+179	add	2202	1945	2294	2026	0	nested hooks by crack above first block	uncertain stray mark
+179	note	0	0	2698	3779	0	upper and middle labels, exposed fragments and lower rows present	short right ending indistinct in green transfer, edge cut off
+180	remove	0	0	427	3864	0	repeated underlying leaf sliver	see 170
+180	remove	4880	100	5100	266	0	number on page behind	see 183
+180	remove	2902	576	3050	646	0	draft over dark low row on red	replace with hand box
+180	remove	3200	762	4180	842	0	striped root contours	above first row centre
+180	remove	6650	872	7250	1059	0	diagonal stalk and outlined bud	right of first row
+180	remove	6900	1060	7250	1210	0	continuation of stalk	above last row of block
+180	remove	5600	1330	6130	1395	0	first root outline	below opening block
+180	remove	2911	1366	3078	1457	0	draft over pair of high marks and smaller curves	replace with hand box
+180	remove	5298	1449	5481	1531	0	draft over faint row on green	replace with hand box
+180	remove	3800	1530	4310	1607	0	curved root and underside	opening below it
+180	remove	4760	1530	4910	1606	0	green point	above writing
+180	remove	6700	1610	7470	1675	0	base of several roots	above second block
+180	remove	5800	1614	6485	1669	0	root tips	above second block
+180	remove	5270	2230	5506	2505	0	green lower vessel	replace with three uncertain rows
+180	remove	1185	2260	1300	2320	0	root tip above left text	close to first row
+180	remove	2030	2260	2130	2410	0	stalks in gap	left panel
+180	remove	7360	2470	7500	2700	0	pale stem	below text
+180	remove	5500	2540	5950	2630	0	top of bottom root	under third block
+180	remove	2620	3000	2880	3200	0	faint crease	below left text
+180	remove	4570	3050	5000	3270	0	folded bottom and short row	replace with two groups
+180	add	2902	576	3050	646	0	dark low row on red	centre panel first vessel
+180	add	5287	634	5457	732	0	rising and falling dark strokes	right panel first vessel, weak on red
+180	add	2911	1366	3078	1457	0	pair of high marks and smaller curves	centre panel second vessel
+180	add	5298	1449	5481	1531	0	faint row on green	right panel second vessel, scratched
+180	add	2936	2140	3130	2241	0	dark low series and pale high right pair	centre panel third vessel
+180	add	5290	2303	5493	2368	0	tall pair between dark curves	right panel third vessel
+180	add	5295	2370	5496	2428	0	low narrow row over green	faint, possibly interrupted
+180	add	5285	2428	5496	2494	0	third row of small dark shapes on green	spot and paint obscure parts
+180	add	4813	3126	4945	3195	0	two low curves and tall upright	fades into bottom fold
+180	add	4624	3132	4803	3206	0	row against edge of blue root	just inside bottom fold
+180	note	0	0	8176	3864	0	checked all panels, six vessel bands and low labels including near bottom fold	faint left starts and groups crossing dark fold at right, rows overlap in narrow spaces
+181	remove	0	0	230	3795	0	sliver of other page	see 180
+181	remove	230	0	2920	310	0	numbers and label above main page	on leaves behind
+181	remove	2671	438	2794	520	0	draft over pale oval and faint high stroke	replace with hand box
+181	remove	309	800	542	912	0	draft over double loop then small and raised forms	replace with hand box
+181	remove	1720	1060	1920	1130	0	root descending between groups	above first row
+181	remove	2210	1070	2530	1145	0	leaf edges	above label
+181	remove	2664	1078	2772	1159	0	draft over double high mark and following curve	replace with hand box
+181	remove	2560	1150	2790	1260	0	brown root cut	beside partial label
+181	remove	2100	1245	2740	1348	0	thick brown stalk	interrupts writing
+181	remove	348	1264	523	1340	0	draft over dark hooks framing low row	replace with hand box
+181	remove	2220	1550	2760	1630	0	green leaf upper edges	beneath first block
+181	remove	418	2118	590	2222	0	draft over raised ends and short dark forms	replace with hand box
+181	remove	750	2250	1240	2300	0	red root underside	above second block
+181	remove	1810	3015	2510	3340	0	pale shading and curved outlines	likely transfer
+181	add	2671	438	2794	520	0	pale oval and faint high stroke	upper right crease
+181	add	309	800	542	912	0	double loop then small and raised forms	upper vessel
+181	add	2664	1078	2772	1159	0	double high mark and following curve	dark stain against outer edge
+181	add	348	1264	523	1340	0	dark hooks framing low row	upper vessel base
+181	add	418	2118	590	2222	0	raised ends and short dark forms	lower vessel base
+181	note	0	0	2981	3795	0	two plant tiers and labels, both blocks and blue vessels checked	faint row beginnings, blackened right edge, lower band indistinct
+182	remove	750	0	1020	230	0	group above top edge	visible on 180
+182	remove	2740	0	2838	3697	0	partial facing leaf	outside main page
+182	remove	2380	420	2699	479	0	row of short curves	edge of plant above label
+182	remove	375	780	675	1180	0	indistinct traces on red and blue paint	consolidate ambiguous dark marks
+182	remove	1750	1830	2580	1975	0	rising root shoots	right of short last row
+182	remove	687	2410	2320	2480	0	tips of small brown and red roots	above last block
+182	add	472	798	587	864	0	two dark curved forms near top of red band	possibly marks on paint
+182	add	430	1015	656	1127	0	intermittent dark band with pale loop	may be paint texture
+182	add	485	2020	674	2100	0	line of dark patches on red	possible covered strokes, very weak
+182	add	500	2378	720	2458	0	row of angular shapes across blue	possible covered strokes or ornament
+182	note	0	0	2838	3697	0	five upper and three lower labels and two blocks checked, number at foot	vessel traces retained provisionally, heavy paint prevents reading
+183	remove	0	0	214	3805	0	facing page and gutter specks	clipped
+183	remove	2160	110	2340	216	0	broken number	combine
+183	remove	2068	124	2130	205	0	edge stain	left of number
+183	remove	2420	226	2688	2490	0	marks on leaf beyond right edge	incomplete and darkened
+183	remove	235	580	376	1570	0	star points	beside line openings
+183	remove	255	1570	425	3125	0	stars and tails	beside lower line openings
+183	remove	379	3507	501	3586	0	draft over two thin angled figures below column	replace with hand box
+183	add	2166	125	2330	223	0	three figures above stained row	later numbering
+183	add	379	3507	501	3586	0	two thin angled figures below column	likely separate numbering
+183	note	0	0	2688	3805	0	dense rows and numbers checked	diagonal traces near lower right x2216 y3279 uncertain, stain interrupts upper rows
+184	remove	586	1375	650	1440	0	star tip	beside tall opening
+184	remove	585	1910	670	2900	0	stars and tails	lower section
+184	remove	2603	3025	2634	3079	0	draft over dark comma beside last lines	replace with hand box
+184	add	2603	3025	2634	3079	0	dark comma beside last lines	possibly stray
+184	note	0	0	2762	3697	0	main column through last long row and right tick checked	narrow vertical after short row near x2027 y1100, uncertain connection
+185	remove	0	0	166	3811	0	facing page slivers	seen on 184
+185	remove	1930	91	2090	162	0	three figures at head	replace multiple boxes
+185	remove	216	1270	402	3150	0	stars and tails	lower left
+185	add	1933	94	2083	166	0	three figures above first row	later numbering
+185	note	0	0	2677	3811	0	full column checked, top numeral separated	upper rows rise, stain masks last group near x2450 y600
+186	remove	348	575	470	1570	0	points on tailed stars	left of writing
+186	remove	180	860	257	964	0	red fleck	beneath edge
+186	remove	267	1384	328	1454	0	draft over crossed oblique strokes outside pale star	replace with hand box
+186	remove	341	1570	512	2865	0	stars and tails	one point reaches text near x530
+186	add	267	1384	328	1454	0	crossed oblique strokes outside pale star	marginal or scratch
+186	note	0	0	2744	3704	0	long column from first upright to final short row checked	cross outside star uncertain, some ascenders touch preceding row
+187	remove	0	0	133	3771	0	cropped facing leaf	see 186
+187	remove	2210	80	2450	168	0	two marks behind leaf	top edge
+187	remove	2220	185	2420	302	0	upper figures	replace clipped final figure
+187	remove	172	728	347	2960	0	stars and long curved tails	below upper star
+187	remove	286	3480	412	3680	0	fold edge	below text
+187	add	2229	185	2397	293	0	three figures	later numbering
+187	note	0	0	2662	3771	0	high opening bar and final centred row checked	small isolated fleck under column at x700 y3160 doubtful
+188	remove	260	65	1340	150	0	high pair and two tips from underlying page	separate from long opening bar
+188	remove	357	467	423	1450	0	star points	left of openings
+188	note	0	0	2663	3701	0	full tall column and low short row checked	interlocking raised strokes ambiguous especially central rows, light ink at foot
+189	remove	0	0	146	3787	0	clipped facing leaf and gutter	see 188
+189	remove	2230	65	2420	148	0	two small tips above leaf	other page
+189	remove	226	1100	341	1980	0	star tips	retain adjacent openers
+189	remove	210	2060	374	3050	0	lower stars and tails	retain adjacent openers
+189	remove	222	3540	470	3700	0	folded edge	at foot
+189	note	0	0	2635	3787	0	all rows checked including high double bars and pale last lines	miniature star appears drawn, some ends cropped close

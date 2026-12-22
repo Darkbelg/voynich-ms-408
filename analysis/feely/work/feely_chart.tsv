@@ -1,0 +1,41 @@
+Feely's cipher alphabet and initial clues, transcribed from D'Imperio (1978), Figure 25, p. 103 (PDF p. 105), captioned "Adapted from Feely 1943, pp. 11, 34-35".
+Source image: analysis/decipherment-review/01-attempts/early/dimperio.pdf#page=105
+Glyphs are D'Imperio's hand redrawings. glyph_class is our grouping of rows that draw the same shape; columns/rows follow the four printed columns and nine printed rows.
+
+col	row	glyph_class	glyph_as_drawn	value
+1	1	hook2	2 (curved hook)	A
+1	2	c	c	C
+1	3	P	P	D
+1	4	tall	Ḟ (tall looped shaft)	E
+1	5	ring	o	F (B V O)
+1	6	arc	^	G. H
+1	7	arc	^	H. G
+1	8	eight	8	I
+1	9	tail	ɢ	NE
+2	1	tail	ɡ (loop with curved tail)	L
+2	2	c	c	M
+2	3	hook2+9	2,9	N (UNT)
+2	4	ring_o	o	O (F V B)
+2	5	four	4	P
+2	6	nine	9	R
+2	7	a	a	S
+2	8	hook2	2	T
+2	9	eight	8	EX
+3	1	sigma	σ	U
+3	2	tall_cross	ṱ	ND
+3	3	tall_cross	ṱ	DER
+3	4	tall_cross	ṱ	ER, RE, E
+3	5	tall_cross	ṱ	PER
+3	6	hook2_c	²c	RUM
+3	7	arc_pair	⌒⌒	HUM
+3	8	eight_tail	8	ME
+3	9	strokes	| | )	-M
+4	1	hook2	2	ST
+4	2	hook2+9	2,9	UM
+4	3	tail	ɡ	TINC
+4	4	tall_grid	ḞḞ	UND
+4	5	tall_grid	ḞḞ	UNDR
+4	6	tall_grid	ḞḞ	PERM
+4	7	tall_grid	ḞḞ	EM, ME
+4	8	tall_grid	ḞḞ	MER
+4	9	stroke	| )	-N

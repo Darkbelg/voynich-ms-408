@@ -1,0 +1,3 @@
+# Greek addition fixed before inspecting its images
+
+Use Urb.gr.76, first three successive regular lines of Cleomedes on 1r, or 1v then 2r if the incipit does not allow this, and, separately, the first three successive regular lines on 63r (next in the assigned run if necessary). The two are attributed to one copyist in different styles, so they count as one historical witness, two appearances. The latter is a stress test of how much changes within an attributed hand. Keep them separate without naming the relationship to the readers. The year in the second hand on 58v pertains to the first block. The Cretan connection rests on scholarship and an independently located work of the scribe. Require no particular result in the Greek addition.

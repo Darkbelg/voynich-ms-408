@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MS 408 · Blind comparison of plant drawings and opening strokes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#202a32);font-family:var(--font-sans,system-ui,sans-serif);font-size:14px}
+main{max-width:780px;margin:auto;--same:var(--chart-2,#198875);--diff:var(--chart-1,#ba6024);--tie:var(--muted-foreground,#767676);--edge:var(--border,#d6dbe0)}
+.heading{font-weight:620;font-size:15px;line-height:1.35}
+#counts{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:9px 0 8px}
+#counts span{display:inline-flex;align-items:center;gap:5px}
+i{border-radius:3px;height:10px;width:10px;background:var(--hue)}
+#bar{display:flex;gap:3px;overflow:hidden;height:16px;border-radius:4px}
+#bar div{flex:1;background:var(--hue)}
+.note{font-size:13px;color:var(--muted-foreground,#52606b);line-height:1.5;margin:6px 0 12px}
+.tablist{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 12px}
+button{color:inherit;font:inherit;line-height:1.35;font-weight:510;background:none;cursor:pointer;border:1px solid var(--edge);border-radius:var(--radius,8px);padding:7px 12px;font-size:13px}
+button[aria-pressed=true]{color:var(--primary-foreground,#fff);background:var(--primary,#273642);border-color:var(--primary,#273642)}
+#caption{font-size:14px;line-height:1.5;margin-bottom:8px}
+.row{display:grid;grid-template-columns:48px minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:8px}
+.labels{font-size:12px;color:var(--muted-foreground,#52606b);font-weight:560;text-align:center;padding:0 0 5px}
+.pair{border-left:3px solid var(--edge);margin:0 0 10px;padding-left:4px}
+.pair:first-child{border-color:var(--chart-3,#4e678d)}.pair:nth-child(2){border-color:var(--chart-4,#987296)}
+.pair .row+.row{margin-top:3px}
+.row b{font-size:13px;font-weight:600;text-align:center}
+img{display:block;width:100%;height:102px;object-fit:contain;background:white;border-radius:3px}
+@media(max-width:500px){img{height:74px}.row{grid-template-columns:36px minmax(0,1.1fr) minmax(0,1fr);gap:4px}#counts{gap:9px;font-size:12px}.tablist button{font-size:12px;padding:7px}.labels,.row b{font-size:12px}#bar{gap:2px}}
+</style></head>
+<body><main>
+<div class="heading">Did similar plant drawings go with similar opening strokes?</div>
+<div id="counts"></div><div id="bar" aria-hidden="true"></div>
+<div class="note">Each block compares two ways of pairing four pages. The same pages appear in several comparisons.</div>
+<div class="tablist"><button onclick="show(2)" id="roots" aria-pressed="true">Similar roots</button><button onclick="show(0)" id="best" aria-pressed="false">Strongest agreement</button><button onclick="show(1)" id="worst" aria-pressed="false">Strongest disagreement</button></div>
+<div id="caption" aria-live="polite"></div>
+<div id="reading" class="note"></div>
+<div class="row labels"><span>Page</span><span>Lower drawing</span><span>Opening strokes</span></div>
+<div id="examples"></div>
+<div class="note">Each row shows the two crops from one page. The bars on the left group the pages favoured by the drawing scores. These examples were selected after scoring.</div>
+</main>
+<script>
+const data=DATA_JSON;
+const names=['Same pairing','Opposite','Tied'],tones=['same','diff','tie'];
+const el=id=>document.getElementById(id);
+data.counts.forEach((value,i)=>{
+const style=' style="--hue:var(--'+tones[i]+')"';
+el('counts').insertAdjacentHTML('beforeend','<span'+style+'><i></i><b>'+value+'</b> '+names[i]+'</span>');
+el('bar').insertAdjacentHTML('beforeend',('<div'+style+'></div>').repeat(value));
+});
+function show(k){
+['best','worst','roots'].forEach((id,i)=>el(id).setAttribute('aria-pressed',String(i===k)));
+let [a,b,c,d]=data.examples[k];
+const f=n=>'f'+n+'r';
+const pairs=(a,b,c,d)=>f(a)+' with '+f(b)+' and '+f(c)+' with '+f(d);
+el('caption').textContent=k?'Drawings favour '+pairs(a,b,c,d)+'. Writing favours '+pairs(a,d,c,b)+'.':'Both sets of scores favour '+pairs(a,b,c,d)+'.';
+el("reading").textContent=k?"The drawing reader gave f37r with f47r a 3 out of 6. The writing reader gave that pair a 2 and f37r with f42r a 5.":"The drawing reader gave f3r with f25r just 2 out of 6. The other three drawing scores were zero, including f6r with f32r.";
+if(k===2)el("reading").textContent="The spreading outer arms and narrow central strands on f3r and f22r scored 5/6 for similarity. Their opening strokes scored 2/6.";
+function row(n){
+return '<div class="row"><b>'+f(n)+'</b>'+data.gallery[n].map((src,i)=>'<img src="'+src+'" alt="'+f(n)+(i?' opening strokes':' lower drawing')+'">').join('')+'</div>';
+}
+el('examples').innerHTML=[[a,b],[c,d]].map(pair=>'<div class="pair">'+pair.map(row).join('')+'</div>').join('');
+}
+show(2);
+</script></body></html>

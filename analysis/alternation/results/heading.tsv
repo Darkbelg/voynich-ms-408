@@ -1,0 +1,15 @@
+rule	blocks	initial	alone	repeat_line	n	elsewhere
+G7_alone	109	44	10	31	190	30
+G7_joined	109	20	12	8	107	40
+G7_joined_plus_one	109	9	5	4	70	37
+G7_raised_allowed	109	20	11	9	109	40
+G7_raised_allowed_plus_one	109	9	4	5	72	37
+G7_separate_allowed	109	20	11	9	113	41
+G7_separate_allowed_plus_one	109	9	4	5	73	37
+G7/G3_alone	109	61	0	61	1765	48
+G7/G3_joined	109	28	1	26	396	61
+G7/G3_joined_plus_one	109	13	2	9	189	59
+G7/G3_raised_allowed	109	32	1	30	421	59
+G7/G3_raised_allowed_plus_one	109	15	2	11	209	62
+G7/G3_separate_allowed	109	32	0	32	799	74
+G7/G3_separate_allowed_plus_one	109	15	1	11	239	69

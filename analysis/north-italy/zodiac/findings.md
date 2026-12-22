@@ -1,0 +1,45 @@
+# When the Moon tells the reader what to make
+
+[Open the illustrated passage](index.html#0153) · [Independent reading](check.md) · [Image index and SHA-256 values](sources.tsv)
+
+## Vatican, Biblioteca Apostolica Vaticana, Vat. lat. 4087
+
+**Northern Italy, early fifteenth century.** Of the new books here this one makes the strongest connection between a plant, a celestial position, a preparation and a claim about health. The object made is a ring. The book as a whole covers mathematics and astronomy as well as astrology.
+
+David Juste proposes Parma with reservations. See [PAL 599](https://ptolemaeus.badw.de/ms/599) ([saved record](originals/pal/599.html), lines 102–106) and [the same author's catalogue, p. 905](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=549) ([offline](originals/pal.pdf#page=549)). He reads Balthasar's subscription at the end of Michael Scot's work as April 1420, with one C erased. The place is uncertain and that date applies directly to one part. The 1359 in the star table on f. 35v describes older material. The [subscription on f. 38v](https://digi.vatlib.it/view/MSS_Vat.lat.4087/0084) ([scan](originals/vat4087/0084.jpg), x665–1460 y1495–1650) is just above a large blue initial. Below it begins a discussion of the twelve principal signs of the zodiac.
+
+I followed the catalogue to two works on fifteen stars attributed to Hermes or Enoch. Juste identifies one as glosses to the other. The passages below come from the large central writing and the small list beneath its end. These are selected readings in normalized Latin, with abbreviations expanded and spellings regularized for comparison. Coordinates are original image pixels from the top left.
+
+| Page | Inspect | Result |
+|---|---|---|
+| [71v](https://digi.vatlib.it/view/MSS_Vat.lat.4087/0150) · [scan](originals/vat4087/0150.jpg) | x408–1690 y470–2310 | The twelve signs from Aries to Pisces head rows of a table of astrological dignities. A calendar follows on [72r](https://digi.vatlib.it/view/MSS_Vat.lat.4087/0151) ([scan](originals/vat4087/0151.jpg)). |
+| [72v](https://digi.vatlib.it/view/MSS_Vat.lat.4087/0152) · [scan](originals/vat4087/0152.jpg) | x708–1510 y510–754 | The opening groups stars, stones, herbs and figures. This introduces a **fifteen**-entry series. A simple pairing with the twelve preceding rows would fail. |
+| [73r](https://digi.vatlib.it/view/MSS_Vat.lat.4087/0153) · [scan](originals/vat4087/0153.jpg) | x460–1450 y1580–1935 | Entry six names *Canis minor* and gives its position in Cancer. The stone is agate. I read *primula veris*, then *cum flore pulegii*. The instruction puts the flower with pennyroyal flower under the agate when the Moon is in Canis Minor. The writer claims that this ring makes its wearer healthy. A three-branched figure precedes entry seven. |
+| [74r](https://digi.vatlib.it/view/MSS_Vat.lat.4087/0155) · [scan](originals/vat4087/0155.jpg) | x350–1760 y1900–2310, especially x360–980 y2095–2170 | A list in two columns condenses the entries. Left row six retains *Canis minor*, *achates*, *primula* and a related three-branched figure. The extra flower, lunar timing and health claim disappear. |
+
+The most useful parallel is the **repeated association within one manuscript**. The second reader [independently agreed](check.md) on the paired entries. The exact degree and some contractions remain open. Three branches recur, but the join and enclosure differ. This example supports looking in MS 408 for a sequence of labels repeated in the same order within longer instructions. One plausible plant or one similar mark would be weak evidence. No sign of MS 408 is read here.
+
+### A check against a second copy
+
+The project already has Padua, 1401, **Vat. lat. 4082**, in which the [table on 222v](https://digi.vatlib.it/view/MSS_Vat.lat.4082/0456) ([scan](../../foldout-corner/region/originals/222v.jpg), x450–1390 y484–935) also pairs the sixth star, Canis Minor, with agate. The herb in the corresponding position reads *solsequium*. In the [sixth herb entry on 221v](https://digi.vatlib.it/view/MSS_Vat.lat.4082/0454) ([full scan](originals/vat4082-0454.jpg), x1195–1790 y1507–1611), the writing again mentions a flower of *pulegium* and health. See [Juste, pp. 901–902](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=545) ([offline](originals/pal.pdf#page=545)) and the [earlier study](../../foldout-corner/region/local/README.md).
+
+The two books transmit related material. Agreement does not demonstrate two independent local practices. The different plant terms also leave open whether the writers meant different plants, used alternative names or inherited a variant.
+
+## Other manuscripts to check
+
+These leads are based on Juste's catalogue descriptions and transcribed openings. I did not locate complete open image sets for them in this search. Their evidence concerns different uses of the heavens, and none establishes a second herbal remedy of the kind above.
+
+| Manuscript and dating | Passage and value | Evidence |
+|---|---|---|
+| Vienna, Österreichische Nationalbibliothek **Cod. 5417**, northern Italy, mid-fourteenth century | A horoscope for a sick person dated 1392 is inside the front cover. Compare the empty chart for Ubertino da Carrara's accession in Padua in 1338 on 75r and the stars of Aries on 76ra. The dates belong to different items. The location of the medical addition remains open. | [PAL 743](https://ptolemaeus.badw.de/ms/743) · [saved](originals/pal/743.html) · [pp. 959–960](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=603) · [offline](originals/pal.pdf#page=603) |
+| Bernkastel-Kues, Cusanusstiftsbibliothek **212**, parts dated 1416–19, possibly northern Italy | The *Astronomia Ypocratis* on 235va–237vb is in a section dated 1419. The next leaf, 238ra–vb, concerns what planets do at conception. On 310r the Moon in Aries figures instead in a wind forecast. The regional proposal relies on a city table elsewhere in this many-handed book, 127v. | [PAL 18](https://ptolemaeus.badw.de/ms/18) · [saved](originals/pal/18.html) · [pp. 393–395](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=37) · [offline](originals/pal.pdf#page=37) |
+| Venice, Biblioteca Nazionale Marciana **lat. VIII.16 (3382)**, copied in Venice in 1449–50 by physician Andreas Bonus | The text on 104va mentions the position of the Moon when seed is deposited. A separate note on 117r begins with the Moon's place at birth. These explicit events distinguish this material from timing the preparation of a ring. The openings alone do not establish a worked gestation calculation. | [PAL 274](https://ptolemaeus.badw.de/ms/274) · [saved](originals/pal/274.html) · [pp. 919–920](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=563) · [offline](originals/pal.pdf#page=563) |
+| **Later comparison** in Vicenza, Biblioteca Civica Bertoliana **208 (132)**, northern Italy, 1467–70, copied by Bartolomeo Valdizocco of Padua | Zodiac correspondences to body parts on 42v, rules for a physician on 50r–52r, Nicolaus de Paganica on medical astrology on 61r–77v, and lunar mansions on 85r–90v. A check on whether a proposed zodiac scheme concerns particular organs or a cycle of days. | [PAL 516](https://ptolemaeus.badw.de/ms/516) · [saved](originals/pal/516.html) · [pp. 928–929](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=572) · [offline](originals/pal.pdf#page=572) |
+
+A dating trap is **Dublin, Trinity College 397**. The second section was copied at least partly at Padua in 1416–18, but the lunar texts on 41v–49r, *Astronomia Ypocratis* on 49v–54v and plant material on 66r–68v are in a different section with a 1469 date on 75r. See [Juste, p. 476](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=120) ([offline](originals/pal.pdf#page=120)). I excluded it from the early group.
+
+## Files and limits
+
+[David Juste, *Latin Ptolemaic Writings on Astronomy and Astrology up to AD 1700*, vol. II (2025)](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf) is [saved in full](originals/pal.pdf), with a [plain text extraction](derived/pal.txt) made by `pdftotext -layout`. I searched the volume for place names and read the dated sections in context. This catalogue selects for Ptolemaic writings and cannot measure how typical these books were. The online PAL records and the printed catalogue share an author and evidence. The HTML article bodies contain no illustrations. Navigation, site logos and tracking scripts are unnecessary for reading the saved records.
+
+The [Vatican Library IIIF manifest](https://digi.vatlib.it/iiif/MSS_Vat.lat.4087/manifest.json) ([saved](originals/vat4087.json)) supplies the order and dimensions. [fetch.py](fetch.py) preserves the original JPEG responses, including covers and calibration images. The [register](sources.tsv) records exact image URLs, dates and checksums, including the two comparison photographs. The [prior Vat. lat. 4082 register](../../medieval-reference/cases/padua/sources.tsv) covers its full sequence. Run `python3 register.py` here to check files, dimensions, hashes and local links offline.

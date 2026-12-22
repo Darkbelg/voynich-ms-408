@@ -1,0 +1,50 @@
+{
+  "scan":"3",
+  "line":10,
+  "mapRow":"C2",
+  "strip":[455,1380,2590,1775],
+  "question":{
+    "title":"337 · Does the small arch go with the slant below it?",
+    "prompt":"The whole shape stays in Group 13. Look inside the large curve. In 337 a small arch sits over the second dark slant. Together they resemble 178 and 108, but I can’t trace the join. The two examples on the left lack this arch.",
+    "compare":[354,364,337,178,108],
+    "targets":[337],
+    "guides":{"337":[1146,1571,1178,1626]},
+    "choices":[
+      ["Group 13 with an extra arch",["Group 13"],["Extra arch"]],
+      ["Group 13 with 63 inside",["Group 13"],["Inner Group 63"]],
+      ["Leave the arch open",["Group 13"],["Inner arch unresolved"]]
+    ]
+  },
+  "forms":[
+    [327,1,[559,1635,591,1666],"Group 87","Tilted pale oval low beside the two straight strokes."],
+    [328,1,[595,1563,632,1654],"Held aside","Two uprights with no clear high loop or joining line. They fade towards the red foot on the row above."],
+    [329,2,[650,1578,724,1652],"Marked","Raised open hook over two low bends. There is a gap below the hook and a light break in the low bar."],
+    [330,2,[721,1616,756,1646],"Group 87","Dark tilted ring with a pointed upper right tip."],
+    [331,3,[783,1538,852,1632],"Group 3","Two uprights, short left tip and a right loop with a small break at its top. No low crossing."],
+    [332,3,[824,1561,891,1630],"Marked","Open pointed arch above two low bends with a strong connecting bar. About twelve pixels clear below the arch."],
+    [333,3,[885,1600,916,1629],"Group 87","Small dark ring beside the low bar."],
+    [334,3,[922,1599,962,1668],"Group 75","A low pale loop with a tapering tail curving down and left. A narrow gap separates the loop from the preceding ring."],
+    [335,4,[988,1600,1020,1629],"Group 87","Pale tilted ring beside the tall pair."],
+    [336,4,[1006,1533,1098,1623],"Group 3","High left triangle and right loop, two upright bases with no crossing. Left base very faint."],
+    [337,4,[1081,1557,1235,1628],"Group 13","Low angular arch, two distinct slants and a very pale possible third before a bent foot. A narrow arch sits above the second slant. A broader return fades above it."],
+    [338,5,[1267,1592,1304,1619],"Group 87","Low pale oval with a dark lower edge."],
+    [339,5,[1286,1540,1374,1619],"Group 3","High triangular left and rounded right loop. Both uprights reach the line with no low crossing."],
+    [340,5,[1360,1591,1395,1617],"Held aside","A pale open cup between the tall pair and the ring. It may join the ring at the top."],
+    [341,5,[1385,1589,1419,1619],"Group 87","A tilted ring with an angular top edge adjoining the grey patch."],
+    [342,5,[1414,1586,1462,1635],"Group 54","Thick bent foot and a fine diagonal below to the left. The upper pocket fades into the grey patch."],
+    [343,6,[1509,1587,1542,1619],"Group 87","Small angular loop with a short spur above the right corner. No long projection below."],
+    [344,6,[1556,1534,1611,1621],"Group 3","Right loop over two upright stems. The left top coincides with the descending loop on the row above."],
+    [345,6,[1593,1578,1674,1631],"Held aside","Low angular arch and a narrow high curve. A brown patch obscures the lower bend and any intervening slant."],
+    [346,7,[1694,1549,1764,1624],"Marked","Raised arch over two low bends. There is an apparent gap below the arch and a break towards the right bend."],
+    [347,7,[1762,1595,1796,1626],"Group 87","Dark low ring with a pointed upper edge."],
+    [348,7,[1808,1576,1848,1627],"Group 64","Two tilted pockets meet at a dark waist."],
+    [349,7,[1848,1577,1963,1638],"Group 13","Low arch with a right leg, one short slant and a bent foot. The upper return stretches left above the slant."],
+    [350,8,[1988,1586,2029,1637],"Group 63","Short high curve with a very light diagonal towards one small lower bend. The join is interrupted."],
+    [351,9,[2023,1544,2144,1644],"Group 4","A bar runs across the two stems and bends down at the right. The left stem breaks just above its foot. Two adjacent low curls share the right end of the bar."],
+    [352,9,[2135,1610,2180,1679],"Group 75","Low angular loop with a fine interrupted tail curving to the left towards the next row."],
+    [353,10,[2205,1582,2242,1627],"Group 64","Small tilted lower pocket and narrower upper loop with a pinched middle."],
+    [354,10,[2244,1575,2363,1628],"Group 13","Angular arch, two separate slants and a broad dark foot under a returning arc. A small spur projects above the first arch."]
+  ],
+  "parts":{"337":[[1081,1592,1122,1623],[1125,1599,1151,1628],[1152,1600,1174,1628],[1176,1602,1196,1625],[1140,1557,1235,1628]],"349":[[1848,1595,1889,1631],[1895,1601,1919,1633],[1900,1577,1963,1638]],"354":[[2244,1591,2280,1626],[2280,1600,2302,1628],[2302,1598,2325,1624],[2308,1575,2363,1622]]},
+  "other":[[[1148,1573,1176,1602],"Small arch above the second slant in C2.4. Contact with the slant is unclear"],[[1418,1571,1480,1607],"Grey patch above the angled foot"],[[1624,1605,1672,1720],"Brown patch extends down into the next row"],[[2000,1550,2024,1579],"Brown spot above the short high curve"]]
+}

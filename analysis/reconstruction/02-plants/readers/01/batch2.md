@@ -1,0 +1,13 @@
+# Second pass
+A1 = T1. B restarts below a break. Spatial windows include neighbouring ink. On 66 the three strips have different counts, grouped by approximate height. Outstanding windows x0 y0 x1 y1 for continuous groups of bands follow.
+
+61 A2 250 520 1630 630, A4 250 655 1620 760, B1–5 250 760 1790 1040, B7–12 210 1050 1760 1480
+62 A2 700 560 2620 680, A4 700 655 2610 795, B1–2 700 750 2660 990, B4–5 700 960 2630 1160
+63 A2 440 420 2030 550, B1–6 430 860 990 1400, B9–13 430 1540 1300 1960
+64 A2 690 530 2400 640, A4 690 670 2400 810, B1–2 700 1380 2500 1600
+65 A2–3 360 400 2370 580, A6–7 360 625 2360 785
+66 A2–4 610 835 2750 1100, A7–8 610 1130 2660 1340
+67 A2–4 340 380 2300 580, A6–8 340 575 2340 810, B1–2 310 2440 2260 2660, B5 300 2710 2310 2840
+68 A2 710 515 2680 615, A4 710 625 2680 730, B1–2 700 750 2680 950, B4–5 730 960 2680 1140
+
+61 bottom B13 extends into lower border. No clearances measured in this pass.

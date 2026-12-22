@@ -1,0 +1,8 @@
+file,url,creator_or_provider,version,retrieved_UTC,sha256,notes
+originals/marciana-2014.pdf,https://iris.unive.it/retrieve/e4239ddb-3bb5-7180-e053-3705fe0a3322/Raines-Giornata_studio_Rossi_Minutelli2014%20%281%29.pdf,Biblioteca Nazionale Marciana via Università Ca’ Foscari Venezia,"Biblioteche in trasformazione, 2014, conference proceedings, check coverage",2026-12-19,unavailable,curl: (22) The requested URL returned error: 403
+originals/marciana-legacy.pdf,https://marciana.venezia.sbn.it/sites/default/files/pagine/rossi-2013-3.pdf,Biblioteca Nazionale Marciana,"Biblioteche in trasformazione, 2014, conference proceedings, old URL",2026-12-19,unavailable,"curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above."

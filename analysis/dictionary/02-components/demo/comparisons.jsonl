@@ -1,0 +1,15 @@
+{"site_id":"demo-01","readers":["A","B"],"flags":[],"states":["absent","absent"],"contacts":["na","na"],"slants":[[],[]],"gaps":[null,null],"negative_ids":[]}
+{"site_id":"demo-02","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["separated","separated"],"slants":[[],[]],"gaps":[[11,11],[11,11]],"negative_ids":["demo-01"]}
+{"site_id":"demo-03","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["separated","separated"],"slants":[[],[]],"gaps":[[1,1],[1,1]],"negative_ids":["demo-01"]}
+{"site_id":"demo-04","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["touch","touch"],"slants":[[],[]],"gaps":[[0,0],[0,0]],"negative_ids":["demo-01"]}
+{"site_id":"demo-05","readers":["A","B"],"flags":["contacts","gaps","uncertain"],"states":["present","present"],"contacts":["unclear","separated"],"slants":[[],[]],"gaps":[[0,1],[1,1]],"negative_ids":["demo-01"]}
+{"site_id":"demo-06","readers":["A","B"],"flags":["uncertain"],"states":["unobservable","unobservable"],"contacts":["na","na"],"slants":[[],[]],"gaps":[null,null],"negative_ids":[]}
+{"site_id":"demo-07","readers":["A","B"],"flags":["contacts","gaps"],"states":["present","present"],"contacts":["na","separated"],"slants":[[2],[2]],"gaps":[null,[25,26]],"negative_ids":[]}
+{"site_id":"demo-08","readers":["A","B"],"flags":["contacts","gaps"],"states":["present","present"],"contacts":["na","separated"],"slants":[[3],[3]],"gaps":[null,[11,12]],"negative_ids":[]}
+{"site_id":"demo-09","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["na","na"],"slants":[[],[]],"gaps":[null,null],"negative_ids":[]}
+{"site_id":"demo-10","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["na","na"],"slants":[[],[]],"gaps":[null,null],"negative_ids":[]}
+{"site_id":"demo-11","readers":["A","B"],"flags":["gaps"],"states":["present","present"],"contacts":["touch","touch"],"slants":[[],[]],"gaps":[null,[0,0]],"negative_ids":[]}
+{"site_id":"demo-12","readers":["A","B"],"flags":["gaps"],"states":["present","present"],"contacts":["touch","touch"],"slants":[[],[]],"gaps":[null,[0,0]],"negative_ids":[]}
+{"site_id":"demo-13","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["separated","separated"],"slants":[[],[]],"gaps":[[1,1],[1,1]],"negative_ids":[]}
+{"site_id":"demo-14","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["separated","separated"],"slants":[[],[]],"gaps":[[1,1],[1,1]],"negative_ids":[]}
+{"site_id":"demo-15","readers":["A","B"],"flags":[],"states":["present","present"],"contacts":["separated","separated"],"slants":[[],[]],"gaps":[[10,10],[10,10]],"negative_ids":[]}

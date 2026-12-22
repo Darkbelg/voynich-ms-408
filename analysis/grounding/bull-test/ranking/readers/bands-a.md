@@ -1,0 +1,25 @@
+# Independent reading A · four short passages
+
+I read the supplied rectangles with adjacent figures and writing visible in the ordinary colour photographs. I used the [definitions](../../../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../../../dictionary/10-review/visual/reader-guide/variants.png) from the start. I then took only IDs and locations from the [130](../../../../parallel/data/130.js) and [131](../../../../parallel/data/131.js) indexes. Coordinates are original x and y pixels. A vertical line marks a wider space. Numbers after G describe outlines and leave letter and word boundaries open.
+
+## Scan 130 · ff. 71v and 72r
+
+[Yale colour TIFF](https://collections.library.yale.edu/download/tiff/1006203) · [offline](../../../../../images/130_71v_and_72r_1006203.tif) · [source record and checksum](../../../../../index.csv#L131)
+
+Follow the inner writing clockwise from below each figure up its left side. The two bulls have the same pair in the same order at this resolution.
+
+**G87 G3 G57 G8 G8 G9a | G87 G3 G2 G87 G63**
+
+- **Pale bull, 71v.** 130034005–007, x1208–1337 y1580–1691. A small ring, two shafts with a high right eye and plain left spur, then a linked pocket and short leg, two separate slants and a bowl with an open leftward return. After roughly 40 px of space, 130035001–005, x1143–1213 y1436–1567. The first oval is faint on the right. Two tall shafts again, then two low feet under a single bare bar beside the shafts, a small round enclosure and a fine broad hook on a projecting angled foot. The hook nearly fades out above. I see no extra free slant there. The neighbouring basket lines run below this writing. The next short group (130035006–008, x1144–1186 y1355–1428) resembles G64 G57 G63.
+- **Red bull, 72r.** 130077004–006, x2955–3012 y1398–1527 | 130077007–011, x2941–3021 y1259–1385. About 23 px separate the runs. Both tall pairs have a much clearer triangular left eye here. The first pocket is open below, with the short leg linked at the top. Two free slants follow. The angular return appears to meet the last low stroke at its outer end, though that corner is pale. In the second run the right shaft's foot nearly touches the first cup. The shared bar stays beside the shafts. A separate fine line over the small oval and short hook follows the band and has no visible link to the cups. The final hook meets the side of its foot. Beyond it 130073001–003 (x3018–3120 y1162–1279) looks like a bare pair, crossed tall pair and long descending pocket. Nearby 130076010 (x3080–3167 y1596–1655) shows the pocket, two slants and open bowl on their own.
+- **Paired figures, 72r.** 130139001–003, x4952–5075 y1584–1686 | 130139004–006, x4871–4964 y1479–1585. Roughly 30 px between runs. **G87? G3 G57 G8 G8 G9a | G87 G54 G57 G8 G8 G9b?** The first ring has a gap at upper left. The right shaft's foot links toward the pointed pocket. The scoop returns left with a visible gap. In the second run a single crossed loop has a fine lower-left diagonal toward the figure. There are no two tall shafts here. Two free slants after the next pocket, the second touching the final near-oval. Its apparent closure also permits an independent ring. The next outlines above (130140001–002, x4871–4922 y1416–1470) have a small upper loop and a separate long descent beside a pocket.
+
+The first run recurs closely beside a different picture. The consecutive pair is the more specific comparison here. Different left heads on the tall forms and different hook sizes should stay visible in any comparison. The spacing permits a division in all three arcs, even where one index number series continues through it.
+
+## Scan 131 · f. 72v (part)
+
+[Yale colour TIFF](https://collections.library.yale.edu/download/tiff/1006204) · [offline](../../../../../images/131_72v_part_1006204.tif) · [source record and checksum](../../../../../index.csv#L132)
+
+**The label shares the opening outlines only.** 131104001–006, x4489–4644 y807–938, to the right of a standing figure below a star. Read left to right. **G87? G3 [low linked strokes uncertain] G63? G57 G799?** The ring has a weak upper-left edge. Two full shafts join high with a faint right eye. At x4530–4564 y844–863 a fine link and short curled trace lead to a dark triangular patch. Boxes 003 and 004 overlap. I cannot resolve two feet under a shared top bar or a clear intervening gap. At x4573–4589 the raised curl seems to run down to an angled foot, with a pale stretch in the link. At x4590–4611 a separate little arch has its own right leg. I see no pair of free slants. At x4614–4644 a narrow upper eye joins a low left stroke beside a long right descent bending back left. A simple descending pocket would leave the upper eye unexplained. No clear large internal space. The lines above and below are separate bands. The next figure's label (131105001–003, x4850–4925 y867–913) begins with a pocket, one slant and a hooked foot.
+
+These observations give a repeated sequence to test. They do not establish its meaning or which part of the drawing it refers to.

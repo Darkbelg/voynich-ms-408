@@ -1,0 +1,77 @@
+reader,scan,line,after,x0,y0,x1,y1,raw_width,method,review
+01,61,61A/4,2,1286,713,1302,721,16,PIL L cutoff 150,strip only
+01,62,62A/3,2,2480,813,2544,821,64,PIL L cutoff 150,strip only
+01,63,63A/2L,1,1184,484,1217,492,33,PIL L cutoff 150,strip only
+01,64,64A/1L,1,1787,1471,1830,1479,43,PIL L cutoff 150,strip only
+01,65,65A/1,1,480,650,530,658,50,PIL L cutoff 150,strip only
+01,66,66A/1L,1,806,824,825,832,19,PIL L cutoff 150,strip only
+01,67,67A/3L,2,571,2691,606,2699,35,PIL L cutoff 150,strip only
+01,68,68A/5,1,899,1094,927,1102,28,PIL L cutoff 150,strip only
+02,68,68A/1,1,930,820,974,844,44,PIL L cutoff 125,strip only
+02,67,67A/2,1,447,2674,488,2696,41,PIL L cutoff 125,strip only
+02,66,66A/2,1,763,878,788,901,25,PIL L cutoff 125,strip only
+02,65,65A/1,2,489,644,530,664,41,PIL L cutoff 125,strip only
+02,64,64A/1,1,1793,1462,1828,1485,35,PIL L cutoff 125,strip only
+02,63,63A/1,1,1197,395,1232,417,35,PIL L cutoff 125,strip only
+02,62,62A/2,3,2415,692,2457,712,42,PIL L cutoff 125,strip only
+02,61,61A/1,2,1279,581,1321,599,42,PIL L cutoff 125,strip only
+03,71,71A/1,2,1080,832,1096,862,16,visual edge estimate,strip only
+03,72,72A/2,1,1351,646,1395,685,44,visual edge estimate,strip only
+03,73,73A/2,1,1201,891,1225,920,24,visual edge estimate,strip only
+03,74,74A/3,1,958,1725,980,1750,22,visual edge estimate,strip only
+03,75,75A/4,1,2197,504,2202,521,5,visual edge estimate,reject / strip above named span / beyond span height
+03,76,76A/2,1,2226,2300,2251,2332,25,visual edge estimate,strip only
+03,77,77A/1,1,2231,217,2252,255,21,visual edge estimate,strip only
+03,78,78A/1,1,1455,2539,1497,2562,42,visual edge estimate,strip only
+04,78,78A/2,2,2103,2518,2131,2530,28,visual edge estimate,strip only
+04,77,77A/1,1,2230,234,2252,244,22,visual edge estimate,strip only
+04,76,76A/2,1,2225,2307,2252,2323,27,visual edge estimate,strip only
+04,75,75A/1,1,2310,270,2334,281,24,visual edge estimate,strip only
+04,74,74A/7,1,882,2044,917,2060,35,visual edge estimate,strip only
+04,73,73A/2,1,1201,904,1225,919,24,visual edge estimate,strip only
+04,72,72A/2,1,1350,665,1395,678,45,visual edge estimate,strip only
+04,71,71A/1,2,1080,837,1097,855,17,visual edge estimate,strip only
+05,81,81A/1,3,2106,2718,2148,2727,42,visual edge estimate,strip only
+05,82,82A/1,3,1268,2611,1312,2618,44,visual edge estimate,strip only
+05,83,83A/1,1,541,636,576,647,35,visual edge estimate,strip only
+05,84,84A/1,2,1162,690,1205,702,43,visual edge estimate,strip only
+05,85,85A/1,2,474,508,509,520,35,visual edge estimate,strip only
+05,86,86A/1,3,1115,1054,1151,1066,36,visual edge estimate,strip only
+06,86,86A/1,2,996,1000,1028,1014,32,visual edge estimate,strip only
+06,85,85A/2,2,1515,503,1545,517,30,visual edge estimate,strip only
+06,84,84A/3,2,1161,687,1205,701,44,visual edge estimate,strip only
+06,83,83A/3,2,694,737,731,747,37,visual edge estimate,strip only
+06,82,82A/2,2,1268,2635,1298,2648,30,visual edge estimate,strip only
+06,81,81A/1,2,2105,2724,2149,2736,44,visual edge estimate,strip only
+07,89,89A/1,1,1811,573,1822,578,11,visual edge estimate,strip only
+07,90,90A/1,3,1607,871,1636,876,29,visual edge estimate,drawing edge
+07,91,91A/1,2,1218,1016,1222,1020,4,visual edge estimate,damaged area
+07,92,92A/1,2,2924,550,2931,562,7,visual edge estimate,between uprights
+07,93,93A/2,1,1596,1590,1620,1596,24,visual edge estimate,strip only
+07,94,94A/1,2,1036,2480,1082,2492,46,visual edge estimate,ignores speck
+08,94,94A/1,3,1051,2480,1082,2491,31,PIL L cutoff 135,after speck
+08,93,93A/1,2,1622,1521,1641,1535,19,PIL L cutoff 135,strip only
+08,92,92A/1,1,2893,617,2916,623,23,PIL L cutoff 135,inside hook
+08,91,91A/1,1,1141,1000,1176,1010,35,PIL L cutoff 135,damaged area
+08,90,90A/1,4,1607,873,1636,879,29,PIL L cutoff 135,drawing edge
+08,89,89A/1,1,1810,568,1825,573,15,PIL L cutoff 135,strip only
+09,95,95A/1,1,418,435,447,453,29,PIL L cutoff 148,strip only
+09,96,96A/1,1,823,522,863,544,40,PIL L cutoff 119,strip only
+09,97,97A/1,1,657,381,693,399,36,PIL L cutoff 148,strip only
+09,98,98A/2,1,1130,2372,1188,2392,58,PIL L cutoff 119,strip only
+09,99,99A/2,2,1074,1463,1096,1470,22,PIL L cutoff 105,strip only
+09,100,100A/1,1,1123,459,1170,480,47,PIL L cutoff 119,strip only
+09,101,101A/3,1,944,1556,952,1564,8,PIL L cutoff 105,strip only
+09,102,102A/1,1,1686,496,1708,519,22,PIL L cutoff 148,strip only
+09,103,103A/1,1,1453,457,1489,476,36,PIL L cutoff 148,strip only
+09,104,104A/1,2,1062,1057,1088,1076,26,PIL L cutoff 148,strip only
+10,104,104A/1,2,1061,1061,1088,1071,27,visual edge estimate,strip only
+10,103,103A/1,1,1454,462,1489,475,35,visual edge estimate,strip only
+10,102,102A/1,1,1685,503,1710,515,25,visual edge estimate,strip only
+10,101,101A/1,2,1031,1474,1045,1482,14,visual edge estimate,strip only
+10,100,100A/1,1,1124,468,1170,477,46,visual edge estimate,strip only
+10,99,99A/1,1,1051,1467,1061,1473,10,visual edge estimate,strip only
+10,98,98A/1,2,1289,2391,1339,2401,50,visual edge estimate,strip only
+10,97,97A/1,1,751,386,801,394,50,visual edge estimate,strip only
+10,96,96A/1,1,824,526,864,536,40,visual edge estimate,strip only
+10,95,95A/1,1,421,436,447,446,26,visual edge estimate,strip only

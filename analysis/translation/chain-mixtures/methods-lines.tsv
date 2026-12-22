@@ -1,0 +1,24 @@
+line	text
+600	     In addition to the 360 recipes identiﬁed by the text with “Rx,” there are multiple other ingredients
+601	that are not prefaced by Rx but that are clearly set up in the format of a recipe. To the principal data set,
+602	36 additional recipes containing 174 ingredients for the treatment of 19 medical conditions were added
+603	for a total data set of 3,548 ingredients (747 unique names) and 124 unique disease names, of which 41
+604	may be classiﬁed as potential infections of the skin, mouth, or eyes. Ingredients which were excluded
+605	from the data set were those not in recipe format, such as lists of ingredient substitutions and lists of
+606	purgative ingredients.
+607	     Spelling variants were normalized by hand. The frequency of occurrence in the text of the Lylye and
+608	the headword used in the Middle English Dictionary (MED) (93) were taken into consideration when
+609	normalizing the spelling. Additionally, preference was given to English forms over Latinate forms. For
+610	instance, rote was selected over radicis and radix. The Middle English characters of thorn and yogh were
+611	modernized. The Middle English usage of u/v and i/j were also standardized to modern practices. To
+612	eliminate redundancy and to aid with the processing of our data set, synonyms were combined under
+617	                                                                                                                                  Downloaded from http://mbio.asm.org/ on February 12, 2020 by guest
+618	one term, with preference being given to the Middle English term appearing most frequently in the Lylye
+619	or as the headword in the MED. For instance, vinegre was chosen as the form for many textual variants,
+620	such as venegre, vynegre, acetum, aceto, aceti, and so forth. Due to variations in active ingredients in
+621	different parts of a plant, those designations were included (e.g., root, seeds, juice, ﬂowers, rind). The
+622	imperative of this study was to identify signiﬁcant ingredient combinations. Therefore, preparation
+623	instructions were not included with the ingredient names, except in cases where the preparation
+624	changed the nature of the base ingredient (e.g., powder, syrup, calcined). The Middle English ingredient
+625	names and disease names were not translated into modern English in the spreadsheet or for the
+626	analyses. Modern English translations are provided for the terms referenced in this article. As many

@@ -1,0 +1,166 @@
+{
+  "coordinator": {
+    "threadId": "7d98d49e-fdf3-498d-a4d3-9c924714a4d2",
+    "link": "[Build a Stroke-Based Reading Guide](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/7d98d49e-fdf3-498d-a4d3-9c924714a4d2)",
+    "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188"
+  },
+  "launchDate": "2026-12-17",
+  "threads": [
+    {
+      "team": "01-orientation",
+      "threadId": "mcp:launch:7de70d29c6531ecaca4d21d0520fe3c8ce777e84a4d3946eab98a5971c3eb1af",
+      "link": "[MS 408 · 01 · Orient every written region](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:7de70d29c6531ecaca4d21d0520fe3c8ce777e84a4d3946eab98a5971c3eb1af)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          },
+          {
+            "id": "serviceTier",
+            "value": "priority"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A7de70d29c6531ecaca4d21d0520fe3c8ce777e84a4d3946eab98a5971c3eb1af:ordinal:1",
+      "status": "running"
+    },
+    {
+      "team": "02-components",
+      "threadId": "mcp:launch:694a418fa7a41b70af629570cfd94bb5208fd1656794751938a8fd177c02eb12",
+      "link": "[MS 408 · 02 · Trace strokes and components](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:694a418fa7a41b70af629570cfd94bb5208fd1656794751938a8fd177c02eb12)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          },
+          {
+            "id": "serviceTier",
+            "value": "priority"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A694a418fa7a41b70af629570cfd94bb5208fd1656794751938a8fd177c02eb12:ordinal:1",
+      "status": "running"
+    },
+    {
+      "team": "03-boundaries",
+      "threadId": "mcp:launch:ec810ad38386685a5924641222f4890c92bde9388208af1997b030b51cb2ae68",
+      "link": "[MS 408 · 03 · Test gaps and possible divisions](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:ec810ad38386685a5924641222f4890c92bde9388208af1997b030b51cb2ae68)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          },
+          {
+            "id": "serviceTier",
+            "value": "priority"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3Aec810ad38386685a5924641222f4890c92bde9388208af1997b030b51cb2ae68:ordinal:1",
+      "status": "running"
+    },
+    {
+      "team": "04-families",
+      "threadId": "mcp:launch:7760fce4cc7d6bf1083757110de0d309bfc5c4122e91374eaa3e2d34bbd12e3f",
+      "link": "[MS 408 · 04 · Find recurring forms and sequences](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:7760fce4cc7d6bf1083757110de0d309bfc5c4122e91374eaa3e2d34bbd12e3f)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          },
+          {
+            "id": "serviceTier",
+            "value": "priority"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A7760fce4cc7d6bf1083757110de0d309bfc5c4122e91374eaa3e2d34bbd12e3f:ordinal:1",
+      "status": "running"
+    },
+    {
+      "team": "05-validation",
+      "threadId": "mcp:launch:2d3b97a0fd38d067eee8875e09ec42ca29882776548d08813a1c66c789f7f55d",
+      "link": "[MS 408 · 05 · Orient reserved scans and test matches](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:2d3b97a0fd38d067eee8875e09ec42ca29882776548d08813a1c66c789f7f55d)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          },
+          {
+            "id": "serviceTier",
+            "value": "priority"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A2d3b97a0fd38d067eee8875e09ec42ca29882776548d08813a1c66c789f7f55d:ordinal:1",
+      "status": "running"
+    },
+    {
+      "team": "06-viewer",
+      "threadId": "mcp:launch:3c38c39487d66221cab4afde442bd856eb4462f2921ffcf2acc37e99e033cb75",
+      "link": "[MS 408 · 06 · Build the offline dictionary and coverage map](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:3c38c39487d66221cab4afde442bd856eb4462f2921ffcf2acc37e99e033cb75)",
+      "projectId": "56539fe4-c388-4a5a-9f25-b433324d0188",
+      "modelSelection": {
+        "instanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "options": [
+          {
+            "id": "reasoningEffort",
+            "value": "high"
+          },
+          {
+            "id": "serviceTier",
+            "value": "priority"
+          },
+          {
+            "id": "cyberAccessProgram",
+            "value": "standard"
+          }
+        ]
+      },
+      "runId": "run:thread:mcp%3Alaunch%3A3c38c39487d66221cab4afde442bd856eb4462f2921ffcf2acc37e99e033cb75:ordinal:1",
+      "status": "running"
+    }
+  ]
+}

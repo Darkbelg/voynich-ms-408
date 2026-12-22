@@ -1,0 +1,57 @@
+I followed VERIFY.md using only Read and judging everything by eye. No files were changed. I covered all six views and both proof sheets, and every draft row from 1 to 33 is in REVIEW below.
+
+```
+FIRST LOOK
+Page: there is one plant (blue-green flower head, 6 teal buds, 2 big green leaf sprays, a root ~1700-2550 x 3250-3650). The text is in 3 blocks, 12 written lines in all. Two stems split the lines: one at x≈1990-2140 in block 1, and the buds and stems at ≈1690-2140 in blocks 2-3.
+ Block 1, lines 1-4: y≈540-830, x≈800-2560. The gallows tops go up to y≈500.
+ Block 2, lines 5-9: y≈950-1340. Each line breaks into small runs around the bud at 1690-1800, the stems at 1960-2010 and the bud at 2220-2420.
+ Block 3, lines 10-12: y≈1390-1600, x≈800-1430 on the left. The scattered runs between the buds (1630-2330, 1360-1560) sit on uneven baselines.
+ Things that are not text: purple stains at ~1240-1300,680-740 / 1240-1400,1180-1300 / 1330,1280; a black dot at ~1340,605; specks in the top margin at ~1620,190 and ~1930,150; tape at x 420-520, which covers no text.
+ The root contains comb-like shapes. These are part of the drawing, not text.
+ There is no marginal writing or folio number, and no text below y≈1610. The left side (x<540, the stacked page edges) has no text.
+
+REVIEW
+1.3 / 1.6 / 5.7 / 9.1: All four are coded 7. In each, the main gallows looks like two upright strokes, and in 9.1 (787-904, 844-995) both strokes clearly go straight down to the baseline at ~990. Change 9.1 from 7 to 3. For 1.3 (1209-1273), 1.6 (1658-1728) and 5.7 (1806-1879), check whether the left stroke reaches the base: 3 if it does, keep 7 if it is a hook. 5.7 looks like the gallows in 7.3, 8.3 and 25.2, which are coded 3.
+1.4: The last sign (1516-1555, 536-593) has a closed loop with a rising stroke, which looks more like 64 than a pointed 63. Mark it as ?63/64.
+1.5 + 1.6: The gap is only ~22 and the two parts look like one continuous run (1584-1795). This may be one word; check whether they should be joined.
+1.7: There may be an extra open cup between the low-bar gallows and the 75 (~1906-1920). Possible missing 296.
+3.2 + 3.3: The gap is 15, the smallest gap in that line. The lone 63 probably starts word 3.3. Suggest joining them: 63 Bare 87 54, rectangle 1112,612,1273,703.
+5.1: The last sign looks crossed like 54, as in 5.2 and 3.3, and not like a pointed 63. Change ?63 to ?54 (alternative 63). If confirmed, 5.1 becomes another repeat of 3.3.
+9.2: The sign at 1142-1161 is an arch, not an open cup (296), and the last sign (1207-1245) is a round bowl, not a pointed 63. Proposed: Bare +13(4), with the +13 at 1142,960,1245,1012. It then matches 12.3.
+9.3: The ending after the arch (1360-1438) reads as slant plus round bowl. Proposed: Marked +13(3), counting the slants again.
+12.2: The ending ?54 looks crossed. It is probably the same word as 3.3/3.4, but I'm leaving it held.
+12.4: Same problem as 9.2. Proposed: Marked +13(4), at 1405,1038,1509,1099 for the +13. The bowl is round, not 63.
+16.3: The arch, two slants and round bowl (1249-1349) should be +13(4), not 57 i i 63. That makes it 64 +13(4), the same as 2.3 and 29.1.
+19.4: Same as 16.3: 64 +13(n), where only 1 slant is drawn. Count again (3 or 4).
+22.5: The ending should be +13 (arch plus slants plus bowl), not 57 i ?i ?63. Proposed: 75 64 +13(4?).
+25.1: The ending at 935-1034 is a round bowl, not 63. Also, the sign at 935-958 could be an arch rather than 87. If it is an arch, the word becomes 1 87 3 +13(4) and matches Word 19201306 / 18601611.
+10.1 / 17.1: The middle sign has a looped ascender, so ?64 is the better alternative to ?63 in 10.1.
+28.1 + 28.2: The gap is 19 and they look like one run. Check whether to join them: 2123,1401,2329,1483.
+33.3 + 33.4: The gap is 21 and together they look like 6.3 (63 75). Check whether to join them: 1397,1506,1473,1599.
+31.1: The sign coded 75 at 1868-1904 has only a weak tail. It could be a bend belonging to a low-bar gallows. Keep it held.
+Unexplained ink: there are small specks in the top margin (~1620,190; ~1930,150). They don't look like text.
+
+LINKS
+LINK 2400602 3.3 3.4 5.2
+LINK 3600605 21.1 22.4 28.1
+LINK 700406 2.1 18.1 22.6
+LINK 3000305 7.3 8.3 25.2
+LINK 97 13.1 30.1
+LINK 15700607 16.4
+LINK 15200201 21.3
+LINK 41 22.3
+LINK 80 24.1
+LINK 43 16.2
+LINK 3600708 16.5
+LINK =8.2 22.1
+LINK =7.4 18.2
+
+LIMITS
+Covered: source.txt, page.png, views 1-6, signs.png, words1-9, proof1.png (1.1-16.1), proof2.png (16.2-33.4), draft.txt rows 1-33 (all 12 written lines).
+I could only see the signs at proof-crop or view scale, so whether a gallows has one shaft or two (3 vs 7) and the exact slant counts in +13 are uncertain in most cases.
+Left unresolved and not linked:
+- "8aw" (2.3, 16.3, 19.4, 29.1): this could match Words 60, 503504 or 19402204, but I couldn't confirm the slant counts.
+- 12.2, 5.1 and 9.2/12.3 (against Word 500901).
+- 7.4/18.2 against Word 15402305.
+Skipped areas: the page edges and tape (x<540), the drawing, and the root. None of these contain text.
+```

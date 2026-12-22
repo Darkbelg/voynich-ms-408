@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What can we read in MS 408? · Session review</title>
+<link rel="stylesheet" href="../font/forms.css">
+<style>
+:root {--paper:#fbf9f3;--ink:#212c2a;--quiet:#50615a;--red:#984127;--green:#006253;--rule:#d8d6c9}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:17px/1.63 "MS 408 Forms",system-ui,sans-serif;max-width:1320px;display:grid;grid-template-columns:260px minmax(0,1fr)}
+aside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:2.8rem 1.4rem 2rem 1.6rem}
+main{width:100%;max-width:990px;min-width:0;padding:0 clamp(25px,5vw,80px);border-left:1px solid var(--rule)}
+section{padding:3rem 0 3.8rem;scroll-margin-top:0}
+section+section{border-top:2px solid var(--ink)}
+h1,h2,h3,.name{font:normal 2.05rem/1.2 Georgia,'Times New Roman',serif;letter-spacing:-.02em;margin:2.2rem 0 1rem;text-wrap:balance}
+h1{font-size:clamp(2.4rem,4.2vw,3.8rem);margin:.55rem 0 1.5rem;line-height:1.06}
+h3{font-size:1.65rem}
+p,li{overflow-wrap:anywhere}
+h1+p{font:1.34rem/1.47 Georgia,'Times New Roman',serif}
+h1+p strong{font-weight:normal}
+strong{font-weight:650}
+.forms{font:1.75em/.9 "MS 408 Forms",sans-serif;vertical-align:-.08em}
+p{margin:1rem 0}
+a{color:var(--green);text-underline-offset:.18em;text-decoration-thickness:1px;text-decoration-color:#649d91}
+a:hover,a:focus{color:var(--red);text-decoration-color:currentColor}
+li{margin:.75rem 0;padding-left:.2rem}
+ul,ol{padding-left:1.25rem}
+li::marker{color:var(--red);font-weight:600}
+nav a,.name{display:block;color:var(--ink);text-decoration:none}
+.name{margin:0;font-size:1.95rem}
+aside small{font-size:.84rem;color:var(--quiet)}
+nav a{font-size:.89rem;line-height:1.4;padding:.33rem .2rem .33rem 0;display:flex;align-items:baseline}
+nav a[aria-current]{color:var(--green);font-weight:700}
+nav span{color:var(--red);font-size:.72rem;min-width:1.65rem;font-variant-numeric:tabular-nums}
+nav h2,.locator,footer{font:650 .71rem/1.45 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--red)}
+nav h2{margin:1.5rem 0 .45rem;border-top:1px solid var(--rule);padding-top:.75rem}
+.locator,footer{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.locator a,footer a{color:var(--quiet);text-decoration:none}
+footer{padding-top:1.4rem;margin-top:2.8rem;border-top:1px solid var(--rule)}
+img{display:block;width:100%;height:auto}
+p img{margin:1.6rem auto}
+a:has(img){display:block;cursor:zoom-in}
+.scroll{overflow:auto;max-width:100%;margin:1.5rem 0 1.7rem}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.93rem;line-height:1.5}
+th,td{padding:.75rem .68rem;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid var(--rule)}
+th{color:var(--quiet);font-size:.82rem;background:#efeee5}
+table.photos{table-layout:fixed}table.photos td{padding:.45rem}
+.photos td:has(img){border-bottom:0}
+#sessions td:first-child{width:16%}
+#sessions td:nth-child(2){width:25%}
+code{font: .91em "MS 408 Forms",ui-monospace,monospace}
+pre{overflow:auto;background:#efeee5;padding:1.25rem;line-height:1.4}
+summary{cursor:pointer;color:var(--green)}
+.quick{display:none}
+@media (max-width:950px){
+body{display:block;font-size:16px}
+aside{position:static;max-height:none;padding:1.3rem 6vw}
+.name{font-size:1.5rem}
+aside small{display:none}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:0 .7rem}
+nav h2{grid-column:1/-1;margin:.75rem 0 .2rem}
+nav a{font-size:.84rem}nav a span{min-width:1.4rem}
+main{border:0;padding:0 6vw}
+section{padding-top:1.5rem;scroll-margin-top:2.6rem}
+.quick{display:flex;justify-content:space-between;position:sticky;top:0;background:var(--paper);font-size:.83rem;padding:.55rem 6vw;border-block:1px solid var(--rule);z-index:5}
+.quick a{text-decoration:none}
+h1{font-size:2.45rem}h2{font-size:1.85rem}
+table:not(.photos){min-width:580px}
+}
+@media (max-width:570px){
+nav a{font-size:.78rem}
+nav span{display:none}
+h1{font-size:2.18rem}
+h1+p{font-size:1.2rem}
+.photos td,.photos th{font-size:.77rem;padding:.35rem}
+section .locator,footer{font-size:.63rem}
+}
+@media print{
+aside,.quick,footer,.locator a{display:none}
+body{display:block;background:white;font-size:10pt}
+main{border:0;padding:0}
+section{break-before:page;border:0!important;padding:0}
+h1{font-size:26pt}h2{font-size:18pt}
+h1,h2,h3{break-after:avoid}
+h1+p{font-size:13pt}
+a{color:inherit;text-decoration:none}
+tr, img{break-inside:avoid}
+table{font-size:9pt}
+.scroll,pre{overflow:visible}
+pre{white-space:pre-wrap}
+}
+</style></head><body>
+<aside id="contents"><a href="#interpretation" class="name">Voynich MS 408</a><small>Review · 20 December 2026</small><nav aria-label="Chapters">
+<h2>Synthesis</h2>
+<a href="#interpretation"><span>01</span>Interpretation</a>
+<a href="#passage"><span>02</span>Twelve shared shapes</a>
+<a href="#sessions"><span>03</span>Session register</a>
+<h2>Evidence</h2>
+<a href="#book-and-place"><span>04</span>Book, place and date</a>
+<a href="#ink"><span>05</span>Reading the ink</a>
+<a href="#patterns"><span>06</span>Repeated writing</a>
+<a href="#plants"><span>07</span>Plants and qualities</a>
+<a href="#vessels"><span>08</span>Canisters and recipes</a>
+<a href="#body-and-sky"><span>09</span>Bodies and the sky</a>
+<a href="#proposals"><span>10</span>Proposed readings</a>
+<h2>Independent observations</h2>
+<a href="#reader-a"><span>11</span>A · Vessels and figures</a>
+<a href="#reader-b"><span>12</span>B · Vessels and figures</a>
+<a href="#reader-c"><span>13</span>C · Three lines on f88v</a>
+<a href="#reader-d"><span>14</span>D · Three lines on f88v</a>
+</nav></aside><div class="quick"><a href="#contents">☰ &nbsp; Contents</a><a href="#interpretation">MS 408</a></div><main>
+<section id="interpretation"><div class="locator"><span>01 &nbsp; / &nbsp; Synthesis</span><a href="README.md">Markdown ↗</a></div>
+<h1>What can we read in MS 408?</h1>
+<p><strong>My best interpretation is an illustrated reference book about plants, preparations and care of the body, with an astrological section that could help a reader choose a time or assess a condition.</strong> I think people were meant to look things up. I am more confident about that use than the medical subject. Fertility is a credible concern within this picture. The evidence does not yet show that it governs the whole book.</p>
+<p>The clearest advance is that we can identify some of the places where an entry starts, where a writer repeats an expression and where two pictures belong together. <strong>We still have no independently verified word, sound or number in the main script.</strong> Month annotations and folio numbers belong to other layers of writing.</p>
+<p><a href="#contents">Contents</a> · <a href="#sessions">Session register</a> · <a href="#passage">Worked passage</a> · <a href="../parallel/index.html">Visual book</a> · <a href="../../HYPOTHESES.md">Working premises</a></p>
+<h2>How I imagine someone using the book</h2>
+<p>Start with <a href="../../images/175_99r_1006246.tif">f99r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006246">Yale</a>) and turn it over to <a href="../../images/176_99v_1006247.tif">f99v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006247">Yale</a>). Follow the red vessels down the left edge before trying to name a single plant.</p>
+<div class="scroll"><table class="photos">
+<thead>
+<tr>
+<th>f99r</th>
+<th>f99v</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="views/175.jpg"><img src="views/175.jpg" alt="Four left-margin vessels on f99r and a long curved root below" /></a></td>
+<td><a href="views/176.jpg"><img src="views/176.jpg" alt="Four vessels on f99v and radiating blue roots at the foot" /></a></td>
+</tr>
+</tbody>
+</table></div>
+<p>On <strong>both faces</strong> the upper three bands contain several separate plant drawings. Each last band gives most of its space to one connected plant. On the back the green stalk interrupts the writing, then reaches a junction around (1735,3175) from which six blue arms spread. A reader can return to this entry by looking for the vessel and leaf. To make sense of the text, I would first distinguish the short line <strong>inside</strong> the vessel, shorter writing <strong>among</strong> the plants and longer writing <strong>across</strong> the band. Even here, the line under the leaf might just finish the paragraph. <a href="#reader-a">Independent observations A</a> and <a href="#reader-b">B</a> agree on the arrangement. <a href="../vessel-comparison/rows/README.md">The detailed comparison</a> shows why one plant does not guarantee one ingredient.</p>
+<p>My guess is that an experienced reader could recognise a subject quickly and use the writing to supply details the drawings omit. A rough picture can be useful that way even when a modern botanist could not identify it. The strongest rival is an illustrated inventory of materials or alternatives. It fits the arrangement almost as well as a book of preparations. A repeated action or quantity tied to a changing ingredient would move me toward recipes.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Part of the book</th>
+<th>How I would use it</th>
+<th>What we still need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#plants">Whole plants</a></td>
+<td>Find a plant account by its overall shape. Look for description, qualities or uses near the same feature elsewhere.</td>
+<td>A name independently tied to a particular plant. A small drawing can match the leaves of one candidate and the root of another.</td>
+</tr>
+<tr>
+<td><a href="#body-and-sky">Wheels and stars</a></td>
+<td>Locate a position within an ordered series. On f71v–72r the bulls have 15 + 15 figures, Gemini 9 + 16 + 5 and Cancer 7 + 11 + 12.</td>
+<td>The unit. Degrees and schematic days both fit 30. A chart for forecasting can look like one for scheduling treatment.</td>
+</tr>
+<tr>
+<td><a href="../figures/observations.md">Figures and pools</a></td>
+<td>Compare people, water, openings and containers. F84r looks most like communal bathing to me.</td>
+<td>An action and its purpose. The middle figure on f77v reaches into two openings. That does not tell us that she connects the tubes or that the tubes are organs.</td>
+</tr>
+<tr>
+<td><a href="#book-and-place">Nine-circle foldout</a></td>
+<td>Follow links between places or domains in a diagram. I see too little continuous terrain to locate a particular lake.</td>
+<td>A consistent route, sequence or caption tying the diagram to another passage. It remains the hardest part to fit into my interpretation.</td>
+</tr>
+<tr>
+<td><a href="#vessels">Plants beside vessels</a></td>
+<td>Distinguish an entry for a material or product, possibly choose between similar stocks.</td>
+<td>Repeated combinations with independently readable inscriptions. Stock, finished preparation and intended use are still tied.</td>
+</tr>
+<tr>
+<td><a href="#patterns">Starred writing</a></td>
+<td>Find another short entry. On f115r the layout suggests 13 starts in 45 rows.</td>
+<td>Evidence for what kind of entry it is. Remedies, instructions, observations and calendar judgments could all be itemised.</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table gives possible uses. No demonstrated cross-reference directs a reader from a plant to a vessel, from a vessel to a particular star or from a star to a treatment. <strong>The strongest alternative to one integrated manual is a collection of related but separately usable texts.</strong> I lean towards that collection. It explains the different page layouts without requiring those links. A practical collection could still include a specialised fertility section. An imitation of learned writing also remains possible. Orderly drawings and predictable strokes alone cannot prove that the text preserves sentences.</p>
+<h2>What we have and what we lack</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>How far the evidence reaches</th>
+<th>Finding</th>
+<th>Where it stops</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#book-and-place">Physical evidence</a></td>
+<td>102 surviving leaves. Six gaps account for 14 missing folio numbers. Four parchment samples analysed together give 1404–1438 at 95.4% probability.</td>
+<td>The date of the writing, any older source, the original order, title, author and place of composition remain uncertain.</td>
+</tr>
+<tr>
+<td><a href="#ink">Visible writing</a></td>
+<td>Of 7,746 question marks in the original visual edition, reviewers assigned shapes to 4,315, set 590 aside and left 2,841 open.</td>
+<td>A shape can represent part of a sign, a sign or a combination. The count cannot tell us how much of a language we know.</td>
+</tr>
+<tr>
+<td><a href="#patterns">Likely reading habits</a></td>
+<td>Short lines leave space on the right, with a return to the left on the next line. I favour left to right and down the page for ordinary passages. Several stars coincide with a fresh start.</td>
+<td>The beginning of a circle, order of panels, word divisions and relationships between entries need separate tests.</td>
+</tr>
+<tr>
+<td><a href="#proposals">Proposed meanings</a></td>
+<td>Some repeated shapes and positions survive independent inspection. No proposed reading has reliably told us what an unfamiliar passage says.</td>
+<td>We lack a verified language, a set of sound or meaning values, and even a secure example of a number in the main hand.</td>
+</tr>
+</tbody>
+</table></div>
+<p>I would retire three shortcuts. The group transcribed <a href="#plants"><code>aiin</code> does not reliably predict “hot”</a>. The <a href="#patterns">tall opening sign G7</a> cannot be read as “take” on the strength of its position. The <a href="#book-and-place">linked curls on the foldout</a> do not supply a translation meaning “aspect of the Moon”. The underlying subjects remain possible.</p>
+<h2>What follows if we accept all four working premises?</h2>
+<p>Take the <a href="../../HYPOTHESES.md">project’s premises</a> seriously together. Imagine a copy of an earlier fertility handbook. A practitioner knows that two similar vessels could have different effects. The practical problem is to select the right preparation for a particular person and occasion. The picture might recall its materials, the writing inside the vessel distinguish the stock, the longer passage give the condition or a warning, and a wheel indicate when the advice applies. I would expect the <strong>condition or warning</strong> to carry the most important distinction. That is where I would look for the difference between something intended to help and something to avoid.</p>
+<p>This reading makes sense of why identifying the plant alone might never solve the entry. It also makes demands on the evidence.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Premise</th>
+<th>What it explains</th>
+<th>What would distinguish it from its closest rival</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copy of an earlier manuscript</td>
+<td>Simplified drawings, repeated arrangements, odd joins or elaborated loops can survive copying.</td>
+<td>A second witness sharing a peculiar sequence and errors, or a clear omission and repair. Practised original writing or compilation from multiple sources fits the pen habits too.</td>
+</tr>
+<tr>
+<td>Fertility matters</td>
+<td>The prominence of female figures, bathing, plants and celestial positions makes a reproductive use worth testing.</td>
+<td>A repeated link between an identifiable reproductive event and a treatment or duration. Timing a bath, estimating a past conception and choosing a favourable day are three different operations.</td>
+</tr>
+<tr>
+<td>Vessel choice changes the intended effect</td>
+<td>A short inscription could distinguish similar containers regardless of whether physical jars were labelled.</td>
+<td>The same identification should follow a stock or a recurring mixture across entries, and another clue must independently distinguish the outcome. All 16 internally marked vessels cluster on one folded sheet.</td>
+</tr>
+<tr>
+<td>Vessel 38 has the two specified plants</td>
+<td>It gives a fixed comparison without switching candidates after a failure.</td>
+<td>A second independently identified occurrence, or a historical entry with distinctive companions and an action that the manuscript also predicts. No complete two-plant match was found among 44 eligible lists.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Why I changed my mind about vessel 38</h3>
+<p>On <a href="views/v38.png">f102r1</a> the two stems run into gaps in the five lines beside the lower vessel. I accept the two drawings as a plausible group. For the test I keep <strong>#203 → f37v → black henbane</strong> and <strong>#204 → f1v → deadly nightshade</strong>, in that order. The <a href="../visualize-roots/nightshade/index.html#plants">saved selections</a> connect pictures. The species were added later. The older mandrake and cuckoo-pint guesses came from a different table, and the black nightshade comparison belongs to a different trial.</p>
+<p>The earlier answer overstated the fertility evidence. We knew about the uterine passage in Green’s <em>Trotula</em> §66 <strong>before</strong> switching to deadly nightshade. Its list puts nightshade first and henbane fourth. Using that passage again as confirmation would count the choice twice. In <a href="../recipe-reverse/v38/controls/general/originals/T600012.html#pb.3"><em>On Wounds</em> §4</a> (<a href="https://celt.ucc.ie/document/T600012/#pb.3">original</a>) the broad names occur consecutively in the drawing order for swelling anywhere. Neither comparison fixes both species. <a href="../recipe-reverse/v38/controls/README.md">The historical controls</a> distinguish claims about henbane alone from claims about the pair.</p>
+<p>Even granting both names, I would first investigate the historical idea of <strong>cooling a painful or inflamed condition</strong>. An intended fertility effect, an unwanted consequence and an unrelated use are all possible. We cannot read any of them here. The supposed extra label under #204 belongs to <a href="../recipe-reverse/v38/README.md">the adjacent leaf</a>. All six positions within the vessel are unresolved in the <a href="../vessel-comparison/inscriptions.tsv">inscription register</a>. These historical comparisons make no claim about medical efficacy.</p>
+<h2>Why we can’t settle the readings yet</h2>
+<ol>
+<li><strong>The ink can be clear while the units remain open.</strong> On <a href="views/203.jpg">f115r</a> the <a href="../parallel/115r/runs.tsv">line edition</a> has three question marks, yet 209 of 405 internal gaps between its 450 runs are marked possible. A run is a stretch of ink an editor has grouped together. The same 34,453 comparable runs in an earlier dictionary yielded 15,831 whole-appearance groups or 6,290 assigned shape sequences. Neither count measures a known vocabulary.</li>
+<li><strong>The most attractive words often come from the question.</strong> Both bull diagrams are associated with May. Finding a similar expression in each leaves “bull”, “May”, a timed action and ordinary wording in play. A place where sign and month diverge could decide much more than a third bull. <a href="../grounding/centres/README.md">The other wheels</a> provide no general repeated naming rule.</li>
+<li><strong>Two sources can share the same assumption.</strong> Forked chats repeat earlier judgments. Two readers can share a guide that misses a distinction. Two transcriptions can inherit the same word break. A historical edition and one of its manuscript witnesses belong to a common line of transmission. Repetition checks different things in each case.</li>
+<li><strong>Our best matches have many opportunities to occur.</strong> In <a href="../visualize-roots/evidence/README.md">28 saved plant comparisons</a>, three pairs shared consecutive runs in nearby text. Rearrangement gave 2.94 on average. Requiring firm gaps left none. Conversely, <a href="../decipherment-review/03-plants/control/notes.md">known Latin plant chapters</a> sometimes change the name or its form. A failed exact search is weak evidence against the presence of names.</li>
+<li><strong>The missing fact is often what distinguishes two uses.</strong> In <a href="https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content">Green’s edition</a>, a <a href="../figures/fertility/comparison/originals/green.pdf#page=139">bath for conception</a> and a <a href="../figures/fertility/comparison/originals/green.pdf#page=149">urinary bath</a> share five of the first bath’s seven plant terms in order. Even a very good ingredient match can leave the purpose undecided.</li>
+</ol>
+<h2>The passage I would keep on the desk</h2>
+<div class="scroll"><table class="photos">
+<thead>
+<tr>
+<th>f88v · row 7</th>
+<th>f113r · row 10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../cup-audit/comparison/B.png"><img src="../cup-audit/comparison/B.png" alt="Writing under the roots on f88v" /></a></td>
+<td><a href="../cup-audit/comparison/D.png"><img src="../cup-audit/comparison/D.png" alt="Writing beside the star on f113r" /></a></td>
+</tr>
+<tr>
+<td><a href="../parallel/index.html#162/0/162007029"><span class="forms">◆●▲★✚</span>　<span class="forms">◇▲■●▲★✚</span></a></td>
+<td><a href="../parallel/index.html#199/0/199010002"><span class="forms">△◆●▲★✚</span>　<span class="forms">◇▲■●▲★✚</span></a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The twelve shared shapes survive a stricter check. The widest internal space falls after five in both. The five also stand alone between roots on <strong>f89r2</strong>, on a different leaf from the long illustrated passage. In a fresh check of the seven, two readers found an extra cup in four of six apparent copies on three nearby lines. They independently reproduced two doubts already recorded by the earlier audit. <a href="#passage">See the six photographs and the full count</a>.</p>
+<p><strong>My next question would be whether a short inscription follows the plant part when its neighbours change.</strong> Before looking at writing, choose cases where the same distinctive part appears in different combinations and other cases where the combination repeats. Keep alternative placements. Test the plant captions, vessel inscriptions and neighbouring paragraphs separately against adjacent wrong assignments on the same sheet. A mark that follows the part would locate a candidate term for that material. One that follows the mixture would point toward a product. If neither does, leave those roles open. No need to decide on a language, perfect every gap or assign a species first.</p>
+<p>To move from a candidate term to a reading, I would require it to predict a specific difference on a passage held out of the choice, with the same rule and an independently recognisable answer. A recurring phrase and a plausible story are both useful starting points. <strong>So far we can find corresponding places in the book more reliably than we can say what the writer put there.</strong></p>
+<h2>The evidence by subject</h2>
+<p><a href="#sessions">Sessions and older handoffs</a> · <a href="#book-and-place">Physical book, provenance and places</a> · <a href="#ink">Ink and copying</a> · <a href="#patterns">Passage structure</a> · <a href="#plants">Plants and qualities</a> · <a href="#vessels">Vessels and recipes</a> · <a href="#body-and-sky">Bodies, fertility and the sky</a> · <a href="#proposals">Proposed readings</a> · <a href="#passage">Detailed comparison</a></p>
+<p>Review dated 20 December 2026. Seven agents reviewed the project records. Four separate visual readers examined selected passages with the illustrated guides. I compared their reports, reviewed the available chats, inspected the ordinary colour scans and recounted the passage. All <a href="../../index.csv">213 Yale TIFFs</a> (<a href="https://collections.library.yale.edu/catalog/2002046">catalogue</a>) matched their recorded SHA-256 digests. The <a href="views.tsv">view register</a> records source URLs, dates, hashes and original coordinates. The visual edition and the working premises are unchanged. See <a href="#ink">the audit note</a> for a limitation on replaying older review packets.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#passage">Twelve shared shapes →</a></footer></section>
+<section id="passage"><div class="locator"><span>02 &nbsp; / &nbsp; Synthesis</span><a href="passage.md">Markdown ↗</a></div>
+<h1>Do these twelve shapes name a plant and give an instruction?</h1>
+<p><strong>I would use the long resemblance to align the two passages. I would put a pencil mark after the fifth shape. I would leave both halves untranslated.</strong> Counting each part by itself shows why the proposed plant reading is difficult. Looking back at the ink also reveals a difference the current display hides.</p>
+<p><strong>Follow-up, 21 December.</strong> I gave this example too much weight before <a href="repeats/README.md">counting comparable passages</a>. There are <a href="repeats/examples.md">95 different recurring sequences</a> with the same five-plus-seven division and widest gap. Four connect vessel panels to late writing. Three of those four share the ending seen here, though one fails the stricter cup check.</p>
+<h2>One photograph contains two different leaves</h2>
+<p><a href="views/162.jpg"><img src="views/162.jpg" alt="The three panels of scan 162, with f88v at left and f89r2 at far right" /></a></p>
+<p>The <a href="../cup-audit/findings.html#gaps">earlier comparison</a> started with a short inscription between two roots. The index puts the inscription on the <strong>rightmost panel, f89r2</strong>, near drawings 42 and 43. The longer passage is on the <strong>left, f88v</strong>. They share a Yale scan. They are thousands of pixels apart on different leaves. The long passage is not the text immediately under this particular pair of roots.</p>
+<p><a href="../../inventory/panels.csv">Panel limits</a> · <a href="../plant-label-index/fragment.csv">Drawing locations</a> · <a href="../../images/162_88v_and_89r_1006233.tif">Local spread</a> · <a href="https://collections.library.yale.edu/download/tiff/1006233">Yale 1006233</a></p>
+<p><a href="views/between.png"><img src="views/between.png" alt="Isolated inscription in the gap between a pale and reddish root under a green blade" /></a></p>
+<p><strong>f89r2 · <a href="../parallel/index.html#162/0/162310001">162310001–005</a> · x6623–6796 y2122–2193.</strong> A pale top bar over two feet, one further open cup, a little enclosure, two offset lobes and a descending curl. The index shows <strong><span class="forms">◆●▲★✚</span></strong>. Assignment to one root is uncertain. It might name a plant, a particular part, a shared quality or a use.</p>
+<h2>A match with a different beginning</h2>
+<div class="scroll"><table class="photos">
+<thead>
+<tr>
+<th>f88v · row 7</th>
+<th>f113r · row 10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../cup-audit/comparison/B.png"><img src="../cup-audit/comparison/B.png" alt="Faint passage in the middle row on f88v" /></a></td>
+<td><a href="../cup-audit/comparison/D.png"><img src="../cup-audit/comparison/D.png" alt="Passage below a tall opening on f113r" /></a></td>
+</tr>
+<tr>
+<td><strong><span class="forms">◆●▲★✚</span>　<span class="forms">◇▲■●▲★✚</span></strong></td>
+<td><strong><span class="forms">△◆●▲★✚</span>　<span class="forms">◇▲■●▲★✚</span></strong></td>
+</tr>
+<tr>
+<td><a href="../parallel/index.html#162/0/162007029">162007029–040</a> · x1956–2413 y1923–2017</td>
+<td><a href="../parallel/index.html#199/0/199010002">199010002–013</a> · x258–628 y705–797. The initial <span class="forms">△</span> is 199010001.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five shapes are followed by a pointed descent linked towards a small oval, two tall shafts joined above, one low cup, another oval, a double lobe and a descending curl. I see the low cup touching the next oval near its foot. The upper lobe on f113r meets a stroke descending from above. The open space after the fifth shape is the widest inside the match, <a href="passages.tsv">26 and 24 pixels</a> between the index boxes. The second passage starts under a tall return that the first lacks. Shorter groups ending with <span class="forms">✚</span> also <a href="../cup-audit/results/suffix.tsv">attract gaps</a>.</p>
+<p><a href="views/star.png">Full star context</a> · <a href="../../images/199_113r_1006270.tif">Local f113r</a> · <a href="https://collections.library.yale.edu/download/tiff/1006270">Yale 1006270</a> · Earlier separate readings <a href="../cup-audit/comparison/x.tsv">X</a> and <a href="../cup-audit/comparison/y.tsv">Y</a></p>
+<h2>What changes when we count the parts?</h2>
+<p>I counted the <a href="../parallel/index.html">current visual book</a>, retaining the two competing decisions about spaces. Ignoring divisions <strong>within a mapped line</strong>, I found the full twelve twice, as in the earlier study. Requiring two complete indexed runs leaves only f88v. Requiring firm outside edges as well leaves neither. On f113r the first five sit inside the opening run. On f88v the gap after the seventh shape of the second run is doubtful. We could be looking at a repeated part of a longer expression.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Exact whole run</th>
+<th style="text-align:right">Occurrences</th>
+<th style="text-align:right">Yale scans</th>
+<th style="text-align:right">With firm edges</th>
+<th style="text-align:right">With firm edges and stricter cup review</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="forms">◆●▲★✚</span></td>
+<td style="text-align:right">79</td>
+<td style="text-align:right">47</td>
+<td style="text-align:right">37</td>
+<td style="text-align:right">35</td>
+</tr>
+<tr>
+<td><span class="forms">◇▲■●▲★✚</span></td>
+<td style="text-align:right">45</td>
+<td style="text-align:right">25</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">22</td>
+</tr>
+<tr>
+<td><span class="forms">△◆●▲★✚</span></td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two halves circulate separately.</strong> The five recur as an indexed unit on plant pages, in diagrams and in late starred writing. The seven turn up twice in each of three neighbouring lines on f88v in the current display. A common construction or recurring term makes sense of this. A widely used ingredient could also recur. The long match alone cannot choose between them.</p>
+<h2>The difference under the tall pair</h2>
+<p><a href="views/three-lines.png"><img src="views/three-lines.png" alt="Continuous passage on f88v, including rows 6 to 8, x675–2630 y1700–2230" /></a></p>
+<p>I gave <a href="#reader-c">reader C</a> and <a href="#reader-d">reader D</a> the six locations selected by the index, the illustrated <a href="../parallel/review/late-guide/definitions.tsv">definitions</a>, <a href="../parallel/review/late-guide/key.png">key</a>, <a href="../dictionary/10-review/visual/reader-guide/variants.png">variants</a> and the original scan. Neither received the proposed sequence or earlier votes. Read across each row. In each detail, look immediately after the second tall stem.</p>
+<div class="scroll"><table class="photos">
+<thead>
+<tr>
+<th>Earlier in the line</th>
+<th>Later in the line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="views/162006008.png"><img src="views/162006008.png" alt="First site on line 6" /></a></td>
+<td><a href="views/162006025.png"><img src="views/162006025.png" alt="Second site on line 6" /></a></td>
+</tr>
+<tr>
+<td><a href="../parallel/index.html#162/0/162006008">6 · 162006008</a> · <strong><span class="forms">◇▲■▲★✚</span></strong> · short foot, no separate cup apparent</td>
+<td><a href="../parallel/index.html#162/0/162006025">6 · 162006025</a> · <strong><span class="forms">◇▲■●</span>[<span class="forms">▲</span>]<span class="forms">★✚</span></strong> · faint cup, possible opening in next oval</td>
+</tr>
+<tr>
+<td><a href="views/162007014.png"><img src="views/162007014.png" alt="First site on line 7" /></a></td>
+<td><a href="views/162007034.png"><img src="views/162007034.png" alt="Second site on line 7" /></a></td>
+</tr>
+<tr>
+<td><a href="../parallel/index.html#162/0/162007014">7 · 162007014</a> · <strong><span class="forms">◇▲■●▲★✚</span></strong> · cup meets oval low down</td>
+<td><a href="../parallel/index.html#162/0/162007034">7 · 162007034</a> · <strong><span class="forms">◇▲■●▲★✚</span></strong> · cup beside stem foot, part of the twelve</td>
+</tr>
+<tr>
+<td><a href="views/162008007.png"><img src="views/162008007.png" alt="First site on line 8" /></a></td>
+<td><a href="views/162008037.png"><img src="views/162008037.png" alt="Second site on line 8" /></a></td>
+</tr>
+<tr>
+<td><a href="../parallel/index.html#162/0/162008007">8 · 162008007</a> · <strong><span class="forms">◇▲■●▲★</span>[<span class="forms">✚</span>]</strong> · free cup tip, short last stroke</td>
+<td><a href="../parallel/index.html#162/0/162008037">8 · 162008037</a> · <strong><span class="forms">◇▲■▲★</span>[<span class="forms">✚</span>]</strong> · short foot before oval, colour over last stroke</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Both readers and I see the intervening cup in four places.</strong> At 162006011 and 162008040 the small upturn appears continuous with the stem. The alternative is a cup reduced to a foot or obscured by contact. D was less certain about the final curl on both line 8 examples. The earlier <a href="../cup-audit/results/observations.tsv#L12937">paired audit</a> had already spotted both short feet and <a href="../cup-audit/results/verdicts.tsv#L657">left them open</a>. This reproduces the concern. It demonstrates how an uncertainty can survive behind an apparently identical printed symbol. The long match itself survives masking both disputes.</p>
+<p>The most useful object of comparison is now the pair on <strong>line 7</strong>. The second half also appears earlier on the very same line after a different beginning, at <a href="../parallel/index.html#162/0/162007014">162007014–020</a>. This weakens a reading in which the full twelve are an inseparable name. I would test the second part as something the writer can say repeatedly about different items. We have no basis yet for choosing a verb, quantity or property.</p>
+<h2>How to check the counts</h2>
+<p><a href="runs.tsv">All 133 run locations</a> · <a href="passages.tsv">Both long passages</a> · <a href="recount.py">Recount</a> · <a href="views.tsv">Image bounds and checksums</a> · <a href="views.py">View extraction</a></p>
+<p>Run <code>python3 analysis/session-review/recount.py</code> from the project root with Node available. The <a href="../grounding/display.cjs">display export</a> uses separate slants and pools variants that share an icon. SHA-256 at review was <code>1b2bff44dd6e4af038adfd86e751a292b54b226ac73b62fe6c171dc6d2e16522</code>. The <a href="../dictionary/10-review/visual/symbols/words.tsv">existing run register</a> supplies divisions and edge flags. I excluded spans, features, tentative or unknown shapes, segments numbered 900 or above and the known duplicate at scan 130 segment 79. Of 37,347 eligible runs, 11,163 have neither edge flagged possible. Starts and ends of indexed segments count as edges. They need not be real breaks. The last column also applies the <a href="../cup-audit/corpus.py">earlier cup exclusions</a>. For the separate twelve-shape count I followed the <a href="../parallel/lines/map.js">physical row map</a>, stopping matches at tentative, feature or unknown positions. The stored edge flags there denote run limits regardless of confidence. Raw counts refer to the index. They are neither independent witnesses nor a frequency estimate for a known word. These passages were already selected for their resemblance.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#sessions">Session register →</a></footer></section>
+<section id="sessions"><div class="locator"><span>03 &nbsp; / &nbsp; Synthesis</span><a href="sessions.md">Markdown ↗</a></div>
+<h1>Session register</h1>
+<p><strong>Scope at 20 December 2026, UTC.</strong> I reviewed user requests and replies for 25 earlier Codex chats in the MS 408 project, including research, tools and administration. I also checked the related repository setup chat. The local archived list returned none. I used the project files to check conclusions, especially where a later correction supersedes the conversation. These are the chats I could locate. I cannot vouch for a transcript from another machine, a deleted chat or a discussion outside that history. Older work comes through the records below.</p>
+<p><strong>How to find a claim.</strong> Dates give the displayed creation day and time in December. Numbers are turn positions including inherited history, interrupted work and continuations. Session titles can conceal a change of topic. This register summarises distinct questions and points to their evidence. It does not duplicate private conversations or treat each agent assignment as a separate user session.</p>
+<h2>Earlier research carried into this workspace</h2>
+<ul>
+<li><a href="../../handoff/01-plants-and-geography.md">Plants, cultivation and geography</a>, <a href="../../handoff/02-green-and-medicine.md">green and medicine</a>, <a href="../../handoff/03-handwriting-and-prior-work.md">handwriting and related studies</a>, <a href="../../handoff/04-files-and-reproduction.md">reproduction notes</a> and <a href="../../handoff/files.csv">file register</a>. Older absolute links refer to the previous machine. The topic chapters here use local relative paths.</li>
+<li><a href="../../inventory/report.md">Early inventory</a>, <a href="../reconstruction/coordination/interpretation.md">reconstruction tests</a>, <a href="../../HANDOFF.md">research handoff</a> and <a href="../reading-constraints/README.md">previous reading constraints</a>. Layout surveys, overlapping reader observations and individual sign assignments have different totals.</li>
+<li><a href="../decipherment-review/inventory.html">Review of proposed solutions</a>, <a href="../decipherment-review/02-assumptions/assumptions.csv">18 assumptions</a>, <a href="../decipherment-review/01-attempts/attempts.csv">86 earlier records</a>, <a href="../historical-controls/report.md">historical comparisons</a>, <a href="../bouchard-overlap/README.md">Bouchard overlap</a> and <a href="../bouchard-overlap/sources.csv">archived revision</a> (<a href="https://github.com/alxbouchard/voynich-research/tree/816e49d80f5451d258511b551060feb070ea9d41">original</a>). The older inventories include controls and criticisms alongside proposals. No claim of novelty follows from the present review.</li>
+<li>The five reproductive studies cover <a href="../reproductive-tests/01-plants/report.md">plants</a>, <a href="../reproductive-tests/02-illustrations/report.md">pools</a>, <a href="../reproductive-tests/03-dictionary/report.md">captions</a>, <a href="../reproductive-tests/04-astronomy/report.md">sky</a> and <a href="../reproductive-tests/05-recipes/report.md">recipes</a>. Their questions predate the later decision to take fertility as given for a working interpretation.</li>
+</ul>
+<h2>The chats</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Started · UTC</th>
+<th>Chat and turns</th>
+<th>What to keep or reconsider</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18 · 10:54</td>
+<td>Clone voynich-ms-408 · 1</td>
+<td><a href="../../README.md">Workspace setup</a>. No manuscript claim.</td>
+</tr>
+<tr>
+<td>18 · 10:57</td>
+<td>Compare looped symbols · 1–5</td>
+<td><a href="../opening-forms/proposal.md">The f87r opening</a> led to the bare versus marked distinction. Grouping all raised forms together was a search choice. Keep the loop, arch and hook differences.</td>
+</tr>
+<tr>
+<td>18 · 12:07</td>
+<td>Compare looped symbols (2) · 6–31</td>
+<td>First five turns inherited. <a href="../dictionary/10-review/dictionary-doubts.md">Examples 53–62</a>, <a href="../dictionary/10-review/comparisons-63-71.md">63–71</a> and <a href="../dictionary/10-review/README.md">page review</a>. Resemblance to a/o supplies no sound. The first automated pass overstated coverage. A new occurrence need not be a new distinction.</td>
+</tr>
+<tr>
+<td>19 · 09:55</td>
+<td>Show group 4 variants · 1</td>
+<td><a href="../dictionary/10-review/visual/group-4/README.md">1,921 assigned sites and 74 held comparisons</a>. Two visible features give four combinations. Their linguistic status is open.</td>
+</tr>
+<tr>
+<td>19 · 11:11</td>
+<td>Assess manuscript origin and fertility · 1–6</td>
+<td><a href="../../HYPOTHESES.md">Copying and fertility</a> were adopted to explore consequences. The <a href="../folio-numbers/ending/report.md">9-shaped curl</a> has a wider space to its right in 34/36 paired judgments. Ending, abbreviation, letter, punctuation and closing flourish remain candidates. Keep later foliation separate.</td>
+</tr>
+<tr>
+<td>19 · 12:11</td>
+<td>Complete Codex goal objective · 1–19</td>
+<td><a href="../dictionary/10-review/visual/symbols/README.md">Reviewed visual inventory</a> and <a href="../dictionary/10-review/visual/symbols/second-review.md">corrections</a>. In the 50 alleged singletons, 29 now repeat, 13 remain single and 8 are deferred under a different grouping. Large and small forms can be variants. Capitalisation, shortening for speed, boredom, decoration and hesitation remain hypotheses.</td>
+</tr>
+<tr>
+<td>19 · 14:14</td>
+<td>Raise sub-agent limit to 20 · 1</td>
+<td>Workflow only. More readers can share the same assumptions.</td>
+</tr>
+<tr>
+<td>19 · 14:26</td>
+<td>Transcribe page 115r · 1–26</td>
+<td><a href="../parallel/115r/README.md">f115r</a>, <a href="../parallel/114v/README.md">f114v</a>, <a href="../parallel/review/README.md">question review</a>, <a href="../parallel/rings/README.md">nine rings</a> and <a href="../parallel/review/gap-test/README.md">112 single gaps</a>. Allowing one to four shapes leaves six unique completions. A unique match recovered 6,087 of 7,996 known labels in the comparison test. The final turn was interrupted.</td>
+</tr>
+<tr>
+<td>19 · 15:09</td>
+<td>Clarify group-specific doubters · 1–2</td>
+<td><a href="../parallel/review/unreadable.md">Editorial uncertainty</a>. A tentative member, visible variant, unreadable trace and unresolved class need distinct records.</td>
+</tr>
+<tr>
+<td>19 · 16:17</td>
+<td>Build medieval medical reference collection · 1–2</td>
+<td><a href="../medieval-reference/PROGRESS.md">First collection</a> interrupted. A new entry can begin within a line. Text and illustration can face each other across a fold. The continuation reused this material.</td>
+</tr>
+<tr>
+<td>19 · 17:54</td>
+<td>Build medieval medical reference collection · 1–3</td>
+<td><a href="../medieval-reference/README.md">62 passage records in ten manuscripts</a>. <a href="../medieval-reference/COLLATION.md">Copies of the same verses</a> count as linked witnesses. Estimating a past conception, choosing a day, predicting children and predicting survival require different evidence.</td>
+</tr>
+<tr>
+<td>19 · 18:00</td>
+<td>Identify the castle on folios 85v–86r · 1–10</td>
+<td><a href="#book-and-place">Riva, Sirmione, Verona and trade</a>, blue roof versus wall, possible fire loss, a second building, garden and water. <a href="../garda-followup/README.md">The f75v repeat</a> at positions 3 and 8 was already indexed. Splitting it on f81v changes the parallel.</td>
+</tr>
+<tr>
+<td>19 · 18:14</td>
+<td>Identify the small connected-circle motif · 1–17</td>
+<td><a href="../foldout-corner/README.md">Three linked curls</a>, winds, stars, hours, lunar aspects, Venetian and Latin abbreviations. The proposed Moon gloss failed. <a href="../feely/README.md">Feely’s comparison</a> was completed in project files. A separate funding anecdote concerning Friedman supplies no evidence about Feely’s reading.</td>
+</tr>
+<tr>
+<td>19 · 22:52</td>
+<td>Transcribe page 115r (2) · 26–47</td>
+<td>Shared turns 26–28 cover <a href="../grounding/README.md">picture meanings</a>, <a href="../grounding/f99r/README.md">red root #69 versus f41r</a> and <a href="../grounding/f99r/ending/README.md">the missed slant</a>. From 29, <a href="../visualize-roots/README.md">172 drawings</a>, 134 larger ones, separate parts, #94, #212, monkshood, nightshades, 28 saved comparisons and <a href="../visualize-roots/plant-parts/README.md">root versus stem</a>.</td>
+</tr>
+<tr>
+<td>20 · 09:02</td>
+<td>Transcribe page 115r (3) · 29–42</td>
+<td><a href="../blocks/README.md">Stars and blocks</a>, <a href="../readings-g7/README.md">possible opening words</a>, <a href="../alternation/README.md">f111r corrections</a> and <a href="../cup-audit/README.md">cup audit</a>. The last suggestion was to try a plant name followed by preparation or property. <a href="#passage">Check both parts separately</a>.</td>
+</tr>
+<tr>
+<td>20 · 09:17</td>
+<td>Transcribe page 115r (5) · 29–32</td>
+<td><a href="../symbol-patterns/README.md">Predicting shapes</a> and <a href="../sign-families/README.md">one versus two shafts</a>. The h/k analogy asks whether forms in similar places can still represent different letters. It assigns no values.</td>
+</tr>
+<tr>
+<td>20 · 14:18</td>
+<td>Transcribe page 115r (4) · 29–43</td>
+<td><a href="../grounding/zodiac130/README.md">Bodies, stars, clothing, pregnancy, space and cost</a>, Taurus versus May, lunar timing, <a href="../grounding/dial/README.md">ring alignment</a> and <a href="../grounding/star-search/return/README.md">the f112r rearrangement</a>. Of 528 forms shared with plants, <a href="../grounding/frequency/recheck-20261220-1501/README.md">82 stayed exclusive at whole-run level on recheck</a>, down from 83.</td>
+</tr>
+<tr>
+<td>20 · 14:30</td>
+<td>Verify X post claim · 1–13</td>
+<td><a href="../nigbur/README.md">Nigbur’s 47 books</a>, Friedman, <a href="../strange-route/direction.md">reading direction</a>, <a href="../voynich-ninja/README.md">forum archive</a>, <a href="../voynich-ninja/vessels/index.html">vessels and possible materials</a>, similar jars needing labels and <a href="../vessel-comparison/rows/README.md">single plant #114</a>. Water lily and lords-and-ladies are guesses.</td>
+</tr>
+<tr>
+<td>20 · 16:02</td>
+<td>List missing pages and themes · 1</td>
+<td><a href="#book-and-place">Six discontinuities</a>. F74 is the most constrained reconstruction. The order and number of panels remain open.</td>
+</tr>
+<tr>
+<td>20 · 17:07</td>
+<td>Explain why F102r1 lacks pineapple leaves · 1–4</td>
+<td><a href="../visualize-roots/f102r1-pineapple/README.md">Shoot arrangement and rhizome comparisons</a>. Dormancy does not identify this drawing. Start with parts and junctions in a rough drawing.</td>
+</tr>
+<tr>
+<td>20 · 21:49</td>
+<td>Find the manuscript’s name origin · 1–9</td>
+<td><a href="../provenance/README.md">Voynich, Prague, Italy and baths</a>, <a href="../provenance/baths/plants/README.md">Spencer MS 65</a>, economy in copying. An intended reader might rely on the writing for identification. A plant name and its following properties occupy distinct text in the comparison.</td>
+</tr>
+<tr>
+<td>20 · 22:02</td>
+<td>Explore Voynich research repository · 1</td>
+<td><a href="../bioailogic/README.md">BioAILogic</a>. Reproducing tables checks implementation. Studies can reuse the same interruptions, assumptions and passages.</td>
+</tr>
+<tr>
+<td>20 · 22:19</td>
+<td>Investigate X post · Levitov · 1–2</td>
+<td><a href="../pinkosand/README.md">Cathar ritual and Isis</a>. One objection weakened. An independent translation still did not follow.</td>
+</tr>
+<tr>
+<td>20 · 22:35</td>
+<td>Find canister research · 1–13</td>
+<td><a href="#vessels">Vessel properties, storage and prepared products</a>, <a href="../canister-parallels/README.md">historical objects</a>, formulas both ways and opposite fertility aims. Turn 10 corrected the source of the names. Turn 11 already mentions Green’s deadly nightshade. Turn 12 fixes it for the test. <a href="../recipe-reverse/v38/controls/README.md">Turn 13 controls</a> distinguish individual henbane from the pair.</td>
+</tr>
+<tr>
+<td>20 · 23:00</td>
+<td>Investigate X post · Shiryaev · 1</td>
+<td><a href="../shiryaev/README.md">Alternating groups on f112v and four starts on f113v</a> and the <a href="../shiryaev/results/prediction.tsv">whole-group prediction</a>. Local repetition does not guarantee a predictable next group.</td>
+</tr>
+<tr>
+<td>20 · 23:02</td>
+<td>Translate an image to English · 1</td>
+<td>The generator received <a href="../../images/006_2v_1006079.tif">f2v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006079">Yale</a>). No aligned reading, repeatable correspondence or prediction was supplied. The English output has no standing as evidence.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five f115r conversations share the first 25 exchanges. The four branches share three further ones. Their suffixes do not reflect creation order. The two loop chats share five exchanges. I compared the shared user prompts and replies before combining them. A repeated exchange, a second transcription of one photograph, and a second copy of one historical passage each raise a different independence problem.</p>
+<p>This review used project files already on disk. Follow the <a href="../../index.csv">Yale image index</a> (<a href="https://collections.library.yale.edu/catalog/2002046">catalogue</a>), <a href="../grounding/sources.tsv">dated colour-scan register</a>, the linked studies and their source logs for original locations, saved copies, versions and known omissions. The coverage here concerns the project’s hypotheses, including discarded ones. It does not claim that every suggestion in a downloaded forum, every unrecorded conversation or every individual mark in the manuscript has been evaluated.</p>
+<h2>Reproducing this review</h2>
+<p>From the project root, run <code>python3 analysis/session-review/views.py</code> with the vips command installed to verify the source hashes for the illustrations and regenerate the <a href="views.tsv">views</a>. Run <code>python3 analysis/session-review/recount.py</code> with Node installed for the <a href="#passage">passage counts</a>. Finally run <code>python3 analysis/session-review/build.py</code> with markdown-it-py to rebuild the offline reader and check its local links. The reader and studies reference other files in the project. Keep the directory structure intact.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#book-and-place">Book, place and date →</a></footer></section>
+<section id="book-and-place"><div class="locator"><span>04 &nbsp; / &nbsp; Evidence</span><a href="book-and-place.md">Markdown ↗</a></div>
+<h1>What the book can tell us about place and language</h1>
+<p><strong>The best use of the historical comparisons is to predict how a page works.</strong> The most tempting shortcut is to identify the castle, select a language from its region and read the writing beside it as a place name. Each step needs separate evidence. Even a perfectly identified town could be the subject of a book made elsewhere.</p>
+<h2>What survives</h2>
+<ul>
+<li><strong>Date.</strong> Greg Hodgins combined parchment samples from leaves 8, 26, 47 and 68 as measurements of one object. That model gives <strong>1404–1438 at 95.4%</strong>. It leaves the age of the ink, the foldout and any exemplar open. <a href="../foldout-corner/originals/carbon.pdf#page=8">Report, pp. 3, 8–9, fig. 7 and table 1</a> · <a href="https://www.voynich.nu/papers/Carbon_GH_2009.pdf#page=8">original</a></li>
+<li><strong>Counting.</strong> The <a href="../parallel/folios.csv">folio register</a> has <strong>102 leaves</strong> with five individual digits flagged as faint. The <a href="../../index.csv">213 Yale photographs</a> include covers and overlapping views. The <a href="../folio-numbers/originals/descr.html#miss">numbering and binding survey</a> (<a href="https://www.voynich.nu/descr.html#miss">original</a>) reconstructs 18 surviving gatherings and six gaps totalling 14 numbered leaves, or 28 sides. Foldouts can contain several panels per side. More could have been lost before numbering.</li>
+<li><strong>Order.</strong> Positions on <a href="../folio-numbers/index.html">folded leaves</a> favour numbering after an arrangement of the book. Separate folded sheets may once have been read in a different order. <a href="../strange-route/index.html#order">Davis and Layfield’s proposal</a> (<a href="https://strangeroute.com/blog/voynich-manuscript-lisa-fagin-davis-interview">interview</a>) remains open. A convincing reconstruction should predict physical contacts or continuations on leaves held back from the ordering exercise. Exclude <a href="../parallel/review/scope/README.md">ink seen through holes</a> and <a href="../reconstruction/04-foldouts/folds.md">repeated views of edges</a> first.</li>
+</ul>
+<h3>The missing material</h3>
+<p>These are predictions from the surviving neighbours and the <a href="../folio-numbers/originals/descr.html#miss">reported stubs and gathering marks</a>. No missing text has been recovered.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Best inference</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>f12</td>
+<td>Probably another full plant</td>
+<td>A stub survives. The species is unknown.</td>
+</tr>
+<tr>
+<td>ff. 59–64</td>
+<td>Subject open</td>
+<td><a href="../f57-mount/q8-offline.html">Three folded sheets</a> (<a href="https://www.voynich.nu/q08/index.html">original</a>) fit between starred writing on f58v and plants on f65r. The wheel on f57v faces f58r.</td>
+</tr>
+<tr>
+<td>f74</td>
+<td>Capricorn and Aquarius would complete the zodiac after Sagittarius</td>
+<td>A stub and cuts support loss. The two subjects and their arrangement remain inferred.</td>
+</tr>
+<tr>
+<td>ff. 91–92 and 97–98</td>
+<td>Whole plants plausible for the first pair, plant or vessel material for the second</td>
+<td>Two entire gatherings apparently vanished. Neither has a surviving internal example.</td>
+</tr>
+<tr>
+<td>ff. 109–110</td>
+<td>Likely more <a href="../blocks/README.md">starred passages</a></td>
+<td>Their layout is easier to predict than their subject.</td>
+</tr>
+</tbody>
+</table></div>
+<p>No numbered gap interrupts ff. 75–86. A separate turning disc on f57v could disappear without changing foliation. The <a href="../f57-mount/README.md">mark near (1741,1443)</a> lies off the estimated construction centre. A compass could explain a central point and <a href="../f57-mount/wear.md">the wear check</a> found no persuasive circular scuff.</p>
+<h3>Can the margins supply a reading?</h3>
+<p>The <a href="../folio-numbers/readers.md">figures on f4r, f8r and f9r</a> resemble some body signs, especially the double loop on f8r. But <a href="../folio-numbers/index.html">f49r and f32v</a> both look like “49” in isolation. One marks leaf 49. The second fits the fourth gathering with a Latin ordinal ending. The sequence identifies each function. Neither assigns a value to the similar curl in running text.</p>
+<p>The <a href="../parallel/index.html#206">last line of f116v</a> changes style near x910. Its opening resembles <a href="../parallel/index.html#185">f104r line 28</a> around x1070 y2040, a <a href="../reading-constraints/README.md">previously proposed comparison</a>. The first shape and spacing differ. Someone could have copied a specimen without understanding it. Even granting the proposed German “then take” farther along, intervening writing prevents a direct pairing. We lack a reliably aligned gloss.</p>
+<p>Likewise, the <a href="../reading-constraints/04-margins.md#other-proposed-bridges">columns on f1r, upper note on f17r and foot of f66r</a> leave open a reader’s trial, a second mixed annotation and a short label respectively. Neither the alphabet arrangement nor the proposed French <em>clef</em> gives a confirmed correspondence.</p>
+<h2>The foldout as a diagram or a map</h2>
+<p>Coordinates refer to the unturned <a href="../../images/158_85v_and_86r_foldout_1006231.tif">ff. 85v–86r, Yale 1006231</a> (<a href="https://collections.library.yale.edu/download/tiff/1006231">original</a>). The <a href="../parallel/rings/README.md">nine numbered views</a> provide addresses. Reading order remains open.</p>
+<p><strong>Architecture.</strong> At <a href="../foldout-castle/README.md">x5820–6345 y920–1680</a> a pointed tower rises behind five forked battlements. The distant strip at x2740–3450 y5825–6055 repeats the wall profile without definite piers or a link to the tower. That weakens the Verona bridge comparison. <a href="../foldout-buildings/README.md">Three spires</a> around the same star field lack the forked wall. They could mark another approach. Blue curves also occur away from buildings. A continuous road, lake or moat remains untraced.</p>
+<p><strong>Which castle?</strong> Riva offers a plausible wall arrangement, Sirmione a silhouette. Neither accounts securely for the sharp point. <a href="../foldout-castle/fire/README.md">Riva’s probable keep already had a shallow cap in a 1614 view</a>, before the 1703 attack proposed to explain its loss. Sirmione’s keep battlements were rebuilt. A generic fortified town remains at least as plausible. A period view matching both approaches in order would matter more than another forked wall.</p>
+<p><strong>Garden or pipes?</strong> <a href="../foldout-buildings/panels/README.md">Thirteen rows beside a four-part square</a> could depict planted beds. No line clearly carries water across the divider. Six shafts lack convincing branches, and only one aligns closely with a fan. Readers disagreed about orientation.</p>
+<p><strong>Clock, winds or celestial relationship?</strong> The <a href="../foldout-corner/README.md">three linked curls near (1210,6448)</a> have an off-centre joint. Eight clusters of bars and 24 nearby stars tempt an hourly reading, but arranging eight triples depends on the chosen centre and stretching. The <a href="../foldout-corner/region/README.md">wind and star parallels</a> each explain different parts. Linked faces on f67v favour a diagram of relationships, though none exactly repeats the arrangement. Withdraw <em>aspectus Lunae</em> as a proposed translation. The <a href="../foldout-corner/words/README.md">Moon, bull, scales and aspect tests</a> yielded no reliable parallel caption. <a href="../foldout-corner/venetian/README.md">Venetian <em>chon</em>, <em>per</em> and <em>la luna</em></a> fail at specific crossings or intervening strokes.</p>
+<h2>Where the book travelled</h2>
+<p><a href="../provenance/baths/README.md#what-prague-contributes">Prague ownership evidence</a> includes the proposed Tepenec inscription on f1r and Bareš by 1637. <a href="../provenance/README.md#what-changed-hands-in-1665-or-1666">Marci’s covering letter</a> places the transfer from Prague to Kircher in Rome in 1665 or 1666. The imperial purchase story is secondhand and Roger Bacon an attribution. No documented path joins Verona to Prague. The modern name comes from dealer Wilfrid Voynich. <a href="../provenance/originals/13090.pdf#page=4">Yale, pp. 4–5</a> (<a href="https://ead-pdfs.library.yale.edu/13090.pdf#page=4">original</a>) dates his acquisition to 1912. MS 408 is the shelfmark. Original title and authorship remain unknown.</p>
+<h2>What the regional search actually gained</h2>
+<ul>
+<li><a href="../garda-followup/README.md#the-historical-check">Riva’s barber, notary and councillors</a> looked like a potential medical circle until several of the same men appeared arranging a bull purchase. <a href="../garda-context/README.md">Trade and marriage records</a> establish opportunities for contact. They identify no commission.</li>
+<li><a href="../provenance/baths/README.md">Petriolo combined fortified walls and baths</a>. A later Italian compilation, Spencer MS 65, combines plants, a regimen, baths and falconry. This gives a concrete alternative to a single subject for every section. Retellings of Toresella’s comparison share a source. The <a href="../provenance/baths/plants/README.md">supplied photograph</a> shows plant entries, leaving the Petriolo scene unverified.</li>
+<li>The <a href="../provenance/README.md">crossbowman on f73v</a> has German parallels. The <a href="../route-hands/routes/report.md">Venetian handwriting preference on f103r weakened on fresh rows</a>. Latin, Italian varieties and German circulated around Garda. The <a href="../route-hands/language/months.md">central month labels</a> resemble Romance names, particularly <em>mars</em> and <em>may</em>. Compare <a href="../garda-languages/README.md">Heidelberg Cpg 5 f17r</a>, where Latin month headings introduce German bathing instructions.</li>
+</ul>
+<p><strong>What would help us read?</strong> Find a dated comparison with an unusual sequence of treatments. Use its order to predict both a concealed image and where a repeated expression changes on another leaf. That could connect a written contrast to a particular action. So far no site, month or margin number has supplied a word of the running text.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#ink">Reading the ink →</a></footer></section>
+<section id="ink"><div class="locator"><span>05 &nbsp; / &nbsp; Evidence</span><a href="ink.md">Markdown ↗</a></div>
+<h1>What can we read from the ink?</h1>
+<p><strong>We can locate and compare repeated strokes, sometimes even predict a missing shape. We still cannot say how many letters or words those strokes represent.</strong> On <a href="../parallel/115r/index.html">f115r</a> the <a href="../parallel/115r/README.md#what-the-text-preserves">line edition</a> records 45 rows, 450 runs and 2,061 ink locations. Only three question marks remain. Yet there are 11 tentative readings and <strong>209 doubtful gaps</strong>. Even perfect recovery of the damaged ink on lines 9 and 11 would leave the divisions and values open.</p>
+<p>These are checks of existing project readings. Use the <a href="../dictionary/10-review/corpus/sources.csv">source manifest</a> for the original Yale colour photographs, URLs and checksums, and the <a href="../dictionary/10-review/visual/reader-guide/index.html">illustrated definitions</a> for the G numbers.</p>
+<h2>Why the totals change</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>What was counted</th>
+<th>What it lets us compare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../dictionary/09-structures/report.md#scope-of-this-edition">Earlier structural dictionary</a></td>
+<td>150 entries and 4,786 linked selections, including overlapping examples and contrasts. An entry could be an entire construction.</td>
+</tr>
+<tr>
+<td><a href="../dictionary/10-review/visual/totals.json">Reviewed visual dictionary</a></td>
+<td>All 213 scans reviewed, 167,305 numbered locations across all registers. The manuscript-leaf register has 166,492 locations, including 148,368 proposed single signs, 7,701 combinations, 10,385 held locations and 38 other features. The <a href="../dictionary/10-review/visual/symbols/README.md">revision from 29 to 25 single-sign groups</a> keeps eight combination groups separate. Seven single-sign groups occur only on f57v.</td>
+</tr>
+<tr>
+<td><a href="../dictionary/10-review/visual/symbols/README.md#what-changes-in-the-count">Word comparison</a></td>
+<td>Of 41,196 leaf runs, 39,022 were called complete. On the same 34,453 comparable runs, grouping whole appearances gave 15,831 groups. Grouping by exact assigned sequences gave 6,290. The apparent vocabulary shrinks without any change to the page. Both methods inherit the cuts.</td>
+</tr>
+<tr>
+<td><a href="../parallel/README.md#coverage-and-edge-cases">Side-by-side book</a></td>
+<td>162,162 location centres fall inside page outlines. The 17 core icons are a display choice. The <a href="../parallel/groups.tsv">lookup table</a> has 295 codes, including 294 original groups across registers and the provisional <a href="../parallel/review/controls/forks/README.md">G26 peak</a>. Overlapping views can show the same ink.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The old coverage note gives 173,505 geometric symbols. Recounting <a href="../parallel/viewer.js#L119">the current display</a> across all scans gives <strong>173,526</strong> with separate slants, <strong>169,397</strong> with slants grouped, or <strong>158,503</strong> with one symbol per G13 form. Whole-form mode adds 54 question marks where no separate slant was recorded. The <a href="../parallel/audit-cups.tsv">527 edits</a> add 20 symbols overall and <a href="../parallel/ring-cups.tsv">one ring correction</a> adds one more. None of these totals gives an alphabet size.</p>
+<h2>What remains doubtful</h2>
+<p>The <a href="../parallel/review/README.md">7,746 original viewer questions</a> include marks outside the short key. Review assigned outlines to 4,315 and set aside 590. A previously labelled oval visible through a hole brings the <a href="../parallel/review/scope/README.md">set-aside total</a> to 591. Of <a href="../parallel/review/queue.tsv">2,841 open questions</a>, 148 are unreadable, 1,188 partly unreadable, 1,055 unclassified, 317 uncertain marks, 80 diagram features and 53 outside the main text.</p>
+<p><strong>Already named forms can be wrong too.</strong> On <a href="../alternation/cups/README.md">f111r lines 36–38</a>, three low bends on line 37 could have three free tips or a faint bridge over the last two. A bar on line 38 links the middle two of four. The <a href="../alternation/cups/recheck/README.md">guided recheck</a> left 42 of 148 disputes open. The <a href="../cup-audit/README.md">wider audit</a> examined 21,739 stretches already indexed with cups, made 527 updates on 117 scans and left 642 shared challenges open. Readers used the same guide. They could miss the same unfamiliar shape.</p>
+<h2>Which differences might carry information?</h2>
+<ul>
+<li><strong>Slants and loops.</strong> On <a href="../writing-movements/local-style.md">f2r row 1</a>, ink 5001004 and 5001012 have one and two short slants after the arch's right leg. That difference occurs within one row. The next stroke and available room differ. A single variable form, several signs and an abbreviation remain possible. On <a href="../parallel/115r/return-pairs.md">f104r line 30</a> open and apparently closed G9 tips coexist. A line touching the following oval can mimic closure. Closure alone cannot establish fatigue, a slip or a second letter.</li>
+<li><strong>Crossings.</strong> At <a href="../parallel/115r/index.html#25">f115r ink 131222</a> a low bar crosses both stems. At <a href="../parallel/115r/index.html#20301310">203013051</a> only one shaft reaches through. <a href="../parallel/115r/index.html#20303710">Line 37</a> separates shaft and pair. Count each crossing once for lookup. The <a href="../dictionary/10-review/visual/group-4/README.md">G4 comparisons</a> preserve both the left tip and right turn. Compare crossed and adjacent versions with both neighbours fixed before assigning component order.</li>
+<li><strong>Raised marks.</strong> An extra arch on <a href="../ink/observations.csv#L43">f2r.10 near (2281,2579)</a> has a paler parallel on f49r.15. Compare the unmarked endings on f19v.4. These examples followed transcription leads already studied by <a href="https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-petit-arc/RAPPORT.md">Bouchard</a> (<a href="../bouchard-overlap/originals/research/2026-11-18-petit-arc/RAPPORT.md">offline</a>). <a href="../aiin/compare.py#L20">Earlier processing</a> flattened <a href="../../handoff/sources/ZL3b-n.txt#L2115"><code>da'iin</code></a> to <code>daiin</code>. Keep the arch separate from the <a href="../ink-pilot/marks/report.md">curl above a low bar</a> until interchange is demonstrated. In the unpublished <a href="../dictionary/09-structures/crests/hidden/lock.md">masked hook test</a>, the readers <a href="../dictionary/09-structures/crests/hidden/results.csv">scored 23 and 26 of 42</a>, counting ties as half a point. Width alone scored 23.5. Both readers had to beat it for the prediction to pass.</li>
+<li><strong>Spacing.</strong> On <a href="../opening-forms/proposal.md">f87r.1</a>, <a href="../../handoff/sources/ZL3b-n.txt#L5643">ZL</a> divides <code>ypcho.cpheo.saiin</code> where <a href="../../handoff/sources/IT2a-n.txt#L3657">Takahashi</a> has one run. The last two parts occur separately elsewhere. Neither edition has a second exact standalone hit for the first. On the same leaf, a missing left loop on line 13 compared with line 5 could reflect simplification, fading or a distinction. The <a href="../ink-pilot/spacing/report.md">gap pilot</a> found local grouping cues compatible with pen clearance. The <a href="../line-context/report.md">pool ending</a> also occurs inside continuing lines. Treating the EVA sequence <code>aiin</code> as a compulsory suffix likewise <a href="../../handoff/03-handwriting-and-prior-work.md#how-our-interpretation-changed">exceeds the evidence</a>.</li>
+</ul>
+<p>On <a href="../placement/report.md">f96r, lines 1 and 2</a>, the left gap changes from about 9 to 57 pixels while the raised curves stay near the centres of their supports. This weakens the idea that the blank alone determines where the extra stroke lands. The contact with the underlying bar varies. The writer may have distinguished the presence of the stroke more carefully than the join.</p>
+<h2>Direction, scribes and copying</h2>
+<p>On <a href="../strange-route/direction.md">both sides of f106</a> short rows leave space on the right before wide rows beside left stars even as the gutter changes sides. I favour left-to-right body text proceeding downwards. Separately planned left-aligned lines remain possible. Rotating <a href="../dictionary/09-structures/report.md#turn-the-manuscript-before-comparing-labels">wheel inscriptions</a> can establish which way is up without fixing the starting point. Original leaf order remains uncertain.</p>
+<p><a href="https://strangeroute.com/blog/voynich-manuscript-lisa-fagin-davis-interview">Lisa Fagin Davis</a> (<a href="../strange-route/index.html#handwriting">offline interview</a>) distinguishes five hands and sees few apparent corrections. The <a href="../writing-movements/report.md#hand-and-position">project's measurements</a> overlap across attributed hands. Practised repetition fits fluent composition and skilled copying. Apparent reworking motivated the <a href="../../HYPOTHESES.md">copy premise</a>. Dark turns on f26r, f80r and f106r yielded no secure cancelled form and replacement. Different pen movements can <a href="../writing-movements/report.md#testing-the-inference-against-known-copying">produce nearly identical outlines</a>. An earlier exemplar with the same unusual errors would matter more. Scribe count cannot establish author count or comprehension.</p>
+<p><strong>A useful limit on restoration.</strong> In <a href="../dictionary/09-structures/loss/hidden/report.md">masked strips</a> a round occurred in 33 of 35 decided cases with a descending stroke and 26 of 53 without. Two open shapes on f114r defeat certainty. Guessing by the stroke scored 60 of 88 against 59 for always guessing round. Use the clue to inspect surviving traces. Test proposed distinctions on other continuous passages with position, neighbouring strokes and available room matched.</p>
+<p>The <a href="../../handoff/02-green-and-medicine.md">earlier colour and quality studies</a> used the traditional Currier A and B page classes to compare like with like. They inherited the classifications. A difference in preferred spellings between two sets of transcribed pages would still leave different hands, subjects, sources, conventions or languages in play. A revealing comparison would follow a change of hand through <strong>the same identifiable entry</strong> and compare it with a change of subject in the same hand.</p>
+<h2>Reproduction note</h2>
+<p>The <a href="../parallel/check.py">book check</a> and <a href="../parallel/115r/check.py">f115r check</a> passed. The <a href="../parallel/review/audit.py#L83">question audit</a> verified every original ID, then stopped at f112r-1. Replaying all non-pilot batches individually reproduced 54 of 86 using today's control pool. Later changes such as <a href="../grounding/star-search/return/correction.tsv">197003028</a> remove old controls from <a href="../parallel/review/make_queue.py#L101">sampling</a>. All 86 reproduced after omitting the <a href="../parallel/build.py#L493">later overrides at lines 493–601</a> from the sampling pool in memory. The saved packets and edition were left intact. For the symbol recount, count all marks returned by <code>positions(rows)</code> in <a href="../parallel/lines/audit.cjs">each display mode</a>, excluding set-aside marks, folio digits and question marks before restricting to straight lines.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#patterns">Repeated writing →</a></footer></section>
+<section id="patterns"><div class="locator"><span>06 &nbsp; / &nbsp; Evidence</span><a href="patterns.md">Markdown ↗</a></div>
+<h1>What can we predict from the writing?</h1>
+<p><strong>We can often locate a likely entry start and sometimes predict the next few strokes.</strong> The most promising comparison links an illustrated spread to the late starred text. It gives us a passage to align. It leaves the topic of the passage open.</p>
+<p>The <a href="../../index.csv">Yale index</a> lists local photographs, <a href="https://collections.library.yale.edu/catalog/2002046">originals</a> and checksums. The symbols below are the project's <a href="../dictionary/10-review/visual/reader-guide/index.html">visual guides</a>. A run is a stretch of ink divided off by editors. Neither a guide nor a run has a fixed linguistic size. This review uses the existing photograph records and checks older counts against the <a href="../cup-audit/README.md">20 December edition</a>.</p>
+<h2>One repeat, three different contexts</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Location in original pixels</th>
+<th>What the readers recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../cup-audit/comparison/B.png">f88v–89r, row 7</a> · <a href="../parallel/index.html?lines#162/0/162007029/1">162007029</a> · x1956–2413 y1923–2017</td>
+<td><span class="forms">◆●▲★✚</span> <span class="forms">◇▲■●▲★✚</span> in running text</td>
+</tr>
+<tr>
+<td><a href="../cup-audit/comparison/D.png">f113r, row 10</a> · <a href="../parallel/index.html?lines#199/0/199010002/1">199010002</a> · x258–628 y705–797</td>
+<td><span class="forms">◆●▲★✚</span> <span class="forms">◇▲■●▲★✚</span> immediately after <span class="forms">△</span> beside a margin star</td>
+</tr>
+<tr>
+<td><a href="../cup-audit/comparison/162310001.png">Between two roots on the first spread</a> · <a href="../parallel/index.html?lines#162/0/162310001/1">162310001</a> · x6623–6796 y2122–2193</td>
+<td><span class="forms">◆●▲★✚</span> alone</td>
+</tr>
+</tbody>
+</table></div>
+<p>Full pages are available for <a href="../../images/162_88v_and_89r_1006233.tif">scan 162 locally</a> and <a href="https://collections.library.yale.edu/download/tiff/1006233">at Yale</a>, <a href="../../images/199_113r_1006270.tif">scan 199 locally</a> and <a href="https://collections.library.yale.edu/download/tiff/1006270">at Yale</a>.</p>
+<p>The <a href="../cup-audit/results/twelve.tsv">twelve-guide match</a> survives stricter treatment of doubtful cups. The widest internal gaps between guide boxes measure 26 and 24 pixels, both after five. The search extended a known match after seeing the results. <a href="../cup-audit/results/extended-clips.tsv">Three close alternatives</a>, including <a href="../cup-audit/comparison/C.png">f113r row 13</a>, change after nine. <a href="../cup-audit/results/suffix.tsv">Shorter endings in <span class="forms">✚</span></a> also attract wide gaps. I would test the five and seven separately. A common formula fits the evidence as well as an ingredient followed by an instruction.</p>
+<h2>What the stars tell a reader</h2>
+<p>On <a href="../parallel/index.html?lines#200/0/200007001/1">f113v row 7</a> a short row gives way to full-width writing beside a star. <a href="../parallel/index.html?lines#199/0/199025001/1">f113r row 25</a> does much the same without one. Across <a href="../blocks/README.md">nine test faces</a>, 62 of 119 star-aligned rows followed a short line, against 37 of 303 others. A shift in writing width on f112r accounts for 20 of those 37. The stars plausibly mark entries of varying length. We cannot count one sentence, date or recipe per star.</p>
+<ul>
+<li><a href="../blocks/tests/switches.tsv">Red and pale centres</a> alternate in all 119 neighbouring pairs <strong>within</strong> those nine faces. Earlier pages have 14 repeats among 155 clear pairs. Both colours precede a median interval of three rows on the nine faces. A placekeeping aid or decoration suffices. No paired topics or opposing effects have been identified.</li>
+<li><a href="../star-pages/README.md">The late survey</a> counted 324 drawings, including a possible double marker on f106r. On f116r the writing outlasts the stars. A calendar count would require assumptions about missing leaves. The line ending in a star on f82r and a star between two runs on f68v2 need separate explanations.</li>
+<li><a href="../cup-audit/results/g7-position.tsv"><span class="forms">△</span> G7</a> opens 47/119 star-aligned rows and 17/303 others. It also favours rows that widen after a short line on ff. 75r–84v, away from the star column. The room for decoration matters. A similar association inside those rows weakens an explanation based entirely on enlarging the first sign.</li>
+<li>Of <a href="../cup-audit/results/g7-intervals.tsv">109 complete intervals between stars</a>, 44 open with <span class="forms">△</span> and 31 of those repeat it on that row. Just ten show it only at the start. <a href="../cup-audit/results/g7-labels.tsv">Exact candidate labels</a> follow <span class="forms">△</span> at 1/47 starred starts, against 2/72 with other initials. This undermines a compulsory marker and gives “take [ingredient]” no advantage. <a href="../readings-g7/README.md">“Another”, “for”, “then”, waters, conditions and dates</a> lack distinctive continuations.</li>
+</ul>
+<p><strong>Four starts worth comparing.</strong> In the <a href="../shiryaev/README.md#the-stronger-lead-on-f113v">Shiryaev follow-up</a>, f113v rows 10, 21, 45 and 47 each begin with <span class="forms">△▲□✦▼▼▷</span> beside a star after a short line. Each continues differently. The intervals are 11, 24 and 2 rows. A recurring formula fits better than a fixed instruction to copy from two rows up. The <a href="../shiryaev/star204.png">similar form inside f115v row 1</a>, 204001032–035, x1656–1849 y188–282, weakens the idea of a unique entry marker. Compare what follows the four starts before guessing what they mean.</p>
+<h2>How far does the pattern travel?</h2>
+<p><strong>A short distance.</strong> In the <a href="../reconstruction/coordination/interpretation.md">photographic reconstruction</a> a pointed descent favoured a round on its right. On <a href="../dictionary/09-structures/report.md">f115v row 11</a>, x2306–2468 y722–842, a small round is a plausible restoration. In masked comparisons a round appeared in 33/35 decided cases with the descent versus 26/53 without. Two open cups on f114r and 37 unresolved comparisons caution against filling the hole. <a href="../reconstruction/08-context/report.md">More distant ink</a> gave no reliable gain in a different development test. Its planned validation lacked eligible passages.</p>
+<p><strong>Within an editorial division.</strong> For three consecutive guides ending in <span class="forms">□</span> or <span class="forms">◈</span>, try <span class="forms">▲</span> in the middle after <span class="forms">◆</span> and <span class="forms">✦</span> after <span class="forms">★</span>. On the same 66 test scans, the <a href="../symbol-patterns/README.md">four predictions</a> now score 1,078/1,335 within runs and 19/260 across recorded gaps. Earlier counts were 1,073/1,336 and 19/262. An editor may have used these very shapes to place a gap. This is a way to flag doubtful readings. It cannot certify word boundaries.</p>
+<p><strong>One exchanged case changes the verdict.</strong> On <a href="../symbol-patterns/row19.png">f115r row 19</a> one and two full shafts occur in otherwise similar surroundings. Across <a href="../sign-families/README.md">five test patterns</a>, <span class="forms">△</span> occurs in 49/158 cases with <span class="forms">◆</span> against 0/361 without it, formerly 49/167 against 0/364. In the two seven-guide versions <span class="forms">◇▲■◆●★✚</span> and <span class="forms">◇▲△◆●★✚</span> the current totals are 62 and 37. The <a href="../sign-families/text/forecast.md">following-run rule</a> scores 23/42 versus 24/42 for always choosing <span class="forms">■</span>. Giving both forms equal weight, it now narrowly beats the gap rule, 55.6% to 51.4%, formerly tied at 53.5%. <a href="../cup-audit/results/edits.tsv">Reclassifying cups</a> admitted f106r run 18902402 and removed f114v run 20203306. On <a href="../parallel/index.html?lines#196/0/196026030/1">f111v</a> a newly joined pair accounts for the increase from 36 to 37 in the whole book. A specific spelling rule, handwriting variation and a larger compound remain possible.</p>
+<h2>What would show meaning?</h2>
+<p><a href="../dictionary/08-concordance/report.md">Six similar starts on f108v</a> change their endings halfway through. <a href="../dictionary/07-lexicon/report.md">f43r</a> breaks the proposed rule of matching adjacent endings. The apparent <a href="../line-context/report.md">pool ending on f78r</a> travels into continuous writing elsewhere. On <a href="../alternation/README.md">f111r rows 36–38</a> a supposed common ending concealed different cup counts and links. Reuse fits a list, inflection, abbreviation, copying with changes or a procedure for generating text. None predicts which change carries a particular meaning.</p>
+<p><a href="../grounding/index.html#arches">Two striped arches on f82v</a> share a six-guide caption, inks 150104002 and 150111002. <a href="../parallel/index.html#158/4/158086002">Ring 4, ink 158086002</a> keeps even the projecting head but lacks the stripes. <a href="../grounding/README.md">Matched comparisons</a> also weakened “flow”, “person”, “pool”, “star”, “vessel”, roots and flower colours. A caption might describe an action or property shared by unlike objects. Even <a href="../reconstruction/09-pictures/report.md">assigning the caption</a> depends on whether every drawing requires one. In the f100v row at y1500–2460, allowing an omitted label can shift three apparent matches one drawing over.</p>
+<p>For the next test, choose comparable scenes with the writing concealed, ideally a flowing and a dry outlet on the same page. Specify which writing should distinguish them and test further leaves against nearby unrelated captions. For entries, hide the entire opening row and predict the order of later groups against ordinary line wraps of similar width. Only the first test could connect a written contrast to an independently visible one. The second could locate a repeated structure for a reader to follow.</p>
+<details>
+<summary>Reproduce the two updated counts without editing the saved studies</summary>
+<p>From the project root, with Python 3 and Node installed. This reuses the <a href="../sign-families/data/split.tsv">original splits</a>, <a href="../symbol-patterns/prepare.py">segment rules</a> and <a href="../sign-families/study.py">prediction functions</a>. It checks sensitivity to the visual edition on the same leaves. It supplies no new validation sample.</p>
+<pre><code class="language-bash">cd analysis/sign-families
+python3 -B - &lt;&lt;'PY'
+from collections import Counter
+import make, study, prepare
+tables = {}
+make.save = lambda path, rows: tables.update({path: list(rows)})
+make.gather()
+study.save = lambda *args: None
+study.d = {k: tables['data/'+k+'.tsv'] for k in study.parts}
+study.variants()
+print(Counter(r['text'] for runs in study.d.values() for r in runs
+              if study.target.fullmatch(r['text'])))
+hits = []
+for i, r in enumerate(study.d['test']):
+    if study.target.fullmatch(r['text']):
+        cue = study.cue(study.known(study.near('test', i, 1)), 1)
+        hits.append(dict(tall=r['text'][2], rightPred='■' if cue=='■' else '△',
+                         gapPred='△' if r['before']=='clear' else '■'))
+study.predict(hits)
+counts = Counter()
+test = [n for n, (part, k) in prepare.split().items() if part=='test']
+for n, j, runs in prepare.segments(test):
+    marks = [m for w, group in runs for m in group]
+    for a, b, c in zip(marks, marks[1:], marks[2:]):
+        if any(m[6]=='1' for m in (a, b, c)) or b[5]=='?':
+            continue
+        if a[5] in '◆★' and c[5] in '□◈':
+            counts[a[1]==b[1]==c[1], b[5]==('▲' if a[5]=='◆' else '✦')] += 1
+print('Within same run, correct', counts)
+PY
+</code></pre>
+</details>
+
+<footer><a href="#contents">↑ Contents</a><a href="#plants">Plants and qualities →</a></footer></section>
+<section id="plants"><div class="locator"><span>07 &nbsp; / &nbsp; Evidence</span><a href="plants.md">Markdown ↗</a></div>
+<h1>What the plants can tell us</h1>
+<p><strong>The best use of a drawing is to predict where to look for related writing.</strong> Several small and large drawings share distinctive features. So far no proposed pairing reliably tells us which nearby marks name a plant, its part, a preparation or its use. This review follows the saved studies. The letters in backticks are editorial spellings. G numbers identify shapes in a particular version of the visual book.</p>
+<h2>What survives a change of plant list?</h2>
+<p>The <a href="../../Historical%20plant%20matches.csv">historical atlas</a> scores 134 large drawings and 238 fragments, with block #217 left out. Changing the alternatives, the comparison with premodern crops and the assumptions about access <a href="../medieval-plant-calibration/methods.md">changed 83 first choices</a>. The scores express resemblance. Herb Paris on f42v and wild pansy on f9v are <a href="../../handoff/01-plants-and-geography.md">high-scoring leads</a>, with no calibrated probability of identification.</p>
+<p>The critical test was to <strong>leave out the proposed answer</strong>. On <a href="../medieval-plant-calibration/README.md">15 selected Auslasser drawings</a>, readers’ mean scores put the expected genus first 14 times when offered. With it missing, seven wrong winners still scored at least 80. On <a href="../medieval-plant-calibration-independent/README.md">24 Morgan drawings</a>, two readers agreed on the catalogue genus six times when offered. Two readers agreed on a wrong genus six times when it was withheld, even with permission to decline. The catalogue itself can conflate historical names and modern species.</p>
+<ul>
+<li><strong>f41v</strong> remains worth testing for monkshood. Six readers chose it. Paired swellings helped separate it from larkspur. The broad blue arch and paired base together lack a <a href="../medieval-plant-calibration/monkshood/README.md">close historical parallel</a>. On <a href="../medieval-plant-calibration-independent/index.html#K16">f29r</a> all four readers offered foxglove declined to choose. The few upward or outward ends conflict with hanging bells.</li>
+<li><strong>f102r1 #201</strong> has five stalk ends at x3155–3760, y490–665, correcting the earlier count of four. <a href="../visualize-roots/f102r1-pineapple/README.md">#237 on f102v1</a> repeats the arrangement over fine strands. A base bearing shoots explains more of the drawing than a sideways pineapple. The <a href="../visualize-roots/f102r1-pineapple/rhizomes.html">photographed scales</a> look different too. Leave “scaly rhizome” open. Poor resemblance alone gives no reason to infer extinction. The <a href="../visualize-roots/across/README.md">sunflower proposal</a> ranks fourth on both f28v and f93r.</li>
+<li><strong>Origin</strong> remains open. Of 105 mapped large-plant visual leads, <a href="../../Regional%20overlap.csv">91 overlap France, 90 Italy and 88 the northwestern Balkans</a>. The search began in Europe. The leading area changes with the selection. Native range, a traded part, access to a complete specimen and access to a copied picture answer different questions. The Alpine dot and trade routes were <a href="../../handoff/01-plants-and-geography.md">supplied to the map</a>.</li>
+</ul>
+<h2>Does a caption follow its picture?</h2>
+<p>First separate two studies that both happen to use 28 cases. In the <a href="../blind-similarity/README.md">earlier 28-page comparison</a>, general root resemblance did poorly at predicting how the writing <strong>opens</strong>. F3r and f22r scored 5/6 for their spreading roots and 2/6 for the writing. F3r and f19r scored 4/6 and 5/6 respectively. Picking only the second comparison would tell a misleading story. The later study below searched for shared writing <strong>anywhere nearby</strong> in 28 selected picture pairs.</p>
+<p><a href="../visualize-roots/across/README.md">Readers searching in both directions</a> recovered #203–f37v, #206–f32v, #240–f19r and the hooked root #212–f18v. Parts can disagree. <a href="../visualize-roots/f99r-96v/README.md">#94 on f99r</a> favours f96v for leaves and clusters, f44r for roots. The seven indexed shapes above the bend at 175134001–007 fail to repeat on f96v. The three similar shapes on lines 11–13 also occur beside other roots.</p>
+<ul>
+<li>The <a href="../plant-label-index/README.md">earlier transcription search</a> found one exact match in 77 pairings against 1.63 on average after shifting destinations. Both editions give <code>dam</code> at #93 and f54r, but the ending is faint, the form often occurs at line ends and the <a href="../plant-label-index/fern-check.md">fern comparison</a> fails at #125 and #126. Joining a gap creates another hit for #132. In a <a href="../decipherment-review/reassign.md">separate reassignment test</a>, even choosing destinations with hindsight could yield only one hit across 17 candidate pages. <a href="../plant-precedents/README.md">Earlier projects</a> shared some starting pairs and spelling conventions.</li>
+<li><a href="../decipherment-review/local.md">Local repetitions</a> are real leads. Only f89r2.5 and .22 uniquely pick their own panel under both gap rules in both editions. A <a href="../decipherment-review/03-plants/control/notes.md">Latin control</a> shows why missing exact matches cannot exclude names. All ten chapters name the plant early, only five literally. In chapter XLIII the exact spelling <em>iris</em> refers to a rainbow.</li>
+<li>In the <a href="../visualize-roots/evidence/README.md">28 saved picture comparisons</a>, 12 primary captions were eligible. <a href="../visualize-roots/evidence/captions.tsv">One matched</a>, #84 with f10v, after choosing <a href="../visualize-roots/evidence/readers/ink175.md">the run beside the stem</a> over another placement. Its three shapes occur on 58 panels. None matched with firm boundaries. <a href="../visualize-roots/evidence/consecutive.tsv">Three comparisons shared consecutive runs</a> in nearby prose against 2.94 expected on reshuffling. None survived firm spacing.</li>
+</ul>
+<p><strong>The most informative near miss is #212.</strong> The paragraph above both #212 and #213 shares two distinct pairs of consecutive runs only with f18v among 129 panels under one grouping. These are separate from the captions. The comparison was devised after noticing overlap. Inspect one of the pairs below.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Passage</th>
+<th>Outline sequence in the index</th>
+<th>Original coordinates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../visualize-roots/evidence/ink/band.png">f102r2, ink 180034025–035</a></td>
+<td><span class="forms">◇▲■●●✚</span> <span class="forms">◇▲■◆✚</span></td>
+<td>x6554–7204 y2124–2344 · <a href="../../images/180_101v_part_and_102r_1006251.tif">scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></td>
+</tr>
+<tr>
+<td><a href="../visualize-roots/evidence/ink/herb.png">f18v, ink 36009006–016</a></td>
+<td><span class="forms">◇▲■●●✚</span> <span class="forms">◇▲■◆✚</span></td>
+<td>x1593–2220 y1050–1234 · <a href="../../images/036_18v_1006109.tif">scan</a> · <a href="https://collections.library.yale.edu/download/tiff/1006109">Yale</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../visualize-roots/evidence/readers/running-a.md">Reader A</a> and <a href="../visualize-roots/evidence/readers/running-b.md">reader B</a> could not certify all the joins between cups. The tall forms also differ in which side bears the loop. Ignoring the disputed bar by counting <span class="forms">◆</span> as <span class="forms">●●</span> <a href="../visualize-roots/evidence/pair-check.tsv">admits f21v too</a>, with better page order and a poorer drawing match. <a href="../visualize-roots/evidence/crops.tsv">Coordinate register</a> · <a href="../visualize-roots/evidence/sources.tsv">Yale sources</a>.</p>
+<h2>Could the writing specify a property or a use?</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Proposal</th>
+<th>What limits the reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colour or painter’s instruction</td>
+<td>The <a href="../../Green%20in%20MS%20408.html">f1v Latin-looking g</a> could guide a painter. The <a href="../green/screen.csv">green screen</a> tried 214 editorial forms. The leading <code>oly</code> lost its advantage after correction. The <a href="../grounding/README.md">red flower or fruit prediction</a> held for only one of three reserved hits.</td>
+</tr>
+<tr>
+<td>Hot, cold, wet, dry or degree</td>
+<td><a href="../qualities/tests.csv">None of 13 planned tests passed</a>, including two that could not be estimated. Withdraw <code>aiin</code> = hot. Its correlation fell from 0.368 to 0.187 on reserved panels. <a href="../aiin/spacing_and_heat.csv">Joining uncertain spaces</a> changed the correlation across 16 fragment panels from +0.347 to −0.073.</td>
+</tr>
+<tr>
+<td>Root or stem</td>
+<td>The <a href="../visualize-roots/plant-parts/README.md">G87 comparison</a> used the part selected for comparison. Of 36 foliage cases, 27 also had root comparisons. The earlier conclusion against “root” was too strong. A historical root term could include a rhizome yet distinguish a stalk.</td>
+</tr>
+<tr>
+<td>Star or season</td>
+<td><a href="../grounding/frequency/README.md"><span class="forms">▲■◉▲◈</span></a> occurs by a star on f68r and in prose on f22v and f23v. Of <a href="../grounding/frequency/recheck-20261220-1501/README.md">11 surviving candidates</a>, none occurs twice with firm edges in each section.</td>
+</tr>
+<tr>
+<td>Reproductive use</td>
+<td>In <a href="https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content">Green’s <em>Trotula</em></a>, <a href="../figures/fertility/comparison/originals/green.pdf#page=139">§142</a> and <a href="../figures/fertility/comparison/originals/green.pdf#page=149">§157</a>, a urinary bath shares five of seven conception-bath names in order. Even <a href="../reproductive-tests/01-plants/report.md">broad alternatives</a> supply at most one term from either per Voynich panel. The possible comfrey on f54v differs at the very root needed for the postpartum comparison. Hazardous candidates establish neither selection nor intended effect.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <a href="../../handoff/02-green-and-medicine.md">older property study</a> also tested the proposed readings of <code>ckhy</code>, <code>oteey</code> and proportions of endings in <code>n</code>, <code>m</code> and <code>d</code>. Only 142 of 351 candidate names had usable historical ratings. The two sides of one leaf can show different plants. The part selected and its preparation can change a historical rating. These are three ways a real property term could escape that test.</p>
+<p><strong>Next test.</strong> Have readers identify detached blades and unmistakable bases without seeing the writing. On different examples, predict whether a fixed form follows the same part across unrelated plants or the same plant across parts. Require it to beat neighbouring labels on the same panel and retain uncertain cases. That would distinguish two possible functions before assigning any species name.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#vessels">Canisters and recipes →</a></footer></section>
+<section id="vessels"><div class="locator"><span>08 &nbsp; / &nbsp; Evidence</span><a href="vessels.md">Markdown ↗</a></div>
+<h1>What the canisters let us read</h1>
+<p><strong>I think the vessels help a reader find and distinguish entries about plant materials.</strong> The text inside some vessels may identify a stock, a preparation, a class of alternatives or an intended use. The <a href="../../HYPOTHESES.md">working premise</a> goes further. It assumes a consistent choice mattered to fertility and that an error could reverse the desired effect. No passage yet distinguishes those aims or assigns the property to the vessel itself.</p>
+<h2>What survives a change of assumptions</h2>
+<ul>
+<li><strong>The pattern also follows the sheets.</strong> The <a href="../vessel-comparison/canisters.tsv">register</a> counts 45 drawings on 12 scans. All 14 decorated single cylinders have apparent internal writing. On those panels readers picked roots as the most distinctive feature in 56 of 60 pictures. None of the nine plain tubes has internal writing. Leaves lead in 73 of 86 pictures in that section. But all 16 vessels with internal writing lie on <strong>one folded sheet</strong>. A change in execution or unfinished work could produce the split. <a href="../vessel-comparison/clusters/README.md">Compare f102v2 and f102v1</a>. Stacked vessels 42–43 have writing among leafy pictures and 44–45 lack it among roots. This defeats a general rule that writing inside means roots.</li>
+<li><strong>One short line can distinguish similar vessels.</strong> On <a href="../vessel-comparison/clusters/label-check.md">f99v, nos. 25 and 26</a>, compare ink 176103001–008 and 176104001–005. The ends differ. One vessel faces five drawings, the other <a href="../vessel-comparison/rows/README.md">one connected plant</a>. The earlier preference for a finished preparation based on that count was unwarranted. Stock names could be equally short. One vessel faces three tiers on <a href="../vessel-comparison/README.md#how-well-does-one-jar-per-recipe-fit">f100v</a>. A row need not equal a recipe.</li>
+<li><strong>Keep inscriptions, captions and paragraphs separate.</strong> In the <a href="../vessel-comparison/inscriptions.tsv">19 candidate lines</a>, 58 of 130 positions remain tentative or unresolved. Only four lines have every position classified. Assigning writing to the nearest rim puts ink 176101001–007 on no. 24 although it lies inside no. 23. Comparing the <a href="../vessel-comparison/identification/README.md#does-a-combination-recur">two seven-picture rows on f99r</a>, both readers picked similar forms first and fourth. The inscriptions start differently. Neither placement of the nearby writing yields a secure repeated caption for the fourth plants. On the same page, accepting an initial G75 in <a href="../vessel-comparison/canisters.md#the-fourth-canister-on-f99r">no. 22, ink 175133001–007</a> gives a possible seven-group parallel on f51r, line 13. Paint obscures the join. The closest root resemblance to f51r sits beside <strong>no. 20</strong>. Matching the text and matching the pictures lead to different entries.</li>
+</ul>
+<h2>Why the historical comparisons cannot name a recipe</h2>
+<p>The <a href="../canister-parallels/README.md">40 object comparisons</a> include pharmacy jars and gift cups. Similar Deruta jars carry different inscriptions. Nos. 44–45 still lack a convincing counterpart. In Rome MS 459, ff. 183v–184r (<a href="../recipe-parallels/simples/originals/rome.pdf#page=367">facsimile</a>, <a href="https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/11/56/0/wdl_11560/wdl_11560.pdf#page=367">original</a>), vessels head oil entries. The <a href="../recipe-reverse/README.md#how-to-check-the-oil-entries">Latin check</a> distinguishes preparation from transfer into a flask. Which stage the artist pictured remains open even there.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Result and limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../recipe-parallels/README.md#comparing-the-ingredient-lists">Complete lists</a></td>
+<td>Of 392 records including variants, 287 had clear boundaries and at least two botanical entries. None matched a whole group among 44 assignments and 14 alternatives. Using either ranked name, only two lists could be covered even pooling all 238 pictures. This chiefly tests the limits of the names.</td>
+</tr>
+<tr>
+<td><a href="../recipe-reverse/coverage/README.md">Start from the drawings</a></td>
+<td>Three of 40 multi-drawing groups could draw all names from the combined lists. Only no. 38 fit within one list, using the older mandrake and cuckoo-pint guesses, two of 78 items in reverse order. <a href="../recipe-reverse/control/README.md">6,620 of 20,000 rearrangements</a> gave at least one such inclusion somewhere.</td>
+</tr>
+<tr>
+<td><a href="../recipe-reverse/README.md#starting-from-the-historical-plants">Start from five named roots</a></td>
+<td>No shared assignment covered five plants in any of seven groups, even allowing partial resemblances. The Florentine text names root bark. A drawing of bark alone could evade the test. An <a href="../reproductive-tests/05-recipes/report.md#the-strongest-rival-on-f88r">earlier eye salve comparison</a> failed on its predicted third plant.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>The strongest caution comes from vessel 38</h2>
+<p><a href="views/v38.png"><img src="views/v38.png" alt="The lower vessel and the two drawings with their stalks among five lines of writing on f102r1" /></a></p>
+<p>On <a href="../recipe-reverse/v38/README.md">f102r1</a>, two stems enter gaps in the writing beside 38. Grouping drawings 203 and 204 is plausible. The apparent label underneath 204 <strong>belongs to f103r</strong>. Compare scan 180 at (4550,3030) with scan 183 at (1820,3000). All six indexed positions inside vessel 38 remain unresolved.</p>
+<p>The <a href="../visualize-roots/nightshade/lines.tsv">five nearby lines</a> share six distinct indexed sequences with f1v and five with f37v. <a href="../visualize-roots/nightshade/other-scans.tsv">Of 126 large-plant scans</a>, 67 shared at least six. No match on either proposed page survives requiring firm boundaries on both sides. For example, <a href="../visualize-roots/nightshade/README.md#separate-observations">G7 G87 G54</a>, ink 1061–63 and 180019038–040, occurs <a href="../visualize-roots/nightshade/stretch.tsv">126 times across 62 scans</a> including within longer sequences. These exploratory counts ignore text length.</p>
+<p>Holding <a href="../recipe-reverse/v38/pair.tsv">203 → f37v → black henbane and 204 → f1v → deadly nightshade</a> fixed gives <strong>no match to any of the 44 complete lists with exactly two plant entries</strong>. The same holds for all <a href="../recipe-reverse/v38/controls/gallery.tsv">nine combinations of the two gallery pages’ candidates</a>. The present pair was chosen after seeing Green’s <em>Trotula</em> §66 (<a href="../figures/fertility/comparison/originals/green.pdf#page=109">pp. 90–91</a>, <a href="https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content#page=109">original</a>). Its open list for a uterine lesion puts nightshade first and henbane fourth. <a href="../recipe-reverse/v38/properties/README.md#falcucci-sermo-sextus-chapter-xx">Falcucci, f. 32r</a> pairs the broad names for testicular inflammation in reverse order, species uncertain (<a href="../recipe-parallels/targeted/originals/falcucci_1507.pdf#page=68">1507 print</a>, <a href="https://hcmc.uvic.ca/project/perfecta/textes_m/pdf/falcucci_1507.pdf#page=68">original</a>). The earlier <a href="../recipe-reverse/v38/properties/black-nightshade.md">black nightshade hypothesis</a> accounted for two of twelve plants in <em>Populeon</em>.</p>
+<p><strong>I would withdraw the inference that this pair independently strengthens a fertility reading.</strong> <a href="../recipe-reverse/v38/controls/general/README.md"><em>On Wounds</em> §4</a> lists henbane then nightshade for swelling anywhere (<a href="../recipe-reverse/v38/controls/general/originals/T600012.html#pb.3">translation, line 473</a>, <a href="https://celt.ucc.ie/document/T600012/#pb.3">original</a>). <a href="../recipe-reverse/v38/controls/green/README.md">Green’s nine main-text paragraphs naming either</a> give no explicit aim of promoting or preventing conception.</p>
+<p>The <a href="../recipe-reverse/v38/controls/README.md">strongest counterargument</a> concerns henbane on its own. Falcucci associates black henbane with male infertility on f. 34r and mentions henbane in discussing prevention of conception on f. 36v. Green’s appendix credits a different compound containing henbane with promoting fertility. Neither case specifies the pair. Even if the names held, the reader would need another clue to distinguish a warning about an unwanted consequence from the intended purpose.</p>
+<p><strong>Next test.</strong> Hide the writing. Locate a distinctive plant part alone and in changing company, plus a repeated complete combination. Predict whether the same inscription follows the part or the combination. Score unrelated rows on the same sheet too. Separately, hide the vessels and mark text divisions where tier and vessel boundaries disagree. A correct prediction there would tell us how to divide entries before trying to translate one.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#body-and-sky">Bodies and the sky →</a></footer></section>
+<section id="body-and-sky"><div class="locator"><span>09 &nbsp; / &nbsp; Evidence</span><a href="body-and-sky.md">Markdown ↗</a></div>
+<h1>What the figures and the sky can tell us</h1>
+<p><strong>A reader could use the pictures to find a place in a series. We still cannot say what the reader was meant to do there.</strong> The zodiac gives the clearest series. The pools support bathing or handling liquid in at least some scenes. Medicine timed by the stars could bring those subjects together. The <a href="../../HYPOTHESES.md">fertility premise</a> adds a possible purpose. The tests below ask whether another purpose would fit just as well.</p>
+<p>This review uses earlier observations. Counts of written groups depend on the edition each study used. The <a href="../grounding/sources.tsv">Yale register</a> links the colour originals. Coordinates in the reports refer to the unturned photographs.</p>
+<h2>What belongs to a person, an opening or a stream?</h2>
+<div class="scroll"><table class="photos">
+<thead>
+<tr>
+<th>f77v · hands at openings</th>
+<th>f84r · hands under streams</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="views/140.jpg"><img src="views/140.jpg" alt="Figures and tubes on f77v" /></a></td>
+<td><a href="views/153.jpg"><img src="views/153.jpg" alt="Groups in pools on f84r" /></a></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Contact.</strong> At the top of <a href="../../images/140_77v_1006213.tif">f77v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006213">Yale</a>), the central figure reaches to two ringed mouths, the outer figures to one each. The four <a href="../figures/observations.md">hand positions</a> support contact. They do not establish that the middle figure joins two pipes. On f84r people stand below falling strokes, some reaching up. <a href="../figures/fertility/comparison/report.md">Comparable bath illustrations</a> share gestures without repeating the sequence. A built bath, handling water and a diagram of connections all remain possible.</li>
+<li><strong>Bodies and colour.</strong> On <a href="../reproductive-tests/02-illustrations/crops.csv">f78r and f84v</a>, two connected pools hold seven heads above eight. Poses and equipment change. F81r gives seven above six. Reuse of a plan fits as well as copying a particular picture. Blue pools on f84v and a green channel on f81v contradict a simple moving-blue, still-green rule. Rounded abdomens and cheek marks occur outside the pools. The <a href="../reproductive-tests/02-illustrations/report.md">figure comparisons</a> establish neither a sequence of pregnancy stages nor a clear birth or nursing scene in the proposed pairs.</li>
+<li><strong>Caption boundaries.</strong> On f75v ten stacks of writing could correspond to ten heads or ten descending paths. On <a href="../../images/153_84r_1006226.tif">f84r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006226">Yale</a>) seven streams leave six internal spaces above groups of 2, 2, 2, 2, 1 and 1 heads, with two more outside. Matching the internal counts requires accepting a 13-pixel gap in one space and ignoring another of similar width in the next. The <a href="../reproductive-tests/03-dictionary/report.md">crossed ending test</a> also confused facing direction with position. On f78v it predicts right in an all-left row.</li>
+<li><strong>A strong local repeat.</strong> The <a href="../grounding/index.html#arches">six indexed forms near striped arches on f82v</a> start at ink 150104002 and 150111002. At <a href="../parallel/index.html#158/4/158086002">158086002 on foldout ring 4</a> even the left projection on the tall form recurs, beside scallops without the expected stripes. Keep the parallel. Leave “arch”, “outflow” and “water” open. The <a href="../reproductive-tests/04-astronomy/rosettes/report.md">seven-chamber proposal</a> also gets no independent confirmation from the seven star fields. The two sets differ at the centre and middle right.</li>
+</ul>
+<h2>What the wheels actually organise</h2>
+<p><a href="views/130.jpg"><img src="views/130.jpg" alt="The two bulls, Gemini and Cancer across the unfolded sheet" /></a></p>
+<p>The <a href="../grounding/centres/README.md">twelve wheels</a> represent ten likely subjects from Pisces through Sagittarius. Position suggests Scorpio for the uncertain animal on f73r. The archer on f73v is much clearer. The later month notes are in a different hand. On <a href="../../images/130_71v_and_72r_1006203.tif">f71v–72r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006203">Yale</a>), <a href="../grounding/zodiac130/README.md">Taurus has 15 + 15 figures, Gemini 9 + 16 + 5, Cancer 7 + 11 + 12</a>. Thirty survives a major change in layout. Degrees and schematic days both fit better than counting actual days in May and July. The <a href="../grounding/lunar-actions/label_test.md">position register</a> includes 29 candidate inscriptions for Pisces and 31 for Leo. These counts depend on editorial divisions and cannot establish how many people appear on each wheel.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Hypothesis</th>
+<th>What survived the test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Names, days, or favourable and unfavourable judgments</td>
+<td>Only 54 of 230 classified figure inscriptions recur exactly on another subject. Fifteen recur within their own subject. Allowing one component to change raises those counts to 137 and 96. A repeated fixed list would be more credible if these variants also followed a predictable order. Exact repeats challenge a different unique name for every position.</td>
+</tr>
+<tr>
+<td>Reading around the ring</td>
+<td><a href="../grounding/dial/README.md">Caption lengths fitted the true rotation best on 8 of 13 rings</a>. The model missed the actual blank in Gemini. Open rows favour pairing each upright figure with writing to its right. This cannot distinguish a figure from its star or prove reading direction.</td>
+</tr>
+<tr>
+<td>Taurus, May, or a recurring phrase</td>
+<td><a href="../grounding/bull-test/README.md">Two groups recur on both bulls and f69r</a>. The bulls share a spread and a month. The two rams lack an equivalent complete pair. A list where the month stays fixed but the sign changes could separate the readings.</td>
+</tr>
+<tr>
+<td>Instructions timed by the Moon</td>
+<td><a href="../grounding/lunar-actions/README.md">Bathing, bloodletting, planting, travel, potions, nail cutting and approval</a> yielded no verified reading. The proposed bath group had zero matches among <a href="../grounding/lunar-actions/sections.tsv">6,972 classified groups</a> on the figure pages. A different <a href="../grounding/star-search/return/README.md">archer–bath overlap</a> includes partial groups at its edges.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cost, season or status?</strong> <a href="../grounding/centres/README.md#was-space-running-short">Five extra figures above Gemini</a> fit an attempt to save space. A single Pisces wheel already precedes the two rams and two bulls. We cannot infer the order of production or a shortage of funds. <a href="../grounding/zodiac130/dress.png">Four clothed figures in succession</a> stand between others with bare torsos on the same wheel. A change of season is a poor explanation there. Role, status or a subdivision of the series remain open.</p>
+<p><strong>Could the writing mean “when the Moon is in Taurus”?</strong> On <a href="../grounding/star-search/return/index.html#threegroups">f72r1 and f112r line 6</a> three groups change order from A B C to B C A. The repeated pair B C may help locate a division. The proposed third order on f108r requires removing two visible initial triangles under a rule suggested by that example. The comparison fails if all internal gaps must be firm. <a href="../grounding/star-search/return/README.md#checks-against-false-positives">Rearranging groups within each band</a> gave a triple as long somewhere in 2,111 of 10,000 trials. We cannot identify a conditional clause, the Moon or the sign in this passage.</p>
+<h2>Other ways to count or identify the sky</h2>
+<ul>
+<li><a href="../sky/README.md">F68r</a> has fields of 29 and 59 stars. Opposing dense sectors of its third wheel total 29 and 30. A lunar count is plausible. F68v2 fails to repeat that pattern. The <a href="../sky/moon-faces/README.md">reversed faces and crescents</a> suggest a Moon more readily than a date. The f67r2 colours do not alternate strictly.</li>
+<li>The <a href="../sky/aldebaran-medieval/report.md">possible Pleiades</a> near (5260,1340) make Aldebaran worth considering nearby. The neighbouring star also begins a 1–2–3–4 count. Historical charts disagree about the flanking groups. <a href="../reproductive-tests/04-astronomy/report.md">Planet order, feast syllables, degree rulers and named stars</a> gave no reliable next label. If <a href="../reading-constraints/README.md">two similar f69v spokes</a> read identically, they cannot give two distinct full lunar station names from the proposed list. Shared properties or abbreviations could repeat.</li>
+<li><a href="../star-pages/README.md">Stars also mark passage starts</a>. Of 42 distinct complete single groups beside f68r1–2 stars, <a href="../grounding/star-search/README.md">22 recur on other scans</a>. Of the 17 recurring on plant pages, 15 also occur in final text. <a href="../ring-order/README.md">F57v’s repeated band</a> predicts far fewer local combinations than the preceding shape does. A <a href="../f57-mount/README.md">missing movable disc</a> and a <a href="../bystroushaak/README.md">lunar sequence</a> lack diagnostic physical or pictorial evidence.</li>
+</ul>
+<p>The <a href="../headwear/comparison.html">headwear comparison</a> connects this question back to the people in the pools. The scalloped circlet on f73r (1385,302) resembles a band on f75v (835,1460). On f78v a similar ribbed roll may continue into a braid. Shared clothing or hair conventions would say very little about whether the same people, ranks or physiological states were intended.</p>
+<h2>What would distinguish a fertility book?</h2>
+<p>In the edited <em>Trotula</em>, a conception bath and a urinary bath for both sexes share <strong>five of seven</strong> names from the former, in order. Compare <a href="../figures/fertility/comparison/originals/green.pdf#page=139">§142</a> and <a href="../figures/fertility/comparison/originals/green.pdf#page=149">§157</a> in <a href="https://ndl.ethernet.edu.et/server/api/core/bitstreams/b73a9967-44d7-4f68-9290-173bd2c90cd4/content">Green’s edition</a>. One witness reduces the overlap to four. <a href="../reproductive-tests/01-plants/report.md">Neither list clustered on a Voynich panel</a>. In <a href="../medieval-reference/FERTILITY.md">València 838, baths II and XIX</a>, identical fertility wording leads immediately to other complaints in II and a sustained reproductive discussion in XIX. Even one translated fertility claim would leave the book’s emphasis open.</p>
+<p><a href="../medieval-reference/cases/ghent/originals/217.jpg">Ghent MS 5, 214v–215r</a> (<a href="https://libcatalog.ugent.be/view/delivery/32RUG_INST/12277022530009161/13277069420009161?fromUV=true">original</a>) gives the missing relationship. <a href="../medieval-reference/MOON.md">The astrologer</a> uses the Moon’s distance from the horizon at birth to obtain a duration, then counts backwards to an inferred conception. Checking a horoscope could itself be the goal. The <a href="../reproductive-tests/04-astronomy/timing/report.md">32 outer positions tested on f73</a> lack the stable day field expected in a simple sequential lookup. A compact notation remains possible. To establish retrospective dating, recover a second event and predict a change of day with a reset of smaller units. To establish advice about conceiving or preventing conception, identify the desired outcome and an action tied to it in more than one passage. Neither result follows from a zodiac alone.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#proposals">Proposed readings →</a></footer></section>
+<section id="proposals"><div class="locator"><span>10 &nbsp; / &nbsp; Evidence</span><a href="proposals.md">Markdown ↗</a></div>
+<h1>What the proposed readings actually recover</h1>
+<p><strong>No proposal in this review gives a dependable reading of an unfamiliar sentence.</strong> Several predict where a shape will occur. That is useful for checking the transcription. To tell us what the shape means, the prediction must distinguish between things the writer could have said.</p>
+<p>The <a href="../decipherment-review/inventory.html">searchable review</a> includes <a href="../decipherment-review/01-attempts/attempts.csv">86 records</a> covering proposals, critiques, follow-ups and controls. The <a href="../decipherment-review/02-assumptions/assumptions.csv">18 assumptions</a> and <a href="../decipherment-review/06-challenge/report.md">independent challenges</a> explain how the sample changes the result. The <a href="../decipherment-review/references/README.md">733 archive headings</a> and <a href="../voynich-ninja/README.md">Voynich Ninja extracts</a> are finding aids. Their totals cannot be counted as independent tests. This account uses the project’s existing reports. Their source registers identify the originals and the gaps.</p>
+<h2>A picture that appears to supply a name</h2>
+<p>At <a href="../decipherment-review/06-challenge/cluster/notes.md">f68r3, near (5488,1420)</a>, the run beside the star cluster ends in a dark ring. A reader favoured a faint return below it but could see a break. <a href="../decipherment-review/01-attempts/report.md">Bax and Caspari–Faccini</a> both assume the Pleiades suggest Taurus. That shared assumption underlies two different readings, <em>taərn</em> and <em>TOARE</em>.</p>
+<p>The Italian proposal has a genuine strength. For <a href="../decipherment-review/06-challenge/italian/notes.md">five proposed names</a>, only the published assignment among 120 permutations fit the restricted rules with the favourable transcription. Three names can each be recovered given the other four. But <em>POLAR</em> and <em>EXPE</em> alone recover none of the other three completely. The other examples teach one another the missing values. Changing the editorial ending from <code>doary</code> to <code>doaro</code> gives <em>TOARO</em>. Even the reported advantage in Italian vocabulary matches appeared in six samples generated without Italian messages. Keep the disputed ending visible. The star cluster cannot choose its sound.</p>
+<h2>Latin, shorthand and learned habits</h2>
+<ul>
+<li><strong>Cappelli and Gibbs.</strong> Eleven readers saw a close likeness between G75 and the Latin 9-shaped abbreviation. In the <a href="../cappelli/README.md">study’s 34,453 comparable runs</a>, 40.1% ended in G75, excluding isolated examples. Even counting <em>every</em> final <em>s</em> gives only 11.6% in the project’s approximate medical Latin sample. No particular longer ending regularly alternated with G75 on the same stems. These comparisons weaken literal Latin expansions while leaving room for abbreviation or borrowed shapes.</li>
+<li><strong>One correction to our own study.</strong> The opening summary of the Cappelli report calls 171 doubtful word ends settled by G9’s backward sweep. Its <a href="../cappelli/work/positions.tsv#L10">position counts</a> put 470 of 477 instances last and seven inside a run. Those runs already reflect editorial choices. G9 gives us a strong reason to test a division there. It cannot certify every division or tell us which Latin letter, if any, the scribe intended.</li>
+<li><strong>Feely.</strong> In <a href="../feely/work/label_check.tsv">the six f78r labels</a>, 14 of 51 positions use values absent from the corresponding chart rows. A <a href="../feely/README.md">fixed reading</a> produced Latin word-list matches for two of 148 fully covered prose groups on f78r and zero of 140 on f79r. The audit used D’Imperio’s reproduction. Feely’s original pamphlet was unavailable. The alleged reading of ovaries cannot serve as separate evidence for reproductive medicine.</li>
+<li><strong>Training and language.</strong> <a href="../training-prior-art/README.md">The handwriting comparisons</a> change with the features selected. <a href="../language-history/README.md">Fontana and Hildegard</a> illustrate different historical possibilities, including a familiar language in unfamiliar writing and new vocabulary within familiar grammar. Fluency of execution cannot identify a first script, region or language.</li>
+</ul>
+<h2>Other languages, rituals and supposed keys</h2>
+<ul>
+<li><a href="../pinkosand/README.md">Levitov’s proposed Cathar manual</a> uses the interpretation of the water scenes to support <em>Isis</em>. The repeated shape on f81r, line 6, x676–792 y1062–1110, is worth comparing. The f1r counterpart is uncertain and f25r has an extra cup in each half. The book explains at least one of the two A’s previously called arbitrary. Withdraw that blanket criticism. <a href="../pinkosand/history/README.md">One historical bath account</a> does place bloodletting in a bath, without establishing a prescribed rite or identifying this scene.</li>
+<li>The <a href="../decipherment-review/01-attempts/report.md">Hebrew check</a> found an inconsistency in the printed 2016 f1r example. A 2018 variant removes it, but 289 of 999 rearrangements equalled or beat the later vocabulary result. The <a href="../decipherment-review/01-attempts/attempts.csv">inventory</a> also covers omitted vowels, Germanic, Ukrainian, medieval English, proto-Romance, Turkic and Nahuatl readings. Problems vary from unspecified choices of vowels and signs to failure on other passages. None rules out an entire language.</li>
+<li><a href="../decipherment-review/01-attempts/attempts.csv#L2">Newbold, Strong, Brumbaugh, Long, Salomon and Fairbanks</a> variously proposed microscopic marks, arithmetic, numerals and marginal readings. On <a href="../reading-constraints/README.md">f49v near (712,814)</a>, a possible 3 faces the fourth physical row. Numbering selected rows explains the alignment without assigning the adjacent loop a value. A quantity known independently of its position could decide this. <a href="../nigbur/README.md">Nigbur’s account</a> supplies neither Friedman’s alleged translation nor a catalogue of 47 related books. The recorded artificial-language proposal remains conjectural.</li>
+</ul>
+<h2>Repetition, machines and message-free writing</h2>
+<p>The <a href="../structure-precedents/recheck.md">earlier review of visual dictionaries</a> found a precedent for looking up surrounding words in Petersen’s work. <a href="../structure-precedents/README.md">Imago and Voynich Explorer</a> also connect photographs and proposed readings. An independent index can recover the same passage without supplying an independent meaning. The project did not verify the full contents or performance of Imago’s dynamic test packages.</p>
+<ul>
+<li><a href="../bystroushaak/README.md">Bystroushaak and RemoteFox</a> explored f57v and f66r. Four similar sequences recur around the band. The <a href="../f57-mount/README.md">surface check</a> found no clear attachment. <a href="../ring-order/README.md">Ring neighbours</a> predicted less well than overall frequency on six new pages. In <a href="../malia/README.md">Malia’s generator</a>, identical start and end positions force complete turns. A table without a wheel gives the same probabilities. Neither an operating device nor authorship follows.</li>
+<li>The <a href="../shiryaev/README.md">Shiryaev follow-up</a> tests exact copying using the existing visual divisions. The <a href="../shiryaev/results/patterns.tsv#L5">recorded counts</a> show seven exact ABAB alternations in 19,034 eligible four-group windows within rows. There was no ABABAB in 11,941 six-group windows within rows or 2,596 split after the first pair as in the video. Seven falls within the <a href="../shiryaev/results/shuffle.tsv">shuffled range</a>. Allowing the model to copy the group two places back raised correct predictions <a href="../shiryaev/results/prediction.tsv#L18">from 783 to 785 in 19,034</a>. This offers little help restoring whole groups. The <a href="../decipherment-review/01-attempts/attempts.csv">simulations and controls</a> by Rugg, Timm, Greshko and others show why matching some statistics cannot establish whether a message exists.</li>
+<li><a href="../bouchard-overlap/README.md">Bouchard’s f58v.2 observation</a> and continuous reading reached the same ink by different routes. <a href="../bioailogic/README.md">BioAILogic’s interruption study</a> shares 150 of its 253 screened sites with another Bouchard comparison. On f1v.7 the little curl occurs after both a plant stem and a space. Preserve it. An automatic deletion could erase a distinction.</li>
+</ul>
+<p><strong>The most useful safeguard comes from a readable book.</strong> In <a href="../decipherment-review/04-historical/heading/notes.md"><em>Gart der Gesundheit</em> VII–IX</a>, exchanging plant headings leaves words three through six of each entry unchanged, “in Latin. The masters say”. A formula can be right while every subject is wrong. Require the proposed reading to predict both the repeated wording and something that changes when the subject changes, on other leaves chosen before scoring.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#reader-a">A · Vessels and figures →</a></footer></section>
+<section id="reader-a"><div class="locator"><span>11 &nbsp; / &nbsp; Independent observations</span><a href="reader-a.md">Markdown ↗</a></div>
+<h1>Independent observations A</h1>
+<p>Boxes give (left, top)–(right, bottom) in original pixels from the upper left. I used the guide’s definitions and both sheets to distinguish writing from drawing, particularly where tall strokes or tails reach a picture.</p>
+<h2>The two sides of f99</h2>
+<p>On <a href="../../images/175_99r_1006246.tif">f99r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006246">Yale</a>) and <a href="../../images/176_99v_1006247.tif">f99v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006247">Yale</a>), four red vessel shapes down the left provide conspicuous places to find a passage. Short writing lies inside the top oval on f99r (275,265)–(550,400), across the body of the second vessel (300,1060)–(530,1590), and across the red lower tier of the much more elaborate first vessel on f99v (370,235)–(650,940). Enclosure makes these especially good candidates for testing what the writing refers to. It could concern the vessel, its contents or the whole entry.</p>
+<p>In the first three bands on each side, short stretches fit between the stems of separate root shapes. Longer lines extend beneath several pictures. Even the pictures can be hard to divide. On f99r (1010,1770)–(1540,2090) the strands beneath a hooked stem and a striped swelling overlap. In each lowest band a single large plant occupies much of the space. On f99r the stalk arches right above a long striped root and the writing runs below it (585,2390)–(2510,3510). On f99v the green stalk splits the lines above radiating blue roots (680,2420)–(2660,3510). Writing on either side need not describe separate objects.</p>
+<h2>Figures and channels</h2>
+<p>On <a href="../../images/140_77v_1006213.tif">f77v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006213">Yale</a>), hands meet ringed ends of broad tubes. The central figure reaches both ways. A second connection curves between the scalloped bases (535,135)–(2680,920). The rightmost downward opening meets the scallops, whereas the one to the left of the central figure hangs clear. Short inscriptions sit above and below the tubes. Either a figure or a branch could be their subject.</p>
+<p>On <a href="../../images/153_84r_1006226.tif">f84r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006226">Yale</a>), short writing fills bays above a shared green pool (370,145)–(2380,870). Several bays span paired heads. Some raised hands meet descending wavy lines. Below, hands reach into blue ovals, one atop a red vessel (310,1620)–(2110,2060). A winding blue strip meets the left edges of the scenes, with a pointed end beside the middle pool and a thinner branch reaching the pale lower pool (85,775)–(350,2710). Longer writing bends around the last scene. I cannot infer flow direction or a prescribed order of actions. Placement gives us passages to compare, but no secure reading.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#reader-b">B · Vessels and figures →</a></footer></section>
+<section id="reader-b"><div class="locator"><span>12 &nbsp; / &nbsp; Independent observations</span><a href="reader-b.md">Markdown ↗</a></div>
+<h1>Independent observations B</h1>
+<p>Coordinates are approximate (x, y) in original pixels from the upper left. I used the illustrated guide to follow writing above and below its line where it approaches a drawing.</p>
+<h2><a href="../../images/175_99r_1006246.tif">f99r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006246">Yale</a>) and <a href="../../images/176_99v_1006247.tif">f99v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006247">Yale</a>)</h2>
+<p>On both faces a column of red cylindrical objects with oval tops and patterned rims divides the page into bands. Writing sits inside the top oval on f99r (410,330), on the body of the next cylinder (410,1360) and across the red band near the base of a taller striped object on f99v (500,750). Beside each of the upper cylinders are several separate root-like forms, short runs of writing near the stems and longer lines below. No line visibly carries the roots into the cylinders.</p>
+<p>On f99v a short run at (1020,1730) fits between two stems. Either neighbour could claim it. On f99r a stroke from the longer line above reaches the next cylinder rim (467,1090), and a fine tip of a reddish root almost meets the writing below (560,1435). These contacts alone would give inconsistent assignments.</p>
+<p>Each bottom band has one spreading plant. On f99r a stalk from the striped root turns right to branches bearing leaves and hanging clusters (630,2500 to 2550,3530). On f99v the upright stalk meets radiating blue roots at (1730,3190). Writing fills spaces on both sides of that stalk, including the narrowing gap beneath the green leaf.</p>
+<h2><a href="../../images/140_77v_1006213.tif">f77v</a> (<a href="https://collections.library.yale.edu/download/tiff/1006213">Yale</a>)</h2>
+<p>The middle figure reaches into ringed ends on both sides (1360,365 and 1640,290). Outer figures reach into opposite ends. One lower outline fades on the left. A downward opening hangs free at (1220,475), while another overlaps the scalloped lower structure at (2210,465). Wavy bands join the scalloped enclosures below. Short writing above and below the upper spans could refer to the spans, openings or people. A pointed pendant touches the long first line at (1490,890).</p>
+<h2><a href="../../images/153_84r_1006226.tif">f84r</a> (<a href="https://collections.library.yale.edu/download/tiff/1006226">Yale</a>)</h2>
+<p>Writing fits under dotted arches, sometimes over paired heads (530,410). Raised hands meet descending strands (1240,550). Below, hands reach into blue ovals, one on a red cylinder (1915,1890). The lowest pool is pale blue with writing alongside. A winding strip meets successive left edges near (190,795), (295,1870) and (140,2680). Its width and colouring change at the middle junction. Flow direction is unclear.</p>
+<p>Placement could help a reader relocate a pictured group and nearby passage. It leaves individual names, combinations and any order of operations unresolved. I recover no words from it.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#reader-c">C · Three lines on f88v →</a></footer></section>
+<section id="reader-c"><div class="locator"><span>13 &nbsp; / &nbsp; Independent observations</span><a href="reader-c.md">Markdown ↗</a></div>
+<h1>Reader C · f88v</h1>
+<p>I used the <a href="../parallel/review/late-guide/definitions.tsv">definitions</a>, <a href="../parallel/review/late-guide/key.png">key</a> and <a href="../dictionary/10-review/visual/reader-guide/variants.png">variants</a> before viewing <a href="https://collections.library.yale.edu/download/tiff/1006233">Yale 1006233</a> (<a href="../../images/162_88v_and_89r_1006233.tif">local TIFF</a>, <a href="../../index.csv#L163">index and checksum, row 163</a>). I read x675–2630 y1700–2230 continuously. The six windows came from an earlier index. Numbers locate ink only. Coordinates are original pixels.</p>
+<p>All six start with a triangular head descending below a low ring, followed by two separate shafts linked high. I see no free short slants. Each final inward curl has a descending right edge.</p>
+<ul>
+<li><strong>162006008–014</strong> x1058–1254 y1840–1983. <strong>G1 G87 G3 G87 G64 G75</strong>. A small gap follows the triangular head’s spur. Both high eyes have pale interiors. The right foot ends near x1159, about eight pixels before the ring. No independent cup. Two offset lobes precede a long fading tail bending left. The detached arch below the shafts sits over the next row’s barred cups.</li>
+<li><strong>162006025–031</strong> x1760–2013 y1846–1956. <strong>G1 G87 G3 G296 G87? G64 G75</strong>. Roughly 15 pixels separate spur and ring. Two high eyes. A pale cup at x1882–1901 stands clear of both foot and next bowl. That bowl’s right edge rises but its top looks open. G64 has a lower enclosure and open upper hook. The last tail sweeps left.</li>
+<li><strong>162007014–020</strong> x1351–1589 y1935–2029. <strong>G1 G87 G3 G296 G87 G64 G75</strong>. First link nearly reaches ring. Faint left shaft, filled right head meeting a descent from above. Cup x1466–1487 meets the next ring low. Upper lobe closure uncertain. Final tail fades below.</li>
+<li><strong>162007034–040</strong> x2170–2413 y1923–2017. <strong>G1 G87 G3 G296 G87 G64 G75</strong>. First link faint, right eye clear. Right foot runs into cup x2293–2315, touching the ring low. Filled upper lobe. Final descent meets the eye below.</li>
+<li><strong>162008007–013</strong> x995–1233 y2002–2098. <strong>G1 G87 G3 G296 G87 G64 G75</strong>. Clear first link, faint right eye return. Cup x1111–1133 has its own upper tip before a closed ring. Both G64 lobes show light centres. Short, faint final descent.</li>
+<li><strong>162008037–043</strong> x2302–2513 y1989–2086. <strong>G1 G87 G3 G87 G64 G75</strong>. First link reaches ring. Descent from above reaches high right eye. Short foot ends near x2408, ring starts near x2414. Filled upper lobe. Green wash obscures tail extent.</li>
+</ul>
+<p>Keep the four extra cups distinct. Even where the foot joins a cup, a second curve rises to body height. Neither short foot does that. Eye fill varies within both sets. These observations leave character boundaries and meaning open.</p>
+
+<footer><a href="#contents">↑ Contents</a><a href="#reader-d">D · Three lines on f88v →</a></footer></section>
+<section id="reader-d"><div class="locator"><span>14 &nbsp; / &nbsp; Independent observations</span><a href="reader-d.md">Markdown ↗</a></div>
+<h1>Reader D · f88v</h1>
+<p>I read the <a href="../parallel/review/late-guide/definitions.tsv">definitions</a>, <a href="../parallel/review/late-guide/key.png">key</a> and <a href="../dictionary/10-review/visual/reader-guide/variants.png">comparisons</a> first. I examined the <a href="../../images/162_88v_and_89r_1006233.tif">Yale colour TIFF</a> (<a href="https://collections.library.yale.edu/download/tiff/1006233">original</a>, <a href="../../index.csv">index</a>, scan 162) across x675–2630 y1700–2230. An earlier index supplied the six locations. Ranges locate ink, without fixing how many forms to count. Gaps are approximate original pixels.</p>
+<ul>
+<li><strong>162006008–014</strong> x1058–1254 y1840–1983 — <code>G1 G87 G3 G87 G64 G75</code>. Long drop nearly to the next baseline. Triangular head stops about 5 px before the dark oval. Two faint eyes above two stems. Bare ground at x1160–1166 between the turned foot and oval. Two offset loops then a pocket with a descending right edge. The loose arch below the stems sits over the next row’s low pair.</li>
+<li><strong>162006025–031</strong> x1760–2013 y1846–1956 — <code>G1 G87 G3 G296 G87? G64 G75</code>. About 14 px before the first oval. Two high eyes. A pale independent cup at x1883–1902. The next round form has a small break at top, possibly another cup. Lower loop with open upper hook, then a broad curl descending back left.</li>
+<li><strong>162007014–020</strong> x1351–1589 y1935–2029 — <code>G1 G87 G3 G296 G87 G64 G75</code>. Short break before oval. The dark filled right head meets a descent from above at x1474. Two stems, left faint. Cup at x1466–1486 touches the oval low down. Pale upper loop above a round base. Final hooked descent fades.</li>
+<li><strong>162007034–040</strong> x2170–2413 y1923–2017 — <code>G1 G87 G3 G296 G87 G64 G75</code>. Fine link nearly reaches oval. Left spur, clear right eye. Right foot runs into a cup at x2294–2315 touching the ring. Filled upper lobe. Last pocket abuts lower loop, descent reaches next row’s eye.</li>
+<li><strong>162008007–013</strong> x995–1233 y2002–2098 — <code>G1 G87 G3 G296 G87 G64 G75?</code>. Firm link into ring. Right eye closure unclear. Distinct cup at x1110–1133 after foot, then closed oval and two clear loops. Last pocket’s short faint descent leaves G57 possible.</li>
+<li><strong>162008037–043</strong> x2302–2513 y1989–2086 — <code>G1 G87 G3 G87 G64 G75?</code>. Linked ring. Left spur and right eye touched from above. Just a narrow gap around x2408–2413 before the oval. Solid upper lobe over lower loop. Green colour obscures the last descent.</li>
+</ul>
+<p>I see no free slants. Keep the four extra cups distinct from the two short gaps. The clearest independent cup in 162008007–013 argues against explaining all four as extended stem feet. Neither spacing nor loop filling divides the six the same way.</p>
+
+<footer><a href="#contents">↑ Contents</a></footer></section>
+</main>
+<script>
+const chapters = Array.from(document.querySelectorAll('main section'));
+const links = Array.from(document.querySelectorAll('nav a'));
+let before = -1;
+function markChapter(){
+ let i = 0;
+ while(i+1<chapters.length && chapters[i+1].getBoundingClientRect().top<=100) i++;
+ if(i===before)return;
+ if(before>=0)links[before].removeAttribute('aria-current');
+ links[i].setAttribute('aria-current','location');
+ before=i;
+}
+window.addEventListener('scroll',markChapter,{passive:true});
+window.addEventListener('load',markChapter);
+markChapter();
+</script></body></html>

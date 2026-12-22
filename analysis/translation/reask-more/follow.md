@@ -1,0 +1,5 @@
+# Does the beginning predict the next bar and count?
+
+Post-selection. Among the 14 matches I know a shared opening at f88r and f106r. Both start with a plain bar, one extra cup and a descending pocket followed by the proposed middle. Both give a plain bar with no extra cup next. On f111v the bar is marked on each side and two extra cups follow. f113r does not fit “plain implies a fall”, with a ring in place of the pocket.
+
+Hold all four scans out. Take every ordinary row and find a bare or marked bar with one extra cup and pocket followed by the proposed middle, including locations with no count on the right, additional material and no breaks. Does another plain bar predict the same bar and zero extras next? Does a raised one predict the same and two? For comparison check the looped and unspecified tips separately. Evidence would require the prediction to generalise to both opening types before trying to explain the contrast. In the previous test I have seen adjacent matches for all 14 free-tip cases, so only windows outside those whole groups provide further information.

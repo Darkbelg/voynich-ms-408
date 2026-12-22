@@ -1,0 +1,16 @@
+body{max-width:1280px}header,.filters,.line,.pages{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.filters{justify-content:start;padding:12px 0;border-block:1px solid #d5d4c6}.filters label{font-size:13px;font-weight:600}
+.filters select,.filters input{background:#fffdf7;max-width:100%;margin-left:4px;padding:8px 6px;font:14px "MS 408 Forms",system-ui;border:1px solid #c9cfc5;color:inherit;border-radius:6px}
+input{width:128px}.pages{margin:12px 0;font-size:14px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:12px}
+.line h2{margin:0;font-size:21px}.line{font-size:13px}.focus{color:#8e4214}
+article{padding:12px}article p{font-size:14px}summary{cursor:pointer;font-size:14px}details{margin-top:10px;font-size:14px}
+.ink{width:100%;aspect-ratio:214/118;overflow:hidden;margin:10px 0 2px;background:#e8e4d6}
+.ink img{width:400%;max-width:none;position:absolute;border-radius:0}
+.symbols a:not(.chosen):not(:hover):not(:focus){background:#efefe8;color:#60665e}
+.note{font-size:13px;color:#51665a}.case{font-weight:600}.links{margin:5px 0}footer{margin:28px 0}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){.grid{grid-template-columns:1fr}.filters label{display:flex;flex-direction:column;gap:4px}.filters select,.filters input{margin:0}.filters{display:grid;grid-template-columns:1fr 1fr}.filters label,.filters select{min-width:0}input{width:100%}}
+.now{margin:8px 0;display:flex;gap:4px;flex-wrap:wrap;align-items:center;font-size:13px}
+.now a{background:#d7e8d8;border-radius:4px;padding:4px 6px;font-size:14px;text-decoration:none}
+.now a:hover,.now a:focus-visible{background:#205344;color:white}

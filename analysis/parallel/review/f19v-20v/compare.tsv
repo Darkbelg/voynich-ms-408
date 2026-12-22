@@ -1,0 +1,104 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+38	3800101	38001001	target	?	[G7]	G7	tentative match	-
+38	3800101	38001002	target	?	G87	[G87]	tentative match	-
+38	3800101	38001003	target	?	[G2]	[G2]	tentative match	-
+38	3800102	38001009	target	?	[G63]	[G63]	tentative match	-
+38	3800103	38001011	target	?	G296	[G296]	tentative match	-
+38	3800104	38001021	target	?	[G75]	[G75]	tentative match	-
+38	3800104	38001022	target	?	G7	G7	firm match	-
+38	3800201	38002001	target	?	G1	G1	firm match	-
+38	3800201	38002003	target	?	G3	G3	firm match	-
+38	3800201	38002004	target	?	G2	G2	firm match	-
+38	3800201	38002005	target	?	[G75]	[G75]	tentative match	-
+38	3800202	38002006	target	?	G3	G3	firm match	-
+38	3800202	38002008	target	?	[G2]	[G296]	different	-
+38	3800202	38002009	target	?	G87	G87	firm match	-
+38	3800202	38002010	target	?	[G54]	?	different	-
+38	3800203	38002011	target	?	G63	G63	firm match	-
+38	3800203	38002012	target	?	G87	[G87]	tentative match	-
+38	3800203	38002013	target	?	[G63]	[G63]	tentative match	-
+38	3800204	38002014	control	G1	G1	G1	firm match	1
+38	3800204	38002018	target	?	?	?	both open	-
+38	3800206	38002025	control	G57	G57	G57	firm match	1
+38	3800206	38002028	target	?	G799	G799	firm match	-
+38	3800302	38003006	control	G87	G87	G87	firm match	1
+38	3800302	38003007	target	?	[G63]	[G63]	tentative match	-
+38	3800305	38003018	target	?	G54	G54	firm match	-
+38	3800403	38004011	target	?	G54	G54	firm match	-
+38	3800405	38004014	target	?	G64	G64	firm match	-
+38	3800502	38005006	target	?	G1	G1	firm match	-
+38	3800502	38005007	target	?	[G87]	?	different	-
+38	3800502	38005008	target	?	G3	G3	firm match	-
+38	3800502	38005009	target	?	[G2]	[G2]	tentative match	-
+38	3800502	38005010	target	?	G75	G75	firm match	-
+38	3800503	38005011	target	?	[G64]	G64	tentative match	-
+38	3800602	38006008	target	?	G63	G63	firm match	-
+38	3800605	38006016	target	?	[G63]	[G63]	tentative match	-
+38	3800701	38007001	target	?	[G54]	[G87]	different	-
+38	3800804	38008013	target	?	G54	G54	firm match	-
+38	3800903	38009010	target	?	[G63]	[G63]	tentative match	-
+38	3800904	38009014	target	?	[G54]	[G54]	tentative match	-
+38	3800905	38009017	target	?	G54	G54	firm match	-
+38	3800907	38009021	target	?	G64	G64	firm match	-
+38	3800907	38009022	target	?	G64	G64	firm match	-
+38	3801002	38010005	target	?	G63	G63	firm match	-
+38	3801006	38010014	control	G87	G87	G87	firm match	1
+38	3801006	38010018	target	?	G9a	G9a	firm match	-
+38	3801101	38011003	control	G3	G3	G3	firm match	1
+38	3801101	38011005	target	?	G54	G54	firm match	-
+38	3801102	38011007	target	?	[G87]	[G87]	tentative match	-
+38	3801102	38011008	target	?	G63	G63	firm match	-
+38	3801105	38011018	target	?	G63	G63	firm match	-
+38	3801106	38011022	target	?	G799	G799	firm match	-
+38	3801201	38012001	control	G87	G87	G87	firm match	1
+38	3801201	38012003	target	?	G2	[G2]	tentative match	-
+38	3801207	38012020	target	?	G8	G8	firm match	-
+38	3801302	38013009	target	?	G54	G54	firm match	-
+38	3801305	38013017	control	G75	G75	G75	firm match	1
+38	3801305	38013018	control	G3	G3	G3	firm match	1
+38	3801305	38013019	target	?	G57	[G296]	different	-
+38	3801305	38013020	target	?	G57	[G8]	different	-
+38	3801401	38014002	control	G3	G3	G3	firm match	1
+38	3801401	38014003	control	G2	G2	G2	firm match	1
+38	3801401	38014005	target	?	G54	G54	firm match	-
+38	3801403	38014011	target	?	G54	G54	firm match	-
+39	3900201	39002004	target	?	[G296]	[G296]	tentative match	-
+39	3900705	39007012	control	G87	[G87]	[G87]	tentative match	1
+39	3900705	39007014	control	G296	G296	G296	firm match	1
+39	3900705	39007016	target	?	[G54]	G87+[G54]	different	-
+39	3990301	39903001	target	?	?	?	both open	-
+39	3990301	39903002	target	?	?	?	both open	-
+39	3990301	39903003	target	?	?	?	both open	-
+39	3990401	39904001	target	?	?	?	both open	-
+40	4000101	40001001	target	?	G7	[G7]	tentative match	-
+40	4000109	40001027	control	G2	G2	G2	firm match	1
+40	4000109	40001029	target	?	G54	G54	firm match	-
+40	4000109	40001030	target	?	G64	G64	firm match	-
+40	4000111	40001037	target	?	[G75]	[G75]	tentative match	-
+40	4000201	40002001	target	?	[G63]	[G63]	tentative match	-
+40	4000201	40002004	control	G75	G75	G75	firm match	1
+40	4000206	40002019	target	?	G4	G4	firm match	-
+40	4000206	40002020	control	G75	G75	G75	firm match	1
+40	4000207	40002024	target	?	G54	G54	firm match	-
+40	4000208	40002026	control	G87	G87	G87	firm match	1
+40	4000208	40002027	target	?	G54	G54	firm match	-
+40	4000303	40003012	control	G87	G87	G87	firm match	1
+40	4000303	40003013	target	?	G54	G54	firm match	-
+40	4000404	40004006	control	G5	[G5]	G5	tentative match	1
+40	4000404	40004008	target	?	G54	G54	firm match	-
+40	4000501	40005004	target	?	[G54]	G54	tentative match	-
+40	4000502	40005007	target	?	G54	G54	firm match	-
+40	4000503	40005010	target	?	G54	G54	firm match	-
+40	4000504	40005014	target	?	G63	G63	firm match	-
+40	4000505	40005017	target	?	G54	G54	firm match	-
+40	4000506	40005020	target	?	[G63]	G63	tentative match	-
+40	4000902	40009007	target	?	[G54]	G54	tentative match	-
+40	4001002	40010005	target	?	G3	G3	firm match	-
+40	4001002	40010006	target	?	[G296]	[G296]	tentative match	-
+40	4001005	40010016	target	?	G54	G54	firm match	-
+40	4001008	40010025	target	?	G63+[G54]	G63+[G54]	tentative match	-
+40	4001103	40011011	target	?	G54	G54	firm match	-
+40	4001106	40011018	target	?	[G63]	G63	tentative match	-
+40	4001107	40011019	target	?	G296	G296	firm match	-
+40	4001107	40011021	target	?	[G57]	[G75]	different	-
+40	4001203	40012012	target	?	G54	G54	firm match	-

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group 4 · Voynich MS 408</title>
+<link rel="stylesheet" href="../../../../font/forms.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="locations.js"></script>
+<script defer src="tiles.js"></script>
+<script defer src="gallery.js"></script>
+<header>
+  <div class="edition">Beinecke MS 408 <span> / </span> Visual dictionary</div>
+  <h1>Group 4 <span aria-hidden="true">◣</span></h1>
+  <p>Look at the top of the left upright, then follow the right upright down to see where it turns. Select any detail to see the surrounding lines.</p>
+</header>
+<nav aria-label="Collections">
+  <button data-set="compare">Compare forms</button>
+  <button data-set="all">All locations <b>1,921</b></button>
+  <button data-set="held">Held aside <b>74</b></button>
+</nav>
+<main>
+<section id="compare"></section>
+<section id="browse" hidden>
+  <div class="filters">
+    <label>Find a location<input type="search" id="find" placeholder="Folio or ink number"></label>
+    <label id="upperLabel">Upper left<select id="upper"><option value="">All outlines</option><option value="I">Tip or short spur</option><option value="L">Leftward curve</option><option value="?">Unclear</option></select></label>
+    <label id="lowerLabel">Right upright<select id="lower"><option value="">All forms</option><option value="bend">Turns left higher up</option><option value="maybe">Possible high turn</option><option value="rest">Other locations</option></select></label>
+    <label>Dictionary guides<select id="guides"><option value="">Any number</option><option value="2">Two guides</option><option value="3">Three guides</option><option value="0">No internal guides</option></select></label>
+    <label>Placement<select id="place"><option value="">Whole index</option><option value="inside">Inside viewer outlines</option><option value="edge">Beyond outlines</option><option value="turned">Angled writing</option></select></label>
+    <button id="clear" class="quiet">Reset</button>
+  </div>
+  <p id="explanation"></p>
+  <div class="paginate"><strong id="summary" aria-live="polite"></strong><button class="prev">← Previous</button><button class="next">Next →</button></div>
+  <div class="grid" id="results"></div>
+  <div class="paginate" id="end"><button id="back">Back to filters</button><button class="prev">← Previous</button><button class="next">Next →</button></div>
+</section>
+</main>
+<footer>
+  <p>These are visual comparisons. A loop can be open or filled, and a nearby stroke can belong to another line. The guides record where readers divided the ink. They do not establish the number of characters.</p>
+  <a href="../../../../font/notes/index.html#analysis/dictionary/10-review/visual/group-4/README.md">Selection and reader notes</a>
+  <a href="../symbols/index.html">Dictionary key</a>
+  <a href="../symbols/key.tsv">Key data (TSV)</a>
+  <a href="../../corpus/sources.csv">Yale source records</a>
+</footer>
+<dialog id="detail" aria-labelledby="name">
+  <div class="bar"><h2 id="name"></h2><button id="previous" aria-label="Previous detail">←</button><button id="next" aria-label="Next detail">→</button><button id="close" aria-label="Close">×</button></div>
+  <div id="body">
+    <div id="enlarge"></div>
+    <section><strong id="description"></strong><p id="meta"></p><p id="coord"></p><p id="remark"></p>
+      <button id="parts" aria-pressed="false">Show internal guides</button>
+    </section>
+  </div>
+  <div class="between"><strong>Surrounding lines</strong><label><input id="frame" type="checkbox" checked> Locate ink</label></div>
+  <div id="context"><canvas width="820" height="316"></canvas><div id="outline"></div><span id="notice"></span></div>
+  <div class="sources"><a id="local">Local colour TIFF</a><a id="yale" target="_blank" rel="noopener">Yale original ↗</a><a id="page">Page viewer</a><a id="record">Source record</a></div>
+</dialog>
+</html>

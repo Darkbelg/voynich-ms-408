@@ -1,0 +1,31 @@
+mode	rule	strings	pairs	prefixes	suffixes	includes_example
+display	any	2948	29351	626	1204	1
+display	widest after 5	281	3295	64	128	1
+display	widest and only cut at 5	95	2572	44	28	1
+display	also both right edges	86	2544	43	21	1
+display	also both outer edges	37	169	27	10	0
+display	vessel to late	85	158	54	63	1
+display	vessel to late, widest after 5	8	9	6	5	1
+display	vessel to late, widest and only cut at 5	4	5	3	2	1
+display	vessel to late, widest after 5, candidate label	1	1	1	1	1
+display	plus both right edges, sole cut at 5, star	1	1	1	1	1
+strict	any	2651	24630	594	1088	1
+strict	widest after 5	253	2823	61	115	1
+strict	widest and only cut at 5	85	2200	42	25	1
+strict	also both right edges	77	2178	41	18	1
+strict	also both outer edges	33	144	27	8	0
+strict	vessel to late	62	112	37	49	1
+strict	vessel to late, widest after 5	6	7	5	4	1
+strict	vessel to late, widest and only cut at 5	3	4	2	2	1
+strict	vessel to late, widest after 5, candidate label	1	1	1	1	1
+strict	plus both right edges, sole cut at 5, star	1	1	1	1	1
+strict, one segment	any	2600	24100	580	1062	1
+strict, one segment	widest after 5	252	2788	61	115	1
+strict, one segment	widest and only cut at 5	85	2173	42	25	1
+strict, one segment	also both right edges	77	2151	41	18	1
+strict, one segment	also both outer edges	33	144	27	8	0
+strict, one segment	vessel to late	62	112	37	49	1
+strict, one segment	vessel to late, widest after 5	6	7	5	4	1
+strict, one segment	vessel to late, widest and only cut at 5	3	4	2	2	1
+strict, one segment	vessel to late, widest after 5, candidate label	1	1	1	1	1
+strict, one segment	plus both right edges, sole cut at 5, star	1	1	1	1	1

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 Forms · Type specimen</title>
+<link rel="stylesheet" href="forms.css"><style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(900px,100%);padding:22px;background:#faf8f2;color:#253938;font:16px/1.5 "DejaVu Sans",sans-serif}
+header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal 30px Georgia,serif}
+h2{font-size:25px;margin-bottom:8px}
+small,.tag{font-size:13px;color:#52706a}
+.row{border-top:1px solid #d5d9cd;display:grid;grid-template-columns:125px 1fr;align-items:center}
+.row img{display:block;width:100%;height:auto;}
+.tag{font-weight:bold;line-height:1.55}
+strong{color:#006d61;font-weight:inherit}
+.line{display:flex;gap:7%;align-items:center;justify-content:center;line-height:1.24;white-space:nowrap;min-width:0}
+.ink{text-rendering:geometricPrecision;font:74px/1.45 "MS 408 Forms";color:#302921;letter-spacing:normal;font-variant-ligatures:common-ligatures}
+#sample{border-bottom:1px solid #d5d9cd}
+.caption{font-size:13px;line-height:1.55;margin-top:8px}
+section{margin-top:24px}
+button,input,textarea{font:inherit;color:inherit}
+button{background:white;border:1px solid #b6c4bf;cursor:pointer;border-radius:6px;padding:.3em .65em}
+button:hover,button[aria-pressed=true]{color:white;background:#23544b}
+textarea{text-rendering:geometricPrecision;width:100%;display:block;padding:9px 12px;font:52px/1.3 "MS 408 Forms";border:1px solid #b6c4bf;background:white;border-radius:6px;resize:vertical}
+#pad{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.bar{margin:12px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+a{color:#17665b;text-underline-offset:3px}
+footer{padding-top:16px;border-top:1px solid #d5d9cd;font-size:14px}
+p{margin-bottom:12px}
+@media(max-width:720px){body{padding:14px}.row{display:block}.tag{margin:8px 0}header{display:block}.line.ink{font-size:11.4vw}}
+</style>
+
+<style>
+#pad{display:grid;grid-template-columns:repeat(auto-fit,minmax(141px,1fr));gap:10px}
+.tile{border:1px solid #d6dacd;border-radius:5px;background:white;text-align:center;padding-bottom:7px}
+#pad .tile button{border:0;width:100%;padding:5px;display:grid;grid-template-columns:1fr 1fr;place-items:center}
+.tile img{height:74px;width:100%;object-fit:contain;min-width:0}
+.tile a{margin-left:7px}
+.tile .ink{font-size:57px}
+.bar{margin:10px 0;justify-content:flex-start;gap:7px}
+.line.ink{word-spacing:20px}
+</style>
+<header><h1>MS 408 Forms</h1><nav><a href="../dictionary/10-review/visual/symbols/index.html">Dictionary</a> · <a href="notes/index.html">Notes</a> · <a href="MS408Forms.ttf" download>Download font</a></nav></header>
+<p class="caption"><a href="../parallel/index.html#203/0/203019048">f115r · Line 19</a> &nbsp; / &nbsp; Inks 203019048–061</p>
+<div class="row"><b>Yale scan</b><img src="SCANDATA" alt="Folio 115r, two adjacent stretches with different tall signs"></div>
+<div class="row"><b>MS 408 Forms</b><div class="line ink">◇▲■₂◆●★✚ ◇▲△₁◆●★✚</div></div>
+<p class="caption">Compare the pair of shafts on the left with the returning arm on the right. The space separates the two samples for comparison. The boundary and final descending stroke remain uncertain.</p>
+<h2>Compose a line</h2>
+<p>Select a photograph to insert its form. Use the tip buttons just after a tall form. A level join leaves the left tip unspecified. Copies retain the dictionary keys and need MS 408 Forms for display.</p>
+<textarea id="source" rows="1" aria-label="Line of manuscript forms" spellcheck="false">■₁ ■₂ △₁ △₂ ◣₁ ◣₂ ◤₂ ◬₂ ▷</textarea>
+<div class="bar"><button id="bare">Free tip</button><button id="loop">Left loop</button><button id="space">Space</button><button id="copy">Copy line</button><button id="clear">Clear</button><button id="restore">Line 19</button><small id="status" role="status"></small></div>
+<div id="pad"><!--keyboard--></div>
+<footer><p>All 34 assigned group keys and the extended G7 arm. The G13 drawing leaves the number of short slants unspecified. The book can show them separately. Check faint lines, touched ends and unusual joins in the photograph.</p>
+<p><a href="references.tsv">Coordinates and sources</a> · <a href="../interchange/notation/index.html">Left tips and crossings</a> · <a href="../../images/203_115r_1006274.tif">Local f115r</a> · <a href="https://collections.library.yale.edu/download/tiff/1006274">Yale original</a></p></footer>
+<script>
+const $=id=>document.getElementById(id);
+const input=$('source'), badge=$('status');
+function insert(c){input.setRangeText(c,input.selectionStart,input.selectionEnd,'end');input.focus();badge.textContent=''}
+for(const b of document.querySelectorAll('[data-key]'))b.onclick=()=>insert(b.dataset.key);
+input.oninput=()=>{badge.textContent=''};
+function tip(mark){
+ let pos=input.selectionStart;
+ if(pos && '₁₂'.includes(input.value[pos-1]))pos--;
+ if(!pos||!'■△◬◣◤'.includes(input.value[pos-1])){badge.textContent='Place the cursor after a tall form.';return}
+ input.setSelectionRange(pos,pos+Number('₁₂'.includes(input.value[pos])));
+ insert(mark)
+}
+$('bare').onclick=()=>tip('₁');$('loop').onclick=()=>tip('₂');
+$('space').onclick=()=>insert(' ');
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(input.value);badge.textContent='Copied'}catch(e){input.select();badge.textContent=document.execCommand('copy')?'Copied':'Use the copy shortcut.'}};
+$('clear').onclick=()=>{input.value='';input.focus();badge.textContent=''};
+$('restore').onclick=()=>{input.value=document.querySelector('.line').textContent;badge.textContent=''};
+</script></html>

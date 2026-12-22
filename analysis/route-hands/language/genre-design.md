@@ -1,0 +1,9 @@
+# Additional counterexample after observing the main comparison
+
+The service record contains 18 instances of the opening pair m + achordie in the last three pages under the split rule. A register change could break the test within a single book. Before scoring any other passages, take every additional archived Italian paragraph over 1,000 characters in the same part of Michael's book after the service record and before the later testament. Selection used the museum page descriptions and paragraph sizes. This gives 112a, 118a, 120a, 125b, 135b and 192b. The first three and last three in page order are separate batches, with a different mix of orders, portolans and shipbuilding. Use the same paragraph extraction as far as the markup permits. No claim these are all original compositions or represent a single dialect.
+
+1. Can the frozen m/o test distinguish Michael's late service pages from the two new batches individually and pooled? Both sides retain the service leaders. Check each sample's own most frequent initials and finals too. Show the difference in whole-group repeats and disjoint pairs, with no attempt to infer Venetian words on Yale pages.
+2. With the new first three as discovery, use the other three as the target and compare the Yale held-out pages using the same fixed rule. Compare also to the late service pages with their own discovery. This tests whether the result hinges on the peculiarities of the service record.
+3. For context show all units with 20 or more occurrences on the late service pages and at least 80% of these at one edge. Such a unit challenges any assertion that very skewed signs cannot be ordinary letters.
+
+This is an explanatory control, separate from the original split. Cases with few occurrences are inconclusive. Keep failures even when the changed vocabulary alone could explain them.

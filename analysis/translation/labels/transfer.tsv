@@ -1,0 +1,9 @@
+group	test	n	hits	ids	mean_shift	at_least_as_many	shifts
+clear	strict	101	1	F141	1.16	74	100
+clear	bounded	101	2	F084 F141	2.99	81	100
+clear	window	101	5	F070 F084 F087 F141 F187	6.63	84	100
+clear	edit	101	14	F010 F023 F036 F053 F073 F076 F083 F087 F109 F137 F141 F187 F214 F234	13.16	44	100
+clear strong or partial	strict	87	0		0.919	86	86
+clear strong or partial	bounded	87	1	F084	2.372	82	86
+clear strong or partial	window	87	3	F084 F087 F187	5.337	76	86
+clear strong or partial	edit	87	10	F010 F023 F073 F076 F083 F087 F109 F137 F187 F234	10.767	64	86

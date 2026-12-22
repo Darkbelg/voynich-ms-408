@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading book · MS 408</title>
+<link rel="stylesheet" href="../font/forms.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="readings.js"></script>
+<script defer src="margins.js"></script>
+<script defer src="edits.js"></script>
+<script defer src="reader.js"></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 9 15M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="2"/><path d="M15 4V3H4v13h1"/></symbol>
+ <symbol id="book" viewBox="0 0 32 32"><path d="M16 9Q11 4 3 6v19q8-2 13 3 5-5 13-3V6q-8-2-13 3v19M7 11q3-.2 5 1.4M7 16q3-.2 5 1.4M24 11q-3-.2-5 1.4M24 16q-3-.2-5 1.4"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ <symbol id="panel" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M14 4v16"/></symbol>
+ <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.2 2.8c-1 .4-1.2 1-1.2 1.9M12 17v-.4"/></symbol>
+</svg>
+<header>
+ <div class="brand"><svg><use href="#book"/></svg><div>Reading book <small>MS 408</small></div></div>
+ <nav aria-label="Folio navigation">
+  <button id="prev" title="Previous folio (←)" aria-label="Previous folio"><svg><use href="#left"/></svg></button>
+  <div class="select"><select id="folio" aria-label="Go to folio"></select><svg><use href="#down"/></svg></div>
+  <button id="next" title="Next folio (→)" aria-label="Next folio"><svg><use href="#right"/></svg></button>
+ </nav>
+ <div class="tools">
+  <a id="source" target="_blank" rel="noopener" title="Compare this folio in the visual book"><span>Original page</span><svg><use href="#out"/></svg></a>
+  <button id="helpButton" aria-label="Reading guide" title="Reading guide"><svg><use href="#help"/></svg></button>
+  <button id="toggle" aria-controls="finder" aria-pressed="true" aria-label="Toggle editor and search" title="Toggle editor and search"><svg><use href="#panel"/></svg></button>
+ </div>
+</header>
+<main>
+ <section class="paper" aria-label="Text of the folio">
+  <div class="bar">
+   <div class="ident"><h1 id="pageName">MS 408</h1><span id="counts"></span></div>
+   <div class="settings">
+    <div class="select"><select id="spacing" aria-label="Editorial spaces" title="Editorial spaces">
+     <option value="trial">Trial divisions</option><option value="none">Continuous</option><option value="earlier">Earlier trial</option><option value="all">Recorded gaps</option><option value="clear">Clear gaps only</option>
+    </select><svg><use href="#down"/></svg></div>
+    <div class="zoom">
+     <button id="minus" aria-label="Smaller signs">−</button>
+     <button id="fit" title="Fit lines to the page">Fit</button>
+     <button id="plus" aria-label="Larger signs">+</button>
+    </div>
+    <button id="copyPage" title="Copy page as sign keys, one line per row" aria-label="Copy page"><svg><use href="#copy"/></svg></button>
+   </div>
+  </div>
+  <div class="compare">
+   <label class="check"><input type="checkbox" id="photos" checked>Original below each line</label>
+   <label class="check" id="joinControl"><input type="checkbox" id="showJoins">Mark joined fragments <span id="joins"></span></label>
+   <button id="tryDivisions">Try · spaces and ¶ sentence ends</button>
+   <a href="#original" id="toOriginal">Full photograph ↓</a>
+  </div>
+  <div id="divisionKey" hidden>
+   <span><b>·</b> <span id="spaceCount"></span></span>
+   <span><b>¶</b> <span id="stopCount"></span></span>
+   <small id="gradeKey"><strong>Strong</strong> · <span class="sampleTentative">Tentative</span><span id="manualKey" hidden> · <u>Your edit</u></span></small>
+   <small id="earlierKey" hidden>Earlier trial · lighter dots mark doubtful spaces. Edits apply to the current trial.</small>
+   <div id="openTools">
+    <label class="check"><input type="checkbox" id="showOpen">Show open sites <span id="openCount"></span></label>
+    <button data-open-step="-1" aria-label="Previous open site" title="Previous open site on this page"><svg><use href="#left"/></svg></button>
+    <button data-open-step="1" aria-label="Next open site" title="Next open site on this page"><svg><use href="#right"/></svg></button>
+   </div>
+   <button id="ruleHelp">How were these chosen?</button>
+   <button id="comparePassages" aria-haspopup="dialog">Compare passages</button>
+   <button id="hideDivisions">Hide marks</button>
+   <details id="pageNotes" hidden>
+    <summary>Page notes and proposed endings</summary>
+    <h3>Earlier layout review</h3>
+    <div id="layoutEvidence"></div>
+    <h3>Sentence ends in this view</h3>
+    <div id="endLinks" aria-label="Go to a proposed sentence end"></div>
+   </details>
+  </div>
+  <p id="missing" role="alert" hidden>Full-resolution photograph unavailable. The text is still usable.</p>
+  <div id="scroll" tabindex="0" aria-label="Manuscript lines"><div id="page"><p>Preparing the lines…</p></div></div>
+  <section id="original" aria-label="Full original photograph">
+   <div class="heading"><h2 id="originalTitle"></h2><button id="backText">Back to line ↑</button></div>
+   <div id="full"></div>
+   <div class="credits">Yale University Library · Beinecke MS 408 <a id="localTiff" download>Local TIFF</a><a id="yale" target="_blank" rel="noopener">Yale TIFF ↗</a></div>
+  </section>
+  <footer>
+    <span>Click a line number to select a full line.</span>
+    <span id="scanLabel"></span>
+  </footer>
+ </section>
+ <aside id="finder">
+   <div class="heading editHeading">
+    <h2>Edit sign</h2>
+    <button id="reviewEdits" aria-haspopup="dialog">My edits <span id="editCount">0</span></button>
+    <button id="closeDrawer" aria-label="Close editor"><svg><use href="#cross"/></svg></button>
+   </div>
+   <section id="inspectInk" hidden>
+    <div class="heading"><h3 id="inkLine"></h3><span id="inkCode"></span></div>
+    <a id="detail" target="_blank" rel="noopener" title="Open this ink in the visual book"></a>
+    <a id="inkLink" target="_blank" rel="noopener"></a>
+    <p id="editHint" class="hint">Select a sign or division to inspect the evidence and try a change.</p>
+    <div id="editMenu" hidden>
+     <div class="heading" id="editNav">
+      <button id="beforeSign" aria-label="Previous sign"><svg><use href="#left"/></svg></button>
+      <span id="editPosition"></span>
+      <button id="afterSign" aria-label="Next sign"><svg><use href="#right"/></svg></button>
+     </div>
+     <div id="boundaryMenu" role="group" aria-label="Trial division after this sign">
+      <div class="heading"><h3>After this sign</h3><button data-boundary="reset">Reset division</button></div>
+      <div id="explanation" aria-live="polite">
+       <strong id="boundaryGrade"></strong>
+       <p id="boundaryDetail"></p>
+       <details id="marginNote" hidden>
+        <summary>Star near this turn</summary>
+        <div id="marginCrop" class="photo" role="img"></div>
+        <p id="marginCaption"></p>
+       </details>
+       <p id="boundaryEarlier" hidden></p>
+       <p id="boundaryEdit" hidden></p>
+      </div>
+      <div id="evidenceLinks">
+       <button id="readScores">How to read the scores</button>
+       <button id="readNotes">Page notes</button>
+       <a id="linkSite" title="Link to this position in the trial">Site link</a>
+      </div>
+      <div class="flags">
+       <button data-boundary="space"><b>·</b> Space</button>
+       <button data-boundary="stop"><b>¶</b> Sentence end</button>
+       <button data-boundary="none">Neither</button>
+      </div>
+      <div id="openNav">
+       <button data-open-step="-1" aria-label="Previous open site in editor" title="Previous open site on this page"><svg><use href="#left"/></svg></button>
+       <span id="openPosition"></span>
+       <button data-open-step="1" aria-label="Next open site in editor" title="Next open site on this page"><svg><use href="#right"/></svg></button>
+      </div>
+     </div>
+     <button id="chooseSign" aria-controls="palette" aria-expanded="false">
+      <span class="forms" id="editGlyph"></span> Change symbol <svg><use href="#down"/></svg>
+     </button>
+     <div id="palette" hidden></div>
+     <div class="flags">
+      <button data-change="?" id="unreadable"><b>?</b> Unreadable</button>
+      <button data-change="!" id="errorSign"><b>!</b> Error</button>
+     </div>
+     <div id="editState"><span id="originalCode"></span><button id="restoreSign">Restore</button></div>
+    </div>
+    <div class="heading"><span id="saveState" role="status"></span><button id="undoEdit" disabled>Undo</button></div>
+   </section>
+   <div class="heading"><h2>Find a sequence</h2><button id="reset" hidden title="Clear search" aria-label="Clear search"><svg><use href="#cross"/></svg></button></div>
+   <p class="hint">Hover to compare the ink. Click a sign or drag across signs to find repeats.</p>
+   <form id="find">
+    <div class="query"><input id="query" placeholder="Enter G-codes, e.g. G3 G2" aria-label="Sequence of G-codes" autocomplete="off" spellcheck="false"><button aria-label="Search book" title="Search book"><svg><use href="#search"/></svg></button></div>
+    <div id="preview" class="forms" hidden></div>
+    <div class="mode"><label for="scope">Match</label><div class="select"><select id="scope">
+      <option value="line">Within a line</option><option value="run">Whole group</option><option value="word">Trial word</option><option value="across">Across lines too</option><option value="indexed">All indexed lines</option>
+    </select><svg><use href="#down"/></svg></div></div>
+    <label class="check"><input type="checkbox" id="variants">Distinguish recorded variants</label>
+   </form>
+   <div id="selection" hidden></div>
+   <div class="section"><h3 id="resultsTitle">Repeated here</h3><span id="resultCount" aria-live="polite"></span></div>
+   <div id="results"></div>
+   <div id="pager" hidden>
+    <button id="earlier" aria-label="Previous results"><svg><use href="#left"/></svg></button>
+    <span id="range"></span><button id="later" aria-label="Next results"><svg><use href="#right"/></svg></button>
+   </div>
+   <a class="dict" href="../dictionary/10-review/visual/symbols/index.html" rel="noopener" target="_blank">Sign dictionary <svg><use href="#out"/></svg></a>
+ </aside>
+</main>
+<dialog id="guide">
+ <div class="heading"><h2>Reading the lines</h2><button id="dismiss" aria-label="Close"><svg><use href="#cross"/></svg></button></div>
+ <p>In <b>Trial divisions</b>, select a sign or the mark after it to inspect a proposed word space or sentence end. Use <b>Show open sites</b> to locate unresolved divisions. <button id="guideRules">See the hypothesis</button></p>
+ <p>Each numbered row follows the recorded order of a line. Fragments on either side of a drawing share a row. The drawing alone cannot establish a word break. <b>Mark joined fragments</b> shows a small notch at those places. Any dot there is a separate proposal.</p>
+ <p>Each photograph is an uninterrupted region of the Yale scan. Follow the outline from sign to ink or from ink to sign. Nearby lines can enter the crop. Outlines show recorded boxes, which can overlap. Click the detail to open that location in the original viewer.</p>
+ <p>Click a sign or the matching ink to edit just that position. Use the arrows to choose one sign in a longer selection. <b>Unreadable</b> records ? and <b>Error</b> records ! for a suspected mistake. Search for either marker separately. <b>Restore</b> returns that position to the published reading.</p>
+ <p>Changes are saved in this browser for this book. <b>My edits</b> lets you revisit them and save a separate file. The original viewer and dictionary retain the published readings.</p>
+ <p><b>Continuous</b> adds no word spaces. The optional <b>Recorded gaps</b> and <b>Clear gaps only</b> show editorial divisions. Question marks represent open readings. Dotted underlines mark tentative readings.</p>
+ <p>Small raised marks describe a variant. A tilde (~) means intermediate, a question mark (?) means unclear and a cross (×) flags a disputed identification. Hover over a sign to see its record.</p>
+ <p>Click a sign, drag across signs, or click a second sign with <kbd>Shift</kbd> to extend. Choose <b>Whole group</b> to select recorded groups. Select a line number to search the whole line. Use <b>Across lines too</b> to compare sequences spanning consecutive straight lines on one scan. This skips links through separate inscriptions on f77r, f80r and the foldout. <b>All indexed lines</b> also tests those links in their original order.</p>
+ <p>Enter G-codes separated by spaces. Published G13 readings are expanded into arch, slants and return. Choosing G13 in the editor assigns one whole form with unspecified slants at that position. By default searches pool variants of the same group. Enable <b>Distinguish recorded variants</b> to compare exact variant tags, including unassessed forms. A question mark matches an open position only. Tentative positions are included.</p>
+ <p>Turned rows follow the recorded order. Detached labels are listed separately. Folio digits, set-aside marks and diagram features stay in the original book. Overlapping scans can repeat the same ink.</p>
+ <p>Use <kbd>←</kbd> <kbd>→</kbd> to turn pages and <kbd>/</kbd> to search. Copied text uses the <a href="../font/index.html" target="_blank" rel="noopener">MS 408 Forms</a> font keys. Line breaks are preserved.</p>
+</dialog>
+<dialog id="rules" aria-labelledby="rulesTitle">
+ <div class="heading"><h2 id="rulesTitle">Trial divisions</h2><button id="closeRules" aria-label="Close"><svg><use href="#cross"/></svg></button></div>
+ <p>Try a division where a recurring ending meets a familiar opening and the low strokes separate. A fresh entry can suggest a sentence break. One entry may contain several statements or a list. The marks are hypotheses about how to read the writing. They do not establish its grammar.</p>
+ <p><b>· Word space</b> separates two candidate words. The trial compares gaps with spacing between similar groups of signs elsewhere and checks which signs tend to start or end detached groups. A dot at a line break or drawing stays tentative. At the end of a ring the next sign is the first sign in that ring.</p>
+ <p><b>¶ Sentence end</b> proposes a stronger break. The trial checks whether a new entry in the layout begins with signs that recur more often at fresh starts than at ordinary line breaks. Compare the next opening with blank space, a star or a new block in the photograph. A mark inside a numbered row can signal a problem with the indexed order.</p>
+ <p>At 227 turns you can open <b>Star near this turn</b> after selecting the last sign. The crop includes the next opening. On sloping lines the nearest opening can change with the point measured.</p>
+ <details id="scoreGuide">
+  <summary>How to read the scores</summary>
+  <p>Two readers independently checked the lower strokes at every proposed change within a straight fragment. The book keeps a tentative dot at these sites only when both saw clear separation and earlier observations allow it. Their notes describe physical gaps.</p>
+  <p>Pixel distances are between recorded boxes. A long stroke can overlap the next box. The spacing test compares two kinds of intervals on other scans. Wide intervals run from 20 to 150 pixels. Close pairs range from a 25-pixel overlap to a 6-pixel gap.</p>
+  <p>A context score near 1 favours wider spacing. A score near 0 favours close spacing. The score starts with a pair of signs and uses longer groups of four or six where available. It cannot tell us the probability of a word break.</p>
+  <p>For a possible new entry, positive bits favour a fresh opening and negative bits favour an ordinary wrap. The test compares the first five positions of the following line. A score of at least +2 bits with a complete opening strengthens a layout break.</p>
+ </details>
+ <p>Bold marks have stronger support. Dotted underlines on marks mean tentative. Select a mark or a sign to see the evidence after that sign. <b>Show open sites</b> adds a short dashed line where the trial leaves the choice unresolved, including ordinary line breaks. Elsewhere the trial keeps adjacent signs together.</p>
+ <p><b>Earlier trial</b> shows the previous proposals based on recorded gaps and page layout. Lighter dots indicate doubtful gaps. The page notes preserve that review. The links below the notes follow the displayed marks.</p>
+ <p>Try <a href="#203" id="example">f115r, lines 1–9</a>. Compare the hook and ring at the ends of lines 3 and 5. Only line 3 stops short before a new star.</p>
+ <p>On <a href="#26" id="wordExample">f13v, line 5</a> the last group recurs inside line 8. Check the tentative dot at the drawing on line 7. Switch from <b>Trial word</b> to <b>Within a line</b> and compare the copy on line 6.</p>
+ <p>Compare the four groups on <a data-site="147/147008011/0">f81r, line 8</a> with the reversed spacing on <a data-site="119/119015027/0">f66r, line 15</a>. Then try the missing opening on <a data-site="81/81006005/0">f41r, line 3</a> and <a data-site="81/81015022/0">line 7</a>. At <a data-site="183/183009052/0">f103r, line 9</a> the gap might contain no sign at all.</p>
+ <p><b>Trial word</b> searches the current trial between proposed divisions or line edges. A line edge is a search limit only. Matches cannot touch or cross an open site inside a row. A ring cut needs a division. Other searches ignore the marks.</p>
+ <p>Use <b>After this sign</b> to edit the current trial. The evidence always describes the published reading. <b>Neither</b> keeps the signs together. <b>Reset division</b> restores the proposal. Solid underlines on marks show your changes. Copying either trial includes its dots, sentence ends and line breaks. Support levels and open sites are omitted.</p>
+</dialog>
+<dialog id="comparisons" aria-labelledby="comparisonTitle">
+ <div class="heading">
+  <h2 id="comparisonTitle">Compare passages</h2>
+  <button id="closeComparison" aria-label="Close comparison"><svg><use href="#cross"/></svg></button>
+  <div class="select"><select id="comparisonSet" autofocus aria-label="Passages to compare"></select><svg><use href="#down"/></svg></div>
+ </div>
+ <p id="comparisonNote" aria-live="polite"></p>
+ <p class="hint">The current trial includes your edits. The writer’s intended divisions remain open. Select a sign or mark to inspect it in context.</p>
+ <div id="passages" class="trial showOpen"></div>
+</dialog>
+<dialog id="editsDialog" aria-labelledby="editsTitle">
+ <div class="heading"><h2 id="editsTitle">My edits</h2><button id="closeEdits" aria-label="Close edits"><svg><use href="#cross"/></svg></button></div>
+ <p>Saved in this browser. Keep a file copy to move your corrections or protect them if browser data is cleared. The published dictionary is unchanged.</p>
+ <div class="fileTools">
+  <button id="exportEdits">Export file</button><button id="importEdits">Import file</button>
+  <button id="linkEdits" hidden>Autosave to file</button>
+  <input id="importFile" type="file" accept=".json,application/json" hidden>
+ </div>
+ <p id="fileStatus" role="status"></p>
+ <div class="heading"><h3 id="editsTotal"></h3><select id="editFilter" aria-label="Filter edits">
+  <option value="all">All edits</option><option value="boundary">Divisions</option><option value="symbol">Replacements</option><option value="?">Unreadable</option><option value="!">Errors</option>
+ </select></div>
+ <div id="editsList"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Open this file with JavaScript enabled.</noscript>
+</body>
+</html>

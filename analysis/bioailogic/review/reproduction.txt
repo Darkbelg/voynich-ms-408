@@ -1,0 +1,76 @@
+Python 3.14.4 NumPy 2.5.3 Pillow 12.3.0
+File digests and topic paths verified.
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+gap-space page 3 matches. Mean differences in px {'nearest_px': 5.30092, 'signed_gap': -2.0, 'first_height': 1.16667, 'tall_height': -1.5}
+gap-space group 8 matches. Mean differences in px {'nearest_px': 1.72049, 'signed_gap': -0.15, 'first_height': 3.68333, 'tall_height': 1.34167}
+gap-wrap group 2 matches. Mean differences in px {'nearest_px': 0.33505, 'signed_gap': 2.0, 'first_height': 6.75, 'tall_height': 1.25}
+y-bare page 10 matches. Mean differences in px {'tall_height': -7.55}
+y-bare group 40 matches. Mean differences in px {'tall_height': -6.29224}
+y-o page 17 matches. Mean differences in px {'nearest_px': -0.0418, 'signed_gap': -0.19118, 'first_height': 17.47059, 'tall_height': -4.12255}
+y-o group 50 matches. Mean differences in px {'nearest_px': 1.89535, 'signed_gap': 1.35491, 'first_height': 17.43755, 'tall_height': -0.23153}
+Pen study checks passed.
+Verified 2,858 widths, 281 masked interiors and all matching and sensitivity tables.
+ZL H1 18 41 5.375
+ZL H2 24 73 1.976
+ZL B2 133 862 10.108
+ZL S3 239 1435 4.501
+IT H1 31 84 5.302
+IT H2 27 89 1.821
+IT B2 166 1221 10.966
+IT S3 291 1805 4.583
+Verified 253 interruption records, 55 scan references, 363 botanical units and 1,089 organ records.
+ZL 656 paragraphs, 3544 rows, 435 control paragraphs
+Counter({'query': 16509, 'elsewhere': 561, 'start': 320, 'any': 237, 'end': 105, 'exact': 97, 'respace': 32})
+IT 689 paragraphs, 3728 rows, 457 control paragraphs
+Counter({'query': 28759, 'elsewhere': 1050, 'start': 628, 'any': 508, 'end': 204, 'exact': 185, 'respace': 112})
+gap-space page 3 matches. Mean differences in px {'nearest_px': 5.30092, 'signed_gap': -2.0, 'first_height': 1.16667, 'tall_height': -1.5}
+gap-space group 8 matches. Mean differences in px {'nearest_px': 1.72049, 'signed_gap': -0.15, 'first_height': 3.68333, 'tall_height': 1.34167}
+gap-wrap group 2 matches. Mean differences in px {'nearest_px': 0.33505, 'signed_gap': 2.0, 'first_height': 6.75, 'tall_height': 1.25}
+y-bare page 10 matches. Mean differences in px {'tall_height': -7.55}
+y-bare group 40 matches. Mean differences in px {'tall_height': -6.29224}
+y-o page 17 matches. Mean differences in px {'nearest_px': -0.0418, 'signed_gap': -0.19118, 'first_height': 17.47059, 'tall_height': -4.12255}
+y-o group 50 matches. Mean differences in px {'nearest_px': 1.89535, 'signed_gap': 1.35491, 'first_height': 17.43755, 'tall_height': -0.23153}
+Selected 2858 pairs on 79 images. Missing band: 0
+Screen 281 ordinary spaces.
+Identical corpus/odds.csv
+Identical corpus/strata.csv
+Identical pen/bins.csv
+Identical pen/ink.csv
+Identical pen/letters.csv
+Identical pen/matches.csv
+Identical pen/sample.csv
+Identical pen/summary.csv
+Identical pen/width.csv
+Identical phrases/challenge.csv
+Identical phrases/controls.csv
+Identical phrases/counts.csv
+Identical phrases/diagnostics.csv
+Identical phrases/gaps.csv
+Identical plants/counts.csv
+Identical plants/diagnostics.csv
+Identical plants/examples.csv
+Identical plants/exceptions.csv
+Identical plants/matched.csv
+Identical plants/pixels.csv
+Identical plants/position.csv
+Identical plants/raw.csv
+Identical plants/scans.csv
+Identical plants/secondary.csv
+Identical plants/visual.csv
+Identical spacing/matched.csv
+Identical spacing/pairs.csv
+Identical spacing/scans.csv
+Identical spacing/sensitivity.csv
+Identical spacing/sites.csv
+Identical spacing/slopes.csv
+Identical spacing/widths.csv
+32 rebuilt tables matched byte for byte.

@@ -1,0 +1,53 @@
+documents with .001 and a later segment 66
+▲_◆ {'later other': Counter({'■': 398, '□': 58, '△': 53, '◈': 13, '★': 9, '▲': 1}), 'later lead': Counter({'■': 102, '△': 73, '□': 18, '★': 1, '◣': 1}), 'first': Counter({'△': 26, '■': 16, '◈': 1, '★': 1, '□': 1, '●': 1})}
+opening True starts all Counter({'■': 125, '△': 82, 'rows': 66, 'lead': 59, 'noninitial △': 43, 'both': 43, '▲△◆': 26, '▲■◆': 16})
+opening True starts ■ Counter({'■': 50, '△': 34, 'rows': 25, 'lead': 25, 'noninitial △': 18, 'both': 18, '▲■◆': 8, '▲△◆': 6})
+opening True starts △ Counter({'■': 65, '△': 48, 'rows': 34, 'lead': 34, 'noninitial △': 25, 'both': 25, '▲△◆': 20, '▲■◆': 8})
+opening False starts all Counter({'■': 5105, 'rows': 2586, '▲■◆': 500, '△': 364, 'noninitial △': 321, 'lead': 312, '▲△◆': 126, 'both': 125})
+opening False starts ■ Counter({'■': 480, 'rows': 182, 'lead': 182, '▲■◆': 66, '△': 60, 'noninitial △': 48, 'both': 48, '▲△◆': 25})
+opening False starts △ Counter({'■': 380, 'rows': 130, 'lead': 130, '△': 122, 'noninitial △': 77, 'both': 77, '▲△◆': 48, '▲■◆': 36})
+matched: opening △ vs later ■, reverse, by-doc sign 1034 76 Counter({'higher': 31, 'tie': 17, 'lower': 9})
+reverse docs ['062', '098', '115', '137', '144', '155', '175', '191', '192']
+◆_□ Counter({'▲': 273, '✦': 43, '●': 4, '■': 3, '★': 2, '□': 1}) 326
+★_□ Counter({'✦': 264, '▲': 55, '✚': 4, '◆': 1, '★': 1}) 325
+◉_□ Counter({'▲': 80, '✦': 14, '●': 1}) 95
+■_□ Counter({'✦': 507, '▲': 226, '●': 6, '◆': 4, '◉': 1}) 744
+3 ◆_ vs ★_ for □ Counter({'higher': 45, 'tie': 3})
+7 ◆_ vs ★_ for □ Counter({'higher': 24, 'tie': 13})
+◆_◈ Counter({'▲': 216, '✦': 57, '●': 29, '✚': 3, '◉': 1, '◆': 1, '□': 1}) 308
+★_◈ Counter({'✦': 320, '▲': 42, '✚': 6, '●': 3, '□': 2, '◆': 1, '★': 1, '◈': 1, '◉': 1}) 377
+◉_◈ Counter({'▲': 61, '✦': 28, '●': 8, '★': 1}) 98
+■_◈ Counter({'✦': 450, '▲': 90, '●': 8, '◆': 6, '★': 1, '◉': 1, '✚': 1, '▼': 1}) 558
+3 ◆_ vs ★_ for ◈ Counter({'higher': 41, 'tie': 9, 'lower': 2})
+7 ◆_ vs ★_ for ◈ Counter({'higher': 22, 'tie': 13, 'lower': 1})
+◆_▼ Counter({'✦': 40, '▲': 4, '●': 3, '▼': 1}) 48
+★_▼ Counter({'✦': 752, '●': 37, '▼': 7, '▲': 4}) 800
+◉_▼ Counter({'✦': 15, '●': 2, '▲': 2}) 19
+■_▼ Counter({'✦': 838, '●': 115, '▲': 20, '▼': 3, '◆': 1}) 977
+3 ◆_ vs ★_ for ▼ Counter({'tie': 18, 'higher': 3, 'lower': 1})
+7 ◆_ vs ★_ for ▼ Counter({'tie': 13, 'higher': 2})
+frames ['◆□', '◆◈', '★□', '★◈'] total 1336 rule 1073 left 1073 best right alone 705
+frames ['◆□', '◆◈', '★□', '★◈', '◆▼', '★▼'] total 2184 rule 1865 left 1829 best right alone 1497
+echo 1 1087 7325
+echo 2 919 5930
+No break 1073 / 1336 most common [('✦', 684)] masked 9
+Distinct ink numbers 1072 / 1333 most common [('✦', 684)] masked 9
+Ignore all breaks 1092 / 1598 most common [('✦', 693)] masked 9
+Across a break 19 / 262 most common [('✚', 222)] masked 0
+F115r matched shapes. Spaces ignored only within a physical row.
+◇▲△◆●★✚ [('19', '1', 1), ('29', '1', 2)]
+◇▲■◆●★✚ [('1', '1', 1), ('5', '0', 1), ('10', '1', 1), ('13', '1', 1), ('19', '1', 2), ('20', '0', 1), ('23', '0', 1), ('25', '0', 1), ('31', '0', 1), ('40', '1', 1), ('43', '0', 3)]
+Under previous text, after first sign [203]
+Counter({('0', '■'): 111, ('1', '■'): 31, ('1', '△'): 3, ('0', '△'): 1})
+in ▲_◆ Counter({('0', '■'): 21, ('1', '■'): 14, ('1', '△'): 2})
+Under previous text, after first sign [185, 186, 191, 192, 197, 198, 204]
+Counter({('0', '■'): 931, ('1', '■'): 271, ('1', '△'): 21, ('0', '△'): 14})
+in ▲_◆ Counter({('0', '■'): 119, ('1', '■'): 34, ('1', '△'): 8, ('0', '△'): 3})
+test break internal count, ✚, prediction 1336 13 1073
+test break after count, ✚, prediction 245 222 12
+test break before count, ✚, prediction 17 0 7
+test break both count, ✚, prediction 0 0 0
+reader break internal count, ✚, prediction 2314 16 1814
+reader break after count, ✚, prediction 444 397 26
+reader break before count, ✚, prediction 33 0 16
+reader break both count, ✚, prediction 1 1 0

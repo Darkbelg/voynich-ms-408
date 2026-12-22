@@ -1,0 +1,13 @@
+query	mode	large	plants	planets	other
+G296 G87 G64 G75	index	0			
+G296 G87 G64 G75	trial	0			
+G296 G87 G64 G75	window	57	H004 H132	Mars Venus	
+G87 G64 G75	index	19	H072 H132		
+G87 G64 G75	trial	18	H132		
+G87 G64 G75	window	105	H004 H040 H072 H132	Mars Mercury Venus	10
+G296 G87 G64	index	0			
+G296 G87 G64	trial	0			
+G296 G87 G64	window	71	H004 H132	Saturn Moon Mars Venus	
+G87 G64	index	5		Mercury	
+G87 G64	trial	5		Mercury	
+G87 G64	window	127	H004 H040 H047 H072 H132	Saturn Sun Moon Mars Mercury Jupiter Venus	2 4 9 10 12

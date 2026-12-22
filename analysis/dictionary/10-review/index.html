@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voynich · Dictionary editor</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="atlas.css"><script defer src="atlas.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap line"><div class="brand"><span class="ms-sign" aria-hidden="true">◉</span>Voynich <span>MS 408</span></div>
+<nav><a href="#atlas">Visual dictionary</a><a href="#pages">Lines</a><a href="#board">Board</a><a href="#pairs">Compare</a><a href="#examples">Folios 7–8</a><a href="#scans">Earlier windows</a><a href="#saved">My dictionary</a></nav></div></header>
+<div id="statusbar"><div class="wrap line"><span id="status" role="status">Opening local files…</span><div class="row"><button id="undo" disabled>Undo last save</button><button id="load">Import</button><input id="upload" type="file" accept=".json" hidden><button id="export" disabled>Export</button></div></div></div>
+<main id="main" class="wrap"></main>
+<footer class="wrap"><p>Yale University Library · Beinecke MS 408 · Original colour scans</p>
+<p>Changes save to <code>analysis/dictionary/10-review/decisions.json</code> on this computer. The earlier dictionary and the private site stay unchanged.</p></footer>
+<dialog id="popup"><div class="line"><strong id="popupTitle"></strong><button id="close">Close</button></div><div id="body"></div></dialog>
+</body></html>

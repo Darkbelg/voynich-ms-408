@@ -1,0 +1,9 @@
+# Test before scoring
+
+Do uninterrupted groups recur when both immediate neighbours change? The [earlier hidden-group test](../../../../analysis/reading-book/evidence/cloze/README.md) scored displaced training cuts on questions defined by the original cuts. Here move both the training and test cuts. Use the same physical spans, shifted left or right by one, and their own neighbours. Marking a single cut by local spelling might leave little extra evidence for the entire group.
+
+Use [the common split](../../../../analysis/reading-book/evidence/design.md) with all exclusions, straight fragments and distinct locations, pooling variants and keeping expanded forms together. Take from four to eight locations between consecutive gaps of 20–150 px, inside intervals −25 to 19 px. Require two readable, non-tentative locations beyond each end for both shifts. No editorial divisions for the primary test. Repeat retaining variant tags and with recorded spaces as a sensitivity check.
+
+For each offset separately, a strict transfer requires the entire held group in training but neither immediate neighbour previously seen on that side of this group. Record plain repeats and the subset of strict transfers where training has one instance. As a spelling control exchange right halves including the outside neighbour among held groups matched on scan band, offset, length and the central location. This preserves first and last frequencies, both edges with their respective neighbours, and all adjacent transitions by position. Repeat with two shared central locations to preserve triples, also with scan replacing band. Average over every possible donor including self. Compare the gain above expectation at each offset. Differences from an unchanged centre, or absence of crossover options, are informative. Whole spellings or formulas might pass. No linguistic boundary follows automatically.
+
+Earlier tests on these scans were known. This is exploratory.

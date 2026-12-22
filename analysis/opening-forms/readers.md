@@ -1,0 +1,21 @@
+# Two independent inspections of the four openings
+
+Separate summaries of the initial readings, before comparison. Neither reader was given a transcription. All positions are approximate original Yale pixels from top left. See [the photographs](index.html) and [the source list](sources.csv).
+
+## Reader A
+
+- **015, f7r** (478,281)–(730,410). One upright reaches the writing line. Two long strokes run right over smaller writing, meet a high loop on the right, and the lower stroke curls back to the left of the upright. A dark tip at upper left has no clear open interior. A narrower version at (929,291)–(1035,399) has a distinct left loop. The small sequence beneath the opening repeats closely on line 3 at (730,519)–(1053,575).
+- **016, f7v** (574,315)–(781,474). Similar long span and left curl, with a triangular loop above the left upright and rounded loop at right. A compact counterpart at (1285,402)–(1360,490) has a short lower return. The tall form at (1001,355)–(1068,466) has two legs reaching the line.
+- **028, f14v** (733,357)–(1081,521). Similar two loops and lower curl. About eleven separate dabs between the long strokes. Count at the right join uncertain. Two narrower forms at (1107,400)–(1204,528) and (1693,439)–(1775,538) have lower returns without the dabs. The first lacks a clear left loop.
+- **084, f42v** (904,264)–(1497,702). Two close long upright traces reach the line. Long rightward strokes lead into several alternating loops, some with interior dots, above small writing. A fine dark arc crosses the work and extends upward out of it. Its relation to the writing is open. Smaller forms below have paired legs and simpler tops, e.g. (1060,614)–(1161,714).
+
+The first three share a distinctive lower return crossing a single long upright. The fourth is a weaker match.
+
+## Reader B
+
+- **084, f42v** (900,415)–(1265,705). Two close uprights reach the line. A small triangular return meets them at the upper left. Long fine lines run right into a larger set of loops. A hair-thin dark arc crosses them, making the junction uncertain. The first low pair of open curves and small oval lie clear of the uprights. The next tall pair at (1060,607)–(1162,716) has a low cross-stroke meeting both. At the lower opening (835,1905)–(1065,2100) one upright reaches the line. Two long cross-strokes meet the right-hand loop and its descending curve. The lower stroke crosses the upright and curls back at far left, leaving a gap. A small oval follows separately.
+- **028, f14v** (730,350)–(1085,525) closely matches that lower opening. Both upper loops close against the top stroke, the right side bends back into the lower stroke, and the leftward hook below remains open. Roughly twelve dabs lie between the strokes. A stacked pair of small loops, a descending curve, two open curves and an oval follow below. The same line has a compact comparison at (1105,395)–(1205,530) with the lower hook and right return but an open upper left, and another at (1690,435)–(1780,545) with both upper loops.
+- **016, f7v** (570,310)–(785,480) matches f14v’s large opening without the row of dabs. The left triangle closes, the right loop meets the top stroke, and its lower bend runs back across the upright into an open hook. A separate oval, crossed loop and descending curve follow. The later opening at (595,815)–(770,940) has two uprights reaching the line, a short high bridge and a right loop. No broad lower return is visible.
+- **015, f7r** (475,275)–(735,415) has the broad lower return and open left hook, but the upper left is a dark pointed upturn with no clear enclosed space. The lower cross-stroke is faint near the middle. Low paired open curves, an oval and stacked loops follow. The compact form at (925,290)–(1040,405) has a clear left triangle. Below the plant, (530,2110)–(705,2240) closely matches f7v’s later opening with two full uprights and a short bridge. The right loop is faint.
+
+The right side bends back across the left upright well above the following writing in three large upper openings and f42v’s lower opening. In the later openings of f7r and f7v it continues to the writing line. The upper-left triangle varies even among forms sharing the broad return. Sign boundaries and reading remain open.

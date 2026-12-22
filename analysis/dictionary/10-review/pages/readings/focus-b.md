@@ -1,0 +1,9 @@
+### Before seeing the comparison
+
+In s.png (+400,+845), middle line, x2254–2376 y1110–1196, I see two tall uprights (left weak and broken, right dark with a turned foot), joined near y1137, with small projections above. A low closed tilted oval (about x2296–2325 y1167–1190) sits clear of the right foot by roughly 4 px. Another 8–10 px separate the oval from a little low open curl to its right. From that curl one can trace a sweep up and right to x2369 and back left over the oval at y1131–34 to the high right shoulder of the tall pair. There are light breaks, including near x2318. The shoulder and sweep look as if they touch around x2303 y1133, but I cannot prove uninterrupted ink or a single pen motion. A faint tail of the line above comes down toward the sweep near x2348.
+
+I would tentatively group the tall pair, low oval, and returning curl separately, keeping the high sweep with the curl. A similar sweep in this line at x1989–2046 has a free left end over short slants. The tall pair on the line below near x2095–2165 has its own looped top and no long sweep. An enclosing form with an inset oval is a viable alternative. Physical contact alone does not choose between these divisions.
+
+### After nine.png
+
+D is the target. B, E and F repeat nearby material already visible in s.png. A strengthens my tentative division. It has a tall pair, oval and low ending with a right-hand sweep, but the sweep has a free end far below and right of the high shoulder. Conversely A's oval and ending appear to touch low down, where D has clear space. I also see a free high sweep in I with no tall pair. D has a low left-bowing curl with an open right side, while A and I have a more oblique dark foot. The comparison supports recording these parts separately, leaving open whether the feet or entire forms are equivalent or how many signs they represent.

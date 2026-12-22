@@ -1,0 +1,16 @@
+all nominations 1481
+selector by call Counter({'N': 1109, 'Y': 242, 'U': 130})
+judge by eligibility Counter({'N': 240, 'Y': 105, 'U': 27})
+retained by selection and context status Counter({('Y', 'N'): 144, ('U', 'N'): 96, ('Y', 'Y'): 87, ('U', 'Y'): 18, ('U', 'U'): 16, ('Y', 'U'): 11})
+right yes with left unclear 22
+tail flags Counter({'-': 76, 'L': 15, '?': 13, 'B': 1})
+R all units and membership, counts, signed and adverse totals agree
+R raw Counter({'right': 70, 'unclear': 44, 'both': 15, 'neither': 3})
+R units Counter({'right': 68, 'unclear': 45, 'both': 15, 'neither': 3})
+R primary {'positive': 9, 'negative': 0, 'zero': 5, 'outcome': 'supports'}
+R adverse {'positive': 5, 'negative': 6, 'zero': 3, 'outcome': 'contradicts'}
+T all units and membership, counts, signed and adverse totals agree
+T raw Counter({'success': 57, 'unclear': 40, 'failure': 23})
+T units Counter({'success': 56, 'unclear': 41, 'failure': 22})
+T primary {'positive': 8, 'negative': 1, 'zero': 5, 'outcome': 'supports'}
+T adverse {'positive': 5, 'negative': 7, 'zero': 2, 'outcome': 'contradicts'}

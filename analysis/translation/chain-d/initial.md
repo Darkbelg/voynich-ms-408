@@ -1,0 +1,9 @@
+# Independent reading before lookup
+
+I opened both sheets and the definitions first. I had prior historical-plant tasks including the list of plants, and unrelated experience with the guide and the book. I had no competing reading or earlier study of these target passages in front of me. I did know the two passages were selected for comparison. I read them together.
+
+[Initial notes](initial.tsv) include each first-line group covering either window, extra edge groups, and the next line whose ascenders reach into the window. Coordinates are approximate by eye from the photograph, covering dark bodies and obvious rises. Long faint tails falling outside them are noted separately. Main first-row cuts, subject to revision, follow the following gaps.
+
+* Scan 16 has wide spaces of about 39 pixels after 16f, 35–40 after 16i and 37 after 16n using the whole silhouettes. The last is larger measured between low bodies. Contrast 8 pixels from the feet of 16j to 16k and little or no gap at 16g–h. 16e has a weak separate raised stroke. 16g is much stronger.
+* Scan 23 has spaces of roughly 30 pixels after 23b and 28 after 23j. The whole silhouettes at 23e–f come within about 8 pixels because the left eye projects left above the descending pocket. Low bodies are separated by about 32 pixels there. Compare 12 pixels from the right foot of 23f to the first cup of 23g. The wider inner gap at e–f may mark a break even though the shapes above crowd each other.
+* I see an especially close first-row parallel from 16g through 16n and 23c through 23j. The lifted marks appear detached. The single extra cup to their right and each separate low ring are real. The first-line groups before and after the parallel differ. I see no G13 or free slants in this parallel. The two lower-row examples each have two free slants. No interpretation or equivalence of linguistic units is assumed.

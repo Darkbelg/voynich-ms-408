@@ -1,0 +1,9 @@
+# Codex Seraphinianus
+
+Luigi Serafini began drawing the book in September 1976. A claim that someone recovered this book between 1870 and 1935 therefore fails on its dates. A comparison with a modern artist’s book remains possible. That comparison alone tells us nothing about what the Voynich text says.
+
+- In Fabio Pariante’s [MuseumWeek interview](https://museumweek2h1r4.substack.com/p/codex-seraphinianus-the-most-mysterious), Serafini dates the start of the work in Rome in his [first answer](museumweek.html#p23). The introduction [dates the first edition](museumweek.html#p2) and [quotes his description of the writing](museumweek.html#p4). Original HTML line 223.
+- The [publisher’s catalogue](https://www.francomariaricci.com/en/books/codex-seraphinianus) dates production to 1976–78 under [Additional info](ricci.html#p4). The entry describes the 1992 second edition. Original HTML lines 32–34.
+- [L’Osservatore Romano](https://www.osservatoreromano.va/en/news/2026-04/dcmen-004/codex-seraphinianus-the-book-that-cannot-be-read-only-dreamed.html) gives [production and first publication dates](romano.html#p3) and [reports the artist’s stated intent](romano.html#p5). Original HTML lines 293 and 295. This retelling adds no independent testimony about intent.
+
+The [source register](sources.tsv) covers the original pages and their still illustrations. The offline pages reproduce article text and images with simplified formatting and added paragraph anchors. They omit site navigation, scripts and unrelated promotional content. MuseumWeek embeds an external [YouTube clip of a book signing](https://www.youtube-nocookie.com/embed/bq1nZiB0ADs?rel=0&autoplay=0&showinfo=0&enablejsapi=0). The embedded player requires a network connection. The clip was neither used as evidence nor archived.

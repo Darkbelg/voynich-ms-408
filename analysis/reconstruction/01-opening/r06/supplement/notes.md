@@ -1,0 +1,5 @@
+# Scan 28 · 14v
+
+Original TIFF [local](../../../../../images/028_14v_1006101.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006101). Viewed [1600,680,2480,1060) at twice native dimensions, edge ticks every 50 original pixels horizontally and 25 vertically. Read S5 then S4, increasing x in each. Assessed x1700–2450 with left context for forms already in progress. Boxes approximate and overlapping. No clear gaps measured.
+
+S5 revisits B2-M on the right, past the end of B3-5. Its last visible hook near x2395 descends toward an arc in the band below. S4 revisits the right part of B3-4. The thin line near x2060 y888 appears to descend from S4 around x2120, extending beyond the earlier lower bound of 860. It passes beside the high left eye of the S5 crossing. The hook near x2330 comes close to a different S5 eye. Neither proximity resolves continuity. The intervening pale pair near x2170 remains visible. No further low bodies apparent to x2450 on either band. Other bands context only. Earlier records unchanged.

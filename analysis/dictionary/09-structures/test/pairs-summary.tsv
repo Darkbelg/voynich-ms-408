@@ -1,0 +1,9 @@
+set	comparison	wins	losses	ties	pages_above	pages_below	pages_tied	p_one_sided
+primary	both	136	120	0	10	6	0	0.22725
+primary	from_left	122	134	0	6	8	2	0.78802
+primary	from_right	144	112	0	11	5	0	0.10506
+primary	width	120	87	49	10	4	2	0.08978
+all	both	170	144	0	14	6	0	0.05766
+all	from_left	149	165	0	7	10	3	0.83385
+all	from_right	177	137	0	13	7	0	0.13159
+all	width	147	110	57	13	5	2	0.04813

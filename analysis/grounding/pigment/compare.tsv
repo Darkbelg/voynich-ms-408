@@ -1,0 +1,15 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+179	17910101	179101002	control	G57	[G57]	[G57]	tentative match	1
+179	17910101	179101006	control	G54	G54	G54	firm match	1
+179	17910201	179102001	target	?	?	?	both open	-
+179	17910201	179102002	target	?	?	?	both open	-
+179	17910201	179102003	target	?	?	?	both open	-
+179	17910202	179102004	control	G54	[G54]	[G54]	tentative match	1
+179	17910202	179102005	control	G64	G64	G64	firm match	1
+179	17910202	179102006	control	G75	G75	G75	firm match	1
+179	17910301	179103001	control	G87	[G87]	[G87]	tentative match	1
+179	17910301	179103002	control	G3	G3	[G3]	tentative match	1
+179	17910301	179103004	control	G54	[G54]	[G54]	tentative match	1
+179	17910401	179104002	control	G3	G3	G3	firm match	1
+179	17910401	179104003	control	G87	G87	G87	firm match	1
+179	17910501	179105002	control	G63	G63	[G63]	tentative match	1

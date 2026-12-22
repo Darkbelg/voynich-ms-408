@@ -1,0 +1,235 @@
+channel	sign1	sign2	comparison	n1	n2	shared	example
+inner	control1	control2	control	71	51	0	
+inner	control1	control3	control	71	21	0	
+inner	control1	Pisces	control	71	70	0	
+inner	control1	Aries	control	71	36	0	
+inner	control1	Taurus	control	71	77	0	
+inner	control1	Gemini	control	71	56	0	
+inner	control1	Cancer	control	71	43	0	
+inner	control1	Leo	control	71	53	0	
+inner	control1	Virgo	control	71	33	0	
+inner	control1	Libra	control	71	28	0	
+inner	control1	Scorpio	control	71	15	0	
+inner	control1	Sagittarius	control	71	55	0	
+inner	control2	control3	control	51	21	1	G87 G3 G296 G87 G54 / G87 G54
+inner	control2	Pisces	control	51	70	0	
+inner	control2	Aries	control	51	36	1	G87 G3 G296 G296 G75 / G87 G3 G296 G87 G54
+inner	control2	Taurus	control	51	77	0	
+inner	control2	Gemini	control	51	56	0	
+inner	control2	Cancer	control	51	43	0	
+inner	control2	Leo	control	51	53	1	G57 G63 / G87 G3 G296 G87 G54
+inner	control2	Virgo	control	51	33	0	
+inner	control2	Libra	control	51	28	0	
+inner	control2	Scorpio	control	51	15	0	
+inner	control2	Sagittarius	control	51	55	0	
+inner	control3	Pisces	control	21	70	0	
+inner	control3	Aries	control	21	36	0	
+inner	control3	Taurus	control	21	77	0	
+inner	control3	Gemini	control	21	56	0	
+inner	control3	Cancer	control	21	43	0	
+inner	control3	Leo	control	21	53	0	
+inner	control3	Virgo	control	21	33	0	
+inner	control3	Libra	control	21	28	0	
+inner	control3	Scorpio	control	21	15	0	
+inner	control3	Sagittarius	control	21	55	0	
+inner	Pisces	Aries	different	70	36	0	
+inner	Pisces	Taurus	same	70	77	3	G2 G57 G54 / G87 G3 G57 G8 G8 G9
+inner	Pisces	Gemini	different	70	56	0	
+inner	Pisces	Cancer	different	70	43	3	G57 G8 G8 G9 / G87 G3 G296 G296 G87
+inner	Pisces	Leo	different	70	53	0	
+inner	Pisces	Virgo	same	70	33	1	G57 G54 / G87 G3 G57 G8 G8 G9
+inner	Pisces	Libra	different	70	28	3	G57 G8 G8 G9 / G87 G3 G296 G296 G87 G63
+inner	Pisces	Scorpio	same	70	15	0	
+inner	Pisces	Sagittarius	different	70	55	0	
+inner	Aries	Taurus	different	36	77	0	
+inner	Aries	Gemini	different	36	56	0	
+inner	Aries	Cancer	different	36	43	0	
+inner	Aries	Leo	different	36	53	0	
+inner	Aries	Virgo	different	36	33	0	
+inner	Aries	Libra	same	36	28	0	
+inner	Aries	Scorpio	different	36	15	0	
+inner	Aries	Sagittarius	different	36	55	0	
+inner	Taurus	Gemini	different	77	56	0	
+inner	Taurus	Cancer	different	77	43	1	G57 G8 G8 G9 / G87 G3 G296 G87 G63
+inner	Taurus	Leo	different	77	53	0	
+inner	Taurus	Virgo	same	77	33	0	
+inner	Taurus	Libra	different	77	28	1	G57 G8 G8 G9 / G87 G3 G296 G87 G63
+inner	Taurus	Scorpio	same	77	15	0	
+inner	Taurus	Sagittarius	different	77	55	0	
+inner	Gemini	Cancer	different	56	43	0	
+inner	Gemini	Leo	same	56	53	0	
+inner	Gemini	Virgo	different	56	33	0	
+inner	Gemini	Libra	different	56	28	0	
+inner	Gemini	Scorpio	different	56	15	0	
+inner	Gemini	Sagittarius	same	56	55	0	
+inner	Cancer	Leo	different	43	53	3	G57 G8 G8 G9 / G64 G75
+inner	Cancer	Virgo	different	43	33	0	
+inner	Cancer	Libra	different	43	28	1	G57 G8 G8 G9 / G87 G3 G296 G87 G63
+inner	Cancer	Scorpio	different	43	15	0	
+inner	Cancer	Sagittarius	different	43	55	0	
+inner	Leo	Virgo	different	53	33	0	
+inner	Leo	Libra	different	53	28	0	
+inner	Leo	Scorpio	different	53	15	0	
+inner	Leo	Sagittarius	same	53	55	0	
+inner	Virgo	Libra	different	33	28	0	
+inner	Virgo	Scorpio	same	33	15	0	
+inner	Virgo	Sagittarius	different	33	55	0	
+inner	Libra	Scorpio	fit	28	15	0	
+inner	Libra	Sagittarius	fit	28	55	0	
+inner	Scorpio	Sagittarius	fit	15	55	0	
+rings	control1	control2	control	377	295	9	G2 G75 / G64 G75
+rings	control1	control3	control	377	466	3	G2 G87 G54 / G64 G75
+rings	control1	Pisces	control	377	387	6	G2 G87 G54 / G64 G75
+rings	control1	Aries	control	377	566	3	G87 G3 G296 G296 G75 / G87 G3 G296 G296 G87 G64 G75
+rings	control1	Taurus	control	377	588	7	G57 G63 / G87 G3 G296 G296 G87 G63
+rings	control1	Gemini	control	377	228	2	G2 G296 G75 / G87 G3 G57 G63
+rings	control1	Cancer	control	377	402	2	G57 G63 / G87 G3 G296 G296 G87 G63
+rings	control1	Leo	control	377	162	3	G5 G296 G64 G75 / G64 G75
+rings	control1	Virgo	control	377	245	0	
+rings	control1	Libra	control	377	195	3	G5 G296 G64 G75 / G64 G75
+rings	control1	Scorpio	control	377	284	2	G2 G296 G75 / G64 G57 G54
+rings	control1	Sagittarius	control	377	299	7	G2 G296 G75 / G2 G87 G3 G75
+rings	control2	control3	control	295	466	5	G2 G296 G87 G54 / G57 G63
+rings	control2	Pisces	control	295	387	3	G57 G54 / G87 G3 G296 G296 G75
+rings	control2	Aries	control	295	566	8	G57 G54 / G87 G3 G296 G296 G75
+rings	control2	Taurus	control	295	588	7	G2 G296 G87 G54 / G87 G3 G296 G296 G75
+rings	control2	Gemini	control	295	228	3	G2 G296 G87 G54 / G87 G54
+rings	control2	Cancer	control	295	402	7	G57 G54 / G87 G3 G296 G296 G75
+rings	control2	Leo	control	295	162	4	G3 G296 G87 G64 G75 / G87 G3 G296 G296 G75
+rings	control2	Virgo	control	295	245	2	G87 G3 G296 G296 G75 / G87 G3 G296 G87 G63
+rings	control2	Libra	control	295	195	1	G87 G3 G296 G87 G64 G75 / G87 G3 G57 G63
+rings	control2	Scorpio	control	295	284	2	G2 G296 G64 G57 G63 / G57 G63
+rings	control2	Sagittarius	control	295	299	2	G2 G87 G54 G75 / G87 G3 G57 G63
+rings	control3	Pisces	control	466	387	12	G2 G296 G64 G75 / G2 G87 G3 G87 G54
+rings	control3	Aries	control	466	566	9	G57 G54 / G57 G63
+rings	control3	Taurus	control	466	588	14	G2 G296 G64 G57 G54 / G57 G54
+rings	control3	Gemini	control	466	228	2	G2 G87 / G57 G8 G8 G9
+rings	control3	Cancer	control	466	402	5	G2 G87 G3 G75 / G57 G799
+rings	control3	Leo	control	466	162	2	G2 G296 G64 G75 / G87 G3 G296 G75
+rings	control3	Virgo	control	466	245	1	G57 G8 G9 / G87 G3 G87 G54
+rings	control3	Libra	control	466	195	1	G57 G8 G8 G9 / G87 G3 G296 G296 G87 G63
+rings	control3	Scorpio	control	466	284	5	G2 G296 G296 G75 / G64 G57 G63
+rings	control3	Sagittarius	control	466	299	4	G2 G87 G3 G75 / G64 G75
+rings	Pisces	Aries	different	387	566	20	G3 G87 / G64 G75
+rings	Pisces	Taurus	same	387	588	16	G2 G57 G54 / G57 G54
+rings	Pisces	Gemini	different	387	228	4	G57 G54 / G64 G57 G8 G8 G9
+rings	Pisces	Cancer	different	387	402	8	G57 G54 / G87 G3 G296 G296 G75
+rings	Pisces	Leo	different	387	162	3	G57 G63 / G57 G8 G8 G9
+rings	Pisces	Virgo	same	387	245	3	G2 G87 G3 G296 G296 G75 / G63 G57 G63
+rings	Pisces	Libra	different	387	195	3	G57 G8 G8 G9 / G87 G3 G296 G296 G87 G63
+rings	Pisces	Scorpio	same	387	284	3	G2 G87 G3 G296 G296 G75 / G87 G64 G75
+rings	Pisces	Sagittarius	different	387	299	4	G2 G87 G54 / G64 G75
+rings	Aries	Taurus	different	566	588	19	G57 G54 / G57 G63
+rings	Aries	Gemini	different	566	228	10	G3 G296 G75 / G87 G3 G296 G296 G75
+rings	Aries	Cancer	different	566	402	11	G5 G296 G57 G54 / G57 G63
+rings	Aries	Leo	different	566	162	12	G296 G296 G296 G64 G75 / G87 G3 G296 G296 G75
+rings	Aries	Virgo	different	566	245	4	G5 G87 G54 / G87 G3 G296 G75
+rings	Aries	Libra	same	566	195	2	G57 G8 G8 G9 / G87 G3 G296 G87 G63
+rings	Aries	Scorpio	different	566	284	5	G2 G296 G3 G296 G75 / G57 G8 G8 G9
+rings	Aries	Sagittarius	different	566	299	3	G57 G63 / G64 G57 G54 G75
+rings	Taurus	Gemini	different	588	228	12	G2 G296 G87 G54 / G57 G8 G8 G9
+rings	Taurus	Cancer	different	588	402	17	G2 G296 G87 G54 / G57 G8 G8 G9
+rings	Taurus	Leo	different	588	162	1	G57 G8 G8 G9 / G87 G3 G296 G87 G63
+rings	Taurus	Virgo	same	588	245	5	G2 G296 G87 G54 / G57 G8 G8 G9
+rings	Taurus	Libra	different	588	195	2	G57 G8 G8 G9 / G87 G3 G296 G296 G87 G63
+rings	Taurus	Scorpio	same	588	284	7	G57 G54 / G57 G63
+rings	Taurus	Sagittarius	different	588	299	2	G57 G54 / G87 G3 G75
+rings	Gemini	Cancer	different	228	402	4	G2 G296 G87 G54 / G57 G8 G8 G9
+rings	Gemini	Leo	same	228	162	2	G57 G54 G75 / G57 G8 G8 G9
+rings	Gemini	Virgo	different	228	245	1	G2 G296 G87 G54 / G57 G8 G8 G9
+rings	Gemini	Libra	different	228	195	0	
+rings	Gemini	Scorpio	different	228	284	2	G2 G296 G75 / G64 G57 G8 G8 G9
+rings	Gemini	Sagittarius	same	228	299	1	G2 G296 G75 / G3 G296 G75
+rings	Cancer	Leo	different	402	162	6	G5 G75 / G87 G3 G296 G296 G75
+rings	Cancer	Virgo	different	402	245	7	G2 G296 G3 G57 G4 G75 / G57 G8 G8 G9
+rings	Cancer	Libra	different	402	195	2	G57 G8 G8 G9 / G87 G3 G296 G296 G87 G63
+rings	Cancer	Scorpio	different	402	284	1	G57 G54 / G87 G3 G296 G296 G75
+rings	Cancer	Sagittarius	different	402	299	3	G2 G87 G3 G75 / G64 G75
+rings	Leo	Virgo	different	162	245	3	G5 G87 G54 / G87 G3 G296 G75
+rings	Leo	Libra	different	162	195	3	G5 G296 G64 G75 / G64 G75
+rings	Leo	Scorpio	different	162	284	1	G57 G63 / G87 G3 G296 G87 G63
+rings	Leo	Sagittarius	same	162	299	2	G2 G296 G75 / G87 G3 G296 G75
+rings	Virgo	Libra	different	245	195	1	G57 G8 G8 G9 / G87 G3 G87 G54
+rings	Virgo	Scorpio	same	245	284	2	G2 G296 G296 G75 / G87 G3 G296 G296 G75
+rings	Virgo	Sagittarius	different	245	299	1	G87 G3 G75 / G87 G3 G87
+rings	Libra	Scorpio	fit	195	284	0	
+rings	Libra	Sagittarius	fit	195	299	2	G3 G296 G75 / G5 G296 G64 G75
+rings	Scorpio	Sagittarius	fit	284	299	0	
+labels	control1	control2	control	190	10	1	G87 G3 G296 G87 G64 G75 / G87 G3 G87 G64 G75
+labels	control1	control3	control	190	0	0	
+labels	control1	Pisces	control	190	276	0	
+labels	control1	Aries	control	190	378	0	
+labels	control1	Taurus	control	190	435	0	
+labels	control1	Gemini	control	190	253	0	
+labels	control1	Cancer	control	190	276	0	
+labels	control1	Leo	control	190	55	0	
+labels	control1	Virgo	control	190	253	0	
+labels	control1	Libra	control	190	231	1	G87 G3 G296 G87 G64 / G87 G3 G296 G87 G64 G75
+labels	control1	Scorpio	control	190	253	1	G87 G3 G296 G296 G75 / G87 G3 G296 G87 G64 G75
+labels	control1	Sagittarius	control	190	153	1	G87 G3 G296 G87 G54 / G87 G3 G296 G87 G64 G75
+labels	control2	control3	control	10	0	0	
+labels	control2	Pisces	control	10	276	0	
+labels	control2	Aries	control	10	378	0	
+labels	control2	Taurus	control	10	435	0	
+labels	control2	Gemini	control	10	253	0	
+labels	control2	Cancer	control	10	276	0	
+labels	control2	Leo	control	10	55	0	
+labels	control2	Virgo	control	10	253	0	
+labels	control2	Libra	control	10	231	0	
+labels	control2	Scorpio	control	10	253	0	
+labels	control2	Sagittarius	control	10	153	0	
+labels	control3	Pisces	control	0	276	0	
+labels	control3	Aries	control	0	378	0	
+labels	control3	Taurus	control	0	435	0	
+labels	control3	Gemini	control	0	253	0	
+labels	control3	Cancer	control	0	276	0	
+labels	control3	Leo	control	0	55	0	
+labels	control3	Virgo	control	0	253	0	
+labels	control3	Libra	control	0	231	0	
+labels	control3	Scorpio	control	0	253	0	
+labels	control3	Sagittarius	control	0	153	0	
+labels	Pisces	Aries	different	276	378	1	G87 G3 G57 G54 G64 G57 G63 / G87 G3 G57 G54 G75
+labels	Pisces	Taurus	same	276	435	0	
+labels	Pisces	Gemini	different	276	253	10	G87 G3 G57 G54 G57 G63 / G87 G3 G57 G54 G57 G799
+labels	Pisces	Cancer	different	276	276	0	
+labels	Pisces	Leo	different	276	55	3	G87 G3 G57 G54 G64 G75 / G87 G3 G57 G54 G75
+labels	Pisces	Virgo	same	276	253	0	
+labels	Pisces	Libra	different	276	231	3	G87 G3 G296 G87 G54 G75 / G87 G3 G57 G54 G75
+labels	Pisces	Scorpio	same	276	253	1	G87 G3 G57 G54 G75 / G87 G3 G75
+labels	Pisces	Sagittarius	different	276	153	0	
+labels	Aries	Taurus	different	378	435	0	
+labels	Aries	Gemini	different	378	253	1	G87 G3 G296 G87 G54 G57 G63 / G87 G3 G57 G54 G75
+labels	Aries	Cancer	different	378	276	0	
+labels	Aries	Leo	different	378	55	0	
+labels	Aries	Virgo	different	378	253	0	
+labels	Aries	Libra	same	378	231	0	
+labels	Aries	Scorpio	different	378	253	0	
+labels	Aries	Sagittarius	different	378	153	0	
+labels	Taurus	Gemini	different	435	253	3	G87 G3 G296 G296 G75 G57 G63 G75 / G87 G3 G57 G54 G57 G799
+labels	Taurus	Cancer	different	435	276	0	
+labels	Taurus	Leo	different	435	55	0	
+labels	Taurus	Virgo	same	435	253	0	
+labels	Taurus	Libra	different	435	231	0	
+labels	Taurus	Scorpio	same	435	253	0	
+labels	Taurus	Sagittarius	different	435	153	0	
+labels	Gemini	Cancer	different	253	276	0	
+labels	Gemini	Leo	same	253	55	1	G87 G3 G57 G54 G64 G75 / G87 G3 G57 G54 G75
+labels	Gemini	Virgo	different	253	253	0	
+labels	Gemini	Libra	different	253	231	1	G87 G3 G57 G54 / G87 G3 G57 G54 G75
+labels	Gemini	Scorpio	different	253	253	0	
+labels	Gemini	Sagittarius	same	253	153	0	
+labels	Cancer	Leo	different	276	55	0	
+labels	Cancer	Virgo	different	276	253	0	
+labels	Cancer	Libra	different	276	231	0	
+labels	Cancer	Scorpio	different	276	253	0	
+labels	Cancer	Sagittarius	different	276	153	0	
+labels	Leo	Virgo	different	55	253	0	
+labels	Leo	Libra	different	55	231	0	
+labels	Leo	Scorpio	different	55	253	3	G87 G3 G296 G75 / G87 G3 G57 G54 G75
+labels	Leo	Sagittarius	same	55	153	0	
+labels	Virgo	Libra	different	253	231	0	
+labels	Virgo	Scorpio	same	253	253	0	
+labels	Virgo	Sagittarius	different	253	153	0	
+labels	Libra	Scorpio	fit	231	253	1	G87 G3 G296 G87 G64 G75 / G87 G3 G57 G54 G75
+labels	Libra	Sagittarius	fit	231	153	0	
+labels	Scorpio	Sagittarius	fit	253	153	6	G87 G3 G296 G64 G75 / G87 G3 G296 G87 G63

@@ -1,0 +1,47 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+37	draw	G1.1 G2.1	349	431	500	530	0	Twin loops and left return on continuous upright, raised curl at right.	Combined crop preserves internal spaces.
+37	draw	G2.3	735	442	963	547	0	Joined heads on two uprights above the old top edge.	Thin descending stroke reaches toward next row.
+37	draw	G2.4	974	483	1044	554	0	Small pair with narrow falling tail.	Adjacent upright lies close on right.
+37	draw	G2.5	1044	451	1186	550	0	Left wedge and both tops extend outside old box.	Lower right curve near next row.
+37	draw	G2.6	1202	440	1421	541	0	Two high loops joined across stems.	Nearby lower loops belong to next row.
+37	draw	G2.7	1440	451	1567	546	0	High right loop above dark upright pair.	Falling stroke extends toward next row.
+37	draw	G2.8	1587	464	1736	532	0	Thin curved return over short slants.	Light at upper left of curve.
+37	draw	G6.4	924	771	1086	834	0	Short slants and curved return stop before separate right hook already in M2.	Preserve M2 separately to avoid duplicate hook.
+38	draw	G2.1	1152	466	1298	551	0	Top of paired uprights and small raised arc to right.	Arc attachment uncertain.
+38	draw	G2.2	1316	451	1552	549	0	Leftward return and twin loops on single tall stem.	Shorter curl further right in same crop.
+38	draw	G1.1 G1.2 G1.3 G2.3	1569	445	1924	566	0	Three sets of high returns continuing into the same row.	Several narrow gaps retained inside, no boundary claim.
+38	exclude	G4.6	1999	657	2023	701	0	Pointed green tooth continuous with leaf below.	Matches adjacent serrations beyond brown row.
+38	exclude	G9.1	1328	965	1385	1008	0	Only mottled grey ground above row, no resolved brown stroke.	Faint underlying colour remains in TIFF.
+38	draw	G10.1 G11.1	938	976	1022	1068	0	High loops continue down to both feet.	Small rounded shape retained, next falling curve separate.
+38	draw	G10.2 G11.3	1063	963	1291	1074	0	High cross stroke on two descending uprights.	Faint at lower edge.
+38	draw	G13.6 G14.5	1746	1198	1900	1304	0	Small isolated box catches part of right loop above paired uprights.	Lower right tail approaches following row.
+39	draw	G1.1 G3.1	754	561	919	700	0	Left return and stem run through gap between upper and lower crops.	Crossbar has two raised loops.
+39	draw	G3.3	1123	594	1372	695	0	Linked high pair above existing crop.	Left descending line approaches next row.
+39	draw	G2.1 G3.4	1400	581	1627	697	0	Loops connect to two stems down to row.	Thin lower right tail.
+39	draw	G3.5	1663	618	2003	690	0	High right curve and raised middle hook.	Small gaps inside retained.
+39	draw	G6.5 G9.3	1116	876	1259	1007	0	Upper right loop joins cross stroke and long stem in lower group.	Thin line above approaches loop from preceding row.
+40	draw	M1	793	502	1047	719	0	Long horizontal return and low slants end before next small oval.	Keep narrow gap and avoid duplicating oval in G2.1.
+40	draw	G1.1 G2.1	1056	611	1200	717	0	High paired strokes descend under loop into row.	Small oval at left retained.
+40	draw	G2.2	1226	653	1333	723	0	Dark fleck immediately above low connected strokes.	Detached, inclusion for context only.
+40	draw	G1.2 G1.3 G2.3 G2.4	1317	606	1721	732	0	Two close tall returns extend into different lower crops, third further right.	Keep visible separation of upright feet inside crop.
+40	draw	G1.4 G2.5	1755	623	1898	732	0	Joined high loops over long upright with left return.	Lower stroke approaches second row.
+40	draw	G2.7	2111	644	2267	739	0	Left curl and linked pair above old edge.	Low curves to right have narrow gaps.
+40	draw	G1.5 G2.8	2270	612	2385	733	0	Broad looped cross stroke joined to lower bar by long upright.	Lower edge near next raised form.
+40	draw	G5.2 G6.1	953	852	1021	924	0	Overlapping crops repeat the same small oval and curled stroke.	Upper left descending line belongs to higher row.
+40	draw	G7.1 G8.6	1667	906	1927	1032	0	Isolated narrow crop covers only part of high loop above stem and long left turn.	Pale arc farther right remains unresolved.
+40	exclude	G15.1	2833	1099	2849	1143	0	Clipped ink beyond right gutter on facing leaf.	Outside 20v, not absent ink.
+40	exclude	G16.1	2833	1160	2849	1217	0	Clipped ink beyond right gutter on facing leaf.	Outside 20v, not absent ink.
+40	exclude	G17.1	2833	1255	2849	1293	0	Clipped ink beyond right gutter on facing leaf.	Outside 20v, not absent ink.
+40	exclude	G18.1	2821	1312	2849	1374	0	Clipped ink beyond right gutter on facing leaf.	Outside 20v, not absent ink.
+40	exclude	G19.1	2835	1486	2849	1524	0	Clipped ink beyond right gutter on facing leaf.	Outside 20v, not absent ink.
+41	draw	M2 G2.1	321	559	794	766	0	High right curl extends above small oval previously duplicated in overlapping crops.	Wide space before oval retained in same crop to preserve high return.
+41	draw	G1.1 G2.2 G2.3	821	622	1063	780	0	Upper loop and left return on continuous long stem above small oval.	Gap between oval and foot of upright retained.
+41	draw	G1.2 G2.4	1076	640	1254	771	0	High pair and low return cross upright.	Thin tail reaches down to following row.
+41	draw	G1.3 G2.5	1288	646	1594	777	0	Leftward return fills gap between upper and lower boxes.	Faint left descender.
+41	draw	G1.4 G2.6	1620	660	1818	760	0	Raised joined pair on adjacent stems.	Short right slants and turn retained.
+42	draw	G2.1 G4.1	841	476	1092	590	0	High paired strokes and low oval sequence.	Detached small return above low strokes.
+42	draw	G3.1 G4.2	1121	451	1359	593	0	Long horizontal extends to raised right curl beyond old edge.	Short low runs on either side of upright.
+42	draw	G3.2 G4.3	1380	460	1629	604	0	Two high turns and leftward return over long stem.	Right tail approaches loop of following row.
+42	draw	G4.4	1663	463	1916	596	0	Tall paired uprights with high loop and separate small arc to left.	Arc attachment uncertain.
+42	draw	G4.6	2162	503	2284	594	0	Small arc above low strokes.	Appears detached.
+42	draw	G1.1 G4.7	2299	460	2489	595	0	Two high stems cross low horizontal at left of group.	Short slanted tail at right.

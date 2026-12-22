@@ -1,0 +1,8 @@
+# Does an opening predict a later group?
+
+Edition 16. Test the hypothesis of a recurring subject or title. An internal group in a passage should be easier to retrieve with its own first or second group visible than with the equivalent group from the adjacent passage.
+
+* Start from successive straight rows on scans with multiple entries, dropping ambiguous rows and alternative views. Test current stops and displacement by one row in both directions. Check the original layout stops and the separate star assignments. Retain all tags and expanded G13 parts, once per site. Compare the book and 15 and 20 pixel intervals.
+* For every internal group of at least three assigned sites on a later row, compare exact repetition or agreement after removing the first opening site with the same test using the next opening. Compare at equal row distances and again against the preceding opening. Report concrete examples and the best false case. Use no page or opening total for predicting exact repetitions.
+* Pair groups in consecutive entries, matching row offset, length and width within 15 pixels. Given two possible answers, which fits which opening? Test the sum of shared site proportions and a learned association between an opening ending and a whole answer, using other leaves only. Exclude near copies at edit distance zero or one and test the effect of matching outer neighbours. Count ties and report reserve separately. Questions overlap. Check one pair per scan and equal scan weighting. All panels have previous research exposure.
+* Keep all raw evidence and decisions outside this directory unchanged. These are book comparisons for a separate visual check. A title echo alone cannot prove a word, translation or sentence.

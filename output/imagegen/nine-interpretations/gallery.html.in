@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nine interpretations · MS 408</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(92vw,1170px);background:#faf9f5;color:#1c342c;font:15px/1.5 system-ui,sans-serif}
+header,footer,.title,.caption,.links,nav{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin:28px 0 24px}footer{margin:20px 0;padding-top:12px;border-top:1px solid #bec6bc;font-size:13px}
+h1,h2,strong{font:400 clamp(32px,4vw,48px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:0}
+header span,figcaption{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+a,button{color:inherit;text-underline-offset:4px}
+a:hover,button:hover{color:#8e452b}
+a.open{text-decoration:none;display:block}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.open img{width:100%;aspect-ratio:3/4;object-fit:contain;display:block;background:#efece4}
+.caption{margin-top:8px;gap:4px}
+strong{font-size:clamp(20px,2.4vw,30px)}
+figure{margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0}
+.pair img{display:block;width:100%;height:min(58vh,55vw);object-fit:contain;background:#efece4}
+figcaption{margin-top:6px}
+.links{justify-content:start;gap:12px 18px;font-size:14px}
+button{border:none;background:none;cursor:pointer;padding:6px 0;font:inherit}
+nav{border-bottom:1px solid #bec6bc;padding-bottom:6px;margin:12px 0 18px}
+aside p{font:italic 20px/1.4 Georgia,serif;margin:15px 0}
+@media(max-width:680px){
+ main{grid-template-columns:1fr 1fr;gap:18px 10px}.pair{gap:6px}.pair img{height:65vw}
+ figcaption{font-size:10px}.caption{font-size:12px}strong{width:100%}header{margin-top:16px}}
+</style>
+<div id="all">
+<header><h1>Nine interpretations</h1><span>Beinecke MS 408 &nbsp; / &nbsp; AI images</span></header>
+<main><!--CARDS--></main>
+</div>
+<aside hidden>
+<nav><a href="#all">← All plants</a><div><button id="prev">Previous</button> &nbsp; <span id="counter"></span> &nbsp; <button id="next">Next</button></div></nav>
+<section></section>
+</aside>
+<footer><span>Each prompt used the original drawing and a proposed plant name.</span><div class="links"><a href="prompts.json">Prompts</a><a href="sources.tsv">Sources</a></div></footer>
+<script>
+const cards=[...document.querySelectorAll('article')],q=s=>document.querySelector(s)
+let index=-1
+function render(){
+ index=cards.findIndex(c=>c.querySelector('a').hash===location.hash)
+ q('#all').hidden=index>=0
+ q('aside').hidden=index<0
+ if(index>=0){
+  q('section').replaceChildren(cards[index].querySelector('template').content.cloneNode(true))
+  q('#counter').textContent=(index+1)+' / '+cards.length
+ }
+ window.scrollTo(0,0)
+}
+function move(step){location.hash=cards[(index+step+cards.length)%cards.length].querySelector('a').hash}
+q('#prev').onclick=()=>move(-1)
+q('#next').onclick=()=>move(1)
+onkeydown=e=>{if(index<0)return
+ if(e.key==='ArrowRight')move(1)
+ if(e.key==='ArrowLeft')move(-1)
+ if(e.key==='Escape')location.hash='all'
+}
+onhashchange=render
+render()
+</script></html>

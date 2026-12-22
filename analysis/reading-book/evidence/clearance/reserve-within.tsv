@@ -1,0 +1,97 @@
+source	probe	family	opening	measure	max_distance	scans	rows	pairs	more	same	less	equal_row_score
+layout	target	G7/G3	1	beyond	all	14	63	491	198	257	36	0.6424
+layout	target	G7/G3	0	beyond	all	10	17	86	0	86	0	0.5
+layout	target	G7/G3	1	beyond	10	14	62	169	29	135	5	0.5707
+layout	target	G7/G3	0	beyond	10	10	15	33	0	33	0	0.5
+layout	target	G7/G3	1	span	all	12	24	92	53	3	36	0.5966
+layout	target	G7/G3	0	span	all	10	15	66	36	2	28	0.5207
+layout	target	G7/G3	1	span	10	11	23	48	25	2	21	0.5993
+layout	target	G7/G3	0	span	10	10	14	27	15	1	11	0.5595
+layout	target	G6/G4	1	beyond	all	2	2	3	0	2	1	0.375
+layout	target	G6/G4	0	beyond	all	3	3	3	0	3	0	0.5
+layout	target	G6/G4	1	beyond	10	1	1	1	0	1	0	0.5
+layout	target	G6/G4	0	beyond	10	2	2	2	0	2	0	0.5
+layout	target	G6/G4	1	span	all	1	1	1	0	0	1	0.0
+layout	target	G6/G4	0	span	all	1	1	1	0	0	1	0.0
+layout	target	G6/G4	1	span	10	0	0	0	0	0	0	
+layout	target	G6/G4	0	span	10	1	1	1	0	0	1	0.0
+layout	target	both	1	beyond	all	14	64	494	198	259	37	0.6405
+layout	target	both	0	beyond	all	12	20	89	0	89	0	0.5
+layout	target	both	1	beyond	10	14	63	170	29	136	5	0.5696
+layout	target	both	0	beyond	10	11	17	35	0	35	0	0.5
+layout	target	both	1	span	all	12	24	93	53	3	37	0.5966
+layout	target	both	0	span	all	11	16	67	36	2	29	0.4882
+layout	target	both	1	span	10	11	23	48	25	2	21	0.5993
+layout	target	both	0	span	10	11	15	28	15	1	12	0.5222
+layout	previous	G7/G3	1	beyond	all	14	63	491	202	255	34	0.6482
+layout	previous	G7/G3	0	beyond	all	10	17	86	0	86	0	0.5
+layout	previous	G7/G3	1	beyond	10	14	62	169	30	134	5	0.5734
+layout	previous	G7/G3	0	beyond	10	10	15	33	0	33	0	0.5
+layout	previous	G7/G3	1	span	all	12	24	91	55	2	34	0.6126
+layout	previous	G7/G3	0	span	all	10	15	66	41	0	25	0.5763
+layout	previous	G7/G3	1	span	10	11	23	49	30	1	18	0.6058
+layout	previous	G7/G3	0	span	10	10	14	27	15	0	12	0.5833
+layout	previous	G6/G4	1	beyond	all	2	2	3	0	2	1	0.375
+layout	previous	G6/G4	0	beyond	all	3	3	3	0	3	0	0.5
+layout	previous	G6/G4	1	beyond	10	1	1	1	0	1	0	0.5
+layout	previous	G6/G4	0	beyond	10	2	2	2	0	2	0	0.5
+layout	previous	G6/G4	1	span	all	1	1	1	0	0	1	0.0
+layout	previous	G6/G4	0	span	all	1	1	1	0	0	1	0.0
+layout	previous	G6/G4	1	span	10	0	0	0	0	0	0	
+layout	previous	G6/G4	0	span	10	1	1	1	0	0	1	0.0
+layout	previous	both	1	beyond	all	14	64	494	202	257	35	0.6462
+layout	previous	both	0	beyond	all	12	20	89	0	89	0	0.5
+layout	previous	both	1	beyond	10	14	63	170	30	135	5	0.5722
+layout	previous	both	0	beyond	10	11	17	35	0	35	0	0.5
+layout	previous	both	1	span	all	12	24	92	55	2	35	0.6057
+layout	previous	both	0	span	all	11	16	67	41	0	26	0.5403
+layout	previous	both	1	span	10	11	23	49	30	1	18	0.6058
+layout	previous	both	0	span	10	11	15	28	15	0	13	0.5444
+star	target	G7/G3	1	beyond	all	4	40	367	172	180	15	0.7082
+star	target	G7/G3	0	beyond	all	4	5	44	4	37	3	0.5233
+star	target	G7/G3	1	beyond	10	4	39	123	25	94	4	0.6028
+star	target	G7/G3	0	beyond	10	4	5	14	1	13	0	0.525
+star	target	G7/G3	1	span	all	4	8	42	23	1	18	0.6043
+star	target	G7/G3	0	span	all	4	4	23	18	1	4	0.7958
+star	target	G7/G3	1	span	10	4	8	22	13	1	8	0.65
+star	target	G7/G3	0	span	10	4	4	8	5	1	2	0.7083
+star	target	G6/G4	1	beyond	all	1	1	1	0	1	0	0.5
+star	target	G6/G4	0	beyond	all	1	1	1	0	1	0	0.5
+star	target	G6/G4	1	beyond	10	1	1	1	0	1	0	0.5
+star	target	G6/G4	0	beyond	10	0	0	0	0	0	0	
+star	target	G6/G4	1	span	all	0	0	0	0	0	0	
+star	target	G6/G4	0	span	all	0	0	0	0	0	0	
+star	target	G6/G4	1	span	10	0	0	0	0	0	0	
+star	target	G6/G4	0	span	10	0	0	0	0	0	0	
+star	target	both	1	beyond	all	4	41	368	172	181	15	0.7031
+star	target	both	0	beyond	all	4	6	45	4	38	3	0.5194
+star	target	both	1	beyond	10	4	40	124	25	95	4	0.6002
+star	target	both	0	beyond	10	4	5	14	1	13	0	0.525
+star	target	both	1	span	all	4	8	42	23	1	18	0.6043
+star	target	both	0	span	all	4	4	23	18	1	4	0.7958
+star	target	both	1	span	10	4	8	22	13	1	8	0.65
+star	target	both	0	span	10	4	4	8	5	1	2	0.7083
+star	previous	G7/G3	1	beyond	all	4	40	367	176	177	14	0.7142
+star	previous	G7/G3	0	beyond	all	4	5	44	4	37	3	0.5233
+star	previous	G7/G3	1	beyond	10	4	39	123	26	93	4	0.6071
+star	previous	G7/G3	0	beyond	10	4	5	14	1	13	0	0.525
+star	previous	G7/G3	1	span	all	4	8	42	24	1	17	0.569
+star	previous	G7/G3	0	span	all	4	4	25	20	0	5	0.7833
+star	previous	G7/G3	1	span	10	4	8	22	14	1	7	0.6375
+star	previous	G7/G3	0	span	10	4	4	10	7	0	3	0.6667
+star	previous	G6/G4	1	beyond	all	1	1	1	0	1	0	0.5
+star	previous	G6/G4	0	beyond	all	1	1	1	0	1	0	0.5
+star	previous	G6/G4	1	beyond	10	1	1	1	0	1	0	0.5
+star	previous	G6/G4	0	beyond	10	0	0	0	0	0	0	
+star	previous	G6/G4	1	span	all	0	0	0	0	0	0	
+star	previous	G6/G4	0	span	all	0	0	0	0	0	0	
+star	previous	G6/G4	1	span	10	0	0	0	0	0	0	
+star	previous	G6/G4	0	span	10	0	0	0	0	0	0	
+star	previous	both	1	beyond	all	4	41	368	176	178	14	0.709
+star	previous	both	0	beyond	all	4	6	45	4	38	3	0.5194
+star	previous	both	1	beyond	10	4	40	124	26	94	4	0.6044
+star	previous	both	0	beyond	10	4	5	14	1	13	0	0.525
+star	previous	both	1	span	all	4	8	42	24	1	17	0.569
+star	previous	both	0	span	all	4	4	25	20	0	5	0.7833
+star	previous	both	1	span	10	4	8	22	14	1	7	0.6375
+star	previous	both	0	span	10	4	4	10	7	0	3	0.6667

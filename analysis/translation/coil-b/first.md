@@ -1,0 +1,19 @@
+# Initial photographic observations on f99r
+
+I opened the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [labelled examples](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and [alternate late key](../../parallel/review/late-guide/key.png) and checked the late definitions and examples. I have seen the project plant list and worked on other folios. I remember a proposed bulb on a different row of this scan. I do not recall a prior identification or reading for this particular drawing. The assignment supplied a central box and the directory name suggests a coil. I have not looked up target IDs, names or other readings. I used the [ordinary photograph](../../../images/175_99r_1006246.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006246)) with the full band and the rows above and below visible.
+
+## Drawing sequence
+
+Across x600–2090 y1030–1500, extended on both sides to avoid cutting the outer examples, I see seven main drawings to the right of a jar. I give approximate x extents.
+
+1. x524–660. A short cut stem, ring-shaped red-brown body with a slit in the middle, fork below, one fine hanging thread.
+2. x636–875. A cut neck, a broad arch with two tapering sides, small split tips and reddish internal bands.
+3. x904–1072. Two cut branches meet at the top of a dark ochre lump. Three or four narrow extensions below, one reaching to the right. It ends just short of the striped object.
+4. x1085–1328 y1124–1434. A pale doubled hook reaches up and left from the broad top. Its left end appears pointed rather than cut. The lower body consists of about three oblique orange-brown swaths alternating with pale strips bearing many short roughly upright marks. They slope the same way, rising to the right. The left edge has successive pointed projections and the right edge has short folds or rounded returns. A narrow point projects right from the bottom strip. It stops before the next bulbous drawing. I cannot trace a single continuous strand from top to bottom. This could be a ridged or twisted root, a succession of overlapping scales, or a root shown scored or cut. A bound object is possible but no separate fastener is clear. The central example on the next strip down also has repeated ribs, pale bands with short strokes, and long side extensions. Both look more like underground plant parts or prepared material than flowers. I see no secure botanical name.
+5. x1340–1796. A pale cut tube attaches to a bent ochre body extending to the right, with a fan of long narrow upright and spreading points.
+6. x1778–2015. The cut neck joins a reddish tapered wedge, with fine threads below. The adjacent fan comes close to those threads.
+7. x1955 to beyond 2450. One upright neck and a number of long pale strands extending out from the base, some overlapping. The dark branching mark in the lower left of this mass may be damage or a separate thinner root.
+
+## Short inscriptions
+
+[First outline table](first.tsv) follows the band below the preceding prose. There appear to be eight small groups across seven apparent drawings, allowing a counterexample to any simple one-for-one rule. A and B fill the spaces to the right of the first two necks. C is directly over the fork of drawing 3. Its end also nearly touches the upper left hook of drawing 4. **D is the best candidate for drawing 4** because it lies in the hollow above its upper right margin and the next short group E fits the right side of the next upright. D also sits about 35–45 px left of that upright and could belong to drawing 5. F and G flank the sixth neck. H is on the right of the seventh. I see no explicit leader or touching stroke that settles the associations. I would test C and E before treating the association of D as secure. All coordinates are in original photograph pixels.

@@ -1,0 +1,5 @@
+# First look at f101r
+
+I received the candidate list at assignment. I recorded anatomy by row from the ordinary colour photograph, with no catalogue, earlier results or target labels open. I had seen an area of the text on this scan in an earlier assignment, and have seen other plant panels and historical pictures before. I know of no earlier task of mine assigning these drawings. This is an independent visual inventory, with the list of suggestions known in advance. The guide definitions, key, variants and late guide were open at the outset. No text was transcribed.
+
+[Overview](panel.jpg) · [Positions](initial.tsv). T, M and B follow the top, middle and bottom rows from the left on f101r. Rectangles are approximate left, top, right, bottom in full TIFF pixels. Some intersect. M1 and B1 cross x3070. Each has a distinctive base of its own. I count 29 plant drawings and three container drawings including ones straddling this cutoff. The extreme right faint shape within M10 could be separate. I cannot trace another base for it.

@@ -1,0 +1,65 @@
+mode	first	second	matched	n1	n2	pages	pairs	ge	any	expected	hits
+unit	lily	strawberry	0	57	0	0	210	210	9	0.043	
+unit	lily	strawberry	1	57	0	0	4	4	0	0.0	
+unit	strawberry	lily	0	0	57	0	210	210	9	0.043	
+unit	strawberry	lily	1	0	57	0	4	4	0	0.0	
+unit	lily_pref	strawberry	0	60	0	0	432	432	11	0.028	
+unit	lily_pref	strawberry	1	60	0	0	0	0	0		
+unit	strawberry	lily_pref	0	0	60	0	432	432	9	0.039	
+unit	strawberry	lily_pref	1	0	60	0	0	0	0		
+unit	strawberry	plantain	0	0	8	0	240	240	15	0.087	
+unit	strawberry	plantain	1	0	8	0	16	16	0	0.0	
+unit	plantain	strawberry	0	8	0	0	240	240	15	0.087	
+unit	plantain	strawberry	1	8	0	0	16	16	0	0.0	
+unit	strawberry	plantain_short	0	0	94	0	80	80	10	0.312	
+unit	strawberry	plantain_short	1	0	94	0	4	4	0	0.0	
+unit	plantain_short	strawberry	0	94	0	0	80	80	7	0.237	
+unit	plantain_short	strawberry	1	94	0	0	4	4	0	0.0	
+trial	lily	strawberry	0	54	0	0	210	210	10	0.048	
+trial	lily	strawberry	1	54	0	0	4	4	0	0.0	
+trial	strawberry	lily	0	0	54	0	210	210	10	0.048	
+trial	strawberry	lily	1	0	54	0	4	4	0	0.0	
+trial	lily_pref	strawberry	0	60	0	0	432	432	10	0.025	
+trial	lily_pref	strawberry	1	60	0	0	0	0	0		
+trial	strawberry	lily_pref	0	0	60	0	432	432	7	0.03	
+trial	strawberry	lily_pref	1	0	60	0	0	0	0		
+trial	strawberry	plantain	0	0	8	0	240	240	17	0.092	
+trial	strawberry	plantain	1	0	8	0	16	16	0	0.0	
+trial	plantain	strawberry	0	8	0	0	240	240	17	0.092	
+trial	plantain	strawberry	1	8	0	0	16	16	0	0.0	
+trial	strawberry	plantain_short	0	0	91	0	80	80	10	0.312	
+trial	strawberry	plantain_short	1	0	91	0	4	4	0	0.0	
+trial	plantain_short	strawberry	0	91	0	0	80	80	7	0.237	
+trial	plantain_short	strawberry	1	91	0	0	4	4	0	0.0	
+bounded	lily	strawberry	0	58	1	0	210	210	14	0.076	
+bounded	lily	strawberry	1	58	1	0	2	2	0	0.0	
+bounded	strawberry	lily	0	1	58	0	210	210	14	0.076	
+bounded	strawberry	lily	1	1	58	0	2	2	0	0.0	
+bounded	lily_pref	strawberry	0	60	1	0	432	432	14	0.035	
+bounded	lily_pref	strawberry	1	60	1	0	0	0	0		
+bounded	strawberry	lily_pref	0	1	60	0	432	432	16	0.056	
+bounded	strawberry	lily_pref	1	1	60	0	0	0	0		
+bounded	strawberry	plantain	0	1	8	0	240	240	22	0.133	
+bounded	strawberry	plantain	1	1	8	0	12	12	2	0.167	
+bounded	plantain	strawberry	0	8	1	0	240	240	22	0.133	
+bounded	plantain	strawberry	1	8	1	0	12	12	1	0.083	
+bounded	strawberry	plantain_short	0	1	94	1	80	13	13	0.362	H007
+bounded	strawberry	plantain_short	1	1	94	1	2	2	2	1.0	H007
+bounded	plantain_short	strawberry	0	94	1	0	80	80	10	0.3	
+bounded	plantain_short	strawberry	1	94	1	0	2	2	0	0.0	
+row	lily	strawberry	0	165	10	3	210	19	60	0.676	H004 H015 H090
+row	lily	strawberry	1	165	10	3	6	1	4	1.333	H004 H015 H090
+row	strawberry	lily	0	10	165	2	210	33	60	0.676	H004 H035
+row	strawberry	lily	1	10	165	2	6	2	4	1.167	H004 H035
+row	lily_pref	strawberry	0	69	10	2	432	36	86	0.356	H004 H090
+row	lily_pref	strawberry	1	69	10	2	0	0	0		H004 H090
+row	strawberry	lily_pref	0	10	69	2	432	38	81	0.384	H004 H035
+row	strawberry	lily_pref	1	10	69	2	0	0	0		H004 H035
+row	strawberry	plantain	0	10	13	0	240	240	78	1.154	
+row	strawberry	plantain	1	10	13	0	26	26	5	0.231	
+row	plantain	strawberry	0	13	10	0	240	240	78	1.154	
+row	plantain	strawberry	1	13	10	0	26	26	6	0.269	
+row	strawberry	plantain_short	0	10	160	3	80	19	32	2.35	183-9 H007 H070
+row	strawberry	plantain_short	1	10	160	3	12	7	12	2.833	183-9 H007 H070
+row	plantain_short	strawberry	0	160	10	5	80	11	31	2.038	183-9 194-15 H004 H015 H090
+row	plantain_short	strawberry	1	160	10	5	12	0	9	1.417	183-9 194-15 H004 H015 H090

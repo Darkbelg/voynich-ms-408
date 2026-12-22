@@ -1,0 +1,11 @@
+sample	sites	pairs	changed	expected	p
+indexed	95	18	1	5.1214	0.0134274
+both clear	27	3	0	1.0667	0.2
+left clear	66	6	0	1.9714	0.0571429
+right clear	35	7	0	1.6	0.0933333
+either clear	74	10	0	3.6976	0.0075802
+all adjacent	308	146	35	48.7316	0.0100647
+outside indexed	213	72	19	21.8269	0.2593829
+without internal division	172	47	10	16.6177	0.0306394
+internal division	136	40	10	10.682	0.470833
+longer indexed groups	77	13	5	6.1048	0.3197279

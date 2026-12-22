@@ -1,0 +1,47 @@
+{
+  "scan":"3", "line":3, "strip":[455,530,2590,923],
+  "question":{
+    "title":"Does the long tail of 147 belong with Group 75?",
+    "prompt":"Like 77 and 98, 147 sits just before two tall strokes. Its tail sweeps farther left, as in 66.",
+    "compare":[77,98,147,66,67],
+    "targets":[147],
+    "choices":[["With Group 75",["Group 75"]],["Separate group",["Group 147"]],["Hold aside",["Held aside"]]]
+  },
+  "forms":[
+    [138,1,[502,681,613,745],"Group 63","Broad pale arc above a faint single foot, like 106 at the start of the row above."],
+    [139,2,[611,713,651,768],"Group 75","Small loop with its tail tapering down and left."],
+    [140,3,[658,687,789,755],"Group 13","Angled loop, two slants and a dark bent foot. The arc meets the top of the foot and barely extends above the slants."],
+    [141,4,[807,686,877,750],"Marked","Two low bends joined across the top. An open raised arch sits above a small spur on the bar. Compare 123."],
+    [142,4,[874,716,903,747],"Held aside","Small low curl. It is unclear whether it closes or joins the preceding bend."],
+    [143,4,[902,657,966,747],"Group 3","Two pale uprights. The upper right loop is visible. The top approaches ink on the preceding row."],
+    [144,4,[949,714,997,769],"Group 75","Small loop with a descending tail. A speck sits below the loop on the left."],
+    [145,5,[1020,718,1057,740],"Group 87","Tilted low ring with a narrow opening."],
+    [146,5,[1058,690,1100,746],"Group 63","Narrow return to an angled foot."],
+    [147,6,[1096,715,1161,779],"","A small loop slopes down on the right, then extends in a long fine curve to the left above the following line. The far end fades."],
+    [148,6,[1153,630,1210,736],"Group 3","Two uprights with a high loop on the right crowd 117 and 118 above. No low crossing visible."],
+    [149,6,[1197,680,1328,745],"Group 13","Low angular loop, two short distinct slants and a bent foot. A shallow arc returns over the slants."],
+    [150,7,[1357,658,1443,737],"Marked","Raised near-loop above two low bends. Whether its fine end reaches the bar is unclear."],
+    [151,7,[1443,701,1476,734],"Group 87","A small tilted oval."],
+    [152,7,[1476,673,1510,734],"Group 64","Pinched upper and lower pockets. Upper outline very faint."],
+    [153,8,[1539,641,1671,725],"Group 4","A low link crosses two uprights. The upper left triangle is clear. Green pigment obscures the right top."],
+    [154,8,[1666,692,1702,720],"Group 87","Tilted closed oval apparently joined to the low bend on its left."],
+    [155,9,[1703,693,1747,728],"Group 57","Angular opening with a heavy projecting right leg."],
+    [156,9,[1735,660,1777,732],"Group 63","A narrow high return to a dark angled foot."],
+    [157,9,[1777,704,1815,761],"Held aside","Low open hook. Traces of a falling line are too faint to follow securely."],
+    [158,10,[1848,641,1963,732],"Group 4","High outer loops. The low link runs across the two stems and fades towards the right."],
+    [159,10,[1960,705,1996,730],"Group 87","Low tilted bowl appears to touch the foot of the following curve. Closure uncertain."],
+    [160,10,[1969,668,2018,732],"Group 63","A long high curve returns to a wide low foot."],
+    [161,11,[2055,680,2090,730],"Group 64","Two clear closed loops pinched at the middle."],
+    [162,12,[2096,699,2136,730],"Group 57","Low angular loop with its right leg projecting."],
+    [163,12,[2132,671,2175,735],"Group 63","A high arc returns to an angular foot beside the low loop."],
+    [164,12,[2175,674,2306,740],"Group 13","Low arch, two separate slants and a bent foot with the wide return meeting it low on the right."],
+    [165,13,[2320,672,2358,739],"Group 63","A faint high curve meets a single open foot."],
+    [166,13,[2354,704,2395,763],"Held aside","Small angular arch. A pale possible tail fades at the margin."]
+  ],
+  "parts":{"140":[[659,720,696,747],[693,723,719,750],[718,725,742,754],[737,687,789,755]],"149":[[1197,706,1246,740],[1244,708,1268,741],[1267,710,1291,743],[1238,680,1328,745]],"164":[[2175,700,2219,736],[2218,709,2244,740],[2243,710,2268,740],[2251,674,2306,740]]},
+  "other":[
+    [[961,751,980,768],"Speck below the low curl of 144"],
+    [[1157,631,1207,656],"Contact with line 2 at the top of 148"],
+    [[2413,707,2491,768],"Traces near the right margin with no secure assignment to this row"]
+  ]
+}

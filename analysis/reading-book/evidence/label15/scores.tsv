@@ -1,0 +1,9 @@
+mode	family	split	n	prefixes	label_hits	line_hits	others
+exact	cup	development	95	9	69	72.0	6
+exact	cup	reserve	29	6	23	21	1
+exact	secondary	development	462	28	143	209.5	197
+exact	secondary	reserve	116	14	26	52.0	54
+pooled	cup	development	105	9	77	81.0	6
+pooled	cup	reserve	32	6	24	23	1
+pooled	secondary	development	480	27	149	214.5	208
+pooled	secondary	reserve	119	13	26	53.5	56

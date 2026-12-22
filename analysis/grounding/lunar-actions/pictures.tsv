@@ -1,0 +1,13 @@
+test	strict	positive	mapped	readable	hits	scans
+bath	0	1	7	6	0	
+bath	0	0	61	61	0	
+bath	1	1	7	4	0	
+bath	1	0	61	56	0	
+grow	0	1	74	74	12	4 6 40 47 61 66 68 77 91 97 98 109
+grow	0	0	8	8	3	34 102 104
+grow	1	1	74	74	2	4 6
+grow	1	0	8	8	1	104
+potion	0	1	43	22	0	
+potion	0	0	137	101	2	161 162
+potion	1	1	43	17	0	
+potion	1	0	137	85	2	161 162

@@ -1,0 +1,2 @@
+# 79 right edge extensions
+Native window x1120–2220 y1250–1540. T6 to T10 refer to heights in 79.tsv. These are extensions and overlapping contacts only, not additional rows. T6 includes tips from above entering the window. T8 has the low bends at the bottom of the named strip and T9 the occupied region immediately beneath, where descending tails are difficult to separate from high ears. T10 captures the lower fine extensions. No additional continuous line below them.

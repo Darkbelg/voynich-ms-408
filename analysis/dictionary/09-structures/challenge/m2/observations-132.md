@@ -1,0 +1,8 @@
+# Raw inspection, scan 132
+
+Current groups on a half-scale overlay, overlapping native-resolution rectangular blocks, then selected TIFF regions without guides. Approximate coordinates unturned.
+
+- At the upper edge the closing and opening boxes G1.28 and G1.1 straddle a low run with a small arch above, short slants and a downward return just below y520. The next group is more widely spaced. G1.9 holds a raised hooked curve with a descending line continuing toward the small oval in M2. A darker mottled vertical spot at its upper right has no similar neighbours.
+- G6.1 cuts a stem rising to two stacked returns. Another two-step stem arches high over G2.20 and G2.1 near x1640 y1010. G3.9 contains an oval alongside twin uprights in G3.1. The upper ends meet leg outlines. G28.1 cuts the lower return of the rightmost curve. Around the adjacent figure's waist G4.1 follows a bent elbow and G9.1 a thigh contour. G10.1 sits on a segment along an extended arm.
+- At left G40.1 is an isolated narrow black fleck west of the brown rim. G22.1 and G23.2 share the top of a pair of tall strokes. G23.1 is at the base of a curved neck contour. G19.1 intersects the left extremity of a looped angular group continuing into G20.1.
+- Below centre several returns lie beyond the lower edges of G1.17, G2.10 and G33.1. G32.1 rests on a pale contour under the shoulder. G31.1 overlaps G39.1 at a chain of loops between legs. G15.1 and G15.2 lie over the same line and contours as G16.1, the last box nearly encloses both. G38.1 contains faint traces in line with G14.1. Both dark groups at the central balance and foot of leaf are covered.

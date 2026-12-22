@@ -1,0 +1,900 @@
+style	mode	source	plant	scope	required	terms
+strict	full	faceMercury	52	caption	H132	G87 G3 G57 G54 G64 G75
+strict	full	faceMercury	52	panel	H132	G87 G3 G57 G54 G64 G75
+strict	full	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+strict	full	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+strict	full	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+strict	full	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+strict	full	121Jupiter	69	panel	F237	G87 G3 G57 G64
+strict	full	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+strict	full	130Sun	32	caption	H053	G87 G4 G87
+strict	full	130Sun	32	panel	H053	G87 G4 G87
+strict	full	130Sun	50	caption	H126	G87 G4 G87
+strict	full	130Sun	50	panel	H126	G87 G4 G87
+strict	full	130Sun	64	panel	F150 F173	G87 G4 G87
+strict	full	130Sun	59	caption	F165	G87 G4 G87
+strict	full	130Sun	59	panel	F165	G87 G4 G87
+strict	index	faceVenus	32	caption	H053	G3 G87 G64
+strict	index	faceVenus	32	panel	H053	G3 G87 G64
+strict	index	faceVenus	48	caption	H103	G3 G87 G64
+strict	index	faceVenus	48	panel	H103	G3 G87 G64
+strict	index	faceVenus	50	caption	H126	G3 G87 G64
+strict	index	faceVenus	50	panel	H126	G3 G87 G64
+strict	index	faceVenus	52	caption	H132	G3 G87 G64
+strict	index	faceVenus	52	panel	H132	G3 G87 G64
+strict	index	faceVenus	59	caption	F165	G3 G87 G64
+strict	index	faceVenus	59	panel	F165	G3 G87 G64
+strict	index	faceMercury	48	caption	H103	G87 G3 G57 G54
+strict	index	faceMercury	48	panel	H103	G87 G3 G57 G54
+strict	index	faceMercury	50	caption	H126	G87 G3 G57 G54
+strict	index	faceMercury	50	panel	H126	G87 G3 G57 G54
+strict	index	faceMercury	52	caption	H132	G87 G3 G57 G54
+strict	index	faceMercury	52	panel	H132	G87 G3 G57 G54
+strict	index	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+strict	index	faceMercury	59	caption	F165	G87 G3 G57 G54
+strict	index	faceMercury	59	panel	F165	G87 G3 G57 G54
+strict	index	faceMercury	69	panel	F237	G87 G3 G57 G54
+strict	index	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+strict	index	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+strict	index	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+strict	index	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+strict	index	121Venus	52	caption	H132	G87 G3 G13.1
+strict	index	121Venus	52	panel	H132	G87 G3 G13.1
+strict	index	121Mercury	50	caption	H126	G87 G7a G2 G87 G64
+strict	index	121Mercury	50	panel	H126	G87 G7a G2 G87 G64
+strict	index	121Jupiter	69	panel	F237	G87 G3 G57 G64
+strict	index	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+strict	index	130Sun	32	caption	H053	G87 G4 G87
+strict	index	130Sun	32	panel	H053	G87 G4 G87
+strict	index	130Sun	50	caption	H126	G87 G4 G87
+strict	index	130Sun	50	panel	H126	G87 G4 G87
+strict	index	130Sun	64	panel	F150 F173	G87 G4 G87
+strict	index	130Sun	59	caption	F165	G87 G4 G87
+strict	index	130Sun	59	panel	F165	G87 G4 G87
+strict	index	130Saturn	2	caption	H004 H040	G87 G63 G13.2
+strict	index	130Saturn	2	panel	H004 H040	G87 G63 G13.2
+strict	index	130Saturn	52	caption	H132	G87 G63 G13.2
+strict	index	130Saturn	52	panel	H132	G87 G63 G13.2
+strict	index	130Saturn	55	panel	F036	G87 G63 G13.2
+strict	index	130Saturn	64	panel	F150 F173	G87 G63 G13.2
+strict	index	130Saturn	59	caption	F165	G87 G63 G13.2
+strict	index	130Saturn	59	panel	F165	G87 G63 G13.2
+strict	index	130Saturn	69	panel	F237	G87 G63 G13.2
+strict	trial	faceVenus	32	caption	H053	G3 G87 G64
+strict	trial	faceVenus	32	panel	H053	G3 G87 G64
+strict	trial	faceVenus	48	caption	H103	G3 G87 G64
+strict	trial	faceVenus	48	panel	H103	G3 G87 G64
+strict	trial	faceVenus	50	caption	H126	G3 G87 G64
+strict	trial	faceVenus	50	panel	H126	G3 G87 G64
+strict	trial	faceVenus	52	caption	H132	G3 G87 G64
+strict	trial	faceVenus	52	panel	H132	G3 G87 G64
+strict	trial	faceVenus	59	caption	F165	G3 G87 G64
+strict	trial	faceVenus	59	panel	F165	G3 G87 G64
+strict	trial	faceMercury	48	caption	H103	G87 G3 G57 G54
+strict	trial	faceMercury	48	panel	H103	G87 G3 G57 G54
+strict	trial	faceMercury	50	caption	H126	G87 G3 G57 G54
+strict	trial	faceMercury	50	panel	H126	G87 G3 G57 G54
+strict	trial	faceMercury	52	caption	H132	G87 G3 G57 G54
+strict	trial	faceMercury	52	panel	H132	G87 G3 G57 G54
+strict	trial	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+strict	trial	faceMercury	59	caption	F165	G87 G3 G57 G54
+strict	trial	faceMercury	59	panel	F165	G87 G3 G57 G54
+strict	trial	faceMercury	69	panel	F237	G87 G3 G57 G54
+strict	trial	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+strict	trial	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+strict	trial	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+strict	trial	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+strict	trial	121Venus	52	caption	H132	G87 G3 G13.1
+strict	trial	121Venus	52	panel	H132	G87 G3 G13.1
+strict	trial	121Mercury	50	caption	H126	G87 G7a G2 G87 G64
+strict	trial	121Mercury	50	panel	H126	G87 G7a G2 G87 G64
+strict	trial	121Jupiter	69	panel	F237	G87 G3 G57 G64
+strict	trial	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+strict	trial	130Sun	32	caption	H053	G87 G4 G87
+strict	trial	130Sun	32	panel	H053	G87 G4 G87
+strict	trial	130Sun	50	caption	H126	G87 G4 G87
+strict	trial	130Sun	50	panel	H126	G87 G4 G87
+strict	trial	130Sun	64	panel	F150 F173	G87 G4 G87
+strict	trial	130Sun	59	caption	F165	G87 G4 G87
+strict	trial	130Sun	59	panel	F165	G87 G4 G87
+strict	trial	130Saturn	2	caption	H004 H040	G87 G63 G13.2
+strict	trial	130Saturn	2	panel	H004 H040	G87 G63 G13.2
+strict	trial	130Saturn	52	caption	H132	G87 G63 G13.2
+strict	trial	130Saturn	52	panel	H132	G87 G63 G13.2
+strict	trial	130Saturn	55	panel	F036	G87 G63 G13.2
+strict	trial	130Saturn	64	panel	F150 F173	G87 G63 G13.2
+strict	trial	130Saturn	59	caption	F165	G87 G63 G13.2
+strict	trial	130Saturn	59	panel	F165	G87 G63 G13.2
+strict	trial	130Saturn	69	panel	F237	G87 G63 G13.2
+strict	start	faceSaturn	2	caption	H004 H040	G1 G87 G3 G87
+strict	start	faceSaturn	2	panel	H004 H040	G1 G87 G3 G87
+strict	start	faceSaturn	32	caption	H053	G1 G87 G3 G87
+strict	start	faceSaturn	32	panel	H053	G1 G87 G3 G87
+strict	start	faceSaturn	30	caption	H094	G1 G87 G3 G87
+strict	start	faceSaturn	30	panel	H094	G1 G87 G3 G87
+strict	start	faceSaturn	48	caption	H103	G1 G87 G3 G87
+strict	start	faceSaturn	48	panel	H103	G1 G87 G3 G87
+strict	start	faceSaturn	50	caption	H126	G1 G87 G3 G87
+strict	start	faceSaturn	50	panel	H126	G1 G87 G3 G87
+strict	start	faceSaturn	52	caption	H132	G1 G87 G3 G87
+strict	start	faceSaturn	52	panel	H132	G1 G87 G3 G87
+strict	start	faceSaturn	55	panel	F036	G1 G87 G3 G87
+strict	start	faceSaturn	64	panel	F150 F173	G1 G87 G3 G87
+strict	start	faceSaturn	59	caption	F165	G1 G87 G3 G87
+strict	start	faceSaturn	59	panel	F165	G1 G87 G3 G87
+strict	start	face2	52	caption	H132	G64 G2 G87 G64
+strict	start	face2	52	panel	H132	G64 G2 G87 G64
+strict	start	face4	52	caption	H132	G75 G3 G296 G64
+strict	start	face4	52	panel	H132	G75 G3 G296 G64
+strict	start	faceVenus	32	caption	H053	G3 G87 G64 G64
+strict	start	faceVenus	32	panel	H053	G3 G87 G64 G64
+strict	start	faceMercury	48	caption	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+strict	start	faceMercury	48	panel	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+strict	start	faceMercury	50	caption	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+strict	start	faceMercury	50	panel	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+strict	start	faceMercury	52	caption	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+strict	start	faceMercury	52	panel	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+strict	start	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+strict	start	faceMercury	59	caption	F165	G87 G3 G57 G54
+strict	start	faceMercury	59	panel	F165	G87 G3 G57 G54
+strict	start	faceMercury	69	panel	F237	G87 G3 G57 G54
+strict	start	faceSun	32	caption	H053	G2 G87 G64 G57
+strict	start	faceSun	32	panel	H053	G2 G87 G64 G57
+strict	start	faceSun	55	panel	F036	G2 G87 G64 G57
+strict	start	faceMoon	32	caption	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	32	panel	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	30	caption	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	30	panel	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	48	caption	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	48	panel	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	50	caption	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	50	panel	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	52	caption	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	52	panel	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	55	panel	F036	G75 G3 G2 G87|G75 G3 G2 G87 G64
+strict	start	faceMoon	59	caption	F165	G75 G3 G2 G87
+strict	start	faceMoon	59	panel	F165	G75 G3 G2 G87
+strict	start	faceMars	32	caption	H053	G87 G3 G87 G64
+strict	start	faceMars	32	panel	H053	G87 G3 G87 G64
+strict	start	faceMars	48	caption	H103	G87 G3 G87 G64
+strict	start	faceMars	48	panel	H103	G87 G3 G87 G64
+strict	start	faceMars	50	caption	H126	G87 G3 G87 G64
+strict	start	faceMars	50	panel	H126	G87 G3 G87 G64
+strict	start	faceMars	52	caption	H132	G87 G3 G87 G64
+strict	start	faceMars	52	panel	H132	G87 G3 G87 G64
+strict	start	face12	32	caption	H053	G87 G3 G87 G64
+strict	start	face12	32	panel	H053	G87 G3 G87 G64
+strict	start	face12	48	caption	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+strict	start	face12	48	panel	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+strict	start	face12	50	caption	H126	G87 G3 G87 G64
+strict	start	face12	50	panel	H126	G87 G3 G87 G64
+strict	start	face12	52	caption	H132	G87 G3 G87 G64
+strict	start	face12	52	panel	H132	G87 G3 G87 G64
+strict	start	121Venus	52	caption	H132	G87 G3 G13.1 G57
+strict	start	121Venus	52	panel	H132	G87 G3 G13.1 G57
+strict	start	121Mercury	2	caption	H004 H040	G87 G7a G2 G87
+strict	start	121Mercury	2	panel	H004 H040	G87 G7a G2 G87
+strict	start	121Mercury	32	caption	H053	G87 G7a G2 G87
+strict	start	121Mercury	32	panel	H053	G87 G7a G2 G87
+strict	start	121Mercury	50	caption	H126	G87 G7a G2 G87|G87 G7a G2 G87 G64
+strict	start	121Mercury	50	panel	H126	G87 G7a G2 G87|G87 G7a G2 G87 G64
+strict	start	130Mars	52	caption	H132	G75 G7a G57 G63
+strict	start	130Mars	52	panel	H132	G75 G7a G57 G63
+strict	start	130Venus	32	caption	H053	G87 G54 G296 G3
+strict	start	130Venus	32	panel	H053	G87 G54 G296 G3
+strict	start	130Venus	59	caption	F165	G87 G54 G296 G3
+strict	start	130Venus	59	panel	F165	G87 G54 G296 G3
+strict	end	face2	48	caption	H103	G87 G64 G57 G54
+strict	end	face2	48	panel	H103	G87 G64 G57 G54
+strict	end	face2	55	panel	F036	G87 G64 G57 G54
+strict	end	faceMercury	52	caption	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+strict	end	faceMercury	52	panel	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+strict	end	faceMoon	48	caption	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	faceMoon	48	panel	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	faceMoon	50	caption	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	faceMoon	50	panel	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	faceMoon	52	caption	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	faceMoon	52	panel	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	faceMoon	69	panel	F237	G2 G87 G64 G75|G3 G2 G87 G64 G75
+strict	end	face10	48	caption	H103	G87 G3 G57 G54
+strict	end	face10	48	panel	H103	G87 G3 G57 G54
+strict	end	face10	50	caption	H126	G87 G3 G57 G54
+strict	end	face10	50	panel	H126	G87 G3 G57 G54
+strict	end	face10	52	caption	H132	G87 G3 G57 G54
+strict	end	face10	52	panel	H132	G87 G3 G57 G54
+strict	end	face10	64	panel	F150 F173	G87 G3 G57 G54
+strict	end	face10	59	caption	F165	G87 G3 G57 G54
+strict	end	face10	59	panel	F165	G87 G3 G57 G54
+strict	end	face10	69	panel	F237	G87 G3 G57 G54
+strict	end	faceMars	48	caption	H103	G87 G64 G87 G54
+strict	end	faceMars	48	panel	H103	G87 G64 G87 G54
+strict	end	faceMars	55	panel	F036	G87 G64 G87 G54
+strict	end	face12	48	caption	H103	G87 G64 G57 G54
+strict	end	face12	48	panel	H103	G87 G64 G57 G54
+strict	end	face12	55	panel	F036	G87 G64 G57 G54
+strict	end	121Mercury	55	panel	F036	G87 G64 G64 G75
+strict	end	121Saturn	48	caption	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+strict	end	121Saturn	48	panel	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+strict	end	121Saturn	55	panel	F036	G5 G87 G64 G75
+strict	end	121Saturn	59	caption	F165	G5 G87 G64 G75
+strict	end	121Saturn	59	panel	F165	G5 G87 G64 G75
+tips	full	faceMercury	52	caption	H132	G87 G3 G57 G54 G64 G75
+tips	full	faceMercury	52	panel	H132	G87 G3 G57 G54 G64 G75
+tips	full	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+tips	full	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+tips	full	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+tips	full	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+tips	full	121Jupiter	69	panel	F237	G87 G3 G57 G64
+tips	full	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+tips	full	130Sun	32	caption	H053	G87 G4 G87
+tips	full	130Sun	32	panel	H053	G87 G4 G87
+tips	full	130Sun	50	caption	H126	G87 G4 G87
+tips	full	130Sun	50	panel	H126	G87 G4 G87
+tips	full	130Sun	64	panel	F150 F173	G87 G4 G87
+tips	full	130Sun	59	caption	F165	G87 G4 G87
+tips	full	130Sun	59	panel	F165	G87 G4 G87
+tips	index	faceVenus	32	caption	H053	G3 G87 G64
+tips	index	faceVenus	32	panel	H053	G3 G87 G64
+tips	index	faceVenus	48	caption	H103	G3 G87 G64
+tips	index	faceVenus	48	panel	H103	G3 G87 G64
+tips	index	faceVenus	50	caption	H126	G3 G87 G64
+tips	index	faceVenus	50	panel	H126	G3 G87 G64
+tips	index	faceVenus	52	caption	H132	G3 G87 G64
+tips	index	faceVenus	52	panel	H132	G3 G87 G64
+tips	index	faceVenus	59	caption	F165	G3 G87 G64
+tips	index	faceVenus	59	panel	F165	G3 G87 G64
+tips	index	faceMercury	48	caption	H103	G87 G3 G57 G54
+tips	index	faceMercury	48	panel	H103	G87 G3 G57 G54
+tips	index	faceMercury	50	caption	H126	G87 G3 G57 G54
+tips	index	faceMercury	50	panel	H126	G87 G3 G57 G54
+tips	index	faceMercury	52	caption	H132	G87 G3 G57 G54
+tips	index	faceMercury	52	panel	H132	G87 G3 G57 G54
+tips	index	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+tips	index	faceMercury	59	caption	F165	G87 G3 G57 G54
+tips	index	faceMercury	59	panel	F165	G87 G3 G57 G54
+tips	index	faceMercury	69	panel	F237	G87 G3 G57 G54
+tips	index	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+tips	index	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+tips	index	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+tips	index	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+tips	index	121Venus	52	caption	H132	G87 G3 G13.1
+tips	index	121Venus	52	panel	H132	G87 G3 G13.1
+tips	index	121Mercury	50	caption	H126	G87 G7a G2 G87 G64
+tips	index	121Mercury	50	panel	H126	G87 G7a G2 G87 G64
+tips	index	121Jupiter	69	panel	F237	G87 G3 G57 G64
+tips	index	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+tips	index	130Sun	32	caption	H053	G87 G4 G87
+tips	index	130Sun	32	panel	H053	G87 G4 G87
+tips	index	130Sun	50	caption	H126	G87 G4 G87
+tips	index	130Sun	50	panel	H126	G87 G4 G87
+tips	index	130Sun	64	panel	F150 F173	G87 G4 G87
+tips	index	130Sun	59	caption	F165	G87 G4 G87
+tips	index	130Sun	59	panel	F165	G87 G4 G87
+tips	index	130Saturn	2	caption	H004 H040	G87 G63 G13.2
+tips	index	130Saturn	2	panel	H004 H040	G87 G63 G13.2
+tips	index	130Saturn	52	caption	H132	G87 G63 G13.2
+tips	index	130Saturn	52	panel	H132	G87 G63 G13.2
+tips	index	130Saturn	55	panel	F036	G87 G63 G13.2
+tips	index	130Saturn	64	panel	F150 F173	G87 G63 G13.2
+tips	index	130Saturn	59	caption	F165	G87 G63 G13.2
+tips	index	130Saturn	59	panel	F165	G87 G63 G13.2
+tips	index	130Saturn	69	panel	F237	G87 G63 G13.2
+tips	trial	faceVenus	32	caption	H053	G3 G87 G64
+tips	trial	faceVenus	32	panel	H053	G3 G87 G64
+tips	trial	faceVenus	48	caption	H103	G3 G87 G64
+tips	trial	faceVenus	48	panel	H103	G3 G87 G64
+tips	trial	faceVenus	50	caption	H126	G3 G87 G64
+tips	trial	faceVenus	50	panel	H126	G3 G87 G64
+tips	trial	faceVenus	52	caption	H132	G3 G87 G64
+tips	trial	faceVenus	52	panel	H132	G3 G87 G64
+tips	trial	faceVenus	59	caption	F165	G3 G87 G64
+tips	trial	faceVenus	59	panel	F165	G3 G87 G64
+tips	trial	faceMercury	48	caption	H103	G87 G3 G57 G54
+tips	trial	faceMercury	48	panel	H103	G87 G3 G57 G54
+tips	trial	faceMercury	50	caption	H126	G87 G3 G57 G54
+tips	trial	faceMercury	50	panel	H126	G87 G3 G57 G54
+tips	trial	faceMercury	52	caption	H132	G87 G3 G57 G54
+tips	trial	faceMercury	52	panel	H132	G87 G3 G57 G54
+tips	trial	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+tips	trial	faceMercury	59	caption	F165	G87 G3 G57 G54
+tips	trial	faceMercury	59	panel	F165	G87 G3 G57 G54
+tips	trial	faceMercury	69	panel	F237	G87 G3 G57 G54
+tips	trial	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+tips	trial	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+tips	trial	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+tips	trial	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+tips	trial	121Venus	52	caption	H132	G87 G3 G13.1
+tips	trial	121Venus	52	panel	H132	G87 G3 G13.1
+tips	trial	121Mercury	50	caption	H126	G87 G7a G2 G87 G64
+tips	trial	121Mercury	50	panel	H126	G87 G7a G2 G87 G64
+tips	trial	121Jupiter	69	panel	F237	G87 G3 G57 G64
+tips	trial	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+tips	trial	130Sun	32	caption	H053	G87 G4 G87
+tips	trial	130Sun	32	panel	H053	G87 G4 G87
+tips	trial	130Sun	50	caption	H126	G87 G4 G87
+tips	trial	130Sun	50	panel	H126	G87 G4 G87
+tips	trial	130Sun	64	panel	F150 F173	G87 G4 G87
+tips	trial	130Sun	59	caption	F165	G87 G4 G87
+tips	trial	130Sun	59	panel	F165	G87 G4 G87
+tips	trial	130Saturn	2	caption	H004 H040	G87 G63 G13.2
+tips	trial	130Saturn	2	panel	H004 H040	G87 G63 G13.2
+tips	trial	130Saturn	52	caption	H132	G87 G63 G13.2
+tips	trial	130Saturn	52	panel	H132	G87 G63 G13.2
+tips	trial	130Saturn	55	panel	F036	G87 G63 G13.2
+tips	trial	130Saturn	64	panel	F150 F173	G87 G63 G13.2
+tips	trial	130Saturn	59	caption	F165	G87 G63 G13.2
+tips	trial	130Saturn	59	panel	F165	G87 G63 G13.2
+tips	trial	130Saturn	69	panel	F237	G87 G63 G13.2
+tips	start	faceSaturn	2	caption	H004 H040	G1 G87 G3 G87
+tips	start	faceSaturn	2	panel	H004 H040	G1 G87 G3 G87
+tips	start	faceSaturn	32	caption	H053	G1 G87 G3 G87
+tips	start	faceSaturn	32	panel	H053	G1 G87 G3 G87
+tips	start	faceSaturn	30	caption	H094	G1 G87 G3 G87
+tips	start	faceSaturn	30	panel	H094	G1 G87 G3 G87
+tips	start	faceSaturn	48	caption	H103	G1 G87 G3 G87
+tips	start	faceSaturn	48	panel	H103	G1 G87 G3 G87
+tips	start	faceSaturn	50	caption	H126	G1 G87 G3 G87
+tips	start	faceSaturn	50	panel	H126	G1 G87 G3 G87
+tips	start	faceSaturn	52	caption	H132	G1 G87 G3 G87
+tips	start	faceSaturn	52	panel	H132	G1 G87 G3 G87
+tips	start	faceSaturn	55	panel	F036	G1 G87 G3 G87
+tips	start	faceSaturn	64	panel	F150 F173	G1 G87 G3 G87
+tips	start	faceSaturn	59	caption	F165	G1 G87 G3 G87
+tips	start	faceSaturn	59	panel	F165	G1 G87 G3 G87
+tips	start	face2	52	caption	H132	G64 G2 G87 G64
+tips	start	face2	52	panel	H132	G64 G2 G87 G64
+tips	start	face4	52	caption	H132	G75 G3 G296 G64
+tips	start	face4	52	panel	H132	G75 G3 G296 G64
+tips	start	faceVenus	32	caption	H053	G3 G87 G64 G64
+tips	start	faceVenus	32	panel	H053	G3 G87 G64 G64
+tips	start	faceMercury	48	caption	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+tips	start	faceMercury	48	panel	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+tips	start	faceMercury	50	caption	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+tips	start	faceMercury	50	panel	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+tips	start	faceMercury	52	caption	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+tips	start	faceMercury	52	panel	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+tips	start	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+tips	start	faceMercury	59	caption	F165	G87 G3 G57 G54
+tips	start	faceMercury	59	panel	F165	G87 G3 G57 G54
+tips	start	faceMercury	69	panel	F237	G87 G3 G57 G54
+tips	start	faceSun	32	caption	H053	G2 G87 G64 G57
+tips	start	faceSun	32	panel	H053	G2 G87 G64 G57
+tips	start	faceSun	55	panel	F036	G2 G87 G64 G57
+tips	start	faceMoon	32	caption	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	32	panel	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	30	caption	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	30	panel	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	48	caption	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	48	panel	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	50	caption	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	50	panel	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	52	caption	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	52	panel	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	55	panel	F036	G75 G3 G2 G87|G75 G3 G2 G87 G64
+tips	start	faceMoon	59	caption	F165	G75 G3 G2 G87
+tips	start	faceMoon	59	panel	F165	G75 G3 G2 G87
+tips	start	faceMars	32	caption	H053	G87 G3 G87 G64
+tips	start	faceMars	32	panel	H053	G87 G3 G87 G64
+tips	start	faceMars	48	caption	H103	G87 G3 G87 G64
+tips	start	faceMars	48	panel	H103	G87 G3 G87 G64
+tips	start	faceMars	50	caption	H126	G87 G3 G87 G64
+tips	start	faceMars	50	panel	H126	G87 G3 G87 G64
+tips	start	faceMars	52	caption	H132	G87 G3 G87 G64
+tips	start	faceMars	52	panel	H132	G87 G3 G87 G64
+tips	start	face12	32	caption	H053	G87 G3 G87 G64
+tips	start	face12	32	panel	H053	G87 G3 G87 G64
+tips	start	face12	48	caption	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+tips	start	face12	48	panel	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+tips	start	face12	50	caption	H126	G87 G3 G87 G64
+tips	start	face12	50	panel	H126	G87 G3 G87 G64
+tips	start	face12	52	caption	H132	G87 G3 G87 G64
+tips	start	face12	52	panel	H132	G87 G3 G87 G64
+tips	start	121Venus	52	caption	H132	G87 G3 G13.1 G57
+tips	start	121Venus	52	panel	H132	G87 G3 G13.1 G57
+tips	start	121Mercury	2	caption	H004 H040	G87 G7a G2 G87
+tips	start	121Mercury	2	panel	H004 H040	G87 G7a G2 G87
+tips	start	121Mercury	32	caption	H053	G87 G7a G2 G87
+tips	start	121Mercury	32	panel	H053	G87 G7a G2 G87
+tips	start	121Mercury	50	caption	H126	G87 G7a G2 G87|G87 G7a G2 G87 G64
+tips	start	121Mercury	50	panel	H126	G87 G7a G2 G87|G87 G7a G2 G87 G64
+tips	start	130Mars	52	caption	H132	G75 G7a G57 G63
+tips	start	130Mars	52	panel	H132	G75 G7a G57 G63
+tips	start	130Venus	32	caption	H053	G87 G54 G296 G3
+tips	start	130Venus	32	panel	H053	G87 G54 G296 G3
+tips	start	130Venus	59	caption	F165	G87 G54 G296 G3
+tips	start	130Venus	59	panel	F165	G87 G54 G296 G3
+tips	end	face2	48	caption	H103	G87 G64 G57 G54
+tips	end	face2	48	panel	H103	G87 G64 G57 G54
+tips	end	face2	55	panel	F036	G87 G64 G57 G54
+tips	end	faceMercury	52	caption	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+tips	end	faceMercury	52	panel	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+tips	end	faceMoon	48	caption	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	faceMoon	48	panel	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	faceMoon	50	caption	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	faceMoon	50	panel	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	faceMoon	52	caption	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	faceMoon	52	panel	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	faceMoon	69	panel	F237	G2 G87 G64 G75|G3 G2 G87 G64 G75
+tips	end	face10	48	caption	H103	G87 G3 G57 G54
+tips	end	face10	48	panel	H103	G87 G3 G57 G54
+tips	end	face10	50	caption	H126	G87 G3 G57 G54
+tips	end	face10	50	panel	H126	G87 G3 G57 G54
+tips	end	face10	52	caption	H132	G87 G3 G57 G54
+tips	end	face10	52	panel	H132	G87 G3 G57 G54
+tips	end	face10	64	panel	F150 F173	G87 G3 G57 G54
+tips	end	face10	59	caption	F165	G87 G3 G57 G54
+tips	end	face10	59	panel	F165	G87 G3 G57 G54
+tips	end	face10	69	panel	F237	G87 G3 G57 G54
+tips	end	faceMars	48	caption	H103	G87 G64 G87 G54
+tips	end	faceMars	48	panel	H103	G87 G64 G87 G54
+tips	end	faceMars	55	panel	F036	G87 G64 G87 G54
+tips	end	face12	48	caption	H103	G87 G64 G57 G54
+tips	end	face12	48	panel	H103	G87 G64 G57 G54
+tips	end	face12	55	panel	F036	G87 G64 G57 G54
+tips	end	121Mercury	55	panel	F036	G87 G64 G64 G75
+tips	end	121Saturn	48	caption	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+tips	end	121Saturn	48	panel	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+tips	end	121Saturn	55	panel	F036	G5 G87 G64 G75
+tips	end	121Saturn	59	caption	F165	G5 G87 G64 G75
+tips	end	121Saturn	59	panel	F165	G5 G87 G64 G75
+pooled	full	faceMercury	52	caption	H132	G87 G3 G57 G54 G64 G75
+pooled	full	faceMercury	52	panel	H132	G87 G3 G57 G54 G64 G75
+pooled	full	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+pooled	full	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+pooled	full	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+pooled	full	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+pooled	full	121Jupiter	69	panel	F237	G87 G3 G57 G64
+pooled	full	130Mars	69	caption	F237	G75 G7 G57 G63 G75
+pooled	full	130Sun	32	caption	H053	G87 G4 G87
+pooled	full	130Sun	32	panel	H053	G87 G4 G87
+pooled	full	130Sun	50	caption	H126	G87 G4 G87
+pooled	full	130Sun	50	panel	H126	G87 G4 G87
+pooled	full	130Sun	64	panel	F150 F173	G87 G4 G87
+pooled	full	130Sun	59	caption	F165	G87 G4 G87
+pooled	full	130Sun	59	panel	F165	G87 G4 G87
+pooled	index	faceVenus	32	caption	H053	G3 G87 G64
+pooled	index	faceVenus	32	panel	H053	G3 G87 G64
+pooled	index	faceVenus	48	caption	H103	G3 G87 G64
+pooled	index	faceVenus	48	panel	H103	G3 G87 G64
+pooled	index	faceVenus	50	caption	H126	G3 G87 G64
+pooled	index	faceVenus	50	panel	H126	G3 G87 G64
+pooled	index	faceVenus	52	caption	H132	G3 G87 G64
+pooled	index	faceVenus	52	panel	H132	G3 G87 G64
+pooled	index	faceVenus	59	caption	F165	G3 G87 G64
+pooled	index	faceVenus	59	panel	F165	G3 G87 G64
+pooled	index	faceMercury	48	caption	H103	G87 G3 G57 G54
+pooled	index	faceMercury	48	panel	H103	G87 G3 G57 G54
+pooled	index	faceMercury	50	caption	H126	G87 G3 G57 G54
+pooled	index	faceMercury	50	panel	H126	G87 G3 G57 G54
+pooled	index	faceMercury	52	caption	H132	G87 G3 G57 G54
+pooled	index	faceMercury	52	panel	H132	G87 G3 G57 G54
+pooled	index	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+pooled	index	faceMercury	59	caption	F165	G87 G3 G57 G54
+pooled	index	faceMercury	59	panel	F165	G87 G3 G57 G54
+pooled	index	faceMercury	69	panel	F237	G87 G3 G57 G54
+pooled	index	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+pooled	index	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+pooled	index	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+pooled	index	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+pooled	index	121Venus	32	caption	H053	G87 G3 G13
+pooled	index	121Venus	32	panel	H053	G87 G3 G13
+pooled	index	121Venus	30	caption	H094	G87 G3 G13
+pooled	index	121Venus	30	panel	H094	G87 G3 G13
+pooled	index	121Venus	48	caption	H103	G87 G3 G13
+pooled	index	121Venus	48	panel	H103	G87 G3 G13
+pooled	index	121Venus	52	caption	H132	G87 G3 G13
+pooled	index	121Venus	52	panel	H132	G87 G3 G13
+pooled	index	121Venus	59	caption	F165	G87 G3 G13
+pooled	index	121Venus	59	panel	F165	G87 G3 G13
+pooled	index	121Mercury	50	caption	H126	G87 G7 G2 G87 G64
+pooled	index	121Mercury	50	panel	H126	G87 G7 G2 G87 G64
+pooled	index	121Jupiter	69	panel	F237	G87 G3 G57 G64
+pooled	index	130Mars	69	caption	F237	G75 G7 G57 G63 G75
+pooled	index	130Sun	32	caption	H053	G87 G4 G87
+pooled	index	130Sun	32	panel	H053	G87 G4 G87
+pooled	index	130Sun	50	caption	H126	G87 G4 G87
+pooled	index	130Sun	50	panel	H126	G87 G4 G87
+pooled	index	130Sun	64	panel	F150 F173	G87 G4 G87
+pooled	index	130Sun	59	caption	F165	G87 G4 G87
+pooled	index	130Sun	59	panel	F165	G87 G4 G87
+pooled	index	130Saturn	2	caption	H004 H040	G87 G63 G13
+pooled	index	130Saturn	2	panel	H004 H040	G87 G63 G13
+pooled	index	130Saturn	52	caption	H132	G87 G63 G13
+pooled	index	130Saturn	52	panel	H132	G87 G63 G13
+pooled	index	130Saturn	55	panel	F036	G87 G63 G13
+pooled	index	130Saturn	64	panel	F150 F173	G87 G63 G13
+pooled	index	130Saturn	59	caption	F165	G87 G63 G13
+pooled	index	130Saturn	59	panel	F165	G87 G63 G13
+pooled	index	130Saturn	69	panel	F237	G87 G63 G13
+pooled	trial	faceVenus	32	caption	H053	G3 G87 G64
+pooled	trial	faceVenus	32	panel	H053	G3 G87 G64
+pooled	trial	faceVenus	48	caption	H103	G3 G87 G64
+pooled	trial	faceVenus	48	panel	H103	G3 G87 G64
+pooled	trial	faceVenus	50	caption	H126	G3 G87 G64
+pooled	trial	faceVenus	50	panel	H126	G3 G87 G64
+pooled	trial	faceVenus	52	caption	H132	G3 G87 G64
+pooled	trial	faceVenus	52	panel	H132	G3 G87 G64
+pooled	trial	faceVenus	59	caption	F165	G3 G87 G64
+pooled	trial	faceVenus	59	panel	F165	G3 G87 G64
+pooled	trial	faceMercury	48	caption	H103	G87 G3 G57 G54
+pooled	trial	faceMercury	48	panel	H103	G87 G3 G57 G54
+pooled	trial	faceMercury	50	caption	H126	G87 G3 G57 G54
+pooled	trial	faceMercury	50	panel	H126	G87 G3 G57 G54
+pooled	trial	faceMercury	52	caption	H132	G87 G3 G57 G54
+pooled	trial	faceMercury	52	panel	H132	G87 G3 G57 G54
+pooled	trial	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+pooled	trial	faceMercury	59	caption	F165	G87 G3 G57 G54
+pooled	trial	faceMercury	59	panel	F165	G87 G3 G57 G54
+pooled	trial	faceMercury	69	panel	F237	G87 G3 G57 G54
+pooled	trial	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+pooled	trial	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+pooled	trial	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+pooled	trial	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+pooled	trial	121Venus	32	caption	H053	G87 G3 G13
+pooled	trial	121Venus	32	panel	H053	G87 G3 G13
+pooled	trial	121Venus	30	caption	H094	G87 G3 G13
+pooled	trial	121Venus	30	panel	H094	G87 G3 G13
+pooled	trial	121Venus	48	caption	H103	G87 G3 G13
+pooled	trial	121Venus	48	panel	H103	G87 G3 G13
+pooled	trial	121Venus	52	caption	H132	G87 G3 G13
+pooled	trial	121Venus	52	panel	H132	G87 G3 G13
+pooled	trial	121Venus	59	caption	F165	G87 G3 G13
+pooled	trial	121Venus	59	panel	F165	G87 G3 G13
+pooled	trial	121Mercury	50	caption	H126	G87 G7 G2 G87 G64
+pooled	trial	121Mercury	50	panel	H126	G87 G7 G2 G87 G64
+pooled	trial	121Jupiter	69	panel	F237	G87 G3 G57 G64
+pooled	trial	130Mars	69	caption	F237	G75 G7 G57 G63 G75
+pooled	trial	130Sun	32	caption	H053	G87 G4 G87
+pooled	trial	130Sun	32	panel	H053	G87 G4 G87
+pooled	trial	130Sun	50	caption	H126	G87 G4 G87
+pooled	trial	130Sun	50	panel	H126	G87 G4 G87
+pooled	trial	130Sun	64	panel	F150 F173	G87 G4 G87
+pooled	trial	130Sun	59	caption	F165	G87 G4 G87
+pooled	trial	130Sun	59	panel	F165	G87 G4 G87
+pooled	trial	130Saturn	2	caption	H004 H040	G87 G63 G13
+pooled	trial	130Saturn	2	panel	H004 H040	G87 G63 G13
+pooled	trial	130Saturn	52	caption	H132	G87 G63 G13
+pooled	trial	130Saturn	52	panel	H132	G87 G63 G13
+pooled	trial	130Saturn	55	panel	F036	G87 G63 G13
+pooled	trial	130Saturn	64	panel	F150 F173	G87 G63 G13
+pooled	trial	130Saturn	59	caption	F165	G87 G63 G13
+pooled	trial	130Saturn	59	panel	F165	G87 G63 G13
+pooled	trial	130Saturn	69	panel	F237	G87 G63 G13
+pooled	start	faceSaturn	2	caption	H004 H040	G1 G87 G3 G87
+pooled	start	faceSaturn	2	panel	H004 H040	G1 G87 G3 G87
+pooled	start	faceSaturn	32	caption	H053	G1 G87 G3 G87
+pooled	start	faceSaturn	32	panel	H053	G1 G87 G3 G87
+pooled	start	faceSaturn	30	caption	H094	G1 G87 G3 G87
+pooled	start	faceSaturn	30	panel	H094	G1 G87 G3 G87
+pooled	start	faceSaturn	48	caption	H103	G1 G87 G3 G87
+pooled	start	faceSaturn	48	panel	H103	G1 G87 G3 G87
+pooled	start	faceSaturn	50	caption	H126	G1 G87 G3 G87
+pooled	start	faceSaturn	50	panel	H126	G1 G87 G3 G87
+pooled	start	faceSaturn	52	caption	H132	G1 G87 G3 G87
+pooled	start	faceSaturn	52	panel	H132	G1 G87 G3 G87
+pooled	start	faceSaturn	55	panel	F036	G1 G87 G3 G87
+pooled	start	faceSaturn	64	panel	F150 F173	G1 G87 G3 G87
+pooled	start	faceSaturn	59	caption	F165	G1 G87 G3 G87
+pooled	start	faceSaturn	59	panel	F165	G1 G87 G3 G87
+pooled	start	face2	52	caption	H132	G64 G2 G87 G64
+pooled	start	face2	52	panel	H132	G64 G2 G87 G64
+pooled	start	face4	52	caption	H132	G75 G3 G296 G64
+pooled	start	face4	52	panel	H132	G75 G3 G296 G64
+pooled	start	faceVenus	32	caption	H053	G3 G87 G64 G64
+pooled	start	faceVenus	32	panel	H053	G3 G87 G64 G64
+pooled	start	faceMercury	48	caption	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+pooled	start	faceMercury	48	panel	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+pooled	start	faceMercury	50	caption	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+pooled	start	faceMercury	50	panel	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+pooled	start	faceMercury	52	caption	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+pooled	start	faceMercury	52	panel	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+pooled	start	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+pooled	start	faceMercury	59	caption	F165	G87 G3 G57 G54
+pooled	start	faceMercury	59	panel	F165	G87 G3 G57 G54
+pooled	start	faceMercury	69	panel	F237	G87 G3 G57 G54
+pooled	start	faceSun	32	caption	H053	G2 G87 G64 G57
+pooled	start	faceSun	32	panel	H053	G2 G87 G64 G57
+pooled	start	faceSun	55	panel	F036	G2 G87 G64 G57
+pooled	start	faceMoon	32	caption	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	32	panel	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	30	caption	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	30	panel	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	48	caption	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	48	panel	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	50	caption	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	50	panel	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	52	caption	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	52	panel	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	55	panel	F036	G75 G3 G2 G87|G75 G3 G2 G87 G64
+pooled	start	faceMoon	59	caption	F165	G75 G3 G2 G87
+pooled	start	faceMoon	59	panel	F165	G75 G3 G2 G87
+pooled	start	faceMars	32	caption	H053	G87 G3 G87 G64
+pooled	start	faceMars	32	panel	H053	G87 G3 G87 G64
+pooled	start	faceMars	48	caption	H103	G87 G3 G87 G64
+pooled	start	faceMars	48	panel	H103	G87 G3 G87 G64
+pooled	start	faceMars	50	caption	H126	G87 G3 G87 G64
+pooled	start	faceMars	50	panel	H126	G87 G3 G87 G64
+pooled	start	faceMars	52	caption	H132	G87 G3 G87 G64
+pooled	start	faceMars	52	panel	H132	G87 G3 G87 G64
+pooled	start	face12	32	caption	H053	G87 G3 G87 G64
+pooled	start	face12	32	panel	H053	G87 G3 G87 G64
+pooled	start	face12	48	caption	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+pooled	start	face12	48	panel	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+pooled	start	face12	50	caption	H126	G87 G3 G87 G64
+pooled	start	face12	50	panel	H126	G87 G3 G87 G64
+pooled	start	face12	52	caption	H132	G87 G3 G87 G64
+pooled	start	face12	52	panel	H132	G87 G3 G87 G64
+pooled	start	121Venus	52	caption	H132	G87 G3 G13 G57
+pooled	start	121Venus	52	panel	H132	G87 G3 G13 G57
+pooled	start	121Mercury	2	caption	H004 H040	G87 G7 G2 G87
+pooled	start	121Mercury	2	panel	H004 H040	G87 G7 G2 G87
+pooled	start	121Mercury	32	caption	H053	G87 G7 G2 G87
+pooled	start	121Mercury	32	panel	H053	G87 G7 G2 G87
+pooled	start	121Mercury	50	caption	H126	G87 G7 G2 G87|G87 G7 G2 G87 G64
+pooled	start	121Mercury	50	panel	H126	G87 G7 G2 G87|G87 G7 G2 G87 G64
+pooled	start	130Mars	52	caption	H132	G75 G7 G57 G63
+pooled	start	130Mars	52	panel	H132	G75 G7 G57 G63
+pooled	start	130Venus	32	caption	H053	G87 G54 G296 G3
+pooled	start	130Venus	32	panel	H053	G87 G54 G296 G3
+pooled	start	130Venus	59	caption	F165	G87 G54 G296 G3
+pooled	start	130Venus	59	panel	F165	G87 G54 G296 G3
+pooled	end	face2	48	caption	H103	G87 G64 G57 G54
+pooled	end	face2	48	panel	H103	G87 G64 G57 G54
+pooled	end	face2	55	panel	F036	G87 G64 G57 G54
+pooled	end	faceMercury	52	caption	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+pooled	end	faceMercury	52	panel	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+pooled	end	faceMoon	48	caption	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	faceMoon	48	panel	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	faceMoon	50	caption	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	faceMoon	50	panel	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	faceMoon	52	caption	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	faceMoon	52	panel	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	faceMoon	69	panel	F237	G2 G87 G64 G75|G3 G2 G87 G64 G75
+pooled	end	face10	48	caption	H103	G87 G3 G57 G54
+pooled	end	face10	48	panel	H103	G87 G3 G57 G54
+pooled	end	face10	50	caption	H126	G87 G3 G57 G54
+pooled	end	face10	50	panel	H126	G87 G3 G57 G54
+pooled	end	face10	52	caption	H132	G87 G3 G57 G54
+pooled	end	face10	52	panel	H132	G87 G3 G57 G54
+pooled	end	face10	64	panel	F150 F173	G87 G3 G57 G54
+pooled	end	face10	59	caption	F165	G87 G3 G57 G54
+pooled	end	face10	59	panel	F165	G87 G3 G57 G54
+pooled	end	face10	69	panel	F237	G87 G3 G57 G54
+pooled	end	faceMars	48	caption	H103	G87 G64 G87 G54
+pooled	end	faceMars	48	panel	H103	G87 G64 G87 G54
+pooled	end	faceMars	55	panel	F036	G87 G64 G87 G54
+pooled	end	face12	48	caption	H103	G87 G64 G57 G54
+pooled	end	face12	48	panel	H103	G87 G64 G57 G54
+pooled	end	face12	55	panel	F036	G87 G64 G57 G54
+pooled	end	121Mercury	55	panel	F036	G87 G64 G64 G75
+pooled	end	121Saturn	48	caption	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+pooled	end	121Saturn	48	panel	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+pooled	end	121Saturn	55	panel	F036	G5 G87 G64 G75
+pooled	end	121Saturn	59	caption	F165	G5 G87 G64 G75
+pooled	end	121Saturn	59	panel	F165	G5 G87 G64 G75
+expanded	full	faceMercury	52	caption	H132	G87 G3 G57 G54 G64 G75
+expanded	full	faceMercury	52	panel	H132	G87 G3 G57 G54 G64 G75
+expanded	full	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+expanded	full	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+expanded	full	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+expanded	full	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+expanded	full	121Jupiter	69	panel	F237	G87 G3 G57 G64
+expanded	full	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+expanded	full	130Sun	32	caption	H053	G87 G4 G87
+expanded	full	130Sun	32	panel	H053	G87 G4 G87
+expanded	full	130Sun	50	caption	H126	G87 G4 G87
+expanded	full	130Sun	50	panel	H126	G87 G4 G87
+expanded	full	130Sun	64	panel	F150 F173	G87 G4 G87
+expanded	full	130Sun	59	caption	F165	G87 G4 G87
+expanded	full	130Sun	59	panel	F165	G87 G4 G87
+expanded	index	faceVenus	32	caption	H053	G3 G87 G64
+expanded	index	faceVenus	32	panel	H053	G3 G87 G64
+expanded	index	faceVenus	48	caption	H103	G3 G87 G64
+expanded	index	faceVenus	48	panel	H103	G3 G87 G64
+expanded	index	faceVenus	50	caption	H126	G3 G87 G64
+expanded	index	faceVenus	50	panel	H126	G3 G87 G64
+expanded	index	faceVenus	52	caption	H132	G3 G87 G64
+expanded	index	faceVenus	52	panel	H132	G3 G87 G64
+expanded	index	faceVenus	59	caption	F165	G3 G87 G64
+expanded	index	faceVenus	59	panel	F165	G3 G87 G64
+expanded	index	faceMercury	48	caption	H103	G87 G3 G57 G54
+expanded	index	faceMercury	48	panel	H103	G87 G3 G57 G54
+expanded	index	faceMercury	50	caption	H126	G87 G3 G57 G54
+expanded	index	faceMercury	50	panel	H126	G87 G3 G57 G54
+expanded	index	faceMercury	52	caption	H132	G87 G3 G57 G54
+expanded	index	faceMercury	52	panel	H132	G87 G3 G57 G54
+expanded	index	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+expanded	index	faceMercury	59	caption	F165	G87 G3 G57 G54
+expanded	index	faceMercury	59	panel	F165	G87 G3 G57 G54
+expanded	index	faceMercury	69	panel	F237	G87 G3 G57 G54
+expanded	index	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+expanded	index	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+expanded	index	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+expanded	index	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+expanded	index	121Venus	52	caption	H132	G87 G3 G57 G8 G9
+expanded	index	121Venus	52	panel	H132	G87 G3 G57 G8 G9
+expanded	index	121Mercury	50	caption	H126	G87 G7a G2 G87 G64
+expanded	index	121Mercury	50	panel	H126	G87 G7a G2 G87 G64
+expanded	index	121Jupiter	69	panel	F237	G87 G3 G57 G64
+expanded	index	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+expanded	index	130Sun	32	caption	H053	G87 G4 G87
+expanded	index	130Sun	32	panel	H053	G87 G4 G87
+expanded	index	130Sun	50	caption	H126	G87 G4 G87
+expanded	index	130Sun	50	panel	H126	G87 G4 G87
+expanded	index	130Sun	64	panel	F150 F173	G87 G4 G87
+expanded	index	130Sun	59	caption	F165	G87 G4 G87
+expanded	index	130Sun	59	panel	F165	G87 G4 G87
+expanded	index	130Saturn	2	caption	H004 H040	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	2	panel	H004 H040	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	52	caption	H132	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	52	panel	H132	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	55	panel	F036	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	64	panel	F150 F173	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	59	caption	F165	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	59	panel	F165	G87 G63 G57 G8 G8 G9
+expanded	index	130Saturn	69	panel	F237	G87 G63 G57 G8 G8 G9
+expanded	trial	faceVenus	32	caption	H053	G3 G87 G64
+expanded	trial	faceVenus	32	panel	H053	G3 G87 G64
+expanded	trial	faceVenus	48	caption	H103	G3 G87 G64
+expanded	trial	faceVenus	48	panel	H103	G3 G87 G64
+expanded	trial	faceVenus	50	caption	H126	G3 G87 G64
+expanded	trial	faceVenus	50	panel	H126	G3 G87 G64
+expanded	trial	faceVenus	52	caption	H132	G3 G87 G64
+expanded	trial	faceVenus	52	panel	H132	G3 G87 G64
+expanded	trial	faceVenus	59	caption	F165	G3 G87 G64
+expanded	trial	faceVenus	59	panel	F165	G3 G87 G64
+expanded	trial	faceMercury	48	caption	H103	G87 G3 G57 G54
+expanded	trial	faceMercury	48	panel	H103	G87 G3 G57 G54
+expanded	trial	faceMercury	50	caption	H126	G87 G3 G57 G54
+expanded	trial	faceMercury	50	panel	H126	G87 G3 G57 G54
+expanded	trial	faceMercury	52	caption	H132	G87 G3 G57 G54
+expanded	trial	faceMercury	52	panel	H132	G87 G3 G57 G54
+expanded	trial	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+expanded	trial	faceMercury	59	caption	F165	G87 G3 G57 G54
+expanded	trial	faceMercury	59	panel	F165	G87 G3 G57 G54
+expanded	trial	faceMercury	69	panel	F237	G87 G3 G57 G54
+expanded	trial	faceMoon	48	caption	H103	G75 G3 G2 G87 G64 G75
+expanded	trial	faceMoon	48	panel	H103	G75 G3 G2 G87 G64 G75
+expanded	trial	faceMoon	52	caption	H132	G75 G3 G2 G87 G64 G75
+expanded	trial	faceMoon	52	panel	H132	G75 G3 G2 G87 G64 G75
+expanded	trial	121Venus	52	caption	H132	G87 G3 G57 G8 G9
+expanded	trial	121Venus	52	panel	H132	G87 G3 G57 G8 G9
+expanded	trial	121Mercury	50	caption	H126	G87 G7a G2 G87 G64
+expanded	trial	121Mercury	50	panel	H126	G87 G7a G2 G87 G64
+expanded	trial	121Jupiter	69	panel	F237	G87 G3 G57 G64
+expanded	trial	130Mars	69	caption	F237	G75 G7a G57 G63 G75
+expanded	trial	130Sun	32	caption	H053	G87 G4 G87
+expanded	trial	130Sun	32	panel	H053	G87 G4 G87
+expanded	trial	130Sun	50	caption	H126	G87 G4 G87
+expanded	trial	130Sun	50	panel	H126	G87 G4 G87
+expanded	trial	130Sun	64	panel	F150 F173	G87 G4 G87
+expanded	trial	130Sun	59	caption	F165	G87 G4 G87
+expanded	trial	130Sun	59	panel	F165	G87 G4 G87
+expanded	trial	130Saturn	2	caption	H004 H040	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	2	panel	H004 H040	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	52	caption	H132	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	52	panel	H132	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	55	panel	F036	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	64	panel	F150 F173	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	59	caption	F165	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	59	panel	F165	G87 G63 G57 G8 G8 G9
+expanded	trial	130Saturn	69	panel	F237	G87 G63 G57 G8 G8 G9
+expanded	start	faceSaturn	2	caption	H004 H040	G1 G87 G3 G87
+expanded	start	faceSaturn	2	panel	H004 H040	G1 G87 G3 G87
+expanded	start	faceSaturn	32	caption	H053	G1 G87 G3 G87
+expanded	start	faceSaturn	32	panel	H053	G1 G87 G3 G87
+expanded	start	faceSaturn	30	caption	H094	G1 G87 G3 G87
+expanded	start	faceSaturn	30	panel	H094	G1 G87 G3 G87
+expanded	start	faceSaturn	48	caption	H103	G1 G87 G3 G87
+expanded	start	faceSaturn	48	panel	H103	G1 G87 G3 G87
+expanded	start	faceSaturn	50	caption	H126	G1 G87 G3 G87
+expanded	start	faceSaturn	50	panel	H126	G1 G87 G3 G87
+expanded	start	faceSaturn	52	caption	H132	G1 G87 G3 G87
+expanded	start	faceSaturn	52	panel	H132	G1 G87 G3 G87
+expanded	start	faceSaturn	55	panel	F036	G1 G87 G3 G87
+expanded	start	faceSaturn	64	panel	F150 F173	G1 G87 G3 G87
+expanded	start	faceSaturn	59	caption	F165	G1 G87 G3 G87
+expanded	start	faceSaturn	59	panel	F165	G1 G87 G3 G87
+expanded	start	face2	52	caption	H132	G64 G2 G87 G64
+expanded	start	face2	52	panel	H132	G64 G2 G87 G64
+expanded	start	face4	52	caption	H132	G75 G3 G296 G64
+expanded	start	face4	52	panel	H132	G75 G3 G296 G64
+expanded	start	faceVenus	32	caption	H053	G3 G87 G64 G64
+expanded	start	faceVenus	32	panel	H053	G3 G87 G64 G64
+expanded	start	faceMercury	48	caption	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+expanded	start	faceMercury	48	panel	H103	G87 G3 G57 G54|G87 G3 G57 G54 G64
+expanded	start	faceMercury	50	caption	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+expanded	start	faceMercury	50	panel	H126	G87 G3 G57 G54|G87 G3 G57 G54 G64
+expanded	start	faceMercury	52	caption	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+expanded	start	faceMercury	52	panel	H132	G87 G3 G57 G54|G87 G3 G57 G54 G64
+expanded	start	faceMercury	64	panel	F150 F173	G87 G3 G57 G54
+expanded	start	faceMercury	59	caption	F165	G87 G3 G57 G54
+expanded	start	faceMercury	59	panel	F165	G87 G3 G57 G54
+expanded	start	faceMercury	69	panel	F237	G87 G3 G57 G54
+expanded	start	faceSun	32	caption	H053	G2 G87 G64 G57
+expanded	start	faceSun	32	panel	H053	G2 G87 G64 G57
+expanded	start	faceSun	48	caption	H103	G2 G87 G64 G57
+expanded	start	faceSun	48	panel	H103	G2 G87 G64 G57
+expanded	start	faceSun	50	caption	H126	G2 G87 G64 G57
+expanded	start	faceSun	50	panel	H126	G2 G87 G64 G57
+expanded	start	faceSun	55	panel	F036	G2 G87 G64 G57
+expanded	start	faceSun	59	caption	F165	G2 G87 G64 G57
+expanded	start	faceSun	59	panel	F165	G2 G87 G64 G57
+expanded	start	faceSun	69	panel	F237	G2 G87 G64 G57
+expanded	start	faceMoon	32	caption	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	32	panel	H053	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	30	caption	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	30	panel	H094	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	48	caption	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	48	panel	H103	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	50	caption	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	50	panel	H126	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	52	caption	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	52	panel	H132	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	55	panel	F036	G75 G3 G2 G87|G75 G3 G2 G87 G64
+expanded	start	faceMoon	59	caption	F165	G75 G3 G2 G87
+expanded	start	faceMoon	59	panel	F165	G75 G3 G2 G87
+expanded	start	faceMars	32	caption	H053	G87 G3 G87 G64
+expanded	start	faceMars	32	panel	H053	G87 G3 G87 G64
+expanded	start	faceMars	48	caption	H103	G87 G3 G87 G64
+expanded	start	faceMars	48	panel	H103	G87 G3 G87 G64
+expanded	start	faceMars	50	caption	H126	G87 G3 G87 G64
+expanded	start	faceMars	50	panel	H126	G87 G3 G87 G64
+expanded	start	faceMars	52	caption	H132	G87 G3 G87 G64
+expanded	start	faceMars	52	panel	H132	G87 G3 G87 G64
+expanded	start	face12	32	caption	H053	G87 G3 G87 G64
+expanded	start	face12	32	panel	H053	G87 G3 G87 G64
+expanded	start	face12	48	caption	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+expanded	start	face12	48	panel	H103	G87 G3 G87 G64|G87 G3 G87 G64 G57
+expanded	start	face12	50	caption	H126	G87 G3 G87 G64
+expanded	start	face12	50	panel	H126	G87 G3 G87 G64
+expanded	start	face12	52	caption	H132	G87 G3 G87 G64
+expanded	start	face12	52	panel	H132	G87 G3 G87 G64
+expanded	start	121Venus	52	caption	H132	G87 G3 G57 G8 G9 G57
+expanded	start	121Venus	52	panel	H132	G87 G3 G57 G8 G9 G57
+expanded	start	121Mercury	2	caption	H004 H040	G87 G7a G2 G87
+expanded	start	121Mercury	2	panel	H004 H040	G87 G7a G2 G87
+expanded	start	121Mercury	32	caption	H053	G87 G7a G2 G87
+expanded	start	121Mercury	32	panel	H053	G87 G7a G2 G87
+expanded	start	121Mercury	50	caption	H126	G87 G7a G2 G87|G87 G7a G2 G87 G64
+expanded	start	121Mercury	50	panel	H126	G87 G7a G2 G87|G87 G7a G2 G87 G64
+expanded	start	130Mars	52	caption	H132	G75 G7a G57 G63
+expanded	start	130Mars	52	panel	H132	G75 G7a G57 G63
+expanded	start	130Venus	32	caption	H053	G87 G54 G296 G3
+expanded	start	130Venus	32	panel	H053	G87 G54 G296 G3
+expanded	start	130Venus	59	caption	F165	G87 G54 G296 G3
+expanded	start	130Venus	59	panel	F165	G87 G54 G296 G3
+expanded	end	face2	48	caption	H103	G87 G64 G57 G54
+expanded	end	face2	48	panel	H103	G87 G64 G57 G54
+expanded	end	face2	55	panel	F036	G87 G64 G57 G54
+expanded	end	faceMercury	52	caption	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+expanded	end	faceMercury	52	panel	H132	G3 G57 G54 G64 G75|G57 G54 G64 G75
+expanded	end	faceMoon	48	caption	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	faceMoon	48	panel	H103	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	faceMoon	50	caption	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	faceMoon	50	panel	H126	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	faceMoon	52	caption	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	faceMoon	52	panel	H132	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	faceMoon	69	panel	F237	G2 G87 G64 G75|G3 G2 G87 G64 G75
+expanded	end	face10	48	caption	H103	G87 G3 G57 G54
+expanded	end	face10	48	panel	H103	G87 G3 G57 G54
+expanded	end	face10	50	caption	H126	G87 G3 G57 G54
+expanded	end	face10	50	panel	H126	G87 G3 G57 G54
+expanded	end	face10	52	caption	H132	G87 G3 G57 G54
+expanded	end	face10	52	panel	H132	G87 G3 G57 G54
+expanded	end	face10	64	panel	F150 F173	G87 G3 G57 G54
+expanded	end	face10	59	caption	F165	G87 G3 G57 G54
+expanded	end	face10	59	panel	F165	G87 G3 G57 G54
+expanded	end	face10	69	panel	F237	G87 G3 G57 G54
+expanded	end	faceMars	48	caption	H103	G87 G64 G87 G54
+expanded	end	faceMars	48	panel	H103	G87 G64 G87 G54
+expanded	end	faceMars	55	panel	F036	G87 G64 G87 G54
+expanded	end	face12	48	caption	H103	G87 G64 G57 G54
+expanded	end	face12	48	panel	H103	G87 G64 G57 G54
+expanded	end	face12	55	panel	F036	G87 G64 G57 G54
+expanded	end	121Mercury	55	panel	F036	G87 G64 G64 G75
+expanded	end	121Saturn	48	caption	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+expanded	end	121Saturn	48	panel	H103	G5 G87 G64 G75|G64 G5 G87 G64 G75
+expanded	end	121Saturn	55	panel	F036	G5 G87 G64 G75
+expanded	end	121Saturn	59	caption	F165	G5 G87 G64 G75
+expanded	end	121Saturn	59	panel	F165	G5 G87 G64 G75

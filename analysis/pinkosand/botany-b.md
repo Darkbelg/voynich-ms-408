@@ -1,0 +1,29 @@
+# f25r, independent visual reading B
+
+I used the [definitions](../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../dictionary/10-review/visual/reader-guide/key.png) and [variants](../dictionary/10-review/visual/reader-guide/variants.png) from the start. The assigned locations selected the comparisons. I inspected the whole page and the continuous top lines before enlarging details. No other readings or transcriptions informed these observations.
+
+Yale University Library, scan 049, image 1006122, [local ordinary colour TIFF](../../images/049_25r_1006122.tif), [Yale original](https://collections.library.yale.edu/download/tiff/1006122), [index row 50](../../index.csv#L50). Existing copy, original retrieval date unrecorded in index. Verified SHA-256 `9140afae769c19566309a7f7e7e8ff2892c1762bef2365f3b24c06b91e222f0d`. Coordinates are approximate original pixels from upper left. Context x300–2100, y250–900. The first three lines are above the plant. I use location as the identifier pending the separate ink number match. Clusters refer to visible spacings, with no commitment to words.
+
+## Returning bowls
+
+For the three closest groups I count **three short down-right slants between a small left cup and a final scoop**, excluding the scoop’s own heavy start. In each, two slants remain if the first is assigned to the left cup as a G57 leg. The count of visible positions is firmer than that assignment. I see much clearer top joins on line 3 at x1440 and x1800.
+
+| Location | Left and middle | Right end |
+| --- | --- | --- |
+| L1.3, x827–975, y375–435 | G64-like top eye with a very open lower bend, ending up at left near (829,423). The low cup x865–883 seems to touch the first slant low down, with no clear roof. Slants x881–894, 901–917, 925–940. | Scoop begins at x945, rounds right at the base to x969. A thin arc near (974,413) turns back to a curled free tip near (931,387). A pale break of roughly 8–10 px separates the visible rim and arc. Likely G9a, actual continuity unclear. |
+| L1.6, x1311–1438, y383–426 | G64 with both loops apparently closed. Cup x1344–1360, weak or absent upper join to first slant. Slants x1356–1373, 1381–1396, 1398–1413. The middle one is particularly faint, two narrow parallel edges occupying one slant width. I count it provisionally. | More compact scoop from x1416. Its far rim rises at x1436 and the arc returns to about (1410,384). The line is weak in places. Likely G9a. |
+| L3, x1557–1689, y528–574 | The open lower bend under an eye closely matches L1.3. Cup x1588–1603 has a gap above before the first slant. Slants x1605–1620, 1624–1640, 1645–1660. The third is shorter and slightly curved. There is a faint speck under the first. | Scoop from x1663, right rim near x1688 rising to a faint arc with free tip near (1649,537). The descent from the preceding line ends higher up, near (1616,524). |
+
+The last cluster on L3, x1920–2015, y510–549, is the best caution against equating the whole groups. It has a closed lower G64 loop like L1.6, then a short cupped stroke x1947–1965, **only one** intervening clear slant x1970–1984 and a scoop x1989–2015 returning left as far as x1961. The cup is shallow enough to resemble a slant itself. Even counting it that way leaves a shorter run.
+
+Two other L3 groups, x1382–1517 and x1738–1889, have bare G2 pairs followed by an arch with a top link (G57), one free slant (x1473 or x1840) and an open returning bowl. The second bowl has a particularly long flat bottom. On L2 at x1148–1292 a raised arch sits above a paired bar, then a linked pocket, one slant and a hooked foot. There the fine rise meets the **upper side** of a projecting thick foot near x1277, unlike the outer rim of the L3 scoops. I favour G63 there. The hook approaches the descending line from above.
+
+## Where the low bar stops
+
+**L1.4, x1023–1107, y337–445.** A right-opening cup at x1023–1041 has a top bar reaching the first of two tall shafts near (1059,412). I cannot follow the bar across to the second shaft x1071. Both shafts reach independent feet, with a high connection around y355 and a right eye. At x1081–1107 a separate low pocket has a right edge descending and curving left below the feet to about (1090,443). I favour a cup attached to G3 on the left and G75 on the right. A full G4 would need a clearer low crossing and a right cup independent of that descending pocket. The left gap is about 48 px after the preceding arc, the right about 23 px before the next pair. Compare L2 near x985–1075, where the paired bar is on the right of two shafts.
+
+**L3, x865–1110, y533–589.** The ink in this band runs from x878 to x1086. A bare G2 spans x878–934. I see **two additional runs of three low feet each**, first x949–1008 and then x1018–1086. In each run the first two are unbridged cups. A thin high hook meets the upper left side of the third curved foot near (992,570) and (1069,567), respectively. The heavy feet extend right beyond these junctions. The tips return left to about (981,549) and (1059,549). I favour G296 G296 G63 twice, preserving the curved shape of both last feet. I see no independent slants there. A G9 reading would have to explain why each hook leaves the near side of the foot.
+
+The preceding descending pocket reaches x871 around y510 but ends above the group. At body height the preceding ink ends near x830. The gaps after the paired bar and between the runs are about 15 and 10 px, respectively. There are about 35 px before the marked pair at x1121. The next line's high eyes rise under the first run. The hooks above these runs are distinct from those eyes. The two internal gaps could separate smaller groups, especially after G2. I would keep the repeated shapes available for testing with either boundary choice.
+
+These comparisons help distinguish a shorter ending and two kinds of return. They do not establish which strokes are separate signs or yield a reading of the text.

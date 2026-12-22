@@ -1,0 +1,22 @@
+Reader 09. Native coordinates exclusive right and bottom. Spatial order from upper meeting point leftwards then downward then rightward. No fixed start or traversal. Short inside runs inspected top down. Blank gaps unmeasured. Crop names give scan-x-y, full views scan.jpg.
+- 130 71v s1B1 509 565 1071 1182
+- 130 71v s1B2 496 1225 633 1826
+- 130 71v s1BS 619 1207 710 1422
+- 130 71v s1B3 635 1848 1073 2275
+- 130 72r1 s1B1 2712 542 2890 665
+- 130 72r1 s1B2 2371 644 2708 1238
+- 130 72r1 s1B3 2352 1252 2459 1831
+- 130 72r1 s1BS 2428 1291 2509 1547
+- 130 72r1 s1B4 2454 1852 2610 2063
+- 130 72r1 s1B5 2609 2043 2892 2259
+- 130 72r2 s1B1 4319 604 4759 1081
+- 130 72r2 s1B2 4270 1166 4319 1379
+- 130 72r2 s1B3 4265 1405 4348 1768
+- 130 72r2 s1BS 4405 1331 4480 1415
+- 130 72r2 s1B4 4341 1785 4785 2239
+- 130 72r3 s1B1 6039 376 6710 968
+- 130 72r3 s1B2 5981 972 6047 1091
+- 130 72r3 s1B3 6016 1488 6136 1799
+- 130 72r3 s1BS 6175 1519 6259 1664
+- 130 72r3 s1B4 6000 1951 6695 2563
+Scan 130 left limits A → b2L. 71v x1115 y566 to x1073 y2270 via long bare interval by star (675,889) to (610,995) and shadow near y1750. 72r1 x2896 y536 to x2893 y2235, folds x2708–2712 at y660 and x2605–2610 y2050. Hole far inside near x2780 y1350 excluded. 72r2 x4781 y600 to x4789 y2245. Worn vertical region x4280–4350 interrupts near y1081–1166 and y1379–1405, no interpolation. 72r3 x6710 y385 to x6698 y2545. Converging arcs by x6010. s1B2 dubious shared edge x5981–6047, further arcs to left omitted. Blank after (5995,1090) to (6050,1490), star gap below to (6010,1951), s1B4 starts at uncertain boundary. Horizontal crease across lower band y2400. s1BS nearer small writing above is separate. Right arcs beyond A and b2L remain outside this pass.

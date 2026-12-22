@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claim review of the MS 408 illustrations</title><style>:root{--b:#f7f5f0;--i:#22201c;--l:#ddd7ca;--a:#2f5d62;--c:#fff}@media(prefers-color-scheme:dark){:root{--b:#1b1a18;--i:#ece7dc;--l:#3c3933;--a:#8fc1c6;--c:#262421}}body{margin:0 auto;max-width:900px;padding:24px;background:var(--b);color:var(--i);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:var(--a)}table{border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}td,th{border:1px solid var(--l);padding:5px 9px;text-align:left;vertical-align:top;overflow-wrap:normal}img{max-width:100%;height:auto;background:var(--c);border-radius:4px}blockquote{border-left:3px solid var(--l);margin-left:0;padding-left:16px}code{font-size:.88em}h1{line-height:1.2}</style><body><h1 id="claim-review-of-the-ms-408-illustrations">Claim review of the MS 408 illustrations</h1>
+<p>A test of the plant names, object functions, source links and diagram uses that this project had collected. Start with the <a href="REPORT.html">report</a>. Look up a single claim in the <a href="register/index.html">register</a>. The writing of MS 408 was not interpreted.</p>
+<h2 id="what-is-here">What is here</h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="REPORT.html">REPORT.md</a></td>
+<td>Findings</td>
+</tr>
+<tr>
+<td><a href="register/index.html">register/index.html</a></td>
+<td>Every claim with verdict, reasons, rival, counterexample and pictures. Works offline</td>
+</tr>
+<tr>
+<td><a href="register/claims.tsv">register/claims.tsv</a></td>
+<td>The same as a table</td>
+</tr>
+<tr>
+<td><a href="results/working-names.html">results/working-names.md</a></td>
+<td>The 71 working plant names and ranks with flower colour</td>
+</tr>
+<tr>
+<td><a href="colour/README.html">Colour review</a></td>
+<td>Fresh comparisons for the selected plants and 403 labelled controls</td>
+</tr>
+<tr>
+<td><a href="results/dating.html">results/dating.md</a></td>
+<td>Earliest dates for microscopes, tower-shaped spice boxes and theriac jars</td>
+</tr>
+<tr>
+<td><a href="results/corrections.tsv">results/corrections.tsv</a></td>
+<td>Corrections and cautions to earlier project notes</td>
+</tr>
+<tr>
+<td><a href="results/provenance.tsv">results/provenance.tsv</a></td>
+<td>Local path, web address, institution or host, retrieval date and checksum of each source file. Where no retrieval date was recorded the file date is given</td>
+</tr>
+<tr>
+<td><a href="design/PROTOCOL.html">design/</a></td>
+<td>Protocol, plan, objections to the plan, <a href="design/AMENDMENTS.html">amendments</a>, rules for judges and attackers, locks</td>
+</tr>
+<tr>
+<td><code>dossiers/</code></td>
+<td>All records collected for each tested claim</td>
+</tr>
+<tr>
+<td><code>readers/</code>, <code>judges/</code>, <code>challenges/</code></td>
+<td>The untouched answers of every reader, judge and attacker, with their disagreements</td>
+</tr>
+<tr>
+<td><code>packets/</code></td>
+<td>The pictures the readers saw</td>
+</tr>
+<tr>
+<td><code>sources/</code></td>
+<td>Sources downloaded for this review</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-a-verdict-was-reached">How a verdict was reached</h2>
+<ol>
+<li>Claims were collected from the project files, given a number and sorted: 457 to test first, 397 to test next, 588 to account for only.</li>
+<li>Readers who were not told the claim described or compared pictures. Their answers were saved before anyone compared them. Labelled pictures from readable books went through the same tests as controls.</li>
+<li>Plant names and picture pairs were scored by a rule fixed beforehand. Later changes are in the <a href="design/AMENDMENTS.html">amendments</a>, and two names (poppy f6r, vervain f3r) were weakened by questions written after a first look. The other claims went to two judges who worked separately. Where they differed, the less definite verdict stands. Where they were opposed, <em>Still plausible</em> was taken (<a href="results/judge-differences.tsv">list</a>).</li>
+<li>Every <em>Supported</em> and <em>Ruled out</em> verdict was attacked by a separate reviewer, and every <em>Ruled out</em> by two. An objection that held lowered the verdict, usually by one step.</li>
+</ol>
+<p><em>Ruled out</em> needs a necessary feature that is contradicted, with the usual excuses checked. <em>Weakened</em> means an excuse remains. <em>Not tested</em> says nothing against a claim.</p>
+<h2 id="rebuilding">Rebuilding</h2>
+<p>Run from this folder, in this order:</p>
+<pre><code>python3 tools/overrides.py
+python3 tools/final.py
+python3 tools/names_table.py
+python3 tools/provenance.py
+python3 tools/register.py
+python3 tools/report_pictures.py
+uv run -q --with markdown python3 tools/pages.py
+python3 tools/check_register.py
+</code></pre>
+<p>Coordinator decisions are in <code>tools/overrides.py</code>, each with its reason. Do not edit the generated tables by hand.</p>
+<p>Git ignores all JPEG and PDF files in this project, so <code>packets/</code>, the pictures in <code>register/</code> and the page images in <code>sources/</code> exist only on this machine unless they are copied.</p>
+<h2 id="limits">Limits</h2>
+<p>They are listed in <a href="REPORT.html#8-how-far-to-trust-this">section 8 of the report</a>.</p></body></html>

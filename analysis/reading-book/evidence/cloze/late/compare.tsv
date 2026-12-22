@@ -1,0 +1,13 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+187	18700205	187002014	target	?	[G87]	[G87]	tentative match	-
+187	18700205	187002017	control	G64	G64	G64	firm match	1
+187	18700205	187002016	control	G2	G2	G2	firm match	1
+201	20104507	201045022	control	G75	G75	[G75]	tentative match	1
+201	20104409	201044036	target	?	[G87]	[G87]	tentative match	-
+201	20104409	201044037	control	G3	G3a	[G3a]	tentative match	0
+201	20104507	201045021	control	G64	G64	[G64]	tentative match	1
+201	20104507	201045019	control	G2	[G2]	G2	tentative match	1
+201	20104507	201045020	target	?	[G296]	?	different	-
+204	20400105	204001022	control	G1	G1	G1	firm match	1
+204	20400105	204001024	target	?	G3b	[G3b]	tentative match	-
+204	20400105	204001025	control	G75	G75	[G75]	tentative match	1

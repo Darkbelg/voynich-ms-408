@@ -1,0 +1,371 @@
+{
+  "goal": "Detailed reversible visual readings with independent validation. Follow up through final synthesis in this thread. Authorised December 17, 2026.",
+  "modelSelection": {
+    "instanceId": "codex",
+    "model": "gpt-6.3-astra",
+    "options": {
+      "reasoningEffort": "high"
+    }
+  },
+  "teams": [
+    {
+      "number": 1,
+      "title": "MS 408 · 01 · Opening leaves",
+      "folder": "01-opening",
+      "clientRequestId": "ms408-reconstruction-01-20261217",
+      "threadId": "mcp:launch:49ec2e5e2883c9f4de492b3854a76d7b8a9bd9dffcd3606475598dd6625c0d84",
+      "link": "[MS 408 · 01 · Opening leaves](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:49ec2e5e2883c9f4de492b3854a76d7b8a9bd9dffcd3606475598dd6625c0d84)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A49ec2e5e2883c9f4de492b3854a76d7b8a9bd9dffcd3606475598dd6625c0d84:ordinal:1",
+      "developmentRelease": {
+        "manifest": "01-opening/frozen.sha256",
+        "manifestSha256": "72e3f50fc4e656f6bcc9571e8a72f6d36a94b42f7b3065bebdc22a59140c4261",
+        "coverage": "52 development scans. 45 of 50 written surfaces have whole rows or substantial continuations remaining. No complete face certified."
+      },
+      "supplement01": {
+        "folder": "01-opening/supplement-01",
+        "runId": "run:thread:mcp%3Alaunch%3A49ec2e5e2883c9f4de492b3854a76d7b8a9bd9dffcd3606475598dd6625c0d84:ordinal:2",
+        "clientRequestId": "ms408-01-detail-after-v1-20261217",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "01-opening/supplement-01/manifest.sha256",
+        "manifestSha256": "dfc3dea12f62bae11535cb42438f7b76e224fa2d146c0b33a3ece19262b89d22"
+      },
+      "reserveReading": {
+        "folder": "01-opening/post-validation",
+        "clientRequestId": "ms408-post-validation-01-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A49ec2e5e2883c9f4de492b3854a76d7b8a9bd9dffcd3606475598dd6625c0d84:ordinal:3",
+        "delivery": "started",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "01-opening/post-validation/frozen.sha256",
+        "manifestSha256": "cbc13b9d0b970e5f33f0c3ecd8fdbf897380948476ec8325679783da01f2a174",
+        "scans": [
+          7,
+          8,
+          21,
+          22,
+          33,
+          34,
+          59,
+          60
+        ],
+        "readerScanAccounts": 16,
+        "exportRows": 1877
+      }
+    },
+    {
+      "number": 2,
+      "title": "MS 408 · 02 · Plant pages",
+      "folder": "02-plants",
+      "clientRequestId": "ms408-reconstruction-02-20261217",
+      "threadId": "mcp:launch:6a5b53671a210e868d12680b69446e25ddfff19e7a0e353e66944e61bb4e3173",
+      "link": "[MS 408 · 02 · Plant pages](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:6a5b53671a210e868d12680b69446e25ddfff19e7a0e353e66944e61bb4e3173)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A6a5b53671a210e868d12680b69446e25ddfff19e7a0e353e66944e61bb4e3173:ordinal:1",
+      "developmentRelease": {
+        "manifest": "02-plants/frozen.sha256",
+        "manifestSha256": "bfde3b52b171a37ab8d9b959d21fa81883ea6d85b9e95565b6db5259e2f7b936",
+        "coverage": "38 development scans. All known main rows visited. Stroke-level reading partial."
+      },
+      "supplement01": {
+        "folder": "02-plants/supplement-01",
+        "inCommonRelease": false,
+        "clientRequestId": "ms408-02-detail-after-v1-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A6a5b53671a210e868d12680b69446e25ddfff19e7a0e353e66944e61bb4e3173:ordinal:2",
+        "delivery": "started",
+        "status": "completed",
+        "manifest": "02-plants/supplement-01/frozen.sha256",
+        "manifestSha256": "2abf836da70dfe2b8e6815752ac8a0d4f6feadb0ff6b158829b146b74aec72bc"
+      },
+      "reserveReading": {
+        "folder": "02-plants/post-validation",
+        "clientRequestId": "ms408-post-validation-02-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A6a5b53671a210e868d12680b69446e25ddfff19e7a0e353e66944e61bb4e3173:ordinal:3",
+        "delivery": "started",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "02-plants/post-validation/frozen.sha256",
+        "manifestSha256": "42467b313c318fa5bd44637d6ae8fb35cfd32af9297ede09cea432d3c6ec564a",
+        "scans": [
+          69,
+          70,
+          79,
+          80,
+          87,
+          88
+        ],
+        "readerScanAccounts": 12,
+        "exportRows": 1320
+      }
+    },
+    {
+      "number": 3,
+      "title": "MS 408 · 03 · Plants, wheels and zodiac",
+      "folder": "03-wheels",
+      "clientRequestId": "ms408-reconstruction-03-20261217",
+      "threadId": "mcp:launch:6da158b1ed4310806ecb29bd2105f7782e8954ada77f01a47e3f03f3ada69102",
+      "link": "[MS 408 · 03 · Plants, wheels and zodiac](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:6da158b1ed4310806ecb29bd2105f7782e8954ada77f01a47e3f03f3ada69102)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A6da158b1ed4310806ecb29bd2105f7782e8954ada77f01a47e3f03f3ada69102:ordinal:1",
+      "developmentRelease": {
+        "manifest": "03-wheels/frozen.sha256",
+        "manifestSha256": "87d7e2e913652070dbb54346104033b00b31a2db081fab0d6f2d6c728afa6fa4",
+        "coverage": "26 development scans, 38 panels, partial. Fourth pass targeted specific locations with unequal earlier coverage."
+      },
+      "supplement01": {
+        "folder": "03-wheels/supplement-01",
+        "runId": "run:thread:mcp%3Alaunch%3A6da158b1ed4310806ecb29bd2105f7782e8954ada77f01a47e3f03f3ada69102:ordinal:2",
+        "clientRequestId": "ms408-03-detail-after-v1-20261217",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "03-wheels/supplement-01/manifest.sha256",
+        "manifestSha256": "896a66014e1716f4ca9f41b1d1f3337f2e869080f26761be5052f2f6b7c6f5f1"
+      },
+      "reserveReading": {
+        "folder": "03-wheels/post-validation",
+        "clientRequestId": "ms408-post-validation-03-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A6da158b1ed4310806ecb29bd2105f7782e8954ada77f01a47e3f03f3ada69102:ordinal:3",
+        "delivery": "started",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "03-wheels/post-validation/frozen.sha256",
+        "manifestSha256": "5205baf1fc10c203a6d125240a125c5129d80cd05a8a5d2ebaaeee0d6595ba33",
+        "scans": [
+          109,
+          110,
+          111,
+          112
+        ],
+        "readerScanAccounts": 8,
+        "exportRows": 1232
+      }
+    },
+    {
+      "number": 4,
+      "title": "MS 408 · 04 · Figures and foldouts",
+      "folder": "04-foldouts",
+      "clientRequestId": "ms408-reconstruction-04-20261217",
+      "threadId": "mcp:launch:cf8bf7156bf951a515489173cadfd57b4a722d53d560e12c2ec997c0d34c18d2",
+      "link": "[MS 408 · 04 · Figures and foldouts](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:cf8bf7156bf951a515489173cadfd57b4a722d53d560e12c2ec997c0d34c18d2)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3Acf8bf7156bf951a515489173cadfd57b4a722d53d560e12c2ec997c0d34c18d2:ordinal:1",
+      "developmentRelease": {
+        "manifest": "04-foldouts/frozen.sha256",
+        "manifestSha256": "d6a6301778631ad2a078c776df7156abe6ffde57cac3470249b9fca4e40c0f22",
+        "coverage": "partial on all 28 panels"
+      },
+      "supplement01": {
+        "folder": "04-foldouts/supplement-01",
+        "runId": "run:thread:mcp%3Alaunch%3Acf8bf7156bf951a515489173cadfd57b4a722d53d560e12c2ec997c0d34c18d2:ordinal:2",
+        "clientRequestId": "ms408-04-detail-after-v1-20261217",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "04-foldouts/supplement-01/frozen.sha256",
+        "manifestSha256": "cfb5ebf4a1032fa96212d3d099a0aa3224d8f0ac2d56519fe9d472a05eb54f8a"
+      },
+      "reserveReading": {
+        "folder": "04-foldouts/post-validation",
+        "clientRequestId": "ms408-post-validation-04-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3Acf8bf7156bf951a515489173cadfd57b4a722d53d560e12c2ec997c0d34c18d2:ordinal:3",
+        "delivery": "started",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "04-foldouts/post-validation/frozen.sha256",
+        "manifestSha256": "5725fc758741cb2621d542845385d988106fba292d388aec48a8cae574b4a0f8",
+        "scans": [
+          139,
+          140,
+          147,
+          148
+        ],
+        "readerScanAccounts": 8,
+        "exportRows": 3098
+      }
+    },
+    {
+      "number": 5,
+      "title": "MS 408 · 05 · Roots, vessels and labels",
+      "folder": "05-labels",
+      "clientRequestId": "ms408-reconstruction-05-20261217",
+      "threadId": "mcp:launch:09f0f7c5f2a222adceefe656c9a376fc9b1808bd27d9513fffc2f8740ef166e6",
+      "link": "[MS 408 · 05 · Roots, vessels and labels](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:09f0f7c5f2a222adceefe656c9a376fc9b1808bd27d9513fffc2f8740ef166e6)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A09f0f7c5f2a222adceefe656c9a376fc9b1808bd27d9513fffc2f8740ef166e6:ordinal:1",
+      "developmentRelease": {
+        "manifest": "05-labels/frozen.sha256",
+        "manifestSha256": "38d9facd12806e38797d99e419cdfcb4b5a14ee2df60dc263f13a5be692fae06",
+        "coverage": "22 development scans, 32 panels. All partial. Of 3429 observations 3356 are paired-reader records and 73 are the lead's."
+      },
+      "supplement01": {
+        "folder": "05-labels/supplement-01",
+        "runId": "run:thread:mcp%3Alaunch%3A09f0f7c5f2a222adceefe656c9a376fc9b1808bd27d9513fffc2f8740ef166e6:ordinal:2",
+        "clientRequestId": "ms408-05-detail-after-v1-20261217",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "05-labels/supplement-01/frozen.sha256",
+        "manifestSha256": "06afb2e66ef9a03f85547cc08edb6e0315a9679dffbe5d19b75d6e207dd4c8f8"
+      },
+      "reserveReading": {
+        "folder": "05-labels/post-validation",
+        "clientRequestId": "ms408-post-validation-05-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A09f0f7c5f2a222adceefe656c9a376fc9b1808bd27d9513fffc2f8740ef166e6:ordinal:3",
+        "delivery": "started",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "05-labels/post-validation/frozen.sha256",
+        "manifestSha256": "b03d91478085c9474a8aa80e4111c1352d9eebe507f30795276651431359c707",
+        "scans": [
+          173,
+          174
+        ],
+        "readerScanAccounts": 4,
+        "exportRows": 533
+      }
+    },
+    {
+      "number": 6,
+      "title": "MS 408 · 06 · Starred text and end matter",
+      "folder": "06-text",
+      "clientRequestId": "ms408-reconstruction-06-20261217",
+      "threadId": "mcp:launch:f7a0656edfc7d4a1d0ffaf215d9c97a5e3424edbe3faa867c0ecb392e173b077",
+      "link": "[MS 408 · 06 · Starred text and end matter](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:f7a0656edfc7d4a1d0ffaf215d9c97a5e3424edbe3faa867c0ecb392e173b077)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3Af7a0656edfc7d4a1d0ffaf215d9c97a5e3424edbe3faa867c0ecb392e173b077:ordinal:1",
+      "developmentRelease": {
+        "manifest": "06-text/frozen.sha256",
+        "manifestSha256": "42f6853904d419e1021b6103eb651a76d0cba32072317e1683dcd73d038ced03",
+        "coverage": "27 development views surveyed, ten sampled rows per reader on each of 19 dense faces. Partial."
+      },
+      "supplement01": {
+        "folder": "06-text/supplement-01",
+        "runId": "run:thread:mcp%3Alaunch%3Af7a0656edfc7d4a1d0ffaf215d9c97a5e3424edbe3faa867c0ecb392e173b077:ordinal:2",
+        "clientRequestId": "ms408-06-detail-after-v1-20261217",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "06-text/supplement-01/frozen.sha256",
+        "manifestSha256": "d8d1cefdf0f250b0e29b2c693ebee0c62aa605d179ec0f828c24399b7f91e365"
+      },
+      "reserveReading": {
+        "folder": "06-text/post-validation",
+        "clientRequestId": "ms408-post-validation-06-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3Af7a0656edfc7d4a1d0ffaf215d9c97a5e3424edbe3faa867c0ecb392e173b077:ordinal:3",
+        "delivery": "started",
+        "inCommonRelease": false,
+        "status": "completed",
+        "manifest": "06-text/post-validation/frozen.sha256",
+        "manifestSha256": "9f97760d3e39ab3e9d55f843294ceb8cac841e0017d9dd62df404ed7cb2d197f",
+        "scans": [
+          187,
+          188,
+          189,
+          190
+        ],
+        "readerScanAccounts": 8,
+        "exportRows": 3247
+      }
+    },
+    {
+      "number": 7,
+      "title": "MS 408 · 07 · Combinations of shapes",
+      "folder": "07-combinations",
+      "clientRequestId": "ms408-reconstruction-07-20261217",
+      "threadId": "mcp:launch:a49a6b5a9f019ab76e5f34d102a2ca446ba1bb01e342d4d238a7c6c70fd0eb1a",
+      "link": "[MS 408 · 07 · Combinations of shapes](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:a49a6b5a9f019ab76e5f34d102a2ca446ba1bb01e342d4d238a7c6c70fd0eb1a)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3Aa49a6b5a9f019ab76e5f34d102a2ca446ba1bb01e342d4d238a7c6c70fd0eb1a:ordinal:1",
+      "mainAnalysis": {
+        "version": "development-v1",
+        "clientRequestId": "ms408-main-07-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3Aa49a6b5a9f019ab76e5f34d102a2ca446ba1bb01e342d4d238a7c6c70fd0eb1a:ordinal:2",
+        "delivery": "started",
+        "status": "completed",
+        "manifest": "07-combinations/frozen.sha256",
+        "manifestSha256": "76438f93308183ef4d34c099378bb57e011d1c9ce17e1b2bd31daadd8c28c91c"
+      }
+    },
+    {
+      "number": 8,
+      "title": "MS 408 · 08 · Distant context",
+      "folder": "08-context",
+      "clientRequestId": "ms408-reconstruction-08-20261217",
+      "threadId": "mcp:launch:49719f6ef9b277f84b424afd5002cd4a1f6618f9d36ff455c0a85460a5c67282",
+      "link": "[MS 408 · 08 · Distant context](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:49719f6ef9b277f84b424afd5002cd4a1f6618f9d36ff455c0a85460a5c67282)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A49719f6ef9b277f84b424afd5002cd4a1f6618f9d36ff455c0a85460a5c67282:ordinal:1",
+      "mainAnalysis": {
+        "version": "development-v1",
+        "clientRequestId": "ms408-main-08-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A49719f6ef9b277f84b424afd5002cd4a1f6618f9d36ff455c0a85460a5c67282:ordinal:2",
+        "delivery": "started",
+        "status": "completed",
+        "manifest": "08-context/frozen.sha256",
+        "manifestSha256": "bb30066471d111e0f20c7ea9a346ba52f1151fb16b2660a7559d6a9b7caadfb4"
+      }
+    },
+    {
+      "number": 9,
+      "title": "MS 408 · 09 · Pictures and meaning",
+      "folder": "09-pictures",
+      "clientRequestId": "ms408-reconstruction-09-20261217",
+      "threadId": "mcp:launch:89957eafa8ce72c86400851aa13ed9c9caeaaad647bbaec99ab222875e917e13",
+      "link": "[MS 408 · 09 · Pictures and meaning](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:89957eafa8ce72c86400851aa13ed9c9caeaaad647bbaec99ab222875e917e13)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A89957eafa8ce72c86400851aa13ed9c9caeaaad647bbaec99ab222875e917e13:ordinal:1",
+      "mainAnalysis": {
+        "version": "development-v1",
+        "clientRequestId": "ms408-main-09-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A89957eafa8ce72c86400851aa13ed9c9caeaaad647bbaec99ab222875e917e13:ordinal:2",
+        "delivery": "started",
+        "status": "completed",
+        "manifest": "09-pictures/frozen.sha256",
+        "manifestSha256": "e833a8fef2eb0c4c83741c38254e690360922b1150684d7977fe9695a3f134c6",
+        "decision": "No eligible prediction. No reserve use."
+      }
+    },
+    {
+      "number": 10,
+      "title": "MS 408 · 10 · Independent validation",
+      "folder": "10-checks",
+      "clientRequestId": "ms408-reconstruction-10-20261217",
+      "threadId": "mcp:launch:40fb5a39b567768fea27d37b88576dc23a4feea9f2911607b3a485a653b4c6c5",
+      "link": "[MS 408 · 10 · Independent validation](t3-thread://v2/207a2417-6525-4903-a033-ef8343c2590e/mcp:launch:40fb5a39b567768fea27d37b88576dc23a4feea9f2911607b3a485a653b4c6c5)",
+      "initialRunId": "run:thread:mcp%3Alaunch%3A40fb5a39b567768fea27d37b88576dc23a4feea9f2911607b3a485a653b4c6c5:ordinal:1",
+      "coverageAudit": {
+        "version": "development-v1",
+        "clientRequestId": "ms408-coverage-10-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A40fb5a39b567768fea27d37b88576dc23a4feea9f2911607b3a485a653b4c6c5:ordinal:2",
+        "delivery": "started",
+        "status": "completed",
+        "manifest": "10-checks/coverage-v1/audit.sha256",
+        "manifestSha256": "ba2103f3e9e5c24e55171b15e43d3bae8bcad73b14c3cb91a62bb207cb86fc6b"
+      },
+      "scoring": {
+        "version": "development-v1",
+        "clientRequestId": "ms408-score-10-20261217",
+        "runId": "run:thread:mcp%3Alaunch%3A40fb5a39b567768fea27d37b88576dc23a4feea9f2911607b3a485a653b4c6c5:ordinal:3",
+        "delivery": "started",
+        "manifest": "coordination/scoring-v1.sha256",
+        "manifestSha256": "240f4377cdc2229c3e2a8db53f6f637e59b8ad4638b9c85aa3856d69dabf2583",
+        "instructions": "coordination/scoring-instructions.md",
+        "contextStop": {
+          "attestedUTC": "2026-12-17T14:52:09Z",
+          "sha256": "c97a673c043dbdfd63d4843b54c71edf6a5169a5734736cd4444ebbfda0e3a57",
+          "reason": "No independently surveyed vertical limits. Stopped before selecting sites. Development only."
+        },
+        "status": "completed",
+        "release": "10-checks/SCORING-READY.md",
+        "releaseManifest": "10-checks/scoring-final.sha256",
+        "releaseManifestSha256": "b084320ef45a82c08de3c7f80d662c8e33704a24bd292afd6f9910b2bf108f99"
+      }
+    }
+  ],
+  "commonDevelopmentRelease": {
+    "manifest": "coordination/development-v1.sha256",
+    "manifestSha256": "226794b902cd8ea03370f24aa2d45ea15ead70fec81f6eb904f0ac0b3ccfedd0",
+    "instructions": "coordination/development-v1.md",
+    "releaseDate": "2026-12-17"
+  },
+  "postValidation": {
+    "pairs": "coordination/post-validation-pairs.csv",
+    "geometry": "coordination/post-validation-navigation.csv",
+    "inCommonRelease": false,
+    "releaseDate": "2026-12-17",
+    "status": "completed",
+    "scanCount": 28,
+    "readerScanAccounts": 56,
+    "exportRows": 11307
+  },
+  "synthesis": "coordination/interpretation.md"
+}

@@ -1,0 +1,10 @@
+sample	kind	scans	transitions	swaps	macro	pooled
+five_or_more_swaps	wrap	5	173	1633	0.508502	0.496632
+five_or_more_swaps	entry	5	60	259	0.500465	0.496139
+groups	wrap	13	320	2815	0.446041	0.473179
+groups	entry	13	78	271	0.500179	0.49631
+groups	interior	13		13035	0.645534	
+multiple	wrap	13	303	2531	0.439541	0.479257
+multiple	entry	13	75	247	0.499446	0.477733
+within5	wrap	9	263	946	0.486929	0.487844
+within5	entry	9	58	82	0.549722	0.52439

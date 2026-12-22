@@ -1,0 +1,57 @@
+unit	strict	layout	scope	needed	best	codes
+index	1	123	all	30	16	G13.2
+index	1	123	first	10	6	G13.2|G64 G75|G87 G3 G296 G296 G75
+index	1	132	all	30	16	G13.2
+index	1	132	first	10	6	G13.2|G64 G75|G87 G3 G296 G296 G75
+index	1	213	all	30	16	G13.2
+index	1	213	first	10	6	G13.2|G87 G3 G296 G75
+index	1	231	all	30	16	G13.2
+index	1	231	first	10	6	G13.2|G87 G3 G296 G75
+index	1	312	all	30	16	G13.2
+index	1	312	first	10	5	G87 G3 G296 G296 G75
+index	1	321	all	30	16	G13.2
+index	1	321	first	10	5	G87 G3 G296 G296 G75
+index	1	000	all	30	24	G13.2|G57 G54|G87 G3 G296 G296 G75|G87 G3 G296 G75
+index	1	000	first	10	8	G13.2|G57 G54|G87 G3 G296 G296 G75|G87 G3 G296 G75
+index	0	123	all	30	19	G13
+index	0	123	first	10	7	G13
+index	0	132	all	30	19	G13
+index	0	132	first	10	7	G13
+index	0	213	all	30	19	G13
+index	0	213	first	10	7	G13
+index	0	231	all	30	19	G13
+index	0	231	first	10	7	G13
+index	0	312	all	30	19	G13
+index	0	312	first	10	5	G13|G87 G3 G296 G296 G75
+index	0	321	all	30	19	G13
+index	0	321	first	10	5	G13|G87 G3 G296 G296 G75
+index	0	000	all	30	30	G13
+index	0	000	first	10	10	G13
+trial	1	123	all	30	16	G13.2
+trial	1	123	first	10	6	G13.2|G64 G75|G87 G3 G296 G296 G75
+trial	1	132	all	30	16	G13.2
+trial	1	132	first	10	6	G13.2|G64 G75|G87 G3 G296 G296 G75
+trial	1	213	all	30	16	G13.2
+trial	1	213	first	10	6	G13.2|G87 G3 G296 G75
+trial	1	231	all	30	16	G13.2
+trial	1	231	first	10	6	G13.2|G87 G3 G296 G75
+trial	1	312	all	30	16	G13.2
+trial	1	312	first	10	5	G87 G3 G296 G296 G75
+trial	1	321	all	30	16	G13.2
+trial	1	321	first	10	5	G87 G3 G296 G296 G75
+trial	1	000	all	30	24	G13.2|G57 G54|G87 G3 G296 G296 G75|G87 G3 G296 G75
+trial	1	000	first	10	8	G13.2|G57 G54|G87 G3 G296 G296 G75|G87 G3 G296 G75
+trial	0	123	all	30	19	G13
+trial	0	123	first	10	7	G13
+trial	0	132	all	30	19	G13
+trial	0	132	first	10	7	G13
+trial	0	213	all	30	19	G13
+trial	0	213	first	10	7	G13
+trial	0	231	all	30	19	G13
+trial	0	231	first	10	7	G13
+trial	0	312	all	30	19	G13
+trial	0	312	first	10	5	G13|G87 G3 G296 G296 G75
+trial	0	321	all	30	19	G13
+trial	0	321	first	10	5	G13|G87 G3 G296 G296 G75
+trial	0	000	all	30	30	G13
+trial	0	000	first	10	10	G13

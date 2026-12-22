@@ -1,0 +1,257 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MS 408 · Plant geography and medieval access</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#173c36;font:16px/1.53 system-ui,sans-serif}main{max-width:1180px;padding:32px 4%;margin:auto}header{border-top:4px solid #225f55;padding:20px 0 2px}small,.tag{font-weight:650;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#795636}h1,h2{font:normal clamp(38px,5vw,66px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:10px 0}h2{font-size:30px;margin:12px 0}p{margin:7px 0 12px;max-width:86ch}a,summary{color:#176254;text-underline-offset:3px}summary{cursor:pointer;font-weight:600}details{padding:9px 0;border-top:1px solid #c7c7b9}button,input,select{background:#fffef9;color:#18423c;border:1px solid #b9bdb3;border-radius:6px;padding:10px;font:inherit;font-size:14px;min-width:0}button{cursor:pointer}button:hover,button.sel{background:#174d46;color:white}.tools{margin:18px 0 12px;display:flex;flex-wrap:wrap;gap:7px}.tools>*{flex:1 1 auto}.summary{font:21px/1.4 Georgia,serif;padding:10px 0 16px}.grid{display:grid;grid-template-columns:1.95fr 1fr;gap:26px}.bar{display:grid;grid-template-columns:1.6fr 1fr 62px;align-items:center;font-size:14px;gap:7px;padding:5px 0}.bar span{border-bottom:1px dotted #989e90}.bar button{padding:0;text-align:left;background:none;border:none;color:#174d46;border-radius:0;text-decoration:underline;text-decoration-color:#9bb3a7;text-underline-offset:4px}.bar button:hover{color:#a6551a}.bar i{display:block;height:8px;background:#25766b}.bar div{background:#dedfd6}.bar b{text-align:right;font-size:13px;font-variant-numeric:tabular-nums}svg{display:block;width:100%;height:auto;background:#e4eded;border-radius:8px}path[data-loc]{stroke:#f8f6ef;stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer}path[data-loc]:hover,path.active{stroke:#ac541f;stroke-width:2}#tip{min-height:32px;padding:3px 0;font-weight:600}.legend{display:flex;align-items:center;gap:8px;font-size:13px}.legend i{width:160px;height:9px;background:linear-gradient(90deg,#f6edcf,#8cc2a8,#08483f)}.note,footer{font-size:14px;color:#535d53}article{padding:15px 0;border-top:1px solid #c7c7b9;display:grid;grid-template-columns:1fr 1.45fr;gap:20px}article p{margin:4px 0}article b{font-size:18px}article .tag{font-size:11px}#pages{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0}button:disabled{opacity:.5;pointer-events:none}.mini{font-size:13px;margin:6px 0}.selection{color:#78411c;font-weight:600}footer{margin-top:20px;border-top:1px solid #b6b9ab;padding:14px 0}#compare{background:#fffdf6;padding:14px 17px;border-radius:9px;margin:19px 0}#compare b{font-size:17px}.linkline{overflow-wrap:anywhere}
+.maptools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.maptools select{flex:auto;font-weight:600}
+#trade{min-width:0;max-width:100%}
+.trade{pointer-events:none}
+.trade path{fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.trade .land{stroke:#863607}
+.trade path.sea{stroke:#03598c;stroke-dasharray:6 4}
+.trade .casing path{stroke:#fffcf0;stroke-width:4.7;stroke-dasharray:none}
+.trade .stops{fill:#fffdf5;stroke:#252322}
+.trade ellipse{vector-effect:non-scaling-stroke;stroke-width:1.5}
+.trade .labels text{font-family:system-ui,sans-serif;font-weight:650;stroke-width:.26em}
+#tradeKey{font-size:13px;margin:9px 0;line-height:1.5}
+#tradeKey i{display:inline-block;width:25px;border-top:3px solid #863607;vertical-align:middle;margin-right:5px}
+#tradeKey i+ i{border-top:3px dashed #03598c;margin-left:12px}
+#map{background:#dce9ec}#map .realm{stroke:#524532;stroke-width:.9;vector-effect:non-scaling-stroke;cursor:pointer}
+#map .realm:hover,#map .realm.pinned{stroke:#793109;stroke-width:2;fill:#f4c578}
+#map .overlay .realm{fill:transparent;stroke:#342a20;stroke-width:1.15;cursor:crosshair}
+#map .overlay .realm:hover{fill:#fff7d330;stroke-width:2}
+#map .labels{pointer-events:none;fill:#2e271e;stroke:#fff9eb;stroke-linejoin:round;paint-order:stroke;text-anchor:middle;font-family:Georgia,serif}
+#map .labels text{stroke-width:.19em}#map .labels .sea{font-style:italic;fill:#3b6170;stroke:#dce9ec;letter-spacing:.08em}
+#map .labels .leader{stroke:#584832;stroke-width:.9;vector-effect:non-scaling-stroke}
+#tip{font-size:14px}.legend[hidden]{display:none}.legend{margin-top:8px}.legend i{max-width:35%}
+@media(max-width:900px){.grid,article{grid-template-columns:1fr;gap:8px}main{padding:16px}.bar{grid-template-columns:1.8fr 1fr 60px}.tools>*{max-width:100%}article b{font-size:17px}}
+</style></head>
+<body><main><header><small>Beinecke MS 408 &nbsp; / &nbsp; Historical botany</small><h1>Where the plant ranges overlap</h1>
+<p>Southern Europe has the most overlap. The larger drawings give France a narrow lead. Adding the fragments puts Italy first, with France and the northwestern Balkans one taxon behind. Many of the same plants grow in all three areas.</p>
+<p class="note">A regional match describes a plant’s range. It cannot locate the author, the model for an illustration or the place where a manuscript was made.</p></header>
+<details><summary>How the geographic comparison works</summary>
+<p>The default uses the highest visual score for each of the 134 herbal drawings. It keeps both candidates in two exact ties. Repeated taxa count once, even across many folios. Of 115 distinct names, 105 resolve to a mapped species or other accepted taxon. Ten are genus-only comparisons. Named geographic areas use Kew’s botanical boundaries, which can span several countries or separate islands from the mainland. Italy belongs to Southeastern Europe and France to Southwestern Europe in this scheme.</p>
+<p>Each place gets one count for each mapped taxon recorded as native anywhere in it. A region counts the union of its areas. Totals overlap. Introduced, locally extinct and uncertain records are excluded. Cultigens use Kew’s reported origin where available. Over the whole catalogue 298 of 351 names map, including a dandelion group and a hybrid iris. Genus-only names, a moss and a selected cockscomb form are excluded from spatial counts. The map simplifies outlines and omits some tiny islands.</p>
+<p>“Visual leads” removes the historical ordering but retains the original Europe-first candidate pool. “Atlas historical leads” uses the existing first choice before this evidence review. “All candidates” includes lower-ranked alternatives. The threshold is a visual score, independent of evidence for availability. Scores are judgments of resemblance, not probabilities. Choosing a threshold does not promote any lower candidate.</p>
+<p>Large, diverse areas can match more plants. Widespread taxa dominate simple counts. To see the influence of less widespread names, select taxa occurring in at most 12 botanical areas worldwide. This is an exploratory cutoff. None of the counts measures statistical evidence for a place of origin.</p></details>
+<details><summary>What historical availability means</summary><p>The evidence applies to Europe and its Mediterranean connections around the early 1400s. It does not claim presence in a particular village or in the selected map area. “Early evidence” includes earlier records, finds or agricultural texts. Some names in historical texts are modern interpretations. “Century image” records a fifteenth-century depiction, often decades later. “Traded material” supports a route for an ingredient, with no assurance of access to the whole plant. “Range only” gives no dated local observation. The remaining labels flag incomplete names, uncertain forms, distant American parallels and unresolved access.</p>
+<p>For example, flax and broad beans occur in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12881126/">eighth-century southern Italy</a>, even though their native ranges lie elsewhere. Medieval European access to <a href="https://hort.extension.wisc.edu/articles/ginger-zingiber-officinale/">ginger rhizomes</a> is a separate question from whether the artist saw a living plant. Source coverage is uneven. The review does not turn availability into numerical odds.</p></details>
+<div class="tools"><select id="part" aria-label="Drawing set"><option>Herbal</option><option>Fragment</option><option value="both">All drawings</option></select><select id="rank" aria-label="Choice of candidates"><option value="top">Visual leads</option><option value="hist">Atlas historical leads</option><option value="all">All candidates</option></select><select id="cut" aria-label="Visual score"><option value="0">All visual scores</option><option value="60">60% or higher</option><option value="70">70% or higher</option></select><select id="narrow" aria-label="Range restriction"><option value="">All range sizes</option><option value="12">At most 12 areas</option></select><button id="reset">Reset</button></div>
+<div class="summary" id="summary"></div>
+<div class="grid"><section>
+<div class="maptools">
+<select id="layer" aria-label="Map layers"><option value="states">Political borders · c. 1420</option><option value="both">1420 borders + plant ranges</option><option value="plants">Plant ranges only</option></select>
+<select id="zoom" aria-label="Map extent"><option value="europe">European overview</option><option value="italy">Alps and northern Italy</option><option value="world">World</option></select>
+<select id="trade" aria-label="Trade routes"><option value="all">All trade routes</option><option value="land">Overland routes</option><option value="sea">Sea routes</option><option value="off">Hide trade routes</option></select>
+</div>
+<div id="tip" aria-live="polite"></div><svg id="map" aria-describedby="originKey tradeKey" role="img" aria-label="Political boundaries around 1420" preserveAspectRatio="none"></svg>
+<div id="tradeKey"><i></i>Overland <i></i>By sea &nbsp; ○ Selected stops and passes
+<div id="routeNote"></div>
+<div>Selected late medieval corridors. Lines between stops are approximate. No route is known to have carried this manuscript.</div>
+</div>
+<p class="note" id="originKey"><span aria-hidden="true" style="color:#bd143b">●</span> <strong>Possible origin of MS 408</strong> · <a href="https://www.voynich.nu/origin.html">Northern Italy, near the Alps</a>. The dot represents a proposed region. The exact location is unknown.</p>
+<div class="legend" id="legend" hidden>0% <i></i>100% · native range overlap</div>
+<p class="note" id="mapnote"></p>
+<p class="note">The <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria reconstruction</a> uses 1420 as a reference within the parchment’s <a href="https://www.voynich.nu/extra/carbon.html">1404–1438 date range</a>. Boundaries are approximate. Some smaller states are grouped together, and some territories lack coverage. The atlas’s initial plant search favoured European species.</p></section>
+<section><small>Top botanical areas</small><div id="countries"></div><br><small>Top regions</small><div id="regions"></div></section></div>
+<div id="compare"></div>
+<h2 id="list">Historical evidence by plant</h2><p id="place" class="selection"></p>
+<div class="tools"><input type="search" id="q" placeholder="Plant, folio or #fragment" aria-label="Search">
+<select id="type" aria-label="Evidence category"><option value="">All evidence</option></select><button id="remove">Clear place</button></div>
+<div class="note">Search and evidence filters affect this list only. For a particular folio, select its drawing set or “All drawings” above. Select “All candidates” to include alternatives.</div>
+<div id="pages"><button id="prev">Previous</button><button id="next">Next</button><span id="counter"></span></div><div id="records"></div>
+<footer>Trade routes follow <a href="https://mostre.museogalileo.it/framauro/en/historical-context-m/venice-in-the-era-of-fra-mauro/the-trade-routes.html">Museo Galileo’s Venetian itineraries</a>, <a href="https://heiup.uni-heidelberg.de/catalog/view/1284/2206/119497#page=7">Kurt Weissen’s study of merchant transport</a> and <a href="https://www.gutenberg.org/files/70410/70410-h/70410-h.htm">Clive Day’s history of commerce</a>. Individual routes link to additional sources. Lines connect selected places and include lake or river travel on inland corridors. Frequency and access varied with war and season.<br>Historical outlines adapted from <a href="https://doi.org/10.1038/s41597-025-04516-9">Cliopatria</a>, Seshat Global History Databank, Chalstrey, Bennett, Mutch and contributors (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The map projects individual polities recorded for 1420, omits overlapping political unions and relations, and shortens some labels. <br>Govaerts R (ed.). 2026. <a href="https://doi.org/10.34885/egs6-cp24">World Checklist of Vascular Plants</a>, v16, 4 June 2026. Facilitated by the Royal Botanic Gardens, Kew. Accessed 17 December 2026 via the <a href="https://sftp.kew.org/pub/data-repositories/WCVP/">Kew repository</a>. Selected names and distribution records aggregated under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Botanical boundaries adapted from <a href="https://github.com/tdwg/wgsrpd">TDWG WGSRPD Level 3</a>. Manuscript drawings from <a href="https://collections.library.yale.edu/catalog/2002046">Yale University Library</a>. Period image references include <a href="https://www.digitale-sammlungen.de/en/details/bsb00092488">BSB Clm 5905</a>. Rankings, name matching and historical judgments are the atlas analysis.</footer></main>
+<script>
+const borders=@@borders@@;
+const data=@@data@@,areas=@@areas@@,taxa=@@taxa@@,paths=@@paths@@;
+const el=id=>document.getElementById(id), unique=x=>[...new Set(x)], esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'), link=(url,txt)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(txt)+'</a>';
+let selected=[],place='',page=0,pinned="",tot=0,tally={};
+const size=10;
+const pct=n=>tot?Math.round(n*100/tot)+'%':'—';
+const tint=n=>{const t=tot?Math.min(n/tot*2,2):0,a=t<1?[246,237,207]:[140,194,168],b=t<1?[140,194,168]:[8,72,63];return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*(t<1?t:t-1))).join(',')+')'};
+const qualifies=r=>!place||taxa[r.i]?.native.some(c=>areas[c].includes(place));
+const desc=x=>x+' · '+(tally[x]||0)+' of '+tot+' ('+pct(tally[x]||0)+')';
+const extents={
+ europe:['1660 308 480 262',1.33,9,[
+  [1756,333,'Scotland'],[1781,371,'England'],[1770,421,'Brittany',7],[1818,437,'France',11],
+  [1753,501,'Castile'],[1805,491,'Aragon',8],[1713,505,'Portugal',8],[1762,531,'Granada',7],
+  [1909,370,'Holy Roman|Empire',10],[1956,396,'Bohemia',8],[2009,387,'Poland'],
+  [2093,363,'Lithuania'],[2005,434,'Hungary',11],[1979,463,'Bosnia',7],[1956,498,'Naples',8],
+  [2055,455,'Wallachia',7],[2052,482,'Ottoman|Empire'],[1938,429,'Habsburg|lands',7],
+  [1892,447,'Milan',7],[1919,446,'Venice',7],[1925,470,'Papal|States',7],
+  [1849,522,'Mediterranean Sea',8,'sea'],[2101,472,'Black Sea',7,'sea'],[1702,426,'Atlantic',8,'sea']
+ ]],
+ italy:['1832 407 151 91',1.2,3.8,[
+  [1849,431,'Burgundy'],[1847,449,'France',4.6],[1867,449,'Savoy'],[1880,430,'Swiss|Confederation',3.3],
+  [1893,446,'Milan',4.4],[1917,445,'Venice',4.1],[1935,430,'Habsburg lands',4.3],
+  [1917,416,'Bavaria'],[1967,436,'Hungary',4.3],[1973,462,'Bosnia'],[1928,472,'Papal|States'],
+  [1910,463,'Florence',3.3],[1952,489,'Naples',4.4],[1881,465,'Genoa',3.6,[1889,455]],
+  [1951,470,'Adriatic Sea',3.2,'sea'],[1909,489,'Tyrrhenian Sea',3.2,'sea'],[1860,479,'Mediterranean Sea',3.4,'sea']
+ ]],
+ world:['0 50 3600 1510',2.1,0,[]]
+};
+function labels(size,items){
+ const scale=size===9?.84:.68;
+ return '<g class="labels">'+items.map(([x,y,name,f=size,kind])=>{
+  const lines=name.split('|');
+  const lead=Array.isArray(kind)?'<line class="leader" x1="'+x+'" y1="'+y+'" x2="'+kind[0]+'" y2="'+kind[1]+'"/>':'';
+  return lead+lines.map((l,i)=>'<text class="'+(kind==='sea'?'sea':'')+'" transform="translate('+x+' '+(y+f*scale*(.31+(i-(lines.length-1)/2)*1.13))+') scale(1 '+scale+')" font-size="'+f+'">'+l+'</text>').join('')
+ }).join('')+'</g>'
+}
+function mapTip(state,area){
+ const mode=el('layer').value;
+ const info=[state||pinned,area?'Botanical area · '+desc(area):''].filter(Boolean);
+ el('tip').textContent=info.join('  /  ')||(mode==='states'?'Select a territory to see its historical name.':place?desc(place):'Select a botanical area to see its plants.')
+}
+// Schematic waypoints in longitude and latitude. Unnamed points only shape the lines.
+const hubs={
+ Milan:[9.19,45.46],Genoa:[8.93,44.41],Venice:[12.34,45.44],Verona:[10.99,45.44],
+ Basel:[7.59,47.56],Gotthard:[8.56,46.56],Chur:[9.53,46.85],Septimer:[9.64,46.42],
+ Brenner:[11.51,47],Augsburg:[10.9,48.37],Simplon:[8.03,46.25],Martigny:[7.07,46.1],
+ Domodossola:[8.29,46.11],Bruges:[3.39,51.31],Gibraltar:[-5.55,35.97],
+ Candia:[25.14,35.34],Rhodes:[28.22,36.45],Famagusta:[33.94,35.12],Beirut:[35.5,33.9],Alexandria:[29.88,31.2]
+};
+const adriatic=['Venice',[12.68,45.24],[13.17,44.65],[14.5,43.3],[16.6,42.15],[18.5,41.1],[18.94,40.05],[18.97,39.5]];
+const crete=[...adriatic,[19.85,38],[21.4,36.45],[22.75,35.92],[24.25,35.8],'Candia',[26.5,35.63]];
+const atlantic=[[2,39.25],[.5,38.2],[-.6,37.25],[-2.35,36.33],[-4.4,36.22],'Gibraltar',[-6.18,36.05],[-7.45,36.65],[-9.3,36.82],[-10.15,39.3],[-9.95,43.35],[-8.65,44.1],[-5.65,47.7],[-5.55,48.75],[-3.4,49.57],[-1.85,50.02],[.7,50.44],[1.55,50.93],[2.5,51.25],[3.22,51.43],'Bruges'];
+const merchantSource='https://heiup.uni-heidelberg.de/catalog/view/1284/2206/119497#page=7';
+const routes=[
+ ['land','Milan – Basel · Gotthard',['Milan',[9.08,45.81],[8.95,46],[9.02,46.19],[8.97,46.36],[8.61,46.53],'Gotthard',[8.59,46.65],[8.63,46.88],[8.61,47],[8.31,47.05],[8.2,47.48],'Basel'],
+  'A 1371 record describes cloth transport via Basel and Milan. Conflict sometimes closed the Gotthard.',merchantSource],
+ ['land','Milan – Chur · Septimer',['Milan',[9.08,45.81],[9.26,45.99],[9.39,46.16],[9.4,46.32],[9.67,46.39],'Septimer',[9.65,46.47],[9.58,46.66],[9.55,46.73],'Chur'],
+  'The Septimer crossing linked Chiavenna with Chur through Bivio. The route south continued along Lake Como.','https://www.geschichte-bistum-chur.ch/index_htm_files/Das%20Hochstift%20Chur.pdf#page=43'],
+ ['land','Venice – Augsburg · Brenner',['Venice',[11.88,45.41],[11.54,45.55],'Verona',[10.93,45.61],[11.12,46.07],[11.35,46.5],[11.66,46.72],[11.43,46.9],'Brenner',[11.39,47.27],[11.07,47.3],[10.83,47.36],[10.72,47.57],[10.88,48.05],'Augsburg'],
+  'One Venetian corridor ran through Padua and Verona, up the Adige valley and over the Brenner to Innsbruck and southern Germany.','https://www.treccani.it/enciclopedia/i-meccanismi-dei-traffici_%28Storia-di-Venezia%29/'],
+ ['land','Martigny – Domodossola · Simplon',['Martigny',[7.36,46.23],[7.63,46.32],[7.99,46.32],'Simplon',[8.14,46.2],'Domodossola'],
+  'Freight depots lined this crossing. Border conflicts disrupted traffic in the early 1400s.','https://data.geo.admin.ch/ch.astra.ivs-nat/PDF/VS00010000.pdf#page=6'],
+ ['land','Genoa – Milan · Giovi',['Genoa',[8.93,44.55],[8.98,44.71],[8.86,44.9],[9.04,45.02],[9.16,45.18],'Milan'],
+  'The Giovi road carried goods between Genoa and Milan. The cited account describes the corridor later in the fifteenth century.','https://dgagaeta.cultura.gov.it/public/uploads/documents/Saggi/54d9e447a300c.pdf#page=121'],
+ ['sea','Venice – Bruges',[...adriatic,[18.1,38.65],[17.55,37.65],[16.15,37.69],[15.65,38.11],[15.65,38.26],[15.2,38.53],[12,38.58],[9.5,38.45],[7.9,38.5],[4.4,39.05],...atlantic],
+  'Michael of Rhodes sailed to Bruges in 1420. The line ends at Sluis, its seaport. Venetian convoys sailed through Messina and Gibraltar.','https://brunelleschi.imss.fi.it/michaelofrhodes/journey/flanders.html'],
+ ['sea','Genoa – Bruges',['Genoa',[8.62,44.06],[7.98,43.38],[5.3,41.15],[3.85,40.33],[2.3,39.83],...atlantic],
+  'Genoese galleys rounded Iberia to reach Flanders. The line shows the general sea passage to Sluis.',merchantSource],
+ ['sea','Venice – Alexandria',[...crete,[27.13,34.4],'Alexandria'],
+  'Michael of Rhodes sailed to Alexandria in 1423 and 1433. Ships called at Crete and sometimes Rhodes.','https://brunelleschi.imss.fi.it/michaelofrhodes/journey/alexandria.html'],
+ ['sea','Venice – Beirut',[...crete,[27.68,36.04],'Rhodes',[29.72,35.66],[32.25,34.33],[33.97,34.43],[34.24,34.97],'Famagusta',[34.65,34.74],'Beirut'],
+  'Venetian galleys called at Candia on Crete, Rhodes and Famagusta on the way to Beirut.','https://brunelleschi.imss.fi.it/michaelofrhodes/journey/beirut.html']
+];
+routes.forEach((r,i)=>el('trade').add(new Option(r[1],String(i))));
+const hubLabels={
+ italy:{Basel:[1870,422],Chur:[1895.5,428],Gotthard:[1878,431],Septimer:[1904.3,434],Simplon:[1871,442.5],Milan:[1898,448],Genoa:[1881,458],Augsburg:[1909,413],Brenner:[1924,430],Verona:[1910,449],Venice:[1931,446],Martigny:[1862,436],Domodossola:[1877,445]},
+ europe:{Bruges:[1834,380],Gibraltar:[1746,551],Basel:[1860,417],Augsburg:[1911,408],Milan:[1870,441],Venice:[1943,450],Genoa:[1870,461],Candia:[2047,559],Alexandria:[2097,597],Beirut:[2148,573],Rhodes:[2087,529]}
+};
+function tradeLayer(view,width,height,ratio){
+ const choice=el('trade').value,all=choice==='all',shown=all?routes:routes.filter((r,i)=>choice===r[0]||choice===String(i));
+ el('tradeKey').hidden=!shown.length;
+ if(!shown.length)return '';
+ el('routeNote').innerHTML=shown.length===1?shown[0][3]+' '+link(shown[0][4],'Source ↗'):'Select a route for its history and source.';
+ const xy=point=>{const [lon,lat]=typeof point==='string'?hubs[point]:point;return [1800+10*lon,900-10*lat]};
+ const stops=new Set(),close=view==='italy',world=view==='world';
+ // Render a shared stretch once so the dashes line up for overlapping voyages.
+ const drawn=new Set();
+ const lines=shown.map(([kind,name,steps])=>{
+  for(const p of steps)if(typeof p==='string')stops.add(p);
+  const points=steps.map(p=>xy(p).join(','));
+  let segments='',continuing=false;
+  for(let i=1;i<points.length;i++){
+   const pair=points[i-1]+' '+points[i];
+   if(drawn.has(pair)){continuing=false;continue}
+   drawn.add(pair);
+   segments+=continuing?' '+points[i]:'M'+pair;
+   continuing=true
+  }
+  return '<path class="'+kind+'" d="'+segments+'"/>'
+ }).join('');
+ const dots=[],captions=[];
+ if(!world)for(const name of stops){
+  const pos=hubLabels[view][name];
+  if(!pos && !close)continue;
+  const [x,y]=xy(name);
+  if(close&&(x<1832||x>1983||y<407||y>498))continue;
+  dots.push('<ellipse cx="'+x+'" cy="'+y+'" rx="'+width*.0045+'" ry="'+height*ratio*.0045+'"/>');
+  if(pos){
+   const leader=close&&['Domodossola','Simplon','Septimer','Gotthard'].includes(name);
+   captions.push([...pos,name,close?3.1:8,leader?[x,y]:null])
+  }
+ }
+ return '<g class="trade"><g class="casing">'+lines+'</g>'+lines+'<g class="stops">'+dots.join('')+'</g>'+labels(close?3.8:9,captions)+'</g>'
+}
+function drawMap(){
+ const map=el('map'),mode=el('layer').value,plants=mode!=='states',history=mode!=='plants';
+ const view=el('zoom').value,trading=el('trade').value!=='off';
+ let [box,ratio,font,names]=extents[view];
+ if(trading){
+  if(view==='europe'){box='1660 308 516 300';ratio=1.27}
+  const crowded=view==='italy'?['Swiss|Confederation','Milan','Venice','Genoa','Bavaria','Habsburg lands','Mediterranean Sea','Adriatic Sea']:['Milan','Venice','Habsburg|lands','Granada','Portugal','Mediterranean Sea'];
+  names=names.filter(item=>!crowded.includes(item[2]))
+  if(view==='italy')names.push([1947,476,'Adriatic Sea',2.8,'sea'])
+  if(view==='europe')names.push([1719,504,'Portugal',7])
+ }
+ map.setAttribute('viewBox',box);map.style.aspectRatio=ratio;
+ map.setAttribute('aria-label',el('layer').selectedOptions[0].text+' · '+el('zoom').selectedOptions[0].text+' · '+el('trade').selectedOptions[0].text);
+ const land=Object.entries(paths).map(([c,d])=>{
+  const name=areas[c][0];
+  return '<path '+(plants?'data-loc="'+esc(name)+'" class="'+(place===name?'active':'')+'" fill="'+tint(tally[name]||0)+'"':'fill="#e7e4da" stroke="#e7e4da" stroke-width=".25"')+' fill-rule="evenodd" d="'+d+'"/>'
+ }).join('');
+ const colours=['#efcf92','#b6cba8','#ddaf99','#d0bfa5','#b4caca','#dad3a4','#c9bed2','#e1bf76'];
+ const local={'Duchy of Savoy':1,'Republic of Genoa':2,'Republic of Venice':7,'Republic of Florence':1,'Kingdom of Hungary':5,'Kingdom of France':4,'Papal States':3,'Duchy of Milan':6,'House of Habsburg':2,'Kingdom of Naples':0,'Kingdom of Bosnia':6,'Duchy of Burgundy':0,'Swiss Confederation':5,'Duchy of Bavaria':1};
+ const realms=history?'<g class="'+(plants?'overlay':'political')+'">'+borders.map(([n,d],i)=>
+  '<path class="realm" data-realm="'+esc(n)+'" fill="'+colours[local[n]??i%colours.length]+'" fill-rule="evenodd" d="'+d+'"/>'
+ ).join('')+'</g>'+labels(font,names):'';
+ // A regional reference at 10.5° E, 46° N. Compensate for the stretched map projection.
+ const [, ,width,height]=box.split(' ').map(Number);
+ const origin='<ellipse cx="1905" cy="440" rx="'+width*.011+'" ry="'+height*ratio*.011+'" fill="#bd143b" stroke="white" stroke-width="2" vector-effect="non-scaling-stroke" pointer-events="none"/>';
+ map.innerHTML=land+realms+tradeLayer(view,width,height,ratio)+origin;
+ el('legend').hidden=!plants;
+ el('mapnote').textContent=plants?(history?'Dark lines show approximate political borders around 1420. Pale lines separate botanical areas. ':'')+'Shading shows the share of selected taxa native anywhere in each modern botanical area. These counts cannot be assigned to medieval states.':'Colours distinguish territories around 1420. Grey land has no separate territory shown. For plant counts, use the botanical rankings or choose “1420 borders + plant ranges”.';
+ pinned='';mapTip()
+}
+function bars(level,n){return unique(Object.values(areas).map(x=>x[level])).filter(x=>tally[x]).sort((a,b)=>tally[b]-tally[a]||a.localeCompare(b)).slice(0,n).map(x=>'<div class="bar"><button data-loc="'+esc(x)+'">'+esc(x)+'</button><div><i style="width:'+pct(tally[x])+'"></i></div><b>'+tally[x]+' · '+pct(tally[x])+'</b></div>').join('')}
+function update(){
+ const s=el('part').value,b=el('rank').value,limit=+el('narrow').value;
+ selected=data.filter(x=>(s==='both'||s===x.s)&&(b==='all'||(b==='top'?x.top:x.rank===1))&&x.v>=+el('cut').value&&(!limit||taxa[x.i]?.native.length<=limit));
+ const ids=unique(selected.map(x=>x.i).filter(Boolean));tot=ids.length;tally={};let shared=0;
+ for(const i of ids){const n=taxa[i].native;for(const x of unique(n.flatMap(c=>areas[c])))tally[x]=(tally[x]||0)+1;if(['FRA','ITA','YUG'].every(c=>n.includes(c)))shared++}
+ el('summary').innerHTML=tot?'<b>'+tot+' distinct mapped taxa</b> · '+(tally.Europe||0)+' native in Europe · '+shared+' shared by France, Italy and the northwestern Balkans.':'No mapped taxa in this selection.';
+ drawMap();
+ el('countries').innerHTML=bars(0,9);el('regions').innerHTML=bars(1,6);
+ const names=unique(selected.map(r=>r.t));
+ el('compare').innerHTML='<b>Evidence for '+names.length+' distinct candidate names</b><p class="note">'+unique(selected.map(r=>r.h)).map(h=>[h,new Set(selected.filter(r=>r.h===h).map(r=>r.t)).size]).sort((a,b)=>b[1]-a[1]).map(([h,n])=>n+' '+h.toLowerCase()).join(' · ')+'</p><div class="note">Includes '+(names.length-tot)+' names omitted from geographic counts. Each name appears once even when several drawings suggest it.</div>';
+ choose('',false)
+}
+function choose(x,scroll=true){place=x;page=0;mapTip();el('place').textContent=x?'Native in '+x:'All areas';el('remove').disabled=!x;for(const path of document.querySelectorAll('path[data-loc]'))path.classList.toggle('active',!!x&&path.dataset.loc===x);show();if(scroll)el('list').scrollIntoView()}
+function show(){
+ const q=el('q').value.trim().toLowerCase(),h=el('type').value,g={};
+ for(const r of selected){
+ if(!qualifies(r)||(h&&r.h!==h))continue;
+ if(/^#\d+$/.test(q)?r.w!==q:/^f?\d+[rv]\d?$/.test(q)?r.f!==(q.startsWith('f')?q:'f'+q):!(r.t+' '+r.p+' '+(taxa[r.i]?.name||'')).toLowerCase().includes(q))continue;
+ (g[r.t]??=[]).push(r)}
+ const entries=Object.entries(g).sort((a,b)=>a[0].localeCompare(b[0]));
+ el('counter').textContent=entries.length?(page*size+1)+'–'+Math.min((page+1)*size,entries.length)+' of '+entries.length+' names':'No matching names';
+ el('prev').disabled=!page;el('next').disabled=(page+1)*size>=entries.length;
+ el('records').innerHTML=entries.slice(page*size,(page+1)*size).map(([t,rs])=>{
+ const r=rs[0],z=taxa[r.i];return '<article><div><b>'+esc(r.p)+'</b><br><i>'+esc(t)+'</i>'+(z&&z.name!==t?'<br>Kew · '+esc(z.name):'')+'<p class="mini">'+rs.map(m=>m.f+(m.w==='whole'?'':' '+m.w)+' · '+m.v+'%').join(' / ')+'</p></div><div><span class="tag">'+r.h+'</span><p>'+esc(r.n)+'</p><div class="mini">'+r.l.map((l,i)=>link(l,'Evidence '+(i+1)+' ↗')).join(' · ')+'</div>'+(z?'<div class="mini">Kew · '+esc(z.range)+' · '+link('https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:'+z.powo,'Plant record ↗')+'</div><details><summary>'+z.native.length+' native areas</summary>'+esc(z.native.map(c=>areas[c][0]).sort().join(', '))+'</details>':'<div class="mini">Excluded from the map.</div>')+'</div></article>'}).join('')
+}
+for(const h of unique(data.map(r=>r.h)).sort())el('type').add(new Option(h,h));
+for(const id of ['part','rank','cut','narrow'])el(id).onchange=update;
+for(const id of ['type','q'])el(id).oninput=()=>{page=0;show()};
+el('prev').onclick=()=>{page--;show()};el('next').onclick=()=>{page++;show()};
+function mapTarget(e){
+ const state=e.target.dataset.realm;
+ const area=el('layer').value==='both'?document.elementsFromPoint(e.clientX,e.clientY).find(t=>t.dataset.loc)?.dataset.loc:e.target.dataset.loc;
+ return {state,area}
+}
+el('map').onpointermove=e=>{const {state,area}=mapTarget(e);mapTip(state,area)};
+el('map').onpointerleave=()=>mapTip();
+el('map').onclick=e=>{
+ const {state,area}=mapTarget(e);
+ if(el('layer').value==='states'){
+  pinned=state||'';
+  for(const p of el('map').querySelectorAll('.realm'))p.classList.toggle('pinned',p.dataset.realm===pinned);
+  mapTip()
+ }else if(area)choose(area)
+};
+for(const id of ['countries','regions'])el(id).onclick=e=>{if(e.target.dataset.loc)choose(e.target.dataset.loc)};
+el('remove').onclick=()=>choose('',false);
+el('trade').onchange=el('zoom').onchange=el('layer').onchange=drawMap;
+el('reset').onclick=()=>{for(const id of ['part','rank','cut','narrow','type','layer','zoom','trade'])el(id).selectedIndex=0;el('q').value='';update()};
+update();
+</script></body></html>

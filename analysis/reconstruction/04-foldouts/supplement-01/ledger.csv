@@ -1,0 +1,51 @@
+reader,task,effort,model,context,batch,assignment,sequence,raw,report,records,status
+01,/root/r01,low,inherited,resumed,A,readers/01/task.md,135/75r 136/75v 137/76r 138/76v,readers/01/spans-A.tsv,readers/01/report-A.md,81,saved
+01,/root/r01,low,inherited,resumed,B,readers/01/task.md,135/75r 136/75v 137/76r 138/76v,readers/01/spans-B.tsv,readers/01/report-B.md,106,saved
+01,/root/r01,low,inherited,resumed,C,readers/01/next.md,135/75r 136/75v 137/76r 138/76v,readers/01/spans-C.tsv,readers/01/report-C.md,196,saved
+01,/root/r01,low,inherited,resumed,D,readers/01/next.md,135/75r 136/75v 137/76r 138/76v,readers/01/spans-D.tsv,readers/01/report-D.md,125,saved
+01,/root/r01,low,inherited,resumed,E,readers/01/last.md,135/75r 136/75v 137/76r 138/76v,readers/01/spans-E.tsv,readers/01/report-E.md,129,saved
+02,/root/r02,low,inherited,resumed,A,readers/02/task.md,138/76v 137/76r 136/75v 135/75r,readers/02/spans-A.tsv,readers/02/report-A.md,110,saved
+02,/root/r02,low,inherited,resumed,B,readers/02/task.md,138/76v 137/76r 136/75v 135/75r,readers/02/spans-B.tsv,readers/02/report-B.md,151,saved
+02,/root/r02,low,inherited,resumed,C,readers/02/next.md,138/76v 137/76r 136/75v 135/75r,readers/02/spans-C.tsv,readers/02/report-C.md,225,saved
+02,/root/r02,low,inherited,resumed,D,readers/02/next.md,138/76v 137/76r 136/75v 135/75r,readers/02/spans-D.tsv,readers/02/report-D.md,154,saved
+02,/root/r02,low,inherited,resumed,E,readers/02/last.md,138/76v 137/76r 136/75v 135/75r,readers/02/spans-E.tsv,readers/02/report-E.md,175,saved
+03,/root/r03,low,inherited,resumed,A,readers/03/task.md,141/78r 142/78v 143/79r 144/79v 145/80r 146/80v,readers/03/spans-A.tsv,readers/03/report-A.md,156,saved
+03,/root/r03,low,inherited,resumed,B,readers/03/task.md,141/78r 142/78v 143/79r 144/79v 145/80r 146/80v,readers/03/spans-B.tsv,readers/03/report-B.md,184,saved
+03,/root/r03,low,inherited,resumed,C,readers/03/next.md,141/78r 142/78v 143/79r 144/79v 145/80r 146/80v,readers/03/spans-C.tsv,readers/03/report-C.md,205,saved
+03,/root/r03,low,inherited,resumed,D,readers/03/next.md,141/78r 142/78v 143/79r 144/79v 145/80r 146/80v,readers/03/spans-D.tsv,readers/03/report-D.md,261,saved
+03,/root/r03,low,inherited,resumed,E,readers/03/last.md,141/78r 142/78v 143/79r 144/79v 145/80r 146/80v,readers/03/spans-E.tsv,readers/03/report-E.md,237,saved
+04,/root/r04,low,inherited,resumed,A,readers/04/task.md,146/80v 145/80r 144/79v 143/79r 142/78v 141/78r,readers/04/spans-A.tsv,readers/04/report-A.md,133,saved
+04,/root/r04,low,inherited,resumed,B,readers/04/task.md,146/80v 145/80r 144/79v 143/79r 142/78v 141/78r,readers/04/spans-B.tsv,readers/04/report-B.md,119,saved
+04,/root/r04,low,inherited,resumed,C,readers/04/next.md,146/80v 145/80r 144/79v 143/79r 142/78v 141/78r,readers/04/spans-C.tsv,readers/04/report-C.md,152,saved
+04,/root/r04,low,inherited,resumed,D,readers/04/next.md,146/80v 145/80r 144/79v 143/79r 142/78v 141/78r,readers/04/spans-D.tsv,readers/04/report-D.md,170,saved
+04,/root/r04,low,inherited,resumed,E,readers/04/last.md,146/80v 145/80r 144/79v 143/79r 142/78v 141/78r,readers/04/spans-E.tsv,readers/04/report-E.md,154,saved
+05,/root/r05,low,inherited,resumed,A,readers/05/task.md,149/82r 150/82v 151/83r 152/83v 153/84r 154/84v,readers/05/spans-A.tsv,readers/05/report-A.md,198,saved
+05,/root/r05,low,inherited,resumed,B,readers/05/task.md,149/82r 150/82v 151/83r 152/83v 153/84r 154/84v,readers/05/spans-B.tsv,readers/05/report-B.md,195,saved
+05,/root/r05,low,inherited,resumed,C,readers/05/next.md,149/82r 150/82v 151/83r 152/83v 153/84r 154/84v,readers/05/spans-C.tsv,readers/05/report-C.md,232,saved
+05,/root/r05,low,inherited,resumed,D,readers/05/next.md,149/82r 150/82v 151/83r 152/83v 153/84r 154/84v,readers/05/spans-D.tsv,readers/05/report-D.md,217,saved
+05,/root/r05,low,inherited,resumed,E,readers/05/last.md,149/82r 150/82v 151/83r 152/83v 153/84r 154/84v,readers/05/spans-E.tsv,readers/05/report-E.md,200,saved
+06,/root/r06,low,inherited,resumed,A,readers/06/task.md,154/84v 153/84r 152/83v 151/83r 150/82v 149/82r,readers/06/spans-A.tsv,readers/06/report-A.md,164,saved
+06,/root/r06,low,inherited,resumed,B,readers/06/task.md,154/84v 153/84r 152/83v 151/83r 150/82v 149/82r,readers/06/spans-B.tsv,readers/06/report-B.md,202,saved
+06,/root/r06,low,inherited,resumed,C,readers/06/next.md,154/84v 153/84r 152/83v 151/83r 150/82v 149/82r,readers/06/spans-C.tsv,readers/06/report-C.md,190,saved
+06,/root/r06,low,inherited,resumed,D,readers/06/next.md,154/84v 153/84r 152/83v 151/83r 150/82v 149/82r,readers/06/spans-D.tsv,readers/06/report-D.md,221,saved
+06,/root/r06,low,inherited,resumed,E,readers/06/last.md,154/84v 153/84r 152/83v 151/83r 150/82v 149/82r,readers/06/spans-E.tsv,readers/06/report-E.md,241,saved
+07,/root/r07,low,inherited,resumed,A,readers/07/task.md,155/85r1 156/85r2 156/86v4 156/86v6 157/86v5 157/86v3,readers/07/spans-A.tsv,readers/07/report-A.md,211,saved
+07,/root/r07,low,inherited,resumed,B,readers/07/task.md,155/85r1 156/85r2 156/86v4 156/86v6 157/86v5 157/86v3,readers/07/spans-B.tsv,readers/07/report-B.md,184,saved
+07,/root/r07,low,inherited,resumed,C,readers/07/next.md,155/85r1 156/85r2 156/86v4 156/86v6 157/86v5 157/86v3,readers/07/spans-C.tsv,readers/07/report-C.md,215,saved
+07,/root/r07,low,inherited,resumed,D,readers/07/next.md,155/85r1 156/85r2 156/86v4 156/86v6 157/86v5 157/86v3,readers/07/spans-D.tsv,readers/07/report-D.md,334,saved
+07,/root/r07,low,inherited,resumed,E,readers/07/last.md,155/85r1 156/85r2 156/86v4 156/86v6 157/86v5 157/86v3,readers/07/spans-E.tsv,readers/07/report-E.md,259,saved
+08,/root/r08,low,inherited,resumed,A,readers/08/task.md,157/86v3 157/86v5 156/86v6 156/86v4 156/85r2 155/85r1,readers/08/spans-A.tsv,readers/08/report-A.md,178,saved
+08,/root/r08,low,inherited,resumed,B,readers/08/task.md,157/86v3 157/86v5 156/86v6 156/86v4 156/85r2 155/85r1,readers/08/spans-B.tsv,readers/08/report-B.md,139,saved
+08,/root/r08,low,inherited,resumed,C,readers/08/next.md,157/86v3 157/86v5 156/86v6 156/86v4 156/85r2 155/85r1,readers/08/spans-C.tsv,readers/08/report-C.md,146,saved
+08,/root/r08,low,inherited,resumed,D,readers/08/next.md,157/86v3 157/86v5 156/86v6 156/86v4 156/85r2 155/85r1,readers/08/spans-D.tsv,readers/08/report-D.md,212,saved
+08,/root/r08,low,inherited,resumed,E,readers/08/last.md,157/86v3 157/86v5 156/86v6 156/86v4 156/85r2 155/85r1,readers/08/spans-E.tsv,readers/08/report-E.md,176,saved
+09,/root/r09,low,inherited,resumed,A,readers/09/task.md,158/85v2 158/86r4 158/86r6 158/85v1 158/86r3 158/86r5,readers/09/spans-A.tsv,readers/09/report-A.md,143,saved
+09,/root/r09,low,inherited,resumed,B,readers/09/task.md,158/85v2 158/86r4 158/86r6 158/85v1 158/86r3 158/86r5,readers/09/spans-B.tsv,readers/09/report-B.md,117,saved
+09,/root/r09,low,inherited,resumed,C,readers/09/next.md,158/85v2 158/86r4 158/86r6 158/85v1 158/86r3 158/86r5,readers/09/spans-C.tsv,readers/09/report-C.md,108,saved
+09,/root/r09,low,inherited,resumed,D,readers/09/next.md,158/85v2 158/86r4 158/86r6 158/85v1 158/86r3 158/86r5,readers/09/spans-D.tsv,readers/09/report-D.md,138,saved
+09,/root/r09,low,inherited,resumed,E,readers/09/last.md,158/85v2 158/86r4 158/86r6 158/85v1 158/86r3 158/86r5,readers/09/spans-E.tsv,readers/09/report-E.md,93,saved
+10,/root/r10,low,inherited,resumed,A,readers/10/task.md,158/86r5 158/86r3 158/85v1 158/86r6 158/86r4 158/85v2,readers/10/spans-A.tsv,readers/10/report-A.md,139,saved
+10,/root/r10,low,inherited,resumed,B,readers/10/task.md,158/86r5 158/86r3 158/85v1 158/86r6 158/86r4 158/85v2,readers/10/spans-B.tsv,readers/10/report-B.md,107,saved
+10,/root/r10,low,inherited,resumed,C,readers/10/next.md,158/86r5 158/86r3 158/85v1 158/86r6 158/86r4 158/85v2,readers/10/spans-C.tsv,readers/10/report-C.md,106,saved
+10,/root/r10,low,inherited,resumed,D,readers/10/next.md,158/86r5 158/86r3 158/85v1 158/86r6 158/86r4 158/85v2,readers/10/spans-D.tsv,readers/10/report-D.md,131,saved
+10,/root/r10,low,inherited,resumed,E,readers/10/last.md,158/86r5 158/86r3 158/85v1 158/86r6 158/86r4 158/85v2,readers/10/spans-E.tsv,readers/10/report-E.md,84,saved

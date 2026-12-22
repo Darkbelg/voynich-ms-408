@@ -1,0 +1,25 @@
+test,direction,left,left_edge,left_unit,right,right_edge,right_unit,n_each,n3_to_n8,left_median,right_median,delta025,delta50,delta975,defined,eligible,above,below,warning
+fixed_A,same,service,first,m,other,first,m,394,83 65 94 66 54 32,0.68182,0.61224,0.0153,0.06895,0.12669,1000,1000,0,0,0
+fixed_A,reverse,service,first,m,other,last,o,394,83 65 94 66 54 32,0.68182,0.42647,0.22497,0.25459,0.28618,1000,1000,999,0,1
+fixed_A,reverse,service,last,o,other,first,m,394,83 65 94 66 54 32,0.51273,0.61224,-0.1475,-0.09929,-0.04905,1000,1000,0,0,0
+fixed_A,same,service,last,o,other,last,o,394,83 65 94 66 54 32,0.51273,0.42647,0.06287,0.08673,0.11307,1000,1000,0,0,0
+fixed_B,same,service,first,m,other,first,m,385,83 65 94 66 40 37,0.67568,0.75676,-0.1368,-0.08333,-0.02775,1000,1000,0,0,0
+fixed_B,reverse,service,first,m,other,last,o,385,83 65 94 66 40 37,0.67568,0.46281,0.17436,0.21324,0.25056,1000,1000,757,0,0
+fixed_B,reverse,service,last,o,other,first,m,385,83 65 94 66 40 37,0.51625,0.75676,-0.29101,-0.24245,-0.19303,1000,1000,0,952,1
+fixed_B,same,service,last,o,other,last,o,385,83 65 94 66 40 37,0.51625,0.46281,0.02293,0.05277,0.08408,1000,1000,0,0,0
+fixed_pooled,same,service,first,m,other,first,m,441,83 65 94 66 66 67,0.62295,0.64407,-0.08891,-0.02112,0.05152,1000,1000,0,0,0
+fixed_pooled,reverse,service,first,m,other,last,o,441,83 65 94 66 66 67,0.62295,0.43327,0.15599,0.18968,0.22212,1000,1000,273,0,0
+fixed_pooled,reverse,service,last,o,other,first,m,441,83 65 94 66 66 67,0.5,0.64407,-0.21186,-0.14407,-0.07143,1000,1000,0,58,0
+fixed_pooled,same,service,last,o,other,last,o,441,83 65 94 66 66 67,0.5,0.43327,0.03304,0.06673,0.09917,1000,1000,0,0,0
+reselect,same,service,first,m,other,first,p,385,83 65 94 66 40 37,0.67568,0.91176,-0.27239,-0.23609,-0.19526,1000,1000,0,963,1
+reselect,reverse,service,first,m,other,last,a,385,83 65 94 66 40 37,0.67568,0.41603,0.22772,0.25934,0.29598,1000,1000,999,0,1
+reselect,reverse,service,last,o,other,first,p,385,83 65 94 66 40 37,0.51625,0.91176,-0.42872,-0.39549,-0.3641,1000,1000,0,1000,1
+reselect,same,service,last,o,other,last,a,385,83 65 94 66 40 37,0.51625,0.41603,0.0723,0.09997,0.12814,1000,1000,0,0,0
+ZL_other,same,ZL,first,q,other,first,p,436,58 97 112 92 40 37,0.98246,0.88406,0.07477,0.0968,0.1194,1000,1000,0,0,0
+ZL_other,reverse,ZL,first,q,other,last,a,436,58 97 112 92 40 37,0.98246,0.4128,0.54638,0.56837,0.58958,1000,1000,1000,0,1
+ZL_other,reverse,ZL,last,y,other,first,p,436,58 97 112 92 40 37,0.86157,0.88406,-0.05088,-0.02231,0.00708,1000,1000,0,0,0
+ZL_other,same,ZL,last,y,other,last,a,436,58 97 112 92 40 37,0.86157,0.4128,0.42022,0.44878,0.47882,1000,1000,1000,0,1
+IT_other,same,IT,first,q,other,first,p,441,63 97 112 92 40 37,0.98246,0.88732,0.07158,0.09437,0.11594,1000,1000,0,0,0
+IT_other,reverse,IT,first,q,other,last,a,441,63 97 112 92 40 37,0.98246,0.41368,0.54607,0.56707,0.59032,1000,1000,1000,0,1
+IT_other,reverse,IT,last,y,other,first,p,441,63 97 112 92 40 37,0.86099,0.88732,-0.05707,-0.02687,0.00317,1000,1000,0,0,0
+IT_other,same,IT,last,y,other,last,a,441,63 97 112 92 40 37,0.86099,0.41368,0.41679,0.44652,0.47466,1000,1000,1000,0,1

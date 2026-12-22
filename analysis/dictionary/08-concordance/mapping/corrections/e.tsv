@@ -1,0 +1,358 @@
+scan	action	x0	y0	x1	y1	turn	visible	caution
+99	remove	220	140	429	372	0	Pale offsets at upper left	Lack clear writing sequence
+99	remove	1400	330	1610	485	0	Repeated boxes over double bar	Illustration or overlapping draft
+99	remove	1320	1030	1450	1150	0	Petal	Illustration or overlapping draft
+99	remove	730	1040	893	1180	0	Petal	Illustration or overlapping draft
+99	remove	987	1360	1150	1580	0	Replaced by two aperture fragments	Illustration or overlapping draft
+99	remove	0	3100	120	3740	0	Facing edge	Illustration or overlapping draft
+99	add	1426	331	1616	483	0	Large raised double bar, pale lower run	Loop extends beyond original
+99	add	1036	1400	1118	1483	0	Loop above upright, cup and clipped form in flower aperture	Aperture matches scan 101 near x985–1067 y1412–1574, likely duplicate
+99	add	1056	1511	1109	1561	0	Partial curve and stacked loops at foot of aperture	Aperture matches scan 101 near x985–1067 y1412–1574, likely duplicate
+99	note	330	330	2330	1150	0	Ten rows and divided ends located	Dense overlapping boxes, weak separation near tall stems. Aperture likely repeats 101
+100	remove	1750	951	1875	1140	0	Left flower hooks	Illustration or overlapping draft
+100	remove	2170	1025	2300	1100	0	Right hook	Illustration or overlapping draft
+100	note	810	295	2810	1160	0	All eleven rows including lowest left run localized	Partial drafts on tall stems and descending strokes cross lines
+101	remove	0	380	97	1080	0	Facing page sliver	Illustration or overlapping draft
+101	remove	1350	460	1800	845	0	Red petals and stems	Illustration or overlapping draft
+101	remove	1428	819	1550	1022	0	Narrow stem	Illustration or overlapping draft
+101	remove	1490	1030	1730	1260	0	Diagonal stem	Illustration or overlapping draft
+101	remove	1312	1570	1390	1690	0	Green leaf	Illustration or overlapping draft
+101	remove	1475	1595	1565	1690	0	Green leaf	Illustration or overlapping draft
+101	note	320	460	1685	1700	0	All fifteen lines, short run in fork at foot	Some row ends touch petals or leaf paint in retained boxes
+102	remove	620	250	760	366	0	Stain high left	Illustration or overlapping draft
+102	remove	1885	392	2015	837	0	Blue spray top left	Illustration or overlapping draft
+102	remove	2160	399	2229	674	0	Upper right berry edges	Illustration or overlapping draft
+102	remove	1940	840	2030	1040	0	Blue spray lower left	Illustration or overlapping draft
+102	remove	2400	1023	2720	1100	0	Blue dots on lower branch	Illustration or overlapping draft
+102	remove	1740	1100	1870	1190	0	Branch bend	Illustration or overlapping draft
+102	remove	1610	1201	1735	1570	0	Drooping spray	Illustration or overlapping draft
+102	remove	500	3400	624	3505	0	Stain low left	Illustration or overlapping draft
+102	note	858	401	2740	1560	0	Thirteen rows and right continuations located	Some berries inside adjacent boxes, scattered small raised marks
+103	remove	1720	573	1876	855	0	Blue flower and sepals	Illustration or overlapping draft
+103	note	330	355	2160	1050	0	Body and right ends visible in draft	Pale second end on right near blue, overlapping fragments above first two rows
+104	remove	2055	725	2220	892	0	Right isolated end replaced	Illustration or overlapping draft
+104	remove	1625	750	2062	896	0	Leaf projections	Illustration or overlapping draft
+104	remove	1574	956	1900	1110	0	Spiny edge	Illustration or overlapping draft
+104	remove	780	1230	864	1508	0	Faint offsets before text	Illustration or overlapping draft
+104	remove	1660	1446	1850	1690	0	Lower leaf edge	Illustration or overlapping draft
+104	remove	2890	2180	2935	3050	0	Facing page sliver	Illustration or overlapping draft
+104	remove	1000	2880	1100	2980	0	Small stain	Illustration or overlapping draft
+104	add	2063	741	2214	833	0	Detached high curl then low run to right of green point	First gap uncertain
+104	note	801	340	2220	1670	0	Two sections and isolated continuation checked	Near leaf edge some areas combine paint and text
+105	remove	745	1010	1050	1130	0	Petals above writing	Illustration or overlapping draft
+105	remove	2320	1840	2480	2170	0	Lines from underlying page	Illustration or overlapping draft
+105	remove	842	2200	1410	2460	0	Green crossed bar and spines	Illustration or overlapping draft
+105	remove	1110	2445	1270	2530	0	Spines beside fourth row	Illustration or overlapping draft
+105	add	704	2410	830	2498	0	Low pair of loops and stacked loop beside leaf	Leaf spur touches final stroke
+105	note	254	2200	1975	3010	0	Left and right blocks localized	Some spines share boxes with text especially above right block
+106	remove	2850	450	2940	3050	0	Facing sliver	Illustration or overlapping draft
+106	remove	850	500	1380	648	0	Replaced long opening and duplicate peaks	Illustration or overlapping draft
+106	remove	2070	792	2160	900	0	Red petals	Illustration or overlapping draft
+106	remove	1690	1315	1830	1405	0	Upper green spike	Illustration or overlapping draft
+106	remove	1550	1560	1820	1690	0	Spike and blank patch	Illustration or overlapping draft
+106	remove	1080	1660	1240	1750	0	Dark fleck	Illustration or overlapping draft
+106	remove	1300	1800	2840	2950	0	Leaf edges and root	Illustration or overlapping draft
+106	add	854	519	1158	676	0	Tall double upright followed by three raised curls above low run	Possible internal split
+106	add	1164	522	1398	692	0	Descending shaft, low loop then tall pair and tail	Descenders near second row
+106	note	820	470	2280	1670	0	Thirteen rows, ends by flower and below included	Narrow last row ends against green. Some flower edge in boxes
+107	remove	2120	80	2280	180	0	Faint numeral behind current leaf	See scan 109
+107	remove	1170	313	1390	493	0	Flower scales	Illustration or overlapping draft
+107	remove	1433	568	1500	812	0	Left of interflower runs, stalk	Illustration or overlapping draft
+107	remove	1805	605	1880	820	0	Right of interflower runs, stalk	Illustration or overlapping draft
+107	remove	1270	646	1434	790	0	Replaced short wedge run	Illustration or overlapping draft
+107	remove	1128	685	1248	815	0	Hatched leaf	Illustration or overlapping draft
+107	remove	1180	2130	1580	2297	0	Upper diagonal branch over lower section	Illustration or overlapping draft
+107	remove	1514	2493	1630	2897	0	Root and stalk	Illustration or overlapping draft
+107	add	1291	692	1414	788	0	Small run between serrated leaf tip and flower stem	Appears aligned with lowest row above plant
+107	add	1458	2548	1510	2620	0	Isolated hook between low run and stalk in lower block	Leaf directly alongside
+107	note	281	302	2140	2890	0	Both sections and short continuations checked	Tight lower shaft tips and first right-hand starts, possible clipped descenders
+108	remove	2080	614	2315	876	0	Blue cups	Illustration or overlapping draft
+108	remove	1910	828	2290	1110	0	Blue cups and stalk	Illustration or overlapping draft
+108	remove	1860	1105	2300	1850	0	Stalk and leaves	Illustration or overlapping draft
+108	remove	1450	1320	1861	1580	0	Leaf bodies	Illustration or overlapping draft
+108	remove	1398	1363	1440	1422	0	Leaf tip	Illustration or overlapping draft
+108	remove	1650	1570	1860	1800	0	Right of lowest short line	Illustration or overlapping draft
+108	remove	1400	1713	1620	1840	0	Bottom leaf	Illustration or overlapping draft
+108	add	2022	572	2219	686	0	Second row ends in tall crossed stem and low run over blue cup	Tail above cup
+108	note	720	435	2275	1810	0	Sixteen falling rows checked	Short curves between tips remain ambiguous, some cups in writing boxes
+109	remove	137	2160	253	2310	0	Faint mark at left	Illustration or overlapping draft
+109	note	241	345	2040	1380	0	Both blocks covered including short ends	Crowded overlaps and faded row four, number in several boxes
+110	remove	1620	345	1770	432	0	Blue branch ends	Illustration or overlapping draft
+110	remove	1970	411	2073	645	0	Right branches	Illustration or overlapping draft
+110	remove	1710	538	1770	592	0	Branch	Illustration or overlapping draft
+110	remove	760	2400	827	2510	0	Faint stain	Illustration or overlapping draft
+110	remove	1740	2900	1960	2980	0	Top edge of root	Illustration or overlapping draft
+110	note	786	327	2660	3390	0	Four blocks checked, single dark loop retained within red root	Loop could be drawing detail, lower beginnings pale
+111	remove	2060	80	2290	161	0	Number on underlying leaf	Illustration or overlapping draft
+111	remove	320	365	766	541	0	Replaced bridged opening	Illustration or overlapping draft
+111	remove	1280	770	1620	1143	0	Upper blue bloom	Illustration or overlapping draft
+111	remove	1660	887	2090	1170	0	Blue spikes	Illustration or overlapping draft
+111	remove	1050	1397	1490	1721	0	Lower blue bloom	Illustration or overlapping draft
+111	remove	913	2002	1215	2115	0	Green spikes after last row	Illustration or overlapping draft
+111	add	342	383	752	580	0	Long shallow bar bridges two upright strokes above low runs	Single span retained, possible interior division
+111	add	856	1463	1037	1562	0	Double upright with dark head and low right hook	Rightmost group beneath second flower tip
+111	note	315	309	2010	2110	0	Nineteen rows and large opening span checked	Pale marks above opening and near leaf remain uncertain
+112	remove	2580	545	2820	708	0	Tip of blossom	Illustration or overlapping draft
+112	remove	2225	605	2320	742	0	Drooping outline	Illustration or overlapping draft
+112	remove	2045	645	2220	717	0	Isolated fourth end replaced	Illustration or overlapping draft
+112	remove	1797	648	2045	886	0	Green spikes	Illustration or overlapping draft
+112	remove	2040	718	2290	968	0	Leaf edge	Illustration or overlapping draft
+112	remove	1680	757	1800	881	0	Green spike above	Illustration or overlapping draft
+112	remove	1549	884	2050	974	0	Green spikes below	Illustration or overlapping draft
+112	remove	515	2920	635	3100	0	Stain	Illustration or overlapping draft
+112	remove	2510	3290	2860	3560	0	Margin replaced with two parts	Illustration or overlapping draft
+112	add	2046	644	2208	707	0	Pale low run over leaf tip at right of fourth row	Separated by green leaf points
+112	add	2671	3382	2783	3504	0	Three humps then loop and long sloping tail	Marginal notation, relation to peaked stroke open
+112	add	2584	3420	2669	3496	0	Dark peaked stroke over rightmost root	Marginal notation, hand uncertain
+112	note	790	367	2310	2970	0	Upper six and lower ten rows checked, right foot separately	Pale marks in top rows split among small boxes
+113	remove	1212	635	1244	729	0	Tiny projections into blossom	Right edge of neighbouring writing
+113	remove	1040	805	1310	1047	0	Green tips	Illustration or overlapping draft
+113	remove	400	1960	490	2100	0	Replaced isolated stroke	Illustration or overlapping draft
+113	add	457	1984	479	2065	0	Small lone upright in left field above flower	Possibly stray
+113	note	290	173	2340	1020	0	Both parts of split rows included	Pale upper-right sections, blue flower touches row ends and final tail near green
+114	remove	734	506	911	644	0	Outer oblique run replaced	Illustration or overlapping draft
+114	remove	1980	1042	2032	1110	0	Finger near high inner run	Illustration or overlapping draft
+114	remove	2090	1191	2157	1219	0	Replaced upper-right inner side run	Neighbouring ring boxes retained at diagonal corners
+114	remove	1395	1220	2152	1867	0	Inner eight replaced including hand fragments	Boxes rectangular across diagonals
+114	remove	2850	1410	3000	1556	0	Gutter edge near eastern outer run	Illustration or overlapping draft
+114	remove	2340	3220	2700	3480	0	Foot notation replaced	Illustration or overlapping draft
+114	add	754	526	899	691	90	Small run beyond upper left arc	Oblique to page
+114	add	1967	565	2015	611	0	Shallow corner and dot after low oval on upper second ring	Light
+114	add	2020	1113	2191	1323	270	From upper fingertips toward right head	Orientation approximate
+114	add	2391	1209	2476	1275	270	High crossed upright right in third ring	Slopes with band
+114	add	1568	1218	1696	1374	90	Inner diagonal northwest of centre	Pale and near arm, orientation approximate
+114	add	1818	1251	2026	1407	0	Inner diagonal northeast of centre	Pale, orientation approximate
+114	add	1431	1320	1579	1566	90	From left head toward upper arm	Touches hair, orientation approximate
+114	add	2804	1430	2879	1558	270	Tall pair and two low ovals at east edge of outer ring	Near ruling
+114	add	772	1464	866	1560	90	Raised paired strokes at left of second ring	Separated
+114	add	1454	1511	1691	1708	180	Inner diagonal southwest of centre, two large projections	Faint at fingertips, orientation approximate
+114	add	1793	1513	1909	1647	270	Inner diagonal southeast of centre	Orientation uncertain
+114	add	2565	1664	2624	1756	270	Offset angular line and dot on second ring	Faint
+114	add	1921	1684	2144	1904	270	Diagonal near lower right limbs	Orientation approximate
+114	add	1439	1711	1625	1859	180	Diagonal above lower left arm	Orientation approximate
+114	add	1282	2244	1333	2300	180	Pale curve along lower-left second ring	May continue neighbouring sign
+114	add	1323	2497	1380	2566	180	Pale open curl on outer ring southwest	Faint
+114	add	2028	2499	2073	2568	180	Pale open curl on outer ring southeast	Isolated before short run
+114	add	2403	3290	2647	3428	0	Broad swept mark with bar above in blank area	Possible later numeral
+114	note	560	270	2930	2660	0	All quadrants of all four bands checked in scan and unwrapped strips, central runs independently positioned	Arc boxes can include ruling, adjacent signs and figure outlines. Quarter turns approximate
+115	remove	0	912	108	1910	0	Facing sliver of circular writing	Illustration or overlapping draft
+115	remove	1810	1220	1940	1335	0	Double bar replaced in second section	Illustration or overlapping draft
+115	remove	1980	1835	2100	1940	0	Double bar replaced in third section	Illustration or overlapping draft
+115	add	1775	1197	1976	1354	0	Extended double bar with low run beneath	Close to next row
+115	add	1952	1830	2184	1976	0	Extended bar above low run at right of last opening	Tall loop at outer end
+115	note	383	175	2310	2990	0	Three star-led sections checked, including indents and short ends	Interleaved densely raised forms and several large joins, stars themselves excluded
+116	remove	2311	1024	2705	1090	0	Joined bar and adjacent run replaced	Illustration or overlapping draft
+116	remove	2180	2100	2320	2170	0	Clipped high stem replaced	Illustration or overlapping draft
+116	add	2447	960	2741	1105	0	Long raised double connecting two uprights over low run	Neighbouring strokes intrude
+116	add	2281	980	2455	1102	0	Tall double-loop with two low cups and tail	Near raised bar
+116	add	2166	2056	2337	2206	0	Tall double shaft and small loop then low run	Close to upper descender
+116	note	888	290	2788	2900	0	All four sections checked including inset closure under first	Dense interline overlaps and pale marks. Star excluded
+117	remove	0	235	77	1100	0	Facing sliver	Illustration or overlapping draft
+117	remove	375	2410	875	2650	0	Inscription manually divided at visible gaps	Illustration or overlapping draft
+117	add	403	2500	538	2599	0	Loop above long stem and low returning shapes	Narrow following gap
+117	add	661	2500	810	2605	0	Low curves, tail against leaf	End uncertain
+117	add	536	2507	634	2585	0	Two stacked-loop shapes with small interior arch	Possible join at left
+117	note	389	2460	860	2650	0	One short inscription below left leaf, foliation above	Leaf end contacts rightmost stroke, narrow first gap
+118	remove	2880	0	3010	3769	0	Facing page columns and foot captured on 119	Illustration or overlapping draft
+118	remove	867	2190	1570	2880	0	Replace left block avoiding mixed stem boxes	Illustration or overlapping draft
+118	remove	1705	2220	1810	2520	0	Right edge of stem	Illustration or overlapping draft
+118	add	946	2239	1065	2389	0	Top left beside slanting branch, run 1	Faint
+118	add	1067	2267	1286	2392	0	Top left beside slanting branch, run 2	Faint
+118	add	1310	2324	1403	2428	0	Top left beside slanting branch, run 3	Faint
+118	add	948	2379	1117	2476	0	Second left, stacked loops, run 1	Adjacent lines cross
+118	add	1127	2382	1316	2478	0	Second left, stacked loops, run 2	Adjacent lines cross
+118	add	1321	2424	1426	2494	0	Second left, stacked loops, run 3	Adjacent lines cross
+118	add	962	2436	1088	2534	0	Third left, under tall pair, run 1	Faint end
+118	add	1268	2462	1462	2572	0	Third left, under tall pair, run 3	Faint end
+118	add	1093	2464	1277	2546	0	Third left, under tall pair, run 2	Faint end
+118	add	911	2494	1135	2653	0	Lower left opening, extended shaft, run 1	Initial touches row above
+118	add	1158	2552	1315	2656	0	Lower left opening, extended shaft, run 2	Initial touches row above
+118	add	1313	2579	1474	2660	0	Lower left opening, extended shaft, run 3	Initial touches row above
+118	add	936	2645	1118	2724	0	Penultimate left, dark loops, run 1	Variable contrast
+118	add	1147	2648	1366	2749	0	Penultimate left, dark loops, run 2	Variable contrast
+118	add	1385	2654	1536	2761	0	Penultimate left, dark loops, run 3	Variable contrast
+118	add	1258	2697	1535	2811	0	Last left, near base, run 3	Closely spaced uprights near stem
+118	add	1030	2711	1240	2813	0	Last left, near base, run 2	Closely spaced uprights near stem
+118	add	939	2717	1026	2799	0	Last left, near base, run 1	Closely spaced uprights near stem
+118	note	850	2190	2740	2900	0	Both pairs of three rows on each side present	Dense left strokes touch across rows, faint starts at right
+119	remove	55	226	352	1500	0	Replaced outer and inner marginal columns at top	Illustration or overlapping draft
+119	remove	352	315	393	1190	0	Extra fragments boxing left tips of full body runs	Column edge
+119	remove	55	1500	375	2690	0	Replaced paired columns below	Illustration or overlapping draft
+119	remove	375	1510	391	1570	0	Fragment of tall stem, beside inner column	Larger body box retained
+119	remove	35	3040	1020	3490	0	Replaced line over figure and four smaller marks	Illustration or overlapping draft
+119	remove	2100	3510	2340	3620	0	Partial curls beneath cropped lower edge on following page	Fragment of another leaf
+119	add	105	318	225	406	0	Gutter run 1 aligned down outer column	Faint at fold, may be clipped
+119	add	255	346	298	410	0	Pale hook in narrow column, position 1	Spacing relative to other columns unresolved
+119	add	259	411	304	453	0	Small closed oval in narrow column, position 2	Spacing relative to other columns unresolved
+119	add	89	443	206	535	0	Gutter run 2 aligned down outer column	Faint at fold, may be clipped
+119	add	258	457	315	523	0	High curl into low hook in narrow column, position 3	Spacing relative to other columns unresolved
+119	add	268	523	327	586	0	Loop with fine right spur in narrow column, position 4	Spacing relative to other columns unresolved
+119	add	108	592	213	686	0	Gutter run 3 aligned down outer column	Spacing internal to run unresolved
+119	add	266	599	305	655	0	Faint hook in narrow column, position 5	Spacing relative to other columns unresolved
+119	add	266	649	312	708	0	Stacked loops in narrow column, position 6	Spacing relative to other columns unresolved
+119	add	283	725	325	759	0	Pale oval in narrow column, position 7	Spacing relative to other columns unresolved
+119	add	103	755	234	834	0	Gutter run 4 aligned down outer column	Spacing internal to run unresolved
+119	add	270	755	337	819	0	Crossed loops and left spur in narrow column, position 8	Spacing relative to other columns unresolved
+119	add	291	848	328	885	0	Small low pair in narrow column, position 9	Spacing relative to other columns unresolved
+119	add	103	883	251	1011	0	Gutter run 5 aligned down outer column	Spacing internal to run unresolved
+119	add	290	889	338	946	0	Faint angled stroke in narrow column, position 10	Spacing relative to other columns unresolved
+119	add	286	954	378	1023	0	Three low slants with arch in narrow column, position 11	Spacing relative to other columns unresolved
+119	add	276	1034	322	1099	0	Stacked loops in narrow column, position 12	Spacing relative to other columns unresolved
+119	add	141	1078	256	1144	0	Gutter run 6 aligned down outer column	Spacing internal to run unresolved
+119	add	277	1098	340	1167	0	Dark head over fork in narrow column, position 13	Spacing relative to other columns unresolved
+119	add	103	1197	248	1326	0	Gutter run 7 aligned down outer column	Spacing internal to run unresolved
+119	add	278	1205	324	1261	0	Pale hook in narrow column, position 14	Spacing relative to other columns unresolved
+119	add	261	1263	341	1340	0	Tall right loop on crossbar in narrow column, position 15	Spacing relative to other columns unresolved
+119	add	266	1336	338	1424	0	Tall right loop with curved left return in narrow column, position 16	Spacing relative to other columns unresolved
+119	add	96	1391	229	1496	0	Gutter run 8 aligned down outer column	Spacing internal to run unresolved
+119	add	289	1421	334	1467	0	Low loop in narrow column, position 17	Spacing relative to other columns unresolved
+119	add	289	1510	332	1553	0	Closed oval in narrow column, position 18	Spacing relative to other columns unresolved
+119	add	115	1560	291	1686	0	Gutter run 9 aligned down outer column	Spacing internal to run unresolved
+119	add	301	1579	349	1638	0	Stacked loops in narrow column, position 19	Spacing relative to other columns unresolved
+119	add	282	1645	346	1704	0	Hook with left sweep in narrow column, position 20	Spacing relative to other columns unresolved
+119	add	288	1698	365	1771	0	Raised right loop and low crossbar in narrow column, position 21	Spacing relative to other columns unresolved
+119	add	98	1724	251	1863	0	Gutter run 10 aligned down outer column	Spacing internal to run unresolved
+119	add	315	1784	371	1824	0	Short horizontal cup in narrow column, position 22	Spacing relative to other columns unresolved
+119	add	318	1846	378	1901	0	Small angled fork in narrow column, position 23	Spacing relative to other columns unresolved
+119	add	312	1910	384	1977	0	Dark wedge with flat top in narrow column, position 24	Spacing relative to other columns unresolved
+119	add	125	1924	237	1994	0	Gutter run 11 aligned down outer column	Spacing internal to run unresolved
+119	add	307	1971	400	2054	0	Double upright joined at head in narrow column, position 25	Spacing relative to other columns unresolved
+119	add	132	2050	292	2116	0	Gutter run 12 aligned down outer column	Spacing internal to run unresolved
+119	add	327	2051	371	2097	0	Oval in narrow column, position 26	Spacing relative to other columns unresolved
+119	add	334	2104	387	2157	0	Little angled form in narrow column, position 27	Spacing relative to other columns unresolved
+119	add	345	2151	382	2205	0	Small inward curl in narrow column, position 28	Spacing relative to other columns unresolved
+119	add	125	2164	292	2287	0	Gutter run 13 aligned down outer column	Spacing internal to run unresolved
+119	add	333	2199	387	2272	0	Longer curl in narrow column, position 29	Spacing relative to other columns unresolved
+119	add	318	2277	395	2351	0	Dark pair of uprights in narrow column, position 30	Spacing relative to other columns unresolved
+119	add	119	2364	282	2465	0	Gutter run 14 aligned down outer column	Spacing internal to run unresolved
+119	add	333	2367	375	2406	0	Oval in narrow column, position 31	Spacing relative to other columns unresolved
+119	add	325	2402	390	2466	0	Wedge with flat top in narrow column, position 32	Spacing relative to other columns unresolved
+119	add	296	2467	388	2558	0	Extended crossbar and upright in narrow column, position 33	Final pair may meet
+119	add	119	2496	291	2590	0	Gutter run 15 aligned down outer column	Spacing internal to run unresolved
+119	add	319	2553	367	2616	0	Stacked loops at foot in narrow column, position 34	Final pair may meet
+119	add	506	3122	636	3240	0	Two pale tall loops above head	Tail meets head
+119	add	681	3125	948	3238	0	Last run above head ending dark loop	Internal gap uncertain
+119	add	205	3130	358	3230	0	First tall pair above figure and three low cups	Narrow gap at end
+119	add	363	3159	501	3226	0	Dark upright and low run	Gap at left narrow
+119	add	120	3237	170	3280	0	Small raised forked mark at gutter	Different ink from row above
+119	add	65	3298	149	3351	0	Low dark run under forked mark	Gutter truncation possible
+119	add	174	3321	264	3363	0	Tiny humps and upright by round object	Hand uncertain
+119	add	98	3365	196	3437	0	Dark loop and fine upright over cup	Hand uncertain
+119	note	52	201	2370	3540	0	Four main sections checked, fifteen outer gutter runs, 34 positions in inner column, foot notes	Final two inner forms may touch, margin clipped, tiny notes differ in ink
+120	remove	825	329	2800	1470	0	Body retraced due to unusually long merged runs	Pale joins and spaces approximate
+120	remove	2940	2000	2997	2200	0	Outer leaf edge	Illustration or overlapping draft
+120	remove	633	2750	1450	3330	0	Very faint angular sketch replaced by two broad areas	No secure sequence of signs
+120	remove	2470	3350	2810	3640	0	Replaced small foot notation	Illustration or overlapping draft
+120	add	898	386	1138	506	0	First, high dark right hook in opening, run 1	Pale internal gaps
+120	add	1618	398	1776	522	0	First, high dark right hook in opening, run 4	Pale internal gaps
+120	add	1932	400	2225	539	0	First, high dark right hook in opening, run 6	Pale internal gaps
+120	add	1346	401	1599	537	0	First, high dark right hook in opening, run 3	Pale internal gaps
+120	add	2232	418	2429	547	0	First, high dark right hook in opening, run 7	Pale internal gaps
+120	add	1138	436	1320	516	0	First, high dark right hook in opening, run 2	Pale internal gaps
+120	add	1793	448	1912	515	0	First, high dark right hook in opening, run 5	Pale internal gaps
+120	add	2453	451	2734	550	0	First, high dark right hook in opening, run 8	Pale internal gaps
+120	add	1097	487	1302	583	0	Second, two tall pairs at left, run 2	Ascenders near upper row
+120	add	1506	495	1742	605	0	Second, two tall pairs at left, run 4	Ascenders near upper row
+120	add	1321	500	1498	594	0	Second, two tall pairs at left, run 3	Ascenders near upper row
+120	add	883	502	1095	583	0	Second, two tall pairs at left, run 1	Ascenders near upper row
+120	add	1766	503	1980	612	0	Second, two tall pairs at left, run 5	Ascenders near upper row
+120	add	1998	512	2223	607	0	Second, two tall pairs at left, run 6	Ascenders near upper row
+120	add	2232	521	2447	622	0	Second, two tall pairs at left, run 7	Ascenders near upper row
+120	add	2447	525	2648	626	0	Second, two tall pairs at left, run 8	Ascenders near upper row
+120	add	2651	534	2745	619	0	Second, two tall pairs at left, run 9	Ascenders near upper row
+120	add	1251	554	1444	663	0	Third, dark upright below twin loops, run 3	Pale bodies and close gaps
+120	add	1068	566	1245	642	0	Third, dark upright below twin loops, run 2	Pale bodies and close gaps
+120	add	880	567	1062	647	0	Third, dark upright below twin loops, run 1	Pale bodies and close gaps
+120	add	1470	573	1696	674	0	Third, dark upright below twin loops, run 4	Pale bodies and close gaps
+120	add	2128	575	2294	676	0	Third, dark upright below twin loops, run 7	Pale bodies and close gaps
+120	add	1725	578	1977	674	0	Third, dark upright below twin loops, run 5	Pale bodies and close gaps
+120	add	2492	582	2673	680	0	Third, dark upright below twin loops, run 9	Pale bodies and close gaps
+120	add	1985	594	2125	673	0	Third, dark upright below twin loops, run 6	Pale bodies and close gaps
+120	add	2297	602	2476	679	0	Third, dark upright below twin loops, run 8	Pale bodies and close gaps
+120	add	883	613	1166	712	0	Fourth, pale across middle, run 1	Faint centre may have further divisions
+120	add	2128	627	2432	745	0	Fourth, pale across middle, run 7	Faint centre may have further divisions
+120	add	1175	631	1354	716	0	Fourth, pale across middle, run 2	Faint centre may have further divisions
+120	add	2435	632	2754	740	0	Fourth, pale across middle, run 8	Faint centre may have further divisions
+120	add	1904	633	2104	735	0	Fourth, pale across middle, run 6	Faint centre may have further divisions
+120	add	1360	638	1564	716	0	Fourth, pale across middle, run 3	Faint centre may have further divisions
+120	add	1571	642	1750	737	0	Fourth, pale across middle, run 4	Faint centre may have further divisions
+120	add	1770	646	1899	735	0	Fourth, pale across middle, run 5	Faint centre may have further divisions
+120	add	1338	692	1576	813	0	Short fifth row, run 3	Interleaved shafts
+120	add	1586	693	1812	809	0	Short fifth row, run 4	Interleaved shafts
+120	add	1052	697	1330	800	0	Short fifth row, run 2	Interleaved shafts
+120	add	885	718	1049	806	0	Short fifth row, run 1	Interleaved shafts
+120	add	1813	723	1934	806	0	Short fifth row, run 5	Interleaved shafts
+120	add	2032	747	2229	886	0	Middle section opening, run 7	Faint central hooks
+120	add	1310	767	1553	880	0	Middle section opening, run 3	Faint central hooks
+120	add	878	770	1092	868	0	Middle section opening, run 1	Faint central hooks
+120	add	1703	773	1864	886	0	Middle section opening, run 5	Faint central hooks
+120	add	1094	775	1302	885	0	Middle section opening, run 2	Faint central hooks
+120	add	2255	777	2466	890	0	Middle section opening, run 8	Faint central hooks
+120	add	1543	783	1700	873	0	Middle section opening, run 4	Faint central hooks
+120	add	2474	783	2740	890	0	Middle section opening, run 9	Faint central hooks
+120	add	1877	786	2029	876	0	Middle section opening, run 6	Faint central hooks
+120	add	872	854	1105	954	0	Middle second, low loops beside dark stroke, run 1	Close tall forms
+120	add	2530	857	2745	973	0	Middle second, low loops beside dark stroke, run 8	Close tall forms
+120	add	1797	858	2030	956	0	Middle second, low loops beside dark stroke, run 5	Close tall forms
+120	add	1107	859	1342	954	0	Middle second, low loops beside dark stroke, run 2	Close tall forms
+120	add	2043	861	2314	960	0	Middle second, low loops beside dark stroke, run 6	Close tall forms
+120	add	1363	862	1600	952	0	Middle second, low loops beside dark stroke, run 3	Close tall forms
+120	add	2317	872	2527	969	0	Middle second, low loops beside dark stroke, run 7	Close tall forms
+120	add	1603	880	1793	953	0	Middle second, low loops beside dark stroke, run 4	Close tall forms
+120	add	884	924	1144	1014	0	Middle last, twin shafts at right, run 1	Possible faint continuation
+120	add	1378	924	1652	1032	0	Middle last, twin shafts at right, run 3	Possible faint continuation
+120	add	2038	926	2222	1038	0	Middle last, twin shafts at right, run 6	Possible faint continuation
+120	add	1862	928	2029	1024	0	Middle last, twin shafts at right, run 5	Possible faint continuation
+120	add	1670	931	1860	1023	0	Middle last, twin shafts at right, run 4	Possible faint continuation
+120	add	1153	938	1372	1018	0	Middle last, twin shafts at right, run 2	Possible faint continuation
+120	add	2235	940	2424	1039	0	Middle last, twin shafts at right, run 7	Possible faint continuation
+120	add	2425	948	2579	1048	0	Middle last, twin shafts at right, run 8	Possible faint continuation
+120	add	856	991	1040	1124	0	Lower first, three high angular hooks, run 1	Faded gaps
+120	add	1756	998	1974	1144	0	Lower first, three high angular hooks, run 5	Faded gaps
+120	add	1283	1004	1567	1131	0	Lower first, three high angular hooks, run 3	Faded gaps
+120	add	2311	1028	2459	1145	0	Lower first, three high angular hooks, run 7	Faded gaps
+120	add	1046	1030	1266	1131	0	Lower first, three high angular hooks, run 2	Faded gaps
+120	add	2461	1030	2725	1160	0	Lower first, three high angular hooks, run 8	Faded gaps
+120	add	1571	1036	1756	1138	0	Lower first, three high angular hooks, run 4	Faded gaps
+120	add	1974	1040	2307	1138	0	Lower first, three high angular hooks, run 6	Faded gaps
+120	add	1221	1089	1487	1210	0	Lower second, dark shaft to left of centre, run 2	Long low runs
+120	add	1507	1094	1720	1218	0	Lower second, dark shaft to left of centre, run 3	Long low runs
+120	add	887	1096	1209	1205	0	Lower second, dark shaft to left of centre, run 1	Long low runs
+120	add	2331	1112	2528	1230	0	Lower second, dark shaft to left of centre, run 7	Long low runs
+120	add	2532	1119	2706	1216	0	Lower second, dark shaft to left of centre, run 8	Long low runs
+120	add	1896	1120	2158	1232	0	Lower second, dark shaft to left of centre, run 5	Long low runs
+120	add	2161	1128	2329	1228	0	Lower second, dark shaft to left of centre, run 6	Long low runs
+120	add	1765	1140	1895	1218	0	Lower second, dark shaft to left of centre, run 4	Long low runs
+120	add	902	1163	1102	1275	0	Lower third, dark terminal mark by right edge, run 1	Pale interval on right
+120	add	1264	1174	1516	1269	0	Lower third, dark terminal mark by right edge, run 3	Pale interval on right
+120	add	2220	1184	2379	1292	0	Lower third, dark terminal mark by right edge, run 7	Pale interval on right
+120	add	1756	1187	1992	1300	0	Lower third, dark terminal mark by right edge, run 5	Pale interval on right
+120	add	2550	1192	2728	1291	0	Lower third, dark terminal mark by right edge, run 9	Pale interval on right
+120	add	1523	1193	1750	1276	0	Lower third, dark terminal mark by right edge, run 4	Pale interval on right
+120	add	1103	1196	1257	1271	0	Lower third, dark terminal mark by right edge, run 2	Pale interval on right
+120	add	1993	1199	2214	1313	0	Lower third, dark terminal mark by right edge, run 6	Pale interval on right
+120	add	2381	1211	2549	1290	0	Lower third, dark terminal mark by right edge, run 8	Pale interval on right
+120	add	1310	1227	1483	1329	0	Lower fourth, dark high pair near right, run 3	Descenders interleave
+120	add	1100	1234	1305	1329	0	Lower fourth, dark high pair near right, run 2	Descenders interleave
+120	add	1627	1240	1816	1353	0	Lower fourth, dark high pair near right, run 5	Descenders interleave
+120	add	923	1241	1093	1335	0	Lower fourth, dark high pair near right, run 1	Descenders interleave
+120	add	1493	1241	1626	1332	0	Lower fourth, dark high pair near right, run 4	Descenders interleave
+120	add	2436	1242	2718	1355	0	Lower fourth, dark high pair near right, run 10	Descenders interleave
+120	add	1833	1254	2033	1352	0	Lower fourth, dark high pair near right, run 6	Descenders interleave
+120	add	2037	1257	2164	1366	0	Lower fourth, dark high pair near right, run 7	Descenders interleave
+120	add	2165	1261	2272	1363	0	Lower fourth, dark high pair near right, run 8	Descenders interleave
+120	add	2277	1269	2435	1363	0	Lower fourth, dark high pair near right, run 9	Descenders interleave
+120	add	1432	1282	1665	1395	0	Last line, pale gap above green fronds, run 4	Possible bare or rubbed area at centre kept
+120	add	886	1302	1073	1404	0	Last line, pale gap above green fronds, run 1	Possible bare or rubbed area at centre kept
+120	add	1075	1304	1235	1415	0	Last line, pale gap above green fronds, run 2	Possible bare or rubbed area at centre kept
+120	add	2521	1309	2648	1412	0	Last line, pale gap above green fronds, run 9	Possible bare or rubbed area at centre kept
+120	add	2324	1310	2519	1425	0	Last line, pale gap above green fronds, run 8	Possible bare or rubbed area at centre kept
+120	add	1241	1314	1423	1406	0	Last line, pale gap above green fronds, run 3	Possible bare or rubbed area at centre kept
+120	add	1835	1317	2077	1416	0	Last line, pale gap above green fronds, run 6	Possible bare or rubbed area at centre kept
+120	add	2082	1328	2324	1422	0	Last line, pale gap above green fronds, run 7	Possible bare or rubbed area at centre kept
+120	add	1673	1334	1835	1420	0	Last line, pale gap above green fronds, run 5	Possible bare or rubbed area at centre kept
+120	add	1169	2800	1405	3245	0	Loop and angled strokes above root tip	Unclear if writing, sketch possible
+120	add	726	2810	1170	3180	0	Large angular crossing strokes left of root	Unclear if writing, faint sketch possible
+120	add	2604	3469	2708	3563	0	Raised dark short strokes and downstroke	Marginal notation
+120	add	2544	3513	2597	3593	0	Broad looped lower mark	Marginal notation
+120	note	827	342	2788	1470	0	Three sections and all thirteen body rows traced across pale gaps, foot notation replaced	Fading and close slants make internal boundaries doubtful. Small dark curl in green frond retained as possible mark

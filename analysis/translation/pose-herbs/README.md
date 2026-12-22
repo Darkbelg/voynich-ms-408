@@ -1,0 +1,36 @@
+# Through a seat, into the mouth, or onto the head?
+
+**“Receive the fumes” is the strongest rival to “bathe in” for a person over an opening.** For a stream ending on hair, **“wash the head”** has a better match. Two numbered plants actually occur together in such a wash. These predictions come from the historical texts and the working plant list. I did not consult Voynich writing, select figures or review earlier interpretations. None is a reading of MS 408.
+
+## The same fumes, different destinations
+
+Ó Cuinn’s *Materia medica* (1415, edited from fifteenth-century TCD 1343, CELT lines 24 and 51) gives three comparisons. Irish wording retains editorial expansions. I stripped tags and joined text across line and folio breaks.
+
+* [§87, p. 134, 69a1](../../recipe-parallels/targeted/originals/G600005.html#p134) ([original](https://celt.ucc.ie/published/G600005.html#p134), lines 1563, 6366). Put colophony on a red coal. The patient takes its fumes *tre stol pollta*, through a perforated stool, for dysentery. The same fumes help tenesmus, then *in deathac cetna da gabail tar in mbel*, take the same fumes by mouth, for asthma. An opening below a person can serve a bowel treatment. No immersion is specified.
+* [Dropwort 15, H115](../../../PLANTS.md#L41), [§135, p. 170](../../recipe-parallels/targeted/originals/G600005.html#p170) ([original](https://celt.ucc.ie/published/G600005.html#p170), lines 1835, 6620, 8659). *An pudur cetna do cur ar smeroidibh dearga & a deathac da gabhail tri feadan sa mbel* — put the same powder on red coals and take its fumes through a pipe into the mouth. The immediately preceding food or drink option and this one both end in difficulty breathing. The [Latin parallel, p. 363](../../recipe-parallels/targeted/originals/G600005.html#p363) ([original](https://celt.ucc.ie/published/G600005.html#p363), 4367) gives *fumum recipiat per embotum*. A funnel is also possible ([glossary p. 737](../../recipe-parallels/targeted/originals/G600005.html#p737), [original](https://celt.ucc.ie/published/G600005.html#p737), line 8587).
+* [Myrtle §193, p. 207](../../recipe-parallels/targeted/originals/G600005.html#p207) ([original](https://celt.ucc.ie/published/G600005.html#p207), 2155, 6921) instead boils the herb in water, makes a bath and puts the patient *'na suighi ann*, sitting in it, for dysentery or menstrual flow. [Oak 58, F220](../../../PLANTS.md#L87), [§230, pp. 233–234](../../recipe-parallels/targeted/originals/G600005.html#p233) ([original](https://celt.ucc.ie/published/G600005.html#p233), 2339–42, 7095) distinguishes drinking the water and sitting **on the bark**, *da suigi arin coirt*.
+
+The [glossary p. 715](../../recipe-parallels/targeted/originals/G600005.html#p715) ([original](https://celt.ucc.ie/published/G600005.html#p715), 8349) includes smoke and steam under *deatach*. Even [§11, p. 75](../../recipe-parallels/targeted/originals/G600005.html#p75) ([original](https://celt.ucc.ie/published/G600005.html#p75), 1151, 5993) explicitly makes a bath **and** lets its steam under the woman.
+
+**Test the route first.** Find a continuous path to a mouth and one to a seat opening, with visible space between the seat and any reservoir. Expect the same source, fumes and receiving action, but different instrument and destination. The mouth example should have a closer wording parallel at H115 than a waist-deep figure with no conduit. A continuous waterline crossing a body without a seat gap favours immersion. A conduit ending short of the body leaves the site undecided.
+
+## Two numbered plants and a wash
+
+[Polypody 63, F231](../../../PLANTS.md#L92) and [ivy 62, F176](../../../PLANTS.md#L91) occur together in [§72, p. 122, 65b3](../../recipe-parallels/targeted/originals/G600005.html#p122) ([original](https://celt.ucc.ie/published/G600005.html#p122), lines 1488, 6299).
+
+> gabh scim darach & dena luaith di maille re crann feitleoigi an eighinn
+
+Take oak polypody and make ashes of it together with wood from the twining ivy stems. Add these ashes to an ash-tree wash, *in ceann d'folcad as*, wash the head in it, to stop migraine and give the hair a good colour. The combustion residue and the ash tree are separate. Oak specifies the fern’s host, as [§223, p. 229](../../recipe-parallels/targeted/originals/G600005.html#p229) ([original](https://celt.ucc.ie/published/G600005.html#p229), 2313, 7069) explains.
+
+**Predict fern → oak → make ashes → ivy → ashes again → wash → head.** Two controls split the sequence.
+
+* [Water lily 7, H003](../../../PLANTS.md#L30), [§207, p. 217](../../recipe-parallels/targeted/originals/G600005.html#p217) ([original](https://celt.ucc.ie/published/G600005.html#p217), 2227, 6983). Pound the roots, *a cur ar folcadh & an ceann do nighi as*, put them in a wash and wash the head in it, for thinning hair. Predict the wash and head together, without ashes. The literal head-washing verbs differ.
+* [Daisy 9, H119](../../../PLANTS.md#L32), [§91, p. 138](../../recipe-parallels/targeted/originals/G600005.html#p138) ([original](https://celt.ucc.ie/published/G600005.html#p138), 1586–88, 6387). Boil in a wash of **oak leaves**, rub hair and beard to change grey colour. Predict oak, wash, hair and colour, without fern or ivy.
+
+The eight case-insensitive matches for `\bfh?olc\w*` in Irish lines 972–2663 occur in seven entries, §§72, 81, 91, 106, 153, 207 and 235. All seven concern head, hair or greying. The [glossary pp. 747–748](../../recipe-parallels/targeted/originals/G600005.html#p747) ([original](https://celt.ucc.ie/published/G600005.html#p747), 8698, 8714) gives *folcadh* as washing or bathing and *fotragadh* as bath or fomentation. These distributions concern this edition. No passage here requires a falling jet.
+
+## One misleading bowl
+
+The French *Circa instans*, Paris Sainte-Geneviève MS 3113, [§548, f36c, Dorveaux p. 96](../../claim-review/sources/names-a02/BIUSante_pharma_032591.pdf#page=124) ([original](https://archive.org/download/BIUSante_pharma_032591/BIUSante_pharma_032591.pdf#page=124)), shares dropwort’s **live coals → receive fumes → mouth**. Henbane seed is heated for toothache, *reçoive la fumee par mi la boche*. What falls **from the mouth into the water bowl** looks like worms. No pipe is named. This is a check on direction, with a serious plant objection. §543 excludes black henbane, the [working identification 3, H072](../../../PLANTS.md#L23). A better lower-body plant check is [peony 50, H126](../../../PLANTS.md#L76), [§878, f57b, p. 151](../../claim-review/sources/names-a02/BIUSante_pharma_032591.pdf#page=179) ([original](https://archive.org/download/BIUSante_pharma_032591/BIUSante_pharma_032591.pdf#page=179)). Boil powder in wine or water, *feites recevoir la fumee par desoz*, have the vapour received from below, to cleanse the womb. This predicts heating liquid instead of direct contact with coals.
+
+[CELT source record and SHA-256](../../recipe-parallels/targeted/sources.tsv#L3) · [Dorveaux, 1913 and search OCR records and SHA-256](../../claim-review/sources/SOURCES-a-02.tsv#L2) · [OCR lines 5843–50 and 8544–46](../../claim-review/sources/names-a02/BIUSante_pharma_032591_djvu.txt#L5843) ([original](https://archive.org/download/BIUSante_pharma_032591/BIUSante_pharma_032591_djvu.txt)). I checked the printed images and recomputed all three digests.

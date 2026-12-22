@@ -1,0 +1,19 @@
+# Sealed test · 2026-12-17
+
+Written before seeing any of 127–132 or their research. Development by visual inspection of Yale 126 (wheel contrasts), 133 and 134 (top and bottom sweeps). On 133 at (650,240)–(1950,1400) the short runs between people above the outer track repeatedly show two high strokes towards image left and a low trailing flick at right. On 134 at (930,250)–(2330,1310) some have an isolated little oval at left, but others have open cups. Lower arcs turned 180 suggest the frame moves with the drawing. I test whether the drawing lets us predict internal structure in previously unseen runs. No sign count, word boundaries, reading direction or semantic identification assumed.
+
+## Selection before scoring
+
+In each distinct large wheel with a ring of people around a central picture, take the outermost full circuit of people (ignore an extra row only outside the track). Target the two isolated short runs in that people-band closest in angle to each cardinal ray from the wheel centre, eight per wheel, clockwise from top, no reuse. Judge angle by estimated run midpoint, break ties clockwise. Ignore text on continuous circular rules, writing inside the hub and separate inner tiers. Include oblique and radial runs, crowded and faded ones. If unsure whether a run exists or is distinct, retain a slot as unclear. If no such wheel, one scan abstention. Group repeated views by drawing, use first complete exposure only and document other views. No treating repeated ink as independent. Save selections with coordinates before reader scores.
+
+Turn the image in quarter turns so that the sampled ray points up. Thus left corresponds locally to counterclockwise, right to clockwise. Crop with a little context. For independent scorers flip the frame by 180 degrees on a concealed subset, shuffle cards and provide neither predictions nor development. Use only visible strokes. For each end as displayed record
+
+* O. Small plain closed oval at the extreme end, separate from taller work, no substantial stem or tail of its own.
+* P. Pair of close, roughly parallel long shafts with bent or looped tops, each about twice ordinary short body height or more. Locate by pair centre in left or right half of run. No requirement to see a crossbar.
+* D. Fine bent or sweeping extension at extreme end well below the local row of small bodies (at least about a body height below). Judge below with radial outside as up, reversed on upside-down cards. Give scorers the direction of outside. Do not count strokes belonging to a drawing.
+
+Score yes/no/? per feature per side. Abstain on ambiguous edge, orientation or attribution. If a pair straddles the middle too closely to call, mark both uncertain for P. Two independent fresh scorers. Primary uses only side pairs with both scorers certain and agreeing on both sides. Retain all other cases for separate reader scores, no arbitration. No substitutions after viewing results.
+
+## Bets and failures
+
+Primary P left only. Secondary O left only and D right only. Rival predictions are opposite side only, neither and both. Score one point per correctly predicted bit from the two on each eligible card for all rules. Also report exact two-bit hits and conditional direction on unilateral cases against 50/50. Stratify by scan. Abstentions get zero points for every rule, report denominator and coverage. Primary passes only if P left only strictly beats all three constant rivals on bit score pooled, at least half the slots are assessable, and more wheels favour it over reversal than oppose. Otherwise fail, even if directional subset looks good. Same criteria separately for O and D. Also report individual readers and exact hits as sensitivity checks. No significance claim from correlated marks. If successful, a local orientation cue for aligning runs, not evidence that any tag names the figure, or that categories are words. A general writing habit could suffice.

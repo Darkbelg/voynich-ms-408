@@ -1,0 +1,17 @@
+split	length	kind	training	scans	sites	pairs	wins	losses	ties	active_scans	wins_by_scan	losses_by_scan
+development	2	end	end	114	402	50	26	14	10	23	14	6
+development	2	wrap	wrap	161	2430	527	223	229	75	85	35	38
+development	2	gap	end	160	14932	18618	4177	3476	10965	158	76	53
+development	2	gap	wrap	160	14932	18618	8428	7648	2542	158	76	76
+reserve	2	wrap	wrap	26	467	99	47	48	4	18	8	8
+reserve	2	gap	end	26	2883	3525	1015	635	1875	24	11	8
+reserve	2	gap	wrap	26	2883	3525	1572	1421	532	24	15	6
+reserve	2	end	end	18	90	18	10	7	1	7	3	2
+development	3	end	end	114	402	91	23	10	58	30	11	4
+development	3	wrap	wrap	161	2430	944	201	243	500	106	25	42
+development	3	gap	end	160	14932	45269	4473	3797	36999	159	54	44
+development	3	gap	wrap	160	14932	45269	11199	9415	24655	159	77	65
+reserve	3	wrap	wrap	26	467	166	59	26	81	19	12	3
+reserve	3	gap	end	26	2883	9402	1251	885	7266	26	11	5
+reserve	3	gap	wrap	26	2883	9402	2563	2088	4751	26	13	9
+reserve	3	end	end	18	90	31	9	7	15	8	4	3

@@ -1,0 +1,31 @@
+# Visual record of panels 32–37
+
+I inspected each page, the full panel and the local detail. Left and right in the descriptions refer to the **local** view, which turns some arcs level. Positions in parentheses are approximate centres in the full panel PNG, in pixels from its upper left. Gaps are estimates in local pixels between visible ink edges. Light ink, especially in 33 and 37, limits judgments of closure. The supplied red corners locate samples and carry no evidence of divisions or direction.
+
+## 32 · [Page](32-page.jpg) · [Panel](32.png) · [Detail](32-local.png) · (830, 282)
+
+An isolated dark group between the third and fourth star bearers above the outer circle, under a reaching arm. A much paler line follows the arc below their feet. The little cup on the left has a break at upper left, then about 7 px of clearance to two leaning shafts. A short faint link lies high between them. The right shaft curls into a high loop with a light return. The pale arm runs close to their tops. At the feet I see one low open curve against the lower curl of a taller crossed form. Its upper loop is triangular and closed, its lower curl open at the foot. I cannot isolate a complete small round between the low curve and this curl. A narrow interval separates the curl from an angular, open eye with a long falling return to the left, close against the next figure's outline. The separate group farther right has **two** low curves and a clearer round beside tall shafts.
+
+## 33 · [Page](33-page.jpg) · [Panel](33.png) · [Detail](33-local.png) · (842, 280)
+
+Isolated pale marks at waist height between two figures below the outer inscription and above the next arc. A detached oval, two near-vertical shafts with a faint bridge and a higher right loop, then a shallow curve and a small apparently enclosed round. The curve and round nearly meet along the bottom. About 6–8 px of pale ground separate the round from a distinct lower loop with a higher, rightward hook. The hook's return is incomplete. A similar gap leads to a faint angled eye with a long sweep down and left, clear of the body contour. The next interval to the right repeats the oval and tall pair, with a different arrangement of low marks and tails.
+
+## 34 · [Page](34-page.jpg) · [Panel](34.png) · [Detail](34-local.png) · (826, 279)
+
+Part of the inscription along the top outer arc under the standing figures. The marks share the curve with groups on either side, above a head and a star. A closed oval stands apart from two tall shafts joined across the top with a left triangular loop and a narrower right loop. A low open curve sits close to the right foot. Its thin bottom stroke appears to run into the lower oval of the stacked loops. No separate closed round is clear there. A heavy eye with a projecting top and falling return nearly touches the lower loop and reaches a ray of the star. There is only a small interval (about 5 px at the top stroke) to a low bar carrying a large raised curl, then another low curve, stacked loops and falling eye. A division after the first eye is possible but weakly spaced. Two isolated groups higher on the page have a clearer extra round between the curve and the stacked form.
+
+## 35 · [Page](35-page.jpg) · [Panel](35.png) · [Detail](35-local.png) · (833, 284)
+
+On the upper left outer arc above a star, running diagonally in the full panel. The preceding stretch at lower left repeats paired shafts and a looped shape with a falling eye. The next stretch at upper right has a dark angular crossing and a long shaft. In the target a detached oval stands about 8 px from two close shafts joined by a small arch, with a taller loop above the right one. Across another small space is a broad, pinched round with two curved sides meeting low. The top may be open. It could also be two opposed curves. About 10 px separate it from a lower oval with a rising stroke and a faint, partly open upper return. **Two low right-opening curves intervene** between this form and the long falling eye. The second is lighter. The larger spaces on both sides of the target are clear.
+
+## 36 · [Page](36-page.jpg) · [Panel](36.png) · [Detail](36-local.png) · (837, 282)
+
+Isolated slender dark marks between figures, below the star whose upper ray points toward 35. The two curved inscriptions pass well outside the group on either side. An uncertain pale oval sits lower than the feet of two tall shafts. A thin bridge crosses high to the right shaft, which bends into a loop with a faint return. Beyond the feet a low open curve is clear of a small enclosed, slightly pointed round by about 5 px. Another 9–10 px separate that round from a low left curl beside a rising stroke that hooks right above it. Neither lobe is securely closed. A short gap leads to an angular eye, open low, with a very fine descending sweep. The small round is much clearer than the low left curl of the taller form. Both are visible independently here.
+
+## 37 · [Page](37-page.jpg) · [Panel](37.png) · [Detail](37-local.png) · (1238, 285)
+
+On the right outer arc beside a head and star. The inscription continues past the star, with a clear interval before a low barred shape carrying a detached high arc. In the target a dark cup open at the top stands clear of two shafts united high between outward loops. At their feet I see a faint short curve and an oval with a light centre. The oval runs into a dark thickening below a higher rounded loop. I favour a small round plus the lower part of a stacked form, but the join is dense enough that the oval itself could be the lower lobe. A nearby eye has a falling return aligned with a star ray. Their exact contact is unclear. The stretch to the left repeats tall shafts but ends with an angular crossing.
+
+## Comparison
+
+32, 33 and 36 occupy individual spaces beside figures. 34, 35 and 37 belong to curved lines. None shows a block of running rows. The most useful contrast is 34 against the two isolated groups above it on the same panel. A low curve can approach the stacked shape directly, while elsewhere an additional round is visible. 36 shows that distinction especially clearly. 35 also warns against assuming the stacked shape and falling eye are always adjacent. These differences give a way to compare future passages. They establish neither sign boundaries nor a reading.

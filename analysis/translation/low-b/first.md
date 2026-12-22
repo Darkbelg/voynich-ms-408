@@ -1,0 +1,5 @@
+# First reading, f100v
+
+I opened the definitions, key, variants and late key with the ordinary Yale scan, full spread, left panel, rows and enlargements. I used the supplied ink numbers and their box column alone to locate the marks. I had seen the opposite panel of 178 in detail and this spread at thumbnail scale previously. I recall no target reading. I consulted no other report.
+
+[First notes](first.tsv) follow the two passages from the left. [Locator boxes](boxes.tsv) give original pixel limits. Each passage begins with a bare pair, then a ring. Counting low open cups at the shafts, I see one left and two right at 178004003–004, one left and one right at 178006012, one left and probably two right at 178006016–017. These counts exclude both shaft feet, both feet of each initial pair and the final pocket. I see no independent short slants. The last crossing has the weakest right join. Two separate cups following a partly crossed pair of shafts would also fit that site. I cannot reconstruct lost ink or pen order. The spacing most clearly separates 178006013 and 014 among internal intervals.

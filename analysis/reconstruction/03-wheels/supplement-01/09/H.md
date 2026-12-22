@@ -1,0 +1,54 @@
+Reader 09. Native coordinates exclusive right and bottom. Spatial order from upper meeting point leftwards then downward then rightward. No fixed start or traversal. Short inside runs inspected top down. Blank gaps unmeasured. Crop names give scan-x-y, full views scan.jpg.
+- 128 70v1 s1H1 1710 973 2216 1260
+- 128 70v1 s1H2 996 957 1719 1531
+- 128 70v1 s1H3 955 1558 1061 1848
+- 128 70v1 s1H4 1024 1881 1289 2221
+- 128 70v1 s1HU 1124 871 1300 980
+- 128 70v1 s1HV 757 1150 930 1343
+- 128 70v1 s1HW 1811 729 2092 903
+- 128 70v1 s1HX 2401 1137 2481 1188
+- 128 70v1 s1HY 1800 1182 2017 1337
+- 128 70v1 s1HZ 1192 1433 1295 1579
+- 128 70v1 s1HJ 1146 1607 1228 1769
+- 128 70v1 s1H5 1313 2196 1744 2384
+- 128 70v1 s1H6 1799 1984 2268 2353
+- 128 70v1 s1HK 1304 2042 1496 2165
+- 128 70v1 s1HL 1497 2125 1616 2234
+- 128 70v1 s1HM 1640 2129 1833 2228
+- 128 70v1 s1HN 1007 2296 1165 2452
+- 128 70v1 s1HO 1422 2557 1667 2664
+- 128 70v1 s1HP 2070 2448 2234 2582
+- 128 70v1 s1HQ 2374 2154 2510 2298
+- 129 71r s1H1 1449 996 1886 1332
+- 129 71r s1H2 1192 971 1423 1060
+- 129 71r s1H3 581 993 1182 1433
+- 129 71r s1H4 509 1453 610 1614
+- 129 71r s1H5 484 1689 725 2289
+- 129 71r s1H6 712 2276 1100 2535
+- 129 71r s1H7 1140 2243 1861 2572
+- 129 71r s1H8 1855 2091 1959 2214
+- 129 71r s1HU 916 764 1124 872
+- 129 71r s1HV 1116 1119 1324 1230
+- 129 71r s1HVx 1324 1177 1354 1248
+- 129 71r s1HW 1929 974 2108 1156
+- 129 71r s1HX 1654 1352 1811 1553
+- 129 71r s1HY 638 1545 758 1791
+- 129 71r s1HZ 380 2111 525 2328
+- 129 71r s1HZx 433 2312 605 2467
+- 129 71r s1HJ 1017 2688 1213 2779
+- 129 71r s1HK 1586 2574 1814 2715
+- 129 71r s1HL 955 2226 1170 2363
+- 129 71r s1HM 1653 2026 1793 2184
+- 129 71r s1HXx 1733 1551 1831 1645
+- 129 71r s1HT 425 1118 539 1266
+- 129 71r s1HS 547 1005 654 1127
+- 129 71r s1HI 931 1614 1033 1771
+- 129 71r s1HI2 935 1782 1046 1965
+- 129 71r s1HI3 1043 1962 1198 2091
+- 129 71r s1HI4 1223 2024 1448 2134
+- 129 71r s1HI5 1448 1831 1586 2024
+- 129 71r s1HI6 1537 1656 1633 1805
+
+128 s1H1–2 from b3R top near (2219,1288) counterclockwise above turban and horn to left. H3 near circular tub interrupted by reddish stain x965–1070 y1828–1888, H4 beyond it to H5 past upside down vessel. H6 meets b3R below at (2241,2008). U–X flanking earlier S and s1AT and meeting s1ES, Y by raised star, Z and J by animal snout side, K–M below animal and N–Q between rows. b2M retained above head, b4S and b3S retained on right. Z top sweep continues to (1294,1430) in 128-1095-1309.png. No stroke count through reddish patch.
+
+129 s1H1 starts just before prior b3R at (1881,1320), goes across crown to H2–3 under striped base. H4 marks on vessel x509–610 y1453–1545 may be purely decorative. Detached ring then a bare stretch before H5 begins x504 y1689. H6–8 around bottom under green and blue bases, reaching b3R lower end (1937,2050). Prior b3R stain left unresolved. T S U W and Z J K outside band with prior S, s1AS and s1ES. V X Y L M inside. HI through HI6 run around animal from near muzzle (1012,1625) down left then right then up to (1566,1664), completing visible sectors near b2M. No duplication of central dark C. x suffixed IDs are short continuations in overlapping windows. Geometry only. Remaining uncertainty at vessel interruptions, projecting rays, soft ink and boundaries. No completion claimed in obscured intervals or on other scans.

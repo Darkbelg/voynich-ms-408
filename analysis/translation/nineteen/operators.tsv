@@ -1,0 +1,1207 @@
+mode	style	area	middle	chosen	n	hits	expected	probability	adjusted	compared
+index	strict	elsewhere	G1 G87	0	41	0	0.226019	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G13.1	0	173	2	0.926896	0.23674822	1.0	217
+index	strict	elsewhere	G1 G87 G3 G2 G296 G64 G75	0	50	0	0.175385	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G2 G296 G75	0	34	0	0.082429	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G2 G64 G75	0	60	0	0.192931	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G2 G75	0	82	0	0.311948	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G2 G87 G54	0	25	0	0.021033	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G296 G296 G75	0	37	1	0.222929	0.20147528	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G296 G64	0	20	0	0.122331	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G296 G64 G75	0	237	2	1.391697	0.40771886	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G296 G75	0	252	1	1.671894	0.81860551	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G64 G75	0	205	2	1.5116	0.44968088	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G75	0	101	2	0.779201	0.1826149	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G8 G8 G9	0	20	0	0.129713	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G87 G54	0	40	0	0.177391	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G87 G63	0	22	0	0.160691	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G296 G87 G64 G75	0	36	1	0.136307	0.12835803	1.0	217
+index	strict	elsewhere	G1 G87 G3 G57 G54	0	209	2	1.177986	0.33053491	1.0	217
+index	strict	elsewhere	G1 G87 G3 G57 G63	0	162	1	0.706801	0.51056359	1.0	217
+index	strict	elsewhere	G1 G87 G3 G57 G8 G63	0	40	0	0.16374	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G75	0	152	0	0.660408	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G87 G54	0	96	0	0.354306	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3 G87 G63	0	32	0	0.103735	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3a G13.2	0	187	1	0.844399	0.57442726	1.0	217
+index	strict	elsewhere	G1 G87 G3a G296 G296 G64 G75	0	53	2	0.349636	0.04695657	1.0	217
+index	strict	elsewhere	G1 G87 G3a G296 G64 G75	0	61	0	0.452169	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3b G13.2	0	57	0	0.191213	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3b G296 G296 G64 G75	0	21	0	0.117088	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G3u G13.2	0	24	1	0.095853	0.09193059	1.0	217
+index	strict	elsewhere	G1 G87 G4 G75	0	20	0	0.043457	1.0	1.0	217
+index	strict	elsewhere	G1 G87 G54	0	132	5	0.960188	0.00241787	1.0	217
+index	strict	elsewhere	G1 G87 G64 G13.2	0	30	1	0.142501	0.13392514	1.0	217
+index	strict	elsewhere	G1 G87 G7a G2 G296 G64 G75	0	31	0	0.14433	1.0	1.0	217
+index	strict	elsewhere	G13.1	0	71	0	0.278666	1.0	1.0	217
+index	strict	elsewhere	G13.2	0	372	0	1.246329	1.0	1.0	217
+index	strict	elsewhere	G13.3	0	42	0	0.126595	1.0	1.0	217
+index	strict	elsewhere	G2 G13.2	0	32	0	0.138682	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G296 G63	0	25	0	0.098627	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G296 G64 G75	0	49	0	0.260552	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G296 G75	0	151	0	0.72194	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G3 G75	0	67	0	0.212699	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G4 G75	0	81	0	0.466201	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G57 G54	0	31	0	0.135582	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G57 G63	0	27	0	0.066194	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G63	0	27	0	0.139589	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G64 G13.2	0	25	0	0.074731	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G64 G57 G54	0	24	1	0.114132	0.1085405	1.0	217
+index	strict	elsewhere	G2 G296 G64 G57 G63	0	28	0	0.137534	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G64 G75	0	424	4	2.61374	0.2648626	1.0	217
+index	strict	elsewhere	G2 G296 G75	0	302	0	1.670649	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G87	0	45	0	0.157594	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G87 G54	0	140	0	0.676341	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G87 G63	0	102	0	0.47861	1.0	1.0	217
+index	strict	elsewhere	G2 G296 G87 G64 G75	0	63	0	0.252129	1.0	1.0	217
+index	strict	elsewhere	G2 G3 G75	0	24	0	0.027558	1.0	1.0	217
+index	strict	elsewhere	G2 G4 G296 G75	0	34	0	0.13435	1.0	1.0	217
+index	strict	elsewhere	G2 G4 G75	0	157	0	0.776919	1.0	1.0	217
+index	strict	elsewhere	G2 G54	0	26	0	0.137174	1.0	1.0	217
+index	strict	elsewhere	G2 G57 G54	0	36	1	0.172287	0.15930828	1.0	217
+index	strict	elsewhere	G2 G57 G63	0	62	0	0.253759	1.0	1.0	217
+index	strict	elsewhere	G2 G64 G57 G54	0	20	0	0.064773	1.0	1.0	217
+index	strict	elsewhere	G2 G64 G75	0	122	0	0.633544	1.0	1.0	217
+index	strict	elsewhere	G2 G75	0	150	0	0.519442	1.0	1.0	217
+index	strict	elsewhere	G2 G87	0	82	0	0.280909	1.0	1.0	217
+index	strict	elsewhere	G2 G87 G3 G75	0	48	0	0.172563	1.0	1.0	217
+index	strict	elsewhere	G2 G87 G4 G75	0	21	0	0.09143	1.0	1.0	217
+index	strict	elsewhere	G2 G87 G54	0	346	1	1.214982	0.71087471	1.0	217
+index	strict	elsewhere	G2 G87 G63	0	212	0	0.924484	1.0	1.0	217
+index	strict	elsewhere	G2 G87 G64 G13.2	0	26	0	0.141227	1.0	1.0	217
+index	strict	elsewhere	G2 G87 G64 G75	0	64	1	0.170424	0.15757489	1.0	217
+index	strict	elsewhere	G3 G13.1	1	34	0	0.132921	1.0	1.0	217
+index	strict	elsewhere	G3 G13.2	1	71	0	0.277741	1.0	1.0	217
+index	strict	elsewhere	G3 G2 G296 G64 G75	0	27	1	0.108457	0.10321293	1.0	217
+index	strict	elsewhere	G3 G2 G296 G75	0	30	0	0.114501	1.0	1.0	217
+index	strict	elsewhere	G3 G2 G64 G75	0	20	0	0.130023	1.0	1.0	217
+index	strict	elsewhere	G3 G2 G75	0	57	0	0.117885	1.0	1.0	217
+index	strict	elsewhere	G3 G2 G87 G54	0	28	0	0.112084	1.0	1.0	217
+index	strict	elsewhere	G3 G296 G13.2	1	1	0	0.0	1.0	1.0	217
+index	strict	elsewhere	G3 G296 G296 G64 G75	0	54	2	0.390037	0.05676633	1.0	217
+index	strict	elsewhere	G3 G296 G296 G75	0	54	0	0.264906	1.0	1.0	217
+index	strict	elsewhere	G3 G296 G64 G75	0	61	0	0.442393	1.0	1.0	217
+index	strict	elsewhere	G3 G296 G75	0	32	0	0.13286	1.0	1.0	217
+index	strict	elsewhere	G3 G296 G87 G54	0	27	0	0.164196	1.0	1.0	217
+index	strict	elsewhere	G3 G296 G87 G64 G75	0	21	0	0.041918	1.0	1.0	217
+index	strict	elsewhere	G3 G57 G54	0	43	1	0.162629	0.15121478	1.0	217
+index	strict	elsewhere	G3 G57 G63	0	70	0	0.25444	1.0	1.0	217
+index	strict	elsewhere	G3 G75	0	52	1	0.131205	0.12363857	1.0	217
+index	strict	elsewhere	G3 G87 G54	0	37	1	0.258988	0.23098561	1.0	217
+index	strict	elsewhere	G3 G87 G63	0	26	0	0.105571	1.0	1.0	217
+index	strict	elsewhere	G3a G13.1	1	2	0	0.015442	1.0	1.0	217
+index	strict	elsewhere	G3a G13.2	1	5	0	0.018764	1.0	1.0	217
+index	strict	elsewhere	G3a G296 G13.2	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G3b G13.1	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G3b G13.2	1	2	0	0.003096	1.0	1.0	217
+index	strict	elsewhere	G3b G296 G13.2	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G3u G13.1	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G3u G13.2	1	2	0	0.003322	1.0	1.0	217
+index	strict	elsewhere	G3u G296 G13.2	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G4 G296 G296 G75	0	22	0	0.072212	1.0	1.0	217
+index	strict	elsewhere	G4 G296 G75	0	67	0	0.309137	1.0	1.0	217
+index	strict	elsewhere	G4 G296 G87 G54	0	22	1	0.111657	0.1066287	1.0	217
+index	strict	elsewhere	G4 G75	0	112	1	0.439399	0.36275529	1.0	217
+index	strict	elsewhere	G4 G87	0	23	0	0.065799	1.0	1.0	217
+index	strict	elsewhere	G4 G87 G54	0	65	0	0.233543	1.0	1.0	217
+index	strict	elsewhere	G4 G87 G63	0	46	0	0.039567	1.0	1.0	217
+index	strict	elsewhere	G5 G296	0	21	0	0.093007	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G296 G64 G75	0	77	0	0.478159	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G296 G75	0	134	0	0.63261	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G3 G75	0	29	0	0.166809	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G4 G75	0	63	1	0.37	0.31223604	1.0	217
+index	strict	elsewhere	G5 G296 G57 G54	0	21	1	0.172668	0.16045092	1.0	217
+index	strict	elsewhere	G5 G296 G64 G75	0	380	2	2.77077	0.7729239	1.0	217
+index	strict	elsewhere	G5 G296 G75	0	225	0	1.423062	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G87	0	41	0	0.105679	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G87 G54	0	91	0	0.567405	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G87 G63	0	53	0	0.184676	1.0	1.0	217
+index	strict	elsewhere	G5 G296 G87 G64 G75	0	33	0	0.150935	1.0	1.0	217
+index	strict	elsewhere	G5 G4 G75	0	69	1	0.486806	0.3891344	1.0	217
+index	strict	elsewhere	G5 G57 G63	0	30	0	0.175943	1.0	1.0	217
+index	strict	elsewhere	G5 G64 G75	0	44	0	0.189049	1.0	1.0	217
+index	strict	elsewhere	G5 G75	0	88	0	0.413807	1.0	1.0	217
+index	strict	elsewhere	G5 G87	0	94	0	0.301204	1.0	1.0	217
+index	strict	elsewhere	G5 G87 G54	0	159	1	0.607417	0.45933146	1.0	217
+index	strict	elsewhere	G5 G87 G63	0	69	0	0.272251	1.0	1.0	217
+index	strict	elsewhere	G5 G87 G64 G75	0	29	0	0.079424	1.0	1.0	217
+index	strict	elsewhere	G54	0	59	0	0.28532	1.0	1.0	217
+index	strict	elsewhere	G54 G2 G296 G64 G75	0	89	0	0.472268	1.0	1.0	217
+index	strict	elsewhere	G54 G2 G296 G75	0	32	0	0.190579	1.0	1.0	217
+index	strict	elsewhere	G54 G3 G13.2	0	38	0	0.149283	1.0	1.0	217
+index	strict	elsewhere	G54 G3 G296 G296 G64 G75	0	40	2	0.182465	0.01380172	1.0	217
+index	strict	elsewhere	G54 G3 G296 G296 G75	0	30	0	0.152252	1.0	1.0	217
+index	strict	elsewhere	G54 G3 G296 G64 G75	0	29	0	0.138725	1.0	1.0	217
+index	strict	elsewhere	G54 G3 G57 G63	0	23	0	0.0826	1.0	1.0	217
+index	strict	elsewhere	G54 G5 G296 G64 G75	0	37	0	0.233629	1.0	1.0	217
+index	strict	elsewhere	G54 G87 G63	0	26	0	0.109086	1.0	1.0	217
+index	strict	elsewhere	G57 G54	0	200	0	0.592621	1.0	1.0	217
+index	strict	elsewhere	G57 G63	0	282	0	0.875362	1.0	1.0	217
+index	strict	elsewhere	G57 G8 G63	0	57	0	0.175431	1.0	1.0	217
+index	strict	elsewhere	G63	0	206	1	0.669822	0.49248337	1.0	217
+index	strict	elsewhere	G63 G13.1	0	29	0	0.200503	1.0	1.0	217
+index	strict	elsewhere	G63 G13.2	0	112	1	0.582136	0.44454775	1.0	217
+index	strict	elsewhere	G63 G57 G54	0	47	1	0.261516	0.23172401	1.0	217
+index	strict	elsewhere	G63 G57 G63	0	52	0	0.223129	1.0	1.0	217
+index	strict	elsewhere	G63 G87 G54	0	38	0	0.250742	1.0	1.0	217
+index	strict	elsewhere	G63 G87 G63	0	31	0	0.113603	1.0	1.0	217
+index	strict	elsewhere	G64	0	22	0	0.069165	1.0	1.0	217
+index	strict	elsewhere	G64 G13.1	0	118	2	0.547195	0.10275094	1.0	217
+index	strict	elsewhere	G64 G13.2	0	525	1	1.980339	0.86938315	1.0	217
+index	strict	elsewhere	G64 G2 G75	0	20	0	0.045439	1.0	1.0	217
+index	strict	elsewhere	G64 G296 G8 G8 G8 G9	0	23	0	0.094865	1.0	1.0	217
+index	strict	elsewhere	G64 G57 G54	0	201	2	0.757874	0.17516168	1.0	217
+index	strict	elsewhere	G64 G57 G63	0	217	1	0.944906	0.6161968	1.0	217
+index	strict	elsewhere	G64 G57 G799	0	20	0	0.086318	1.0	1.0	217
+index	strict	elsewhere	G64 G57 G8 G63	0	54	0	0.191209	1.0	1.0	217
+index	strict	elsewhere	G64 G75	0	206	2	0.699218	0.1543733	1.0	217
+index	strict	elsewhere	G64 G87 G54	0	89	0	0.490429	1.0	1.0	217
+index	strict	elsewhere	G64 G87 G63	0	29	0	0.076649	1.0	1.0	217
+index	strict	elsewhere	G75	0	100	0	0.397441	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G13.2	0	55	0	0.076346	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G2 G75	0	20	0	0.006689	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G296 G296 G64 G75	0	32	0	0.165711	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G296 G296 G75	0	53	0	0.161838	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G296 G64 G75	0	28	0	0.126151	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G57 G54	0	20	0	0.030574	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G57 G63	0	36	0	0.100846	1.0	1.0	217
+index	strict	elsewhere	G75 G3 G75	0	25	0	0.022994	1.0	1.0	217
+index	strict	elsewhere	G7a G2 G296 G64 G75	0	29	0	0.154969	1.0	1.0	217
+index	strict	elsewhere	G87	0	56	0	0.12772	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G13.1	1	115	0	0.583581	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G13.2	1	11	0	0.017241	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G2 G296 G64 G75	0	37	1	0.135893	0.12771655	1.0	217
+index	strict	elsewhere	G87 G3 G2 G296 G75	0	45	1	0.147443	0.1379972	1.0	217
+index	strict	elsewhere	G87 G3 G2 G64 G75	0	30	1	0.135394	0.12770292	1.0	217
+index	strict	elsewhere	G87 G3 G2 G75	0	59	1	0.223613	0.20197502	1.0	217
+index	strict	elsewhere	G87 G3 G2 G87 G54	0	23	0	0.077946	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G296 G296 G75	0	27	0	0.135454	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G296 G64 G75	0	159	0	0.980511	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G296 G75	0	222	2	1.23319	0.35069147	1.0	217
+index	strict	elsewhere	G87 G3 G296 G296 G87	0	22	1	0.080218	0.07756378	1.0	217
+index	strict	elsewhere	G87 G3 G296 G296 G87 G64 G75	0	20	0	0.090328	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G64 G75	0	219	1	1.640247	0.81551694	1.0	217
+index	strict	elsewhere	G87 G3 G296 G75	0	95	0	0.726995	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G87	0	23	2	0.070293	0.0019785	1.0	217
+index	strict	elsewhere	G87 G3 G296 G87 G54	0	67	0	0.307228	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G87 G63	0	45	0	0.165979	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G296 G87 G64 G75	0	50	0	0.180093	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G57 G54	0	234	0	0.899685	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G57 G63	0	214	0	0.760781	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G57 G8 G63	0	43	0	0.13933	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G75	0	132	2	0.462737	0.07769548	1.0	217
+index	strict	elsewhere	G87 G3 G87 G54	0	96	0	0.376281	1.0	1.0	217
+index	strict	elsewhere	G87 G3 G87 G63	0	32	0	0.129053	1.0	1.0	217
+index	strict	elsewhere	G87 G3a G13.1	1	7	0	0.037629	1.0	1.0	217
+index	strict	elsewhere	G87 G3a G13.2	1	140	1	0.499815	0.39664084	1.0	217
+index	strict	elsewhere	G87 G3a G296 G8 G8 G9	1	2	0	0.006192	1.0	1.0	217
+index	strict	elsewhere	G87 G3a G296 G8 G8 G9a	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G87 G3b G13.1	1	1	0	0.003322	1.0	1.0	217
+index	strict	elsewhere	G87 G3b G13.2	1	105	0	0.295869	1.0	1.0	217
+index	strict	elsewhere	G87 G3u G13.1	1	0	0	0	1.0	1.0	217
+index	strict	elsewhere	G87 G3u G13.2	1	9	0	0.031565	1.0	1.0	217
+index	strict	elsewhere	G87 G54	0	531	5	3.288957	0.23090284	1.0	217
+index	strict	elsewhere	G87 G54 G13.2	0	35	1	0.12779	0.12066629	1.0	217
+index	strict	elsewhere	G87 G54 G2 G296 G64 G75	0	22	0	0.13455	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G3 G13.1	0	21	0	0.100855	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G3 G13.2	0	26	0	0.122622	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G3 G296 G296 G64 G75	0	32	0	0.156558	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G3 G296 G296 G75	0	32	0	0.215636	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G3 G296 G64 G75	0	25	0	0.222235	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G3 G57 G63	0	22	0	0.050071	1.0	1.0	217
+index	strict	elsewhere	G87 G54 G87 G63	0	22	0	0.080248	1.0	1.0	217
+index	strict	elsewhere	G87 G63	0	332	0	1.456957	1.0	1.0	217
+index	strict	elsewhere	G87 G63 G13.2	0	34	0	0.123082	1.0	1.0	217
+index	strict	elsewhere	G87 G64 G13.2	0	46	0	0.122316	1.0	1.0	217
+index	strict	elsewhere	G87 G64 G75	0	29	0	0.067618	1.0	1.0	217
+index	strict	elsewhere	G87 G7a G2 G296 G64 G75	0	41	0	0.225969	1.0	1.0	217
+index	strict	elsewhere	G87 G7a G2 G296 G75	0	21	0	0.080727	1.0	1.0	217
+index	strict	elsewhere	G87 G8 G8 G9	0	21	0	0.080783	1.0	1.0	217
+index	strict	star	G1 G87 G3 G13.1	0	37	0	0.174391	1.0	1.0	86
+index	strict	star	G1 G87 G3 G2 G296 G64 G75	0	37	0	0.126291	1.0	1.0	86
+index	strict	star	G1 G87 G3 G2 G64 G75	0	23	0	0.121887	1.0	1.0	86
+index	strict	star	G1 G87 G3 G2 G75	0	22	0	0.097591	1.0	1.0	86
+index	strict	star	G1 G87 G3 G296 G296 G296 G75	0	24	1	0.165655	0.15403216	1.0	86
+index	strict	star	G1 G87 G3 G296 G296 G64 G75	0	122	2	0.677661	0.14610661	1.0	86
+index	strict	star	G1 G87 G3 G296 G296 G75	0	129	0	0.924755	1.0	1.0	86
+index	strict	star	G1 G87 G3 G296 G64 G75	0	49	0	0.32769	1.0	1.0	86
+index	strict	star	G1 G87 G3 G296 G75	0	46	1	0.375933	0.31720325	1.0	86
+index	strict	star	G1 G87 G3 G57 G54	0	46	0	0.37102	1.0	1.0	86
+index	strict	star	G1 G87 G3 G57 G63	0	45	0	0.195787	1.0	1.0	86
+index	strict	star	G1 G87 G3 G57 G8 G63	0	30	0	0.134773	1.0	1.0	86
+index	strict	star	G1 G87 G3 G75	0	26	0	0.159248	1.0	1.0	86
+index	strict	star	G1 G87 G3 G87 G54	0	20	0	0.102846	1.0	1.0	86
+index	strict	star	G1 G87 G3a G13.2	0	83	1	0.355783	0.30193213	1.0	86
+index	strict	star	G1 G87 G3b G13.2	0	33	0	0.12233	1.0	1.0	86
+index	strict	star	G1 G87 G54	0	22	0	0.104335	1.0	1.0	86
+index	strict	star	G13.1	0	31	0	0.151194	1.0	1.0	86
+index	strict	star	G13.2	0	143	0	0.482055	1.0	1.0	86
+index	strict	star	G2 G296 G296 G75	0	60	0	0.269543	1.0	1.0	86
+index	strict	star	G2 G296 G4 G75	0	22	0	0.147208	1.0	1.0	86
+index	strict	star	G2 G296 G64 G75	0	151	1	0.829058	0.56931981	1.0	86
+index	strict	star	G2 G296 G75	0	99	0	0.538789	1.0	1.0	86
+index	strict	star	G2 G296 G87	0	21	0	0.093577	1.0	1.0	86
+index	strict	star	G2 G296 G87 G54	0	41	0	0.164444	1.0	1.0	86
+index	strict	star	G2 G296 G87 G64 G75	0	22	0	0.083078	1.0	1.0	86
+index	strict	star	G2 G4 G75	0	46	0	0.205051	1.0	1.0	86
+index	strict	star	G2 G57 G63	0	24	0	0.103843	1.0	1.0	86
+index	strict	star	G2 G64 G75	0	35	0	0.163591	1.0	1.0	86
+index	strict	star	G2 G87 G54	0	59	1	0.310087	0.26876684	1.0	86
+index	strict	star	G2 G87 G63	0	22	0	0.070356	1.0	1.0	86
+index	strict	star	G3 G13.1	1	10	0	0.038872	1.0	1.0	86
+index	strict	star	G3 G13.2	1	25	0	0.101338	1.0	1.0	86
+index	strict	star	G3 G296 G13.2	1	0	0	0	1.0	1.0	86
+index	strict	star	G3 G296 G296 G64 G75	0	26	1	0.157308	0.14663301	1.0	86
+index	strict	star	G3 G57 G63	0	21	0	0.109489	1.0	1.0	86
+index	strict	star	G3a G13.1	1	1	0	0.003096	1.0	1.0	86
+index	strict	star	G3a G13.2	1	2	0	0.006418	1.0	1.0	86
+index	strict	star	G3a G296 G13.2	1	0	0	0	1.0	1.0	86
+index	strict	star	G3b G13.1	1	0	0	0	1.0	1.0	86
+index	strict	star	G3b G13.2	1	1	0	0.003096	1.0	1.0	86
+index	strict	star	G3b G296 G13.2	1	0	0	0	1.0	1.0	86
+index	strict	star	G3u G13.1	1	0	0	0	1.0	1.0	86
+index	strict	star	G3u G13.2	1	1	0	0.003322	1.0	1.0	86
+index	strict	star	G3u G296 G13.2	1	0	0	0	1.0	1.0	86
+index	strict	star	G5 G296 G296 G64 G75	0	23	0	0.09988	1.0	1.0	86
+index	strict	star	G5 G296 G296 G75	0	44	0	0.169891	1.0	1.0	86
+index	strict	star	G5 G296 G4 G75	0	23	1	0.188601	0.17399181	1.0	86
+index	strict	star	G5 G296 G64 G75	0	98	0	0.681815	1.0	1.0	86
+index	strict	star	G5 G296 G75	0	69	0	0.527234	1.0	1.0	86
+index	strict	star	G5 G296 G87 G54	0	23	0	0.165811	1.0	1.0	86
+index	strict	star	G5 G87 G54	0	20	1	0.14612	0.13700035	1.0	86
+index	strict	star	G54	0	22	0	0.134297	1.0	1.0	86
+index	strict	star	G54 G2 G296 G64 G75	0	40	0	0.193444	1.0	1.0	86
+index	strict	star	G54 G3 G13.2	0	32	0	0.134413	1.0	1.0	86
+index	strict	star	G54 G3 G296 G296 G64 G75	0	32	1	0.124265	0.11770987	1.0	86
+index	strict	star	G54 G3 G296 G296 G75	0	27	0	0.111225	1.0	1.0	86
+index	strict	star	G57 G54	0	102	0	0.363014	1.0	1.0	86
+index	strict	star	G57 G63	0	109	0	0.406663	1.0	1.0	86
+index	strict	star	G57 G8 G63	0	27	0	0.101786	1.0	1.0	86
+index	strict	star	G63 G13.2	0	38	0	0.14111	1.0	1.0	86
+index	strict	star	G64 G13.2	0	63	0	0.224893	1.0	1.0	86
+index	strict	star	G64 G57 G54	0	20	0	0.149775	1.0	1.0	86
+index	strict	star	G64 G57 G63	0	26	0	0.079064	1.0	1.0	86
+index	strict	star	G87 G3 G13.1	1	41	0	0.210544	1.0	1.0	86
+index	strict	star	G87 G3 G13.2	1	0	0	0	1.0	1.0	86
+index	strict	star	G87 G3 G2 G296 G64 G75	0	21	1	0.075693	0.07327079	1.0	86
+index	strict	star	G87 G3 G296 G296 G64 G75	0	82	0	0.442952	1.0	1.0	86
+index	strict	star	G87 G3 G296 G296 G75	0	119	2	0.765229	0.17693916	1.0	86
+index	strict	star	G87 G3 G296 G64 G75	0	70	0	0.482667	1.0	1.0	86
+index	strict	star	G87 G3 G296 G75	0	27	0	0.226459	1.0	1.0	86
+index	strict	star	G87 G3 G296 G87 G54	0	22	0	0.122204	1.0	1.0	86
+index	strict	star	G87 G3 G57 G54	0	85	0	0.390807	1.0	1.0	86
+index	strict	star	G87 G3 G57 G63	0	79	0	0.256485	1.0	1.0	86
+index	strict	star	G87 G3 G57 G8 G63	0	33	0	0.104384	1.0	1.0	86
+index	strict	star	G87 G3 G75	0	21	0	0.136386	1.0	1.0	86
+index	strict	star	G87 G3a G13.1	1	5	0	0.01548	1.0	1.0	86
+index	strict	star	G87 G3a G13.2	1	62	1	0.26196	0.23265758	1.0	86
+index	strict	star	G87 G3a G296 G8 G8 G9	1	2	0	0.006192	1.0	1.0	86
+index	strict	star	G87 G3a G296 G8 G8 G9a	1	0	0	0	1.0	1.0	86
+index	strict	star	G87 G3b G13.1	1	1	0	0.003322	1.0	1.0	86
+index	strict	star	G87 G3b G13.2	1	55	0	0.189609	1.0	1.0	86
+index	strict	star	G87 G3u G13.1	1	0	0	0	1.0	1.0	86
+index	strict	star	G87 G3u G13.2	1	4	0	0.013406	1.0	1.0	86
+index	strict	star	G87 G54	0	100	0	0.610427	1.0	1.0	86
+index	strict	star	G87 G63	0	67	0	0.289746	1.0	1.0	86
+index	strict	196	G3 G13.1	1	8	0	0.086207	1.0	1.0	22
+index	strict	196	G3 G13.2	1	4	0	0.043103	1.0	1.0	22
+index	strict	196	G3 G296 G13.2	1	1	1	0.010776	0.01077586	1.0	22
+index	strict	196	G3a G13.1	1	0	0	0	1.0	1.0	22
+index	strict	196	G3a G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G3a G296 G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G3b G13.1	1	0	0	0	1.0	1.0	22
+index	strict	196	G3b G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G3b G296 G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G3u G13.1	1	0	0	0	1.0	1.0	22
+index	strict	196	G3u G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G3u G296 G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3 G13.1	1	18	0	0.193966	1.0	1.0	22
+index	strict	196	G87 G3 G13.2	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3a G13.1	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3a G13.2	1	7	2	0.075431	0.00191297	0.50502528	22
+index	strict	196	G87 G3a G296 G8 G8 G9	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3a G296 G8 G8 G9a	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3b G13.1	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3b G13.2	1	3	0	0.032328	1.0	1.0	22
+index	strict	196	G87 G3u G13.1	1	0	0	0	1.0	1.0	22
+index	strict	196	G87 G3u G13.2	1	2	0	0.021552	1.0	1.0	22
+index	tips	elsewhere	G1 G87	0	41	0	0.233452	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G13.1	0	186	2	1.266749	0.36330005	1.0	205
+index	tips	elsewhere	G1 G87 G3 G13.2	0	268	2	1.359708	0.39628729	1.0	205
+index	tips	elsewhere	G1 G87 G3 G2 G296 G64 G75	0	54	0	0.233797	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G2 G296 G75	0	36	0	0.115201	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G2 G64 G75	0	64	0	0.26079	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G2 G75	0	86	0	0.350477	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G2 G87 G54	0	26	0	0.030042	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G296 G296 G75	0	38	1	0.241696	0.2164237	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G296 G64	0	20	0	0.133961	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G296 G64 G75	0	319	9	2.436374	0.00062635	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G296 G75	0	257	2	1.884285	0.56680911	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G64 G75	0	287	3	2.503675	0.4605663	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G75	0	106	2	0.898514	0.22641899	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G8 G8 G9	0	26	0	0.172238	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G87 G54	0	44	0	0.22712	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G87 G63	0	22	0	0.163112	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G296 G87 G64 G75	0	36	1	0.142287	0.13358353	1.0	205
+index	tips	elsewhere	G1 G87 G3 G57 G54	0	217	2	1.3735	0.40138553	1.0	205
+index	tips	elsewhere	G1 G87 G3 G57 G63	0	172	2	0.88158	0.22022273	1.0	205
+index	tips	elsewhere	G1 G87 G3 G57 G8 G63	0	41	0	0.167062	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G75	0	163	0	0.79461	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G87 G54	0	108	0	0.506795	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G3 G87 G63	0	36	0	0.123947	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G4 G75	0	20	0	0.046048	1.0	1.0	205
+index	tips	elsewhere	G1 G87 G54	0	132	5	1.120572	0.00480631	1.0	205
+index	tips	elsewhere	G1 G87 G64 G13.2	0	30	1	0.142501	0.13392514	1.0	205
+index	tips	elsewhere	G1 G87 G7a G2 G296 G64 G75	0	31	0	0.166414	1.0	1.0	205
+index	tips	elsewhere	G13.1	0	71	0	0.310917	1.0	1.0	205
+index	tips	elsewhere	G13.2	0	372	0	1.327011	1.0	1.0	205
+index	tips	elsewhere	G13.3	0	42	0	0.139163	1.0	1.0	205
+index	tips	elsewhere	G2 G13.2	0	32	0	0.141273	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G296 G3 G75	0	20	0	0.114029	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G296 G63	0	25	0	0.110806	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G296 G64 G75	0	49	0	0.319381	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G296 G75	0	151	0	0.822458	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G3 G75	0	69	0	0.261858	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G4 G75	0	81	0	0.540904	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G57 G54	0	31	0	0.175746	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G57 G63	0	27	0	0.066194	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G63	0	27	0	0.151769	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G64 G13.2	0	25	0	0.094234	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G64 G57 G54	0	24	1	0.126079	0.11926061	1.0	205
+index	tips	elsewhere	G2 G296 G64 G57 G63	0	28	0	0.14788	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G64 G75	0	424	4	2.979658	0.34800075	1.0	205
+index	tips	elsewhere	G2 G296 G75	0	302	0	1.846203	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G87	0	45	0	0.171986	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G87 G54	0	140	0	0.733007	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G87 G63	0	102	0	0.493499	1.0	1.0	205
+index	tips	elsewhere	G2 G296 G87 G64 G75	0	63	0	0.260541	1.0	1.0	205
+index	tips	elsewhere	G2 G3 G75	0	25	0	0.039889	1.0	1.0	205
+index	tips	elsewhere	G2 G4 G296 G75	0	34	0	0.151382	1.0	1.0	205
+index	tips	elsewhere	G2 G4 G75	0	157	0	0.855775	1.0	1.0	205
+index	tips	elsewhere	G2 G54	0	26	0	0.174709	1.0	1.0	205
+index	tips	elsewhere	G2 G57 G54	0	36	1	0.204284	0.18606427	1.0	205
+index	tips	elsewhere	G2 G57 G63	0	62	0	0.283702	1.0	1.0	205
+index	tips	elsewhere	G2 G64 G57 G54	0	20	0	0.082184	1.0	1.0	205
+index	tips	elsewhere	G2 G64 G75	0	122	0	0.678438	1.0	1.0	205
+index	tips	elsewhere	G2 G75	0	150	0	0.547302	1.0	1.0	205
+index	tips	elsewhere	G2 G87	0	82	0	0.303558	1.0	1.0	205
+index	tips	elsewhere	G2 G87 G3 G75	0	50	0	0.188227	1.0	1.0	205
+index	tips	elsewhere	G2 G87 G4 G75	0	21	0	0.09741	1.0	1.0	205
+index	tips	elsewhere	G2 G87 G54	0	346	1	1.268818	0.72616717	1.0	205
+index	tips	elsewhere	G2 G87 G63	0	212	0	0.929337	1.0	1.0	205
+index	tips	elsewhere	G2 G87 G64 G13.2	0	26	0	0.144786	1.0	1.0	205
+index	tips	elsewhere	G2 G87 G64 G75	0	64	1	0.176573	0.16274753	1.0	205
+index	tips	elsewhere	G3 G13.1	1	36	0	0.173455	1.0	1.0	205
+index	tips	elsewhere	G3 G13.2	1	80	0	0.314692	1.0	1.0	205
+index	tips	elsewhere	G3 G2 G296 G64 G75	0	30	1	0.139259	0.13056159	1.0	205
+index	tips	elsewhere	G3 G2 G296 G75	0	31	0	0.120931	1.0	1.0	205
+index	tips	elsewhere	G3 G2 G64 G75	0	22	0	0.15634	1.0	1.0	205
+index	tips	elsewhere	G3 G2 G75	0	59	0	0.125319	1.0	1.0	205
+index	tips	elsewhere	G3 G2 G87 G54	0	29	0	0.121888	1.0	1.0	205
+index	tips	elsewhere	G3 G296 G13.2	1	1	0	0.0	1.0	1.0	205
+index	tips	elsewhere	G3 G296 G296 G64 G75	0	58	2	0.462025	0.07686235	1.0	205
+index	tips	elsewhere	G3 G296 G296 G75	0	58	0	0.301576	1.0	1.0	205
+index	tips	elsewhere	G3 G296 G64 G75	0	69	0	0.558949	1.0	1.0	205
+index	tips	elsewhere	G3 G296 G75	0	33	0	0.135281	1.0	1.0	205
+index	tips	elsewhere	G3 G296 G87 G54	0	29	0	0.183537	1.0	1.0	205
+index	tips	elsewhere	G3 G296 G87 G64 G75	0	22	0	0.049731	1.0	1.0	205
+index	tips	elsewhere	G3 G57 G54	0	49	1	0.195376	0.17873704	1.0	205
+index	tips	elsewhere	G3 G57 G63	0	77	0	0.336925	1.0	1.0	205
+index	tips	elsewhere	G3 G75	0	57	1	0.155589	0.14495827	1.0	205
+index	tips	elsewhere	G3 G87 G54	0	42	1	0.304448	0.26538473	1.0	205
+index	tips	elsewhere	G3 G87 G63	0	29	0	0.132853	1.0	1.0	205
+index	tips	elsewhere	G3a G296 G13.2	1	0	0	0	1.0	1.0	205
+index	tips	elsewhere	G3b G296 G13.2	1	0	0	0	1.0	1.0	205
+index	tips	elsewhere	G3u G296 G13.2	1	0	0	0	1.0	1.0	205
+index	tips	elsewhere	G4 G296 G296 G75	0	22	0	0.072212	1.0	1.0	205
+index	tips	elsewhere	G4 G296 G75	0	67	0	0.321781	1.0	1.0	205
+index	tips	elsewhere	G4 G296 G87 G54	0	22	1	0.111657	0.1066287	1.0	205
+index	tips	elsewhere	G4 G75	0	112	1	0.44199	0.36440619	1.0	205
+index	tips	elsewhere	G4 G87	0	23	0	0.068389	1.0	1.0	205
+index	tips	elsewhere	G4 G87 G54	0	65	0	0.238725	1.0	1.0	205
+index	tips	elsewhere	G4 G87 G63	0	46	0	0.039567	1.0	1.0	205
+index	tips	elsewhere	G5 G296	0	21	0	0.093007	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G296 G64 G75	0	77	0	0.546702	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G296 G75	0	134	0	0.69831	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G3 G75	0	30	0	0.176613	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G4 G75	0	63	1	0.42481	0.34931261	1.0	205
+index	tips	elsewhere	G5 G296 G57 G54	0	21	1	0.187718	0.17311077	1.0	205
+index	tips	elsewhere	G5 G296 G64 G75	0	380	2	3.173891	0.83384134	1.0	205
+index	tips	elsewhere	G5 G296 G75	0	225	0	1.559207	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G87	0	41	0	0.114091	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G87 G54	0	91	0	0.624308	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G87 G63	0	53	0	0.189529	1.0	1.0	205
+index	tips	elsewhere	G5 G296 G87 G64 G75	0	33	0	0.155947	1.0	1.0	205
+index	tips	elsewhere	G5 G4 G75	0	69	1	0.518267	0.40819576	1.0	205
+index	tips	elsewhere	G5 G57 G63	0	30	0	0.187713	1.0	1.0	205
+index	tips	elsewhere	G5 G64 G75	0	44	0	0.201617	1.0	1.0	205
+index	tips	elsewhere	G5 G75	0	88	0	0.445344	1.0	1.0	205
+index	tips	elsewhere	G5 G87	0	94	0	0.326772	1.0	1.0	205
+index	tips	elsewhere	G5 G87 G54	0	159	1	0.662617	0.4886657	1.0	205
+index	tips	elsewhere	G5 G87 G63	0	69	0	0.287989	1.0	1.0	205
+index	tips	elsewhere	G5 G87 G64 G75	0	29	0	0.079424	1.0	1.0	205
+index	tips	elsewhere	G54	0	59	0	0.298762	1.0	1.0	205
+index	tips	elsewhere	G54 G2 G296 G64 G75	0	89	0	0.612976	1.0	1.0	205
+index	tips	elsewhere	G54 G2 G296 G75	0	32	0	0.21665	1.0	1.0	205
+index	tips	elsewhere	G54 G3 G13.2	0	39	0	0.169242	1.0	1.0	205
+index	tips	elsewhere	G54 G3 G296 G296 G64 G75	0	40	2	0.203144	0.01698511	1.0	205
+index	tips	elsewhere	G54 G3 G296 G296 G75	0	30	0	0.166316	1.0	1.0	205
+index	tips	elsewhere	G54 G3 G296 G64 G75	0	30	0	0.184845	1.0	1.0	205
+index	tips	elsewhere	G54 G3 G57 G63	0	24	0	0.091517	1.0	1.0	205
+index	tips	elsewhere	G54 G5 G296 G64 G75	0	37	0	0.26173	1.0	1.0	205
+index	tips	elsewhere	G54 G87 G63	0	26	0	0.13355	1.0	1.0	205
+index	tips	elsewhere	G57 G54	0	200	0	0.665768	1.0	1.0	205
+index	tips	elsewhere	G57 G63	0	282	1	0.967559	0.62451808	1.0	205
+index	tips	elsewhere	G57 G8 G63	0	57	0	0.194364	1.0	1.0	205
+index	tips	elsewhere	G63	0	206	1	0.710718	0.51304304	1.0	205
+index	tips	elsewhere	G63 G13.1	0	29	0	0.228258	1.0	1.0	205
+index	tips	elsewhere	G63 G13.2	0	112	1	0.659296	0.48624917	1.0	205
+index	tips	elsewhere	G63 G57 G54	0	47	1	0.277862	0.24428833	1.0	205
+index	tips	elsewhere	G63 G57 G63	0	52	0	0.252341	1.0	1.0	205
+index	tips	elsewhere	G63 G87 G54	0	38	0	0.287177	1.0	1.0	205
+index	tips	elsewhere	G63 G87 G63	0	31	0	0.126887	1.0	1.0	205
+index	tips	elsewhere	G64	0	22	0	0.069165	1.0	1.0	205
+index	tips	elsewhere	G64 G13.1	0	118	2	0.591846	0.11731315	1.0	205
+index	tips	elsewhere	G64 G13.2	0	525	1	2.030814	0.8758636	1.0	205
+index	tips	elsewhere	G64 G2 G75	0	20	0	0.045439	1.0	1.0	205
+index	tips	elsewhere	G64 G296 G8 G8 G8 G9	0	23	0	0.09939	1.0	1.0	205
+index	tips	elsewhere	G64 G57 G54	0	201	2	0.878076	0.21896753	1.0	205
+index	tips	elsewhere	G64 G57 G63	0	217	1	1.014498	0.64251685	1.0	205
+index	tips	elsewhere	G64 G57 G799	0	20	0	0.097529	1.0	1.0	205
+index	tips	elsewhere	G64 G57 G8 G63	0	54	0	0.206105	1.0	1.0	205
+index	tips	elsewhere	G64 G75	0	206	2	0.805637	0.192332	1.0	205
+index	tips	elsewhere	G64 G87 G54	0	89	0	0.519563	1.0	1.0	205
+index	tips	elsewhere	G64 G87 G63	0	29	0	0.076649	1.0	1.0	205
+index	tips	elsewhere	G75	0	100	0	0.428313	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G13.2	0	56	0	0.088914	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G2 G75	0	21	0	0.010011	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G296 G296 G64 G75	0	35	0	0.194621	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G296 G296 G75	0	55	0	0.175009	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G296 G64 G75	0	31	0	0.151623	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G57 G54	0	21	0	0.033165	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G57 G63	0	45	0	0.147903	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G75	0	27	0	0.038661	1.0	1.0	205
+index	tips	elsewhere	G75 G3 G87 G54	0	20	0	0.046288	1.0	1.0	205
+index	tips	elsewhere	G7a G2 G296 G64 G75	0	29	0	0.17764	1.0	1.0	205
+index	tips	elsewhere	G87	0	56	0	0.142258	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G13.1	1	123	0	0.648146	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G13.2	1	265	1	0.9232	0.60722758	1.0	205
+index	tips	elsewhere	G87 G3 G2 G296 G64 G75	0	42	1	0.172861	0.15951795	1.0	205
+index	tips	elsewhere	G87 G3 G2 G296 G75	0	47	1	0.17364	0.16043475	1.0	205
+index	tips	elsewhere	G87 G3 G2 G64 G75	0	32	1	0.156619	0.14613485	1.0	205
+index	tips	elsewhere	G87 G3 G2 G75	0	63	1	0.2293	0.20650671	1.0	205
+index	tips	elsewhere	G87 G3 G2 G87 G54	0	25	0	0.085758	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G2 G87 G63	0	22	0	0.07683	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G296 G296 G75	0	30	0	0.155371	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G296 G64 G75	0	168	0	1.106499	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G296 G75	0	230	2	1.355658	0.39483875	1.0	205
+index	tips	elsewhere	G87 G3 G296 G296 G87	0	22	1	0.080218	0.07756378	1.0	205
+index	tips	elsewhere	G87 G3 G296 G296 G87 G63	0	20	0	0.114511	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G296 G87 G64 G75	0	21	0	0.10418	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G64 G75	0	232	2	1.899237	0.57326849	1.0	205
+index	tips	elsewhere	G87 G3 G296 G75	0	103	0	0.79253	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G8 G8 G9	1	19	0	0.115469	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G8 G8 G9a	1	0	0	0	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G87	0	25	2	0.087114	0.00315475	1.0	205
+index	tips	elsewhere	G87 G3 G296 G87 G54	0	77	0	0.396536	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G87 G63	0	48	0	0.187813	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G296 G87 G64 G75	0	51	0	0.187906	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G57 G54	0	258	0	1.054532	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G57 G54 G75	0	21	0	0.106739	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G57 G63	0	239	0	0.976449	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G57 G8 G63	0	47	0	0.165513	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G75	0	142	2	0.530513	0.09826645	1.0	205
+index	tips	elsewhere	G87 G3 G87 G54	0	110	0	0.456565	1.0	1.0	205
+index	tips	elsewhere	G87 G3 G87 G63	0	37	0	0.145875	1.0	1.0	205
+index	tips	elsewhere	G87 G54	0	531	5	3.520645	0.27529935	1.0	205
+index	tips	elsewhere	G87 G54 G13.2	0	35	1	0.130053	0.12266025	1.0	205
+index	tips	elsewhere	G87 G54 G2 G296 G64 G75	0	22	0	0.156735	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G3 G13.1	0	22	0	0.130621	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G3 G13.2	0	30	0	0.142273	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G3 G296 G296 G64 G75	0	33	0	0.179843	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G3 G296 G296 G75	0	34	0	0.230798	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G3 G296 G64 G75	0	28	0	0.260189	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G3 G57 G63	0	22	0	0.057534	1.0	1.0	205
+index	tips	elsewhere	G87 G54 G87 G63	0	22	0	0.090844	1.0	1.0	205
+index	tips	elsewhere	G87 G63	0	332	0	1.50217	1.0	1.0	205
+index	tips	elsewhere	G87 G63 G13.2	0	34	0	0.123082	1.0	1.0	205
+index	tips	elsewhere	G87 G64 G13.2	0	46	0	0.128465	1.0	1.0	205
+index	tips	elsewhere	G87 G64 G75	0	29	0	0.067618	1.0	1.0	205
+index	tips	elsewhere	G87 G7a G2 G296 G64 G75	0	41	0	0.236115	1.0	1.0	205
+index	tips	elsewhere	G87 G7a G2 G296 G75	0	21	0	0.083148	1.0	1.0	205
+index	tips	elsewhere	G87 G8 G8 G9	0	21	0	0.083374	1.0	1.0	205
+index	tips	star	G1 G87 G3 G13.1	0	40	0	0.206964	1.0	1.0	74
+index	tips	star	G1 G87 G3 G13.2	0	124	1	0.533998	0.41807034	1.0	74
+index	tips	star	G1 G87 G3 G2 G296 G64 G75	0	41	0	0.148666	1.0	1.0	74
+index	tips	star	G1 G87 G3 G2 G296 G75	0	20	0	0.070767	1.0	1.0	74
+index	tips	star	G1 G87 G3 G2 G64 G75	0	25	0	0.135649	1.0	1.0	74
+index	tips	star	G1 G87 G3 G2 G75	0	23	0	0.106509	1.0	1.0	74
+index	tips	star	G1 G87 G3 G296 G296 G296 G75	0	24	1	0.172443	0.15978704	1.0	74
+index	tips	star	G1 G87 G3 G296 G296 G64 G75	0	150	3	0.89594	0.0583407	1.0	74
+index	tips	star	G1 G87 G3 G296 G296 G75	0	132	0	1.009668	1.0	1.0	74
+index	tips	star	G1 G87 G3 G296 G64 G75	0	74	0	0.527087	1.0	1.0	74
+index	tips	star	G1 G87 G3 G296 G75	0	48	1	0.427483	0.35197124	1.0	74
+index	tips	star	G1 G87 G3 G57 G54	0	48	0	0.393684	1.0	1.0	74
+index	tips	star	G1 G87 G3 G57 G63	0	49	0	0.234873	1.0	1.0	74
+index	tips	star	G1 G87 G3 G57 G8 G63	0	31	0	0.138095	1.0	1.0	74
+index	tips	star	G1 G87 G3 G75	0	29	0	0.172321	1.0	1.0	74
+index	tips	star	G1 G87 G3 G87 G54	0	21	0	0.115707	1.0	1.0	74
+index	tips	star	G1 G87 G54	0	22	0	0.113385	1.0	1.0	74
+index	tips	star	G13.1	0	31	0	0.167361	1.0	1.0	74
+index	tips	star	G13.2	0	143	0	0.526973	1.0	1.0	74
+index	tips	star	G2 G296 G296 G75	0	60	0	0.290553	1.0	1.0	74
+index	tips	star	G2 G296 G4 G75	0	22	0	0.153995	1.0	1.0	74
+index	tips	star	G2 G296 G64 G75	0	151	1	0.88931	0.59494448	1.0	74
+index	tips	star	G2 G296 G75	0	99	0	0.575941	1.0	1.0	74
+index	tips	star	G2 G296 G87	0	21	0	0.105378	1.0	1.0	74
+index	tips	star	G2 G296 G87 G54	0	41	0	0.185124	1.0	1.0	74
+index	tips	star	G2 G296 G87 G64 G75	0	22	0	0.088899	1.0	1.0	74
+index	tips	star	G2 G4 G75	0	46	0	0.216852	1.0	1.0	74
+index	tips	star	G2 G57 G63	0	24	0	0.113369	1.0	1.0	74
+index	tips	star	G2 G64 G75	0	35	0	0.184098	1.0	1.0	74
+index	tips	star	G2 G87 G54	0	59	1	0.328834	0.28243642	1.0	74
+index	tips	star	G2 G87 G63	0	22	0	0.072618	1.0	1.0	74
+index	tips	star	G3 G13.1	1	11	0	0.041968	1.0	1.0	74
+index	tips	star	G3 G13.2	1	29	0	0.116595	1.0	1.0	74
+index	tips	star	G3 G296 G13.2	1	0	0	0	1.0	1.0	74
+index	tips	star	G3 G296 G296 G64 G75	0	28	1	0.171217	0.15852105	1.0	74
+index	tips	star	G3 G57 G63	0	21	0	0.116436	1.0	1.0	74
+index	tips	star	G3a G296 G13.2	1	0	0	0	1.0	1.0	74
+index	tips	star	G3b G296 G13.2	1	0	0	0	1.0	1.0	74
+index	tips	star	G3u G296 G13.2	1	0	0	0	1.0	1.0	74
+index	tips	star	G5 G296 G296 G64 G75	0	23	0	0.106997	1.0	1.0	74
+index	tips	star	G5 G296 G296 G75	0	44	0	0.206751	1.0	1.0	74
+index	tips	star	G5 G296 G4 G75	0	23	1	0.193126	0.17773788	1.0	74
+index	tips	star	G5 G296 G64 G75	0	98	0	0.732077	1.0	1.0	74
+index	tips	star	G5 G296 G75	0	69	0	0.534021	1.0	1.0	74
+index	tips	star	G5 G296 G87 G54	0	23	0	0.174053	1.0	1.0	74
+index	tips	star	G5 G87 G54	0	20	1	0.155646	0.14527298	1.0	74
+index	tips	star	G54	0	22	0	0.140277	1.0	1.0	74
+index	tips	star	G54 G2 G296 G64 G75	0	40	0	0.215579	1.0	1.0	74
+index	tips	star	G54 G3 G13.2	0	33	0	0.145751	1.0	1.0	74
+index	tips	star	G54 G3 G296 G296 G64 G75	0	32	1	0.144945	0.13596037	1.0	74
+index	tips	star	G54 G3 G296 G296 G75	0	27	0	0.125289	1.0	1.0	74
+index	tips	star	G57 G54	0	102	0	0.401634	1.0	1.0	74
+index	tips	star	G57 G63	0	109	0	0.439779	1.0	1.0	74
+index	tips	star	G57 G8 G63	0	27	0	0.107766	1.0	1.0	74
+index	tips	star	G63 G13.2	0	38	0	0.157436	1.0	1.0	74
+index	tips	star	G64 G13.2	0	63	0	0.237978	1.0	1.0	74
+index	tips	star	G64 G57 G54	0	20	0	0.159301	1.0	1.0	74
+index	tips	star	G64 G57 G63	0	26	0	0.081327	1.0	1.0	74
+index	tips	star	G87 G3 G13.1	1	47	0	0.236292	1.0	1.0	74
+index	tips	star	G87 G3 G13.2	1	121	1	0.481448	0.38616098	1.0	74
+index	tips	star	G87 G3 G2 G296 G64 G75	0	26	1	0.103653	0.0989395	1.0	74
+index	tips	star	G87 G3 G296 G296 G64 G75	0	87	0	0.498252	1.0	1.0	74
+index	tips	star	G87 G3 G296 G296 G75	0	121	2	0.835459	0.20267462	1.0	74
+index	tips	star	G87 G3 G296 G64 G75	0	76	1	0.586693	0.45230197	1.0	74
+index	tips	star	G87 G3 G296 G75	0	27	0	0.238089	1.0	1.0	74
+index	tips	star	G87 G3 G296 G8 G8 G9	1	12	0	0.077253	1.0	1.0	74
+index	tips	star	G87 G3 G296 G8 G8 G9a	1	0	0	0	1.0	1.0	74
+index	tips	star	G87 G3 G296 G87 G54	0	22	0	0.136414	1.0	1.0	74
+index	tips	star	G87 G3 G57 G54	0	89	0	0.435622	1.0	1.0	74
+index	tips	star	G87 G3 G57 G63	0	87	0	0.304929	1.0	1.0	74
+index	tips	star	G87 G3 G57 G8 G63	0	36	0	0.118967	1.0	1.0	74
+index	tips	star	G87 G3 G75	0	23	0	0.149696	1.0	1.0	74
+index	tips	star	G87 G54	0	100	0	0.637404	1.0	1.0	74
+index	tips	star	G87 G63	0	67	0	0.306231	1.0	1.0	74
+index	tips	196	G3 G13.1	1	8	0	0.086207	1.0	1.0	10
+index	tips	196	G3 G13.2	1	4	0	0.043103	1.0	1.0	10
+index	tips	196	G3 G296 G13.2	1	1	1	0.010776	0.01077586	1.0	10
+index	tips	196	G3a G296 G13.2	1	0	0	0	1.0	1.0	10
+index	tips	196	G3b G296 G13.2	1	0	0	0	1.0	1.0	10
+index	tips	196	G3u G296 G13.2	1	0	0	0	1.0	1.0	10
+index	tips	196	G87 G3 G13.1	1	18	0	0.193966	1.0	1.0	10
+index	tips	196	G87 G3 G13.2	1	12	2	0.12931	0.00588222	0.70586688	10
+index	tips	196	G87 G3 G296 G8 G8 G9	1	0	0	0	1.0	1.0	10
+index	tips	196	G87 G3 G296 G8 G8 G9a	1	0	0	0	1.0	1.0	10
+trial	strict	elsewhere	G1 G87	0	30	0	0.12576	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G13.1	0	173	2	0.934732	0.23967896	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G2 G296 G64 G75	0	50	0	0.178782	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G2 G296 G75	0	34	0	0.082026	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G2 G64 G75	0	60	0	0.196416	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G2 G75	0	80	0	0.270771	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G2 G87 G54	0	25	0	0.021033	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G296 G296 G75	0	37	1	0.235408	0.21152884	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G296 G64 G75	0	236	2	1.402201	0.41138103	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G296 G75	0	252	1	1.669444	0.81833725	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G64 G75	0	205	2	1.519849	0.45245521	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G75	0	100	2	0.755432	0.17407508	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G8 G8 G9	0	20	0	0.130937	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G87 G54	0	38	0	0.150772	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G87 G63	0	22	0	0.128775	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G296 G87 G64 G75	0	36	1	0.106788	0.10191832	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G57 G54	0	209	2	1.189353	0.33476113	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G57 G63	0	162	1	0.697252	0.50578944	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G57 G8 G63	0	40	0	0.164091	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G75	0	153	0	0.661233	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G87 G54	0	96	0	0.348065	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3 G87 G63	0	32	0	0.103964	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3a G13.2	0	186	1	0.815561	0.56173873	1.0	207
+trial	strict	elsewhere	G1 G87 G3a G296 G296 G64 G75	0	53	2	0.35061	0.04718779	1.0	207
+trial	strict	elsewhere	G1 G87 G3a G296 G64 G75	0	61	0	0.453098	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3b G13.2	0	57	0	0.191553	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3b G296 G296 G64 G75	0	21	0	0.116415	1.0	1.0	207
+trial	strict	elsewhere	G1 G87 G3u G13.2	0	23	1	0.096328	0.09237159	1.0	207
+trial	strict	elsewhere	G1 G87 G54	0	131	5	0.951163	0.0023231	1.0	207
+trial	strict	elsewhere	G1 G87 G64 G13.2	0	31	1	0.13979	0.13157774	1.0	207
+trial	strict	elsewhere	G1 G87 G7a G2 G296 G64 G75	0	31	0	0.144599	1.0	1.0	207
+trial	strict	elsewhere	G13.1	0	70	0	0.287077	1.0	1.0	207
+trial	strict	elsewhere	G13.2	0	363	0	1.194592	1.0	1.0	207
+trial	strict	elsewhere	G13.3	0	40	0	0.113189	1.0	1.0	207
+trial	strict	elsewhere	G2 G13.2	0	31	0	0.126979	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G296 G63	0	27	0	0.101586	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G296 G64 G75	0	50	0	0.258061	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G296 G75	0	159	0	0.751449	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G3 G75	0	66	0	0.210804	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G4 G75	0	81	0	0.492443	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G57 G54	0	30	0	0.135122	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G57 G63	0	27	0	0.068396	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G63	0	27	0	0.140515	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G64 G13.2	0	27	0	0.088241	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G64 G57 G54	0	24	1	0.115294	0.10959618	1.0	207
+trial	strict	elsewhere	G2 G296 G64 G57 G63	0	30	0	0.151403	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G64 G75	0	425	4	2.674202	0.27836167	1.0	207
+trial	strict	elsewhere	G2 G296 G75	0	302	0	1.584479	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G87	0	44	0	0.116597	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G87 G54	0	143	0	0.661076	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G87 G63	0	103	0	0.423792	1.0	1.0	207
+trial	strict	elsewhere	G2 G296 G87 G64 G75	0	63	0	0.204261	1.0	1.0	207
+trial	strict	elsewhere	G2 G3 G75	0	24	0	0.027418	1.0	1.0	207
+trial	strict	elsewhere	G2 G4 G296 G75	0	34	0	0.134956	1.0	1.0	207
+trial	strict	elsewhere	G2 G4 G75	0	156	0	0.791232	1.0	1.0	207
+trial	strict	elsewhere	G2 G54	0	25	0	0.106295	1.0	1.0	207
+trial	strict	elsewhere	G2 G57 G54	0	37	1	0.182689	0.16804955	1.0	207
+trial	strict	elsewhere	G2 G57 G63	0	62	0	0.259274	1.0	1.0	207
+trial	strict	elsewhere	G2 G64 G75	0	122	0	0.650476	1.0	1.0	207
+trial	strict	elsewhere	G2 G75	0	144	0	0.492013	1.0	1.0	207
+trial	strict	elsewhere	G2 G87	0	63	0	0.194172	1.0	1.0	207
+trial	strict	elsewhere	G2 G87 G3 G75	0	47	0	0.055329	1.0	1.0	207
+trial	strict	elsewhere	G2 G87 G4 G75	0	27	0	0.091034	1.0	1.0	207
+trial	strict	elsewhere	G2 G87 G54	0	344	1	1.153162	0.69235695	1.0	207
+trial	strict	elsewhere	G2 G87 G63	0	211	0	0.799939	1.0	1.0	207
+trial	strict	elsewhere	G2 G87 G64 G13.2	0	27	0	0.163723	1.0	1.0	207
+trial	strict	elsewhere	G2 G87 G64 G75	0	63	1	0.161774	0.15028645	1.0	207
+trial	strict	elsewhere	G3 G13.1	1	35	0	0.135367	1.0	1.0	207
+trial	strict	elsewhere	G3 G13.2	1	69	0	0.25876	1.0	1.0	207
+trial	strict	elsewhere	G3 G2 G296 G64 G75	0	25	1	0.107862	0.10267352	1.0	207
+trial	strict	elsewhere	G3 G2 G296 G75	0	28	0	0.058224	1.0	1.0	207
+trial	strict	elsewhere	G3 G2 G64 G75	0	20	0	0.130246	1.0	1.0	207
+trial	strict	elsewhere	G3 G2 G75	0	54	0	0.111408	1.0	1.0	207
+trial	strict	elsewhere	G3 G2 G87 G54	0	28	0	0.065266	1.0	1.0	207
+trial	strict	elsewhere	G3 G296 G13.2	1	1	0	0.0	1.0	1.0	207
+trial	strict	elsewhere	G3 G296 G296 G64 G75	0	53	2	0.398444	0.05900838	1.0	207
+trial	strict	elsewhere	G3 G296 G296 G75	0	51	0	0.16691	1.0	1.0	207
+trial	strict	elsewhere	G3 G296 G64 G75	0	58	0	0.417155	1.0	1.0	207
+trial	strict	elsewhere	G3 G296 G75	0	30	0	0.121552	1.0	1.0	207
+trial	strict	elsewhere	G3 G296 G87 G54	0	27	0	0.155519	1.0	1.0	207
+trial	strict	elsewhere	G3 G296 G87 G64 G75	0	22	0	0.047415	1.0	1.0	207
+trial	strict	elsewhere	G3 G57 G54	0	42	1	0.164054	0.1524412	1.0	207
+trial	strict	elsewhere	G3 G57 G63	0	67	0	0.233233	1.0	1.0	207
+trial	strict	elsewhere	G3 G75	0	44	1	0.091004	0.08738864	1.0	207
+trial	strict	elsewhere	G3 G87 G54	0	37	1	0.262375	0.23377673	1.0	207
+trial	strict	elsewhere	G3 G87 G63	0	26	0	0.074239	1.0	1.0	207
+trial	strict	elsewhere	G3a G13.1	1	2	0	0.015689	1.0	1.0	207
+trial	strict	elsewhere	G3a G13.2	1	5	0	0.018989	1.0	1.0	207
+trial	strict	elsewhere	G3a G296 G13.2	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G3b G13.1	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G3b G13.2	1	2	0	0.00303	1.0	1.0	207
+trial	strict	elsewhere	G3b G296 G13.2	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G3u G13.1	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G3u G13.2	1	2	0	0.0033	1.0	1.0	207
+trial	strict	elsewhere	G3u G296 G13.2	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G4 G296 G296 G75	0	22	0	0.064439	1.0	1.0	207
+trial	strict	elsewhere	G4 G296 G75	0	59	0	0.240534	1.0	1.0	207
+trial	strict	elsewhere	G4 G296 G87 G54	0	21	1	0.101556	0.09746284	1.0	207
+trial	strict	elsewhere	G4 G75	0	95	1	0.39195	0.33188129	1.0	207
+trial	strict	elsewhere	G4 G87 G54	0	64	0	0.193017	1.0	1.0	207
+trial	strict	elsewhere	G4 G87 G63	0	44	0	0.025371	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G296 G64 G75	0	79	0	0.50401	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G296 G75	0	135	0	0.588648	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G3 G75	0	29	0	0.161167	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G4 G75	0	63	1	0.377845	0.31770651	1.0	207
+trial	strict	elsewhere	G5 G296 G57 G54	0	21	1	0.181125	0.1679044	1.0	207
+trial	strict	elsewhere	G5 G296 G64 G75	0	382	2	2.80193	0.7782872	1.0	207
+trial	strict	elsewhere	G5 G296 G75	0	222	0	1.336663	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G87	0	38	0	0.081316	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G87 G54	0	90	0	0.545894	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G87 G63	0	53	0	0.181699	1.0	1.0	207
+trial	strict	elsewhere	G5 G296 G87 G64 G75	0	34	0	0.133143	1.0	1.0	207
+trial	strict	elsewhere	G5 G4 G75	0	70	1	0.475854	0.38238845	1.0	207
+trial	strict	elsewhere	G5 G57 G63	0	30	0	0.177395	1.0	1.0	207
+trial	strict	elsewhere	G5 G64 G75	0	44	0	0.19392	1.0	1.0	207
+trial	strict	elsewhere	G5 G75	0	81	0	0.357695	1.0	1.0	207
+trial	strict	elsewhere	G5 G87	0	77	0	0.267542	1.0	1.0	207
+trial	strict	elsewhere	G5 G87 G54	0	160	1	0.543452	0.42293437	1.0	207
+trial	strict	elsewhere	G5 G87 G63	0	69	0	0.249644	1.0	1.0	207
+trial	strict	elsewhere	G5 G87 G64 G75	0	27	0	0.054549	1.0	1.0	207
+trial	strict	elsewhere	G54	0	58	0	0.278308	1.0	1.0	207
+trial	strict	elsewhere	G54 G2 G296 G64 G75	0	89	0	0.479105	1.0	1.0	207
+trial	strict	elsewhere	G54 G2 G296 G75	0	32	0	0.18893	1.0	1.0	207
+trial	strict	elsewhere	G54 G3 G13.2	0	38	0	0.149576	1.0	1.0	207
+trial	strict	elsewhere	G54 G3 G296 G296 G64 G75	0	40	2	0.187701	0.01458418	1.0	207
+trial	strict	elsewhere	G54 G3 G296 G296 G75	0	30	0	0.153169	1.0	1.0	207
+trial	strict	elsewhere	G54 G3 G296 G64 G75	0	28	0	0.143743	1.0	1.0	207
+trial	strict	elsewhere	G54 G3 G57 G63	0	23	0	0.082354	1.0	1.0	207
+trial	strict	elsewhere	G54 G5 G296 G64 G75	0	37	0	0.234689	1.0	1.0	207
+trial	strict	elsewhere	G54 G87 G63	0	26	0	0.109471	1.0	1.0	207
+trial	strict	elsewhere	G57 G54	0	201	0	0.602526	1.0	1.0	207
+trial	strict	elsewhere	G57 G63	0	274	0	0.862259	1.0	1.0	207
+trial	strict	elsewhere	G57 G8 G63	0	53	0	0.168699	1.0	1.0	207
+trial	strict	elsewhere	G63	0	198	1	0.650293	0.4823071	1.0	207
+trial	strict	elsewhere	G63 G13.1	0	29	0	0.199688	1.0	1.0	207
+trial	strict	elsewhere	G63 G13.2	0	108	1	0.587907	0.44787283	1.0	207
+trial	strict	elsewhere	G63 G57 G54	0	45	1	0.260974	0.23132478	1.0	207
+trial	strict	elsewhere	G63 G57 G63	0	51	0	0.223527	1.0	1.0	207
+trial	strict	elsewhere	G63 G87 G54	0	37	0	0.217755	1.0	1.0	207
+trial	strict	elsewhere	G63 G87 G63	0	30	0	0.111356	1.0	1.0	207
+trial	strict	elsewhere	G64 G13.1	0	111	2	0.512422	0.09165523	1.0	207
+trial	strict	elsewhere	G64 G13.2	0	509	1	1.749242	0.83451648	1.0	207
+trial	strict	elsewhere	G64 G296 G8 G8 G8 G9	0	23	0	0.087449	1.0	1.0	207
+trial	strict	elsewhere	G64 G57 G54	0	196	2	0.729024	0.1648621	1.0	207
+trial	strict	elsewhere	G64 G57 G63	0	214	1	0.943091	0.61555327	1.0	207
+trial	strict	elsewhere	G64 G57 G8 G63	0	53	0	0.183094	1.0	1.0	207
+trial	strict	elsewhere	G64 G75	0	181	2	0.625306	0.12887346	1.0	207
+trial	strict	elsewhere	G64 G87 G54	0	88	0	0.48512	1.0	1.0	207
+trial	strict	elsewhere	G64 G87 G63	0	27	0	0.080028	1.0	1.0	207
+trial	strict	elsewhere	G75	0	105	0	0.376737	1.0	1.0	207
+trial	strict	elsewhere	G75 G3 G13.2	0	56	0	0.078624	1.0	1.0	207
+trial	strict	elsewhere	G75 G3 G296 G296 G64 G75	0	31	0	0.16402	1.0	1.0	207
+trial	strict	elsewhere	G75 G3 G296 G296 G75	0	53	0	0.18557	1.0	1.0	207
+trial	strict	elsewhere	G75 G3 G296 G64 G75	0	27	0	0.121765	1.0	1.0	207
+trial	strict	elsewhere	G75 G3 G57 G63	0	35	0	0.100295	1.0	1.0	207
+trial	strict	elsewhere	G75 G3 G75	0	25	0	0.02032	1.0	1.0	207
+trial	strict	elsewhere	G7a G2 G296 G64 G75	0	28	0	0.158921	1.0	1.0	207
+trial	strict	elsewhere	G87	0	49	0	0.126345	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G13.1	1	115	0	0.587239	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G13.2	1	11	0	0.017241	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G2 G296 G64 G75	0	37	1	0.140382	0.13165361	1.0	207
+trial	strict	elsewhere	G87 G3 G2 G296 G75	0	44	1	0.147653	0.13818607	1.0	207
+trial	strict	elsewhere	G87 G3 G2 G64 G75	0	30	1	0.13954	0.13133545	1.0	207
+trial	strict	elsewhere	G87 G3 G2 G75	0	58	1	0.185363	0.17054114	1.0	207
+trial	strict	elsewhere	G87 G3 G2 G87 G54	0	23	0	0.05324	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G296 G296 G75	0	27	0	0.150764	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G296 G64 G75	0	157	0	1.012369	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G296 G75	0	218	2	1.237074	0.35214242	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G296 G87	0	21	1	0.080599	0.0779243	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G296 G87 G64 G75	0	20	0	0.088642	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G64 G75	0	218	1	1.65494	0.81809433	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G75	0	96	0	0.736531	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G87	0	21	1	0.065428	0.06373333	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G87 G54	0	65	0	0.278696	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G87 G63	0	43	0	0.165135	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G296 G87 G64 G75	0	48	0	0.162051	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G57 G54	0	232	0	0.917149	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G57 G63	0	217	0	0.757423	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G57 G799	0	20	0	0.083868	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G57 G8 G63	0	43	0	0.139217	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G75	0	129	2	0.442671	0.07186734	1.0	207
+trial	strict	elsewhere	G87 G3 G87 G54	0	93	0	0.3673	1.0	1.0	207
+trial	strict	elsewhere	G87 G3 G87 G63	0	30	0	0.130129	1.0	1.0	207
+trial	strict	elsewhere	G87 G3a G13.1	1	7	0	0.037614	1.0	1.0	207
+trial	strict	elsewhere	G87 G3a G13.2	1	140	1	0.509121	0.40229348	1.0	207
+trial	strict	elsewhere	G87 G3a G296 G8 G8 G9	1	2	0	0.006061	1.0	1.0	207
+trial	strict	elsewhere	G87 G3a G296 G8 G8 G9a	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G87 G3b G13.1	1	1	0	0.0033	1.0	1.0	207
+trial	strict	elsewhere	G87 G3b G13.2	1	103	0	0.305125	1.0	1.0	207
+trial	strict	elsewhere	G87 G3u G13.1	1	0	0	0	1.0	1.0	207
+trial	strict	elsewhere	G87 G3u G13.2	1	9	0	0.032051	1.0	1.0	207
+trial	strict	elsewhere	G87 G54	0	523	5	3.163919	0.20788677	1.0	207
+trial	strict	elsewhere	G87 G54 G13.2	0	34	1	0.13491	0.12694527	1.0	207
+trial	strict	elsewhere	G87 G54 G2 G296 G64 G75	0	22	0	0.134599	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G3 G13.1	0	20	0	0.097895	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G3 G13.2	0	25	0	0.121538	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G3 G296 G296 G64 G75	0	32	0	0.16383	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G3 G296 G296 G75	0	32	0	0.214783	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G3 G296 G64 G75	0	25	0	0.224312	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G3 G57 G63	0	22	0	0.049382	1.0	1.0	207
+trial	strict	elsewhere	G87 G54 G87 G63	0	22	0	0.084019	1.0	1.0	207
+trial	strict	elsewhere	G87 G63	0	328	0	1.412638	1.0	1.0	207
+trial	strict	elsewhere	G87 G63 G13.2	0	34	0	0.105949	1.0	1.0	207
+trial	strict	elsewhere	G87 G64 G13.2	0	47	0	0.125712	1.0	1.0	207
+trial	strict	elsewhere	G87 G64 G75	0	28	0	0.067863	1.0	1.0	207
+trial	strict	elsewhere	G87 G7a G2 G296 G64 G75	0	41	0	0.228869	1.0	1.0	207
+trial	strict	elsewhere	G87 G7a G2 G296 G75	0	22	0	0.083549	1.0	1.0	207
+trial	strict	star	G1 G87 G3 G13.1	0	37	0	0.182861	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G2 G296 G64 G75	0	37	0	0.129786	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G2 G64 G75	0	23	0	0.125589	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G2 G75	0	22	0	0.101033	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G296 G296 G296 G75	0	24	1	0.17864	0.16507688	1.0	85
+trial	strict	star	G1 G87 G3 G296 G296 G64 G75	0	122	2	0.699044	0.15359488	1.0	85
+trial	strict	star	G1 G87 G3 G296 G296 G75	0	129	0	0.965271	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G296 G64 G75	0	49	0	0.343354	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G296 G75	0	46	1	0.388552	0.32593323	1.0	85
+trial	strict	star	G1 G87 G3 G57 G54	0	46	0	0.379761	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G57 G63	0	45	0	0.200248	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G57 G8 G63	0	30	0	0.134855	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G75	0	26	0	0.163891	1.0	1.0	85
+trial	strict	star	G1 G87 G3 G87 G54	0	20	0	0.102098	1.0	1.0	85
+trial	strict	star	G1 G87 G3a G13.2	0	83	1	0.359448	0.30449558	1.0	85
+trial	strict	star	G1 G87 G3b G13.2	0	33	0	0.1217	1.0	1.0	85
+trial	strict	star	G1 G87 G54	0	22	0	0.108488	1.0	1.0	85
+trial	strict	star	G13.1	0	30	0	0.159152	1.0	1.0	85
+trial	strict	star	G13.2	0	143	0	0.496581	1.0	1.0	85
+trial	strict	star	G2 G296 G296 G64 G75	0	20	0	0.108238	1.0	1.0	85
+trial	strict	star	G2 G296 G296 G75	0	66	0	0.305434	1.0	1.0	85
+trial	strict	star	G2 G296 G4 G75	0	22	0	0.152618	1.0	1.0	85
+trial	strict	star	G2 G296 G64 G75	0	151	1	0.863109	0.58408042	1.0	85
+trial	strict	star	G2 G296 G75	0	100	0	0.553259	1.0	1.0	85
+trial	strict	star	G2 G296 G87	0	22	0	0.082349	1.0	1.0	85
+trial	strict	star	G2 G296 G87 G54	0	43	0	0.171577	1.0	1.0	85
+trial	strict	star	G2 G296 G87 G64 G75	0	22	0	0.082556	1.0	1.0	85
+trial	strict	star	G2 G4 G75	0	46	0	0.220801	1.0	1.0	85
+trial	strict	star	G2 G57 G63	0	24	0	0.104283	1.0	1.0	85
+trial	strict	star	G2 G64 G75	0	35	0	0.175774	1.0	1.0	85
+trial	strict	star	G2 G87 G54	0	60	1	0.317832	0.27445698	1.0	85
+trial	strict	star	G2 G87 G63	0	22	0	0.07376	1.0	1.0	85
+trial	strict	star	G3 G13.1	1	11	0	0.041398	1.0	1.0	85
+trial	strict	star	G3 G13.2	1	24	0	0.091767	1.0	1.0	85
+trial	strict	star	G3 G296 G13.2	1	0	0	0	1.0	1.0	85
+trial	strict	star	G3 G296 G296 G64 G75	0	26	1	0.174195	0.16109851	1.0	85
+trial	strict	star	G3a G13.1	1	1	0	0.00303	1.0	1.0	85
+trial	strict	star	G3a G13.2	1	2	0	0.006331	1.0	1.0	85
+trial	strict	star	G3a G296 G13.2	1	0	0	0	1.0	1.0	85
+trial	strict	star	G3b G13.1	1	0	0	0	1.0	1.0	85
+trial	strict	star	G3b G13.2	1	1	0	0.00303	1.0	1.0	85
+trial	strict	star	G3b G296 G13.2	1	0	0	0	1.0	1.0	85
+trial	strict	star	G3u G13.1	1	0	0	0	1.0	1.0	85
+trial	strict	star	G3u G13.2	1	1	0	0.0033	1.0	1.0	85
+trial	strict	star	G3u G296 G13.2	1	0	0	0	1.0	1.0	85
+trial	strict	star	G5 G296 G296 G64 G75	0	24	0	0.107255	1.0	1.0	85
+trial	strict	star	G5 G296 G296 G75	0	44	0	0.170717	1.0	1.0	85
+trial	strict	star	G5 G296 G4 G75	0	23	1	0.195012	0.1793603	1.0	85
+trial	strict	star	G5 G296 G64 G75	0	98	0	0.697238	1.0	1.0	85
+trial	strict	star	G5 G296 G75	0	68	0	0.511907	1.0	1.0	85
+trial	strict	star	G5 G296 G87 G54	0	23	0	0.167065	1.0	1.0	85
+trial	strict	star	G54	0	22	0	0.139509	1.0	1.0	85
+trial	strict	star	G54 G2 G296 G64 G75	0	40	0	0.198461	1.0	1.0	85
+trial	strict	star	G54 G3 G13.2	0	32	0	0.134768	1.0	1.0	85
+trial	strict	star	G54 G3 G296 G296 G64 G75	0	32	1	0.12882	0.12175284	1.0	85
+trial	strict	star	G54 G3 G296 G296 G75	0	27	0	0.111955	1.0	1.0	85
+trial	strict	star	G57 G54	0	104	0	0.377633	1.0	1.0	85
+trial	strict	star	G57 G63	0	108	0	0.422403	1.0	1.0	85
+trial	strict	star	G57 G8 G63	0	26	0	0.096923	1.0	1.0	85
+trial	strict	star	G63 G13.2	0	37	0	0.136052	1.0	1.0	85
+trial	strict	star	G64 G13.2	0	62	0	0.222308	1.0	1.0	85
+trial	strict	star	G64 G57 G54	0	20	0	0.155808	1.0	1.0	85
+trial	strict	star	G64 G57 G63	0	26	0	0.079023	1.0	1.0	85
+trial	strict	star	G87 G3 G13.1	1	41	0	0.215335	1.0	1.0	85
+trial	strict	star	G87 G3 G13.2	1	0	0	0	1.0	1.0	85
+trial	strict	star	G87 G3 G2 G296 G64 G75	0	21	1	0.079647	0.07694927	1.0	85
+trial	strict	star	G87 G3 G296 G296 G64 G75	0	81	0	0.477063	1.0	1.0	85
+trial	strict	star	G87 G3 G296 G296 G75	0	119	2	0.796239	0.18821795	1.0	85
+trial	strict	star	G87 G3 G296 G64 G75	0	70	0	0.516012	1.0	1.0	85
+trial	strict	star	G87 G3 G296 G75	0	28	0	0.235054	1.0	1.0	85
+trial	strict	star	G87 G3 G296 G87 G54	0	21	0	0.113259	1.0	1.0	85
+trial	strict	star	G87 G3 G57 G54	0	85	0	0.407282	1.0	1.0	85
+trial	strict	star	G87 G3 G57 G63	0	80	0	0.267822	1.0	1.0	85
+trial	strict	star	G87 G3 G57 G8 G63	0	33	0	0.104777	1.0	1.0	85
+trial	strict	star	G87 G3 G75	0	21	0	0.141161	1.0	1.0	85
+trial	strict	star	G87 G3a G13.1	1	5	0	0.015152	1.0	1.0	85
+trial	strict	star	G87 G3a G13.2	1	62	1	0.270321	0.23910652	1.0	85
+trial	strict	star	G87 G3a G296 G8 G8 G9	1	2	0	0.006061	1.0	1.0	85
+trial	strict	star	G87 G3a G296 G8 G8 G9a	1	0	0	0	1.0	1.0	85
+trial	strict	star	G87 G3b G13.1	1	1	0	0.0033	1.0	1.0	85
+trial	strict	star	G87 G3b G13.2	1	55	0	0.196937	1.0	1.0	85
+trial	strict	star	G87 G3u G13.1	1	0	0	0	1.0	1.0	85
+trial	strict	star	G87 G3u G13.2	1	4	0	0.013406	1.0	1.0	85
+trial	strict	star	G87 G54	0	99	0	0.636657	1.0	1.0	85
+trial	strict	star	G87 G63	0	66	0	0.281203	1.0	1.0	85
+trial	strict	196	G3 G13.1	1	8	0	0.086768	1.0	1.0	22
+trial	strict	196	G3 G13.2	1	4	0	0.043384	1.0	1.0	22
+trial	strict	196	G3 G296 G13.2	1	1	1	0.010846	0.01084599	1.0	22
+trial	strict	196	G3a G13.1	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3a G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3a G296 G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3b G13.1	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3b G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3b G296 G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3u G13.1	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3u G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G3u G296 G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3 G13.1	1	18	0	0.195228	1.0	1.0	22
+trial	strict	196	G87 G3 G13.2	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3a G13.1	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3a G13.2	1	7	2	0.075922	0.0019377	0.51155385	22
+trial	strict	196	G87 G3a G296 G8 G8 G9	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3a G296 G8 G8 G9a	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3b G13.1	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3b G13.2	1	3	0	0.032538	1.0	1.0	22
+trial	strict	196	G87 G3u G13.1	1	0	0	0	1.0	1.0	22
+trial	strict	196	G87 G3u G13.2	1	2	0	0.021692	1.0	1.0	22
+trial	tips	elsewhere	G1 G87	0	30	0	0.130699	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G13.1	0	186	2	1.27542	0.36645555	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G13.2	0	266	2	1.331428	0.38621	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G2 G296 G64 G75	0	54	0	0.236966	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G2 G296 G75	0	36	0	0.114504	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G2 G64 G75	0	64	0	0.264188	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G2 G75	0	84	0	0.309559	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G2 G87 G54	0	26	0	0.030379	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G296 G296 G75	0	38	1	0.254508	0.22654874	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G296 G64 G75	0	318	9	2.447151	0.0006499	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G296 G75	0	257	2	1.882158	0.56632501	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G64 G75	0	287	3	2.513979	0.46326158	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G75	0	105	2	0.87613	0.21814941	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G8 G8 G9	0	26	0	0.17306	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G87 G54	0	42	0	0.201901	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G87 G63	0	22	0	0.131244	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G296 G87 G64 G75	0	36	1	0.112766	0.10730124	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G57 G54	0	217	2	1.390187	0.40735178	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G57 G63	0	172	2	0.872775	0.21697346	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G57 G8 G63	0	41	0	0.167391	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G75	0	164	0	0.79691	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G87 G54	0	108	0	0.503006	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G3 G87 G63	0	36	0	0.124664	1.0	1.0	195
+trial	tips	elsewhere	G1 G87 G54	0	131	5	1.104108	0.00451763	1.0	195
+trial	tips	elsewhere	G1 G87 G64 G13.2	0	31	1	0.13979	0.13157774	1.0	195
+trial	tips	elsewhere	G1 G87 G7a G2 G296 G64 G75	0	31	0	0.166704	1.0	1.0	195
+trial	tips	elsewhere	G13.1	0	70	0	0.319267	1.0	1.0	195
+trial	tips	elsewhere	G13.2	0	363	0	1.271791	1.0	1.0	195
+trial	tips	elsewhere	G13.3	0	40	0	0.125707	1.0	1.0	195
+trial	tips	elsewhere	G2 G13.2	0	31	0	0.129803	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G296 G3 G75	0	20	0	0.113802	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G296 G63	0	27	0	0.117187	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G296 G64 G75	0	50	0	0.316769	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G296 G75	0	159	0	0.852089	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G3 G75	0	68	0	0.260154	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G4 G75	0	81	0	0.567237	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G57 G54	0	30	0	0.175711	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G57 G63	0	27	0	0.068396	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G63	0	27	0	0.152608	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G64 G13.2	0	27	0	0.107676	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G64 G57 G54	0	24	1	0.127438	0.12048147	1.0	195
+trial	tips	elsewhere	G2 G296 G64 G57 G63	0	30	0	0.161714	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G64 G75	0	425	4	3.04075	0.36202316	1.0	195
+trial	tips	elsewhere	G2 G296 G75	0	302	0	1.764518	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G87	0	44	0	0.131176	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G87 G54	0	143	0	0.718306	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G87 G63	0	103	0	0.439284	1.0	1.0	195
+trial	tips	elsewhere	G2 G296 G87 G64 G75	0	63	0	0.212862	1.0	1.0	195
+trial	tips	elsewhere	G2 G3 G75	0	25	0	0.039727	1.0	1.0	195
+trial	tips	elsewhere	G2 G4 G296 G75	0	34	0	0.152141	1.0	1.0	195
+trial	tips	elsewhere	G2 G4 G75	0	156	0	0.870248	1.0	1.0	195
+trial	tips	elsewhere	G2 G54	0	25	0	0.143656	1.0	1.0	195
+trial	tips	elsewhere	G2 G57 G54	0	37	1	0.21666	0.19615129	1.0	195
+trial	tips	elsewhere	G2 G57 G63	0	62	0	0.290592	1.0	1.0	195
+trial	tips	elsewhere	G2 G64 G75	0	122	0	0.695853	1.0	1.0	195
+trial	tips	elsewhere	G2 G75	0	144	0	0.521574	1.0	1.0	195
+trial	tips	elsewhere	G2 G87	0	63	0	0.204915	1.0	1.0	195
+trial	tips	elsewhere	G2 G87 G3 G75	0	50	0	0.074038	1.0	1.0	195
+trial	tips	elsewhere	G2 G87 G4 G75	0	27	0	0.099837	1.0	1.0	195
+trial	tips	elsewhere	G2 G87 G54	0	344	1	1.208611	0.70910816	1.0	195
+trial	tips	elsewhere	G2 G87 G63	0	211	0	0.805031	1.0	1.0	195
+trial	tips	elsewhere	G2 G87 G64 G13.2	0	27	0	0.167231	1.0	1.0	195
+trial	tips	elsewhere	G2 G87 G64 G75	0	63	1	0.168107	0.15565979	1.0	195
+trial	tips	elsewhere	G3 G13.1	1	37	0	0.176168	1.0	1.0	195
+trial	tips	elsewhere	G3 G13.2	1	78	0	0.293896	1.0	1.0	195
+trial	tips	elsewhere	G3 G2 G296 G64 G75	0	28	1	0.138533	0.12992458	1.0	195
+trial	tips	elsewhere	G3 G2 G296 G75	0	29	0	0.064658	1.0	1.0	195
+trial	tips	elsewhere	G3 G2 G64 G75	0	22	0	0.156875	1.0	1.0	195
+trial	tips	elsewhere	G3 G2 G75	0	55	0	0.113877	1.0	1.0	195
+trial	tips	elsewhere	G3 G2 G87 G54	0	29	0	0.07507	1.0	1.0	195
+trial	tips	elsewhere	G3 G296 G13.2	1	1	0	0.0	1.0	1.0	195
+trial	tips	elsewhere	G3 G296 G296 G64 G75	0	57	2	0.470719	0.07942004	1.0	195
+trial	tips	elsewhere	G3 G296 G296 G75	0	54	0	0.201961	1.0	1.0	195
+trial	tips	elsewhere	G3 G296 G64 G75	0	66	0	0.52897	1.0	1.0	195
+trial	tips	elsewhere	G3 G296 G75	0	31	0	0.121552	1.0	1.0	195
+trial	tips	elsewhere	G3 G296 G87 G54	0	29	0	0.175152	1.0	1.0	195
+trial	tips	elsewhere	G3 G296 G87 G64 G75	0	23	0	0.059054	1.0	1.0	195
+trial	tips	elsewhere	G3 G57 G54	0	46	1	0.192357	0.1762317	1.0	195
+trial	tips	elsewhere	G3 G57 G63	0	72	0	0.3116	1.0	1.0	195
+trial	tips	elsewhere	G3 G75	0	46	1	0.105759	0.10088043	1.0	195
+trial	tips	elsewhere	G3 G87 G54	0	42	1	0.308476	0.2685286	1.0	195
+trial	tips	elsewhere	G3 G87 G63	0	29	0	0.10238	1.0	1.0	195
+trial	tips	elsewhere	G3a G296 G13.2	1	0	0	0	1.0	1.0	195
+trial	tips	elsewhere	G3b G296 G13.2	1	0	0	0	1.0	1.0	195
+trial	tips	elsewhere	G3u G296 G13.2	1	0	0	0	1.0	1.0	195
+trial	tips	elsewhere	G4 G296 G296 G75	0	22	0	0.064439	1.0	1.0	195
+trial	tips	elsewhere	G4 G296 G75	0	59	0	0.253702	1.0	1.0	195
+trial	tips	elsewhere	G4 G296 G87 G54	0	21	1	0.101556	0.09746284	1.0	195
+trial	tips	elsewhere	G4 G75	0	95	1	0.39195	0.33188129	1.0	195
+trial	tips	elsewhere	G4 G87 G54	0	64	0	0.198667	1.0	1.0	195
+trial	tips	elsewhere	G4 G87 G63	0	44	0	0.025371	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G296 G64 G75	0	79	0	0.572511	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G296 G75	0	135	0	0.662944	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G3 G75	0	30	0	0.170971	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G4 G75	0	63	1	0.432778	0.35456923	1.0	195
+trial	tips	elsewhere	G5 G296 G57 G54	0	21	1	0.196143	0.18042524	1.0	195
+trial	tips	elsewhere	G5 G296 G64 G75	0	382	2	3.205428	0.83795109	1.0	195
+trial	tips	elsewhere	G5 G296 G75	0	222	0	1.473236	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G87	0	38	0	0.087092	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G87 G54	0	90	0	0.603578	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G87 G63	0	53	0	0.186791	1.0	1.0	195
+trial	tips	elsewhere	G5 G296 G87 G64 G75	0	34	0	0.138437	1.0	1.0	195
+trial	tips	elsewhere	G5 G4 G75	0	70	1	0.507368	0.40169391	1.0	195
+trial	tips	elsewhere	G5 G57 G63	0	30	0	0.186855	1.0	1.0	195
+trial	tips	elsewhere	G5 G64 G75	0	44	0	0.206438	1.0	1.0	195
+trial	tips	elsewhere	G5 G75	0	81	0	0.389861	1.0	1.0	195
+trial	tips	elsewhere	G5 G87	0	77	0	0.272836	1.0	1.0	195
+trial	tips	elsewhere	G5 G87 G54	0	160	1	0.604335	0.45741365	1.0	195
+trial	tips	elsewhere	G5 G87 G63	0	69	0	0.265245	1.0	1.0	195
+trial	tips	elsewhere	G5 G87 G64 G75	0	27	0	0.054549	1.0	1.0	195
+trial	tips	elsewhere	G54	0	58	0	0.284286	1.0	1.0	195
+trial	tips	elsewhere	G54 G2 G296 G64 G75	0	89	0	0.619877	1.0	1.0	195
+trial	tips	elsewhere	G54 G2 G296 G75	0	32	0	0.214975	1.0	1.0	195
+trial	tips	elsewhere	G54 G3 G13.2	0	39	0	0.169435	1.0	1.0	195
+trial	tips	elsewhere	G54 G3 G296 G296 G64 G75	0	40	2	0.208513	0.01786269	1.0	195
+trial	tips	elsewhere	G54 G3 G296 G296 G75	0	30	0	0.167191	1.0	1.0	195
+trial	tips	elsewhere	G54 G3 G296 G64 G75	0	29	0	0.190126	1.0	1.0	195
+trial	tips	elsewhere	G54 G3 G57 G63	0	24	0	0.09116	1.0	1.0	195
+trial	tips	elsewhere	G54 G5 G296 G64 G75	0	37	0	0.262903	1.0	1.0	195
+trial	tips	elsewhere	G54 G87 G63	0	26	0	0.133995	1.0	1.0	195
+trial	tips	elsewhere	G57 G54	0	201	0	0.678103	1.0	1.0	195
+trial	tips	elsewhere	G57 G63	0	274	1	0.951061	0.6182905	1.0	195
+trial	tips	elsewhere	G57 G8 G63	0	53	0	0.183152	1.0	1.0	195
+trial	tips	elsewhere	G63	0	198	1	0.691967	0.50366411	1.0	195
+trial	tips	elsewhere	G63 G13.1	0	29	0	0.2274	1.0	1.0	195
+trial	tips	elsewhere	G63 G13.2	0	108	1	0.664883	0.48922824	1.0	195
+trial	tips	elsewhere	G63 G57 G54	0	45	1	0.277233	0.24382926	1.0	195
+trial	tips	elsewhere	G63 G57 G63	0	51	0	0.252805	1.0	1.0	195
+trial	tips	elsewhere	G63 G87 G54	0	37	0	0.254302	1.0	1.0	195
+trial	tips	elsewhere	G63 G87 G63	0	30	0	0.124651	1.0	1.0	195
+trial	tips	elsewhere	G64 G13.1	0	111	2	0.554702	0.10504901	1.0	195
+trial	tips	elsewhere	G64 G13.2	0	509	1	1.795103	0.84199402	1.0	195
+trial	tips	elsewhere	G64 G296 G8 G8 G8 G9	0	23	0	0.091984	1.0	1.0	195
+trial	tips	elsewhere	G64 G57 G54	0	196	2	0.848856	0.20821015	1.0	195
+trial	tips	elsewhere	G64 G57 G63	0	214	1	1.013315	0.64215052	1.0	195
+trial	tips	elsewhere	G64 G57 G8 G63	0	53	0	0.198376	1.0	1.0	195
+trial	tips	elsewhere	G64 G75	0	181	2	0.728183	0.16439559	1.0	195
+trial	tips	elsewhere	G64 G87 G54	0	88	0	0.51413	1.0	1.0	195
+trial	tips	elsewhere	G64 G87 G63	0	27	0	0.080028	1.0	1.0	195
+trial	tips	elsewhere	G75	0	105	0	0.406655	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G13.2	0	57	0	0.091142	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G2 G75	0	20	0	0.009989	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G296 G296 G64 G75	0	34	0	0.192906	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G296 G296 G75	0	55	0	0.198998	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G296 G64 G75	0	30	0	0.147527	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G57 G54	0	20	0	0.036222	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G57 G63	0	44	0	0.148809	1.0	1.0	195
+trial	tips	elsewhere	G75 G3 G75	0	27	0	0.036278	1.0	1.0	195
+trial	tips	elsewhere	G7a G2 G296 G64 G75	0	28	0	0.181659	1.0	1.0	195
+trial	tips	elsewhere	G87	0	49	0	0.141314	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G13.1	1	123	0	0.651824	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G13.2	1	263	1	0.942812	0.61496643	1.0	195
+trial	tips	elsewhere	G87 G3 G2 G296 G64 G75	0	42	1	0.177107	0.16310634	1.0	195
+trial	tips	elsewhere	G87 G3 G2 G296 G75	0	46	1	0.174595	0.16125174	1.0	195
+trial	tips	elsewhere	G87 G3 G2 G64 G75	0	32	1	0.160677	0.14961634	1.0	195
+trial	tips	elsewhere	G87 G3 G2 G75	0	62	1	0.191218	0.17539065	1.0	195
+trial	tips	elsewhere	G87 G3 G2 G87 G54	0	25	0	0.06137	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G2 G87 G63	0	22	0	0.035987	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G296 G296 G75	0	30	0	0.17127	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G296 G64 G75	0	166	0	1.139018	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G296 G75	0	227	2	1.374506	0.40155114	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G296 G87	0	21	1	0.080599	0.0779243	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G296 G87 G64 G75	0	21	0	0.102927	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G64 G75	0	230	2	1.902899	0.57424038	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G75	0	104	0	0.803563	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G8 G8 G9	1	19	0	0.116328	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G8 G8 G9a	1	0	0	0	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G87	0	21	1	0.065428	0.06373333	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G87 G54	0	75	0	0.368672	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G87 G63	0	46	0	0.187905	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G296 G87 G64 G75	0	48	0	0.162051	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G57 G54	0	255	0	1.063368	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G57 G54 G75	0	20	0	0.108163	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G57 G63	0	242	0	0.975358	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G57 G799	0	20	0	0.093856	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G57 G8 G63	0	47	0	0.16562	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G75	0	139	2	0.510899	0.09214058	1.0	195
+trial	tips	elsewhere	G87 G3 G87 G54	0	107	0	0.449839	1.0	1.0	195
+trial	tips	elsewhere	G87 G3 G87 G63	0	35	0	0.147605	1.0	1.0	195
+trial	tips	elsewhere	G87 G54	0	523	5	3.389166	0.24991146	1.0	195
+trial	tips	elsewhere	G87 G54 G13.2	0	34	1	0.137178	0.12892949	1.0	195
+trial	tips	elsewhere	G87 G54 G2 G296 G64 G75	0	22	0	0.156783	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G3 G13.1	0	21	0	0.127718	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G3 G13.2	0	29	0	0.141105	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G3 G296 G296 G64 G75	0	33	0	0.187149	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G3 G296 G296 G75	0	34	0	0.229885	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G3 G296 G64 G75	0	28	0	0.26229	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G3 G57 G63	0	22	0	0.056901	1.0	1.0	195
+trial	tips	elsewhere	G87 G54 G87 G63	0	22	0	0.09462	1.0	1.0	195
+trial	tips	elsewhere	G87 G63	0	328	0	1.4584	1.0	1.0	195
+trial	tips	elsewhere	G87 G63 G13.2	0	34	0	0.105949	1.0	1.0	195
+trial	tips	elsewhere	G87 G64 G13.2	0	47	0	0.132046	1.0	1.0	195
+trial	tips	elsewhere	G87 G64 G75	0	28	0	0.067863	1.0	1.0	195
+trial	tips	elsewhere	G87 G7a G2 G296 G64 G75	0	41	0	0.239013	1.0	1.0	195
+trial	tips	elsewhere	G87 G7a G2 G296 G75	0	22	0	0.086019	1.0	1.0	195
+trial	tips	star	G1 G87 G3 G13.1	0	40	0	0.215057	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G13.2	0	124	1	0.537294	0.41997287	1.0	73
+trial	tips	star	G1 G87 G3 G2 G296 G64 G75	0	41	0	0.151934	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G2 G296 G75	0	20	0	0.070136	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G2 G64 G75	0	25	0	0.139207	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G2 G75	0	23	0	0.10984	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G296 G296 G296 G75	0	24	1	0.185443	0.17076954	1.0	73
+trial	tips	star	G1 G87 G3 G296 G296 G64 G75	0	150	3	0.918099	0.06197785	1.0	73
+trial	tips	star	G1 G87 G3 G296 G296 G75	0	132	0	1.050208	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G296 G64 G75	0	74	0	0.544591	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G296 G75	0	48	1	0.440467	0.36050405	1.0	73
+trial	tips	star	G1 G87 G3 G57 G54	0	48	0	0.402501	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G57 G63	0	49	0	0.239157	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G57 G8 G63	0	31	0	0.138156	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G75	0	29	0	0.17676	1.0	1.0	73
+trial	tips	star	G1 G87 G3 G87 G54	0	21	0	0.114885	1.0	1.0	73
+trial	tips	star	G1 G87 G54	0	22	0	0.117558	1.0	1.0	73
+trial	tips	star	G13.1	0	30	0	0.17524	1.0	1.0	73
+trial	tips	star	G13.2	0	143	0	0.539238	1.0	1.0	73
+trial	tips	star	G2 G296 G296 G64 G75	0	20	0	0.115444	1.0	1.0	73
+trial	tips	star	G2 G296 G296 G75	0	66	0	0.32646	1.0	1.0	73
+trial	tips	star	G2 G296 G4 G75	0	22	0	0.15942	1.0	1.0	73
+trial	tips	star	G2 G296 G64 G75	0	151	1	0.923874	0.60904026	1.0	73
+trial	tips	star	G2 G296 G75	0	100	0	0.594259	1.0	1.0	73
+trial	tips	star	G2 G296 G87	0	22	0	0.094103	1.0	1.0	73
+trial	tips	star	G2 G296 G87 G54	0	43	0	0.192388	1.0	1.0	73
+trial	tips	star	G2 G296 G87 G64 G75	0	22	0	0.088332	1.0	1.0	73
+trial	tips	star	G2 G4 G75	0	46	0	0.232556	1.0	1.0	73
+trial	tips	star	G2 G57 G63	0	24	0	0.113958	1.0	1.0	73
+trial	tips	star	G2 G64 G75	0	35	0	0.196567	1.0	1.0	73
+trial	tips	star	G2 G87 G54	0	60	1	0.336591	0.28802945	1.0	73
+trial	tips	star	G2 G87 G63	0	22	0	0.076028	1.0	1.0	73
+trial	tips	star	G3 G13.1	1	12	0	0.044428	1.0	1.0	73
+trial	tips	star	G3 G13.2	1	28	0	0.104428	1.0	1.0	73
+trial	tips	star	G3 G296 G13.2	1	0	0	0	1.0	1.0	73
+trial	tips	star	G3 G296 G296 G64 G75	0	28	1	0.188203	0.17287046	1.0	73
+trial	tips	star	G3a G296 G13.2	1	0	0	0	1.0	1.0	73
+trial	tips	star	G3b G296 G13.2	1	0	0	0	1.0	1.0	73
+trial	tips	star	G3u G296 G13.2	1	0	0	0	1.0	1.0	73
+trial	tips	star	G5 G296 G296 G64 G75	0	24	0	0.114272	1.0	1.0	73
+trial	tips	star	G5 G296 G296 G75	0	44	0	0.207428	1.0	1.0	73
+trial	tips	star	G5 G296 G4 G75	0	23	1	0.199547	0.18309048	1.0	73
+trial	tips	star	G5 G296 G64 G75	0	98	0	0.747536	1.0	1.0	73
+trial	tips	star	G5 G296 G75	0	68	0	0.518709	1.0	1.0	73
+trial	tips	star	G5 G296 G87 G54	0	23	0	0.175311	1.0	1.0	73
+trial	tips	star	G54	0	22	0	0.145487	1.0	1.0	73
+trial	tips	star	G54 G2 G296 G64 G75	0	40	0	0.220715	1.0	1.0	73
+trial	tips	star	G54 G3 G13.2	0	33	0	0.146044	1.0	1.0	73
+trial	tips	star	G54 G3 G296 G296 G64 G75	0	32	1	0.149631	0.14003555	1.0	73
+trial	tips	star	G54 G3 G296 G296 G75	0	27	0	0.125977	1.0	1.0	73
+trial	tips	star	G57 G54	0	104	0	0.416378	1.0	1.0	73
+trial	tips	star	G57 G63	0	108	0	0.45124	1.0	1.0	73
+trial	tips	star	G57 G8 G63	0	26	0	0.102901	1.0	1.0	73
+trial	tips	star	G63 G13.2	0	37	0	0.152341	1.0	1.0	73
+trial	tips	star	G64 G13.2	0	62	0	0.235491	1.0	1.0	73
+trial	tips	star	G64 G57 G54	0	20	0	0.165483	1.0	1.0	73
+trial	tips	star	G64 G57 G63	0	26	0	0.081291	1.0	1.0	73
+trial	tips	star	G87 G3 G13.1	1	47	0	0.240791	1.0	1.0	73
+trial	tips	star	G87 G3 G13.2	1	121	1	0.497342	0.39594757	1.0	73
+trial	tips	star	G87 G3 G2 G296 G64 G75	0	26	1	0.107363	0.10229604	1.0	73
+trial	tips	star	G87 G3 G296 G296 G64 G75	0	86	0	0.532574	1.0	1.0	73
+trial	tips	star	G87 G3 G296 G296 G75	0	121	2	0.866849	0.21428896	1.0	73
+trial	tips	star	G87 G3 G296 G64 G75	0	76	1	0.621053	0.47134948	1.0	73
+trial	tips	star	G87 G3 G296 G75	0	28	0	0.246795	1.0	1.0	73
+trial	tips	star	G87 G3 G296 G8 G8 G9	1	12	0	0.077768	1.0	1.0	73
+trial	tips	star	G87 G3 G296 G8 G8 G9a	1	0	0	0	1.0	1.0	73
+trial	tips	star	G87 G3 G296 G87 G54	0	21	0	0.125201	1.0	1.0	73
+trial	tips	star	G87 G3 G57 G54	0	89	0	0.452275	1.0	1.0	73
+trial	tips	star	G87 G3 G57 G63	0	88	0	0.315764	1.0	1.0	73
+trial	tips	star	G87 G3 G57 G8 G63	0	36	0	0.119346	1.0	1.0	73
+trial	tips	star	G87 G3 G75	0	23	0	0.154239	1.0	1.0	73
+trial	tips	star	G87 G54	0	99	0	0.663849	1.0	1.0	73
+trial	tips	star	G87 G63	0	66	0	0.297694	1.0	1.0	73
+trial	tips	196	G3 G13.1	1	8	0	0.086768	1.0	1.0	10
+trial	tips	196	G3 G13.2	1	4	0	0.043384	1.0	1.0	10
+trial	tips	196	G3 G296 G13.2	1	1	1	0.010846	0.01084599	1.0	10
+trial	tips	196	G3a G296 G13.2	1	0	0	0	1.0	1.0	10
+trial	tips	196	G3b G296 G13.2	1	0	0	0	1.0	1.0	10
+trial	tips	196	G3u G296 G13.2	1	0	0	0	1.0	1.0	10
+trial	tips	196	G87 G3 G13.1	1	18	0	0.195228	1.0	1.0	10
+trial	tips	196	G87 G3 G13.2	1	12	2	0.130152	0.00595741	0.71488864	10
+trial	tips	196	G87 G3 G296 G8 G8 G9	1	0	0	0	1.0	1.0	10
+trial	tips	196	G87 G3 G296 G8 G8 G9a	1	0	0	0	1.0	1.0	10

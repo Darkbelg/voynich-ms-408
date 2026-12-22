@@ -1,0 +1,22 @@
+# Reader C
+
+I examined only the ten numbered plates, first at displayed size and then enlarged. Coordinates below are approximate pixels from the top left of each individual PNG. The two x ranges mark stretches compared across a gap in the middle line. They do not assign word breaks.
+
+The closest pairs over both stretches are **02 with 07** and **08 with 06**. These four have the same broad pattern. The clearest difference between pairs repeats at both tall forms. In 08 and 06 a small triangle or loop projects left of the first tall stroke as well as a loop right of the second. In 02 and 07 I see the loop on the right only. The strokes in 02 are light, especially on the second tall form. This distinction could be a way of writing the same thing. I would keep it visible in a comparison.
+
+Across those four, I see a low ring, two tall strokes joined partway up, a low angular enclosure with a descending right side, two short separate slants, then another slant with a curve rising at the right and turning back left above it. I count the two between the enclosure and the return separately from the foot of the return. After a gap there is another ring and tall pair, then two low downward turns with a bar across their tops, a low ring and in three cases a high hook curving down to an angled foot. The hook is missing in 07. The two runs fit best if one allows that shorter ending. If the last hook matters more than the tops, 02 and 08 are close through the very end.
+
+| Plate | x ranges | y band | Checks on the match |
+|---|---|---|---|
+| [02](plates/02.png) | 122–244, 284–404 | 62–140 | About 39 px between. Lines tilt to either side. The first return meets its foot in a point. The low bar at x320–358 is faint. A line from above approaches the last hook. |
+| [07](plates/07.png) | 56–230, 267–430 | 70–149 | About 36 px between. First return continuous and tall. Low bar clear at x340–396. About 31 px of blank before a crossed loop with long lower stroke. The first stretch recurs directly above at x9–170, y18–89. |
+| [08](plates/08.png) | 145–260, 284–398 | 76–139 | About 23 px between. At x239–260 I cannot see an unbroken join between the last slant and the thin raised arc. A still higher, longer fine line passes over several strokes. The second tall pair appears to meet the low bar at its foot. |
+| [06](plates/06.png) | 63–239, 291–489 | 70–155 | About 51 px between. First return has a heavy foot and curls down again at its upper left. Both tall pairs have projections on both sides. The second ring at x291 touches blue paint below. |
+| [04](plates/04.png) | 68–247, 321–494 | 76–151 | Another strong candidate for 06 and 08. The first left loop is clear, the right faint. The first return looks broken into a cap and low curved foot. The tall pair at x350–378 is dark and narrow with no clear pair of open loops. Low bar and last hook present. |
+| [01](plates/01.png) | 124–287, 328–483 | 76–139 | Very close to 02 on the left. The return touches ink rising from below. At x399–446 I see one low open curve and ring, with much less room for a bar and second turn. Last high hook clear. |
+| [10](plates/10.png) | 105–273, 316–475 | 82–142 | A preceding angular form with a long downstroke connects horizontally to the first ring. The low slants are crowded together. After the second tall pair a short tick, an open curve and a ring appear without a clear bar across the first two. |
+| [03](plates/03.png) | 81–243, 285–481 | 67–164 | First ring has a descending tail. Tall tops change from two projections to one clear right loop. The low bar and ring are followed by a pinched double loop and a tailed curve. |
+| [05](plates/05.png) | 152–263, 294–394 | 92–150 | Good first stretch with a small rounded return. The second ring is followed by a low crossed loop and more slants. No second tall pair there. |
+| [09](plates/09.png) | 99–280, 327–458 | 83–166 | Good first stretch with a low wide return. Only the low bar, ring and a crossed form with a descending tail follow the gap. No second ring and tall pair before that bar. |
+
+I would check the stretches independently. In particular 07 repeats the first with different following ink on the line above. A match through the first return alone is weak evidence for the entire sequence. The images leave the significance of the loop differences, the hook and the spacing open. I cannot assign a reading from this comparison.

@@ -1,0 +1,111 @@
+drawing	name	anywhere	whole	trial	panels
+H072	left	0	0	0	
+H072	first	0	0	0	
+H072	raised	0	0	0	
+H072	open	0	0	0	
+H072	open-raised	0	0	0	
+H072	right	0	0	0	
+H072	end	0	0	0	
+H072	single	0	0	0	
+H072	double	0	0	0	
+H072	bar	0	0	0	
+H132	left	0	0	0	
+H132	first	0	0	0	
+H132	raised	1	1	1	H132
+H132	open	0	0	0	
+H132	open-raised	0	0	0	
+H132	right	0	0	0	
+H132	end	0	0	0	
+H132	single	0	0	0	
+H132	double	0	0	0	
+H132	bar	0	0	0	
+H119	left	1	0	0	H119 H120
+H119	first	2	1	1	H119 H120
+H119	raised	0	0	0	
+H119	open	0	0	0	
+H119	open-raised	0	0	0	
+H119	right	0	0	0	
+H119	end	0	0	0	
+H119	single	0	0	0	
+H119	double	0	0	0	
+H119	bar	0	0	0	
+H047	left	0	0	0	
+H047	first	0	0	0	
+H047	raised	0	0	0	
+H047	open	0	0	0	
+H047	open-raised	0	0	0	
+H047	right	0	0	0	
+H047	end	0	0	0	
+H047	single	0	0	0	
+H047	double	0	0	0	
+H047	bar	0	0	0	
+H032	left	0	0	0	
+H032	first	0	0	0	
+H032	raised	0	0	0	
+H032	open	0	0	0	
+H032	open-raised	0	0	0	
+H032	right	0	0	0	
+H032	end	0	0	0	
+H032	single	0	0	0	
+H032	double	0	0	0	
+H032	bar	0	0	0	
+H049	left	0	0	0	
+H049	first	0	0	0	
+H049	raised	0	0	0	
+H049	open	0	0	0	
+H049	open-raised	0	0	0	
+H049	right	0	0	0	
+H049	end	0	0	0	
+H049	single	0	0	0	
+H049	double	0	0	0	
+H049	bar	0	0	0	
+H122	left	0	0	0	
+H122	first	0	0	0	
+H122	raised	0	0	0	
+H122	open	0	0	0	
+H122	open-raised	0	0	0	
+H122	right	0	0	0	
+H122	end	0	0	0	
+H122	single	0	0	0	
+H122	double	0	0	0	
+H122	bar	0	0	0	
+H037	left	0	0	0	
+H037	first	0	0	0	
+H037	raised	0	0	0	
+H037	open	0	0	0	
+H037	open-raised	0	0	0	
+H037	right	0	0	0	
+H037	end	0	0	0	
+H037	single	0	0	0	
+H037	double	0	0	0	
+H037	bar	0	0	0	
+H117	left	0	0	0	
+H117	first	1	1	1	H117
+H117	raised	3	3	3	H117
+H117	open	0	0	0	
+H117	open-raised	1	1	1	H117
+H117	right	0	0	0	
+H117	end	0	0	0	
+H117	single	0	0	0	
+H117	double	1	1	1	H117
+H117	bar	0	0	0	
+H128	left	0	0	0	
+H128	first	0	0	0	
+H128	raised	0	0	0	
+H128	open	0	0	0	
+H128	open-raised	0	0	0	
+H128	right	0	0	0	
+H128	end	0	0	0	
+H128	single	0	0	0	
+H128	double	0	0	0	
+H128	bar	0	0	0	
+all	left	15	2	2	H011 H016 H028 H056 H057 H060 H088 H092 H094 H112 H114 H118 H119 H120 H121 H134
+all	first	29	16	16	H012 H028 H036 H038 H048 H052 H055 H057 H081 H085 H096 H102 H103 H107 H111 H114 H116 H117 H119 H120 H123 H124 H125 H127 H133
+all	raised	21	14	14	H008 H017 H065 H066 H085 H086 H087 H089 H107 H108 H109 H114 H116 H117 H123 H124 H126 H132 H134
+all	open	3	2	2	H063 H100 H127
+all	open-raised	10	9	9	H076 H092 H093 H100 H114 H117 H127
+all	right	0	0	0	
+all	end	15	8	8	H015 H018 H057 H064 H066 H069 H075 H077 H081 H082 H083 H086 H087 H111 H127
+all	single	0	0	0	
+all	double	1	1	1	H117
+all	bar	0	0	0	

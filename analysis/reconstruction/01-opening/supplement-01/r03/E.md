@@ -1,0 +1,37 @@
+# E · r03
+
+Native PNG positions offset by crop origin less (44,24). Half-open extents approximate, windows overlap near high strokes and descents. Blank intervals refer only to low bodies. Gaps unmeasured. Edge contacts are possible continuations at reported limits. No pending runs inside selections or wholly illegible areas identified unless noted.
+
+E09–12 extend across near-limit runs. E10 and E12 include overlaps at C window boundaries. E13 and E14 run levels across the stem are tentative. E15.3 rises into range at right, diagonal cut at y1180. E16.1 and .2 right alignment uncertain, loop cut at x2300 y1260. E17 main band between two outside body levels. E18 partial overlap C15. E19 extends left across x880 near y2160,2250,2310 and overlaps B18. E59 continues at x1430 y925, left hook near x1142 possibly linked beyond crop. No additional continuation inside targets identified.
+
+- E09.1 · 13 6r · ink bounds (459, 656, 1762, 756)
+- E09.2 · 13 6r · ink bounds (472, 736, 1762, 847)
+- E10.1 · 13 6r · ink bounds (473, 1124, 1280, 1252)
+- E10.2 · 13 6r · ink bounds (465, 1201, 1238, 1311)
+- E11.1 · 14 6v · ink bounds (578, 841, 1389, 1000)
+- E11.2 · 14 6v · ink bounds (523, 957, 1410, 1071)
+- E11.3 · 14 6v · ink bounds (576, 1037, 1383, 1172)
+- E12.1 · 14 6v · ink bounds (579, 1706, 1389, 1849)
+- E12.2 · 14 6v · ink bounds (574, 1779, 1270, 1891)
+- E12.3 · 14 6v · ink bounds (575, 1870, 1257, 1976)
+- E13.1 · 17 8r · ink bounds (368, 1525, 2017, 1664)
+- E13.2 · 17 8r · ink bounds (355, 1598, 2041, 1737)
+- E13.3 · 17 8r · ink bounds (373, 1678, 1972, 1803)
+- E14.1 · 17 8r · ink bounds (343, 2542, 2110, 2715)
+- E14.2 · 17 8r · ink bounds (343, 2641, 2091, 2801)
+- E14.3 · 17 8r · ink bounds (304, 2736, 2119, 2878)
+- E15.1 · 18 8v · ink bounds (513, 853, 2316, 992)
+- E15.2 · 18 8v · ink bounds (512, 927, 2309, 1106)
+- E15.3 · 18 8v · ink bounds (524, 1014, 2324, 1178)
+- E16.1 · 18 8v · ink bounds (540, 1166, 1797, 1281)
+- E16.2 · 18 8v · ink bounds (536, 1160, 2300, 1399)
+- E16.3 · 18 8v · ink bounds (520, 1376, 759, 1445)
+- E17.1 · 19 9r · ink bounds (468, 825, 2337, 946)
+- E18.1 · 20 9v · ink bounds (610, 1142, 1336, 1247)
+- E18.2 · 20 9v · ink bounds (612, 1199, 1303, 1317)
+- E18.3 · 20 9v · ink bounds (587, 1287, 1334, 1402)
+- E19.1 · 24 11v · ink bounds (880, 2089, 1808, 2223)
+- E19.2 · 24 11v · ink bounds (880, 2165, 1837, 2293)
+- E19.3 · 24 11v · ink bounds (880, 2241, 1848, 2385)
+- E59.1 · 20 9v · ink bounds (1142, 850, 1430, 988)
+- E59.2 · 20 9v · ink bounds (1154, 960, 1297, 1024)

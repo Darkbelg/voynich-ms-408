@@ -1,0 +1,29 @@
+comparable runs 34453
+G75 opens longer 1443/34453 = 4.19% alone 189/34453 = 0.55% closes longer 13817/34453 = 40.10% closes incl alone 14006/34453 = 40.65% opens incl alone 1632/34453 = 4.74% both 634/34453 = 1.84%
+ expected both under independence (open share x close share among len>1): 1.82% of len>1 runs; observed 1.92%
+before closing G75 [('G64', '43.8'), ('G296', '27.0'), ('G3', '7.4'), ('G2', '6.6'), ('G4', '5.7')] top2 70.8
+  before closing G63: n=5930 top2 78.8% [('G57', 2448), ('G87', 2226), ('G8', 706)]
+  before closing G54: n=5572 top2 95.4% [('G87', 3273), ('G57', 2042), ('G8', 63)]
+  before closing G13: n=4346 top2 76.5% [('G3', 1672), ('G64', 1651), ('G63', 411)]
+  before closing G799: n=792 top2 81.6% [('G57', 508), ('G87', 138), ('G8', 91)]
+  before closing G9: n=470 top2 99.1% [('G8', 453), ('G57', 13), ('G296', 3)]
+  before closing G87: n=1127 top2 55.3% [('G296', 428), ('G2', 195), ('G5', 166)]
+G1 occ 4999 closes 3/4999 = 0.06% opens 4969/4999 = 99.40% {'first': 4967, 'inside': 29, 'alone': 2, 'last': 1}
+G8 occ 2594 closes 23/2594 = 0.89% opens 10/2594 = 0.39% {'inside': 2561, 'last': 23, 'first': 10}
+G9 occ 477 closes 470/477 = 98.53% opens 0/477 = 0.00% {'last': 470, 'inside': 7}
+G13 occ 5062 closes 4947/5062 = 97.73% opens 636/5062 = 12.56% {'last': 4346, 'alone': 601, 'inside': 80, 'first': 35}
+G63 occ 8623 closes 6178/8623 = 71.65% opens 1423/8623 = 16.50% {'last': 5930, 'first': 1175, 'inside': 1270, 'alone': 248}
+G54 occ 9392 closes 5648/9392 = 60.14% opens 1234/9392 = 13.14% {'last': 5572, 'inside': 2586, 'first': 1158, 'alone': 76}
+G799 occ 831 closes 803/831 = 96.63% opens 16/831 = 1.93% {'last': 792, 'inside': 23, 'alone': 11, 'first': 5}
+G75 occ 15719 closes 14006/15719 = 89.10% opens 1632/15719 = 10.38% {'inside': 270, 'first': 1443, 'last': 13817, 'alone': 189}
+G9 before [('G8', 460), ('G57', 13), ('G296', 3), ('G87', 1)] 460/477 = 96.44%
+G63 preceded by G87+G57 5642/8623 = 65.43%
+G54 preceded by G87+G57 7735/9392 = 82.36%
+G799 preceded by G87+G57 663/831 = 79.78%
+G1 followed by G87 4874/4999 = 97.50% runs opening G1 4969/34453 = 14.42%
+runs ending G9 or G13 5417/34453 = 15.72%
+run endings top [('G75', '40.7'), ('G63', '17.9'), ('G54', '16.4'), ('G13', '14.4'), ('G87', '3.6'), ('G799', '2.3')]
+G75 share of all signs (comparable) 15719/139963 = 11.23%
+all statuses, upright: line ends 6756 G75 2081/6756 = 30.80% | excl. unresolved-last 2081/5100 = 40.80% | G75 share of signs 15792/149339 = 10.57% | G9 line ends 93 G799 632/6756 = 9.35%
+comparable, any rotation: line ends 4888 G75 2047/4888 = 41.88% | excl. unresolved-last 2047/4888 = 41.88% | G75 share of signs 15719/139963 = 11.23% | G9 line ends 74 G799 564/4888 = 11.54%
+comparable, upright: line ends 4350 G75 1793/4350 = 41.22% | excl. unresolved-last 1793/4350 = 41.22% | G75 share of signs 14366/126895 = 11.32% | G9 line ends 74 G799 529/4350 = 12.16%

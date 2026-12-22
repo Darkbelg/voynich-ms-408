@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MS 408 evidence register</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#22201c;--dim:#6b665c;--line:#ddd7ca;--accent:#2f5d62;--ro:#a3322b;--we:#b06a12;--sp:#5b6673;--su:#2f7340;--ie:#7d6a97;--nt:#8c877c}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1a18;--card:#262421;--ink:#ece7dc;--dim:#a8a193;--line:#3c3933;--accent:#8fc1c6;--ro:#e2867e;--we:#e0a55a;--sp:#a9b6c4;--su:#86c794;--ie:#bda9d8;--nt:#9d978a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1180px;margin:auto;padding:20px}h1{font-size:1.6rem;margin:.2em 0}p{max-width:75ch}a{color:var(--accent)}
+table{border-collapse:collapse;font-size:.9rem}td,th{padding:4px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}.wrap{overflow-x:auto}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}input{flex:1;min-width:200px}
+details{scroll-margin-top:7.5rem;background:var(--card);border:1px solid var(--line);border-radius:8px;margin:8px 0}summary{cursor:pointer;padding:10px 14px;display:grid;grid-template-columns:6.5rem 11rem 1fr;gap:10px;align-items:baseline}
+@media(max-width:700px){summary{grid-template-columns:1fr}}
+.id{font-family:ui-monospace,monospace;font-size:.85rem;color:var(--dim)}.v{font-weight:600;font-size:.9rem}
+.v[data-v^=Rul]{color:var(--ro)}.v[data-v^=Wea]{color:var(--we)}.v[data-v^=Sti]{color:var(--sp)}.v[data-v^=Sup]{color:var(--su)}.v[data-v^=Ins]{color:var(--ie)}.v[data-v^=Not]{color:var(--nt)}
+.body{padding:4px 14px 16px;border-top:1px solid var(--line)}dl{display:grid;grid-template-columns:11rem 1fr;gap:6px 14px;margin:12px 0}@media(max-width:700px){dl{grid-template-columns:1fr}}dt{color:var(--dim);font-size:.9rem}dd{margin:0;overflow-wrap:anywhere}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:12px 0}figure{margin:0}figure img{width:100%;height:260px;object-fit:contain;background:#0001;border-radius:4px}figcaption{font-size:.78rem;color:var(--dim);overflow-wrap:anywhere}
+.more{margin:16px 0;padding:8px 16px;font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
+</style></head><body>
+<header><h1>Evidence register for the MS 408 illustrations</h1>
+<p>One row per claim. Each row gives the best rival, what the claim predicts, what was seen, the verdict, and what could change it. The writing of MS 408 was not interpreted. Start with the <a href="../REPORT.html">report</a>; the rules are in the <a href="../design/PROTOCOL.html">protocol</a> and its <a href="../design/AMENDMENTS.html">amendments</a>.</p>
+<div class="wrap"><table id="sum"></table></div></header>
+<main><div class="bar"><input id="q" type="search" placeholder="Search a plant, folio, vessel, name or claim number" aria-label="Search"><select id="v" aria-label="Verdict"></select><select id="t" aria-label="Kind of claim"></select><span id="n"></span></div><div id="list"></div><button class="more" id="more">Show more</button></main>
+<script src="data.js"></script><script>
+const D=window.CLAIMS,V=['Ruled out','Weakened','Still plausible','Supported','Insufficient evidence','Not tested'],T=[...new Set(D.map(d=>d.type))],$=i=>document.getElementById(i),E=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const L={claim:'Claim',narrower:'What the evidence allows',why:'Why this verdict',rival:'Best rival',prediction:'What it predicts',observations:'What was seen',counterexample:'Strongest counterexample',change:'What could change it',missing:'Most useful missing observation',correction:'Correction of an earlier record',confidence:'Confidence',kind:'New, confirmed or exploratory',decided_by:'Decided by',earlier_status:'Earlier status',earlier_evidence:'Earlier evidence',places:'Places',refs:'Project records'};
+const s=$('sum');{const h=E('tr');h.append(E('th','Kind of claim'),...V.map(v=>E('th',v)),E('th','All'));s.append(h);for(const t of [...T,null]){const r=E('tr'),X=D.filter(d=>!t||d.type==t);r.append(E('td',t||'All'),...V.map(v=>E('td',X.filter(d=>d.verdict==v).length||'')),E('td',X.length));s.append(r)}}
+$('v').append(new Option('All verdicts',''),...V.map(v=>new Option(v,v)));$('t').append(new Option('All kinds',''),...T.map(v=>new Option(v,v)));
+let cur=[],shown=0;
+function fill(d,b){const dl=E('dl'),d2=E('dl');for(const k in L)if(d[k]&&d[k]!='-'&&k!='claim'){(['narrower','why'].includes(k)?dl:d2).append(E('dt',L[k]),E('dd',d[k]))}
+b.append(dl);if(d.pics.length){const p=E('div',null,'pics');for(const x of d.pics){const f=E('figure');if(x.img){const a=E('a');a.href=x.img;a.target='_blank';const i=E('img');i.loading='lazy';i.src=x.img;i.alt=x.cap;a.append(i);f.append(a)}const c=E('figcaption',x.cap+' ');if(x.src){const a=E('a','file');a.href=x.src;c.append(a,' ')}if(x.url&&x.url!='-'){const a=E('a','origin');a.href=x.url;c.append(a)}f.append(c);p.append(f)}b.insertBefore(p,dl.nextSibling)}
+b.append(d2);if(d.tier!='C'){const a=E('a','All records on this claim');a.href='../dossiers/'+d.id+'.md';b.append(a)}}
+function card(d){const e=E('details');e.id=d.id;const m=E('summary'),v=E('span',d.verdict,'v');v.dataset.v=d.verdict;m.append(E('span',d.id,'id'),v,E('span',d.claim));e.append(m);e.addEventListener('toggle',()=>{if(e.open&&!e.dataset.f){e.dataset.f=1;const b=E('div',null,'body');fill(d,b);e.append(b)}});return e}
+function more(){$('list').append(...cur.slice(shown,shown+100).map(card));shown+=100;$('more').hidden=shown>=cur.length}
+function go(){const q=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),v=$('v').value,t=$('t').value;cur=D.filter(d=>(!v||d.verdict==v)&&(!t||d.type==t)&&q.every(w=>(d.id+' '+d.subject+' '+d.claim+' '+d.why+' '+d.rival).toLowerCase().includes(w)));cur.sort((a,b)=>V.indexOf(a.verdict)-V.indexOf(b.verdict));$('n').textContent=cur.length+(cur.length==1?' claim':' claims');$('list').replaceChildren();shown=0;more()}
+$('q').oninput=$('v').onchange=$('t').onchange=go;$('more').onclick=more;
+function hash(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return go();$('q').value=h;$('v').value=$('t').value='';go();const e=$(h);if(e){e.open=true;e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+</script></body></html>

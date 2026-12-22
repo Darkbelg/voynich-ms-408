@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky and plant concordance · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 3% 60px;max-width:1380px;color:#21332d;background:#faf9f4;font:15px/1.5 "MS 408 Forms",system-ui,sans-serif}
+header,nav,.line,.tools,.pager{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{border-bottom:1px solid #c9c6ba;padding-bottom:15px}
+a{color:#145f63;text-underline-offset:3px}header b,small{font-size:12px;color:#81491d;letter-spacing:.1em;text-transform:uppercase}
+h1{font:normal clamp(31px,4vw,48px)/1.13 Georgia,serif;margin:23px 0 12px;letter-spacing:-.02em}
+p{margin:8px 0 16px}button,select,input{font:inherit;padding:6px 10px;border:1px solid #bebeb3;border-radius:6px;background:#fffefa;color:inherit;max-width:100%}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#e2eee8;border-color:#33796a}button:disabled{opacity:.5;cursor:default}
+main{display:grid;grid-template-columns:310px minmax(0,1fr);gap:30px;margin:24px 0}aside{min-width:0}aside input,aside select{width:100%;margin-bottom:9px}
+#list{max-height:68vh;overflow:auto;scrollbar-width:thin}#list button,.labels{display:grid;grid-template-columns:1fr 37px 39px 44px;align-items:center;text-align:right;width:100%;padding:8px;font-size:13px;border-width:0 0 1px;border-radius:0}
+#list button[aria-pressed=true]{border-left:4px solid #145f63;padding-left:4px}.signs{text-align:left;font:24px/1.28 "MS 408 Forms","DejaVu Sans",sans-serif;overflow-wrap:anywhere;letter-spacing:1px;color:#114f51}.labels,.meta{font-size:13px;color:#556259}.labels span:first-child{text-align:left}
+#chosen{font-size:38px;letter-spacing:1px}#stats{margin:10px 0;color:#43554f}
+#note{border-left:3px solid #a36936;background:#f4efe4;padding:10px 14px;margin:12px 0}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin:15px 0}
+article{background:white;border:1px solid #d6d4c7;padding:12px;border-radius:8px;min-width:0}article canvas{display:block;width:100%;height:auto;margin:9px 0;background:#f4f3ef}article .signs{text-align:center;font-size:29px;white-space:pre-wrap}article .meta{text-align:center}
+.foot{border-top:1px solid #eee9dd;margin-top:8px;padding-top:8px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:13px}.pager{margin:6px 0}
+label{cursor:pointer}#found{margin:4px 0 0}#codes{font:15px/1.5 monospace}#total{font-weight:600}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:20px}#list{max-height:190px}body{padding:16px}nav{gap:8px;font-size:13px}#cards{gap:10px}}
+</style></head>
+<body>
+<header><b>Yale · Beinecke MS 408</b><nav><a href="../../parallel/index.html">Visual book</a><a href="../../dictionary/10-review/visual/reader-guide/index.html">Sign key</a><a href="README.md">Study notes</a><a href="groups.tsv">Counts</a><a href="sky-register.tsv">All sky entries</a></nav></header>
+<h1>Sky writing on the plant pages</h1>
+<p>528 of 1,296 distinct groups recur on pages with a large plant drawing. Of those, 445 also appear elsewhere. Match counts use the visual book’s divisions. The photographs let you check them.</p>
+<nav id="picks"><button data-pick="22">Star beside a short label</button><button data-pick="7">A space changes the result</button><button data-pick="8">A missing cup?</button><button data-pick="87">Most frequent group</button><button data-pick="554">The angular mark</button></nav>
+<main><aside>
+<select id="subset" aria-label="Filter forms"><option value="all">All 1,296 groups</option><option value="match">528 shared with plant pages</option><option value="rare">83 absent elsewhere as groups</option><option value="firm">21 with firm examples on both sides</option><option value="strict">11 after testing internal divisions</option><option value="missing">768 without a plant match</option><option value="star">In a star inscription on f68r</option><option value="figure">In a zodiac figure caption</option><option value="band">In a zodiac band</option></select>
+<input type="search" id="find" placeholder="Signs, G numbers, folio or first ink" aria-label="Find signs, G numbers, folio or first ink">
+<div class="meta" id="found"></div><div class="labels"><span>Indexed form</span><span>Sky¹</span><span>Plant</span><span>Other</span></div><div id="list"></div>
+<p class="meta">¹ Sky includes zodiac wheels. Other includes the separate small root and jar pages. Each number counts occurrences.</p>
+<a href="sequences.tsv">Individual signs and shorter sequences</a>
+</aside>
+<section id="detail"><div class="line"><small id="ref"></small><a href="locations.tsv">Positions and ink numbers</a></div>
+<div class="signs" id="chosen"></div><div id="codes"></div><div id="stats"></div><div id="note"></div>
+<div class="tools"><select id="where" aria-label="Show occurrences from"></select><label><input id="firm" type="checkbox"> Firm edges only</label><label><input id="wide" type="checkbox"> More context</label></div>
+<div id="alternate"></div>
+<div class="line"><span id="total"></span><div class="pager"><button id="prev">Previous</button><button id="next">Next</button></div></div>
+<div id="cards"></div>
+<p class="meta">Each image centres the indexed group. The line underneath gives the book’s reading. “Possible” means a doubtful gap. “Start” and “end” mark the ends of a segment. A caret preserves the index’s raised-stroke flag. Open an ink number for the surrounding page.</p>
+</section></main>
+<script src="data.js"></script><script src="browser.js"></script>
+</body></html>

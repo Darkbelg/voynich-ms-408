@@ -1,0 +1,703 @@
+width	kind	trim	sample	test	n	up	down	difference	scans	equal_scan
+15	pair	0	dev	entry	261	78	112	-0.1139	66	-0.0841
+15	pair	0	dev	early	259	71	127	-0.10395	73	-0.0535
+15	pair	0	dev	middle	438	144	162	-0.01371	78	-0.04565
+15	pair	0	dev	late	219	78	75	-0.00303	64	-0.05199
+15	pair	0	dev	restart	205	92	61	0.11775	44	0.12014
+15	pair	0	dev	entry_previous	62	5	12	-0.1129	24	-0.02197
+15	pair	0	dev	page_previous	579	53	101	-0.0829	36	-0.13644
+15	pair	0	dev	entry_stem	7	1	2	-0.14286	4	-0.20833
+15	pair	0	dev	page_stem	63	10	9	0.01587	13	0.03425
+15	pair	0	dev	all_count	104	51	28	0.22115	31	0.39785
+15	pair	0	dev	all_length	5	2	3	-0.2	3	0
+15	pair	0	dev	star_count	36	21	8	0.36111	12	0.48889
+15	pair	0	dev	star_length	0	0	0		0	
+15	pair	0	reserve	entry	54	16	25	-0.14489	13	-0.14775
+15	pair	0	reserve	early	62	15	26	-0.06801	14	-0.07376
+15	pair	0	reserve	middle	80	26	24	0.00521	13	-0.03787
+15	pair	0	reserve	late	46	10	22	-0.1795	13	-0.17733
+15	pair	0	reserve	restart	46	20	15	0.11827	11	0.19652
+15	pair	0	reserve	entry_previous	6	0	3	-0.5	4	-0.58333
+15	pair	0	reserve	page_previous	51	3	14	-0.21569	7	-0.15495
+15	pair	0	reserve	entry_stem	0	0	0		0	
+15	pair	0	reserve	page_stem	4	0	2	-0.5	2	-0.5
+15	pair	0	reserve	all_count	24	10	10	0	8	-0.05
+15	pair	0	reserve	all_length	0	0	0		0	
+15	pair	0	reserve	star_count	7	4	1	0.42857	4	0.33333
+15	pair	0	reserve	star_length	0	0	0		0	
+15	pair	0	all	entry	315	94	137	-0.11921	79	-0.09458
+15	pair	0	all	early	321	86	153	-0.09701	87	-0.05676
+15	pair	0	all	middle	518	170	186	-0.01079	91	-0.04454
+15	pair	0	all	late	265	88	97	-0.03367	77	-0.07315
+15	pair	0	all	restart	251	112	76	0.11784	55	0.13542
+15	pair	0	all	entry_previous	68	5	15	-0.14706	28	-0.10217
+15	pair	0	all	page_previous	630	56	115	-0.09365	43	-0.13945
+15	pair	0	all	entry_stem	7	1	2	-0.14286	4	-0.20833
+15	pair	0	all	page_stem	67	10	11	-0.01493	15	-0.03698
+15	pair	0	all	all_count	128	61	38	0.17969	39	0.30598
+15	pair	0	all	all_length	5	2	3	-0.2	3	0
+15	pair	0	all	star_count	43	25	9	0.37209	16	0.45
+15	pair	0	all	star_length	0	0	0		0	
+15	pair	6	dev	entry	219	69	89	-0.11759	54	-0.08365
+15	pair	6	dev	early	242	69	113	-0.0967	65	-0.04295
+15	pair	6	dev	middle	392	127	127	-0.01029	71	-0.0374
+15	pair	6	dev	late	178	57	61	-0.00309	52	-0.01799
+15	pair	6	dev	restart	174	75	52	0.10787	39	0.06716
+15	pair	6	dev	entry_previous	41	4	10	-0.14634	18	-0.00231
+15	pair	6	dev	page_previous	393	38	71	-0.08397	31	-0.09911
+15	pair	6	dev	entry_stem	6	1	1	0	3	0.05556
+15	pair	6	dev	page_stem	54	10	7	0.05556	13	0.07051
+15	pair	6	dev	all_count	104	36	36	0	27	0.17666
+15	pair	6	dev	all_length	7	4	2	0.28571	4	0.58333
+15	pair	6	dev	star_count	34	15	9	0.17647	12	0.39097
+15	pair	6	dev	star_length	0	0	0		0	
+15	pair	6	reserve	entry	41	15	18	-0.06626	11	-0.06692
+15	pair	6	reserve	early	51	14	21	-0.0719	12	-0.10243
+15	pair	6	reserve	middle	66	20	19	0.01187	11	0.03056
+15	pair	6	reserve	late	35	8	16	-0.1619	12	-0.09173
+15	pair	6	reserve	restart	35	15	11	0.1119	9	0.02407
+15	pair	6	reserve	entry_previous	4	0	2	-0.5	3	-0.66667
+15	pair	6	reserve	page_previous	35	3	6	-0.08571	6	-0.11806
+15	pair	6	reserve	entry_stem	0	0	0		0	
+15	pair	6	reserve	page_stem	3	0	1	-0.33333	2	-0.5
+15	pair	6	reserve	all_count	15	5	7	-0.13333	6	-0.02778
+15	pair	6	reserve	all_length	0	0	0		0	
+15	pair	6	reserve	star_count	7	3	3	0	2	0.3
+15	pair	6	reserve	star_length	0	0	0		0	
+15	pair	6	all	entry	260	84	107	-0.1095	65	-0.08082
+15	pair	6	all	early	293	83	134	-0.09239	77	-0.05222
+15	pair	6	all	middle	458	147	146	-0.0071	82	-0.02829
+15	pair	6	all	late	213	65	77	-0.02919	64	-0.03182
+15	pair	6	all	restart	209	90	63	0.10854	48	0.05908
+15	pair	6	all	entry_previous	45	4	12	-0.17778	21	-0.09722
+15	pair	6	all	page_previous	428	41	77	-0.08411	37	-0.10218
+15	pair	6	all	entry_stem	6	1	1	0	3	0.05556
+15	pair	6	all	page_stem	57	10	8	0.03509	15	-0.00556
+15	pair	6	all	all_count	119	41	43	-0.01681	33	0.13949
+15	pair	6	all	all_length	7	4	2	0.28571	4	0.58333
+15	pair	6	all	star_count	41	18	12	0.14634	14	0.37798
+15	pair	6	all	star_length	0	0	0		0	
+15	triple	0	dev	entry	162	29	61	-0.13796	42	-0.11594
+15	triple	0	dev	early	180	38	71	-0.14759	56	-0.06947
+15	triple	0	dev	middle	307	67	79	-0.00521	58	-0.02736
+15	triple	0	dev	late	120	34	37	-0.01264	41	-0.03597
+15	triple	0	dev	restart	141	52	33	0.13369	36	0.10077
+15	triple	0	dev	entry_previous	56	5	12	-0.125	21	0.0004
+15	triple	0	dev	page_previous	542	53	98	-0.08303	33	-0.1298
+15	triple	0	dev	entry_stem	7	1	2	-0.14286	4	-0.20833
+15	triple	0	dev	page_stem	59	10	9	0.01695	13	0.03636
+15	triple	0	dev	all_count	102	45	23	0.21569	27	0.18095
+15	triple	0	dev	all_length	6	5	1	0.66667	3	0.33333
+15	triple	0	dev	star_count	28	13	7	0.21429	11	0.02273
+15	triple	0	dev	star_length	0	0	0		0	
+15	triple	0	reserve	entry	32	2	13	-0.30469	10	-0.26667
+15	triple	0	reserve	early	38	5	16	-0.20044	9	-0.19618
+15	triple	0	reserve	middle	56	13	14	0.01994	10	-0.02218
+15	triple	0	reserve	late	27	6	8	-0.03704	12	0.02546
+15	triple	0	reserve	restart	28	13	7	0.2619	9	0.17791
+15	triple	0	reserve	entry_previous	5	0	3	-0.6	4	-0.625
+15	triple	0	reserve	page_previous	41	2	14	-0.29268	6	-0.29577
+15	triple	0	reserve	entry_stem	0	0	0		0	
+15	triple	0	reserve	page_stem	4	0	2	-0.5	2	-0.5
+15	triple	0	reserve	all_count	20	11	5	0.3	6	0.05556
+15	triple	0	reserve	all_length	1	1	0	1	1	1
+15	triple	0	reserve	star_count	11	6	2	0.36364	3	0.33333
+15	triple	0	reserve	star_length	0	0	0		0	
+15	triple	0	all	entry	194	31	74	-0.16546	52	-0.14493
+15	triple	0	all	early	218	43	87	-0.1568	65	-0.08701
+15	triple	0	all	middle	363	80	93	-0.00133	68	-0.0266
+15	triple	0	all	late	147	40	45	-0.01712	53	-0.02206
+15	triple	0	all	restart	169	65	40	0.15493	45	0.1162
+15	triple	0	all	entry_previous	61	5	15	-0.16393	25	-0.09967
+15	triple	0	all	page_previous	583	55	112	-0.09777	39	-0.15533
+15	triple	0	all	entry_stem	7	1	2	-0.14286	4	-0.20833
+15	triple	0	all	page_stem	63	10	11	-0.01587	15	-0.03515
+15	triple	0	all	all_count	122	56	28	0.22951	33	0.15815
+15	triple	0	all	all_length	7	6	1	0.71429	4	0.5
+15	triple	0	all	star_count	39	19	9	0.25641	14	0.08929
+15	triple	0	all	star_length	0	0	0		0	
+15	triple	6	dev	entry	131	25	50	-0.13957	38	-0.11433
+15	triple	6	dev	early	165	34	64	-0.1496	51	-0.06055
+15	triple	6	dev	middle	261	56	64	-0.01073	53	-0.04215
+15	triple	6	dev	late	94	26	29	-0.03511	34	-0.04421
+15	triple	6	dev	restart	114	42	23	0.1386	33	0.07082
+15	triple	6	dev	entry_previous	39	4	10	-0.15385	16	-0.0026
+15	triple	6	dev	page_previous	372	38	70	-0.08602	28	-0.06888
+15	triple	6	dev	entry_stem	6	1	1	0	3	0.05556
+15	triple	6	dev	page_stem	51	10	7	0.05882	13	0.07995
+15	triple	6	dev	all_count	74	31	13	0.24324	23	0.26501
+15	triple	6	dev	all_length	5	5	0	1	2	1
+15	triple	6	dev	star_count	14	6	4	0.14286	6	0.16667
+15	triple	6	dev	star_length	0	0	0		0	
+15	triple	6	reserve	entry	21	3	7	-0.19841	9	-0.23025
+15	triple	6	reserve	early	32	5	13	-0.15729	8	-0.23834
+15	triple	6	reserve	middle	48	11	11	0.02674	10	0.01972
+15	triple	6	reserve	late	20	5	7	-0.05	10	0.03
+15	triple	6	reserve	restart	21	11	6	0.32937	8	0.23351
+15	triple	6	reserve	entry_previous	3	0	2	-0.66667	3	-0.66667
+15	triple	6	reserve	page_previous	26	2	6	-0.15385	5	-0.29333
+15	triple	6	reserve	entry_stem	0	0	0		0	
+15	triple	6	reserve	page_stem	3	0	1	-0.33333	2	-0.5
+15	triple	6	reserve	all_count	16	9	3	0.375	5	0.45667
+15	triple	6	reserve	all_length	1	1	0	1	1	1
+15	triple	6	reserve	star_count	10	5	1	0.4	3	0.45556
+15	triple	6	reserve	star_length	0	0	0		0	
+15	triple	6	all	entry	152	28	57	-0.1477	47	-0.13653
+15	triple	6	all	early	197	39	77	-0.15085	59	-0.08466
+15	triple	6	all	middle	309	67	75	-0.00491	63	-0.03233
+15	triple	6	all	late	114	31	36	-0.03772	44	-0.02735
+15	triple	6	all	restart	135	53	29	0.16827	41	0.10256
+15	triple	6	all	entry_previous	42	4	12	-0.19048	19	-0.10746
+15	triple	6	all	page_previous	398	40	76	-0.09045	33	-0.10289
+15	triple	6	all	entry_stem	6	1	1	0	3	0.05556
+15	triple	6	all	page_stem	54	10	8	0.03704	15	0.00263
+15	triple	6	all	all_count	90	40	16	0.26667	28	0.29923
+15	triple	6	all	all_length	6	6	0	1	3	1
+15	triple	6	all	star_count	24	11	5	0.25	9	0.26296
+15	triple	6	all	star_length	0	0	0		0	
+15	six	0	dev	entry	4	0	2	-0.5	3	-0.5
+15	six	0	dev	early	9	0	5	-0.5	7	-0.46429
+15	six	0	dev	middle	8	1	0	0.125	6	0.05556
+15	six	0	dev	late	3	0	0	0	3	0
+15	six	0	dev	restart	4	0	0	0	3	0
+15	six	0	dev	entry_previous	1	0	0	0	1	0
+15	six	0	dev	page_previous	9	1	2	-0.11111	5	0.05
+15	six	0	dev	entry_stem	1	0	0	0	1	0
+15	six	0	dev	page_stem	9	1	2	-0.11111	5	0.05
+15	six	0	dev	all_count	3	0	0	0	2	0
+15	six	0	dev	all_length	1	0	0	0	1	0
+15	six	0	dev	star_count	2	0	0	0	1	0
+15	six	0	dev	star_length	0	0	0		0	
+15	six	0	reserve	entry	1	0	0	0	1	0
+15	six	0	reserve	early	1	0	1	-1	1	-1
+15	six	0	reserve	middle	1	0	0	0	1	0
+15	six	0	reserve	late	0	0	0		0	
+15	six	0	reserve	restart	1	1	0	1	1	1
+15	six	0	reserve	entry_previous	0	0	0		0	
+15	six	0	reserve	page_previous	1	0	0	0	1	0
+15	six	0	reserve	entry_stem	0	0	0		0	
+15	six	0	reserve	page_stem	1	0	0	0	1	0
+15	six	0	reserve	all_count	0	0	0		0	
+15	six	0	reserve	all_length	0	0	0		0	
+15	six	0	reserve	star_count	0	0	0		0	
+15	six	0	reserve	star_length	0	0	0		0	
+15	six	0	all	entry	5	0	2	-0.4	4	-0.375
+15	six	0	all	early	10	0	6	-0.55	8	-0.53125
+15	six	0	all	middle	9	1	0	0.11111	7	0.04762
+15	six	0	all	late	3	0	0	0	3	0
+15	six	0	all	restart	5	1	0	0.2	4	0.25
+15	six	0	all	entry_previous	1	0	0	0	1	0
+15	six	0	all	page_previous	10	1	2	-0.1	6	0.04167
+15	six	0	all	entry_stem	1	0	0	0	1	0
+15	six	0	all	page_stem	10	1	2	-0.1	6	0.04167
+15	six	0	all	all_count	3	0	0	0	2	0
+15	six	0	all	all_length	1	0	0	0	1	0
+15	six	0	all	star_count	2	0	0	0	1	0
+15	six	0	all	star_length	0	0	0		0	
+15	six	6	dev	entry	4	0	2	-0.5	3	-0.5
+15	six	6	dev	early	6	0	3	-0.41667	5	-0.35
+15	six	6	dev	middle	6	1	0	0.16667	6	0.16667
+15	six	6	dev	late	2	0	0	0	2	0
+15	six	6	dev	restart	4	0	0	0	3	0
+15	six	6	dev	entry_previous	1	0	0	0	1	0
+15	six	6	dev	page_previous	8	1	2	-0.125	4	0.0625
+15	six	6	dev	entry_stem	1	0	0	0	1	0
+15	six	6	dev	page_stem	8	1	2	-0.125	4	0.0625
+15	six	6	dev	all_count	3	0	0	0	2	0
+15	six	6	dev	all_length	1	0	0	0	1	0
+15	six	6	dev	star_count	2	0	0	0	1	0
+15	six	6	dev	star_length	0	0	0		0	
+15	six	6	reserve	entry	1	0	0	0	1	0
+15	six	6	reserve	early	1	0	1	-1	1	-1
+15	six	6	reserve	middle	1	0	0	0	1	0
+15	six	6	reserve	late	0	0	0		0	
+15	six	6	reserve	restart	1	1	0	1	1	1
+15	six	6	reserve	entry_previous	0	0	0		0	
+15	six	6	reserve	page_previous	1	0	0	0	1	0
+15	six	6	reserve	entry_stem	0	0	0		0	
+15	six	6	reserve	page_stem	1	0	0	0	1	0
+15	six	6	reserve	all_count	0	0	0		0	
+15	six	6	reserve	all_length	0	0	0		0	
+15	six	6	reserve	star_count	0	0	0		0	
+15	six	6	reserve	star_length	0	0	0		0	
+15	six	6	all	entry	5	0	2	-0.4	4	-0.375
+15	six	6	all	early	7	0	4	-0.5	6	-0.45833
+15	six	6	all	middle	7	1	0	0.14286	7	0.14286
+15	six	6	all	late	2	0	0	0	2	0
+15	six	6	all	restart	5	1	0	0.2	4	0.25
+15	six	6	all	entry_previous	1	0	0	0	1	0
+15	six	6	all	page_previous	9	1	2	-0.11111	5	0.05
+15	six	6	all	entry_stem	1	0	0	0	1	0
+15	six	6	all	page_stem	9	1	2	-0.11111	5	0.05
+15	six	6	all	all_count	3	0	0	0	2	0
+15	six	6	all	all_length	1	0	0	0	1	0
+15	six	6	all	star_count	2	0	0	0	1	0
+15	six	6	all	star_length	0	0	0		0	
+10	pair	0	dev	entry	270	83	120	-0.11378	68	-0.07627
+10	pair	0	dev	early	263	74	128	-0.0942	74	-0.05139
+10	pair	0	dev	middle	446	145	167	-0.01637	77	-0.03231
+10	pair	0	dev	late	225	75	85	-0.00807	64	-0.0578
+10	pair	0	dev	restart	211	99	64	0.12745	45	0.13197
+10	pair	0	dev	entry_previous	76	7	17	-0.13158	26	-0.09821
+10	pair	0	dev	page_previous	724	72	122	-0.06906	37	-0.13183
+10	pair	0	dev	entry_stem	11	1	3	-0.18182	8	-0.22917
+10	pair	0	dev	page_stem	114	19	18	0.00877	16	-0.09864
+10	pair	0	dev	all_count	93	50	28	0.23656	28	0.40136
+10	pair	0	dev	all_length	4	4	0	1	4	1
+10	pair	0	dev	star_count	37	21	11	0.27027	13	0.31026
+10	pair	0	dev	star_length	0	0	0		0	
+10	pair	0	reserve	entry	55	16	27	-0.17255	13	-0.15544
+10	pair	0	reserve	early	62	16	26	-0.04919	14	-0.06442
+10	pair	0	reserve	middle	84	28	27	0.00471	13	-0.03901
+10	pair	0	reserve	late	46	10	24	-0.19933	13	-0.18631
+10	pair	0	reserve	restart	47	20	15	0.1459	11	0.2069
+10	pair	0	reserve	entry_previous	6	0	3	-0.5	4	-0.58333
+10	pair	0	reserve	page_previous	59	3	16	-0.22034	7	-0.15816
+10	pair	0	reserve	entry_stem	1	1	0	1	1	1
+10	pair	0	reserve	page_stem	12	4	2	0.16667	3	-0.02778
+10	pair	0	reserve	all_count	20	10	7	0.15	7	0.32857
+10	pair	0	reserve	all_length	1	1	0	1	1	1
+10	pair	0	reserve	star_count	5	3	1	0.4	3	0.33333
+10	pair	0	reserve	star_length	0	0	0		0	
+10	pair	0	all	entry	325	99	147	-0.12372	81	-0.08898
+10	pair	0	all	early	325	90	154	-0.08562	88	-0.05347
+10	pair	0	all	middle	530	173	194	-0.01303	90	-0.03328
+10	pair	0	all	late	271	85	109	-0.04053	77	-0.07949
+10	pair	0	all	restart	258	119	79	0.13081	56	0.14669
+10	pair	0	all	entry_previous	82	7	20	-0.15854	30	-0.1629
+10	pair	0	all	page_previous	783	75	138	-0.08046	44	-0.13602
+10	pair	0	all	entry_stem	12	2	3	-0.08333	9	-0.09259
+10	pair	0	all	page_stem	126	23	20	0.02381	19	-0.08745
+10	pair	0	all	all_count	113	60	35	0.22124	35	0.3868
+10	pair	0	all	all_length	5	5	0	1	5	1
+10	pair	0	all	star_count	42	24	12	0.28571	16	0.31458
+10	pair	0	all	star_length	0	0	0		0	
+10	pair	6	dev	entry	226	74	93	-0.11415	55	-0.07361
+10	pair	6	dev	early	246	72	114	-0.08048	66	-0.03186
+10	pair	6	dev	middle	400	129	134	-0.01254	70	-0.02453
+10	pair	6	dev	late	182	61	67	-0.00925	52	-0.02245
+10	pair	6	dev	restart	177	80	54	0.11439	39	0.08557
+10	pair	6	dev	entry_previous	50	6	13	-0.14	19	-0.05439
+10	pair	6	dev	page_previous	498	56	83	-0.05422	31	-0.09033
+10	pair	6	dev	entry_stem	9	1	2	-0.11111	6	-0.13889
+10	pair	6	dev	page_stem	93	18	12	0.06452	16	-0.0545
+10	pair	6	dev	all_count	100	39	34	0.05	26	0.25743
+10	pair	6	dev	all_length	6	1	4	-0.5	5	-0.4
+10	pair	6	dev	star_count	33	13	10	0.09091	11	0.30101
+10	pair	6	dev	star_length	0	0	0		0	
+10	pair	6	reserve	entry	41	14	18	-0.09065	11	-0.07582
+10	pair	6	reserve	early	52	16	21	-0.04647	12	-0.08336
+10	pair	6	reserve	middle	69	20	22	-0.00556	11	0.01702
+10	pair	6	reserve	late	35	8	16	-0.17619	12	-0.10033
+10	pair	6	reserve	restart	35	15	10	0.15	9	0.04506
+10	pair	6	reserve	entry_previous	4	0	2	-0.5	3	-0.66667
+10	pair	6	reserve	page_previous	38	3	6	-0.07895	6	-0.12639
+10	pair	6	reserve	entry_stem	0	0	0		0	
+10	pair	6	reserve	page_stem	6	1	1	0	2	-0.4
+10	pair	6	reserve	all_count	14	5	6	-0.07143	5	-0.18333
+10	pair	6	reserve	all_length	0	0	0		0	
+10	pair	6	reserve	star_count	7	3	2	0.14286	3	0.25
+10	pair	6	reserve	star_length	0	0	0		0	
+10	pair	6	all	entry	267	88	111	-0.11054	66	-0.07398
+10	pair	6	all	early	298	88	135	-0.07454	78	-0.03979
+10	pair	6	all	middle	469	149	156	-0.01151	81	-0.01889
+10	pair	6	all	late	217	69	83	-0.03618	64	-0.03705
+10	pair	6	all	restart	212	95	64	0.12027	48	0.07798
+10	pair	6	all	entry_previous	54	6	15	-0.16667	22	-0.13788
+10	pair	6	all	page_previous	536	59	89	-0.05597	37	-0.09618
+10	pair	6	all	entry_stem	9	1	2	-0.11111	6	-0.13889
+10	pair	6	all	page_stem	99	19	13	0.06061	18	-0.09288
+10	pair	6	all	all_count	114	44	40	0.03509	31	0.18634
+10	pair	6	all	all_length	6	1	4	-0.5	5	-0.4
+10	pair	6	all	star_count	40	16	12	0.1	14	0.29008
+10	pair	6	all	star_length	0	0	0		0	
+10	triple	0	dev	entry	172	33	65	-0.12529	44	-0.10582
+10	triple	0	dev	early	189	40	77	-0.14084	56	-0.07193
+10	triple	0	dev	middle	320	71	86	-0.00307	58	-0.02602
+10	triple	0	dev	late	133	39	42	-0.01904	42	-0.03871
+10	triple	0	dev	restart	146	55	36	0.13208	37	0.096
+10	triple	0	dev	entry_previous	69	7	16	-0.13043	23	-0.06744
+10	triple	0	dev	page_previous	681	71	118	-0.06902	34	-0.12681
+10	triple	0	dev	entry_stem	11	1	3	-0.18182	8	-0.22917
+10	triple	0	dev	page_stem	106	19	17	0.01887	16	-0.11254
+10	triple	0	dev	all_count	96	38	28	0.10417	26	0.15568
+10	triple	0	dev	all_length	1	1	0	1	1	1
+10	triple	0	dev	star_count	26	13	7	0.23077	10	0.21667
+10	triple	0	dev	star_length	0	0	0		0	
+10	triple	0	reserve	entry	34	3	14	-0.28676	10	-0.25312
+10	triple	0	reserve	early	41	7	16	-0.16341	9	-0.16675
+10	triple	0	reserve	middle	59	13	14	0.01893	10	-0.02575
+10	triple	0	reserve	late	28	7	8	-0.01786	12	0.04167
+10	triple	0	reserve	restart	30	14	6	0.26111	9	0.17758
+10	triple	0	reserve	entry_previous	5	0	3	-0.6	4	-0.625
+10	triple	0	reserve	page_previous	49	2	16	-0.28571	6	-0.2984
+10	triple	0	reserve	entry_stem	0	0	0		0	
+10	triple	0	reserve	page_stem	7	1	2	-0.14286	2	-0.4
+10	triple	0	reserve	all_count	26	14	5	0.34615	6	0.26905
+10	triple	0	reserve	all_length	1	1	0	1	1	1
+10	triple	0	reserve	star_count	14	8	2	0.42857	4	0.42857
+10	triple	0	reserve	star_length	0	0	0		0	
+10	triple	0	all	entry	206	36	79	-0.15194	54	-0.1331
+10	triple	0	all	early	230	47	93	-0.14486	65	-0.08506
+10	triple	0	all	middle	379	84	100	0.00035	68	-0.02598
+10	triple	0	all	late	161	46	50	-0.01883	54	-0.02085
+10	triple	0	all	restart	176	69	42	0.15407	46	0.11196
+10	triple	0	all	entry_previous	74	7	19	-0.16216	27	-0.15004
+10	triple	0	all	page_previous	730	73	134	-0.08356	40	-0.15255
+10	triple	0	all	entry_stem	11	1	3	-0.18182	8	-0.22917
+10	triple	0	all	page_stem	113	20	19	0.00885	18	-0.14448
+10	triple	0	all	all_count	122	52	33	0.15574	32	0.17693
+10	triple	0	all	all_length	2	2	0	1	2	1
+10	triple	0	all	star_count	40	21	9	0.3	14	0.27721
+10	triple	0	all	star_length	0	0	0		0	
+10	triple	6	dev	entry	138	28	53	-0.1337	38	-0.12559
+10	triple	6	dev	early	172	34	69	-0.13876	51	-0.07023
+10	triple	6	dev	middle	271	62	66	-0.00111	53	-0.03267
+10	triple	6	dev	late	100	29	32	-0.0525	34	-0.06176
+10	triple	6	dev	restart	117	44	25	0.13305	33	0.07202
+10	triple	6	dev	entry_previous	48	6	13	-0.14583	17	-0.06078
+10	triple	6	dev	page_previous	473	55	82	-0.05708	28	-0.0685
+10	triple	6	dev	entry_stem	9	1	2	-0.11111	6	-0.13889
+10	triple	6	dev	page_stem	87	18	12	0.06897	15	-0.0555
+10	triple	6	dev	all_count	91	30	25	0.05495	26	0.0913
+10	triple	6	dev	all_length	8	6	2	0.5	3	0.33333
+10	triple	6	dev	star_count	19	8	7	0.05263	7	0.0
+10	triple	6	dev	star_length	0	0	0		0	
+10	triple	6	reserve	entry	21	4	7	-0.1746	9	-0.21173
+10	triple	6	reserve	early	33	6	13	-0.1298	8	-0.21741
+10	triple	6	reserve	middle	50	11	11	0.02567	10	0.01988
+10	triple	6	reserve	late	20	5	7	-0.075	10	0.0175
+10	triple	6	reserve	restart	21	12	5	0.35317	8	0.24913
+10	triple	6	reserve	entry_previous	3	0	2	-0.66667	3	-0.66667
+10	triple	6	reserve	page_previous	29	2	6	-0.13793	5	-0.31
+10	triple	6	reserve	entry_stem	0	0	0		0	
+10	triple	6	reserve	page_stem	6	1	1	0	2	-0.4
+10	triple	6	reserve	all_count	15	8	3	0.33333	6	0.47222
+10	triple	6	reserve	all_length	1	1	0	1	1	1
+10	triple	6	reserve	star_count	8	3	1	0.25	3	0.22222
+10	triple	6	reserve	star_length	0	0	0		0	
+10	triple	6	all	entry	159	32	60	-0.1391	47	-0.14208
+10	triple	6	all	early	205	40	82	-0.13732	59	-0.09019
+10	triple	6	all	middle	321	73	77	0.00306	63	-0.02433
+10	triple	6	all	late	120	34	39	-0.05625	44	-0.04374
+10	triple	6	all	restart	138	56	30	0.16655	41	0.10658
+10	triple	6	all	entry_previous	51	6	15	-0.17647	20	-0.15167
+10	triple	6	all	page_previous	502	57	88	-0.06175	33	-0.10509
+10	triple	6	all	entry_stem	9	1	2	-0.11111	6	-0.13889
+10	triple	6	all	page_stem	93	19	13	0.06452	17	-0.09603
+10	triple	6	all	all_count	106	38	28	0.09434	32	0.16272
+10	triple	6	all	all_length	9	7	2	0.55556	4	0.5
+10	triple	6	all	star_count	27	11	8	0.11111	10	0.06667
+10	triple	6	all	star_length	0	0	0		0	
+10	six	0	dev	entry	8	0	5	-0.5	6	-0.5
+10	six	0	dev	early	11	2	5	-0.28788	7	-0.36905
+10	six	0	dev	middle	11	1	0	0.09091	8	0.04167
+10	six	0	dev	late	5	0	0	0	5	0
+10	six	0	dev	restart	6	0	0	0	4	0
+10	six	0	dev	entry_previous	3	0	1	-0.33333	3	-0.33333
+10	six	0	dev	page_previous	24	4	5	-0.04167	9	-0.19907
+10	six	0	dev	entry_stem	3	0	1	-0.33333	3	-0.33333
+10	six	0	dev	page_stem	24	4	5	-0.04167	9	-0.19907
+10	six	0	dev	all_count	4	0	0	0	2	0
+10	six	0	dev	all_length	1	0	0	0	1	0
+10	six	0	dev	star_count	3	0	0	0	1	0
+10	six	0	dev	star_length	0	0	0		0	
+10	six	0	reserve	entry	1	0	0	0	1	0
+10	six	0	reserve	early	1	0	1	-1	1	-1
+10	six	0	reserve	middle	1	0	0	0	1	0
+10	six	0	reserve	late	0	0	0		0	
+10	six	0	reserve	restart	1	1	0	1	1	1
+10	six	0	reserve	entry_previous	0	0	0		0	
+10	six	0	reserve	page_previous	2	0	0	0	1	0
+10	six	0	reserve	entry_stem	0	0	0		0	
+10	six	0	reserve	page_stem	2	0	0	0	1	0
+10	six	0	reserve	all_count	0	0	0		0	
+10	six	0	reserve	all_length	0	0	0		0	
+10	six	0	reserve	star_count	0	0	0		0	
+10	six	0	reserve	star_length	0	0	0		0	
+10	six	0	all	entry	9	0	5	-0.44444	7	-0.42857
+10	six	0	all	early	12	2	6	-0.34722	8	-0.44792
+10	six	0	all	middle	12	1	0	0.08333	9	0.03704
+10	six	0	all	late	5	0	0	0	5	0
+10	six	0	all	restart	7	1	0	0.14286	5	0.2
+10	six	0	all	entry_previous	3	0	1	-0.33333	3	-0.33333
+10	six	0	all	page_previous	26	4	5	-0.03846	10	-0.17917
+10	six	0	all	entry_stem	3	0	1	-0.33333	3	-0.33333
+10	six	0	all	page_stem	26	4	5	-0.03846	10	-0.17917
+10	six	0	all	all_count	4	0	0	0	2	0
+10	six	0	all	all_length	1	0	0	0	1	0
+10	six	0	all	star_count	3	0	0	0	1	0
+10	six	0	all	star_length	0	0	0		0	
+10	six	6	dev	entry	8	0	5	-0.5	6	-0.5
+10	six	6	dev	early	8	2	3	-0.14583	6	-0.09722
+10	six	6	dev	middle	9	1	0	0.11111	8	0.125
+10	six	6	dev	late	3	0	0	0	3	0
+10	six	6	dev	restart	6	0	0	0	4	0
+10	six	6	dev	entry_previous	3	0	1	-0.33333	3	-0.33333
+10	six	6	dev	page_previous	18	3	4	-0.05556	7	-0.08929
+10	six	6	dev	entry_stem	3	0	1	-0.33333	3	-0.33333
+10	six	6	dev	page_stem	18	3	4	-0.05556	7	-0.08929
+10	six	6	dev	all_count	4	0	0	0	2	0
+10	six	6	dev	all_length	1	0	0	0	1	0
+10	six	6	dev	star_count	3	0	0	0	1	0
+10	six	6	dev	star_length	0	0	0		0	
+10	six	6	reserve	entry	1	0	0	0	1	0
+10	six	6	reserve	early	1	0	1	-1	1	-1
+10	six	6	reserve	middle	1	0	0	0	1	0
+10	six	6	reserve	late	0	0	0		0	
+10	six	6	reserve	restart	1	1	0	1	1	1
+10	six	6	reserve	entry_previous	0	0	0		0	
+10	six	6	reserve	page_previous	2	0	0	0	1	0
+10	six	6	reserve	entry_stem	0	0	0		0	
+10	six	6	reserve	page_stem	2	0	0	0	1	0
+10	six	6	reserve	all_count	0	0	0		0	
+10	six	6	reserve	all_length	0	0	0		0	
+10	six	6	reserve	star_count	0	0	0		0	
+10	six	6	reserve	star_length	0	0	0		0	
+10	six	6	all	entry	9	0	5	-0.44444	7	-0.42857
+10	six	6	all	early	9	2	4	-0.24074	7	-0.22619
+10	six	6	all	middle	10	1	0	0.1	9	0.11111
+10	six	6	all	late	3	0	0	0	3	0
+10	six	6	all	restart	7	1	0	0.14286	5	0.2
+10	six	6	all	entry_previous	3	0	1	-0.33333	3	-0.33333
+10	six	6	all	page_previous	20	3	4	-0.05	8	-0.07812
+10	six	6	all	entry_stem	3	0	1	-0.33333	3	-0.33333
+10	six	6	all	page_stem	20	3	4	-0.05	8	-0.07812
+10	six	6	all	all_count	4	0	0	0	2	0
+10	six	6	all	all_length	1	0	0	0	1	0
+10	six	6	all	star_count	3	0	0	0	1	0
+10	six	6	all	star_length	0	0	0		0	
+20	pair	0	dev	entry	243	67	101	-0.12037	65	-0.09176
+20	pair	0	dev	early	244	64	113	-0.10561	72	-0.06043
+20	pair	0	dev	middle	410	137	140	-0.01361	78	-0.045
+20	pair	0	dev	late	198	72	59	0.03064	61	-0.02666
+20	pair	0	dev	restart	186	82	48	0.1388	42	0.14222
+20	pair	0	dev	entry_previous	46	3	6	-0.06522	21	0.01247
+20	pair	0	dev	page_previous	417	40	70	-0.07194	33	-0.13466
+20	pair	0	dev	entry_stem	6	0	2	-0.33333	4	-0.33333
+20	pair	0	dev	page_stem	26	2	5	-0.11538	10	-0.03333
+20	pair	0	dev	all_count	110	56	30	0.23636	31	0.21359
+20	pair	0	dev	all_length	2	0	2	-1	2	-1
+20	pair	0	dev	star_count	43	27	7	0.46512	13	0.43407
+20	pair	0	dev	star_length	0	0	0		0	
+20	pair	0	reserve	entry	50	16	21	-0.09781	13	-0.12535
+20	pair	0	reserve	early	60	15	23	-0.06222	14	-0.086
+20	pair	0	reserve	middle	74	23	22	-0.00923	12	-0.02878
+20	pair	0	reserve	late	39	9	16	-0.12924	13	-0.10751
+20	pair	0	reserve	restart	40	16	15	0.08018	10	0.0944
+20	pair	0	reserve	entry_previous	5	0	3	-0.6	3	-0.77778
+20	pair	0	reserve	page_previous	39	3	7	-0.10256	7	-0.07793
+20	pair	0	reserve	entry_stem	0	0	0		0	
+20	pair	0	reserve	page_stem	2	0	0	0	1	0
+20	pair	0	reserve	all_count	23	10	8	0.08696	7	0.09524
+20	pair	0	reserve	all_length	0	0	0		0	
+20	pair	0	reserve	star_count	12	6	4	0.16667	4	0.41667
+20	pair	0	reserve	star_length	0	0	0		0	
+20	pair	0	all	entry	293	83	122	-0.11652	78	-0.09736
+20	pair	0	all	early	304	79	136	-0.09705	86	-0.0646
+20	pair	0	all	middle	484	160	162	-0.01294	90	-0.04284
+20	pair	0	all	late	237	81	75	0.00433	74	-0.04087
+20	pair	0	all	restart	226	98	63	0.12842	52	0.13302
+20	pair	0	all	entry_previous	51	3	9	-0.11765	24	-0.08631
+20	pair	0	all	page_previous	456	43	77	-0.07456	40	-0.12473
+20	pair	0	all	entry_stem	6	0	2	-0.33333	4	-0.33333
+20	pair	0	all	page_stem	28	2	5	-0.10714	11	-0.0303
+20	pair	0	all	all_count	133	66	38	0.21053	38	0.19178
+20	pair	0	all	all_length	2	0	2	-1	2	-1
+20	pair	0	all	star_count	55	33	11	0.4	17	0.42997
+20	pair	0	all	star_length	0	0	0		0	
+20	pair	6	dev	entry	203	60	78	-0.12693	54	-0.08282
+20	pair	6	dev	early	225	62	96	-0.09075	65	-0.0268
+20	pair	6	dev	middle	361	116	113	-0.00821	69	-0.03867
+20	pair	6	dev	late	161	52	47	0.04451	50	0.00763
+20	pair	6	dev	restart	158	67	43	0.14399	39	0.11248
+20	pair	6	dev	entry_previous	30	3	5	-0.06667	17	0.05462
+20	pair	6	dev	page_previous	289	32	51	-0.06574	29	-0.07399
+20	pair	6	dev	entry_stem	5	0	1	-0.2	3	-0.11111
+20	pair	6	dev	page_stem	21	2	4	-0.09524	9	-0.00463
+20	pair	6	dev	all_count	109	46	38	0.07339	29	0.09013
+20	pair	6	dev	all_length	5	1	4	-0.6	4	-0.5
+20	pair	6	dev	star_count	43	24	9	0.34884	13	0.2859
+20	pair	6	dev	star_length	0	0	0		0	
+20	pair	6	reserve	entry	38	14	15	-0.0136	11	-0.04675
+20	pair	6	reserve	early	48	14	21	-0.06007	12	-0.09566
+20	pair	6	reserve	middle	59	15	16	-0.03079	11	-0.01245
+20	pair	6	reserve	late	31	9	13	-0.1043	11	-0.05115
+20	pair	6	reserve	restart	31	13	10	0.11022	9	0.03282
+20	pair	6	reserve	entry_previous	4	0	2	-0.5	3	-0.66667
+20	pair	6	reserve	page_previous	31	3	4	-0.03226	6	-0.075
+20	pair	6	reserve	entry_stem	0	0	0		0	
+20	pair	6	reserve	page_stem	2	0	0	0	1	0
+20	pair	6	reserve	all_count	22	7	9	-0.09091	7	-0.15476
+20	pair	6	reserve	all_length	0	0	0		0	
+20	pair	6	reserve	star_count	11	3	5	-0.18182	4	-0.08333
+20	pair	6	reserve	star_length	0	0	0		0	
+20	pair	6	all	entry	241	74	93	-0.10906	65	-0.07672
+20	pair	6	all	early	273	76	117	-0.08536	77	-0.03753
+20	pair	6	all	middle	420	131	129	-0.01138	80	-0.03507
+20	pair	6	all	late	192	61	60	0.02049	61	-0.00297
+20	pair	6	all	restart	189	80	53	0.13845	48	0.09754
+20	pair	6	all	entry_previous	34	3	7	-0.11765	20	-0.05357
+20	pair	6	all	page_previous	320	35	55	-0.0625	35	-0.07416
+20	pair	6	all	entry_stem	5	0	1	-0.2	3	-0.11111
+20	pair	6	all	page_stem	23	2	4	-0.08696	10	-0.00417
+20	pair	6	all	all_count	131	53	47	0.0458	36	0.04252
+20	pair	6	all	all_length	5	1	4	-0.6	4	-0.5
+20	pair	6	all	star_count	54	27	14	0.24074	17	0.19902
+20	pair	6	all	star_length	0	0	0		0	
+20	triple	0	dev	entry	143	22	51	-0.15851	40	-0.11617
+20	triple	0	dev	early	157	33	57	-0.13992	53	-0.08815
+20	triple	0	dev	middle	280	60	67	-0.00506	57	-0.02362
+20	triple	0	dev	late	99	28	25	0.02172	36	-0.00197
+20	triple	0	dev	restart	125	45	22	0.15453	35	0.1175
+20	triple	0	dev	entry_previous	40	3	6	-0.075	18	0.04511
+20	triple	0	dev	page_previous	385	40	68	-0.07273	30	-0.12873
+20	triple	0	dev	entry_stem	6	0	2	-0.33333	4	-0.33333
+20	triple	0	dev	page_stem	25	2	5	-0.12	10	-0.05
+20	triple	0	dev	all_count	104	42	23	0.18269	25	0.20037
+20	triple	0	dev	all_length	8	4	2	0.25	2	0.25
+20	triple	0	dev	star_count	31	13	6	0.22581	11	0.2
+20	triple	0	dev	star_length	0	0	0		0	
+20	triple	0	reserve	entry	28	2	10	-0.25893	10	-0.24361
+20	triple	0	reserve	early	34	5	17	-0.20686	9	-0.21975
+20	triple	0	reserve	middle	53	11	11	0.01792	10	-0.01845
+20	triple	0	reserve	late	23	6	6	0.04348	12	0.10648
+20	triple	0	reserve	restart	23	9	7	0.18841	9	0.11975
+20	triple	0	reserve	entry_previous	4	0	3	-0.75	3	-0.83333
+20	triple	0	reserve	page_previous	30	2	7	-0.16667	6	-0.2
+20	triple	0	reserve	entry_stem	0	0	0		0	
+20	triple	0	reserve	page_stem	2	0	0	0	1	0
+20	triple	0	reserve	all_count	28	13	8	0.17857	6	0.15377
+20	triple	0	reserve	all_length	2	2	0	1	1	1
+20	triple	0	reserve	star_count	16	7	5	0.125	4	0.33929
+20	triple	0	reserve	star_length	0	0	0		0	
+20	triple	0	all	entry	171	24	61	-0.17495	50	-0.14166
+20	triple	0	all	early	191	38	74	-0.15183	62	-0.10725
+20	triple	0	all	middle	333	71	78	-0.0014	67	-0.02285
+20	triple	0	all	late	122	34	31	0.02582	48	0.02514
+20	triple	0	all	restart	148	54	29	0.1598	44	0.11796
+20	triple	0	all	entry_previous	44	3	9	-0.13636	21	-0.08039
+20	triple	0	all	page_previous	415	42	75	-0.07952	36	-0.14061
+20	triple	0	all	entry_stem	6	0	2	-0.33333	4	-0.33333
+20	triple	0	all	page_stem	27	2	5	-0.11111	11	-0.04545
+20	triple	0	all	all_count	132	55	31	0.18182	31	0.19135
+20	triple	0	all	all_length	10	6	2	0.4	3	0.5
+20	triple	0	all	star_count	47	20	11	0.19149	15	0.23714
+20	triple	0	all	star_length	0	0	0		0	
+20	triple	6	dev	entry	115	20	39	-0.15217	36	-0.10799
+20	triple	6	dev	early	142	29	52	-0.1419	49	-0.05988
+20	triple	6	dev	middle	242	52	56	-0.00558	52	-0.04057
+20	triple	6	dev	late	77	21	19	0.01623	28	0.00409
+20	triple	6	dev	restart	99	37	14	0.17845	32	0.10552
+20	triple	6	dev	entry_previous	28	3	5	-0.07143	15	0.0619
+20	triple	6	dev	page_previous	270	32	50	-0.06667	26	-0.0388
+20	triple	6	dev	entry_stem	5	0	1	-0.2	3	-0.11111
+20	triple	6	dev	page_stem	20	2	4	-0.1	9	-0.00463
+20	triple	6	dev	all_count	74	28	14	0.18919	25	0.16112
+20	triple	6	dev	all_length	8	4	2	0.25	2	0.25
+20	triple	6	dev	star_count	21	10	2	0.38095	8	0.38542
+20	triple	6	dev	star_length	0	0	0		0	
+20	triple	6	reserve	entry	20	3	7	-0.21667	9	-0.23148
+20	triple	6	reserve	early	28	5	15	-0.19762	8	-0.28795
+20	triple	6	reserve	middle	43	8	8	0.00271	10	-0.00897
+20	triple	6	reserve	late	17	5	6	0.0	9	0.10185
+20	triple	6	reserve	restart	17	8	5	0.2598	8	0.16927
+20	triple	6	reserve	entry_previous	3	0	2	-0.66667	3	-0.66667
+20	triple	6	reserve	page_previous	23	2	4	-0.08696	5	-0.23333
+20	triple	6	reserve	entry_stem	0	0	0		0	
+20	triple	6	reserve	page_stem	2	0	0	0	1	0
+20	triple	6	reserve	all_count	12	8	1	0.58333	4	0.66667
+20	triple	6	reserve	all_length	2	2	0	1	1	1
+20	triple	6	reserve	star_count	7	4	1	0.42857	3	0.44444
+20	triple	6	reserve	star_length	0	0	0		0	
+20	triple	6	all	entry	135	23	46	-0.16173	45	-0.13269
+20	triple	6	all	early	170	34	67	-0.15108	57	-0.09189
+20	triple	6	all	middle	285	60	64	-0.00433	62	-0.03548
+20	triple	6	all	late	94	26	25	0.0133	37	0.02787
+20	triple	6	all	restart	116	45	19	0.19037	40	0.11827
+20	triple	6	all	entry_previous	31	3	7	-0.12903	18	-0.05952
+20	triple	6	all	page_previous	293	34	54	-0.06826	31	-0.07017
+20	triple	6	all	entry_stem	5	0	1	-0.2	3	-0.11111
+20	triple	6	all	page_stem	22	2	4	-0.09091	10	-0.00417
+20	triple	6	all	all_count	86	36	15	0.24419	29	0.23085
+20	triple	6	all	all_length	10	6	2	0.4	3	0.5
+20	triple	6	all	star_count	28	14	3	0.39286	11	0.40152
+20	triple	6	all	star_length	0	0	0		0	
+20	six	0	dev	entry	1	0	0	0	1	0
+20	six	0	dev	early	4	0	3	-0.75	4	-0.75
+20	six	0	dev	middle	4	1	0	0.25	4	0.25
+20	six	0	dev	late	0	0	0		0	
+20	six	0	dev	restart	1	0	0	0	1	0
+20	six	0	dev	entry_previous	1	0	0	0	1	0
+20	six	0	dev	page_previous	4	1	1	0	3	0.16667
+20	six	0	dev	entry_stem	1	0	0	0	1	0
+20	six	0	dev	page_stem	4	1	1	0	3	0.16667
+20	six	0	dev	all_count	0	0	0		0	
+20	six	0	dev	all_length	0	0	0		0	
+20	six	0	dev	star_count	0	0	0		0	
+20	six	0	dev	star_length	0	0	0		0	
+20	six	0	reserve	entry	0	0	0		0	
+20	six	0	reserve	early	1	0	1	-1	1	-1
+20	six	0	reserve	middle	1	0	0	0	1	0
+20	six	0	reserve	late	0	0	0		0	
+20	six	0	reserve	restart	1	1	0	1	1	1
+20	six	0	reserve	entry_previous	0	0	0		0	
+20	six	0	reserve	page_previous	1	0	0	0	1	0
+20	six	0	reserve	entry_stem	0	0	0		0	
+20	six	0	reserve	page_stem	1	0	0	0	1	0
+20	six	0	reserve	all_count	0	0	0		0	
+20	six	0	reserve	all_length	0	0	0		0	
+20	six	0	reserve	star_count	0	0	0		0	
+20	six	0	reserve	star_length	0	0	0		0	
+20	six	0	all	entry	1	0	0	0	1	0
+20	six	0	all	early	5	0	4	-0.8	5	-0.8
+20	six	0	all	middle	5	1	0	0.2	5	0.2
+20	six	0	all	late	0	0	0		0	
+20	six	0	all	restart	2	1	0	0.5	2	0.5
+20	six	0	all	entry_previous	1	0	0	0	1	0
+20	six	0	all	page_previous	5	1	1	0	4	0.125
+20	six	0	all	entry_stem	1	0	0	0	1	0
+20	six	0	all	page_stem	5	1	1	0	4	0.125
+20	six	0	all	all_count	0	0	0		0	
+20	six	0	all	all_length	0	0	0		0	
+20	six	0	all	star_count	0	0	0		0	
+20	six	0	all	star_length	0	0	0		0	
+20	six	6	dev	entry	1	0	0	0	1	0
+20	six	6	dev	early	3	0	2	-0.66667	3	-0.66667
+20	six	6	dev	middle	4	1	0	0.25	4	0.25
+20	six	6	dev	late	0	0	0		0	
+20	six	6	dev	restart	1	0	0	0	1	0
+20	six	6	dev	entry_previous	1	0	0	0	1	0
+20	six	6	dev	page_previous	3	1	1	0	2	0.25
+20	six	6	dev	entry_stem	1	0	0	0	1	0
+20	six	6	dev	page_stem	3	1	1	0	2	0.25
+20	six	6	dev	all_count	0	0	0		0	
+20	six	6	dev	all_length	0	0	0		0	
+20	six	6	dev	star_count	0	0	0		0	
+20	six	6	dev	star_length	0	0	0		0	
+20	six	6	reserve	entry	0	0	0		0	
+20	six	6	reserve	early	1	0	1	-1	1	-1
+20	six	6	reserve	middle	1	0	0	0	1	0
+20	six	6	reserve	late	0	0	0		0	
+20	six	6	reserve	restart	1	1	0	1	1	1
+20	six	6	reserve	entry_previous	0	0	0		0	
+20	six	6	reserve	page_previous	1	0	0	0	1	0
+20	six	6	reserve	entry_stem	0	0	0		0	
+20	six	6	reserve	page_stem	1	0	0	0	1	0
+20	six	6	reserve	all_count	0	0	0		0	
+20	six	6	reserve	all_length	0	0	0		0	
+20	six	6	reserve	star_count	0	0	0		0	
+20	six	6	reserve	star_length	0	0	0		0	
+20	six	6	all	entry	1	0	0	0	1	0
+20	six	6	all	early	4	0	3	-0.75	4	-0.75
+20	six	6	all	middle	5	1	0	0.2	5	0.2
+20	six	6	all	late	0	0	0		0	
+20	six	6	all	restart	2	1	0	0.5	2	0.5
+20	six	6	all	entry_previous	1	0	0	0	1	0
+20	six	6	all	page_previous	4	1	1	0	3	0.16667
+20	six	6	all	entry_stem	1	0	0	0	1	0
+20	six	6	all	page_stem	4	1	1	0	3	0.16667
+20	six	6	all	all_count	0	0	0		0	
+20	six	6	all	all_length	0	0	0		0	
+20	six	6	all	star_count	0	0	0		0	
+20	six	6	all	star_length	0	0	0		0	

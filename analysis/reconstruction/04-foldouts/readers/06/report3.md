@@ -1,0 +1,126 @@
+
+## 84v [context 0 0 2838 3697](154_84v_context.png)
+
+All C rows decrease x without exception. Estimated gaps subtract visually selected edges across clear columns in the row at original scale. Blank when unmeasured. Target 2290 1620 2740 2770. Omitted recorded second marginal row (batch 1 C), extended above and below. C1–2 inside contour. Remaining rows outside. Figure outlines and blue fill not segmented. No other clear short rows left.
+
+C1 2268 1691 2439 1772 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C2 2271 1758 2426 1848 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C3 2520 1740 2622 1797 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C4 2468 1860 2660 1944 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C5 2507 1933 2658 2014 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C6 2474 2389 2628 2469 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C7 2406 2473 2626 2527 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C8 2433 2515 2648 2575 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C9 2420 2575 2583 2640 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C10 2429 2611 2601 2720 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+C11 2434 2700 2581 2758 [detail 2200 1530 2780 2860](154_84v_2200_1530_2780_2860.png)
+
+
+## 84r [context 0 0 2753 3745](153_84r_context.png)
+
+Target 270 170 2430 870. Right then left of batch 1 A. C4 lies between faces. Bold 84 at top distinct from thin arch groups. Bottom tips of next continuous row, scale pattern and dotted arch strokes not segmented.
+
+C1 2297 398 2416 463 [detail 1270 120 2500 915](153_84r_1270_120_2500_915.png)
+
+C2 1906 414 2026 491 [detail 1270 120 2500 915](153_84r_1270_120_2500_915.png)
+
+C3 1675 406 1807 476 [detail 1270 120 2500 915](153_84r_1270_120_2500_915.png)
+
+C4 609 530 666 602 [detail 190 120 1350 915](153_84r_190_120_1350_915.png)
+
+C5 727 390 938 484 [detail 190 120 1350 915](153_84r_190_120_1350_915.png)
+
+C6 444 372 621 435 [detail 190 120 1350 915](153_84r_190_120_1350_915.png)
+
+
+## 83v [context 0 0 2858 3693](152_83v_context.png)
+
+Target 410 640 2640 1370. C1 below right outlet. Left caption already in batch 1 B. C2 joins C4 and C3 joins C5 across crop boundary. Top fragments of preceding lines and flowing dotted tracks unsegmented.
+
+C1 2278 1225 2449 1310 [detail 1480 580 2700 1430](152_83v_1480_580_2700_1430.png)
+
+C2 1480 616 2597 731 [detail 1480 580 2700 1430](152_83v_1480_580_2700_1430.png)
+
+C3 1480 696 1773 761 [detail 1480 580 2700 1430](152_83v_1480_580_2700_1430.png)
+
+C4 788 641 1480 744 [detail 350 580 1510 1430](152_83v_350_580_1510_1430.png)
+
+C5 758 701 1480 816 [detail 350 580 1510 1430](152_83v_350_580_1510_1430.png)
+
+
+## 83r [context 0 0 2753 3745](151_83r_context.png)
+
+Target 200 1770 1130 2810. Right arch group recorded batch 1 B. C2–4 slope down right. C5 and C6 by opposite dotted outlets. Dots and adjoining decorative lines left undescribed. C7–8 upper continuous rows within box.
+
+C1 506 2065 703 2152 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C2 430 2224 1046 2367 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C3 431 2316 1073 2432 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C4 382 2370 847 2498 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C5 536 2562 777 2641 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C6 617 2701 812 2796 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C7 424 1729 1162 1853 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+C8 427 1809 1144 1903 [detail 145 1700 1200 2870](151_83r_145_1700_1200_2870.png)
+
+
+## 82v [context 0 0 2821 3709](150_82v_context.png)
+
+Target 800 2550 2220 3200. C1–4 above arcs or figures, C5 under higher arc, C6 beside figure and C7 under low arc. Numerous very faint contours. Dark perforations follow split, excluded. C8 bottom full text line. Preceding partial line not segmented.
+
+C1 1657 2625 1809 2690 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C2 1040 2630 1178 2693 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C3 1319 2664 1467 2744 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C4 1932 2701 2030 2782 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C5 1561 2794 1705 2870 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C6 1191 2785 1325 2871 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C7 1487 3003 1632 3082 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+C8 829 2545 1599 2665 [detail 740 2490 2280 3260](150_82v_740_2490_2280_3260.png)
+
+
+## 82r [context 0 0 2753 3745](149_82r_context.png)
+
+Target 260 2480 2100 3570. Upper captions beside head and waves already covered in batch 1 B and C. C1 almost touches hair. C2–4 and C8–10 beneath green edge. C5–7 by waves and pointing hand. Partial continuous rows along top, split and droplets not segmented.
+
+C1 1623 2792 1805 2861 [detail 1130 2430 2160 3630](149_82r_1130_2430_2160_3630.png)
+
+C2 1655 3328 1780 3412 [detail 1130 2430 2160 3630](149_82r_1130_2430_2160_3630.png)
+
+C3 1452 3366 1581 3423 [detail 1130 2430 2160 3630](149_82r_1130_2430_2160_3630.png)
+
+C4 1244 3372 1357 3422 [detail 1130 2430 2160 3630](149_82r_1130_2430_2160_3630.png)
+
+C5 531 2572 632 2642 [detail 210 2430 1200 3630](149_82r_210_2430_1200_3630.png)
+
+C6 468 2658 560 2739 [detail 210 2430 1200 3630](149_82r_210_2430_1200_3630.png)
+
+C7 786 2715 868 2776 [detail 210 2430 1200 3630](149_82r_210_2430_1200_3630.png)
+
+C8 799 3383 951 3456 [detail 210 2430 1200 3630](149_82r_210_2430_1200_3630.png)
+
+C9 511 3421 657 3523 [detail 210 2430 1200 3630](149_82r_210_2430_1200_3630.png)
+
+C10 235 3461 380 3538 [detail 210 2430 1200 3630](149_82r_210_2430_1200_3630.png)
+

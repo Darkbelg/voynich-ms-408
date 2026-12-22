@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voynich · A visual dictionary</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#242d28;font:16px/1.53 system-ui,sans-serif}
+main,nav,footer{width:min(1190px,94%);margin:auto}nav,footer,.row{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+nav{padding:18px 0;border-bottom:1px solid #d5d4c7;font-size:.94rem}nav a:first-child{margin-right:auto;font:1.28rem Georgia}
+a{color:#18584e;text-underline-offset:3px}a:hover{color:#894320}h1,h2,h3{font:normal 2rem/1.13 Georgia,serif;text-wrap:balance;margin:.4em 0}
+h1{font-size:clamp(2rem,4vw,3.8rem)}h3{font-size:1.4rem}p{margin:.5em 0 1em;max-width:76ch}header{margin:35px 0 24px}
+.lead{font:1.25rem/1.5 Georgia;max-width:66ch}.label,small,footer,summary{font-size:.87rem;color:#59635c}
+.label{font-size:.73rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#855032}
+input,button,select,.button{font:inherit;border:1px solid #b8c2b9;color:inherit;padding:.5rem .76rem;background:#fffefa;border-radius:6px;max-width:100%}
+button,summary,select,label{cursor:pointer}button:hover,.button:hover{border-color:#276555;background:#e8f1eb}input[type=search]{flex:1;min-width:min(100%,240px)}
+input[type=checkbox]{accent-color:#175649;width:16px;height:16px;vertical-align:-2px}fieldset{border:0;padding:0;margin:0}
+[hidden]{display:none!important}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr));gap:16px}
+.card,.paper{display:block;color:inherit;background:#fffefa;border:1px solid #dcdacf;border-radius:10px;padding:15px;text-decoration:none}
+.card:hover{box-shadow:0 3px 12px #11251912;border-color:#629585}.card img,.detail{display:block;object-fit:contain;max-width:100%;margin:auto}
+.card img{height:110px;width:100%;margin:12px auto}.card h3{font-size:1.25rem}.card small{display:block}
+.trails{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;margin:18px 0 28px}
+.trails a{display:flex;align-items:center;gap:12px;padding:10px;background:#e5eee7;border-radius:7px;text-decoration:none;font-weight:550;font-size:.95rem}
+.trails img{width:30%;height:62px;object-fit:contain}.trails a:hover{background:#d6e5dc}
+.split,.record{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:26px;margin:18px 0}
+.split{grid-template-columns:1fr 1.3fr;background:#ebece3;padding:22px;border-radius:9px}.split>div{min-width:0}
+.detail{width:100%;height:auto;max-height:225px}#large .detail{max-height:none}.split .detail{max-height:310px}
+.zoom{display:block;border:0;background:transparent;padding:0;width:100%;cursor:zoom-in;position:relative}
+.context{display:block;width:100%;height:auto}.mark{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hide .mark{display:none}.record p{font-size:.98rem}.record .zoom{margin:12px auto}summary{color:#18584e}
+.record:target,.record:focus{border-color:#317665;outline-offset:3px}
+.tools{position:sticky;top:0;z-index:2;background:#f8f6f0;padding:10px 0;border-bottom:1px solid #d5d4c7}
+.tools a{margin-right:auto}footer{margin-top:42px;border-top:1px solid #d5d4c7;padding:24px 0 60px}footer p{width:100%;margin:0}
+dialog{background:#f8f6f0;color:inherit;border:0;border-radius:10px;padding:16px;width:min(96vw,1600px);max-width:96vw;max-height:95vh}
+dialog::backdrop{background:#19251fcf}#large{overflow:auto;max-height:70vh;margin-top:12px}#large>div{position:relative;margin:auto}
+#large img{display:block;width:100%;height:auto}.note{padding:16px;background:#e5eee7;border-radius:8px}
+@media(max-width:750px){.split,.record{grid-template-columns:1fr;gap:10px}.split{padding:14px}.record .detail{max-height:145px}nav a:first-child{width:100%}.tools{font-size:.88rem}.row{gap:9px}.grid{gap:10px}.card img{height:100px}}
+</style>
+<nav><a href="#index">Beinecke MS 408</a><a href="#index">Dictionary</a><a href="#core-12">Read f103r</a><a href="#guide">How to read an entry</a><a href="../08-concordance/index.html">All 213 scans →</a></nav>
+<main>
+<section id="catalog">
+<header><div class="label">Voynich manuscript · First edition</div>
+<h1>A visual dictionary</h1>
+<p class="lead">Look up a shape in the handwriting. Open its entry to see what comes before and after it, where it changes and where the resemblance breaks down.</p>
+<p id="scope"></p></header>
+<div id="trails" class="trails"></div>
+<fieldset class="row"><input type="search" id="query" aria-label="Search by folio, feature or description" placeholder="Try f77v, rising, stack or star">
+<select id="kind" aria-label="Entry type"><option value="">All types</option></select>
+<label><input id="turned" type="checkbox"> Turned writing</label><button id="reset">Clear</button></fieldset>
+<p id="count" aria-live="polite"></p><div id="cards" class="grid"></div>
+</section>
+<section id="article" hidden></section>
+<section id="guide" hidden>
+<header><div class="label">Reader’s guide</div><h1>What counts as an entry?</h1></header>
+<p class="lead">A stretch of ink that another reader could look for elsewhere. The photograph is the headword. Its English title is a way to find it again. Its meaning is unknown.</p>
+<p>Start with <a href="#core-12">four pairs on f103r</a>. Look first for a point with a long drop before the little oval. Then look for two loops like a small 8 just before the tail. The second point can disappear while both stacks stay. Look one line lower and both points are there, with neither stack. Widen the last pair and a third group goes up at the end.</p>
+<p>Compare <a href="#late-03">f111r</a> and <a href="#stars-01">another reader’s selection</a>. A repeated construction can survive a change in its parts. Shared habits of the pen or copying a nearby shape could also produce the resemblance. A single repeated word remains possible for some pairs.</p>
+<h2>Follow a clue</h2>
+<p>On <a href="#core-10">f77v</a> and f84r look one group beyond the first two. Then try <a href="#core-13">f43r and f107r</a>. Two similar beginnings can go in opposite directions at the end. On <a href="#core-11">f114v</a> the last oval and crossing could stand separately.</p>
+<p>Compare the short writing <a href="#bands-03">between figures</a> with <a href="#labels-01">writing near roots and in a paragraph</a>. Look for a tiny open cup between the tall strokes and the oval. Check the different shapes at the tops too. We cannot assign one name to the drawings from this resemblance.</p>
+<p>Try a possible <a href="#core-07">plant name</a>, a possible <a href="#core-08">number</a> and an <a href="#core-06">opening beside a star</a>. These entries ask whether the same writing serves the same purpose. No translation has passed that test.</p>
+<h2>Reading the photographs</h2>
+<p>“Opening” and “ending” describe edges of a selected stretch, from left to right in the displayed view. “Group” and “sequence” describe shorter and longer proposals that can overlap. “Band” and “label” describe the layout. No division fixes a word, sentence, reading direction or number of signs.</p>
+<p>“Example” is the first photograph. “Parallel” shares the feature under discussion. “Contrast” shows a difference that matters. “Unclear” keeps a doubtful case visible. Related entries suggest comparisons. Their boundaries and interpretations can disagree.</p>
+<p>Click either photograph to enlarge it. Switch off the outline to inspect the ink underneath. The orientation shown is local to this passage. Coordinates always refer to the unturned Yale image. A whole sheet can contain writing facing several ways.</p>
+<p><a href="#index">Explore the dictionary</a></p>
+</section>
+</main>
+<footer><a href="report.md">Research notes</a><a href="sources.csv">Coordinates and checksums</a><a href="../../line-context/index.html#finder">All 213 scans</a><a href="../../line-context/repetition/index.html">Earlier comparisons</a><a href="../../../index.csv">Local image index</a><a href="https://collections.library.yale.edu/catalog/2002046">Yale University Library</a><p id="edition"></p></footer>
+<dialog id="viewer" aria-label="Enlarged photograph"><div class="row"><strong id="caption"></strong><button id="mode"></button><button id="scale"></button><label><input id="guidebox" type="checkbox" checked> Outline</label><button id="close">Close</button></div><div id="large"></div></dialog>
+<script src="entries.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const byId=new Map(entries.map(a=>[a.id,a]));
+const all=entries.flatMap(a=>a.examples), src=im=>window.plates?.[im.src]||im.src;
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const clusters=[
+'core-01 core-04 pools-01 foldout-05 stars-02',
+'core-02 plants-03 core-03 labels-04 stars-03 foldout-03',
+'core-04 plants-06 pools-03 core-09',
+'core-05 plants-01 stars-04 labels-05',
+'core-06 stars-05 late-01 late-02 early-06',
+'core-07 late-04 early-05 labels-02',
+'core-08 bands-01',
+'core-12 stars-01 late-03 core-10 core-11 core-13',
+'core-10 early-01 plants-02 pools-02 late-03 stars-01',
+'early-02 early-03 pools-04 bands-06 foldout-04',
+'early-04 plants-04 bands-02 foldout-02 labels-03',
+'bands-03 labels-01 plants-05 foldout-01 early-05',
+'bands-04 bands-05 early-02 labels-05',
+'pools-05 stars-01 core-02 foldout-03 late-05'
+].map(c=>c.split(' '));
+const folio=e=>'f'+e.folio+(e.turn?' · '+e.turn+'° clockwise':'');
+const thumb=e=>'<img alt="" src="'+src(e.boxImage)+'">';
+function card(a,ex=a.examples[0]){
+ const i=a.examples.indexOf(ex);
+ return '<a class="card" href="#'+a.id+(i?'/'+(i+1):'')+'"><div class="label">'+a.type+' · '+a.examples.length+' views</div>'+thumb(ex)+'<h3>'+esc(a.title)+'</h3><small>'+esc(folio(ex))+' · '+ex.role+'</small></a>';
+}
+$('scope').textContent=entries.length+' entries · '+all.length+' views including variants and contrasts · '+new Set(all.map(e=>e.scan)).size+' scans represented. Meanings remain open.';
+$('edition').textContent=window.plates?'Portable edition. Details are lossless. Surrounding views use JPEG. The local scans, research files and page links require the project folders.':'Lossless local crops from Yale University Library. Open the portable dictionary.html to take the photographs and entries together.';
+$('trails').innerHTML=[['core-12','Four pairs on one page'],['core-10','When two become three'],['bands-03','Between figures and roots'],['core-06','Beside a star']].map(([id,t])=>'<a href="#'+id+'">'+thumb(byId.get(id).examples[0])+t+' →</a>').join('');
+for(const t of [...new Set(entries.map(a=>a.type))].sort()) $('kind').add(new Option(t,t));
+function filter(){
+ const q=$('query').value.toLowerCase().trim().split(/\s+/),cards=[];
+ for(const a of entries){
+  if($('kind').value && a.type!==$('kind').value) continue;
+  const desc=[a.title,a.type,a.visible,a.comparison,a.alternative,a.id].join(' ').toLowerCase();
+  const e=a.examples.find(e=>(!$('turned').checked||e.turn)&&q.every(w=>/^f?\d+[rv]?$/.test(w)?
+   new RegExp('(^|\\D)'+w.replace(/^f/,'')+'(?!\\d)').test(e.folio):
+   (desc+' '+e.note.toLowerCase()+' '+e.role.toLowerCase()).includes(w)));
+  if(e) cards.push(card(a,e));
+ }
+ $('cards').innerHTML=cards.join('');
+ $('count').textContent=cards.length?cards.length+' of '+entries.length+' entries. Each card shows its first matching view.':'No entry matches. Try a shorter description or clear the filters.';
+}
+$('query').oninput=$('kind').onchange=$('turned').onchange=filter;
+$('reset').onclick=()=>{$('query').value=$('kind').value='';$('turned').checked=false;filter()};
+function photo(e,wide){
+ const m=wide?e.contextImage:e.boxImage,[x,y,r,b]=e.highlight;
+ return '<img class="'+(wide?'context':'detail')+'" width="'+m.w+'" height="'+m.h+'" src="'+src(m)+'" alt="'+esc(folio(e)+' · '+e.note)+'">'+(wide?'<svg class="mark" aria-hidden="true" viewBox="0 0 '+m.w+' '+m.h+'"><rect x="'+x+'" y="'+y+'" width="'+(r-x)+'" height="'+(b-y)+'" fill="none" stroke="#006353" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>':'');
+}
+function zoom(e,i,wide){return '<button class="zoom" data-i="'+i+'" data-wide="'+Number(wide)+'" aria-label="Enlarge '+(wide?'surroundings':'detail')+' of '+esc(folio(e))+'">'+photo(e,wide)+'</button>'}
+function record(e,i,a){
+ return '<article id="view'+(i+1)+'" tabindex="-1" class="record paper"><div><div class="label">'+(i+1)+' · '+e.role+'</div><h3>'+esc(folio(e))+'</h3>'+zoom(e,i,false)+'<p>'+esc(e.note)+'</p><details><summary>Location and originals</summary><p>Scan '+e.scan+' · pixels from upper left<br>Detail '+e.box.join(', ')+'<br>Surroundings '+e.context.join(', ')+'</p><a href="'+e.page+'">Whole page</a> · <a href="'+e.file+'">Local TIFF</a> · <a href="'+e.url+'">Yale TIFF</a> · <a href="#'+a.id+'/'+(i+1)+'">This view</a></details></div><div>'+zoom(e,i,true)+'</div></article>';
+}
+let selected,active,wide,big;
+function display(){
+ const e=active;
+ $('caption').textContent=folio(e);
+ $('mode').textContent=wide?'Show detail':'Show surroundings';
+ $('scale').textContent=big?'Fit width':'Enlarge';
+ $('large').innerHTML='<div style="width:'+(big?'200%':'100%')+'">'+photo(e,wide)+'</div>';
+ $('large').scrollTop=$('large').scrollLeft=0;
+}
+function guides(){
+ document.body.classList.toggle('hide',!$('guidebox').checked);
+ if($('outline')) $('outline').checked=$('guidebox').checked;
+}
+$('mode').onclick=()=>{wide=!wide;display()};
+$('scale').onclick=()=>{big=!big;display()};
+$('guidebox').onchange=guides;
+$('close').onclick=()=>$('viewer').close();
+$('article').onclick=ev=>{
+ const b=ev.target.closest('button.zoom');
+ if(!b)return;
+ active=selected.examples[Number(b.dataset.i)];wide=b.dataset.wide==='1';big=false;
+ display();$('viewer').showModal();
+};
+$('viewer').onclose=()=>{$('large').replaceChildren()};
+let catalogY=0;
+function route(){
+ if($('viewer').open)$('viewer').close();
+ const [id,n]=location.hash.slice(1).split('/');
+ if(!$('catalog').hidden)catalogY=scrollY;
+ selected=byId.get(id);
+ $('catalog').hidden=!!selected||id==='guide';$('guide').hidden=id!=='guide';$('article').hidden=!selected;
+ document.title=(selected?selected.title:'Visual dictionary')+' · Voynich MS 408';
+ if(!selected){$('article').replaceChildren();window.scrollTo(0,id==='guide'?0:catalogY);return}
+ const a=selected;
+ const related=[...new Set(clusters.filter(c=>c.includes(id)).flat())].filter(k=>k!==id);
+ $('article').innerHTML='<div class="tools row"><a href="#index">← Dictionary</a><a href="../08-concordance/index.html#form/'+a.id+'">Later comparisons →</a><label><input id="outline" type="checkbox"> Outline</label><a href="readings/'+a.reader+'.json">Reading record</a></div>'+
+ '<header><div class="label">'+a.type+' · '+id+'</div><h1>'+esc(a.title)+'</h1></header><div class="split"><div>'+zoom(a.examples[0],0,false)+'</div><div><h3>How to recognise it</h3><p>'+esc(a.visible)+'</p><h3>What changes nearby</h3><p>'+esc(a.comparison)+'</p><h3>Another reading</h3><p>'+esc(a.alternative)+'</p></div></div>'+
+ '<h2>Read the surrounding lines</h2><p>Select a photograph to enlarge it. The outline shows the selected ink.</p>'+a.examples.map((e,i)=>record(e,i,a)).join('')+
+ '<h2>Compare by eye</h2><div class="grid">'+related.map(k=>card(byId.get(k))).join('')+'</div>';
+ $('outline').onchange=()=>{$('guidebox').checked=$('outline').checked;guides()};guides();
+ const target=$('view'+Number(n));
+ if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'center'})}else window.scrollTo(0,0);
+}
+history.scrollRestoration='manual';
+window.onhashchange=route;filter();route();
+</script>
+</html>

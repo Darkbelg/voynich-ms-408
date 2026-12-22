@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing repeats · Voynich MS 408</title>
+<link rel="stylesheet" href="../../../font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1140px,95vw);background:#f3f1e9;color:#1c4339;font:16px/1.48 system-ui,sans-serif}
+header,nav,.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header{margin:20px 0 14px}nav{gap:20px}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:#8f381a}
+h1,h2{font:normal 32px Georgia,serif;margin:0}
+h2{font-size:24px}
+p{margin:6px 0 14px;color:#434c42}
+section{padding:18px;border:1px solid #d6d5c7;border-radius:12px;background:#fffef9;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;justify-content:start}
+figure{margin:0;min-width:0}
+.top,footer,small,nav{font-size:13px}
+.top{margin-bottom:6px}
+.top a:first-child{font-weight:600}
+svg{display:block;width:100%;border-radius:6px 6px 0 0}
+.form,.signs span{font-family:"MS 408 Forms",system-ui,sans-serif}
+.form{font-size:1.55em;line-height:1}
+.signs{position:relative;background:#efede5;height:54px;border-radius:0 0 6px 6px}
+.signs span{position:absolute;text-align:center;line-height:32px;font-size:27px;transform:translateX(-50%);padding:1px 3px 4px;min-width:25px;border-radius:4px}
+.signs small{display:block;font:12px/16px system-ui}
+.focus{background:#1c4339;color:white}
+.gap{background:#a33c10;color:white}
+footer{padding:0 0 25px;color:#525c51}
+@media(max-width:720px){h1{font-size:26px}section{padding:12px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>What can a repeat tell us?</h1><nav><a href="../index.html">Review the 112 gaps</a><a href="../../index.html">Visual book</a></nav></header>
+<p>The orange box marks the gap. Green marks the corresponding position in another indexed sequence. Open an ink number for the full page. All signs come from the current visual book.</p>
+<section>
+<h2>1 · Two places to check a possible cup</h2>
+<p>On f6v both readers tentatively chose G296 <span class="form">●</span>. Two sequences on other leaves fit the surrounding signs. Both have a cup there. Compare the short bend with the two examples. Could it still be a single slant?</p>
+<div class="grid" id="cup"></div>
+</section>
+<section>
+<h2>2 · When the readers and the repeats disagree</h2>
+<p>Both readers chose G7 <span class="form">△</span> on f96v. All seven matches with a single sign in the gap have G3 <span class="form">■</span>. Two appear below. Look at the number of long shafts and the two cups beside the post. A single group may miss part of the ink.</p>
+<div class="grid" id="post"></div>
+</section>
+<section>
+<h2>3 · Could a label recur in a passage?</h2>
+<p>On f99v the upper label and the writing just left of the hole share six indexed groups. Compare the tops of the highlighted uprights. The index puts several shapes under G3 and explicitly links the two runs. Can fresh readers still match them without that cue?</p>
+<div class="grid" id="label"></div>
+</section>
+<footer>Ordinary Yale colour scans · Photographs cropped for comparison at different scales · Positions follow the ink boxes. Select a symbol to open it in the book. <a href="../../../font/notes/index.html#analysis/parallel/review/gap-test/README.md">Method and controls</a></footer>
+<script src="../../book.js"></script>
+<script>
+const data={}
+function receive(scan,rows){data[scan]=rows}
+</script>
+<script src="../../data/014.js"></script>
+<script src="../../data/024.js"></script>
+<script src="../../data/180.js"></script>
+<script src="../../data/174.js"></script>
+<script src="../../data/185.js"></script>
+<script src="../../data/188.js"></script>
+<script src="../../data/176.js"></script>
+<script>
+function show(place,scan,id,tag='') {
+  const page=book.pages[scan-1], rows=data[scan], run=rows.find(r=>r[0]===id)[1]
+  const line=rows.filter(r=>r[1]===run)
+  const edge=(fn,k)=>fn(...line.map(r=>r[k]))
+  const l=edge(Math.min,5),r=edge(Math.max,7),t=edge(Math.min,6),b=edge(Math.max,8)
+  const w=Math.max(r-l+34,(b-t+18)*2.1), h=w/2.1, x=(l+r-w)/2,y=(t+b-h)/2
+  const url=ink=>'../../index.html#'+scan+'/0/'+ink
+  const fig=document.createElement('figure')
+  const label=tag || 'f'+page.label.replaceAll(' (part)','')
+  fig.innerHTML='<div class="top"><a href="'+url(id)+'">'+label+' · '+id+'</a> <a href="../../../../'+page.source+'">TIFF</a></div>'+
+    '<svg viewBox="'+[x,y,w,h].join(' ')+'" role="img" aria-label="'+label+' run '+run+'"><image width="'+page.width+'" height="'+page.height+'" href="../../plates/'+String(scan).padStart(3,'0')+'.jpg"/></svg><div class="signs"></div>'
+  for(const [ink,,group,original,,left,top,right,bottom] of line){
+    const name=page.localGroups?.[ink] || group, sign=book.key[name] || original
+    const a=document.createElement('a'), box=document.createElement('span')
+    a.href=url(ink)
+    a.title='Ink '+ink+' · x '+left+'–'+right+' · y '+top+'–'+bottom
+    box.style.left=(((left+right)/2-x)/w*100)+'%'
+    box.className=ink===id?(sign==='?'?'gap':'focus'):''
+    box.innerHTML=sign+'<small>'+(book.codes[name] || 'Gap')+'</small>'
+    a.append(box)
+    fig.querySelector('.signs').append(a)
+  }
+  document.getElementById(place).append(fig)
+}
+show('cup',14,14023003)
+show('cup',24,24011003)
+show('cup',180,180025003)
+show('post',174,174001025)
+show('post',185,185030002)
+show('post',188,188033017)
+show('label',176,176001002,'f99v · Upper label')
+show('label',176,176012025,'f99v · Beside the hole')
+</script>
+</body>
+</html>

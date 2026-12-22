@@ -1,0 +1,267 @@
+@ 1 694 486 948 740 | Separate label outside ring at -48 degrees about centre 1750 1450
+end~-48 - 64:755,632,818,695 57:792,629,837,674 36005026:814,617,846,649 63:803,578,862,637 87:841,578,880,617 54:842,542,901,600 | One free short angle. Narrow slashing eye nearly lost
+@ 2 762 367 1250 854 | Outer ring clockwise about 1750 1450. Start at pale divider near -54 degrees, through -30
+clear~-52 - ?57/1:842,735,901,794 | Simple open angle after pale divider
+clear~-47 13502701 63:863,662,935,733 57:913,656,960,703 54:920,605,1031,717 | Long diagonal
+clear~-41 - 75:984,577,1058,651 | Very short right descent
+end~-34 - 63:1048,535,1089,577 57:1073,525,1108,561 296:1100,510,1130,540 87:1119,491,1157,529 63:1134,455,1189,510 | Angular shoulder almost closes. Open right hook
+@ 3 1117 224 1682 533 | Outer ring -30 to -3 clockwise
+clear~-26 - ?57/1:1200,438,1247,474 63:1240,402,1284,454 | Short arch, raised open hook
+clear~-21 3600607 57:1298,398,1342,434 63:1317,364,1373,425 | High open loop
+possible~-14 12700805 87:1404,364,1439,396 3:1417,309,1487,388 296:1465,350,1491,378 296:1486,351,1505,374 63:1492,322,1540,375 | Last low upward stroke narrow. Gap 22
+clear~-10 - 87:1551,332,1586,362
+end~-7 - 64:1600,310,1646,357 | Open right edge of upper loop
+@ 4 1631 201 2309 543 | Outer ring -3 to 28 degrees
+clear~2 - 63:1669,300,1723,355 87:1716,324,1744,353 +Crossed:1732,284,1838,380/1733,284,1819,372/1738,324,1828,380 296:1819,343,1844,368 296:1834,341,1861,371 63:1840,313,1898,375 | Two small bends under high arc
+clear~10 - 54:1900,343,1949,398 799:1917,333,2005,424 | Very long left hook reaches inner rule
+clear~16 - 63:2027,361,2077,418 87:2056,395,2087,425 63:2082,382,2129,430
+end~23 19400709 87:2130,419,2171,455 3:2166,389,2233,469 296:2185,446,2216,475 75:2196,448,2237,508 | Thin descent after low bend
+@ 5 2235 381 2784 929 | Outer ring clockwise 28 to 60
+clear~32 - 64:2279,473,2335,528 296:2302,498,2339,536 7:2308,472,2395,559 87:2339,522,2380,562 | Squared arm passes over open bend, terminal ring below dark eye
+possible~37 - 7:2390,527,2482,620 | Upper stepped arm, gap 27
+clear~40 - 87:2434,597,2483,647
+clear~47 - 63:2486,629,2546,688 3:2511,641,2586,717 296:2525,687,2561,722 64:2541,689,2600,748 57:2560,724,2605,769 799:2571,740,2634,803 | Pale posts. Terminal narrow return right
+end~56 - Marked:2622,803,2708,889 | Sloping upper hook detached
+@ 6 2645 881 2926 1423 | Outer ring 60 to 88, beside gutter
+clear~65 - 87:2698,928,2733,968 7:2699,907,2799,1010 87:2717,974,2749,1005 54:2710,1001,2764,1042 | High arm projects left over oval
+clear~75 13503707 63:2755,1060,2816,1119 57:2768,1109,2798,1147 63:2773,1126,2825,1173
+end~83 - 64:2797,1222,2848,1275 64:2798,1260,2849,1307 57:2799,1296,2836,1338 54:2788,1322,2841,1375 | Both upper loops dense
+@ 7 2636 1409 2930 2064 | Outer ring 88 to 121, fold interrupts edge but lettering continuous
+clear~93 - 75:2801,1440,2851,1483 3:2814,1461,2893,1540 75:2799,1505,2844,1550
+possible~98 - 63:2805,1570,2866,1636 | Gap 32
+clear~101 - 75:2762,1631,2831,1693 | Descent almost on inner rule
+clear~109 60 64:2777,1732,2827,1787 +13:2740,1758,2818,1878/2770,1760,2800,1799/2761,1792,2788,1811/2752,1804,2776,1826/2744,1822,2801,1878 | Two small angles. Last loop nearly closes
+end~118 2400601 87:2708,1900,2745,1941 3:2684,1934,2766,2011 75:2656,1983,2704,2026 | Faint descent
+@ 8 2345 2007 2759 2421 | Outer ring 122 to 144 clockwise
+clear~128 - 64:2626,2053,2683,2110 296:2614,2079,2653,2118 63:2602,2101,2661,2160 64:2578,2124,2634,2180 75:2544,2138,2603,2197 | First two small lower hollows almost meet
+end~138 - 64:2498,2210,2563,2276 3:2464,2238,2554,2328 57:2452,2257,2494,2299 36005026:2436,2289,2467,2320 63:2404,2296,2476,2368 | One short free angle before open curve
+@ 9 2123 2297 2448 2570 | Outer ring 144 to 158
+possible~147 2400601 87:2355,2338,2400,2382 3:2308,2346,2406,2448 75:2297,2359,2346,2412 | Thin pair, near-invisible left upright, gap 30
+end~153 - 7:2229,2384,2347,2500 296:2245,2410,2281,2445 Bare:2209,2425,2257,2467 296:2191,2443,2225,2475 75:2155,2433,2201,2487 | High projecting square step. Fading low curves to right
+@ 10 1663 2396 2214 2698 | Outer ring 158 to 182
+clear~161 - 87:2093,2477,2140,2518 | Very pale oval
+clear~164 - ?63/Marked:2022,2501,2073,2564 | Small point below arch
+clear~171 - 87:1963,2522,2002,2557 7:1904,2525,2008,2622 +13:1823,2527,1945,2601/1908,2536,1943,2569/1889,2544,1915,2572/1868,2546,1894,2575/1823,2545,1878,2601 | Dark step over open low bend. Two very faint short angles, upper rim breaks over opening
+end~180 2601805 64:1749,2558,1809,2620 57:1734,2557,1772,2590 54:1702,2543,1763,2600 | Thin slashing eye
+@ 11 1139 2369 1736 2677 | Outer ring 182 to 211
+clear~188 - 3:1626,2543,1697,2638 57:1610,2552,1648,2586 63:1572,2543,1620,2604 87:1551,2537,1590,2577 64:1511,2533,1556,2587 75:1485,2484,1536,2561 | Dark stack over pale descent
+clear~198 - ?57/1:1392,2517,1436,2559 63:1324,2498,1380,2564 | Upper curve dark, foot very light
+end~206 65 87:1270,2472,1312,2512 3:1200,2447,1279,2534 296:1212,2445,1249,2473 296:1197,2434,1221,2461 75:1172,2412,1217,2457 | Two low open bends below angled pair
+@ 12 680 1975 1217 2511 | Outer ring 211 to 240
+clear~216 - 64:1098,2386,1154,2443 57:1090,2360,1136,2407 63:1044,2344,1104,2404 57:1035,2319,1079,2362 799:987,2279,1065,2358 | Very pale below high arc, second high eye narrow
+clear~226 - 1:934,2195,1036,2297 87:919,2210,963,2255 3:861,2170,947,2257 57:885,2164,932,2211 63:837,2134,904,2201 | Long straight downstroke below low oval
+end~236 8000804 87:815,2082,860,2127 3:755,2045,848,2139 57:782,2034,826,2078 54:763,2000,824,2061 | Faint slashing eye
+@ 13 516 1463 813 2056 | Outer ring 240 to 270
+clear~244 8000804 87:746,1975,783,2012 3:685,1940,770,2008 57:724,1924,756,1957 54:701,1898,760,1943 | Nearly upright terminal
+clear~249 - 54:664,1834,719,1882 | Tiny foot
+clear~253 - 87:656,1778,697,1820
+clear~255 - ?54/63:633,1719,684,1767 | Faint angled stroke with hollow above
+end~264 - Marked:599,1609,671,1689 3:567,1560,655,1626 296:619,1544,650,1581 57:611,1516,648,1559 ?36005026/54:601,1488,652,1526 | Large raised hollow, tall right eye touches rule. Last faint slash
+@ 14 493 923 804 1493 | Outer ring 270 to 296 clockwise
+possible~273 3600708 64:591,1417,653,1467 75:614,1389,666,1433 | Gap 20
+clear~277 - 64:604,1344,660,1391 Bare:624,1311,665,1362 63:602,1272,667,1328 | Arc separated above foot
+possible~282 - 87:634,1206,670,1247 | Gap 30
+clear~285 - 3:593,1109,689,1192 | Pale left post with very dark foot
+end~291 - Marked:642,1033,720,1112 296:694,1020,727,1055 63:680,957,752,1018 | Large dark raised arc over first pair, then smaller arc above angle
+@ 15 657 736 905 1003 | Outer ring 296 to 306 clockwise. Ends by pale radial line before 2.1
+end~301 3000204 63:709,890,782,960 +13:737,785,851,922/756,873,803,922/780,853,815,887/789,836,825,869/773,785,851,866 | Two clear free strokes, third continues into return under wide high cap
+! 791,747,865,804 | Pale downward line in gap
+@ 16 727 945 1005 1335 | Second ring clockwise about 1750 1450. Begin at elaborate high double loop after -80 degrees. Ends at gap near -60
+clear~-76 - 114016001:754,1152,905,1303/774,1227,879,1303/766,1182,851,1255/809,1177,872,1236/830,1169,870,1207 | Left arc descends almost to rule, upper and lower hollow, diagonal right leg reaches small ring
+clear~-70 - 75:852,1110,905,1161 | Short right descent
+clear~-66 - 296:868,1046,928,1110 | Long upward extension
+end~-62 - 114016004:896,978,956,1046 | Oblique bar meets a heavy angle, then open interval approximately 130
+@ 17 922 465 1514 950 | Second ring -55 to -17, open space at left
+clear~-54 - 87:997,859,1044,906 | No preceding clear mark in broad blank
+clear~-48 - 54:1036,792,1093,852 | Crossed narrow loop
+clear~-43 - 64:1086,722,1148,788 | Two triangular hollows
+clear~-36 - 63:1152,657,1219,730 | Strong hook with small foot
+clear~-32 - ?57/1:1233,638,1299,700 | Open angle
+clear~-28 - 169008002:1299,579,1380,655/1320,581,1363,616/1302,589,1373,655 | Fork with flat horizontal top
+end~-20 - 3:1376,520,1473,619 | Left post rises slightly past bar
+@ 18 1424 429 1752 642 | Second ring -17 to 0
+clear~-15 - 114018001:1445,526,1538,615/1453,562,1513,615/1469,555,1508,598/1487,526,1533,587 | Hooked base rises through left triangular hollow to narrow upper eye
+clear~-10 - 7:1518,483,1630,579 | Square step with angled extension left
+end~-4 - 114018003:1622,497,1724,576/1625,521,1681,576/1650,505,1681,536/1657,510,1724,567 | Low corner and peaked right leg with detached round between
+@ 19 1724 468 2038 635 | Second ring 0 to 17
+clear~2 - 3:1744,501,1830,573 | Triangular left eye, right loop darker
+clear~9 - ?63/54:1862,519,1925,587 | Compare 22.5, 25.7 and 28.3. The lower tip bends sharply without a continuous slash. Near-closed narrow ring with angled left foot
+end~14 - 114019003:1945,567,2013,611/1945,567,2013,611/1997,576,2013,592 | Small point above low step
+@ 20 1968 476 2450 848 | Second ring 17 to 44. Broad looped figure begins next group
+clear~23 =16.1 114016001:2020,513,2179,667/2020,527,2112,639/2070,528,2142,613/2086,567,2137,621/2104,593,2157,638 | Centre filled, upper right eye and two side loops. Left shaft descends. Separate dot on outer rule
+! 2039,531,2056,545 | Dark dash before complex
+clear~29 - 75:2147,639,2207,702
+clear~34 - ?296/57:2216,683,2294,757 | Open acute angle with detached second limb
+end~39 =16.4 114016004:2296,757,2361,819 | Right arm slants slightly upward
+@ 21 2340 760 2699 1308 | Second ring 44 to 76
+clear~49 - 87:2373,813,2421,860
+clear~53 - 54:2419,855,2479,914 | Pale eye cut by dark diagonal
+clear~57 - 64:2467,930,2532,985 | Very narrow waist
+clear~62 - 63:2499,984,2571,1046
+clear~66 - ?57/1:2526,1051,2578,1108 | Peaked angle
+clear~70 =17.6 169008002:2554,1124,2630,1199/2598,1140,2630,1182/2554,1127,2621,1196 | Longer tooth on right
+end~75 - 3:2587,1196,2673,1276
+@ 22 2543 1242 2720 1771 | Second ring 76 to 110
+clear~79 =18.1 114018001:2577,1253,2665,1328/2578,1253,2613,1302/2605,1279,2638,1313/2627,1299,2663,1328 | Long base turns sharply up at left
+clear~85 - 7:2607,1330,2703,1423 | Square step with curving arm
+clear~91 =18.3 114018003:2616,1427,2672,1505/2617,1427,2654,1477/2638,1453,2671,1482/2616,1467,2670,1505 | Small detached angle above base, hollow centre
+clear~96 - 3:2614,1512,2681,1580 | Filled right eye
+clear~102 - 63:2601,1591,2665,1649 | High open arc detached from foot
+end~107 =19.3 114019003:2570,1670,2622,1753/2570,1670,2622,1753/2597,1729,2617,1745 | Dot distinctly separate
+@ 23 2343 1729 2683 2162 | Second ring 110 to 135
+clear~113 =16.1 114016001:2486,1755,2654,1927/2519,1755,2636,1858/2542,1807,2636,1890/2525,1821,2597,1888/2528,1857,2579,1910 | Upper eye cuts across rule. Solid lower point
+clear~119 - 75:2445,1880,2535,1954 | Descending curve crosses inner rule
+clear~125 - 296:2433,1968,2486,2028 | Long arm
+end~131 =16.4 114016004:2375,2030,2450,2110 | Strong dark forked angle
+@ 24 2053 2050 2440 2375 | Second ring 135 to 158
+possible~137 - 87:2330,2090,2387,2147 | Gap 46
+clear~142 - 54:2262,2107,2354,2200 | Hairline left diagonal
+clear~148 - 64:2210,2190,2273,2257 | Upper eye filled
+clear~152 - 63:2139,2226,2216,2307
+end~157 - ?57/1:2085,2258,2145,2316 | Angular peak
+@ 25 1513 2254 2092 2481 | Second ring 158 to 193
+clear~161 =17.6 169008002:2005,2288,2073,2356/2009,2329,2073,2356/2010,2289,2067,2349 | Fork with flat top
+clear~166 - 3:1927,2313,1990,2406
+clear~170 =18.1 114018001:1847,2310,1950,2404/1881,2310,1945,2346/1872,2328,1917,2367/1849,2345,1899,2404 | Base extends below tall post
+clear~175 - 7:1757,2338,1853,2420 | Left loop above stepped arm closes back
+clear~181 =18.3 114018003:1676,2342,1763,2401/1715,2346,1761,2383/1710,2365,1743,2398/1676,2345,1729,2396 | Pale small ring between angles
+clear~187 - 3:1578,2334,1665,2423 | Left eye faint
+end~191 - ?63/54:1527,2333,1588,2393 | High near-closed eye, sharply bent dark base
+@ 26 1086 2103 1568 2483 | Second ring 193 to 223
+clear~193 =19.3 114019003:1461,2309,1534,2371/1464,2309,1534,2365/1468,2331,1488,2351 | Pale dot above last arm
+clear~200 =16.1 114016001:1311,2253,1479,2422/1383,2286,1479,2402/1342,2310,1430,2407/1353,2299,1413,2360/1336,2291,1388,2338 | Hollow upper and lower loops separate at centre, open right outlet
+clear~207 - 75:1286,2217,1355,2294
+clear~211 - 296:1218,2205,1283,2265 | Very faint arm
+end~218 =16.4 114016004:1147,2154,1220,2223 | Deep angle
+! 1175,2135,1222,2172 | Two points at inner rim
+@ 27 714 1610 1191 2256 | Second ring 223 to 260
+possible~226 - 87:1110,2126,1158,2176 | Gap 12
+clear~229 - 54:1070,2097,1143,2160 | Short left slash
+clear~232 - 64:1023,2058,1100,2126
+clear~235 - 63:983,1995,1064,2070
+clear~238 - ?57/1:956,1941,1014,2004 | Left limb thin
+clear~240 =17.6 169008002:894,1882,986,1970/897,1912,934,1957/904,1882,986,1964 | Curved heavy stroke to left
+clear~244 - 3:838,1810,951,1915 | Left post nearly lost
+clear~248 =18.1 114018001:839,1752,945,1859/892,1772,945,1836/867,1776,917,1825/839,1765,897,1815 | Filled upper eye and pale left hollow
+end~255 - 7:787,1625,916,1766 | Very wide lower curve, short separate dot underneath
+@ 28 741 1279 911 1669 | Second ring 260 to 279. Last dotted corner before first complex 16.1
+clear~262 =18.3 114018003:807,1566,874,1654/831,1600,873,1654/809,1601,843,1632/808,1566,860,1613 | Curled arc over low base and peaked right leg
+clear~269 - 3:770,1467,863,1559
+clear~272 - 63:777,1382,846,1446 | Thin joining line, dark upper loop
+end~276 =19.3 114019003:812,1296,851,1353/817,1296,851,1353/813,1301,825,1320 | Short spot above step. Next high figure is 16.1
+@ 29 1029 786 1379 1145 | Third ring clockwise around 1750 1450, begin at radial divider near -58
+! 1057,1020,1157,1114 | Divider, broken midway
+clear~-52 60 64:1118,1002,1168,1052 +13:1134,933,1235,1036/1149,996,1185,1033/1169,985,1198,1013/1183,972,1211,999/1169,933,1235,998 | Two short angles, upper loop slanted
+end~-42 19400709 87:1226,908,1272,954 3:1226,838,1325,937 296:1288,882,1320,914 75:1303,860,1356,912 | Pale tail
+@ 30 1326 675 1809 872 | Third ring -35 to 3
+clear~-26 - 87:1359,823,1393,858 7:1352,756,1416,847 Bare:1404,802,1464,834 296:1459,790,1484,819 296:1478,783,1501,805 75:1495,766,1516,817 | Projection extends over oval. Last fall very thin
+clear~-11 =14.5 Marked:1524,715,1592,789 296:1587,747,1612,775 63:1604,723,1644,775 | Detached raised curve and second higher arch over foot
+clear~-3 - 87:1667,737,1710,773
+end~3 - 64:1740,714,1787,767 | Nearly solid upper loop
+@ 31 1793 679 2123 887 | Third ring 6 to 28
+clear~12 - 87:1820,739,1859,770 3:1855,707,1911,776 296:1876,755,1902,780 296:1894,758,1921,785 ?57/296:1918,763,1948,792 64:1941,744,1987,796 | Two open bends and a narrower third just before the upright stack, the last has no clear straight shoulder. Small angular stroke before stack
+possible~20 - 54:1979,781,2047,834 | Thin diagonal, gap 30
+end~25 - 87:2037,813,2083,851
+@ 32 2031 778 2489 1185 | Third ring 28 to 61
+clear~37 - 54:2090,837,2152,901 3:2125,830,2218,928 296:2147,886,2185,926 296:2162,902,2195,937 87:2183,916,2224,956 54:2197,931,2254,990 | Dark triangular eye before paired posts
+end~52 - 64:2246,969,2312,1035 3:2274,982,2373,1081 296:2291,1046,2329,1084 64:2306,1045,2367,1106 57:2323,1083,2368,1127 63:2327,1070,2418,1165 | Very dark right eye, broad arc above last arch
+@ 33 2312 1124 2566 1589 | Third ring 61 to 98
+possible~66 - 75:2352,1165,2412,1217 | Gap 20
+clear~69 - 7:2378,1203,2471,1282 | Square return ends flush with upright. Small dark dash just left
+possible~79 - 57:2404,1298,2449,1346 63:2407,1333,2474,1384 87:2410,1362,2447,1403 63:2417,1390,2478,1443 | Two high hooks, second thin. Gap 36
+possible~87 - 63:2427,1458,2493,1521 | Very wide gap after low point
+end~91 - 75:2397,1535,2455,1580 | Descent toward encircling line
+@ 34 2108 1561 2528 2121 | Third ring 99 to 142
+clear~112 - Bare:2382,1604,2442,1671 296:2387,1663,2422,1696 64:2373,1683,2439,1741 +13:2328,1717,2423,1834/2365,1718,2404,1758/2354,1745,2388,1777/2349,1764,2375,1789/2328,1744,2407,1834 | Long arm over two short free angles
+clear~130 - 3:2269,1850,2364,1942 | Thin left post
+end~136 - 296:2234,1911,2276,1956 296:2200,1935,2248,1988 3:2154,1958,2262,2069 75:2125,1984,2181,2036 | First two bends light, left loop tilted and large. Fall crosses rim
+@ 35 1689 2017 2161 2240 | Third ring 145 to 180
+clear~151 =17.6 169008002:2072,2042,2131,2109/2080,2083,2129,2109/2074,2042,2130,2101 | Faint flat top
+clear~161 - 64:2006,2094,2048,2148 296:1976,2106,2018,2151 87:1944,2121,1983,2159 64:1913,2126,1955,2187 57:1881,2136,1918,2176 54:1848,2126,1894,2189 | Faded final narrow eye
+end~176 - ?57/1:1773,2154,1823,2194 ?54/87:1721,2124,1783,2201 | Dark smudge with angular base then lighter hollow and faint left slash
+@ 36 1200 1920 1754 2317 | Third ring 181 to 221
+clear~189 43 3:1621,2140,1729,2258 Bare:1584,2122,1671,2192 87:1559,2139,1598,2177 63:1513,2130,1580,2205 | High hook foot faint, left loop almost merges at bar
+clear~198 - Marked:1420,2098,1507,2180 | Only short rising point above bowed bar
+end~209 - 3:1313,2059,1409,2156 296:1335,2053,1374,2092 64:1293,2028,1357,2091 57:1284,2016,1325,2053 63:1233,1993,1298,2063 | Crossing at base of stack
+@ 37 1054 1792 1306 2044 | Third ring 221 to 241
+clear~227 2601805 64:1185,1940,1251,2006 57:1181,1922,1227,1967 54:1159,1891,1222,1954 | Upper loop solid
+end~232 =16.4 114016004:1098,1833,1171,1906 | Strong fork
+@ 38 927 1481 1182 1842 | Third ring 241 to 265
+clear~248 60 64:1048,1753,1112,1808 +13:1023,1651,1105,1777/1062,1728,1102,1773/1056,1708,1088,1736/1055,1687,1082,1713/1023,1651,1079,1706 | Two free, high return short
+end~259 35 +13:986,1516,1070,1644/1016,1596,1058,1644/1015,1574,1045,1605/1014,1555,1042,1580/986,1516,1046,1576 | Two pale slants
+@ 39 907 1070 1196 1501 | Third ring 265 to 302, end before divider at 29
+clear~274 8000804 87:1000,1454,1037,1490 3:941,1392,1046,1484 57:1005,1382,1048,1428 54:993,1351,1062,1406 | Raised slash
+clear~286 - 64:983,1284,1050,1343 57:1022,1267,1062,1311 63:1007,1227,1070,1277 87:1037,1219,1079,1261 | Narrow bent foot below high arc
+end~292 - ?57/1:1051,1143,1099,1198 | Open angle before divider
+@ 40 1136 933 1466 1263 | Innermost ring clockwise, begin tentatively just after gap at -72. Centre 1750 1450
+clear~-62 - 87:1227,1153,1277,1204
+clear~-55 - ?57/1:1267,1099,1325,1158 | Bare peak
+clear~-48 - 114040003:1302,1039,1374,1110/1302,1039,1374,1110/1323,1058,1361,1096 | Faint cross of two diagonals
+end~-39 - 63:1351,967,1433,1049 | Angular detached foot
+@ 41 1364 803 1867 1061 | Innermost ring -36 to 9
+clear~-31 =18.1 114018001:1393,930,1505,1040/1402,971,1492,1040/1435,966,1475,1002/1459,930,1493,976 | Low flourish extends under preceding curl
+clear~-18 35 +13:1502,895,1623,968/1506,929,1544,968/1534,925,1556,954/1551,923,1577,950/1565,895,1620,944 | Very faint two short obliques
+clear~-9 - 64:1649,873,1707,930 | High hook open on right
+clear~1 =19.3 114019003:1720,886,1780,936/1720,887,1774,936/1758,893,1776,911 | Separate point
+end~7 - ?296/57:1797,893,1854,934 | Small horizontal corner
+@ 42 1810 832 2233 1135 | Innermost ring 9 to 48
+clear~16 - 7:1848,864,1947,967 | Dark eye touching rule
+clear~22 - 63:1928,914,1990,986
+clear~29 - 75:1991,964,2043,1025 | Short fall left
+clear~37 - 54:2029,1001,2109,1066 | Long left slash
+end~44 - 3:2090,1024,2187,1117 | Right eye broad and angular
+@ 43 2112 1073 2333 1326 | Innermost ring 48 to 75
+clear~54 =17.6 169008002:2142,1098,2224,1180/2188,1117,2224,1157/2142,1103,2215,1176 | Wide upper bar
+clear~62 - 54:2186,1169,2248,1231
+end~70 - 63:2211,1229,2293,1309
+@ 44 2183 1273 2394 1665 | Innermost ring 75 to 107
+possible~83 - 114044001:2238,1293,2344,1418/2238,1295,2320,1347/2268,1325,2340,1382/2255,1355,2322,1417/2253,1362,2286,1414 | Large interlocked figure with lower right loop returning to stem. Left top sits on circular line. Gap 14
+clear~90 3600607 57:2255,1415,2294,1457 63:2257,1449,2318,1502 | Right foot detached
+possible~101 - 87:2251,1528,2288,1571 | Gap 33
+end~106 - ?114019003:2238,1586,2285,1650/2238,1588,2270,1628/2255,1616,2285,1648 | Unlike 19.3 and 41.4 no clear upper left horizontal, black point descends to touch the rising end. Dark upper tip apparently attached
+@ 45 2057 1613 2297 1924 | Innermost ring 107 to 139
+possible~116 - 75:2204,1647,2257,1700 | Gap 40
+clear~122 - 3:2167,1713,2251,1810 | Upper left eye wide
+clear~130 - 54:2128,1767,2185,1829
+end~137 - 63:2082,1836,2148,1897
+@ 46 1759 1847 2094 2088 | Innermost ring 139 to 176
+clear~151 - 64:2012,1896,2073,1965 | Angular waist
+clear~158 - 75:1946,1911,1996,1973 | Thin fall crosses rule
+possible~166 - 64:1871,1956,1939,2024 | Open lower and upper turns. Gap 13
+end~173 3600607 57:1830,1971,1877,2017 63:1787,1982,1851,2048 | Low left angle almost invisible
+@ 47 1521 1933 1818 2086 | Innermost ring 176 to 202
+end~188 - 3:1702,1982,1789,2062 296:1699,1991,1731,2018 87:1673,1991,1711,2021 64:1622,1983,1671,2040 57:1596,1978,1633,2009 63:1549,1965,1602,2028 | Dark right eye beside very faint left eye
+@ 48 1146 1684 1609 2052 | Innermost ring 202 to 240
+clear~211 - 87:1479,1945,1526,1988 3:1408,1915,1497,1999 87:1422,1910,1466,1951 64:1371,1885,1437,1947 57:1355,1865,1399,1907 63:1325,1841,1369,1891 | Pale final angle, high eye could instead sit on first oval of pair
+end~232 - Marked:1253,1766,1336,1849 296:1254,1733,1296,1782 3:1205,1700,1285,1782 75:1224,1687,1271,1738 | Light raised arc visible above left cup. The next low ring begins across a gap of about 40 pixels. Pale curl above bar, two faint strokes before post pair
+@ 49 1074 1248 1307 1731 | Innermost ring 240 to 287, close at gap before isolated oval in 40.1
+clear~253 - 87:1200,1632,1234,1666 3:1144,1571,1233,1650 Bare:1180,1546,1225,1599 87:1174,1519,1209,1555 64:1151,1487,1200,1528 75:1165,1454,1221,1495 | Right loop touches bar
+clear~273 =17.6 169008002:1152,1379,1211,1444/1153,1379,1175,1431/1159,1387,1211,1444 | Strong flat top
+possible~281 - 63:1147,1317,1213,1368 | Gap 16
+end~285 - 54:1169,1279,1234,1342 | Long slash reaches inner boundary
+! 1185,1186,1225,1214 | Thin stroke from outer boundary
+@ 50 1967 1057 2249 1379 | Central quarter, clockwise just inside ring, below upper hand
+end~56 - 87:2018,1118,2051,1152 3:2029,1102,2119,1189 87:2056,1167,2092,1204 64:2069,1180,2123,1232 57:2086,1212,2125,1252 63:2098,1214,2163,1276 57:2118,1260,2158,1301 799:2122,1277,2193,1340 | High hook foot detached, last eye curves back below narrow arch
+@ 51 1848 1645 2175 1963 | Central quarter near right hand
+end~137 - 87:2065,1691,2108,1733 7:2050,1685,2152,1788 57:2032,1724,2078,1769 63:2011,1744,2074,1808 57:1994,1769,2038,1812 36005026:1987,1795,2014,1822 63:1965,1807,2026,1869 64:1944,1826,2006,1888 54:1912,1808,2000,1896 75:1881,1839,1953,1912 | Thin base below upper projecting arm, dark sweeping diagonal at end
+@ 52 1382 1668 1669 1934 | Central quarter near lower arm
+possible~219 8000103 87:1587,1819,1630,1861 54:1559,1797,1620,1858 | Gap 13
+end~219 - 3:1505,1771,1579,1847 296:1525,1774,1560,1808 296:1509,1764,1541,1796 64:1472,1742,1528,1800 57:1464,1731,1507,1774 54:1438,1708,1488,1760 | Right edge pale, pen point near hand
+@ 53 1379 1272 1617 1604 | Central quarter just inside left hair
+possible~289 - 87:1454,1522,1495,1567 | Tilted oval or bend, gap around 12
+end~289 - 3:1422,1453,1511,1541 57:1472,1455,1513,1501 63:1463,1406,1528,1460 64:1480,1383,1540,1436 57:1506,1371,1554,1418 54:1506,1345,1572,1400 75:1520,1317,1589,1370 | Upper right eye touches hair line. Last low pocket just clear of fingers
+@ 54 1487 1172 1746 1438 | Upper left spoke, flower outward toward hand
+end~-132 - 57:1659,1333,1699,1374 ?63/296:1621,1312,1677,1367 3:1579,1285,1662,1366 57:1612,1277,1648,1313 54:1596,1256,1639,1298 64:1568,1236,1618,1286 75:1569,1212,1613,1256 | Very pale tall pair, crossing low angles and stack nearer outer end. Reverse orientation would put posts below
+@ 55 1779 1197 2084 1452 | Upper right spoke, flower outward
+possible~-34 - 87:1820,1372,1860,1409 | Gap 14
+end~-34 - 63:1839,1330,1897,1388 57:1878,1336,1919,1374 54:1895,1315,1940,1361 57:1924,1316,1955,1345 36005026:1949,1305,1976,1332 ?Marked/63:1948,1259,2017,1328 ?54/63:1986,1243,2045,1307 | Narrow dark detached hook above faint low curve and very pale raised terminal. Light between left oval and following foot
+@ 56 1756 1468 1963 1688 | Lower right spoke just below hand, flower outward
+end~51 - 87:1796,1520,1832,1558 3:1811,1518,1884,1588 296:1831,1565,1860,1595 36005026:1842,1577,1874,1607 63:1847,1582,1894,1627 75:1853,1607,1902,1654 | Faded angle after large high eye. Initial oval against petal
+@ 57 1392 1467 1740 1765 | Lower left spoke, flower outward
+possible~146 - 87:1653,1510,1692,1549 7:1616,1544,1704,1628 Bare:1601,1529,1659,1584 87:1582,1562,1618,1597 ?63/Marked:1554,1579,1603,1635 | Dark high arm detached above horizontal pair. Another raised angle above short stroke. Gap 20
+end~146 - 87:1525,1597,1563,1636 3:1496,1610,1564,1685 296:1492,1625,1523,1658 36005026:1484,1635,1509,1663 36005026:1471,1639,1501,1672 63:1446,1639,1507,1709 | Thin paired posts, two short strokes, faint left-turned hook beside fingertips
+! 1626,1613,1660,1646 | Orange spots hovering above high arm
+@ 901 2344 3211 2710 3492 | Large dark addition near foot. Horizontal line and angular curve over broad left sweep, possible number
+end ? 9005:2400,3287,2640,3424/2486,3287,2640,3313/2482,3307,2579,3378/2400,3340,2579,3424 | Horizontal cap detached, markedly different proportions from upper numbering on other leaves
+! 2791,2770,3005,2844 | Red flecks at gutter
+! 435,1165,462,1194 | Dark spot near left

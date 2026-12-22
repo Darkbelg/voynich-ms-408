@@ -1,0 +1,3 @@
+[103D context](../../views/103D.png) on scan 103, panel 52r. The entire original rectangle x [1200,1250) y [769,787) corresponds to local x [140,190) y [149,167). All four windows are confined to this strip.
+
+Below the lower edge the two sides of the arc appear to meet around a light centre. The left neighbour has a thin horizontal extension toward the arc. Contact is unclear on the mottled surface. The dense wedge at right lies at the lower left end of a much taller curved hook that arches above and beyond the strip. A dark diagonal extends below the wedge. Whether those meet as a single trace is open. The raised bend farther left and the thin paired uprights in the row below lie outside this strip. No additional gap measured.

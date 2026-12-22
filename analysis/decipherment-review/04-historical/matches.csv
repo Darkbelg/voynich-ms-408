@@ -1,0 +1,649 @@
+edition,window,rule,case,label_line,label,target,search,target_line,matched_text,pool_hits,all_matching_destinations
+Latin,all,full,LI,1875,Senecion,LI,senecion,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,all,full,LII,1905,Chelidonia,LII,chelidonia,1907,Esse chelidoniae species geminae referuntur,1,LII
+Latin,all,full,LIII,1928,Centaurea,LIII,centaurea,1930,"Sunt centaureae species, maiorque minorque,",2,V LIII
+Latin,all,full,LIV,1951,Colubrina,LIV,colubrina,1954,"haec eadem vulgi lingua colubrina vocatur,",1,LIV
+Latin,all,full,LV,1993,Gaisdo,LV,gaisdo,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,all,full,LVI,2005,Elleborus albus,LVI,elleborusalbus,,,0,
+Latin,all,full,LVII,2068,Elleborus niger,LVII,elleborusniger,,,0,
+Latin,all,full,LVIII,2098,Verbena,LVIII,verbena,2100,Verbenam ierobotanum peristereonque,1,LVIII
+Latin,all,full,LIX,2146,Chamaedrys,LIX,chamaedrys,,,0,
+Latin,all,full,LX,2165,Maurella,LX,maurella,2168,maurellam dicunt; vis ejus frigida valde est.,1,LX
+Latin,all,full,LXI,2184,Jusquiamus,LXI,jusquiamus,,,0,
+Latin,all,full,LXII,2217,Malva,LXII,malva,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,all,full,LXIII,2252,Paratella,LXIII,paratella,2254,"Herba solet lapathi vulgo paratella vocari,",1,LXIII
+Latin,all,full,LXIV,2278,Lolium,LXIV,lolium,2280,"Frumentis nocuam lolium Graecus vocat herbam,",1,LXIV
+Latin,all,full,LXV,2296,Cicuta,LXV,cicuta,2298,"Frigida letiferae vis est natura cicutae,",2,III LXV
+Latin,all,full,LXVI,2327,Piper,LXVI,piper,2332,atque prius piperis (quod notius ipsa coquina,8,III IV VII XI XXIII XLI LXVI LXVIII
+Latin,all,full,LXVII,2361,Pyrethrum,LXVII,pyrethrum,2363,"Est pyrethrum calidum siccumque, quartus in istis",1,LXVII
+Latin,all,full,LXVIII,2388,Gingiber,LXVIII,gingiber,2390,Gingiber atque piper aequales in medicina,1,LXVIII
+Latin,all,drop2,LI,1875,Senecion,LI,seneci,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,all,drop2,LII,1905,Chelidonia,LII,chelidon,1907,Esse chelidoniae species geminae referuntur,1,LII
+Latin,all,drop2,LIII,1928,Centaurea,LIII,centaur,1930,"Sunt centaureae species, maiorque minorque,",2,V LIII
+Latin,all,drop2,LIV,1951,Colubrina,LIV,colubri,1954,"haec eadem vulgi lingua colubrina vocatur,",1,LIV
+Latin,all,drop2,LV,1993,Gaisdo,LV,gais,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,all,drop2,LVI,2005,Elleborus albus,LVI,elleborusalb,,,0,
+Latin,all,drop2,LVII,2068,Elleborus niger,LVII,elleborusnig,,,0,
+Latin,all,drop2,LVIII,2098,Verbena,LVIII,verbe,2100,Verbenam ierobotanum peristereonque,3,XI XXXI LVIII
+Latin,all,drop2,LIX,2146,Chamaedrys,LIX,chamaedr,2148,"Chamaedryos graece, quae gamandrea latine",1,LIX
+Latin,all,drop2,LX,2165,Maurella,LX,maurel,2168,maurellam dicunt; vis ejus frigida valde est.,1,LX
+Latin,all,drop2,LXI,2184,Jusquiamus,LXI,jusquiam,2186,Jusquiamum Graeci quam nostri caniculatam,1,LXI
+Latin,all,drop2,LXII,2217,Malva,LXII,mal,2219,"Dixerunt malvam veteres quod molliat alvum,",17,II VII IX XIII XV XVI XXIII XXX XXXV XXXVI XXXVIII XXXIX XLI LIII LVIII LXII LXXVII
+Latin,all,drop2,LXIII,2252,Paratella,LXIII,paratel,2254,"Herba solet lapathi vulgo paratella vocari,",1,LXIII
+Latin,all,drop2,LXIV,2278,Lolium,LXIV,loli,2280,"Frumentis nocuam lolium Graecus vocat herbam,",2,XXII LXIV
+Latin,all,drop2,LXV,2296,Cicuta,LXV,cicu,2298,"Frigida letiferae vis est natura cicutae,",2,III LXV
+Latin,all,drop2,LXVI,2327,Piper,LXVI,pip,2332,atque prius piperis (quod notius ipsa coquina,9,III IV VII XI XXIII XLI LXV LXVI LXVIII
+Latin,all,drop2,LXVII,2361,Pyrethrum,LXVII,pyrethr,2363,"Est pyrethrum calidum siccumque, quartus in istis",1,LXVII
+Latin,all,drop2,LXVIII,2388,Gingiber,LXVIII,gingib,2390,Gingiber atque piper aequales in medicina,1,LXVIII
+Latin,all,first4,LI,1875,Senecion,LI,sene,1877,"Erigeron Graeci, nos senecion vocitamus,",2,XV LI
+Latin,all,first4,LII,1905,Chelidonia,LII,chel,1907,Esse chelidoniae species geminae referuntur,1,LII
+Latin,all,first4,LIII,1928,Centaurea,LIII,cent,1930,"Sunt centaureae species, maiorque minorque,",18,III IV V VII X XI XVI XXX XXXVI XL XLVI XLIX LIII LIV LXIV LXXII LXXVI LXXVII
+Latin,all,first4,LIV,1951,Colubrina,LIV,colu,1954,"haec eadem vulgi lingua colubrina vocatur,",3,XLVI LIV LXIV
+Latin,all,first4,LV,1993,Gaisdo,LV,gais,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,all,first4,LVI,2005,Elleborus albus,LVI,elle,2007,"Elleborum geminas species testantur habere,",55,III IV V V-bis VII IX X XI XII XIII XIV XV XVI XVII XXI XXII XXIII XXVI XXVII XXVIII XXIX XXX XXXI XXXIII XXXVI XXXVII XXXVIII XL XLI XLII XLIII XLIV XLV XLVI XLVII XLVIII XLIX L LII LIII LIV LV LVI LVII LIX LXII LXIII LXV LXVI LXVII LXIX LXXI LXXIV LXXV LXXVII
+Latin,all,first4,LVII,2068,Elleborus niger,LVII,elle,2070,"Elleborum nigrum non est adeo violentum,",55,III IV V V-bis VII IX X XI XII XIII XIV XV XVI XVII XXI XXII XXIII XXVI XXVII XXVIII XXIX XXX XXXI XXXIII XXXVI XXXVII XXXVIII XL XLI XLII XLIII XLIV XLV XLVI XLVII XLVIII XLIX L LII LIII LIV LV LVI LVII LIX LXII LXIII LXV LXVI LXVII LXIX LXXI LXXIV LXXV LXXVII
+Latin,all,first4,LVIII,2098,Verbena,LVIII,verb,2100,Verbenam ierobotanum peristereonque,3,XI XXXI LVIII
+Latin,all,first4,LIX,2146,Chamaedrys,LIX,cham,2148,"Chamaedryos graece, quae gamandrea latine",3,XIV LIX LXII
+Latin,all,first4,LX,2165,Maurella,LX,maur,2168,maurellam dicunt; vis ejus frigida valde est.,1,LX
+Latin,all,first4,LXI,2184,Jusquiamus,LXI,jusq,2186,Jusquiamum Graeci quam nostri caniculatam,2,XXXVI LXI
+Latin,all,first4,LXII,2217,Malva,LXII,malv,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,all,first4,LXIII,2252,Paratella,LXIII,para,2254,"Herba solet lapathi vulgo paratella vocari,",8,V-bis VIII XXIX XXXIII XLI LVII LXIII LXVII
+Latin,all,first4,LXIV,2278,Lolium,LXIV,loli,2280,"Frumentis nocuam lolium Graecus vocat herbam,",2,XXII LXIV
+Latin,all,first4,LXV,2296,Cicuta,LXV,cicu,2298,"Frigida letiferae vis est natura cicutae,",2,III LXV
+Latin,all,first4,LXVI,2327,Piper,LXVI,pipe,2332,atque prius piperis (quod notius ipsa coquina,8,III IV VII XI XXIII XLI LXVI LXVIII
+Latin,all,first4,LXVII,2361,Pyrethrum,LXVII,pyre,2363,"Est pyrethrum calidum siccumque, quartus in istis",1,LXVII
+Latin,all,first4,LXVIII,2388,Gingiber,LXVIII,ging,2390,Gingiber atque piper aequales in medicina,5,V-bis XVI XLI LXVIII LXXVII
+Latin,all,last4,LI,1875,Senecion,LI,cion,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,all,last4,LII,1905,Chelidonia,LII,onia,1907,Esse chelidoniae species geminae referuntur,7,II XVIII XXI XXXV XLIX LII LIV
+Latin,all,last4,LIII,1928,Centaurea,LIII,urea,1930,"Sunt centaureae species, maiorque minorque,",6,I V X XL LIII LXXV
+Latin,all,last4,LIV,1951,Colubrina,LIV,rina,1954,"haec eadem vulgi lingua colubrina vocatur,",28,I II III VIII X XI XIII XIV XVI XVII XXIII XXV XXVII XXIX XXXI XXXV XXXVI XXXVIII XXXIX XLIV XLVI XLVIII LII LIV LVII LXXIV LXXV LXXVI
+Latin,all,last4,LV,1993,Gaisdo,LV,isdo,1995,"Isatis a Graecis est vulgo gaisdo vocata,",2,XXXII LV
+Latin,all,last4,LVI,2005,Elleborus albus,LVI,lbus,,,2,XXII XXXII
+Latin,all,last4,LVII,2068,Elleborus niger,LVII,iger,,,7,VII XI XXXI XXXVI LI LXII LXXIII
+Latin,all,last4,LVIII,2098,Verbena,LVIII,bena,2100,Verbenam ierobotanum peristereonque,1,LVIII
+Latin,all,last4,LIX,2146,Chamaedrys,LIX,drys,,,0,
+Latin,all,last4,LX,2165,Maurella,LX,ella,2168,maurellam dicunt; vis ejus frigida valde est.,9,XIII XXIX XXXII XL LVII LVIII LX LXIII LXIV
+Latin,all,last4,LXI,2184,Jusquiamus,LXI,amus,,,2,XV LI
+Latin,all,last4,LXII,2217,Malva,LXII,alva,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,all,last4,LXIII,2252,Paratella,LXIII,ella,2254,"Herba solet lapathi vulgo paratella vocari,",9,XIII XXIX XXXII XL LVII LVIII LX LXIII LXIV
+Latin,all,last4,LXIV,2278,Lolium,LXIV,lium,2280,"Frumentis nocuam lolium Graecus vocat herbam,",5,IV L LXIV LXXI LXXIII
+Latin,all,last4,LXV,2296,Cicuta,LXV,cuta,2298,"Frigida letiferae vis est natura cicutae,",3,III XIII LXV
+Latin,all,last4,LXVI,2327,Piper,LXVI,iper,2332,atque prius piperis (quod notius ipsa coquina,13,III IV VII XI XVI XXIII XXXVII XLI LIV LVI LXV LXVI LXVIII
+Latin,all,last4,LXVII,2361,Pyrethrum,LXVII,hrum,2363,"Est pyrethrum calidum siccumque, quartus in istis",3,XVII XXXIII LXVII
+Latin,all,last4,LXVIII,2388,Gingiber,LXVIII,iber,2390,Gingiber atque piper aequales in medicina,9,III V-bis XI XIX LXVI LXVIII LXIX LXXIII LXXV
+Latin,first2,full,LI,1875,Senecion,LI,senecion,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,first2,full,LII,1905,Chelidonia,LII,chelidonia,1907,Esse chelidoniae species geminae referuntur,1,LII
+Latin,first2,full,LIII,1928,Centaurea,LIII,centaurea,1930,"Sunt centaureae species, maiorque minorque,",1,LIII
+Latin,first2,full,LIV,1951,Colubrina,LIV,colubrina,1954,"haec eadem vulgi lingua colubrina vocatur,",1,LIV
+Latin,first2,full,LV,1993,Gaisdo,LV,gaisdo,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,first2,full,LVI,2005,Elleborus albus,LVI,elleborusalbus,,,0,
+Latin,first2,full,LVII,2068,Elleborus niger,LVII,elleborusniger,,,0,
+Latin,first2,full,LVIII,2098,Verbena,LVIII,verbena,2100,Verbenam ierobotanum peristereonque,1,LVIII
+Latin,first2,full,LIX,2146,Chamaedrys,LIX,chamaedrys,,,0,
+Latin,first2,full,LX,2165,Maurella,LX,maurella,2168,maurellam dicunt; vis ejus frigida valde est.,1,LX
+Latin,first2,full,LXI,2184,Jusquiamus,LXI,jusquiamus,,,0,
+Latin,first2,full,LXII,2217,Malva,LXII,malva,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,first2,full,LXIII,2252,Paratella,LXIII,paratella,2254,"Herba solet lapathi vulgo paratella vocari,",1,LXIII
+Latin,first2,full,LXIV,2278,Lolium,LXIV,lolium,2280,"Frumentis nocuam lolium Graecus vocat herbam,",1,LXIV
+Latin,first2,full,LXV,2296,Cicuta,LXV,cicuta,2298,"Frigida letiferae vis est natura cicutae,",1,LXV
+Latin,first2,full,LXVI,2327,Piper,LXVI,piper,,,1,LXVIII
+Latin,first2,full,LXVII,2361,Pyrethrum,LXVII,pyrethrum,2363,"Est pyrethrum calidum siccumque, quartus in istis",1,LXVII
+Latin,first2,full,LXVIII,2388,Gingiber,LXVIII,gingiber,2390,Gingiber atque piper aequales in medicina,1,LXVIII
+Latin,first2,drop2,LI,1875,Senecion,LI,seneci,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,first2,drop2,LII,1905,Chelidonia,LII,chelidon,1907,Esse chelidoniae species geminae referuntur,1,LII
+Latin,first2,drop2,LIII,1928,Centaurea,LIII,centaur,1930,"Sunt centaureae species, maiorque minorque,",1,LIII
+Latin,first2,drop2,LIV,1951,Colubrina,LIV,colubri,1954,"haec eadem vulgi lingua colubrina vocatur,",1,LIV
+Latin,first2,drop2,LV,1993,Gaisdo,LV,gais,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,first2,drop2,LVI,2005,Elleborus albus,LVI,elleborusalb,,,0,
+Latin,first2,drop2,LVII,2068,Elleborus niger,LVII,elleborusnig,,,0,
+Latin,first2,drop2,LVIII,2098,Verbena,LVIII,verbe,2100,Verbenam ierobotanum peristereonque,1,LVIII
+Latin,first2,drop2,LIX,2146,Chamaedrys,LIX,chamaedr,2148,"Chamaedryos graece, quae gamandrea latine",1,LIX
+Latin,first2,drop2,LX,2165,Maurella,LX,maurel,2168,maurellam dicunt; vis ejus frigida valde est.,1,LX
+Latin,first2,drop2,LXI,2184,Jusquiamus,LXI,jusquiam,2186,Jusquiamum Graeci quam nostri caniculatam,1,LXI
+Latin,first2,drop2,LXII,2217,Malva,LXII,mal,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,first2,drop2,LXIII,2252,Paratella,LXIII,paratel,2254,"Herba solet lapathi vulgo paratella vocari,",1,LXIII
+Latin,first2,drop2,LXIV,2278,Lolium,LXIV,loli,2280,"Frumentis nocuam lolium Graecus vocat herbam,",1,LXIV
+Latin,first2,drop2,LXV,2296,Cicuta,LXV,cicu,2298,"Frigida letiferae vis est natura cicutae,",1,LXV
+Latin,first2,drop2,LXVI,2327,Piper,LXVI,pip,,,1,LXVIII
+Latin,first2,drop2,LXVII,2361,Pyrethrum,LXVII,pyrethr,2363,"Est pyrethrum calidum siccumque, quartus in istis",1,LXVII
+Latin,first2,drop2,LXVIII,2388,Gingiber,LXVIII,gingib,2390,Gingiber atque piper aequales in medicina,1,LXVIII
+Latin,first2,first4,LI,1875,Senecion,LI,sene,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,first2,first4,LII,1905,Chelidonia,LII,chel,1907,Esse chelidoniae species geminae referuntur,1,LII
+Latin,first2,first4,LIII,1928,Centaurea,LIII,cent,1930,"Sunt centaureae species, maiorque minorque,",2,XXX LIII
+Latin,first2,first4,LIV,1951,Colubrina,LIV,colu,1954,"haec eadem vulgi lingua colubrina vocatur,",1,LIV
+Latin,first2,first4,LV,1993,Gaisdo,LV,gais,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,first2,first4,LVI,2005,Elleborus albus,LVI,elle,2007,"Elleborum geminas species testantur habere,",3,XXVII LVI LVII
+Latin,first2,first4,LVII,2068,Elleborus niger,LVII,elle,2070,"Elleborum nigrum non est adeo violentum,",3,XXVII LVI LVII
+Latin,first2,first4,LVIII,2098,Verbena,LVIII,verb,2100,Verbenam ierobotanum peristereonque,1,LVIII
+Latin,first2,first4,LIX,2146,Chamaedrys,LIX,cham,2148,"Chamaedryos graece, quae gamandrea latine",3,XIV LIX LXII
+Latin,first2,first4,LX,2165,Maurella,LX,maur,2168,maurellam dicunt; vis ejus frigida valde est.,1,LX
+Latin,first2,first4,LXI,2184,Jusquiamus,LXI,jusq,2186,Jusquiamum Graeci quam nostri caniculatam,1,LXI
+Latin,first2,first4,LXII,2217,Malva,LXII,malv,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,first2,first4,LXIII,2252,Paratella,LXIII,para,2254,"Herba solet lapathi vulgo paratella vocari,",1,LXIII
+Latin,first2,first4,LXIV,2278,Lolium,LXIV,loli,2280,"Frumentis nocuam lolium Graecus vocat herbam,",1,LXIV
+Latin,first2,first4,LXV,2296,Cicuta,LXV,cicu,2298,"Frigida letiferae vis est natura cicutae,",1,LXV
+Latin,first2,first4,LXVI,2327,Piper,LXVI,pipe,,,1,LXVIII
+Latin,first2,first4,LXVII,2361,Pyrethrum,LXVII,pyre,2363,"Est pyrethrum calidum siccumque, quartus in istis",1,LXVII
+Latin,first2,first4,LXVIII,2388,Gingiber,LXVIII,ging,2390,Gingiber atque piper aequales in medicina,1,LXVIII
+Latin,first2,last4,LI,1875,Senecion,LI,cion,1877,"Erigeron Graeci, nos senecion vocitamus,",1,LI
+Latin,first2,last4,LII,1905,Chelidonia,LII,onia,1907,Esse chelidoniae species geminae referuntur,2,XLIX LII
+Latin,first2,last4,LIII,1928,Centaurea,LIII,urea,1930,"Sunt centaureae species, maiorque minorque,",1,LIII
+Latin,first2,last4,LIV,1951,Colubrina,LIV,rina,1954,"haec eadem vulgi lingua colubrina vocatur,",2,XI LIV
+Latin,first2,last4,LV,1993,Gaisdo,LV,isdo,1995,"Isatis a Graecis est vulgo gaisdo vocata,",1,LV
+Latin,first2,last4,LVI,2005,Elleborus albus,LVI,lbus,,,1,XXXII
+Latin,first2,last4,LVII,2068,Elleborus niger,LVII,iger,,,3,XXXI LI LXII
+Latin,first2,last4,LVIII,2098,Verbena,LVIII,bena,2100,Verbenam ierobotanum peristereonque,1,LVIII
+Latin,first2,last4,LIX,2146,Chamaedrys,LIX,drys,,,0,
+Latin,first2,last4,LX,2165,Maurella,LX,ella,2168,maurellam dicunt; vis ejus frigida valde est.,4,LVIII LX LXIII LXIV
+Latin,first2,last4,LXI,2184,Jusquiamus,LXI,amus,,,2,XV LI
+Latin,first2,last4,LXII,2217,Malva,LXII,alva,2219,"Dixerunt malvam veteres quod molliat alvum,",2,IX LXII
+Latin,first2,last4,LXIII,2252,Paratella,LXIII,ella,2254,"Herba solet lapathi vulgo paratella vocari,",4,LVIII LX LXIII LXIV
+Latin,first2,last4,LXIV,2278,Lolium,LXIV,lium,2280,"Frumentis nocuam lolium Graecus vocat herbam,",2,LXIV LXXI
+Latin,first2,last4,LXV,2296,Cicuta,LXV,cuta,2298,"Frigida letiferae vis est natura cicutae,",1,LXV
+Latin,first2,last4,LXVI,2327,Piper,LXVI,iper,,,1,LXVIII
+Latin,first2,last4,LXVII,2361,Pyrethrum,LXVII,hrum,2363,"Est pyrethrum calidum siccumque, quartus in istis",2,XVII LXVII
+Latin,first2,last4,LXVIII,2388,Gingiber,LXVIII,iber,2390,Gingiber atque piper aequales in medicina,1,LXVIII
+Latin,later,full,LI,1875,Senecion,LI,senecion,,,0,
+Latin,later,full,LII,1905,Chelidonia,LII,chelidonia,1914,"indeque nomen habet chelidonia, namque chelidon",1,LII
+Latin,later,full,LIII,1928,Centaurea,LIII,centaurea,,,1,V
+Latin,later,full,LIV,1951,Colubrina,LIV,colubrina,1957,quod queat a simili colubrina venena fugare.,1,LIV
+Latin,later,full,LV,1993,Gaisdo,LV,gaisdo,,,0,
+Latin,later,full,LVI,2005,Elleborus albus,LVI,elleborusalbus,,,0,
+Latin,later,full,LVII,2068,Elleborus niger,LVII,elleborusniger,,,0,
+Latin,later,full,LVIII,2098,Verbena,LVIII,verbena,2134,"betonicamque pari verbenae pondere junge,",1,LVIII
+Latin,later,full,LIX,2146,Chamaedrys,LIX,chamaedrys,,,0,
+Latin,later,full,LX,2165,Maurella,LX,maurella,,,0,
+Latin,later,full,LXI,2184,Jusquiamus,LXI,jusquiamus,,,0,
+Latin,later,full,LXII,2217,Malva,LXII,malva,2225,"Hi quoque confirmant, malvae foliis salicisque",2,IX LXII
+Latin,later,full,LXIII,2252,Paratella,LXIII,paratella,,,0,
+Latin,later,full,LXIV,2278,Lolium,LXIV,lolium,2286,"admisce lolium, semen quod lilia praebent",1,LXIV
+Latin,later,full,LXV,2296,Cicuta,LXV,cicuta,2324,apposita trita poteris curare cicuta.,2,III LXV
+Latin,later,full,LXVI,2327,Piper,LXVI,piper,2332,atque prius piperis (quod notius ipsa coquina,7,III IV VII XI XXIII XLI LXVI
+Latin,later,full,LXVII,2361,Pyrethrum,LXVII,pyrethrum,,,0,
+Latin,later,full,LXVIII,2388,Gingiber,LXVIII,gingiber,,,0,
+Latin,later,drop2,LI,1875,Senecion,LI,seneci,,,0,
+Latin,later,drop2,LII,1905,Chelidonia,LII,chelidon,1914,"indeque nomen habet chelidonia, namque chelidon",1,LII
+Latin,later,drop2,LIII,1928,Centaurea,LIII,centaur,,,1,V
+Latin,later,drop2,LIV,1951,Colubrina,LIV,colubri,1957,quod queat a simili colubrina venena fugare.,1,LIV
+Latin,later,drop2,LV,1993,Gaisdo,LV,gais,,,0,
+Latin,later,drop2,LVI,2005,Elleborus albus,LVI,elleborusalb,,,0,
+Latin,later,drop2,LVII,2068,Elleborus niger,LVII,elleborusnig,,,0,
+Latin,later,drop2,LVIII,2098,Verbena,LVIII,verbe,2134,"betonicamque pari verbenae pondere junge,",3,XI XXXI LVIII
+Latin,later,drop2,LIX,2146,Chamaedrys,LIX,chamaedr,2159,Chamaedryos oculi succo cum melle peruncti,1,LIX
+Latin,later,drop2,LX,2165,Maurella,LX,maurel,,,0,
+Latin,later,drop2,LXI,2184,Jusquiamus,LXI,jusquiam,2193,"Jusquiami foliis contritis adde polentam,",1,LXI
+Latin,later,drop2,LXII,2217,Malva,LXII,mal,2225,"Hi quoque confirmant, malvae foliis salicisque",17,II VII IX XIII XV XVI XXIII XXX XXXV XXXVI XXXVIII XXXIX XLI LIII LVIII LXII LXXVII
+Latin,later,drop2,LXIII,2252,Paratella,LXIII,paratel,,,0,
+Latin,later,drop2,LXIV,2278,Lolium,LXIV,loli,2286,"admisce lolium, semen quod lilia praebent",2,XXII LXIV
+Latin,later,drop2,LXV,2296,Cicuta,LXV,cicu,2324,apposita trita poteris curare cicuta.,2,III LXV
+Latin,later,drop2,LXVI,2327,Piper,LXVI,pip,2332,atque prius piperis (quod notius ipsa coquina,8,III IV VII XI XXIII XLI LXV LXVI
+Latin,later,drop2,LXVII,2361,Pyrethrum,LXVII,pyrethr,,,0,
+Latin,later,drop2,LXVIII,2388,Gingiber,LXVIII,gingib,,,0,
+Latin,later,first4,LI,1875,Senecion,LI,sene,,,1,XV
+Latin,later,first4,LII,1905,Chelidonia,LII,chel,1914,"indeque nomen habet chelidonia, namque chelidon",1,LII
+Latin,later,first4,LIII,1928,Centaurea,LIII,cent,1936,"non modicum plagas conglutinat inde recentes,",18,III IV V VII X XI XVI XXX XXXVI XL XLVI XLIX LIII LIV LXIV LXXII LXXVI LXXVII
+Latin,later,first4,LIV,1951,Colubrina,LIV,colu,1955,"quod colubro similis maculoso cortice surgit,",3,XLVI LIV LXIV
+Latin,later,first4,LV,1993,Gaisdo,LV,gais,,,0,
+Latin,later,first4,LVI,2005,Elleborus albus,LVI,elle,2014,illius pulvis capitis pellentia morbos;,54,III IV V V-bis VII IX X XI XII XIII XIV XV XVI XVII XXI XXII XXIII XXVI XXVIII XXIX XXX XXXI XXXIII XXXVI XXXVII XXXVIII XL XLI XLII XLIII XLIV XLV XLVI XLVII XLVIII XLIX L LII LIII LIV LV LVI LVII LIX LXII LXIII LXV LXVI LXVII LXIX LXXI LXXIV LXXV LXXVII
+Latin,later,first4,LVII,2068,Elleborus niger,LVII,elle,2093,Ellebori nigri praecepit Plinius unam,54,III IV V V-bis VII IX X XI XII XIII XIV XV XVI XVII XXI XXII XXIII XXVI XXVIII XXIX XXX XXXI XXXIII XXXVI XXXVII XXXVIII XL XLI XLII XLIII XLIV XLV XLVI XLVII XLVIII XLIX L LII LIII LIV LV LVI LVII LIX LXII LXIII LXV LXVI LXVII LXIX LXXI LXXIV LXXV LXXVII
+Latin,later,first4,LVIII,2098,Verbena,LVIII,verb,2134,"betonicamque pari verbenae pondere junge,",3,XI XXXI LVIII
+Latin,later,first4,LIX,2146,Chamaedrys,LIX,cham,2159,Chamaedryos oculi succo cum melle peruncti,2,XIV LIX
+Latin,later,first4,LX,2165,Maurella,LX,maur,,,0,
+Latin,later,first4,LXI,2184,Jusquiamus,LXI,jusq,2193,"Jusquiami foliis contritis adde polentam,",2,XXXVI LXI
+Latin,later,first4,LXII,2217,Malva,LXII,malv,2225,"Hi quoque confirmant, malvae foliis salicisque",2,IX LXII
+Latin,later,first4,LXIII,2252,Paratella,LXIII,para,,,7,V-bis VIII XXIX XXXIII XLI LVII LXVII
+Latin,later,first4,LXIV,2278,Lolium,LXIV,loli,2286,"admisce lolium, semen quod lilia praebent",2,XXII LXIV
+Latin,later,first4,LXV,2296,Cicuta,LXV,cicu,2324,apposita trita poteris curare cicuta.,2,III LXV
+Latin,later,first4,LXVI,2327,Piper,LXVI,pipe,2332,atque prius piperis (quod notius ipsa coquina,7,III IV VII XI XXIII XLI LXVI
+Latin,later,first4,LXVII,2361,Pyrethrum,LXVII,pyre,,,0,
+Latin,later,first4,LXVIII,2388,Gingiber,LXVIII,ging,,,4,V-bis XVI XLI LXXVII
+Latin,later,last4,LI,1875,Senecion,LI,cion,,,0,
+Latin,later,last4,LII,1905,Chelidonia,LII,onia,1914,"indeque nomen habet chelidonia, namque chelidon",7,II XVIII XXI XXXV XLIX LII LIV
+Latin,later,last4,LIII,1928,Centaurea,LIII,urea,,,5,I V X XL LXXV
+Latin,later,last4,LIV,1951,Colubrina,LIV,rina,1957,quod queat a simili colubrina venena fugare.,27,I II III VIII X XIII XIV XVI XVII XXIII XXV XXVII XXIX XXXI XXXV XXXVI XXXVIII XXXIX XLIV XLVI XLVIII LII LIV LVII LXXIV LXXV LXXVI
+Latin,later,last4,LV,1993,Gaisdo,LV,isdo,,,1,XXXII
+Latin,later,last4,LVI,2005,Elleborus albus,LVI,lbus,,,2,XXII XXXII
+Latin,later,last4,LVII,2068,Elleborus niger,LVII,iger,,,4,VII XI XXXVI LXXIII
+Latin,later,last4,LVIII,2098,Verbena,LVIII,bena,2134,"betonicamque pari verbenae pondere junge,",1,LVIII
+Latin,later,last4,LIX,2146,Chamaedrys,LIX,drys,,,0,
+Latin,later,last4,LX,2165,Maurella,LX,ella,,,5,XIII XXIX XXXII XL LVII
+Latin,later,last4,LXI,2184,Jusquiamus,LXI,amus,,,0,
+Latin,later,last4,LXII,2217,Malva,LXII,alva,2225,"Hi quoque confirmant, malvae foliis salicisque",2,IX LXII
+Latin,later,last4,LXIII,2252,Paratella,LXIII,ella,,,5,XIII XXIX XXXII XL LVII
+Latin,later,last4,LXIV,2278,Lolium,LXIV,lium,2286,"admisce lolium, semen quod lilia praebent",4,IV L LXIV LXXIII
+Latin,later,last4,LXV,2296,Cicuta,LXV,cuta,2324,apposita trita poteris curare cicuta.,3,III XIII LXV
+Latin,later,last4,LXVI,2327,Piper,LXVI,iper,2332,atque prius piperis (quod notius ipsa coquina,12,III IV VII XI XVI XXIII XXXVII XLI LIV LVI LXV LXVI
+Latin,later,last4,LXVII,2361,Pyrethrum,LXVII,hrum,,,1,XXXIII
+Latin,later,last4,LXVIII,2388,Gingiber,LXVIII,iber,,,8,III V-bis XI XIX LXVI LXIX LXXIII LXXV
+ZL3b,all,full,P05,6572,koldarod,f18v,koldarod,,,0,
+ZL3b,all,full,P06,6573,odalydary,f23r,odalydary,,,0,
+ZL3b,all,full,P09,6655,opchdard,f19r,opchdard,,,0,
+ZL3b,all,full,P11,5879,chokam,f48v,chokam,,,0,
+ZL3b,all,full,P13,5877,chokaro,f40v,chokaro,,,0,
+ZL3b,all,full,P18,5786,otoldy,f57r,otoldy,,,6,f22r f28r f37v f44v f48v f53v
+ZL3b,all,full,P22,5827,saloiinsheol,f35v,saloiinsheol,,,0,
+ZL3b,all,full,P23,5843,korainy,f87v,korainy,,,0,
+ZL3b,all,full,P24,5843,korainy,f87r,korainy,,,0,
+ZL3b,all,full,P25,6261,oaro,f51r,oaro,,,4,f3r f5r f33v f55r
+ZL3b,all,full,P26,6293,tolsasy,f96v,tolsasy,,,0,
+ZL3b,all,full,P27,6311,otoldy,f44r,otoldy,,,6,f22r f28r f37v f44v f48v f53v
+ZL3b,all,full,P28,6343,chor.olekor,f34v,chorolekor,,,0,
+ZL3b,all,full,P29,6343,chor.olekor,f90v1,chorolekor,,,0,
+ZL3b,all,full,P31,6379,sochorcfhy,f96v,sochorcfhy,,,0,
+ZL3b,all,full,P32,6420,opchor,f13v,opchor,,,9,f2v f3r f13r f15v f17r f27v f36v f45r f49r
+ZL3b,all,full,P33,6425,ykchochdy,f90v2,ykchochdy,,,0,
+ZL3b,all,full,P39,6595,sarol,f36r,sarol,,,1,f39v
+ZL3b,all,drop2,P05,6572,koldarod,f18v,koldar,783,ychol.dor.chod.qokol.daiin.qokol.dar.dy,2,f18v f43v
+ZL3b,all,drop2,P06,6573,odalydary,f23r,odalyda,,,2,f36r f56r
+ZL3b,all,drop2,P09,6655,opchdard,f19r,opchda,,,1,f66v
+ZL3b,all,drop2,P11,5879,chokam,f48v,chok,,,61,f1v f2r f2v f4v f6r f7v f8r f8v f9r f11r f14r f14v f15r f15v f16r f16v f17r f18r f19r f19v f20r f21r f22r f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+ZL3b,all,drop2,P13,5877,chokaro,f40v,choka,,,14,f2r f6r f8v f35r f38v f42r f47r f49r f49v f51r f53r f56v f66v f93r
+ZL3b,all,drop2,P18,5786,otoldy,f57r,otol,,,55,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f55v f56r f87v f90v1 f93r
+ZL3b,all,drop2,P22,5827,saloiinsheol,f35v,saloiinshe,,,0,
+ZL3b,all,drop2,P23,5843,korainy,f87v,korai,,,5,f4r f9r f33r f43r f56v
+ZL3b,all,drop2,P24,5843,korainy,f87r,korai,,,5,f4r f9r f33r f43r f56v
+ZL3b,all,drop2,P25,6261,oaro,f51r,oa,2244,"oaiin.ckhol.yk|eol.otchey.cpheo,daiin.ykeoldy",60,f1v f3r f3v f4v f5r f6r f6v f7r f8r f9r f9v f11r f13r f13v f16r f16v f17v f18r f18v f20r f20v f21r f23r f23v f24v f26r f29v f30v f31r f31v f32r f32v f33v f35r f35v f36v f38v f40r f41r f41v f42v f43v f44r f44v f45r f45v f49v f50v f51r f54r f54v f55r f55v f56r f87r f87v f90v2 f93r f94r f96r
+ZL3b,all,drop2,P26,6293,tolsasy,f96v,tolsa,,,0,
+ZL3b,all,drop2,P27,6311,otoldy,f44r,otol,1884,tshodpy.ora|y.koees.ypsholy.shy.otoloaiin,55,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f55v f56r f87v f90v1 f93r
+ZL3b,all,drop2,P28,6343,chor.olekor,f34v,chorolek,,,0,
+ZL3b,all,drop2,P29,6343,chor.olekor,f90v1,chorolek,,,0,
+ZL3b,all,drop2,P31,6379,sochorcfhy,f96v,sochorcf,,,0,
+ZL3b,all,drop2,P32,6420,opchor,f13v,opch,,,59,f2v f3r f4v f6r f7r f7v f8r f8v f9v f10r f10v f13r f15v f16r f17r f17v f19v f20r f20v f21r f22r f23v f24r f25v f26v f27v f28r f30r f31v f34v f36v f38v f39r f40r f43r f44r f44v f45r f45v f46r f46v f47v f48r f49r f49v f50r f50v f51r f52r f53v f54r f57r f66v f87v f93v f94r f94v f95r2 f96r
+ZL3b,all,drop2,P33,6425,ykchochdy,f90v2,ykchoch,,,0,
+ZL3b,all,drop2,P39,6595,sarol,f36r,sar,,,34,f6v f8v f9r f18v f20v f23v f24r f24v f26r f26v f31v f33v f34r f35v f39v f40r f40v f42v f43r f46r f46v f47v f51r f52v f54r f54v f55r f57r f87r f87v f90r1 f90r2 f93v f96v
+ZL3b,all,first4,P05,6572,koldarod,f18v,kold,783,ychol.dor.chod.qokol.daiin.qokol.dar.dy,30,f1v f3r f6v f7r f15r f17v f18v f20r f22r f22v f23r f23v f28r f35r f35v f36r f37r f37v f40r f41r f42v f43v f45r f51v f52r f53v f54r f54v f93v f95r1
+ZL3b,all,first4,P06,6573,odalydary,f23r,odal,974,"q|k.okaiin.chkchy,s|yteain.odal.chal,dy|dar.ykain",39,f3r f3v f4r f6v f13v f14r f17v f20r f23r f24v f34r f35r f36r f39r f39v f42v f45v f47v f48r f48v f49v f50r f51r f51v f52r f53v f54r f54v f56r f57r f66v f87r f87v f90v1 f93r f94r f95r2 f96r f96v
+ZL3b,all,first4,P09,6655,opchdard,f19r,opch,,,59,f2v f3r f4v f6r f7r f7v f8r f8v f9v f10r f10v f13r f15v f16r f17r f17v f19v f20r f20v f21r f22r f23v f24r f25v f26v f27v f28r f30r f31v f34v f36v f38v f39r f40r f43r f44r f44v f45r f45v f46r f46v f47v f48r f49r f49v f50r f50v f51r f52r f53v f54r f57r f66v f87v f93v f94r f94v f95r2 f96r
+ZL3b,all,first4,P11,5879,chokam,f48v,chok,,,61,f1v f2r f2v f4v f6r f7v f8r f8v f9r f11r f14r f14v f15r f15v f16r f16v f17r f18r f19r f19v f20r f21r f22r f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+ZL3b,all,first4,P13,5877,chokaro,f40v,chok,,,61,f1v f2r f2v f4v f6r f7v f8r f8v f9r f11r f14r f14v f15r f15v f16r f16v f17r f18r f19r f19v f20r f21r f22r f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+ZL3b,all,first4,P18,5786,otoldy,f57r,otol,,,55,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f55v f56r f87v f90v1 f93r
+ZL3b,all,first4,P22,5827,saloiinsheol,f35v,salo,,,2,f50r f95v2
+ZL3b,all,first4,P23,5843,korainy,f87v,kora,,,11,f4r f9r f19r f31v f33r f34r f40r f43r f49v f54r f56v
+ZL3b,all,first4,P24,5843,korainy,f87r,kora,,,11,f4r f9r f19r f31v f33r f34r f40r f43r f49v f54r f56v
+ZL3b,all,first4,P25,6261,oaro,f51r,oaro,,,4,f3r f5r f33v f55r
+ZL3b,all,first4,P26,6293,tolsasy,f96v,tols,,,15,f6r f15r f20v f21r f28v f29v f31r f42r f44v f47v f52v f90v2 f90v1 f93r f96r
+ZL3b,all,first4,P27,6311,otoldy,f44r,otol,1884,tshodpy.ora|y.koees.ypsholy.shy.otoloaiin,55,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f55v f56r f87v f90v1 f93r
+ZL3b,all,first4,P28,6343,chor.olekor,f34v,chor,1446,ysheos.otar.ar.choraiin.cheky.olchdaiin.or.oldar.chdar.oka|,100,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25r f25v f27r f27v f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f38v f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f56r f56v f66v f87r f87v f90r1 f90r2 f90v1 f93r f94v f95r1 f95r2 f96r f96v
+ZL3b,all,first4,P29,6343,chor.olekor,f90v1,chor,6006,daiin.okeeey.cheo.qotecheor.cthodaim.s|cheol.chor.okeam,100,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25r f25v f27r f27v f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f38v f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f56r f56v f66v f87r f87v f90r1 f90r2 f90v1 f93r f94v f95r1 f95r2 f96r f96v
+ZL3b,all,first4,P31,6379,sochorcfhy,f96v,soch,,,4,f1v f43v f47r f90r1
+ZL3b,all,first4,P32,6420,opchor,f13v,opch,,,59,f2v f3r f4v f6r f7r f7v f8r f8v f9v f10r f10v f13r f15v f16r f17r f17v f19v f20r f20v f21r f22r f23v f24r f25v f26v f27v f28r f30r f31v f34v f36v f38v f39r f40r f43r f44r f44v f45r f45v f46r f46v f47v f48r f49r f49v f50r f50v f51r f52r f53v f54r f57r f66v f87v f93v f94r f94v f95r2 f96r
+ZL3b,all,first4,P33,6425,ykchochdy,f90v2,ykch,,,73,f3v f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f16r f16v f17r f17v f18r f18v f19r f19v f20v f21v f22r f22v f23r f24v f25r f27r f27v f28r f28v f29r f31r f33r f34r f34v f35v f37r f37v f39r f39v f40r f40v f41r f42v f43v f44r f44v f45r f45v f46v f47r f49r f49v f50r f50v f51r f52v f53r f53v f56r f56v f65v f66v f87r f93r f93v f95r1 f95v1
+ZL3b,all,first4,P39,6595,sarol,f36r,saro,,,7,f20v f33v f39v f40r f40v f55r f96v
+ZL3b,all,last4,P05,6572,koldarod,f18v,arod,,,10,f4v f14v f18r f24r f35v f43r f43v f48r f55r f95r2
+ZL3b,all,last4,P06,6573,odalydary,f23r,dary,974,"q|k.okaiin.chkchy,s|yteain.odal.chal,dy|dar.ykain",14,f9v f18r f23r f23v f26v f29v f32r f34r f43v f45r f51v f52r f55v f95r1
+ZL3b,all,last4,P09,6655,opchdard,f19r,dard,,,8,f14r f14v f18r f18v f22r f34r f46r f52v
+ZL3b,all,last4,P11,5879,chokam,f48v,okam,,,20,f6v f18v f24v f28r f31v f34v f39r f39v f40r f40v f43v f46r f48r f50r f51r f52r f54v f57r f93v f95r2
+ZL3b,all,last4,P13,5877,chokaro,f40v,karo,1712,solaiin.okar.oly.chckhy,24,f16v f17v f23r f27v f31v f33r f33v f34r f39v f40r f40v f46v f48v f50r f50v f54v f55r f55v f66v f94r f95r1 f95r2 f95v2 f95v1
+ZL3b,all,last4,P18,5786,otoldy,f57r,oldy,,,53,f2r f4r f4v f7r f7v f8r f9r f9v f10v f11v f13r f13v f14r f17v f18r f19r f20r f20v f22r f22v f23r f25r f27r f28r f30v f33r f33v f34r f35r f36r f37r f37v f38r f40r f40v f44v f45r f45v f46r f46v f47r f48v f49r f50r f51r f51v f52r f53v f54r f54v f55v f93v f95r1
+ZL3b,all,last4,P22,5827,saloiinsheol,f35v,heol,1497,ykol.cheol.okchy.tch,47,f1v f2v f3r f3v f4r f6r f7v f17v f20v f21r f24r f24v f27r f28r f28v f29r f30r f30v f31r f31v f33v f34r f34v f35v f39r f41v f43r f44v f45r f45v f46r f49r f49v f51v f52v f54r f54v f56v f87r f87v f90r1 f90v2 f90v1 f93r f93v f95r2 f96r
+ZL3b,all,last4,P23,5843,korainy,f87v,ainy,5682,"san.ainy.keol,dair.old|ain.atolg",11,f2r f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+ZL3b,all,last4,P24,5843,korainy,f87r,ainy,,,11,f2r f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+ZL3b,all,last4,P25,6261,oaro,f51r,oaro,,,4,f3r f5r f33v f55r
+ZL3b,all,last4,P26,6293,tolsasy,f96v,sasy,,,0,
+ZL3b,all,last4,P27,6311,otoldy,f44r,oldy,,,53,f2r f4r f4v f7r f7v f8r f9r f9v f10v f11v f13r f13v f14r f17v f18r f19r f20r f20v f22r f22v f23r f25r f27r f28r f30v f33r f33v f34r f35r f36r f37r f37v f38r f40r f40v f44v f45r f45v f46r f46v f47r f48v f49r f50r f51r f51v f52r f53v f54r f54v f55v f93v f95r1
+ZL3b,all,last4,P28,6343,chor.olekor,f34v,ekor,,,1,f17v
+ZL3b,all,last4,P29,6343,chor.olekor,f90v1,ekor,,,1,f17v
+ZL3b,all,last4,P31,6379,sochorcfhy,f96v,cfhy,,,10,f10r f11r f22r f31v f32v f52r f53r f57r f65v f96r
+ZL3b,all,last4,P32,6420,opchor,f13v,chor,558,dain.okal.chy.qokchory|dchy.kok|daiin|shon,100,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25r f25v f27r f27v f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f38v f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f56r f56v f66v f87r f87v f90r1 f90r2 f90v1 f93r f94v f95r1 f95r2 f96r f96v
+ZL3b,all,last4,P33,6425,ykchochdy,f90v2,chdy,,,40,f6v f9r f15r f24v f26r f26v f27v f33r f33v f34r f34v f39r f39v f40r f40v f41r f41v f43r f43v f45v f46r f46v f47r f47v f48r f48v f50r f50v f53r f55r f55v f56r f57r f66v f94r f94v f95r1 f95r2 f95v2 f95v1
+ZL3b,all,last4,P39,6595,sarol,f36r,arol,,,23,f5r f6r f17v f23r f23v f24v f33v f34r f39r f39v f40v f46r f46v f50r f55r f55v f87v f90v1 f94r f95r1 f95r2 f95v2 f95v1
+ZL3b,first2,full,P05,6572,koldarod,f18v,koldarod,,,0,
+ZL3b,first2,full,P06,6573,odalydary,f23r,odalydary,,,0,
+ZL3b,first2,full,P09,6655,opchdard,f19r,opchdard,,,0,
+ZL3b,first2,full,P11,5879,chokam,f48v,chokam,,,0,
+ZL3b,first2,full,P13,5877,chokaro,f40v,chokaro,,,0,
+ZL3b,first2,full,P18,5786,otoldy,f57r,otoldy,,,2,f37v f44v
+ZL3b,first2,full,P22,5827,saloiinsheol,f35v,saloiinsheol,,,0,
+ZL3b,first2,full,P23,5843,korainy,f87v,korainy,,,0,
+ZL3b,first2,full,P24,5843,korainy,f87r,korainy,,,0,
+ZL3b,first2,full,P25,6261,oaro,f51r,oaro,,,1,f5r
+ZL3b,first2,full,P26,6293,tolsasy,f96v,tolsasy,,,0,
+ZL3b,first2,full,P27,6311,otoldy,f44r,otoldy,,,2,f37v f44v
+ZL3b,first2,full,P28,6343,chor.olekor,f34v,chorolekor,,,0,
+ZL3b,first2,full,P29,6343,chor.olekor,f90v1,chorolekor,,,0,
+ZL3b,first2,full,P31,6379,sochorcfhy,f96v,sochorcfhy,,,0,
+ZL3b,first2,full,P32,6420,opchor,f13v,opchor,,,5,f2v f13r f15v f27v f49r
+ZL3b,first2,full,P33,6425,ykchochdy,f90v2,ykchochdy,,,0,
+ZL3b,first2,full,P39,6595,sarol,f36r,sarol,,,0,
+ZL3b,first2,drop2,P05,6572,koldarod,f18v,koldar,,,0,
+ZL3b,first2,drop2,P06,6573,odalydary,f23r,odalyda,,,0,
+ZL3b,first2,drop2,P09,6655,opchdard,f19r,opchda,,,1,f66v
+ZL3b,first2,drop2,P11,5879,chokam,f48v,chok,,,9,f2v f11r f14r f16v f17r f29r f35r f47r f56r
+ZL3b,first2,drop2,P13,5877,chokaro,f40v,choka,,,1,f35r
+ZL3b,first2,drop2,P18,5786,otoldy,f57r,otol,,,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+ZL3b,first2,drop2,P22,5827,saloiinsheol,f35v,saloiinshe,,,0,
+ZL3b,first2,drop2,P23,5843,korainy,f87v,korai,,,0,
+ZL3b,first2,drop2,P24,5843,korainy,f87r,korai,,,0,
+ZL3b,first2,drop2,P25,6261,oaro,f51r,oa,,,20,f3v f5r f6r f6v f9v f11r f13v f18r f18v f23r f23v f32v f35v f36v f41r f44r f55v f87r f93r f94r
+ZL3b,first2,drop2,P26,6293,tolsasy,f96v,tolsa,,,0,
+ZL3b,first2,drop2,P27,6311,otoldy,f44r,otol,1884,tshodpy.ora|y.koees.ypsholy.shy.otoloaiin,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+ZL3b,first2,drop2,P28,6343,chor.olekor,f34v,chorolek,,,0,
+ZL3b,first2,drop2,P29,6343,chor.olekor,f90v1,chorolek,,,0,
+ZL3b,first2,drop2,P31,6379,sochorcfhy,f96v,sochorcf,,,0,
+ZL3b,first2,drop2,P32,6420,opchor,f13v,opch,,,39,f2v f4v f6r f7r f7v f8v f9v f10r f10v f13r f15v f16r f19v f20v f21r f22r f23v f24r f25v f27v f28r f34v f38v f40r f45r f45v f46v f47v f48r f49r f50r f50v f51r f53v f54r f66v f93v f94r f94v
+ZL3b,first2,drop2,P33,6425,ykchochdy,f90v2,ykchoch,,,0,
+ZL3b,first2,drop2,P39,6595,sarol,f36r,sar,,,12,f6v f8v f9r f20v f26v f31v f40r f47v f54r f54v f55r f96v
+ZL3b,first2,first4,P05,6572,koldarod,f18v,kold,,,2,f51v f52r
+ZL3b,first2,first4,P06,6573,odalydary,f23r,odal,,,7,f4r f13v f17v f54r f66v f87r f93r
+ZL3b,first2,first4,P09,6655,opchdard,f19r,opch,,,39,f2v f4v f6r f7r f7v f8v f9v f10r f10v f13r f15v f16r f19v f20v f21r f22r f23v f24r f25v f27v f28r f34v f38v f40r f45r f45v f46v f47v f48r f49r f50r f50v f51r f53v f54r f66v f93v f94r f94v
+ZL3b,first2,first4,P11,5879,chokam,f48v,chok,,,9,f2v f11r f14r f16v f17r f29r f35r f47r f56r
+ZL3b,first2,first4,P13,5877,chokaro,f40v,chok,,,9,f2v f11r f14r f16v f17r f29r f35r f47r f56r
+ZL3b,first2,first4,P18,5786,otoldy,f57r,otol,,,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+ZL3b,first2,first4,P22,5827,saloiinsheol,f35v,salo,,,1,f50r
+ZL3b,first2,first4,P23,5843,korainy,f87v,kora,,,0,
+ZL3b,first2,first4,P24,5843,korainy,f87r,kora,,,0,
+ZL3b,first2,first4,P25,6261,oaro,f51r,oaro,,,1,f5r
+ZL3b,first2,first4,P26,6293,tolsasy,f96v,tols,,,5,f6r f15r f44v f90v1 f93r
+ZL3b,first2,first4,P27,6311,otoldy,f44r,otol,1884,tshodpy.ora|y.koees.ypsholy.shy.otoloaiin,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+ZL3b,first2,first4,P28,6343,chor.olekor,f34v,chor,,,47,f2r f2v f3r f4r f4v f5v f6r f6v f8r f8v f9v f10r f13r f14v f15r f15v f16r f16v f17v f19r f20r f21r f23r f24r f25r f25v f27v f28r f28v f29v f30v f32r f35v f36v f37r f37v f38v f42v f44v f45r f45v f47v f49r f52v f56r f56v f90r1
+ZL3b,first2,first4,P29,6343,chor.olekor,f90v1,chor,,,47,f2r f2v f3r f4r f4v f5v f6r f6v f8r f8v f9v f10r f13r f14v f15r f15v f16r f16v f17v f19r f20r f21r f23r f24r f25r f25v f27v f28r f28v f29v f30v f32r f35v f36v f37r f37v f38v f42v f44v f45r f45v f47v f49r f52v f56r f56v f90r1
+ZL3b,first2,first4,P31,6379,sochorcfhy,f96v,soch,,,0,
+ZL3b,first2,first4,P32,6420,opchor,f13v,opch,,,39,f2v f4v f6r f7r f7v f8v f9v f10r f10v f13r f15v f16r f19v f20v f21r f22r f23v f24r f25v f27v f28r f34v f38v f40r f45r f45v f46v f47v f48r f49r f50r f50v f51r f53v f54r f66v f93v f94r f94v
+ZL3b,first2,first4,P33,6425,ykchochdy,f90v2,ykch,,,23,f7r f8v f11r f11v f13r f13v f16r f18r f19v f22v f25r f27v f28v f29r f34r f35v f39v f40r f42v f43v f44r f45v f46v
+ZL3b,first2,first4,P39,6595,sarol,f36r,saro,,,4,f20v f40r f55r f96v
+ZL3b,first2,last4,P05,6572,koldarod,f18v,arod,,,5,f18r f24r f43r f43v f55r
+ZL3b,first2,last4,P06,6573,odalydary,f23r,dary,,,4,f26v f29v f34r f52r
+ZL3b,first2,last4,P09,6655,opchdard,f19r,dard,,,0,
+ZL3b,first2,last4,P11,5879,chokam,f48v,okam,,,2,f50r f95r2
+ZL3b,first2,last4,P13,5877,chokaro,f40v,karo,,,7,f27v f39v f40r f50r f55r f94r f95r2
+ZL3b,first2,last4,P18,5786,otoldy,f57r,oldy,,,23,f4v f7v f9v f11v f13r f19r f20v f23r f25r f28r f30v f33r f34r f36r f37v f40v f44v f46v f47r f49r f50r f51v f52r
+ZL3b,first2,last4,P22,5827,saloiinsheol,f35v,heol,,,8,f4r f20v f24r f28r f44v f54r f56v f96r
+ZL3b,first2,last4,P23,5843,korainy,f87v,ainy,,,1,f2r
+ZL3b,first2,last4,P24,5843,korainy,f87r,ainy,,,1,f2r
+ZL3b,first2,last4,P25,6261,oaro,f51r,oaro,,,1,f5r
+ZL3b,first2,last4,P26,6293,tolsasy,f96v,sasy,,,0,
+ZL3b,first2,last4,P27,6311,otoldy,f44r,oldy,,,23,f4v f7v f9v f11v f13r f19r f20v f23r f25r f28r f30v f33r f34r f36r f37v f40v f44v f46v f47r f49r f50r f51v f52r
+ZL3b,first2,last4,P28,6343,chor.olekor,f34v,ekor,,,0,
+ZL3b,first2,last4,P29,6343,chor.olekor,f90v1,ekor,,,0,
+ZL3b,first2,last4,P31,6379,sochorcfhy,f96v,cfhy,,,3,f11r f52r f65v
+ZL3b,first2,last4,P32,6420,opchor,f13v,chor,,,47,f2r f2v f3r f4r f4v f5v f6r f6v f8r f8v f9v f10r f13r f14v f15r f15v f16r f16v f17v f19r f20r f21r f23r f24r f25r f25v f27v f28r f28v f29v f30v f32r f35v f36v f37r f37v f38v f42v f44v f45r f45v f47v f49r f52v f56r f56v f90r1
+ZL3b,first2,last4,P33,6425,ykchochdy,f90v2,chdy,,,21,f26v f33r f33v f34v f39r f39v f41v f43r f43v f46v f47r f48r f48v f50r f50v f55r f55v f95r1 f95r2 f95v2 f95v1
+ZL3b,first2,last4,P39,6595,sarol,f36r,arol,,,6,f5r f39v f46v f55r f90v1 f94r
+ZL3b,later,full,P05,6572,koldarod,f18v,koldarod,,,0,
+ZL3b,later,full,P06,6573,odalydary,f23r,odalydary,,,0,
+ZL3b,later,full,P09,6655,opchdard,f19r,opchdard,,,0,
+ZL3b,later,full,P11,5879,chokam,f48v,chokam,,,0,
+ZL3b,later,full,P13,5877,chokaro,f40v,chokaro,,,0,
+ZL3b,later,full,P18,5786,otoldy,f57r,otoldy,,,4,f22r f28r f48v f53v
+ZL3b,later,full,P22,5827,saloiinsheol,f35v,saloiinsheol,,,0,
+ZL3b,later,full,P23,5843,korainy,f87v,korainy,,,0,
+ZL3b,later,full,P24,5843,korainy,f87r,korainy,,,0,
+ZL3b,later,full,P25,6261,oaro,f51r,oaro,,,3,f3r f33v f55r
+ZL3b,later,full,P26,6293,tolsasy,f96v,tolsasy,,,0,
+ZL3b,later,full,P27,6311,otoldy,f44r,otoldy,,,4,f22r f28r f48v f53v
+ZL3b,later,full,P28,6343,chor.olekor,f34v,chorolekor,,,0,
+ZL3b,later,full,P29,6343,chor.olekor,f90v1,chorolekor,,,0,
+ZL3b,later,full,P31,6379,sochorcfhy,f96v,sochorcfhy,,,0,
+ZL3b,later,full,P32,6420,opchor,f13v,opchor,,,4,f3r f17r f36v f45r
+ZL3b,later,full,P33,6425,ykchochdy,f90v2,ykchochdy,,,0,
+ZL3b,later,full,P39,6595,sarol,f36r,sarol,,,1,f39v
+ZL3b,later,drop2,P05,6572,koldarod,f18v,koldar,783,ychol.dor.chod.qokol.daiin.qokol.dar.dy,2,f18v f43v
+ZL3b,later,drop2,P06,6573,odalydary,f23r,odalyda,,,2,f36r f56r
+ZL3b,later,drop2,P09,6655,opchdard,f19r,opchda,,,0,
+ZL3b,later,drop2,P11,5879,chokam,f48v,chok,,,58,f1v f2r f2v f4v f6r f7v f8r f8v f9r f14r f14v f15r f15v f16r f18r f19r f19v f20r f21r f22r f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+ZL3b,later,drop2,P13,5877,chokaro,f40v,choka,,,13,f2r f6r f8v f38v f42r f47r f49r f49v f51r f53r f56v f66v f93r
+ZL3b,later,drop2,P18,5786,otoldy,f57r,otol,,,46,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f56r f87v f93r
+ZL3b,later,drop2,P22,5827,saloiinsheol,f35v,saloiinshe,,,0,
+ZL3b,later,drop2,P23,5843,korainy,f87v,korai,,,5,f4r f9r f33r f43r f56v
+ZL3b,later,drop2,P24,5843,korainy,f87r,korai,,,5,f4r f9r f33r f43r f56v
+ZL3b,later,drop2,P25,6261,oaro,f51r,oa,2244,"oaiin.ckhol.yk|eol.otchey.cpheo,daiin.ykeoldy",51,f1v f3r f3v f4v f5r f6v f7r f8r f9r f13r f13v f16r f16v f17v f20r f20v f21r f23r f23v f24v f26r f29v f30v f31r f31v f32r f33v f35r f35v f38v f40r f41r f41v f42v f43v f44r f44v f45r f45v f49v f50v f51r f54r f54v f55r f55v f56r f87v f90v2 f93r f96r
+ZL3b,later,drop2,P26,6293,tolsasy,f96v,tolsa,,,0,
+ZL3b,later,drop2,P27,6311,otoldy,f44r,otol,1886,oair.ekokeey.kshotol.otal.daiin.ototaykal,46,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f56r f87v f93r
+ZL3b,later,drop2,P28,6343,chor.olekor,f34v,chorolek,,,0,
+ZL3b,later,drop2,P29,6343,chor.olekor,f90v1,chorolek,,,0,
+ZL3b,later,drop2,P31,6379,sochorcfhy,f96v,sochorcf,,,0,
+ZL3b,later,drop2,P32,6420,opchor,f13v,opch,,,26,f3r f8r f13r f16r f17r f17v f20r f22r f26v f30r f31v f36v f39r f43r f44r f44v f45r f46r f48r f49v f52r f57r f87v f94v f95r2 f96r
+ZL3b,later,drop2,P33,6425,ykchochdy,f90v2,ykchoch,,,0,
+ZL3b,later,drop2,P39,6595,sarol,f36r,sar,,,26,f18v f23v f24r f24v f26r f26v f33v f34r f35v f39v f40v f42v f43r f46r f46v f47v f51r f52v f54r f57r f87r f87v f90r1 f90r2 f93v f96v
+ZL3b,later,first4,P05,6572,koldarod,f18v,kold,783,ychol.dor.chod.qokol.daiin.qokol.dar.dy,28,f1v f3r f6v f7r f15r f17v f18v f20r f22r f22v f23r f23v f28r f35r f35v f36r f37r f37v f40r f41r f42v f43v f45r f53v f54r f54v f93v f95r1
+ZL3b,later,first4,P06,6573,odalydary,f23r,odal,974,"q|k.okaiin.chkchy,s|yteain.odal.chal,dy|dar.ykain",37,f3r f3v f4r f6v f14r f20r f23r f24v f34r f35r f36r f39r f39v f42v f45v f47v f48r f48v f49v f50r f51r f51v f52r f53v f54r f54v f56r f57r f66v f87r f87v f90v1 f93r f94r f95r2 f96r f96v
+ZL3b,later,first4,P09,6655,opchdard,f19r,opch,,,26,f3r f8r f13r f16r f17r f17v f20r f22r f26v f30r f31v f36v f39r f43r f44r f44v f45r f46r f48r f49v f52r f57r f87v f94v f95r2 f96r
+ZL3b,later,first4,P11,5879,chokam,f48v,chok,,,58,f1v f2r f2v f4v f6r f7v f8r f8v f9r f14r f14v f15r f15v f16r f18r f19r f19v f20r f21r f22r f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+ZL3b,later,first4,P13,5877,chokaro,f40v,chok,,,58,f1v f2r f2v f4v f6r f7v f8r f8v f9r f14r f14v f15r f15v f16r f18r f19r f19v f20r f21r f22r f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+ZL3b,later,first4,P18,5786,otoldy,f57r,otol,,,46,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f56r f87v f93r
+ZL3b,later,first4,P22,5827,saloiinsheol,f35v,salo,,,1,f95v2
+ZL3b,later,first4,P23,5843,korainy,f87v,kora,,,11,f4r f9r f19r f31v f33r f34r f40r f43r f49v f54r f56v
+ZL3b,later,first4,P24,5843,korainy,f87r,kora,,,11,f4r f9r f19r f31v f33r f34r f40r f43r f49v f54r f56v
+ZL3b,later,first4,P25,6261,oaro,f51r,oaro,,,3,f3r f33v f55r
+ZL3b,later,first4,P26,6293,tolsasy,f96v,tols,,,11,f20v f21r f28v f29v f31r f42r f47v f52v f90v2 f93r f96r
+ZL3b,later,first4,P27,6311,otoldy,f44r,otol,1886,oair.ekokeey.kshotol.otal.daiin.ototaykal,46,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f55r f56r f87v f93r
+ZL3b,later,first4,P28,6343,chor.olekor,f34v,chor,1446,ysheos.otar.ar.choraiin.cheky.olchdaiin.or.oldar.chdar.oka|,97,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25v f27r f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f56r f56v f66v f87r f87v f90r1 f90r2 f90v1 f93r f94v f95r1 f95r2 f96r f96v
+ZL3b,later,first4,P29,6343,chor.olekor,f90v1,chor,6006,daiin.okeeey.cheo.qotecheor.cthodaim.s|cheol.chor.okeam,97,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25v f27r f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f56r f56v f66v f87r f87v f90r1 f90r2 f90v1 f93r f94v f95r1 f95r2 f96r f96v
+ZL3b,later,first4,P31,6379,sochorcfhy,f96v,soch,,,4,f1v f43v f47r f90r1
+ZL3b,later,first4,P32,6420,opchor,f13v,opch,,,26,f3r f8r f13r f16r f17r f17v f20r f22r f26v f30r f31v f36v f39r f43r f44r f44v f45r f46r f48r f49v f52r f57r f87v f94v f95r2 f96r
+ZL3b,later,first4,P33,6425,ykchochdy,f90v2,ykch,,,66,f3v f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f16r f16v f17r f17v f18r f18v f19r f19v f20v f21v f22r f22v f23r f24v f27r f27v f28r f29r f31r f33r f34r f34v f37r f37v f39r f40v f41r f42v f44r f44v f45r f45v f47r f49r f49v f50r f50v f51r f52v f53r f53v f56r f56v f65v f66v f87r f93r f93v f95r1 f95v1
+ZL3b,later,first4,P39,6595,sarol,f36r,saro,,,4,f33v f39v f40v f96v
+ZL3b,later,last4,P05,6572,koldarod,f18v,arod,,,7,f4v f14v f35v f43v f48r f55r f95r2
+ZL3b,later,last4,P06,6573,odalydary,f23r,dary,974,"q|k.okaiin.chkchy,s|yteain.odal.chal,dy|dar.ykain",10,f9v f18r f23r f23v f32r f43v f45r f51v f55v f95r1
+ZL3b,later,last4,P09,6655,opchdard,f19r,dard,,,8,f14r f14v f18r f18v f22r f34r f46r f52v
+ZL3b,later,last4,P11,5879,chokam,f48v,okam,,,18,f6v f18v f24v f28r f31v f34v f39r f39v f40r f40v f43v f46r f48r f51r f52r f54v f57r f93v
+ZL3b,later,last4,P13,5877,chokaro,f40v,karo,1712,solaiin.okar.oly.chckhy,23,f16v f17v f23r f31v f33r f33v f34r f39v f40r f40v f46v f48v f50r f50v f54v f55r f55v f66v f94r f95r1 f95r2 f95v2 f95v1
+ZL3b,later,last4,P18,5786,otoldy,f57r,oldy,,,41,f2r f4r f7r f7v f8r f9r f9v f10v f11v f13r f13v f14r f17v f18r f19r f20r f22r f22v f23r f27r f28r f30v f33v f35r f36r f37r f38r f40r f44v f45r f45v f46r f48v f51r f52r f53v f54r f54v f55v f93v f95r1
+ZL3b,later,last4,P22,5827,saloiinsheol,f35v,heol,1497,ykol.cheol.okchy.tch,42,f1v f2v f3r f3v f6r f7v f17v f21r f24r f24v f27r f28v f29r f30r f30v f31r f31v f33v f34r f34v f35v f39r f41v f43r f44v f45r f45v f46r f49r f49v f51v f52v f54v f87r f87v f90r1 f90v2 f90v1 f93r f93v f95r2 f96r
+ZL3b,later,last4,P23,5843,korainy,f87v,ainy,5682,"san.ainy.keol,dair.old|ain.atolg",10,f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+ZL3b,later,last4,P24,5843,korainy,f87r,ainy,,,10,f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+ZL3b,later,last4,P25,6261,oaro,f51r,oaro,,,3,f3r f33v f55r
+ZL3b,later,last4,P26,6293,tolsasy,f96v,sasy,,,0,
+ZL3b,later,last4,P27,6311,otoldy,f44r,oldy,,,41,f2r f4r f7r f7v f8r f9r f9v f10v f11v f13r f13v f14r f17v f18r f19r f20r f22r f22v f23r f27r f28r f30v f33v f35r f36r f37r f38r f40r f44v f45r f45v f46r f48v f51r f52r f53v f54r f54v f55v f93v f95r1
+ZL3b,later,last4,P28,6343,chor.olekor,f34v,ekor,,,1,f17v
+ZL3b,later,last4,P29,6343,chor.olekor,f90v1,ekor,,,1,f17v
+ZL3b,later,last4,P31,6379,sochorcfhy,f96v,cfhy,,,7,f10r f22r f31v f32v f53r f57r f96r
+ZL3b,later,last4,P32,6420,opchor,f13v,chor,558,dain.okal.chy.qokchory|dchy.kok|daiin|shon,97,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25v f27r f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f56r f56v f66v f87r f87v f90r1 f90r2 f90v1 f93r f94v f95r1 f95r2 f96r f96v
+ZL3b,later,last4,P33,6425,ykchochdy,f90v2,chdy,,,37,f6v f9r f15r f24v f26r f26v f27v f33v f34r f34v f39r f39v f40r f40v f41r f43r f43v f45v f46r f46v f47r f47v f48v f50r f50v f53r f55r f55v f56r f57r f66v f94r f94v f95r1 f95r2 f95v2 f95v1
+ZL3b,later,last4,P39,6595,sarol,f36r,arol,,,19,f6r f17v f23r f23v f24v f33v f34r f39r f39v f40v f46r f50r f55v f87v f94r f95r1 f95r2 f95v2 f95v1
+IT2a,all,full,P05,4273,koldarod,f18v,koldarod,,,0,
+IT2a,all,full,P06,4274,odalydary,f23r,odalydary,,,0,
+IT2a,all,full,P09,4332,opchdard,f19r,opchdard,,,0,
+IT2a,all,full,P11,3822,chokam,f48v,chokam,,,2,f49v f52r
+IT2a,all,full,P13,3820,chokaro,f40v,chokaro,,,0,
+IT2a,all,full,P18,3757,otoldy,f57r,otoldy,,,6,f22r f28r f37v f44v f48v f53v
+IT2a,all,full,P22,3785,saloiin.sheol,f35v,saloiinsheol,,,0,
+IT2a,all,full,P23,3797,korain.y,f87v,korainy,,,0,
+IT2a,all,full,P24,3797,korain.y,f87r,korainy,,,0,
+IT2a,all,full,P25,4067,oaro,f51r,oaro,,,3,f3r f5r f33v
+IT2a,all,full,P26,4093,tolsasy,f96v,tolsasy,,,0,
+IT2a,all,full,P27,4102,otoldy,f44r,otoldy,,,6,f22r f28r f37v f44v f48v f53v
+IT2a,all,full,P28,4128,chor.olekor,f34v,chorolekor,,,0,
+IT2a,all,full,P29,4128,chor.olekor,f90v1,chorolekor,,,0,
+IT2a,all,full,P31,4147,sochorcfhy,f96v,sochorcfhy,,,0,
+IT2a,all,full,P32,4176,opchor,f13v,opchor,,,8,f2v f3r f13r f15v f17r f36v f45r f49r
+IT2a,all,full,P33,4179,ykchochdy,f90v2,ykchochdy,,,0,
+IT2a,all,full,P39,4289,sarol,f36r,sarol,,,2,f34r f39v
+IT2a,all,drop2,P05,4273,koldarod,f18v,koldar,468,ychol.dor.chod.qokol.daiin.qokol.dar.dy,2,f18v f43v
+IT2a,all,drop2,P06,4274,odalydary,f23r,odalyda,,,2,f36r f56r
+IT2a,all,drop2,P09,4332,opchdard,f19r,opchda,,,1,f66v
+IT2a,all,drop2,P11,3822,chokam,f48v,chok,,,62,f1v f2r f2v f4v f6r f7v f8r f8v f9r f11r f14r f14v f15r f15v f16r f16v f18r f19r f19v f20r f21r f22r f24v f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f52r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+IT2a,all,drop2,P13,3820,chokaro,f40v,choka,,,15,f2r f6r f8v f35r f38v f42r f47r f49r f49v f51r f52r f53r f56v f66v f93r
+IT2a,all,drop2,P18,3757,otoldy,f57r,otol,,,57,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f55v f56r f87v f90v1 f93r f95r2
+IT2a,all,drop2,P22,3785,saloiin.sheol,f35v,saloiinshe,,,0,
+IT2a,all,drop2,P23,3797,korain.y,f87v,korai,,,5,f4r f9r f33r f43r f56v
+IT2a,all,drop2,P24,3797,korain.y,f87r,korai,,,5,f4r f9r f33r f43r f56v
+IT2a,all,drop2,P25,4067,oaro,f51r,oa,1394,oaiin.ckhol.yk?eol.otchey.cpheodaiin.ykeoldy,63,f1v f3r f3v f4v f5r f6r f6v f7r f8r f9r f9v f11r f13r f13v f16r f16v f17v f18r f18v f20r f20v f21r f23r f23v f24v f26r f27r f29v f30v f31r f31v f32r f32v f33v f35r f35v f36v f38v f40r f41r f41v f42v f43v f44r f44v f45r f45v f49v f50v f51r f53r f54r f54v f55r f55v f56r f87r f87v f90v2 f93r f94r f96r f96v
+IT2a,all,drop2,P26,4093,tolsasy,f96v,tolsa,,,0,
+IT2a,all,drop2,P27,4102,otoldy,f44r,otol,1155,tshodpy.oracphy.koees.ypsholy.shy.otoloaiin,57,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f55v f56r f87v f90v1 f93r f95r2
+IT2a,all,drop2,P28,4128,chor.olekor,f34v,chorolek,,,0,
+IT2a,all,drop2,P29,4128,chor.olekor,f90v1,chorolek,,,0,
+IT2a,all,drop2,P31,4147,sochorcfhy,f96v,sochorcf,,,0,
+IT2a,all,drop2,P32,4176,opchor,f13v,opch,,,59,f2v f3r f4v f6r f7r f7v f8r f8v f9v f10r f10v f13r f15v f16r f17r f17v f19v f20r f20v f21r f22r f23v f24r f25v f26v f28r f30r f31v f34v f36v f38v f39r f39v f40r f43r f44r f44v f45r f45v f46r f46v f47v f48r f49r f49v f50r f50v f51r f52r f53v f54r f57r f66v f87v f93v f94r f94v f95r2 f96r
+IT2a,all,drop2,P33,4179,ykchochdy,f90v2,ykchoch,,,0,
+IT2a,all,drop2,P39,4289,sarol,f36r,sar,,,32,f6v f8v f9r f17v f18v f20v f23v f24r f26v f31v f33v f34r f35v f39v f40r f40v f42v f43r f46r f46v f47v f51r f52v f54r f54v f57r f66v f87v f90r1 f90r2 f93v f96v
+IT2a,all,first4,P05,4273,koldarod,f18v,kold,468,ychol.dor.chod.qokol.daiin.qokol.dar.dy,30,f1v f3r f6v f7r f15r f17v f18v f20r f22r f22v f23r f23v f28r f35r f35v f36r f37r f37v f40r f42v f43v f45r f51v f52r f53v f54r f54v f57r f93v f95r1
+IT2a,all,first4,P06,4274,odalydary,f23r,odal,590,qok.okaiin.chkchy.s|yteair.odal.chal.dy|dar.ykain,39,f3r f3v f4r f6v f13v f14r f17v f20r f23r f24v f34r f35r f36r f39r f39v f42v f45v f47v f48r f48v f49v f50r f51r f51v f52r f53v f54r f54v f56r f57r f66v f87r f87v f90v1 f93r f94r f95r2 f96r f96v
+IT2a,all,first4,P09,4332,opchdard,f19r,opch,,,59,f2v f3r f4v f6r f7r f7v f8r f8v f9v f10r f10v f13r f15v f16r f17r f17v f19v f20r f20v f21r f22r f23v f24r f25v f26v f28r f30r f31v f34v f36v f38v f39r f39v f40r f43r f44r f44v f45r f45v f46r f46v f47v f48r f49r f49v f50r f50v f51r f52r f53v f54r f57r f66v f87v f93v f94r f94v f95r2 f96r
+IT2a,all,first4,P11,3822,chokam,f48v,chok,,,62,f1v f2r f2v f4v f6r f7v f8r f8v f9r f11r f14r f14v f15r f15v f16r f16v f18r f19r f19v f20r f21r f22r f24v f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f52r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+IT2a,all,first4,P13,3820,chokaro,f40v,chok,,,62,f1v f2r f2v f4v f6r f7v f8r f8v f9r f11r f14r f14v f15r f15v f16r f16v f18r f19r f19v f20r f21r f22r f24v f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f52r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+IT2a,all,first4,P18,3757,otoldy,f57r,otol,,,57,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f55v f56r f87v f90v1 f93r f95r2
+IT2a,all,first4,P22,3785,saloiin.sheol,f35v,salo,,,3,f48r f50r f95v2
+IT2a,all,first4,P23,3797,korain.y,f87v,kora,,,12,f4r f9r f19r f25v f31v f33r f34r f43r f45v f49v f54r f56v
+IT2a,all,first4,P24,3797,korain.y,f87r,kora,,,12,f4r f9r f19r f25v f31v f33r f34r f43r f45v f49v f54r f56v
+IT2a,all,first4,P25,4067,oaro,f51r,oaro,,,3,f3r f5r f33v
+IT2a,all,first4,P26,4093,tolsasy,f96v,tols,,,15,f6r f15r f20v f21r f28v f29v f31r f42r f44v f47v f52v f90v2 f90v1 f93r f96r
+IT2a,all,first4,P27,4102,otoldy,f44r,otol,1155,tshodpy.oracphy.koees.ypsholy.shy.otoloaiin,57,f3r f4v f5r f5v f6r f8r f8v f9r f9v f10r f11r f13v f14r f16r f16v f19v f20r f20v f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f31v f32r f34r f36r f37r f37v f38v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f55v f56r f87v f90v1 f93r f95r2
+IT2a,all,first4,P28,4128,chor.olekor,f34v,chor,877,ysheos.otar.ar.choraiin.cheky.olchdaiin.or.oldar.chdar.okam,100,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25r f25v f27r f27v f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f38v f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f55r f56r f56v f66v f87r f87v f90r1 f90r2 f93r f94v f95r1 f95r2 f96r f96v
+IT2a,all,first4,P29,4128,chor.olekor,f90v1,chor,,,100,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25r f25v f27r f27v f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f38v f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f55r f56r f56v f66v f87r f87v f90r1 f90r2 f93r f94v f95r1 f95r2 f96r f96v
+IT2a,all,first4,P31,4147,sochorcfhy,f96v,soch,,,5,f1v f25v f43v f47r f90r1
+IT2a,all,first4,P32,4176,opchor,f13v,opch,,,59,f2v f3r f4v f6r f7r f7v f8r f8v f9v f10r f10v f13r f15v f16r f17r f17v f19v f20r f20v f21r f22r f23v f24r f25v f26v f28r f30r f31v f34v f36v f38v f39r f39v f40r f43r f44r f44v f45r f45v f46r f46v f47v f48r f49r f49v f50r f50v f51r f52r f53v f54r f57r f66v f87v f93v f94r f94v f95r2 f96r
+IT2a,all,first4,P33,4179,ykchochdy,f90v2,ykch,,,75,f3v f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f16r f16v f17r f17v f18r f18v f19r f19v f20v f21v f22r f22v f23r f24v f25r f27r f27v f28r f28v f29r f29v f31r f31v f34r f34v f35v f37r f37v f39r f39v f40r f40v f41r f42v f43v f44r f44v f45r f45v f46v f47r f49r f49v f50r f50v f51r f52v f53r f53v f55r f56r f56v f65v f66v f87r f93r f93v f95r1 f95v1
+IT2a,all,first4,P39,4289,sarol,f36r,saro,,,8,f6v f20v f33v f34r f39v f40r f40v f96v
+IT2a,all,last4,P05,4273,koldarod,f18v,arod,,,12,f4v f14v f18r f24r f35v f38r f43r f43v f48r f50v f55r f95r2
+IT2a,all,last4,P06,4274,odalydary,f23r,dary,590,qok.okaiin.chkchy.s|yteair.odal.chal.dy|dar.ykain,14,f9v f18r f23r f23v f26v f29v f32r f34r f43v f45r f48v f51v f55v f95r1
+IT2a,all,last4,P09,4332,opchdard,f19r,dard,,,7,f14r f14v f18r f18v f22r f34r f46r
+IT2a,all,last4,P11,3822,chokam,f48v,okam,,,20,f6v f18v f24v f28r f31v f34v f39r f40r f40v f43v f46r f48r f49v f50r f51r f52r f54v f57r f93v f95r2
+IT2a,all,last4,P13,3820,chokaro,f40v,karo,1045,solaiin.okar.oly.chckhy,26,f16v f17v f23r f27v f31v f33r f33v f34r f38r f39v f40r f40v f43r f46v f48v f50r f50v f54v f55r f55v f66v f94r f95r1 f95r2 f95v2 f95v1
+IT2a,all,last4,P18,3757,otoldy,f57r,oldy,,,55,f2r f4r f4v f7r f7v f8r f9r f9v f10v f11v f13r f14r f17v f18r f19r f20r f20v f22r f22v f23r f25r f27r f28r f30v f32v f33r f33v f34r f35r f36r f37r f37v f38r f40r f40v f43r f43v f44v f45r f45v f46r f46v f47r f48v f49r f50r f51r f51v f52r f53v f54r f54v f55v f93v f95r1
+IT2a,all,last4,P22,3785,saloiin.sheol,f35v,heol,912,ykol.cheol.okchy.tch,48,f1v f2v f3r f3v f4r f7v f17v f20v f21r f24r f24v f27r f28r f28v f29r f30r f30v f31r f31v f33v f34r f34v f35v f39r f41v f43r f44v f45r f45v f46r f49r f49v f51v f52v f54r f54v f55r f56v f87r f87v f90r1 f90v2 f90v1 f93r f93v f95r2 f96r f96v
+IT2a,all,last4,P23,3797,korain.y,f87v,ainy,3687,san.ainy.keol.dair.old|aiin.atolg,11,f2r f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+IT2a,all,last4,P24,3797,korain.y,f87r,ainy,,,11,f2r f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+IT2a,all,last4,P25,4067,oaro,f51r,oaro,,,3,f3r f5r f33v
+IT2a,all,last4,P26,4093,tolsasy,f96v,sasy,,,0,
+IT2a,all,last4,P27,4102,otoldy,f44r,oldy,,,55,f2r f4r f4v f7r f7v f8r f9r f9v f10v f11v f13r f14r f17v f18r f19r f20r f20v f22r f22v f23r f25r f27r f28r f30v f32v f33r f33v f34r f35r f36r f37r f37v f38r f40r f40v f43r f43v f44v f45r f45v f46r f46v f47r f48v f49r f50r f51r f51v f52r f53v f54r f54v f55v f93v f95r1
+IT2a,all,last4,P28,4128,chor.olekor,f34v,ekor,,,1,f17v
+IT2a,all,last4,P29,4128,chor.olekor,f90v1,ekor,,,1,f17v
+IT2a,all,last4,P31,4147,sochorcfhy,f96v,cfhy,,,10,f10r f11r f22r f31v f32v f52r f53r f57r f65v f96r
+IT2a,all,last4,P32,4176,opchor,f13v,chor,324,dain.okal.chy.qokchory|dchy.koky.daiin|shoin,100,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25r f25v f27r f27v f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f38v f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f55r f56r f56v f66v f87r f87v f90r1 f90r2 f93r f94v f95r1 f95r2 f96r f96v
+IT2a,all,last4,P33,4179,ykchochdy,f90v2,chdy,,,40,f6v f9r f15r f24v f26r f26v f27v f33r f33v f34r f34v f39r f39v f40r f40v f41r f41v f43r f43v f45v f46r f46v f47r f47v f48r f48v f50r f50v f53r f55r f55v f56r f57r f66v f94r f94v f95r1 f95r2 f95v2 f95v1
+IT2a,all,last4,P39,4289,sarol,f36r,arol,,,22,f5r f6r f17v f23r f23v f24v f34r f39r f39v f40v f46r f46v f50r f55r f55v f87v f90v1 f94r f95r1 f95r2 f95v2 f95v1
+IT2a,first2,full,P05,4273,koldarod,f18v,koldarod,,,0,
+IT2a,first2,full,P06,4274,odalydary,f23r,odalydary,,,0,
+IT2a,first2,full,P09,4332,opchdard,f19r,opchdard,,,0,
+IT2a,first2,full,P11,3822,chokam,f48v,chokam,,,0,
+IT2a,first2,full,P13,3820,chokaro,f40v,chokaro,,,0,
+IT2a,first2,full,P18,3757,otoldy,f57r,otoldy,,,2,f37v f44v
+IT2a,first2,full,P22,3785,saloiin.sheol,f35v,saloiinsheol,,,0,
+IT2a,first2,full,P23,3797,korain.y,f87v,korainy,,,0,
+IT2a,first2,full,P24,3797,korain.y,f87r,korainy,,,0,
+IT2a,first2,full,P25,4067,oaro,f51r,oaro,,,1,f5r
+IT2a,first2,full,P26,4093,tolsasy,f96v,tolsasy,,,0,
+IT2a,first2,full,P27,4102,otoldy,f44r,otoldy,,,2,f37v f44v
+IT2a,first2,full,P28,4128,chor.olekor,f34v,chorolekor,,,0,
+IT2a,first2,full,P29,4128,chor.olekor,f90v1,chorolekor,,,0,
+IT2a,first2,full,P31,4147,sochorcfhy,f96v,sochorcfhy,,,0,
+IT2a,first2,full,P32,4176,opchor,f13v,opchor,,,4,f2v f13r f15v f49r
+IT2a,first2,full,P33,4179,ykchochdy,f90v2,ykchochdy,,,0,
+IT2a,first2,full,P39,4289,sarol,f36r,sarol,,,0,
+IT2a,first2,drop2,P05,4273,koldarod,f18v,koldar,,,0,
+IT2a,first2,drop2,P06,4274,odalydary,f23r,odalyda,,,0,
+IT2a,first2,drop2,P09,4332,opchdard,f19r,opchda,,,1,f66v
+IT2a,first2,drop2,P11,3822,chokam,f48v,chok,,,8,f2v f11r f14r f16v f29r f35r f47r f56r
+IT2a,first2,drop2,P13,3820,chokaro,f40v,choka,,,1,f35r
+IT2a,first2,drop2,P18,3757,otoldy,f57r,otol,,,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+IT2a,first2,drop2,P22,3785,saloiin.sheol,f35v,saloiinshe,,,0,
+IT2a,first2,drop2,P23,3797,korain.y,f87v,korai,,,0,
+IT2a,first2,drop2,P24,3797,korain.y,f87r,korai,,,0,
+IT2a,first2,drop2,P25,4067,oaro,f51r,oa,,,22,f3v f5r f6r f6v f9v f11r f13v f18r f18v f23r f23v f27r f32v f35v f36v f41r f44r f55v f87r f93r f94r f96v
+IT2a,first2,drop2,P26,4093,tolsasy,f96v,tolsa,,,0,
+IT2a,first2,drop2,P27,4102,otoldy,f44r,otol,1155,tshodpy.oracphy.koees.ypsholy.shy.otoloaiin,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+IT2a,first2,drop2,P28,4128,chor.olekor,f34v,chorolek,,,0,
+IT2a,first2,drop2,P29,4128,chor.olekor,f90v1,chorolek,,,0,
+IT2a,first2,drop2,P31,4147,sochorcfhy,f96v,sochorcf,,,0,
+IT2a,first2,drop2,P32,4176,opchor,f13v,opch,,,38,f2v f4v f6r f7r f7v f8v f9v f10r f10v f13r f15v f16r f19v f20v f21r f22r f23v f24r f25v f28r f34v f38v f40r f45r f45v f46v f47v f48r f49r f50r f50v f51r f53v f54r f66v f93v f94r f94v
+IT2a,first2,drop2,P33,4179,ykchochdy,f90v2,ykchoch,,,0,
+IT2a,first2,drop2,P39,4289,sarol,f36r,sar,,,11,f6v f8v f9r f20v f26v f31v f40r f47v f54r f54v f96v
+IT2a,first2,first4,P05,4273,koldarod,f18v,kold,,,2,f51v f52r
+IT2a,first2,first4,P06,4274,odalydary,f23r,odal,,,7,f4r f13v f17v f54r f66v f87r f93r
+IT2a,first2,first4,P09,4332,opchdard,f19r,opch,,,38,f2v f4v f6r f7r f7v f8v f9v f10r f10v f13r f15v f16r f19v f20v f21r f22r f23v f24r f25v f28r f34v f38v f40r f45r f45v f46v f47v f48r f49r f50r f50v f51r f53v f54r f66v f93v f94r f94v
+IT2a,first2,first4,P11,3822,chokam,f48v,chok,,,8,f2v f11r f14r f16v f29r f35r f47r f56r
+IT2a,first2,first4,P13,3820,chokaro,f40v,chok,,,8,f2v f11r f14r f16v f29r f35r f47r f56r
+IT2a,first2,first4,P18,3757,otoldy,f57r,otol,,,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+IT2a,first2,first4,P22,3785,saloiin.sheol,f35v,salo,,,1,f50r
+IT2a,first2,first4,P23,3797,korain.y,f87v,kora,,,1,f45v
+IT2a,first2,first4,P24,3797,korain.y,f87r,kora,,,1,f45v
+IT2a,first2,first4,P25,4067,oaro,f51r,oaro,,,1,f5r
+IT2a,first2,first4,P26,4093,tolsasy,f96v,tols,,,5,f6r f15r f44v f90v1 f93r
+IT2a,first2,first4,P27,4102,otoldy,f44r,otol,1155,tshodpy.oracphy.koees.ypsholy.shy.otoloaiin,17,f5r f6r f8v f13v f20r f20v f23v f24v f31v f37v f38v f42v f44r f44v f55v f90v1 f93r
+IT2a,first2,first4,P28,4128,chor.olekor,f34v,chor,,,49,f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f8r f8v f9v f10r f13r f14v f15r f15v f16r f16v f17v f19r f20r f21r f23r f24r f25r f25v f27v f28r f28v f29v f30v f32r f35v f36v f37r f37v f38v f42v f44v f45v f47v f49r f52v f56r f56v f90r1 f90r2
+IT2a,first2,first4,P29,4128,chor.olekor,f90v1,chor,,,49,f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f8r f8v f9v f10r f13r f14v f15r f15v f16r f16v f17v f19r f20r f21r f23r f24r f25r f25v f27v f28r f28v f29v f30v f32r f35v f36v f37r f37v f38v f42v f44v f45v f47v f49r f52v f56r f56v f90r1 f90r2
+IT2a,first2,first4,P31,4147,sochorcfhy,f96v,soch,,,0,
+IT2a,first2,first4,P32,4176,opchor,f13v,opch,,,38,f2v f4v f6r f7r f7v f8v f9v f10r f10v f13r f15v f16r f19v f20v f21r f22r f23v f24r f25v f28r f34v f38v f40r f45r f45v f46v f47v f48r f49r f50r f50v f51r f53v f54r f66v f93v f94r f94v
+IT2a,first2,first4,P33,4179,ykchochdy,f90v2,ykch,,,25,f7r f8v f11r f11v f13r f13v f16r f18r f19v f22v f25r f27v f28v f29r f31v f34r f35v f39v f40r f42v f43v f44r f45v f46v f55r
+IT2a,first2,first4,P39,4289,sarol,f36r,saro,,,4,f6v f20v f40r f96v
+IT2a,first2,last4,P05,4273,koldarod,f18v,arod,,,5,f18r f24r f43r f43v f55r
+IT2a,first2,last4,P06,4274,odalydary,f23r,dary,,,3,f26v f29v f34r
+IT2a,first2,last4,P09,4332,opchdard,f19r,dard,,,0,
+IT2a,first2,last4,P11,3822,chokam,f48v,okam,,,2,f50r f95r2
+IT2a,first2,last4,P13,3820,chokaro,f40v,karo,,,7,f27v f39v f40r f50r f55r f94r f95r2
+IT2a,first2,last4,P18,3757,otoldy,f57r,oldy,,,25,f4v f7v f9v f11v f13r f19r f20v f23r f25r f28r f30v f32v f33r f34r f36r f37v f40v f43v f44v f46v f47r f49r f50r f51v f52r
+IT2a,first2,last4,P22,3785,saloiin.sheol,f35v,heol,,,8,f4r f20v f24r f28r f44v f54r f56v f96r
+IT2a,first2,last4,P23,3797,korain.y,f87v,ainy,,,1,f2r
+IT2a,first2,last4,P24,3797,korain.y,f87r,ainy,,,1,f2r
+IT2a,first2,last4,P25,4067,oaro,f51r,oaro,,,1,f5r
+IT2a,first2,last4,P26,4093,tolsasy,f96v,sasy,,,0,
+IT2a,first2,last4,P27,4102,otoldy,f44r,oldy,,,25,f4v f7v f9v f11v f13r f19r f20v f23r f25r f28r f30v f32v f33r f34r f36r f37v f40v f43v f44v f46v f47r f49r f50r f51v f52r
+IT2a,first2,last4,P28,4128,chor.olekor,f34v,ekor,,,0,
+IT2a,first2,last4,P29,4128,chor.olekor,f90v1,ekor,,,0,
+IT2a,first2,last4,P31,4147,sochorcfhy,f96v,cfhy,,,3,f11r f52r f65v
+IT2a,first2,last4,P32,4176,opchor,f13v,chor,,,49,f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f8r f8v f9v f10r f13r f14v f15r f15v f16r f16v f17v f19r f20r f21r f23r f24r f25r f25v f27v f28r f28v f29v f30v f32r f35v f36v f37r f37v f38v f42v f44v f45v f47v f49r f52v f56r f56v f90r1 f90r2
+IT2a,first2,last4,P33,4179,ykchochdy,f90v2,chdy,,,21,f26v f33r f33v f34v f39r f39v f41v f43r f43v f46v f47r f48r f48v f50r f50v f55r f55v f95r1 f95r2 f95v2 f95v1
+IT2a,first2,last4,P39,4289,sarol,f36r,arol,,,6,f5r f39v f46v f55r f90v1 f94r
+IT2a,later,full,P05,4273,koldarod,f18v,koldarod,,,0,
+IT2a,later,full,P06,4274,odalydary,f23r,odalydary,,,0,
+IT2a,later,full,P09,4332,opchdard,f19r,opchdard,,,0,
+IT2a,later,full,P11,3822,chokam,f48v,chokam,,,2,f49v f52r
+IT2a,later,full,P13,3820,chokaro,f40v,chokaro,,,0,
+IT2a,later,full,P18,3757,otoldy,f57r,otoldy,,,4,f22r f28r f48v f53v
+IT2a,later,full,P22,3785,saloiin.sheol,f35v,saloiinsheol,,,0,
+IT2a,later,full,P23,3797,korain.y,f87v,korainy,,,0,
+IT2a,later,full,P24,3797,korain.y,f87r,korainy,,,0,
+IT2a,later,full,P25,4067,oaro,f51r,oaro,,,2,f3r f33v
+IT2a,later,full,P26,4093,tolsasy,f96v,tolsasy,,,0,
+IT2a,later,full,P27,4102,otoldy,f44r,otoldy,,,4,f22r f28r f48v f53v
+IT2a,later,full,P28,4128,chor.olekor,f34v,chorolekor,,,0,
+IT2a,later,full,P29,4128,chor.olekor,f90v1,chorolekor,,,0,
+IT2a,later,full,P31,4147,sochorcfhy,f96v,sochorcfhy,,,0,
+IT2a,later,full,P32,4176,opchor,f13v,opchor,,,4,f3r f17r f36v f45r
+IT2a,later,full,P33,4179,ykchochdy,f90v2,ykchochdy,,,0,
+IT2a,later,full,P39,4289,sarol,f36r,sarol,,,2,f34r f39v
+IT2a,later,drop2,P05,4273,koldarod,f18v,koldar,468,ychol.dor.chod.qokol.daiin.qokol.dar.dy,2,f18v f43v
+IT2a,later,drop2,P06,4274,odalydary,f23r,odalyda,,,2,f36r f56r
+IT2a,later,drop2,P09,4332,opchdard,f19r,opchda,,,0,
+IT2a,later,drop2,P11,3822,chokam,f48v,chok,,,60,f1v f2r f2v f4v f6r f7v f8r f8v f9r f14r f14v f15r f15v f16r f18r f19r f19v f20r f21r f22r f24v f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f52r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+IT2a,later,drop2,P13,3820,chokaro,f40v,choka,,,14,f2r f6r f8v f38v f42r f47r f49r f49v f51r f52r f53r f56v f66v f93r
+IT2a,later,drop2,P18,3757,otoldy,f57r,otol,,,48,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f56r f87v f93r f95r2
+IT2a,later,drop2,P22,3785,saloiin.sheol,f35v,saloiinshe,,,0,
+IT2a,later,drop2,P23,3797,korain.y,f87v,korai,,,5,f4r f9r f33r f43r f56v
+IT2a,later,drop2,P24,3797,korain.y,f87r,korai,,,5,f4r f9r f33r f43r f56v
+IT2a,later,drop2,P25,4067,oaro,f51r,oa,1394,oaiin.ckhol.yk?eol.otchey.cpheodaiin.ykeoldy,52,f1v f3r f3v f4v f5r f6v f7r f8r f9r f13r f13v f16r f16v f17v f20r f20v f21r f23r f23v f24v f26r f29v f30v f31r f31v f32r f33v f35r f35v f38v f40r f41r f41v f42v f43v f44r f44v f45r f45v f49v f50v f51r f53r f54r f54v f55r f55v f56r f87v f90v2 f93r f96r
+IT2a,later,drop2,P26,4093,tolsasy,f96v,tolsa,,,0,
+IT2a,later,drop2,P27,4102,otoldy,f44r,otol,1157,oair.ekokeey.kshotol.otol.daiin.otota.ykal,48,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f56r f87v f93r f95r2
+IT2a,later,drop2,P28,4128,chor.olekor,f34v,chorolek,,,0,
+IT2a,later,drop2,P29,4128,chor.olekor,f90v1,chorolek,,,0,
+IT2a,later,drop2,P31,4147,sochorcfhy,f96v,sochorcf,,,0,
+IT2a,later,drop2,P32,4176,opchor,f13v,opch,,,28,f3r f8r f13r f16r f17r f17v f20r f21r f22r f26v f30r f31v f36v f39r f39v f43r f44r f44v f45r f46r f48r f49v f52r f57r f87v f94v f95r2 f96r
+IT2a,later,drop2,P33,4179,ykchochdy,f90v2,ykchoch,,,0,
+IT2a,later,drop2,P39,4289,sarol,f36r,sar,,,25,f17v f18v f23v f24r f26v f33v f34r f35v f39v f40v f42v f43r f46r f46v f47v f51r f52v f54r f57r f66v f87v f90r1 f90r2 f93v f96v
+IT2a,later,first4,P05,4273,koldarod,f18v,kold,468,ychol.dor.chod.qokol.daiin.qokol.dar.dy,28,f1v f3r f6v f7r f15r f17v f18v f20r f22r f22v f23r f23v f28r f35r f35v f36r f37r f37v f40r f42v f43v f45r f53v f54r f54v f57r f93v f95r1
+IT2a,later,first4,P06,4274,odalydary,f23r,odal,590,qok.okaiin.chkchy.s|yteair.odal.chal.dy|dar.ykain,37,f3r f3v f4r f6v f14r f20r f23r f24v f34r f35r f36r f39r f39v f42v f45v f47v f48r f48v f49v f50r f51r f51v f52r f53v f54r f54v f56r f57r f66v f87r f87v f90v1 f93r f94r f95r2 f96r f96v
+IT2a,later,first4,P09,4332,opchdard,f19r,opch,,,28,f3r f8r f13r f16r f17r f17v f20r f21r f22r f26v f30r f31v f36v f39r f39v f43r f44r f44v f45r f46r f48r f49v f52r f57r f87v f94v f95r2 f96r
+IT2a,later,first4,P11,3822,chokam,f48v,chok,,,60,f1v f2r f2v f4v f6r f7v f8r f8v f9r f14r f14v f15r f15v f16r f18r f19r f19v f20r f21r f22r f24v f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f52r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+IT2a,later,first4,P13,3820,chokaro,f40v,chok,,,60,f1v f2r f2v f4v f6r f7v f8r f8v f9r f14r f14v f15r f15v f16r f18r f19r f19v f20r f21r f22r f24v f25v f27v f28r f29r f29v f30r f30v f31v f32r f32v f35r f35v f38r f38v f42r f42v f43r f44r f44v f45v f46r f47r f47v f49r f49v f50v f51r f52r f53r f54r f56r f56v f65v f66v f87r f90r1 f93r f94r f96r
+IT2a,later,first4,P18,3757,otoldy,f57r,otol,,,48,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f56r f87v f93r f95r2
+IT2a,later,first4,P22,3785,saloiin.sheol,f35v,salo,,,2,f48r f95v2
+IT2a,later,first4,P23,3797,korain.y,f87v,kora,,,11,f4r f9r f19r f25v f31v f33r f34r f43r f49v f54r f56v
+IT2a,later,first4,P24,3797,korain.y,f87r,kora,,,11,f4r f9r f19r f25v f31v f33r f34r f43r f49v f54r f56v
+IT2a,later,first4,P25,4067,oaro,f51r,oaro,,,2,f3r f33v
+IT2a,later,first4,P26,4093,tolsasy,f96v,tols,,,11,f20v f21r f28v f29v f31r f42r f47v f52v f90v2 f93r f96r
+IT2a,later,first4,P27,4102,otoldy,f44r,otol,1157,oair.ekokeey.kshotol.otol.daiin.otota.ykal,48,f3r f4v f5v f8r f9r f9v f10r f11r f14r f16r f16v f19v f20r f21r f21v f22r f22v f23v f24v f28r f28v f29v f30v f32r f34r f36r f37r f37v f42r f42v f43r f44r f44v f45v f47v f48r f48v f49r f49v f51v f53r f53v f54r f55r f56r f87v f93r f95r2
+IT2a,later,first4,P28,4128,chor.olekor,f34v,chor,877,ysheos.otar.ar.choraiin.cheky.olchdaiin.or.oldar.chdar.okam,97,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25v f27r f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f55r f56r f56v f66v f87r f87v f90r1 f90r2 f93r f94v f95r1 f95r2 f96r f96v
+IT2a,later,first4,P29,4128,chor.olekor,f90v1,chor,,,97,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25v f27r f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f55r f56r f56v f66v f87r f87v f90r1 f90r2 f93r f94v f95r1 f95r2 f96r f96v
+IT2a,later,first4,P31,4147,sochorcfhy,f96v,soch,,,5,f1v f25v f43v f47r f90r1
+IT2a,later,first4,P32,4176,opchor,f13v,opch,,,28,f3r f8r f13r f16r f17r f17v f20r f21r f22r f26v f30r f31v f36v f39r f39v f43r f44r f44v f45r f46r f48r f49v f52r f57r f87v f94v f95r2 f96r
+IT2a,later,first4,P33,4179,ykchochdy,f90v2,ykch,,,66,f3v f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f16r f16v f17r f17v f18r f18v f19r f19v f20v f21v f22r f22v f23r f24v f27r f27v f28r f29r f29v f31r f34r f34v f37r f37v f39r f40v f41r f42v f44r f44v f45r f45v f47r f49r f49v f50r f50v f51r f52v f53r f53v f56r f56v f65v f66v f87r f93r f93v f95r1 f95v1
+IT2a,later,first4,P39,4289,sarol,f36r,saro,,,5,f33v f34r f39v f40v f96v
+IT2a,later,last4,P05,4273,koldarod,f18v,arod,,,9,f4v f14v f35v f38r f43v f48r f50v f55r f95r2
+IT2a,later,last4,P06,4274,odalydary,f23r,dary,590,qok.okaiin.chkchy.s|yteair.odal.chal.dy|dar.ykain,11,f9v f18r f23r f23v f32r f43v f45r f48v f51v f55v f95r1
+IT2a,later,last4,P09,4332,opchdard,f19r,dard,,,7,f14r f14v f18r f18v f22r f34r f46r
+IT2a,later,last4,P11,3822,chokam,f48v,okam,,,18,f6v f18v f24v f28r f31v f34v f39r f40r f40v f43v f46r f48r f49v f51r f52r f54v f57r f93v
+IT2a,later,last4,P13,3820,chokaro,f40v,karo,1045,solaiin.okar.oly.chckhy,25,f16v f17v f23r f31v f33r f33v f34r f38r f39v f40r f40v f43r f46v f48v f50r f50v f54v f55r f55v f66v f94r f95r1 f95r2 f95v2 f95v1
+IT2a,later,last4,P18,3757,otoldy,f57r,oldy,,,41,f2r f4r f7r f7v f8r f9r f9v f10v f11v f13r f14r f17v f18r f19r f20r f22r f22v f23r f27r f28r f30v f33v f35r f36r f37r f38r f40r f43r f44v f45r f45v f46r f48v f51r f52r f53v f54r f54v f55v f93v f95r1
+IT2a,later,last4,P22,3785,saloiin.sheol,f35v,heol,912,ykol.cheol.okchy.tch,44,f1v f2v f3r f3v f7v f17v f21r f24r f24v f27r f28v f29r f30r f30v f31r f31v f33v f34r f34v f35v f39r f41v f43r f44v f45r f45v f46r f49r f49v f51v f52v f54r f54v f55r f87r f87v f90r1 f90v2 f90v1 f93r f93v f95r2 f96r f96v
+IT2a,later,last4,P23,3797,korain.y,f87v,ainy,3687,san.ainy.keol.dair.old|aiin.atolg,10,f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+IT2a,later,last4,P24,3797,korain.y,f87r,ainy,,,10,f13v f16r f17r f23r f43r f45r f46r f55v f87v f95v2
+IT2a,later,last4,P25,4067,oaro,f51r,oaro,,,2,f3r f33v
+IT2a,later,last4,P26,4093,tolsasy,f96v,sasy,,,0,
+IT2a,later,last4,P27,4102,otoldy,f44r,oldy,,,41,f2r f4r f7r f7v f8r f9r f9v f10v f11v f13r f14r f17v f18r f19r f20r f22r f22v f23r f27r f28r f30v f33v f35r f36r f37r f38r f40r f43r f44v f45r f45v f46r f48v f51r f52r f53v f54r f54v f55v f93v f95r1
+IT2a,later,last4,P28,4128,chor.olekor,f34v,ekor,,,1,f17v
+IT2a,later,last4,P29,4128,chor.olekor,f90v1,ekor,,,1,f17v
+IT2a,later,last4,P31,4147,sochorcfhy,f96v,cfhy,,,7,f10r f22r f31v f32v f53r f57r f96r
+IT2a,later,last4,P32,4176,opchor,f13v,chor,324,dain.okal.chy.qokchory|dchy.koky.daiin|shoin,97,f1v f2r f2v f3r f3v f4r f4v f5v f6r f6v f7r f7v f8r f8v f9r f9v f10r f10v f11r f11v f13r f13v f14r f14v f15r f15v f16r f16v f17r f17v f18r f18v f19r f19v f20r f20v f21r f21v f22r f22v f23r f23v f24r f24v f25v f27r f28r f28v f29r f29v f30r f30v f32r f32v f33v f34r f34v f35r f35v f36r f36v f37r f37v f38r f39r f39v f42r f42v f43v f44r f44v f45r f45v f47r f47v f49r f49v f51v f52r f52v f53v f54r f54v f55r f56r f56v f66v f87r f87v f90r1 f90r2 f93r f94v f95r1 f95r2 f96r f96v
+IT2a,later,last4,P33,4179,ykchochdy,f90v2,chdy,,,37,f6v f9r f15r f24v f26r f26v f27v f33v f34r f34v f39r f39v f40r f40v f41r f43r f43v f45v f46r f46v f47r f47v f48v f50r f50v f53r f55r f55v f56r f57r f66v f94r f94v f95r1 f95r2 f95v2 f95v1
+IT2a,later,last4,P39,4289,sarol,f36r,arol,,,18,f6r f17v f23r f23v f24v f34r f39r f39v f40v f46r f50r f55v f87v f94r f95r1 f95r2 f95v2 f95v1

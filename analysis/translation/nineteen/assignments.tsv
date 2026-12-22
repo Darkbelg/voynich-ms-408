@@ -1,0 +1,673 @@
+edition	style	mode	unit	orientation	area	scope	names	score	passed	trials	ge	best
+book	strict	index	caption	Capricorn+	121	direct	2	0		2	2	0
+book	strict	index	caption	Capricorn+	121	broader	4	0		24	24	0
+book	strict	index	caption	Capricorn+	130	direct	2	0		2	2	0
+book	strict	index	caption	Capricorn+	130	broader	4	0		24	24	0
+book	strict	index	caption	Capricorn+	face	direct	4	0		24	24	1
+book	strict	index	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	strict	index	caption	Aquarius-	121	direct	2	0		2	2	0
+book	strict	index	caption	Aquarius-	121	broader	4	0		24	24	0
+book	strict	index	caption	Aquarius-	130	direct	2	0		2	2	0
+book	strict	index	caption	Aquarius-	130	broader	4	0		24	24	0
+book	strict	index	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	strict	index	caption	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	strict	index	caption	either	face	direct	4	1	Cancer	24	12	1
+book	strict	index	caption	either	face	broader	7	1	Cancer	5040	1920	2
+book	strict	index	panel	Capricorn+	121	direct	2	0		2	2	0
+book	strict	index	panel	Capricorn+	121	broader	4	0		24	24	0
+book	strict	index	panel	Capricorn+	130	direct	2	0		2	2	0
+book	strict	index	panel	Capricorn+	130	broader	4	0		24	24	0
+book	strict	index	panel	Capricorn+	face	direct	4	0		24	24	1
+book	strict	index	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	strict	index	panel	Aquarius-	121	direct	2	0		2	2	0
+book	strict	index	panel	Aquarius-	121	broader	4	0		24	24	0
+book	strict	index	panel	Aquarius-	130	direct	2	0		2	2	0
+book	strict	index	panel	Aquarius-	130	broader	4	0		24	24	0
+book	strict	index	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	strict	index	panel	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	strict	index	panel	either	face	direct	4	1	Cancer	24	12	1
+book	strict	index	panel	either	face	broader	7	1	Cancer	5040	1920	2
+book	strict	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+book	strict	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+book	strict	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+book	strict	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+book	strict	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+book	strict	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+book	strict	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+book	strict	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+book	strict	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+book	strict	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+book	strict	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+book	strict	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+book	strict	trial	caption	either	face	direct	4	0		24	24	0
+book	strict	trial	caption	either	face	broader	7	0		5040	5040	1
+book	strict	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+book	strict	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+book	strict	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+book	strict	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+book	strict	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+book	strict	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+book	strict	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+book	strict	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+book	strict	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+book	strict	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+book	strict	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+book	strict	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+book	strict	trial	panel	either	face	direct	4	0		24	24	0
+book	strict	trial	panel	either	face	broader	7	0		5040	5040	1
+book	strict	window	caption	Capricorn+	121	direct	2	0		2	2	0
+book	strict	window	caption	Capricorn+	121	broader	4	0		24	24	0
+book	strict	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	strict	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+book	strict	window	caption	Capricorn+	face	direct	4	0		24	24	1
+book	strict	window	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	strict	window	caption	Aquarius-	121	direct	2	0		2	2	0
+book	strict	window	caption	Aquarius-	121	broader	4	0		24	24	0
+book	strict	window	caption	Aquarius-	130	direct	2	0		2	2	0
+book	strict	window	caption	Aquarius-	130	broader	4	0		24	24	0
+book	strict	window	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	strict	window	caption	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	strict	window	caption	either	face	direct	4	1	Cancer	24	12	1
+book	strict	window	caption	either	face	broader	7	1	Cancer	5040	3120	2
+book	strict	window	panel	Capricorn+	121	direct	2	0		2	2	0
+book	strict	window	panel	Capricorn+	121	broader	4	0		24	24	0
+book	strict	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	strict	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+book	strict	window	panel	Capricorn+	face	direct	4	0		24	24	1
+book	strict	window	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	strict	window	panel	Aquarius-	121	direct	2	0		2	2	0
+book	strict	window	panel	Aquarius-	121	broader	4	0		24	24	0
+book	strict	window	panel	Aquarius-	130	direct	2	0		2	2	0
+book	strict	window	panel	Aquarius-	130	broader	4	0		24	24	0
+book	strict	window	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	strict	window	panel	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	strict	window	panel	either	face	direct	4	1	Cancer	24	12	1
+book	strict	window	panel	either	face	broader	7	1	Cancer	5040	3120	2
+review	strict	index	caption	Capricorn+	121	direct	2	0		2	2	0
+review	strict	index	caption	Capricorn+	121	broader	4	0		24	24	0
+review	strict	index	caption	Capricorn+	130	direct	2	0		2	2	0
+review	strict	index	caption	Capricorn+	130	broader	4	0		24	24	0
+review	strict	index	caption	Capricorn+	face	direct	4	0		24	24	0
+review	strict	index	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	strict	index	caption	Aquarius-	121	direct	2	0		2	2	0
+review	strict	index	caption	Aquarius-	121	broader	4	0		24	24	0
+review	strict	index	caption	Aquarius-	130	direct	2	0		2	2	0
+review	strict	index	caption	Aquarius-	130	broader	4	0		24	24	0
+review	strict	index	caption	Aquarius-	face	direct	4	0		24	24	0
+review	strict	index	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	strict	index	caption	either	face	direct	4	0		24	24	0
+review	strict	index	caption	either	face	broader	7	0		5040	5040	1
+review	strict	index	panel	Capricorn+	121	direct	2	0		2	2	0
+review	strict	index	panel	Capricorn+	121	broader	4	0		24	24	0
+review	strict	index	panel	Capricorn+	130	direct	2	0		2	2	0
+review	strict	index	panel	Capricorn+	130	broader	4	0		24	24	0
+review	strict	index	panel	Capricorn+	face	direct	4	0		24	24	0
+review	strict	index	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	strict	index	panel	Aquarius-	121	direct	2	0		2	2	0
+review	strict	index	panel	Aquarius-	121	broader	4	0		24	24	0
+review	strict	index	panel	Aquarius-	130	direct	2	0		2	2	0
+review	strict	index	panel	Aquarius-	130	broader	4	0		24	24	0
+review	strict	index	panel	Aquarius-	face	direct	4	0		24	24	0
+review	strict	index	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	strict	index	panel	either	face	direct	4	0		24	24	0
+review	strict	index	panel	either	face	broader	7	0		5040	5040	1
+review	strict	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+review	strict	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+review	strict	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+review	strict	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+review	strict	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+review	strict	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	strict	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+review	strict	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+review	strict	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+review	strict	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+review	strict	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+review	strict	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	strict	trial	caption	either	face	direct	4	0		24	24	0
+review	strict	trial	caption	either	face	broader	7	0		5040	5040	1
+review	strict	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+review	strict	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+review	strict	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+review	strict	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+review	strict	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+review	strict	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	strict	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+review	strict	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+review	strict	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+review	strict	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+review	strict	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+review	strict	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	strict	trial	panel	either	face	direct	4	0		24	24	0
+review	strict	trial	panel	either	face	broader	7	0		5040	5040	1
+review	strict	window	caption	Capricorn+	121	direct	2	0		2	2	0
+review	strict	window	caption	Capricorn+	121	broader	4	0		24	24	0
+review	strict	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	strict	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+review	strict	window	caption	Capricorn+	face	direct	4	0		24	24	0
+review	strict	window	caption	Capricorn+	face	broader	7	1	Sagittarius	5040	1320	2
+review	strict	window	caption	Aquarius-	121	direct	2	0		2	2	0
+review	strict	window	caption	Aquarius-	121	broader	4	0		24	24	0
+review	strict	window	caption	Aquarius-	130	direct	2	0		2	2	0
+review	strict	window	caption	Aquarius-	130	broader	4	0		24	24	0
+review	strict	window	caption	Aquarius-	face	direct	4	0		24	24	0
+review	strict	window	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	strict	window	caption	either	face	direct	4	0		24	24	0
+review	strict	window	caption	either	face	broader	7	1	Sagittarius	5040	1320	2
+review	strict	window	panel	Capricorn+	121	direct	2	0		2	2	0
+review	strict	window	panel	Capricorn+	121	broader	4	0		24	24	0
+review	strict	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	strict	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+review	strict	window	panel	Capricorn+	face	direct	4	0		24	24	0
+review	strict	window	panel	Capricorn+	face	broader	7	1	Sagittarius	5040	1920	2
+review	strict	window	panel	Aquarius-	121	direct	2	0		2	2	0
+review	strict	window	panel	Aquarius-	121	broader	4	0		24	24	0
+review	strict	window	panel	Aquarius-	130	direct	2	0		2	2	0
+review	strict	window	panel	Aquarius-	130	broader	4	0		24	24	0
+review	strict	window	panel	Aquarius-	face	direct	4	0		24	24	0
+review	strict	window	panel	Aquarius-	face	broader	7	0		5040	5040	1
+review	strict	window	panel	either	face	direct	4	0		24	24	0
+review	strict	window	panel	either	face	broader	7	1	Sagittarius	5040	2424	3
+book	tips	index	caption	Capricorn+	121	direct	2	0		2	2	0
+book	tips	index	caption	Capricorn+	121	broader	4	0		24	24	0
+book	tips	index	caption	Capricorn+	130	direct	2	0		2	2	0
+book	tips	index	caption	Capricorn+	130	broader	4	0		24	24	0
+book	tips	index	caption	Capricorn+	face	direct	4	0		24	24	1
+book	tips	index	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	tips	index	caption	Aquarius-	121	direct	2	0		2	2	0
+book	tips	index	caption	Aquarius-	121	broader	4	0		24	24	0
+book	tips	index	caption	Aquarius-	130	direct	2	0		2	2	0
+book	tips	index	caption	Aquarius-	130	broader	4	0		24	24	0
+book	tips	index	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	tips	index	caption	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	tips	index	caption	either	face	direct	4	1	Cancer	24	12	1
+book	tips	index	caption	either	face	broader	7	1	Cancer	5040	1920	2
+book	tips	index	panel	Capricorn+	121	direct	2	0		2	2	0
+book	tips	index	panel	Capricorn+	121	broader	4	0		24	24	0
+book	tips	index	panel	Capricorn+	130	direct	2	0		2	2	0
+book	tips	index	panel	Capricorn+	130	broader	4	0		24	24	0
+book	tips	index	panel	Capricorn+	face	direct	4	0		24	24	1
+book	tips	index	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	tips	index	panel	Aquarius-	121	direct	2	0		2	2	0
+book	tips	index	panel	Aquarius-	121	broader	4	0		24	24	0
+book	tips	index	panel	Aquarius-	130	direct	2	0		2	2	0
+book	tips	index	panel	Aquarius-	130	broader	4	0		24	24	0
+book	tips	index	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	tips	index	panel	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	tips	index	panel	either	face	direct	4	1	Cancer	24	12	1
+book	tips	index	panel	either	face	broader	7	1	Cancer	5040	1920	2
+book	tips	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+book	tips	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+book	tips	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+book	tips	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+book	tips	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+book	tips	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+book	tips	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+book	tips	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+book	tips	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+book	tips	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+book	tips	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+book	tips	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+book	tips	trial	caption	either	face	direct	4	0		24	24	0
+book	tips	trial	caption	either	face	broader	7	0		5040	5040	1
+book	tips	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+book	tips	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+book	tips	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+book	tips	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+book	tips	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+book	tips	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+book	tips	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+book	tips	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+book	tips	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+book	tips	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+book	tips	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+book	tips	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+book	tips	trial	panel	either	face	direct	4	0		24	24	0
+book	tips	trial	panel	either	face	broader	7	0		5040	5040	1
+book	tips	window	caption	Capricorn+	121	direct	2	0		2	2	0
+book	tips	window	caption	Capricorn+	121	broader	4	0		24	24	0
+book	tips	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	tips	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+book	tips	window	caption	Capricorn+	face	direct	4	0		24	24	1
+book	tips	window	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	tips	window	caption	Aquarius-	121	direct	2	0		2	2	0
+book	tips	window	caption	Aquarius-	121	broader	4	0		24	24	0
+book	tips	window	caption	Aquarius-	130	direct	2	0		2	2	0
+book	tips	window	caption	Aquarius-	130	broader	4	0		24	24	0
+book	tips	window	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	tips	window	caption	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	tips	window	caption	either	face	direct	4	1	Cancer	24	12	1
+book	tips	window	caption	either	face	broader	7	1	Cancer	5040	3120	2
+book	tips	window	panel	Capricorn+	121	direct	2	0		2	2	0
+book	tips	window	panel	Capricorn+	121	broader	4	0		24	24	0
+book	tips	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	tips	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+book	tips	window	panel	Capricorn+	face	direct	4	0		24	24	1
+book	tips	window	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	tips	window	panel	Aquarius-	121	direct	2	0		2	2	0
+book	tips	window	panel	Aquarius-	121	broader	4	0		24	24	0
+book	tips	window	panel	Aquarius-	130	direct	2	0		2	2	0
+book	tips	window	panel	Aquarius-	130	broader	4	0		24	24	0
+book	tips	window	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	tips	window	panel	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	tips	window	panel	either	face	direct	4	1	Cancer	24	12	1
+book	tips	window	panel	either	face	broader	7	1	Cancer	5040	3120	2
+review	tips	index	caption	Capricorn+	121	direct	2	0		2	2	0
+review	tips	index	caption	Capricorn+	121	broader	4	0		24	24	0
+review	tips	index	caption	Capricorn+	130	direct	2	0		2	2	0
+review	tips	index	caption	Capricorn+	130	broader	4	0		24	24	0
+review	tips	index	caption	Capricorn+	face	direct	4	0		24	24	0
+review	tips	index	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	tips	index	caption	Aquarius-	121	direct	2	0		2	2	0
+review	tips	index	caption	Aquarius-	121	broader	4	0		24	24	0
+review	tips	index	caption	Aquarius-	130	direct	2	0		2	2	0
+review	tips	index	caption	Aquarius-	130	broader	4	0		24	24	0
+review	tips	index	caption	Aquarius-	face	direct	4	0		24	24	0
+review	tips	index	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	tips	index	caption	either	face	direct	4	0		24	24	0
+review	tips	index	caption	either	face	broader	7	0		5040	5040	1
+review	tips	index	panel	Capricorn+	121	direct	2	0		2	2	0
+review	tips	index	panel	Capricorn+	121	broader	4	0		24	24	0
+review	tips	index	panel	Capricorn+	130	direct	2	0		2	2	0
+review	tips	index	panel	Capricorn+	130	broader	4	0		24	24	0
+review	tips	index	panel	Capricorn+	face	direct	4	0		24	24	0
+review	tips	index	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	tips	index	panel	Aquarius-	121	direct	2	0		2	2	0
+review	tips	index	panel	Aquarius-	121	broader	4	0		24	24	0
+review	tips	index	panel	Aquarius-	130	direct	2	0		2	2	0
+review	tips	index	panel	Aquarius-	130	broader	4	0		24	24	0
+review	tips	index	panel	Aquarius-	face	direct	4	0		24	24	0
+review	tips	index	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	tips	index	panel	either	face	direct	4	0		24	24	0
+review	tips	index	panel	either	face	broader	7	0		5040	5040	1
+review	tips	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+review	tips	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+review	tips	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+review	tips	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+review	tips	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+review	tips	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	tips	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+review	tips	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+review	tips	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+review	tips	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+review	tips	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+review	tips	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	tips	trial	caption	either	face	direct	4	0		24	24	0
+review	tips	trial	caption	either	face	broader	7	0		5040	5040	1
+review	tips	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+review	tips	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+review	tips	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+review	tips	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+review	tips	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+review	tips	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	tips	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+review	tips	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+review	tips	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+review	tips	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+review	tips	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+review	tips	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	tips	trial	panel	either	face	direct	4	0		24	24	0
+review	tips	trial	panel	either	face	broader	7	0		5040	5040	1
+review	tips	window	caption	Capricorn+	121	direct	2	0		2	2	0
+review	tips	window	caption	Capricorn+	121	broader	4	0		24	24	0
+review	tips	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	tips	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+review	tips	window	caption	Capricorn+	face	direct	4	0		24	24	0
+review	tips	window	caption	Capricorn+	face	broader	7	1	Sagittarius	5040	1320	2
+review	tips	window	caption	Aquarius-	121	direct	2	0		2	2	0
+review	tips	window	caption	Aquarius-	121	broader	4	0		24	24	0
+review	tips	window	caption	Aquarius-	130	direct	2	0		2	2	0
+review	tips	window	caption	Aquarius-	130	broader	4	0		24	24	0
+review	tips	window	caption	Aquarius-	face	direct	4	0		24	24	0
+review	tips	window	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	tips	window	caption	either	face	direct	4	0		24	24	0
+review	tips	window	caption	either	face	broader	7	1	Sagittarius	5040	1320	2
+review	tips	window	panel	Capricorn+	121	direct	2	0		2	2	0
+review	tips	window	panel	Capricorn+	121	broader	4	0		24	24	0
+review	tips	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	tips	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+review	tips	window	panel	Capricorn+	face	direct	4	0		24	24	0
+review	tips	window	panel	Capricorn+	face	broader	7	1	Sagittarius	5040	1920	2
+review	tips	window	panel	Aquarius-	121	direct	2	0		2	2	0
+review	tips	window	panel	Aquarius-	121	broader	4	0		24	24	0
+review	tips	window	panel	Aquarius-	130	direct	2	0		2	2	0
+review	tips	window	panel	Aquarius-	130	broader	4	0		24	24	0
+review	tips	window	panel	Aquarius-	face	direct	4	0		24	24	0
+review	tips	window	panel	Aquarius-	face	broader	7	0		5040	5040	1
+review	tips	window	panel	either	face	direct	4	0		24	24	0
+review	tips	window	panel	either	face	broader	7	1	Sagittarius	5040	2424	3
+book	pooled	index	caption	Capricorn+	121	direct	2	0		2	2	0
+book	pooled	index	caption	Capricorn+	121	broader	4	0		24	24	0
+book	pooled	index	caption	Capricorn+	130	direct	2	0		2	2	0
+book	pooled	index	caption	Capricorn+	130	broader	4	0		24	24	0
+book	pooled	index	caption	Capricorn+	face	direct	4	0		24	24	1
+book	pooled	index	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	pooled	index	caption	Aquarius-	121	direct	2	0		2	2	0
+book	pooled	index	caption	Aquarius-	121	broader	4	0		24	24	0
+book	pooled	index	caption	Aquarius-	130	direct	2	0		2	2	0
+book	pooled	index	caption	Aquarius-	130	broader	4	0		24	24	0
+book	pooled	index	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	pooled	index	caption	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	pooled	index	caption	either	face	direct	4	1	Cancer	24	12	1
+book	pooled	index	caption	either	face	broader	7	1	Cancer	5040	1920	2
+book	pooled	index	panel	Capricorn+	121	direct	2	0		2	2	0
+book	pooled	index	panel	Capricorn+	121	broader	4	0		24	24	0
+book	pooled	index	panel	Capricorn+	130	direct	2	0		2	2	0
+book	pooled	index	panel	Capricorn+	130	broader	4	0		24	24	0
+book	pooled	index	panel	Capricorn+	face	direct	4	0		24	24	1
+book	pooled	index	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	pooled	index	panel	Aquarius-	121	direct	2	0		2	2	0
+book	pooled	index	panel	Aquarius-	121	broader	4	0		24	24	0
+book	pooled	index	panel	Aquarius-	130	direct	2	0		2	2	0
+book	pooled	index	panel	Aquarius-	130	broader	4	0		24	24	0
+book	pooled	index	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	pooled	index	panel	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	pooled	index	panel	either	face	direct	4	1	Cancer	24	12	1
+book	pooled	index	panel	either	face	broader	7	1	Cancer	5040	1920	2
+book	pooled	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+book	pooled	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+book	pooled	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+book	pooled	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+book	pooled	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+book	pooled	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+book	pooled	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+book	pooled	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+book	pooled	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+book	pooled	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+book	pooled	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+book	pooled	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+book	pooled	trial	caption	either	face	direct	4	0		24	24	0
+book	pooled	trial	caption	either	face	broader	7	0		5040	5040	1
+book	pooled	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+book	pooled	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+book	pooled	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+book	pooled	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+book	pooled	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+book	pooled	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+book	pooled	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+book	pooled	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+book	pooled	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+book	pooled	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+book	pooled	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+book	pooled	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+book	pooled	trial	panel	either	face	direct	4	0		24	24	0
+book	pooled	trial	panel	either	face	broader	7	0		5040	5040	1
+book	pooled	window	caption	Capricorn+	121	direct	2	0		2	2	0
+book	pooled	window	caption	Capricorn+	121	broader	4	0		24	24	0
+book	pooled	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	pooled	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+book	pooled	window	caption	Capricorn+	face	direct	4	0		24	24	1
+book	pooled	window	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	pooled	window	caption	Aquarius-	121	direct	2	0		2	2	0
+book	pooled	window	caption	Aquarius-	121	broader	4	0		24	24	0
+book	pooled	window	caption	Aquarius-	130	direct	2	0		2	2	0
+book	pooled	window	caption	Aquarius-	130	broader	4	0		24	24	0
+book	pooled	window	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	pooled	window	caption	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	pooled	window	caption	either	face	direct	4	1	Cancer	24	12	1
+book	pooled	window	caption	either	face	broader	7	1	Cancer	5040	3120	2
+book	pooled	window	panel	Capricorn+	121	direct	2	0		2	2	0
+book	pooled	window	panel	Capricorn+	121	broader	4	0		24	24	0
+book	pooled	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	pooled	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+book	pooled	window	panel	Capricorn+	face	direct	4	0		24	24	1
+book	pooled	window	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	pooled	window	panel	Aquarius-	121	direct	2	0		2	2	0
+book	pooled	window	panel	Aquarius-	121	broader	4	0		24	24	0
+book	pooled	window	panel	Aquarius-	130	direct	2	0		2	2	0
+book	pooled	window	panel	Aquarius-	130	broader	4	0		24	24	0
+book	pooled	window	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	pooled	window	panel	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	pooled	window	panel	either	face	direct	4	1	Cancer	24	12	1
+book	pooled	window	panel	either	face	broader	7	1	Cancer	5040	3120	2
+review	pooled	index	caption	Capricorn+	121	direct	2	0		2	2	0
+review	pooled	index	caption	Capricorn+	121	broader	4	0		24	24	0
+review	pooled	index	caption	Capricorn+	130	direct	2	0		2	2	0
+review	pooled	index	caption	Capricorn+	130	broader	4	0		24	24	0
+review	pooled	index	caption	Capricorn+	face	direct	4	0		24	24	0
+review	pooled	index	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	pooled	index	caption	Aquarius-	121	direct	2	0		2	2	0
+review	pooled	index	caption	Aquarius-	121	broader	4	0		24	24	0
+review	pooled	index	caption	Aquarius-	130	direct	2	0		2	2	0
+review	pooled	index	caption	Aquarius-	130	broader	4	0		24	24	0
+review	pooled	index	caption	Aquarius-	face	direct	4	0		24	24	0
+review	pooled	index	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	pooled	index	caption	either	face	direct	4	0		24	24	0
+review	pooled	index	caption	either	face	broader	7	0		5040	5040	1
+review	pooled	index	panel	Capricorn+	121	direct	2	0		2	2	0
+review	pooled	index	panel	Capricorn+	121	broader	4	0		24	24	0
+review	pooled	index	panel	Capricorn+	130	direct	2	0		2	2	0
+review	pooled	index	panel	Capricorn+	130	broader	4	0		24	24	0
+review	pooled	index	panel	Capricorn+	face	direct	4	0		24	24	0
+review	pooled	index	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	pooled	index	panel	Aquarius-	121	direct	2	0		2	2	0
+review	pooled	index	panel	Aquarius-	121	broader	4	0		24	24	0
+review	pooled	index	panel	Aquarius-	130	direct	2	0		2	2	0
+review	pooled	index	panel	Aquarius-	130	broader	4	0		24	24	0
+review	pooled	index	panel	Aquarius-	face	direct	4	0		24	24	0
+review	pooled	index	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	pooled	index	panel	either	face	direct	4	0		24	24	0
+review	pooled	index	panel	either	face	broader	7	0		5040	5040	1
+review	pooled	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+review	pooled	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+review	pooled	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+review	pooled	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+review	pooled	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+review	pooled	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	pooled	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+review	pooled	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+review	pooled	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+review	pooled	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+review	pooled	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+review	pooled	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	pooled	trial	caption	either	face	direct	4	0		24	24	0
+review	pooled	trial	caption	either	face	broader	7	0		5040	5040	1
+review	pooled	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+review	pooled	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+review	pooled	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+review	pooled	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+review	pooled	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+review	pooled	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	pooled	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+review	pooled	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+review	pooled	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+review	pooled	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+review	pooled	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+review	pooled	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	pooled	trial	panel	either	face	direct	4	0		24	24	0
+review	pooled	trial	panel	either	face	broader	7	0		5040	5040	1
+review	pooled	window	caption	Capricorn+	121	direct	2	0		2	2	0
+review	pooled	window	caption	Capricorn+	121	broader	4	0		24	24	0
+review	pooled	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	pooled	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+review	pooled	window	caption	Capricorn+	face	direct	4	0		24	24	0
+review	pooled	window	caption	Capricorn+	face	broader	7	1	Sagittarius	5040	1320	2
+review	pooled	window	caption	Aquarius-	121	direct	2	0		2	2	0
+review	pooled	window	caption	Aquarius-	121	broader	4	0		24	24	0
+review	pooled	window	caption	Aquarius-	130	direct	2	0		2	2	0
+review	pooled	window	caption	Aquarius-	130	broader	4	0		24	24	0
+review	pooled	window	caption	Aquarius-	face	direct	4	0		24	24	0
+review	pooled	window	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	pooled	window	caption	either	face	direct	4	0		24	24	0
+review	pooled	window	caption	either	face	broader	7	1	Sagittarius	5040	1320	2
+review	pooled	window	panel	Capricorn+	121	direct	2	0		2	2	0
+review	pooled	window	panel	Capricorn+	121	broader	4	0		24	24	0
+review	pooled	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	pooled	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+review	pooled	window	panel	Capricorn+	face	direct	4	0		24	24	0
+review	pooled	window	panel	Capricorn+	face	broader	7	1	Sagittarius	5040	1920	2
+review	pooled	window	panel	Aquarius-	121	direct	2	0		2	2	0
+review	pooled	window	panel	Aquarius-	121	broader	4	0		24	24	0
+review	pooled	window	panel	Aquarius-	130	direct	2	0		2	2	0
+review	pooled	window	panel	Aquarius-	130	broader	4	0		24	24	0
+review	pooled	window	panel	Aquarius-	face	direct	4	0		24	24	0
+review	pooled	window	panel	Aquarius-	face	broader	7	0		5040	5040	1
+review	pooled	window	panel	either	face	direct	4	0		24	24	0
+review	pooled	window	panel	either	face	broader	7	1	Sagittarius	5040	2424	3
+book	expanded	index	caption	Capricorn+	121	direct	2	0		2	2	0
+book	expanded	index	caption	Capricorn+	121	broader	4	0		24	24	0
+book	expanded	index	caption	Capricorn+	130	direct	2	0		2	2	0
+book	expanded	index	caption	Capricorn+	130	broader	4	0		24	24	0
+book	expanded	index	caption	Capricorn+	face	direct	4	0		24	24	1
+book	expanded	index	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	expanded	index	caption	Aquarius-	121	direct	2	0		2	2	0
+book	expanded	index	caption	Aquarius-	121	broader	4	0		24	24	0
+book	expanded	index	caption	Aquarius-	130	direct	2	0		2	2	0
+book	expanded	index	caption	Aquarius-	130	broader	4	0		24	24	0
+book	expanded	index	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	expanded	index	caption	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	expanded	index	caption	either	face	direct	4	1	Cancer	24	12	1
+book	expanded	index	caption	either	face	broader	7	1	Cancer	5040	1920	2
+book	expanded	index	panel	Capricorn+	121	direct	2	0		2	2	0
+book	expanded	index	panel	Capricorn+	121	broader	4	0		24	24	0
+book	expanded	index	panel	Capricorn+	130	direct	2	0		2	2	0
+book	expanded	index	panel	Capricorn+	130	broader	4	0		24	24	0
+book	expanded	index	panel	Capricorn+	face	direct	4	0		24	24	1
+book	expanded	index	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	expanded	index	panel	Aquarius-	121	direct	2	0		2	2	0
+book	expanded	index	panel	Aquarius-	121	broader	4	0		24	24	0
+book	expanded	index	panel	Aquarius-	130	direct	2	0		2	2	0
+book	expanded	index	panel	Aquarius-	130	broader	4	0		24	24	0
+book	expanded	index	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	expanded	index	panel	Aquarius-	face	broader	7	1	Cancer	5040	720	1
+book	expanded	index	panel	either	face	direct	4	1	Cancer	24	12	1
+book	expanded	index	panel	either	face	broader	7	1	Cancer	5040	1920	2
+book	expanded	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+book	expanded	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+book	expanded	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+book	expanded	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+book	expanded	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+book	expanded	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+book	expanded	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+book	expanded	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+book	expanded	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+book	expanded	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+book	expanded	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+book	expanded	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+book	expanded	trial	caption	either	face	direct	4	0		24	24	0
+book	expanded	trial	caption	either	face	broader	7	0		5040	5040	1
+book	expanded	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+book	expanded	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+book	expanded	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+book	expanded	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+book	expanded	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+book	expanded	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+book	expanded	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+book	expanded	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+book	expanded	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+book	expanded	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+book	expanded	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+book	expanded	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+book	expanded	trial	panel	either	face	direct	4	0		24	24	0
+book	expanded	trial	panel	either	face	broader	7	0		5040	5040	1
+book	expanded	window	caption	Capricorn+	121	direct	2	0		2	2	0
+book	expanded	window	caption	Capricorn+	121	broader	4	0		24	24	0
+book	expanded	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	expanded	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+book	expanded	window	caption	Capricorn+	face	direct	4	0		24	24	1
+book	expanded	window	caption	Capricorn+	face	broader	7	0		5040	5040	2
+book	expanded	window	caption	Aquarius-	121	direct	2	0		2	2	0
+book	expanded	window	caption	Aquarius-	121	broader	4	0		24	24	0
+book	expanded	window	caption	Aquarius-	130	direct	2	0		2	2	0
+book	expanded	window	caption	Aquarius-	130	broader	4	0		24	24	0
+book	expanded	window	caption	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	expanded	window	caption	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	expanded	window	caption	either	face	direct	4	1	Cancer	24	12	1
+book	expanded	window	caption	either	face	broader	7	1	Cancer	5040	3120	2
+book	expanded	window	panel	Capricorn+	121	direct	2	0		2	2	0
+book	expanded	window	panel	Capricorn+	121	broader	4	0		24	24	0
+book	expanded	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+book	expanded	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+book	expanded	window	panel	Capricorn+	face	direct	4	0		24	24	1
+book	expanded	window	panel	Capricorn+	face	broader	7	0		5040	5040	2
+book	expanded	window	panel	Aquarius-	121	direct	2	0		2	2	0
+book	expanded	window	panel	Aquarius-	121	broader	4	0		24	24	0
+book	expanded	window	panel	Aquarius-	130	direct	2	0		2	2	0
+book	expanded	window	panel	Aquarius-	130	broader	4	0		24	24	0
+book	expanded	window	panel	Aquarius-	face	direct	4	1	Cancer	24	6	1
+book	expanded	window	panel	Aquarius-	face	broader	7	1	Cancer	5040	1440	1
+book	expanded	window	panel	either	face	direct	4	1	Cancer	24	12	1
+book	expanded	window	panel	either	face	broader	7	1	Cancer	5040	3120	2
+review	expanded	index	caption	Capricorn+	121	direct	2	0		2	2	0
+review	expanded	index	caption	Capricorn+	121	broader	4	0		24	24	0
+review	expanded	index	caption	Capricorn+	130	direct	2	0		2	2	0
+review	expanded	index	caption	Capricorn+	130	broader	4	0		24	24	0
+review	expanded	index	caption	Capricorn+	face	direct	4	0		24	24	0
+review	expanded	index	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	expanded	index	caption	Aquarius-	121	direct	2	0		2	2	0
+review	expanded	index	caption	Aquarius-	121	broader	4	0		24	24	0
+review	expanded	index	caption	Aquarius-	130	direct	2	0		2	2	0
+review	expanded	index	caption	Aquarius-	130	broader	4	0		24	24	0
+review	expanded	index	caption	Aquarius-	face	direct	4	0		24	24	0
+review	expanded	index	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	expanded	index	caption	either	face	direct	4	0		24	24	0
+review	expanded	index	caption	either	face	broader	7	0		5040	5040	1
+review	expanded	index	panel	Capricorn+	121	direct	2	0		2	2	0
+review	expanded	index	panel	Capricorn+	121	broader	4	0		24	24	0
+review	expanded	index	panel	Capricorn+	130	direct	2	0		2	2	0
+review	expanded	index	panel	Capricorn+	130	broader	4	0		24	24	0
+review	expanded	index	panel	Capricorn+	face	direct	4	0		24	24	0
+review	expanded	index	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	expanded	index	panel	Aquarius-	121	direct	2	0		2	2	0
+review	expanded	index	panel	Aquarius-	121	broader	4	0		24	24	0
+review	expanded	index	panel	Aquarius-	130	direct	2	0		2	2	0
+review	expanded	index	panel	Aquarius-	130	broader	4	0		24	24	0
+review	expanded	index	panel	Aquarius-	face	direct	4	0		24	24	0
+review	expanded	index	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	expanded	index	panel	either	face	direct	4	0		24	24	0
+review	expanded	index	panel	either	face	broader	7	0		5040	5040	1
+review	expanded	trial	caption	Capricorn+	121	direct	2	0		2	2	0
+review	expanded	trial	caption	Capricorn+	121	broader	4	0		24	24	0
+review	expanded	trial	caption	Capricorn+	130	direct	2	0		2	2	0
+review	expanded	trial	caption	Capricorn+	130	broader	4	0		24	24	0
+review	expanded	trial	caption	Capricorn+	face	direct	4	0		24	24	0
+review	expanded	trial	caption	Capricorn+	face	broader	7	0		5040	5040	1
+review	expanded	trial	caption	Aquarius-	121	direct	2	0		2	2	0
+review	expanded	trial	caption	Aquarius-	121	broader	4	0		24	24	0
+review	expanded	trial	caption	Aquarius-	130	direct	2	0		2	2	0
+review	expanded	trial	caption	Aquarius-	130	broader	4	0		24	24	0
+review	expanded	trial	caption	Aquarius-	face	direct	4	0		24	24	0
+review	expanded	trial	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	expanded	trial	caption	either	face	direct	4	0		24	24	0
+review	expanded	trial	caption	either	face	broader	7	0		5040	5040	1
+review	expanded	trial	panel	Capricorn+	121	direct	2	0		2	2	0
+review	expanded	trial	panel	Capricorn+	121	broader	4	0		24	24	0
+review	expanded	trial	panel	Capricorn+	130	direct	2	0		2	2	0
+review	expanded	trial	panel	Capricorn+	130	broader	4	0		24	24	0
+review	expanded	trial	panel	Capricorn+	face	direct	4	0		24	24	0
+review	expanded	trial	panel	Capricorn+	face	broader	7	0		5040	5040	1
+review	expanded	trial	panel	Aquarius-	121	direct	2	0		2	2	0
+review	expanded	trial	panel	Aquarius-	121	broader	4	0		24	24	0
+review	expanded	trial	panel	Aquarius-	130	direct	2	0		2	2	0
+review	expanded	trial	panel	Aquarius-	130	broader	4	0		24	24	0
+review	expanded	trial	panel	Aquarius-	face	direct	4	0		24	24	0
+review	expanded	trial	panel	Aquarius-	face	broader	7	0		5040	5040	0
+review	expanded	trial	panel	either	face	direct	4	0		24	24	0
+review	expanded	trial	panel	either	face	broader	7	0		5040	5040	1
+review	expanded	window	caption	Capricorn+	121	direct	2	0		2	2	0
+review	expanded	window	caption	Capricorn+	121	broader	4	0		24	24	0
+review	expanded	window	caption	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	expanded	window	caption	Capricorn+	130	broader	4	1	Moon	24	12	1
+review	expanded	window	caption	Capricorn+	face	direct	4	0		24	24	0
+review	expanded	window	caption	Capricorn+	face	broader	7	1	Sagittarius	5040	1320	2
+review	expanded	window	caption	Aquarius-	121	direct	2	0		2	2	0
+review	expanded	window	caption	Aquarius-	121	broader	4	0		24	24	0
+review	expanded	window	caption	Aquarius-	130	direct	2	0		2	2	0
+review	expanded	window	caption	Aquarius-	130	broader	4	0		24	24	0
+review	expanded	window	caption	Aquarius-	face	direct	4	0		24	24	0
+review	expanded	window	caption	Aquarius-	face	broader	7	0		5040	5040	0
+review	expanded	window	caption	either	face	direct	4	0		24	24	0
+review	expanded	window	caption	either	face	broader	7	1	Sagittarius	5040	1320	2
+review	expanded	window	panel	Capricorn+	121	direct	2	0		2	2	0
+review	expanded	window	panel	Capricorn+	121	broader	4	0		24	24	0
+review	expanded	window	panel	Capricorn+	130	direct	2	1	Moon	2	1	1
+review	expanded	window	panel	Capricorn+	130	broader	4	1	Moon	24	18	1
+review	expanded	window	panel	Capricorn+	face	direct	4	0		24	24	0
+review	expanded	window	panel	Capricorn+	face	broader	7	1	Sagittarius	5040	1920	2
+review	expanded	window	panel	Aquarius-	121	direct	2	0		2	2	0
+review	expanded	window	panel	Aquarius-	121	broader	4	0		24	24	0
+review	expanded	window	panel	Aquarius-	130	direct	2	0		2	2	0
+review	expanded	window	panel	Aquarius-	130	broader	4	0		24	24	0
+review	expanded	window	panel	Aquarius-	face	direct	4	0		24	24	0
+review	expanded	window	panel	Aquarius-	face	broader	7	0		5040	5040	1
+review	expanded	window	panel	either	face	direct	4	0		24	24	0
+review	expanded	window	panel	either	face	broader	7	1	Sagittarius	5040	2424	3

@@ -1,0 +1,30 @@
+scan	row	ink	part	idx	decision	grade	details
+41	8	41008011	0	263	none	joined	Boxes 8 px apart. No reliable pair comparison. Keep together provisionally.
+87	8	87008014	0	221	none	joined	Boxes 2 px apart. Same pair in other scans, 2/129 wide among decisive intervals. Context score 0.01. Keep together provisionally.
+101	3	101003009	0	56	space	strong	Boxes 21 px apart. Same pair in other scans, 1712/1730 wide among decisive intervals. Context score 1.00. Detached edges also favour a cut.
+101	4	101004024	0	98	space	tentative	Line wrap. Both repeated spacing and detached endings favour a division. Continuity remains uncertain.
+101	6	101006003	0	130	none	joined	Boxes 2 px apart. Same pair in other scans, 52/1103 wide among decisive intervals. Context score 0.15. Keep together provisionally.
+101	6	101006010	0	143	none	joined	Boxes overlap by 1 px. Same pair in other scans, 262/1135 wide among decisive intervals. Context score 0.14. Keep together provisionally.
+101	6	101006013	0	146	none	joined	Boxes 1 px apart. Same pair in other scans, 52/1103 wide among decisive intervals. Context score 0.16. Keep together provisionally.
+101	8	101008027	0	211	none	open	Line wrap. The surrounding forms do not give two clear reasons to separate here.
+101	9	101009003	0	214	space	tentative	Boxes 14 px apart. Same pair in other scans, 302/590 wide among decisive intervals. Context score 0.72. Recorded gap. Evidence for a separate word is limited.
+101	10	101010001	0	243	none	joined	Boxes 5 px apart. Same pair in other scans, 262/1135 wide among decisive intervals. Context score 0.23. Keep together provisionally.
+101	10	101010005	0	247	space	tentative	Boxes 23 px apart. Same pair in other scans, 302/590 wide among decisive intervals. Context score 0.71. Recorded gap. Evidence for a separate word is limited.
+101	10	101010028	0	270	none	open	Line wrap. The surrounding forms do not give two clear reasons to separate here.
+101	11	101011005	4	278	space	tentative	Boxes 10 px apart. Same pair in other scans, 11/13 wide among decisive intervals. Context score 0.66. Recorded gap. Evidence for a separate word is limited.
+124	19	124022011	0	762	none	joined	Boxes overlap by 16 px. Same pair in other scans, 1/13 wide among decisive intervals. Context score 0.10. Keep together provisionally.
+136	30	136050040	0	903	space	tentative	Boxes 8 px apart. Same pair in other scans, 1197/1237 wide among decisive intervals. Context score 0.94. Recorded gap. Evidence for a separate word is limited.
+145	37	145027014	0	1343	space	tentative	Boxes 41 px apart. Same pair in other scans, 729/1262 wide among decisive intervals. Context score 0.61. Recorded gap. Evidence for a separate word is limited.
+145	38	145028045	3	1435	space	strong	Boxes 28 px apart. Same pair in other scans, 846/889 wide among decisive intervals. Context score 0.93. Detached edges also favour a cut.
+146	33	146033012	0	1258	space	tentative	Boxes 41 px apart. No reliable pair comparison. Recorded gap. Evidence for a separate word is limited.
+183	46	183046032	0	2197	space	strong	Boxes 25 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Detached edges also favour a cut.
+183	46	183046038	0	2203	space	strong	Boxes 27 px apart. Same pair in other scans, 1064/1074 wide among decisive intervals. Context score 1.00. Detached edges also favour a cut.
+183	53	183053034	0	2517	space	tentative	Boxes 19 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Recorded gap. Evidence for a separate word is limited.
+184	1	184001026	0	25	space	strong	Boxes 58 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Detached edges also favour a cut.
+192	43	192043019	0	1965	space	strong	Boxes 26 px apart. Same pair in other scans, 1087/1160 wide among decisive intervals. Context score 0.97. Detached edges also favour a cut.
+192	44	192044020	0	2018	space	strong	Boxes 25 px apart. Same pair in other scans, 2023/2088 wide among decisive intervals. Context score 0.95. Detached edges also favour a cut.
+192	44	192044026	0	2024	stop	strong	Reviewed entry break. The next opening scores +4.92 bits against ordinary wraps. An entry could contain several statements.
+193	6	193006014	0	278	space	tentative	Boxes 18 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Recorded gap. Evidence for a separate word is limited.
+194	40	194040039	0	2134	space	tentative	Boxes 9 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Recorded gap. Evidence for a separate word is limited.
+194	46	194046041	0	2481	space	tentative	Boxes 16 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Recorded gap. Evidence for a separate word is limited.
+195	20	195020006	0	1108	space	tentative	Boxes 13 px apart. Same pair in other scans, 1274/1303 wide among decisive intervals. Context score 0.99. Recorded gap. Evidence for a separate word is limited.

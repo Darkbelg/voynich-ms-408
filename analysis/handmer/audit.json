@@ -1,0 +1,143 @@
+{
+  "inventory": {
+    "n": 1060,
+    "by": {
+      "claude": 511,
+      "gemini": 80,
+      "gpt": 467,
+      "joint": 2
+    },
+    "outcome": {
+      "descriptive": 180,
+      "negative": 512,
+      "built": 21,
+      "inconclusive": 75,
+      "void": 55,
+      "positive": 111,
+      "partial": 106
+    },
+    "lead": 513,
+    "early_registered": 188,
+    "later_registered": 166,
+    "collaborator": 547,
+    "audited": {
+      "gemini": 26,
+      "gpt": 16
+    },
+    "sources": {
+      "VoynichManuscript-gemini": 80,
+      "VoynichManuscript-gpt": 466,
+      "VoynichManuscript": 1
+    },
+    "unaudited_positive": 63,
+    "prediction": {
+      "words": 3775,
+      "ensemble": 10.352790897403503,
+      "start": 1.259380657083744,
+      "gap": 0.10783189007208271,
+      "fraction_closed": 0.9143770475864056,
+      "blend": 10.218054022843162,
+      "registered_gap": 0.2425687646324235
+    }
+  },
+  "comparison": {
+    "n": 34863,
+    "zl": {
+      "R2": 0.8789189189189189,
+      "types": 7022,
+      "hapax": 0.68014810595272,
+      "zipf": -1.0782619320269284,
+      "top1": 0.02343458681123254,
+      "top10": 0.12755643518916904,
+      "redup": 0.008433251104354311,
+      "h1": 3.870796596465019,
+      "h2": 2.1090662889377843,
+      "h3": 1.8445813893444827,
+      "h2_over_h1": 0.5448662145832917,
+      "wlen": 4.988899406247311,
+      "wlen_sd": 1.7872751034119794,
+      "density": 0.992
+    },
+    "join_doubtful": {
+      "n": 32406,
+      "h2": 2.123889921631926
+    },
+    "texts": 1447,
+    "languages": 1140,
+    "genre": {
+      "bible": 973,
+      "encyclopedia": 281,
+      "literary": 90,
+      "treebank": 33,
+      "receipt": 1,
+      "verse": 11,
+      "other": 12,
+      "admin": 2,
+      "religious": 19,
+      "folk": 2,
+      "law": 5,
+      "chronicle": 9,
+      "herbal": 3,
+      "medical": 5,
+      "recipe": 1
+    },
+    "source": {
+      "ebible": 874,
+      "wikipedia": 281,
+      "wikisource": 60,
+      "ud": 33,
+      "bible100": 85,
+      "medieval": 16,
+      "genre": 1,
+      "gutenberg": 7,
+      "gretil": 4,
+      "extra_gap": 24,
+      "extra_c1400": 62
+    },
+    "nearest": "Bangwinji",
+    "distance": 6.568971011193135,
+    "smaller": 1443,
+    "percentile": 99.72356599861783,
+    "lowest_h2": [
+      2.1883259368804637,
+      "Arrernte, Eastern"
+    ],
+    "higher_R2": [
+      [
+        "wikipedia:bat_smgwiki",
+        "Samogitian",
+        0.9447837467281566
+      ],
+      [
+        "wikipedia:cewiki",
+        "Chechen",
+        0.894854586129754
+      ],
+      [
+        "wikipedia:ltgwiki",
+        "Latgalian",
+        1.1024590163934427
+      ],
+      [
+        "medieval:fin",
+        "Finnish (folk-poetry language)",
+        0.9925492283129324
+      ],
+      [
+        "extra:izh_skvr3",
+        "Ingrian (Izhorian)",
+        1.3432184910597469
+      ],
+      [
+        "extra:c1400_kat_rustaveli_vepx",
+        "Middle Georgian",
+        0.9062414826928319
+      ],
+      [
+        "extra:c1400_kat_kartlis_cx2",
+        "Middle Georgian",
+        0.9022070366608181
+      ]
+    ]
+  }
+}

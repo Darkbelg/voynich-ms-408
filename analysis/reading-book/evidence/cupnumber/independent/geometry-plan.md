@@ -1,0 +1,3 @@
+# Width comparison
+
+I reproduced three baselines including their aggregate reserve scores first. I then used development scans alone to explore 15 fixed measurements and six fitted adjustments. The fixed grid measures from fractions 0, 1/2, 2/3, 3/4 or 1 across G3 to fractions 0, 1/4 or 1/2 across G64. The best development score was 597/658 using **3/4 to 1/2**. The highest of six linear fits scored 598/658 with 14 terms. Retain the simple fixed measurement and test just that new measurement on reserve alongside the three baselines. Compare all same-scan pairs with differing counts, distinguishing which count occurs higher by row order and keeping same-row pairs separate. Score half for ties. These are exploratory checks of a known edition.

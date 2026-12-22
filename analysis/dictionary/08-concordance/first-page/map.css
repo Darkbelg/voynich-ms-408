@@ -1,0 +1,27 @@
+.leaf{padding:10px 0 25px}.leaf h1{font-size:clamp(1.7rem,3vw,2.4rem);margin:.24em 0}
+.leaf .row{gap:7px 14px}.leaf .bar{margin:.65em 0;font-size:.95rem}
+.leaf .bar button,.leaf select{padding:.32em .6em}.leaf button:disabled{opacity:.5;cursor:default}
+.leaf .body{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(330px,1fr);gap:20px;align-items:start}
+.leaf .sheet{overflow:auto;max-height:82vh;background:#ebe6da;position:sticky;top:10px;border-radius:6px}
+.leaf .sheet svg{display:block;width:100%;margin:auto;height:auto}
+.leaf .sheet.fit svg{max-width:61vh}.leaf .sheet.in svg{min-width:1450px}
+.leaf .unit{fill:transparent;stroke:#105e57;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+.leaf .unit.other{stroke:#844e26;stroke-dasharray:3 2}
+.leaf .unit:hover,.leaf .unit:focus,.leaf .unit.on{fill:#fff6b833;stroke:#c82b0f;stroke-width:2.2;stroke-dasharray:none;outline:none}
+.leaf .unit.peer{stroke:#653aa2;stroke-width:2}.leaf.off .unit,.leaf.off .guide{visibility:hidden}
+.leaf .sample{display:block;width:100%;height:auto;max-height:134px;margin:9px auto}
+.leaf .context{display:block;width:100%;max-height:250px;margin:8px 0}
+.leaf .inspect{padding:16px;min-width:0}.leaf .inspect p{margin:8px 0}.leaf .inspect h3{margin:.5em 0;font-size:1.26rem}
+.leaf .aside{background:#e5eee7;padding:10px;border-radius:6px}.leaf .detailbar{justify-content:space-between}
+.leaf .switch{display:block;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;width:100%;padding:7px 2px;color:var(--green)}
+.leaf .switch:hover{background:#f0f3eb}.leaf .compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:7px}
+.leaf .compare button{font-size:.84rem;padding:.3em;overflow-wrap:anywhere}.leaf .compare svg{height:60px;width:100%;display:block}
+.leaf .marker{display:inline-block;width:12px;height:12px;border:1.5px solid var(--green);vertical-align:-1px;margin-right:3px}
+.leaf .marker.other{border:1.5px dashed #844e26}.leaf .marker.chosen{border:2px solid #c82b0f}
+.leaf .bottom{padding-top:12px;font-size:.87rem}.leaf .sourcebuttons{margin-left:auto}
+.leaf button.active{background:#1b5b51;color:white}.leaf .pick{max-width:100%}.leaf .count{font-variant-numeric:tabular-nums}
+@media(max-width:800px){.leaf .body{grid-template-columns:1fr;gap:8px}.leaf .sheet{position:relative;max-height:57vh;top:0}.leaf .sheet.fit svg{max-width:42vh}.leaf .sheet.in svg{min-width:960px}.leaf .bar{font-size:.85rem}.leaf .inspect{padding:11px}}
+.leaf .unit.dim:not(.on):not(:hover){opacity:.09}
+.leaf svg.sample,.leaf svg.context{width:min(100%,calc(var(--ratio)*134px));height:auto;max-height:none;aspect-ratio:var(--ratio)}
+.leaf svg.context{width:min(100%,calc(var(--ratio)*250px))}
+.leaf .compare svg.sample{width:min(100%,calc(var(--ratio)*60px));height:auto;margin:auto}

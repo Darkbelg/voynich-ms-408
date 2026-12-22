@@ -1,0 +1,361 @@
+pool	mode	layout	lists	direction	eligible_lists	pairs	jars	recipes	surviving_organ_check
+multi	lead	groups	any	jar_in_list	287	2	38	salerno-12a salerno-12b	2
+multi	lead	groups	any	list_in_jar	287	0			0
+multi	lead	groups	multi	jar_in_list	287	2	38	salerno-12a salerno-12b	2
+multi	lead	groups	multi	list_in_jar	287	0			0
+multi	lead	groups	up_to_15	jar_in_list	270	0			0
+multi	lead	groups	up_to_15	list_in_jar	270	0			0
+multi	lead	groups	up_to_10	jar_in_list	245	0			0
+multi	lead	groups	up_to_10	list_in_jar	245	0			0
+multi	lead	singletons	any	jar_in_list	287	0			0
+multi	lead	singletons	any	list_in_jar	287	0			0
+multi	lead	singletons	multi	jar_in_list	287	0			0
+multi	lead	singletons	multi	list_in_jar	287	0			0
+multi	lead	singletons	up_to_15	jar_in_list	270	0			0
+multi	lead	singletons	up_to_15	list_in_jar	270	0			0
+multi	lead	singletons	up_to_10	jar_in_list	245	0			0
+multi	lead	singletons	up_to_10	list_in_jar	245	0			0
+multi	lead	variants	any	jar_in_list	287	0			0
+multi	lead	variants	any	list_in_jar	287	0			0
+multi	lead	variants	multi	jar_in_list	287	0			0
+multi	lead	variants	multi	list_in_jar	287	0			0
+multi	lead	variants	up_to_15	jar_in_list	270	0			0
+multi	lead	variants	up_to_15	list_in_jar	270	0			0
+multi	lead	variants	up_to_10	jar_in_list	245	0			0
+multi	lead	variants	up_to_10	list_in_jar	245	0			0
+multi	both	groups	any	jar_in_list	287	2	38	salerno-12a salerno-12b	2
+multi	both	groups	any	list_in_jar	287	0			0
+multi	both	groups	multi	jar_in_list	287	2	38	salerno-12a salerno-12b	2
+multi	both	groups	multi	list_in_jar	287	0			0
+multi	both	groups	up_to_15	jar_in_list	270	0			0
+multi	both	groups	up_to_15	list_in_jar	270	0			0
+multi	both	groups	up_to_10	jar_in_list	245	0			0
+multi	both	groups	up_to_10	list_in_jar	245	0			0
+multi	both	singletons	any	jar_in_list	287	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+multi	both	singletons	any	list_in_jar	287	0			0
+multi	both	singletons	multi	jar_in_list	287	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+multi	both	singletons	multi	list_in_jar	287	0			0
+multi	both	singletons	up_to_15	jar_in_list	270	0			0
+multi	both	singletons	up_to_15	list_in_jar	270	0			0
+multi	both	singletons	up_to_10	jar_in_list	245	0			0
+multi	both	singletons	up_to_10	list_in_jar	245	0			0
+multi	both	variants	any	jar_in_list	287	0			0
+multi	both	variants	any	list_in_jar	287	0			0
+multi	both	variants	multi	jar_in_list	287	0			0
+multi	both	variants	multi	list_in_jar	287	0			0
+multi	both	variants	up_to_15	jar_in_list	270	0			0
+multi	both	variants	up_to_15	list_in_jar	270	0			0
+multi	both	variants	up_to_10	jar_in_list	245	0			0
+multi	both	variants	up_to_10	list_in_jar	245	0			0
+multi	loose	groups	any	jar_in_list	287	6	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 targeted-02	6
+multi	loose	groups	any	list_in_jar	287	1	8	german-26	1
+multi	loose	groups	multi	jar_in_list	287	6	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 targeted-02	6
+multi	loose	groups	multi	list_in_jar	287	1	8	german-26	1
+multi	loose	groups	up_to_15	jar_in_list	270	1	41	targeted-02	1
+multi	loose	groups	up_to_15	list_in_jar	270	1	8	german-26	1
+multi	loose	groups	up_to_10	jar_in_list	245	0			0
+multi	loose	groups	up_to_10	list_in_jar	245	1	8	german-26	1
+multi	loose	singletons	any	jar_in_list	287	29	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29 targeted-02	29
+multi	loose	singletons	any	list_in_jar	287	0			0
+multi	loose	singletons	multi	jar_in_list	287	29	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29 targeted-02	29
+multi	loose	singletons	multi	list_in_jar	287	0			0
+multi	loose	singletons	up_to_15	jar_in_list	270	17	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 targeted-02	17
+multi	loose	singletons	up_to_15	list_in_jar	270	0			0
+multi	loose	singletons	up_to_10	jar_in_list	245	13	26 36	english-007 english-066 english-199 english-201 english-223 english-264 english-364 english-385 german-27 roots-16 roots-17 roots-18 roots-20	13
+multi	loose	singletons	up_to_10	list_in_jar	245	0			0
+multi	loose	variants	any	jar_in_list	287	0			0
+multi	loose	variants	any	list_in_jar	287	0			0
+multi	loose	variants	multi	jar_in_list	287	0			0
+multi	loose	variants	multi	list_in_jar	287	0			0
+multi	loose	variants	up_to_15	jar_in_list	270	0			0
+multi	loose	variants	up_to_15	list_in_jar	270	0			0
+multi	loose	variants	up_to_10	jar_in_list	245	0			0
+multi	loose	variants	up_to_10	list_in_jar	245	0			0
+closed	lead	groups	any	jar_in_list	361	2	38	salerno-12a salerno-12b	2
+closed	lead	groups	any	list_in_jar	361	9	24 25 29 32 44	english-043 german-12 german-13 german-14 german-35	9
+closed	lead	groups	multi	jar_in_list	287	2	38	salerno-12a salerno-12b	2
+closed	lead	groups	multi	list_in_jar	287	0			0
+closed	lead	groups	up_to_15	jar_in_list	270	0			0
+closed	lead	groups	up_to_15	list_in_jar	270	0			0
+closed	lead	groups	up_to_10	jar_in_list	245	0			0
+closed	lead	groups	up_to_10	list_in_jar	245	0			0
+closed	lead	singletons	any	jar_in_list	361	0			0
+closed	lead	singletons	any	list_in_jar	361	0			0
+closed	lead	singletons	multi	jar_in_list	287	0			0
+closed	lead	singletons	multi	list_in_jar	287	0			0
+closed	lead	singletons	up_to_15	jar_in_list	270	0			0
+closed	lead	singletons	up_to_15	list_in_jar	270	0			0
+closed	lead	singletons	up_to_10	jar_in_list	245	0			0
+closed	lead	singletons	up_to_10	list_in_jar	245	0			0
+closed	lead	variants	any	jar_in_list	361	0			0
+closed	lead	variants	any	list_in_jar	361	1	32	german-14	1
+closed	lead	variants	multi	jar_in_list	287	0			0
+closed	lead	variants	multi	list_in_jar	287	0			0
+closed	lead	variants	up_to_15	jar_in_list	270	0			0
+closed	lead	variants	up_to_15	list_in_jar	270	0			0
+closed	lead	variants	up_to_10	jar_in_list	245	0			0
+closed	lead	variants	up_to_10	list_in_jar	245	0			0
+closed	both	groups	any	jar_in_list	361	2	38	salerno-12a salerno-12b	2
+closed	both	groups	any	list_in_jar	361	21	18 24 25 29 30 32 33 38 42 43 44	english-043 english-297 english-300 english-414 german-12 german-13 german-14 german-18 german-35 german-36 trotula-18	21
+closed	both	groups	multi	jar_in_list	287	2	38	salerno-12a salerno-12b	2
+closed	both	groups	multi	list_in_jar	287	0			0
+closed	both	groups	up_to_15	jar_in_list	270	0			0
+closed	both	groups	up_to_15	list_in_jar	270	0			0
+closed	both	groups	up_to_10	jar_in_list	245	0			0
+closed	both	groups	up_to_10	list_in_jar	245	0			0
+closed	both	singletons	any	jar_in_list	361	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+closed	both	singletons	any	list_in_jar	361	0			0
+closed	both	singletons	multi	jar_in_list	287	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+closed	both	singletons	multi	list_in_jar	287	0			0
+closed	both	singletons	up_to_15	jar_in_list	270	0			0
+closed	both	singletons	up_to_15	list_in_jar	270	0			0
+closed	both	singletons	up_to_10	jar_in_list	245	0			0
+closed	both	singletons	up_to_10	list_in_jar	245	0			0
+closed	both	variants	any	jar_in_list	361	0			0
+closed	both	variants	any	list_in_jar	361	8	29 30 31 32 42	english-297 english-300 english-414 german-14 german-36 trotula-18	8
+closed	both	variants	multi	jar_in_list	287	0			0
+closed	both	variants	multi	list_in_jar	287	0			0
+closed	both	variants	up_to_15	jar_in_list	270	0			0
+closed	both	variants	up_to_15	list_in_jar	270	0			0
+closed	both	variants	up_to_10	jar_in_list	245	0			0
+closed	both	variants	up_to_10	list_in_jar	245	0			0
+closed	loose	groups	any	jar_in_list	361	6	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 targeted-02	6
+closed	loose	groups	any	list_in_jar	361	83	1 2 6 8 11 12 13 14 15 17 18 19 20 21 23 24 25 27 28 29 30 32 33 34 35 38 39 40 41 42 43 44 45	eastern-36 english-012 english-043 english-297 english-300 english-414 german-12 german-13 german-14 german-18 german-23 german-26 german-35 german-36 german-43 roots-13 salerno-08c targeted-03 targeted-06 targeted-07 trotula-18	82
+closed	loose	groups	multi	jar_in_list	287	6	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 targeted-02	6
+closed	loose	groups	multi	list_in_jar	287	1	8	german-26	1
+closed	loose	groups	up_to_15	jar_in_list	270	1	41	targeted-02	1
+closed	loose	groups	up_to_15	list_in_jar	270	1	8	german-26	1
+closed	loose	groups	up_to_10	jar_in_list	245	0			0
+closed	loose	groups	up_to_10	list_in_jar	245	1	8	german-26	1
+closed	loose	singletons	any	jar_in_list	361	30	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29 targeted-02 targeted-03	30
+closed	loose	singletons	any	list_in_jar	361	1	36	targeted-03	1
+closed	loose	singletons	multi	jar_in_list	287	29	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29 targeted-02	29
+closed	loose	singletons	multi	list_in_jar	287	0			0
+closed	loose	singletons	up_to_15	jar_in_list	270	17	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 targeted-02	17
+closed	loose	singletons	up_to_15	list_in_jar	270	0			0
+closed	loose	singletons	up_to_10	jar_in_list	245	13	26 36	english-007 english-066 english-199 english-201 english-223 english-264 english-364 english-385 german-27 roots-16 roots-17 roots-18 roots-20	13
+closed	loose	singletons	up_to_10	list_in_jar	245	0			0
+closed	loose	variants	any	jar_in_list	361	0			0
+closed	loose	variants	any	list_in_jar	361	30	3 27 29 30 31 32 34 35 42	eastern-36 english-012 english-297 english-300 english-414 german-14 german-23 german-36 roots-13 salerno-08c targeted-03 trotula-18	30
+closed	loose	variants	multi	jar_in_list	287	0			0
+closed	loose	variants	multi	list_in_jar	287	0			0
+closed	loose	variants	up_to_15	jar_in_list	270	0			0
+closed	loose	variants	up_to_15	list_in_jar	270	0			0
+closed	loose	variants	up_to_10	jar_in_list	245	0			0
+closed	loose	variants	up_to_10	list_in_jar	245	0			0
+all	lead	groups	any	jar_in_list	366	2	38	salerno-12a salerno-12b	2
+all	lead	groups	any	list_in_jar	366	9	24 25 29 32 44	english-043 german-12 german-13 german-14 german-35	9
+all	lead	groups	multi	jar_in_list	292	2	38	salerno-12a salerno-12b	2
+all	lead	groups	multi	list_in_jar	292	0			0
+all	lead	groups	up_to_15	jar_in_list	275	0			0
+all	lead	groups	up_to_15	list_in_jar	275	0			0
+all	lead	groups	up_to_10	jar_in_list	250	0			0
+all	lead	groups	up_to_10	list_in_jar	250	0			0
+all	lead	singletons	any	jar_in_list	366	0			0
+all	lead	singletons	any	list_in_jar	366	0			0
+all	lead	singletons	multi	jar_in_list	292	0			0
+all	lead	singletons	multi	list_in_jar	292	0			0
+all	lead	singletons	up_to_15	jar_in_list	275	0			0
+all	lead	singletons	up_to_15	list_in_jar	275	0			0
+all	lead	singletons	up_to_10	jar_in_list	250	0			0
+all	lead	singletons	up_to_10	list_in_jar	250	0			0
+all	lead	variants	any	jar_in_list	366	0			0
+all	lead	variants	any	list_in_jar	366	1	32	german-14	1
+all	lead	variants	multi	jar_in_list	292	0			0
+all	lead	variants	multi	list_in_jar	292	0			0
+all	lead	variants	up_to_15	jar_in_list	275	0			0
+all	lead	variants	up_to_15	list_in_jar	275	0			0
+all	lead	variants	up_to_10	jar_in_list	250	0			0
+all	lead	variants	up_to_10	list_in_jar	250	0			0
+all	both	groups	any	jar_in_list	366	2	38	salerno-12a salerno-12b	2
+all	both	groups	any	list_in_jar	366	21	18 24 25 29 30 32 33 38 42 43 44	english-043 english-297 english-300 english-414 german-12 german-13 german-14 german-18 german-35 german-36 trotula-18	21
+all	both	groups	multi	jar_in_list	292	2	38	salerno-12a salerno-12b	2
+all	both	groups	multi	list_in_jar	292	0			0
+all	both	groups	up_to_15	jar_in_list	275	0			0
+all	both	groups	up_to_15	list_in_jar	275	0			0
+all	both	groups	up_to_10	jar_in_list	250	0			0
+all	both	groups	up_to_10	list_in_jar	250	0			0
+all	both	singletons	any	jar_in_list	366	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+all	both	singletons	any	list_in_jar	366	0			0
+all	both	singletons	multi	jar_in_list	292	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+all	both	singletons	multi	list_in_jar	292	0			0
+all	both	singletons	up_to_15	jar_in_list	275	0			0
+all	both	singletons	up_to_15	list_in_jar	275	0			0
+all	both	singletons	up_to_10	jar_in_list	250	0			0
+all	both	singletons	up_to_10	list_in_jar	250	0			0
+all	both	variants	any	jar_in_list	366	0			0
+all	both	variants	any	list_in_jar	366	8	29 30 31 32 42	english-297 english-300 english-414 german-14 german-36 trotula-18	8
+all	both	variants	multi	jar_in_list	292	0			0
+all	both	variants	multi	list_in_jar	292	0			0
+all	both	variants	up_to_15	jar_in_list	275	0			0
+all	both	variants	up_to_15	list_in_jar	275	0			0
+all	both	variants	up_to_10	jar_in_list	250	0			0
+all	both	variants	up_to_10	list_in_jar	250	0			0
+all	loose	groups	any	jar_in_list	366	6	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 targeted-02	6
+all	loose	groups	any	list_in_jar	366	83	1 2 6 8 11 12 13 14 15 17 18 19 20 21 23 24 25 27 28 29 30 32 33 34 35 38 39 40 41 42 43 44 45	eastern-36 english-012 english-043 english-297 english-300 english-414 german-12 german-13 german-14 german-18 german-23 german-26 german-35 german-36 german-43 roots-13 salerno-08c targeted-03 targeted-06 targeted-07 trotula-18	82
+all	loose	groups	multi	jar_in_list	292	6	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 targeted-02	6
+all	loose	groups	multi	list_in_jar	292	1	8	german-26	1
+all	loose	groups	up_to_15	jar_in_list	275	1	41	targeted-02	1
+all	loose	groups	up_to_15	list_in_jar	275	1	8	german-26	1
+all	loose	groups	up_to_10	jar_in_list	250	0			0
+all	loose	groups	up_to_10	list_in_jar	250	1	8	german-26	1
+all	loose	singletons	any	jar_in_list	366	30	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29 targeted-02 targeted-03	30
+all	loose	singletons	any	list_in_jar	366	1	36	targeted-03	1
+all	loose	singletons	multi	jar_in_list	292	29	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29 targeted-02	29
+all	loose	singletons	multi	list_in_jar	292	0			0
+all	loose	singletons	up_to_15	jar_in_list	275	17	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 targeted-02	17
+all	loose	singletons	up_to_15	list_in_jar	275	0			0
+all	loose	singletons	up_to_10	jar_in_list	250	13	26 36	english-007 english-066 english-199 english-201 english-223 english-264 english-364 english-385 german-27 roots-16 roots-17 roots-18 roots-20	13
+all	loose	singletons	up_to_10	list_in_jar	250	0			0
+all	loose	variants	any	jar_in_list	366	0			0
+all	loose	variants	any	list_in_jar	366	30	3 27 29 30 31 32 34 35 42	eastern-36 english-012 english-297 english-300 english-414 german-14 german-23 german-36 roots-13 salerno-08c targeted-03 trotula-18	30
+all	loose	variants	multi	jar_in_list	292	0			0
+all	loose	variants	multi	list_in_jar	292	0			0
+all	loose	variants	up_to_15	jar_in_list	275	0			0
+all	loose	variants	up_to_15	list_in_jar	275	0			0
+all	loose	variants	up_to_10	jar_in_list	250	0			0
+all	loose	variants	up_to_10	list_in_jar	250	0			0
+multi_less	lead	groups	any	jar_in_list	282	2	38	salerno-12a salerno-12b	2
+multi_less	lead	groups	any	list_in_jar	282	0			0
+multi_less	lead	groups	multi	jar_in_list	282	2	38	salerno-12a salerno-12b	2
+multi_less	lead	groups	multi	list_in_jar	282	0			0
+multi_less	lead	groups	up_to_15	jar_in_list	265	0			0
+multi_less	lead	groups	up_to_15	list_in_jar	265	0			0
+multi_less	lead	groups	up_to_10	jar_in_list	242	0			0
+multi_less	lead	groups	up_to_10	list_in_jar	242	0			0
+multi_less	lead	singletons	any	jar_in_list	282	0			0
+multi_less	lead	singletons	any	list_in_jar	282	0			0
+multi_less	lead	singletons	multi	jar_in_list	282	0			0
+multi_less	lead	singletons	multi	list_in_jar	282	0			0
+multi_less	lead	singletons	up_to_15	jar_in_list	265	0			0
+multi_less	lead	singletons	up_to_15	list_in_jar	265	0			0
+multi_less	lead	singletons	up_to_10	jar_in_list	242	0			0
+multi_less	lead	singletons	up_to_10	list_in_jar	242	0			0
+multi_less	lead	variants	any	jar_in_list	282	0			0
+multi_less	lead	variants	any	list_in_jar	282	0			0
+multi_less	lead	variants	multi	jar_in_list	282	0			0
+multi_less	lead	variants	multi	list_in_jar	282	0			0
+multi_less	lead	variants	up_to_15	jar_in_list	265	0			0
+multi_less	lead	variants	up_to_15	list_in_jar	265	0			0
+multi_less	lead	variants	up_to_10	jar_in_list	242	0			0
+multi_less	lead	variants	up_to_10	list_in_jar	242	0			0
+multi_less	both	groups	any	jar_in_list	282	2	38	salerno-12a salerno-12b	2
+multi_less	both	groups	any	list_in_jar	282	0			0
+multi_less	both	groups	multi	jar_in_list	282	2	38	salerno-12a salerno-12b	2
+multi_less	both	groups	multi	list_in_jar	282	0			0
+multi_less	both	groups	up_to_15	jar_in_list	265	0			0
+multi_less	both	groups	up_to_15	list_in_jar	265	0			0
+multi_less	both	groups	up_to_10	jar_in_list	242	0			0
+multi_less	both	groups	up_to_10	list_in_jar	242	0			0
+multi_less	both	singletons	any	jar_in_list	282	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+multi_less	both	singletons	any	list_in_jar	282	0			0
+multi_less	both	singletons	multi	jar_in_list	282	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+multi_less	both	singletons	multi	list_in_jar	282	0			0
+multi_less	both	singletons	up_to_15	jar_in_list	265	0			0
+multi_less	both	singletons	up_to_15	list_in_jar	265	0			0
+multi_less	both	singletons	up_to_10	jar_in_list	242	0			0
+multi_less	both	singletons	up_to_10	list_in_jar	242	0			0
+multi_less	both	variants	any	jar_in_list	282	0			0
+multi_less	both	variants	any	list_in_jar	282	0			0
+multi_less	both	variants	multi	jar_in_list	282	0			0
+multi_less	both	variants	multi	list_in_jar	282	0			0
+multi_less	both	variants	up_to_15	jar_in_list	265	0			0
+multi_less	both	variants	up_to_15	list_in_jar	265	0			0
+multi_less	both	variants	up_to_10	jar_in_list	242	0			0
+multi_less	both	variants	up_to_10	list_in_jar	242	0			0
+multi_less	loose	groups	any	jar_in_list	282	5	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16	5
+multi_less	loose	groups	any	list_in_jar	282	0			0
+multi_less	loose	groups	multi	jar_in_list	282	5	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16	5
+multi_less	loose	groups	multi	list_in_jar	282	0			0
+multi_less	loose	groups	up_to_15	jar_in_list	265	0			0
+multi_less	loose	groups	up_to_15	list_in_jar	265	0			0
+multi_less	loose	groups	up_to_10	jar_in_list	242	0			0
+multi_less	loose	groups	up_to_10	list_in_jar	242	0			0
+multi_less	loose	singletons	any	jar_in_list	282	28	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29	28
+multi_less	loose	singletons	any	list_in_jar	282	0			0
+multi_less	loose	singletons	multi	jar_in_list	282	28	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29	28
+multi_less	loose	singletons	multi	list_in_jar	282	0			0
+multi_less	loose	singletons	up_to_15	jar_in_list	265	16	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20	16
+multi_less	loose	singletons	up_to_15	list_in_jar	265	0			0
+multi_less	loose	singletons	up_to_10	jar_in_list	242	13	26 36	english-007 english-066 english-199 english-201 english-223 english-264 english-364 english-385 german-27 roots-16 roots-17 roots-18 roots-20	13
+multi_less	loose	singletons	up_to_10	list_in_jar	242	0			0
+multi_less	loose	variants	any	jar_in_list	282	0			0
+multi_less	loose	variants	any	list_in_jar	282	0			0
+multi_less	loose	variants	multi	jar_in_list	282	0			0
+multi_less	loose	variants	multi	list_in_jar	282	0			0
+multi_less	loose	variants	up_to_15	jar_in_list	265	0			0
+multi_less	loose	variants	up_to_15	list_in_jar	265	0			0
+multi_less	loose	variants	up_to_10	jar_in_list	242	0			0
+multi_less	loose	variants	up_to_10	list_in_jar	242	0			0
+closed_less	lead	groups	any	jar_in_list	353	2	38	salerno-12a salerno-12b	2
+closed_less	lead	groups	any	list_in_jar	353	9	24 25 29 32 44	english-043 german-12 german-13 german-14 german-35	9
+closed_less	lead	groups	multi	jar_in_list	282	2	38	salerno-12a salerno-12b	2
+closed_less	lead	groups	multi	list_in_jar	282	0			0
+closed_less	lead	groups	up_to_15	jar_in_list	265	0			0
+closed_less	lead	groups	up_to_15	list_in_jar	265	0			0
+closed_less	lead	groups	up_to_10	jar_in_list	242	0			0
+closed_less	lead	groups	up_to_10	list_in_jar	242	0			0
+closed_less	lead	singletons	any	jar_in_list	353	0			0
+closed_less	lead	singletons	any	list_in_jar	353	0			0
+closed_less	lead	singletons	multi	jar_in_list	282	0			0
+closed_less	lead	singletons	multi	list_in_jar	282	0			0
+closed_less	lead	singletons	up_to_15	jar_in_list	265	0			0
+closed_less	lead	singletons	up_to_15	list_in_jar	265	0			0
+closed_less	lead	singletons	up_to_10	jar_in_list	242	0			0
+closed_less	lead	singletons	up_to_10	list_in_jar	242	0			0
+closed_less	lead	variants	any	jar_in_list	353	0			0
+closed_less	lead	variants	any	list_in_jar	353	1	32	german-14	1
+closed_less	lead	variants	multi	jar_in_list	282	0			0
+closed_less	lead	variants	multi	list_in_jar	282	0			0
+closed_less	lead	variants	up_to_15	jar_in_list	265	0			0
+closed_less	lead	variants	up_to_15	list_in_jar	265	0			0
+closed_less	lead	variants	up_to_10	jar_in_list	242	0			0
+closed_less	lead	variants	up_to_10	list_in_jar	242	0			0
+closed_less	both	groups	any	jar_in_list	353	2	38	salerno-12a salerno-12b	2
+closed_less	both	groups	any	list_in_jar	353	21	18 24 25 29 30 32 33 38 42 43 44	english-043 english-297 english-300 english-414 german-12 german-13 german-14 german-18 german-35 german-36 trotula-18	21
+closed_less	both	groups	multi	jar_in_list	282	2	38	salerno-12a salerno-12b	2
+closed_less	both	groups	multi	list_in_jar	282	0			0
+closed_less	both	groups	up_to_15	jar_in_list	265	0			0
+closed_less	both	groups	up_to_15	list_in_jar	265	0			0
+closed_less	both	groups	up_to_10	jar_in_list	242	0			0
+closed_less	both	groups	up_to_10	list_in_jar	242	0			0
+closed_less	both	singletons	any	jar_in_list	353	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+closed_less	both	singletons	any	list_in_jar	353	0			0
+closed_less	both	singletons	multi	jar_in_list	282	4	26	salerno-01a salerno-01b salerno-12a salerno-12b	4
+closed_less	both	singletons	multi	list_in_jar	282	0			0
+closed_less	both	singletons	up_to_15	jar_in_list	265	0			0
+closed_less	both	singletons	up_to_15	list_in_jar	265	0			0
+closed_less	both	singletons	up_to_10	jar_in_list	242	0			0
+closed_less	both	singletons	up_to_10	list_in_jar	242	0			0
+closed_less	both	variants	any	jar_in_list	353	0			0
+closed_less	both	variants	any	list_in_jar	353	8	29 30 31 32 42	english-297 english-300 english-414 german-14 german-36 trotula-18	8
+closed_less	both	variants	multi	jar_in_list	282	0			0
+closed_less	both	variants	multi	list_in_jar	282	0			0
+closed_less	both	variants	up_to_15	jar_in_list	265	0			0
+closed_less	both	variants	up_to_15	list_in_jar	265	0			0
+closed_less	both	variants	up_to_10	jar_in_list	242	0			0
+closed_less	both	variants	up_to_10	list_in_jar	242	0			0
+closed_less	loose	groups	any	jar_in_list	353	5	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16	5
+closed_less	loose	groups	any	list_in_jar	353	41	2 11 13 18 24 25 27 28 29 30 32 33 34 38 42 43 44	eastern-36 english-012 english-043 english-297 english-300 english-414 german-12 german-13 german-14 german-18 german-23 german-35 german-36 german-43 roots-13 salerno-08c trotula-18	41
+closed_less	loose	groups	multi	jar_in_list	282	5	38 41	salerno-12a salerno-12b salerno-15a salerno-15b salerno-16	5
+closed_less	loose	groups	multi	list_in_jar	282	0			0
+closed_less	loose	groups	up_to_15	jar_in_list	265	0			0
+closed_less	loose	groups	up_to_15	list_in_jar	265	0			0
+closed_less	loose	groups	up_to_10	jar_in_list	242	0			0
+closed_less	loose	groups	up_to_10	list_in_jar	242	0			0
+closed_less	loose	singletons	any	jar_in_list	353	28	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29	28
+closed_less	loose	singletons	any	list_in_jar	353	0			0
+closed_less	loose	singletons	multi	jar_in_list	282	28	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-226 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20 salerno-01a salerno-01b salerno-10 salerno-12a salerno-12b salerno-15a salerno-15b salerno-16 salerno-19a salerno-19b salerno-29	28
+closed_less	loose	singletons	multi	list_in_jar	282	0			0
+closed_less	loose	singletons	up_to_15	jar_in_list	265	16	26 36	english-007 english-066 english-098 english-199 english-201 english-223 english-264 english-364 english-366 english-385 german-27 roots-10 roots-16 roots-17 roots-18 roots-20	16
+closed_less	loose	singletons	up_to_15	list_in_jar	265	0			0
+closed_less	loose	singletons	up_to_10	jar_in_list	242	13	26 36	english-007 english-066 english-199 english-201 english-223 english-264 english-364 english-385 german-27 roots-16 roots-17 roots-18 roots-20	13
+closed_less	loose	singletons	up_to_10	list_in_jar	242	0			0
+closed_less	loose	variants	any	jar_in_list	353	0			0
+closed_less	loose	variants	any	list_in_jar	353	25	3 27 29 30 31 32 34 42	eastern-36 english-012 english-297 english-300 english-414 german-14 german-23 german-36 roots-13 salerno-08c trotula-18	25
+closed_less	loose	variants	multi	jar_in_list	282	0			0
+closed_less	loose	variants	multi	list_in_jar	282	0			0
+closed_less	loose	variants	up_to_15	jar_in_list	265	0			0
+closed_less	loose	variants	up_to_15	list_in_jar	265	0			0
+closed_less	loose	variants	up_to_10	jar_in_list	242	0			0
+closed_less	loose	variants	up_to_10	list_in_jar	242	0			0

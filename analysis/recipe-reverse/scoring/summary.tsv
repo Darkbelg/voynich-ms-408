@@ -1,0 +1,43 @@
+sheet	canister	folio	status	accept	readers	accepted_pairs	maximum	tied_maxima	full_permutations	absent_descriptions	no_fit_drawings
+P710	1	f88r	working	2	a	0	0	1	0	KLMNP	D429,D194,D925,D582,D418
+P710	1	f88r	working	2	b	0	0	1	0	KLMNP	D429,D194,D925,D582,D418
+P710	1	f88r	working	2	ab	0	0	1	0	KLMNP	D429,D194,D925,D582,D418
+P710	1	f88r	working	12	a	9	4	6	0	P	
+P710	1	f88r	working	12	b	10	4	10	0	P	
+P710	1	f88r	working	12	ab	9	4	6	0	P	
+P514	14	f89v2	uncertain	2	a	0	0	1	0	KLMNP	D469,D679,D135,D689,D984
+P514	14	f89v2	uncertain	2	b	0	0	1	0	KLMNP	D469,D679,D135,D689,D984
+P514	14	f89v2	uncertain	2	ab	0	0	1	0	KLMNP	D469,D679,D135,D689,D984
+P514	14	f89v2	uncertain	12	a	10	5	2	2		
+P514	14	f89v2	uncertain	12	b	7	4	6	0		
+P514	14	f89v2	uncertain	12	ab	5	4	2	0		D679
+P564	25	f99v	working	2	a	0	0	1	0	KLMNP	D790,D300,D425,D436,D889
+P564	25	f99v	working	2	b	0	0	1	0	KLMNP	D790,D300,D425,D436,D889
+P564	25	f99v	working	2	ab	0	0	1	0	KLMNP	D790,D300,D425,D436,D889
+P564	25	f99v	working	12	a	9	4	2	0	P	
+P564	25	f99v	working	12	b	10	4	8	0	P	
+P564	25	f99v	working	12	ab	9	4	2	0	P	
+P463	28	f100r	working	2	a	0	0	1	0	KLMNP	D739,D497,D379,D551,D385
+P463	28	f100r	working	2	b	0	0	1	0	KLMNP	D739,D497,D379,D551,D385
+P463	28	f100r	working	2	ab	0	0	1	0	KLMNP	D739,D497,D379,D551,D385
+P463	28	f100r	working	12	a	10	4	2	0	K	
+P463	28	f100r	working	12	b	9	4	1	0	K	D551
+P463	28	f100r	working	12	ab	7	3	4	0	K	D379,D551
+P928	40	f102r2	working	2	a	0	0	1	0	KLMNP	D504,D803,D783,D548,D251
+P928	40	f102r2	working	2	b	0	0	1	0	KLMNP	D504,D803,D783,D548,D251
+P928	40	f102r2	working	2	ab	0	0	1	0	KLMNP	D504,D803,D783,D548,D251
+P928	40	f102r2	working	12	a	9	4	6	0	M	
+P928	40	f102r2	working	12	b	8	4	4	0	M	
+P928	40	f102r2	working	12	ab	7	4	2	0	M	
+P334	43	f102v2	working	2	a	0	0	1	0	KLMNP	D462,D603,D108,D675,D467
+P334	43	f102v2	working	2	b	0	0	1	0	KLMNP	D462,D603,D108,D675,D467
+P334	43	f102v2	working	2	ab	0	0	1	0	KLMNP	D462,D603,D108,D675,D467
+P334	43	f102v2	working	12	a	5	3	2	0	KM	D675,D467
+P334	43	f102v2	working	12	b	6	3	2	0	KN	D675,D467
+P334	43	f102v2	working	12	ab	4	2	2	0	KMN	D603,D675,D467
+P813	44	f102v1	uncertain	2	a	0	0	1	0	KLMNP	D815,D153,D466,D845,D806
+P813	44	f102v1	uncertain	2	b	0	0	1	0	KLMNP	D815,D153,D466,D845,D806
+P813	44	f102v1	uncertain	2	ab	0	0	1	0	KLMNP	D815,D153,D466,D845,D806
+P813	44	f102v1	uncertain	12	a	7	3	6	0	N	D806
+P813	44	f102v1	uncertain	12	b	10	4	6	0	N	
+P813	44	f102v1	uncertain	12	ab	7	3	6	0	N	D806

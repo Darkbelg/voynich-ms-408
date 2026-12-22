@@ -1,0 +1,7 @@
+# Post-validation instructions
+
+Only the four original readers resumed at their original Low setting. Each received the same requirements privately, with only their own two scans, order, reader ID and subdirectory specified. See [the filtered roster](pairs.csv) and [panel geometry](navigation.csv). All material belongs to this release alone.
+
+Read the two assigned TIFFs in the assigned order, completing the first face before the second. Use only the corresponding index entries, TIFFs and geometric rows. Keep all work within your own two-digit subdirectory. No other sources, earlier readings, other readers, notes, studies, external communication or agents. Retain the native crops, offsets and surrounding context. Work in manageable continuous passages with adjacent rows visible. Inspect all areas including peripheral marks, irregular paths and isolated groups. Describe actual successive short stretches of ink, preserving alternatives, raised and crossing strokes, uncertainty, interruptions, context and direction without assuming units, language, reading direction or starts. No broad box as full detail.
+
+Save a TSV and a Markdown account per scan. Use zero-based TIFF coordinates, upper left, exclusive maxima. Record any measurable gap from this portion to the following portion in the same run with method and traversal. Leave other gaps blank. Use consecutive order 1 through n within each run. Include precise coverage, endpoints, ambiguous or omitted locations and crop coordinates in notes.

@@ -1,0 +1,21 @@
+# Does “its” predict the next recipe word?
+
+**Prediction fixed after XI–XV, before reading XVI–XX.** In Latin *De viribus herbarum*, XI 486 and 498 repeat *de foliis ejus* (“from its leaves”), but XI 488 *illius succus* and XV 680–681 *ejus / succus* reverse the order. I expect at least half the occurrences of *ejus, illius, istius* in XVI–XX to have a part or preparation as the next word, more than as the previous word. Check the converse too. Count forms of *radix, folium, semen, flos, succus, decoctio, pulvis, cataplasma* (root, leaf, seed, flower, juice, decoction, powder, poultice). This is a fixed shortlist, excluding ambiguous *potus*. Take entire poem bodies, alphabetic words ignoring case, punctuation, line breaks and verse markup, retaining spellings and endings. Inspect references in context, including competing ingredients.
+
+**The recipe can survive omission of the name. The next-word prediction failed.** In XI 488–489 *Illius succus roseo commixtus olivo* and XVIII 805–807 *Ejus cum roseo succus permixtus olivo* both describe **its juice mixed with rose oil**. The first is put into ears, the second is said to help an old headache. The chapter herbs differ. The shared *roseo … olivo* names the added ingredient. Reading the repeated words as the identity of the pictured plant would reverse their role. I noticed this pairing after the test.
+
+Of 12 cues, **one** has a listed noun next and three have one immediately before. All cues, by decompressed file line, with the following word are below.
+
+| Chapter | Cue location and next word | Listed noun immediately before cue |
+|---|---|---|
+| XVI | 717 *pulvis*, 737 *abluitur* | — |
+| XVII | 766 *renibus*, 778 *vino*, 786 *juvenescere* | 778 *radix* |
+| XVIII | 803 *operta*, 805 *cum*, 814 *inunctos*, 818 *adjuvat*, 820 *herbae* | 803 *foliis*, 814 *succus* |
+| XIX | 835 *et* | — |
+| XX | 864 *in* | — |
+
+Conversely, only 3 of 23 listed nouns predict one of these pronouns next. Locations are 708, 717, 730, 741, 743, 761×2, 763×2, 766, 767, 772, 778, 783, 785, 800, 803, 805, 814, 818, 827, 839 and 860. At 708 *semine* refers to human generation, so even knowing the word does not ensure a plant part. Excluding that aside gives 3/22. At 766 and 818 a verb separates *succus* from *ejus*. At 820 *herbae* means “of the herb”, outside the shortlist. At 860 *Lactucae semen* names the plant explicitly. At 763 *marathri* names it too, as the Greek alternative for *Feniculum* supplied at 756. Local omission, a change of name and an inflected name can coexist in one poem.
+
+[Local Latin](../../../bouchard-overlap/originals/research/2026-11-18-noms-dans-les-notices/historique/source.wiki.gz) · [Wikisource](https://la.wikisource.org/w/index.php?title=De_viribus_herbarum&oldid=272959) · [Bouchard archive](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-noms-dans-les-notices/historique/source.wiki.gz). Lines count blanks from one. The source labels this eleventh-century Latin verse. We have an 1845 edition in digital transcription. Verse order, genre and date limit transfer to MS 408. Omitting a name inside a recipe presupposing a known subject cannot explain its absence throughout a whole entry by itself.
+
+**Test in MS 408.** The [previous study](../../03-plants/report.md) found a [repeat on f99v](../../03-plants/end.png) at x2490–2660 y1650–1750 and x2405–2580 y2350–2460 ([coordinates](../../03-plants/checks.md#L34), [TIFF](../../../../images/176_99v_1006247.tif), [Yale](https://collections.library.yale.edu/download/tiff/1006247)). Both runs end rows. On fresh rows, separate readers could first sort isolated drawings by visible part, e.g. roots alone versus leaves alone, with writing hidden. Use half to identify a repeated run associated with one class and its most frequent immediate left neighbour in the lines underneath. Predict that exact pair in the first three lines under new drawings of that class, against other parts and unrelated rows at the same line position. A margin effect or no stable neighbour defeats this test. Success would predict writing across different plants, still leaving its meaning open. No Voynich word is recovered here.

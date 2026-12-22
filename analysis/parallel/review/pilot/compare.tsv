@@ -1,0 +1,50 @@
+packet	scan	run	ink	role	previous	left	top	right	bottom	reader1	reader2	outcome	both_match_prior
+a	4	400102	758	control	G2	773	1916	829	1940	[G2]	[G2]	tentative match	1
+a	4	400102	759	target	?	836	1920	859	1947	[G87]	[G87]	tentative match	-
+a	4	400201	765	control	G3	603	1932	668	2001	G3	G3	firm match	1
+a	4	400201	766	target	?	638	1977	674	1997	[G296]	G296	tentative match	-
+a	4	400201	767	target	?	676	1981	690	2001	G296	[G296]	tentative match	-
+a	4	400401	788	target	?	587	2122	612	2146	[G57]	[G87]	different	-
+a	4	400401	789	control	G54	607	2117	640	2155	G54	G54	firm match	1
+a	4	400402	790	control	G2	669	2130	724	2153	[G296]+[G296]	[G2]	different	0
+a	4	400402	793	target	?	792	2135	815	2156	G296	G296	firm match	-
+a	4	400602	818	control	G3	1901	2018	1951	2080	G3	G3	firm match	1
+a	4	400602	820	control	G64	1981	2046	2017	2086	G64	G64	firm match	1
+a	4	400602	821	target	?	2020	2066	2048	2088	[G296]	[G296]	tentative match	-
+a	4	401001	875	target	?	554	2403	575	2433	?	?	both open	-
+a	4	401001	876	target	?	582	2400	605	2429	?	?	both open	-
+a	4	401001	877	control	G87	608	2406	631	2432	G87	G87	firm match	1
+a	4	401204	922	control	G3	998	2540	1051	2620	G3	G3	firm match	1
+a	4	401204	923	target	?	1046	2597	1065	2620	G296	G296	firm match	-
+a	4	401204	924	control	G2	1073	2589	1137	2619	G2	G2	firm match	1
+a	4	401301	931	target	?	564	2613	637	2666	[G5]	[G5]	tentative match	-
+a	4	401401	950	target	?	623	2717	648	2744	[G87]	[G87]	tentative match	-
+a	4	401402	957	target	?	987	2742	1013	2764	G296	G296	firm match	-
+a	4	401402	958	control	G75	1011	2738	1044	2783	G75	G75	firm match	1
+a	4	401902	1043	target	?	1822	2694	1852	2719	G296	G296	firm match	-
+a	4	402003	1064	control	G2	1899	2794	1963	2826	G2	G2	firm match	1
+a	4	402003	1066	control	G64	1997	2782	2028	2824	G64	G64	firm match	1
+a	4	402003	1067	target	?	2025	2765	2099	2829	[G296]+[G8]+[G63]	[G57]+[G63]	different	-
+a	4	490101	4901001	target	?	697	391	730	421	?	?	both open	-
+a	4	490102	4901002	target	?	977	394	999	429	?	?	both open	-
+a	4	490201	4902001	target	?	710	458	731	479	?	?	both open	-
+a	4	490301	4903001	target	?	622	519	676	679	?	?	both open	-
+a	4	490401	4904001	target	?	934	1323	998	1404	?	?	both open	-
+b	5	502401	5024001	control	G75	2331	1455	2355	1490	G75	G75	firm match	1
+b	5	502401	5024003	control	G87	2374	1454	2402	1473	G87	[G87]	tentative match	1
+b	5	502401	5024005	target	?	2441	1456	2457	1477	G8	[G8]	tentative match	-
+b	5	502401	5024006	target	?	2453	1451	2483	1482	[G54]	[G63]	different	-
+b	5	502401	5024007	target	?	2475	1460	2518	1485	?	?	both open	-
+b	5	502901	5029001	control	G1	462	2635	509	2713	G1	G1	firm match	1
+b	5	502901	5029003	target	?	505	2615	522	2646	?	?	both open	-
+b	5	502901	5029005	control	G75	548	2644	598	2706	G75	G75	firm match	1
+b	5	503005	5030011	target	?	2269	2566	2292	2599	?	?	both open	-
+b	6	600305	6003015	target	?	1435	753	1498	824	[G2]	[G2]	tentative match	-
+b	6	600305	6003016	control	G87	1507	796	1536	826	G87	G87	firm match	1
+b	6	600503	6005009	target	?	1202	839	1271	896	[G5]	[G5]	tentative match	-
+b	6	600503	6005010	control	G75	1266	869	1301	926	G75	[G75]	tentative match	1
+b	6	601401	6014001	control	G2	630	2469	698	2499	G2	G2	firm match	1
+b	6	601401	6014004	target	?	762	2470	792	2497	[G87]	[G87]	tentative match	-
+b	6	601401	6014005	control	G8	794	2468	819	2497	G8	G8	firm match	1
+b	6	690101	6901001	target	?	753	2116	812	2202	?	?	both open	-
+b	6	690201	6902001	target	?	965	344	1027	448	?	?	both open	-

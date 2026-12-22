@@ -1,0 +1,44 @@
+test	row	left	right	first_left	first_right	order
+firm	20	72	73		17500409	missing
+firm	22	80	84			missing
+firm	23	87	93	17501006	17501101	forward
+firm	36	151	152	17801006		missing
+firm	38	159	160	17801124	17801415	forward
+firm	45	191	192		18000103	missing
+firm	49	203	204			missing
+firm	50	205	206			missing
+firm	52	212	213	18003404		missing
+loose	20	72	73	17500203	17500106	reverse
+loose	22	80	84	17500504		missing
+loose	23	87	93	17500905		missing
+loose	36	151	152	17801006	17801018	forward
+loose	38	159	160	17801002	17801012	forward
+loose	45	191	192	18000408	18000204	reverse
+loose	49	203	204	18002005	18001908	reverse
+loose	50	205	206		18002704	missing
+loose	52	212	213	18003404	18003508	forward
+four	20	72	73	17500405		missing
+four	22	80	84	17500606		missing
+four	23	87	93	17501002		missing
+four	36	151	152	17801014	17801018	forward
+four	38	159	160	17801002		missing
+four	45	191	192	18000408	18000204	reverse
+four	49	203	204		18002007	missing
+four	50	205	206			missing
+four	52	212	213	18003404	18003601	forward
+adjacent	20	72	73	17500505	17500602	forward
+adjacent	22	80	84	17500405	17500307	reverse
+adjacent	23	87	93	17500508		missing
+adjacent	36	151	152	17801604	17801605	forward
+adjacent	38	159	160	17801605	17801602	reverse
+adjacent	49	203	204		18001703	missing
+adjacent	50	205	206			missing
+adjacent	52	212	213	18003301		missing
+adjacent-loose	20	72	73	17500505	17500602	forward
+adjacent-loose	22	80	84	17500106	17500203	forward
+adjacent-loose	23	87	93	17500508	17500505	reverse
+adjacent-loose	36	151	152	17801703	17801605	reverse
+adjacent-loose	38	159	160	17801605	17801609	forward
+adjacent-loose	49	203	204	18001802	18001706	reverse
+adjacent-loose	50	205	206	18003204		missing
+adjacent-loose	52	212	213	18003001	18003105	forward

@@ -1,0 +1,9 @@
+# Second pass on your own set
+
+The user wants a botanist's description of the illustrations. Keep your original independent reading intact. Use your own existing sheets and recheck your tiles directly where needed. Write one extra file morphology/LETTER.tsv with the same IDs as your previous file, header and tab-delimited columns
+
+id    base    foliage    apex    limits
+
+For each drawing give a very compact botanical morphological description in English. Use established precise descriptive terms, e.g. tapering, fusiform, bifurcate, fascicled, filiform, recurved, entire, cordate, sagittate, pinnately divided, dentate, opposite, nodding, radiate where justified. Avoid gratuitous jargon. Describe the drawn form, never diagnose a species, organ function or habitat. Use standard morphological features (shape, margin, position, apex, counts, attachment, sidedness, branching, surface, colour) and order as in a field guide. Write plain grammatical English or economical flora-style phrases, 20–50 words total per figure. Use no semicolons or explanatory colons. One field can be longer if only the base survives. No figure numbers in prose.
+
+base = basal structure, main axis and lateral divisions as actually depicted. A horizontal or swollen form alone cannot demonstrate a rhizome, tuber, taproot or bulb. Describe the form or say root-like if needed. foliage = leaf-like organs and arrangement, stem, blade shape, lobing, margins and venation where present. apex = flowers, fruit or upper structures if drawn, avoid assuming whether brush, rays or dots are petals, stamens, seeds, etc. limits = short specific uncertainty or what is cropped. Use a single hyphen in each absent or inapplicable field. Do not treat a cut edge as a biological termination. Check all rows. No new agents, earlier matches or outside sources.

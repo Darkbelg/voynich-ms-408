@@ -1,0 +1,133 @@
+penultimate	last	comparison	unit	match	first_n	second_n	first_hits	second_hits	scans	positive	negative	direction	pairs	discordant	score	lo	hi
+64	75	opening-middle	line	scan	113	332	73	166	26	13	9	1	1798	609	51.752	46.424	57.079
+64	75	opening-middle	line	equal	98	168	69	103	21	10	5	1	413	139	52.785	48.848	56.721
+64	75	opening-middle	line	count	98	168	69	103	21	9	8	1	413	301	62.954	49.91	75.998
+64	75	opening-middle	group	scan	801	1864	156	276	26	12	11				5.379	-1.638	12.396
+64	75	opening-middle	group	before	758	1527	154	253	26	8	11				5.112	-1.29	11.513
+64	75	opening-middle	group	both	586	840	138	156	25	9	7				5.06	-3.469	13.589
+64	75	opening-middle	group	cups	511	712	104	111	25	9	7				4.302	-3.524	12.128
+64	75	opening-middle	group	whole	62	68	22	21	10	3	3				1.672	-12.86	16.204
+64	75	opening-middle	group	same_last	222	297	125	137	19	8	5				9.915	-3.921	23.752
+64	75	opening-middle	group	wide	370	555	99	118	21	9	4				6.786	-3.686	17.258
+64	75	opening-middle	group	interior	510	764	127	147	17	9	4				5.702	-3.003	14.408
+64	75	opening-final	line	scan	112	108	72	39	25	14	2	1	1093	575	68.07	61.362	74.777
+64	75	opening-final	line	equal	60	31	43	16	13	3	3	1	73	24	55.479	36.19	74.769
+64	75	opening-final	line	count	60	31	43	16	13	5	2	1	73	52	71.918	61.63	82.206
+64	75	opening-final	group	scan	794	440	155	50	25	12	6				8.456	3.388	13.523
+64	75	opening-final	group	before	662	390	149	49	21	9	4				7.483	3.084	11.881
+64	75	opening-final	group	both	401	243	107	32	15	6	3				6.556	1.638	11.475
+64	75	opening-final	group	cups	299	218	57	23	13	6	2				5.913	0.087	11.738
+64	75	opening-final	group	whole	13	14	4	2	5	2	0				12.987	-1.978	27.952
+64	75	opening-final	group	same_last	152	76	95	27	11	7	3				17.214	3.323	31.105
+64	75	opening-final	group	wide	266	165	84	27	14	7	2				7.217	1.429	13.004
+64	75	opening-final	group	interior	366	222	98	29	11	6	1				6.42	2.718	10.122
+64	75	middle-final	line	scan	321	108	163	39	25	15	5	1	1713	885	64.682	57.206	72.158
+64	75	middle-final	line	equal	119	41	64	18	20	8	7	1	135	51	53.333	39.427	67.24
+64	75	middle-final	line	count	119	41	64	18	20	9	5	1	135	67	58.519	47.084	69.953
+64	75	middle-final	group	scan	1825	440	272	50	25	11	9				2.196	-1.764	6.157
+64	75	middle-final	group	before	1385	431	229	49	24	9	5				2.209	-2.127	6.545
+64	75	middle-final	group	both	758	336	130	39	21	7	5				3.176	-1.423	7.776
+64	75	middle-final	group	cups	601	298	70	26	18	6	4				3.128	-0.403	6.66
+64	75	middle-final	group	whole	45	42	11	5	10	2	1				7.588	-5.533	20.709
+64	75	middle-final	group	same_last	251	107	108	35	13	6	5				8.336	-2.532	19.203
+64	75	middle-final	group	wide	483	215	104	32	17	6	5				0.642	-4.395	5.678
+64	75	middle-final	group	interior	731	318	122	35	17	8	4				3.685	-1.091	8.462
+296	75	opening-middle	line	scan	113	332	64	135	26	14	9	-1	1798	811	47.247	40.71	53.784
+296	75	opening-middle	line	equal	98	168	55	84	21	8	4	-1	413	169	49.153	43.09	55.215
+296	75	opening-middle	line	count	98	168	55	84	21	8	7	-1	413	262	50.726	43.181	58.272
+296	75	opening-middle	group	scan	801	1864	102	227	26	11	12				0.181	-2.716	3.078
+296	75	opening-middle	group	before	758	1527	100	198	26	10	10				-1.17	-4.296	1.955
+296	75	opening-middle	group	both	586	840	72	117	25	7	8				-3.235	-7.826	1.357
+296	75	opening-middle	group	cups	511	712	63	96	25	6	9				-2.953	-7.022	1.117
+296	75	opening-middle	group	whole	62	68	9	9	10	2	2				2.859	-11.549	17.266
+296	75	opening-middle	group	same_last	222	297	54	103	19	4	8				-10.734	-20.907	-0.561
+296	75	opening-middle	group	wide	370	555	47	87	21	5	8				-3.985	-8.69	0.72
+296	75	opening-middle	group	interior	510	764	62	107	17	6	7				-3.647	-8.649	1.354
+296	75	opening-final	line	scan	112	108	63	53	25	9	4	1	1093	508	52.287	44.37	60.205
+296	75	opening-final	line	equal	60	31	31	19	13	1	5	-1	73	29	64.384	58.576	70.191
+296	75	opening-final	line	count	60	31	31	19	13	1	6	1	73	45	39.726	33.536	45.917
+296	75	opening-final	group	scan	794	440	101	76	25	6	12				-4.525	-7.372	-1.678
+296	75	opening-final	group	before	662	390	87	70	21	4	12				-4.206	-7.03	-1.381
+296	75	opening-final	group	both	401	243	47	45	15	2	6				-8.729	-13.855	-3.604
+296	75	opening-final	group	cups	299	218	34	37	13	1	5				-6.824	-11.674	-1.975
+296	75	opening-final	group	whole	13	14	0	4	5	0	3				-31.169	-56.555	-5.783
+296	75	opening-final	group	same_last	152	76	38	38	11	1	5				-19.346	-27.427	-11.265
+296	75	opening-final	group	wide	266	165	29	30	14	1	7				-9.402	-13.995	-4.809
+296	75	opening-final	group	interior	366	222	42	45	11	2	6				-9.62	-14.883	-4.356
+296	75	middle-final	line	scan	321	108	135	53	25	13	10	1	1713	791	51.839	44.541	59.137
+296	75	middle-final	line	equal	119	41	52	26	20	4	10	1	135	54	38.148	28.962	47.334
+296	75	middle-final	line	count	119	41	52	26	20	6	10	1	135	86	39.63	26.912	52.347
+296	75	middle-final	group	scan	1825	440	227	76	25	11	12				-4.002	-7.999	-0.005
+296	75	middle-final	group	before	1385	431	178	75	24	8	13				-4.237	-6.625	-1.849
+296	75	middle-final	group	both	758	336	121	58	21	5	9				-3.125	-6.606	0.357
+296	75	middle-final	group	cups	601	298	80	45	18	3	7				-3.148	-7.153	0.857
+296	75	middle-final	group	whole	45	42	5	9	10	2	5				-11.981	-31.484	7.522
+296	75	middle-final	group	same_last	251	107	98	51	13	3	7				-7.802	-14.924	-0.68
+296	75	middle-final	group	wide	483	215	77	37	17	4	7				-4.099	-10.041	1.844
+296	75	middle-final	group	interior	731	318	117	57	17	2	8				-3.646	-7.312	0.021
+87	54	opening-middle	line	scan	113	332	58	173	26	10	15	-1	1798	899	50.806	43.625	57.987
+87	54	opening-middle	line	equal	98	168	51	91	21	10	9	-1	413	214	49.516	40.163	58.869
+87	54	opening-middle	line	count	98	168	51	91	21	10	10	-1	413	259	49.153	37.367	60.939
+87	54	opening-middle	group	scan	801	1864	80	258	26	9	17				-1.682	-6.074	2.71
+87	54	opening-middle	group	before	758	1527	71	182	26	9	15				-1.271	-4.782	2.24
+87	54	opening-middle	group	both	586	840	57	87	25	9	11				-1.053	-4.049	1.943
+87	54	opening-middle	group	cups	511	712	45	65	25	8	12				-0.827	-4.062	2.409
+87	54	opening-middle	group	whole	62	68	3	6	10	1	3				-2.373	-9.628	4.882
+87	54	opening-middle	group	same_last	66	91	34	43	12	5	2				3.554	-4.054	11.161
+87	54	opening-middle	group	wide	370	555	30	43	21	9	8				0.327	-2.584	3.238
+87	54	opening-middle	group	interior	510	764	52	84	17	6	9				-1.183	-4.463	2.098
+87	54	opening-final	line	scan	112	108	58	38	25	14	7	1	1093	576	62.26	55.704	68.815
+87	54	opening-final	line	equal	60	31	30	14	13	4	5	-1	73	35	53.425	46.669	60.18
+87	54	opening-final	line	count	60	31	30	14	13	5	4	-1	73	44	52.74	40.936	64.543
+87	54	opening-final	group	scan	794	440	80	49	25	12	11				-0.825	-5.02	3.37
+87	54	opening-final	group	before	662	390	67	42	21	11	7				-0.189	-2.504	2.126
+87	54	opening-final	group	both	401	243	44	20	15	5	2				2.781	-0.522	6.083
+87	54	opening-final	group	cups	299	218	27	18	13	5	2				1.698	-2.192	5.587
+87	54	opening-final	group	whole	13	14	1	2	5	1	1				0.0	-23.856	23.856
+87	54	opening-final	group	same_last	26	19	14	10	7	3	1				14.15	-18.067	46.367
+87	54	opening-final	group	wide	266	165	24	8	14	6	0				5.087	1.507	8.667
+87	54	opening-final	group	interior	366	222	41	19	11	5	1				2.961	-0.241	6.162
+87	54	middle-final	line	scan	321	108	169	38	25	20	4	1	1713	828	59.574	55.69	63.458
+87	54	middle-final	line	equal	119	41	54	19	20	6	8	-1	135	67	54.074	46.468	61.68
+87	54	middle-final	line	count	119	41	54	19	20	8	7	1	135	78	47.037	39.395	54.679
+87	54	middle-final	group	scan	1825	440	254	49	25	16	9				0.131	-1.933	2.194
+87	54	middle-final	group	before	1385	431	166	48	24	14	9				0.055	-2.379	2.489
+87	54	middle-final	group	both	758	336	77	37	21	6	9				-1.68	-5.852	2.491
+87	54	middle-final	group	cups	601	298	56	32	18	5	8				-2.789	-7.011	1.433
+87	54	middle-final	group	whole	45	42	4	5	10	2	2				-3.035	-15.668	9.597
+87	54	middle-final	group	same_last	75	45	33	25	11	2	4				-9.646	-26.385	7.092
+87	54	middle-final	group	wide	483	215	35	19	17	4	7				-1.096	-5.042	2.851
+87	54	middle-final	group	interior	731	318	73	36	17	5	9				-2.274	-6.36	1.812
+57	63	opening-middle	line	scan	113	332	57	83	26	16	6	1	1798	774	57.008	50.842	63.174
+57	63	opening-middle	line	equal	98	168	53	50	21	13	0	1	413	177	60.291	54.006	66.575
+57	63	opening-middle	line	count	98	168	53	50	21	13	1	1	413	218	59.927	52.771	67.084
+57	63	opening-middle	group	scan	801	1864	74	108	26	17	5				2.374	1.165	3.583
+57	63	opening-middle	group	before	758	1527	69	92	26	12	5				1.649	0.418	2.879
+57	63	opening-middle	group	both	586	840	48	54	25	9	3				1.769	-0.755	4.293
+57	63	opening-middle	group	cups	511	712	48	52	25	10	2				2.259	-0.177	4.695
+57	63	opening-middle	group	whole	62	68	3	6	10	1	2				-4.315	-12.588	3.958
+57	63	opening-middle	group	same_last	63	72	30	41	13	1	4				-6.271	-12.877	0.334
+57	63	opening-middle	group	wide	370	555	21	22	21	6	2				1.663	-0.741	4.068
+57	63	opening-middle	group	interior	510	764	44	51	17	8	2				2.417	-0.194	5.027
+57	63	opening-final	line	scan	112	108	57	26	25	15	2	1	1093	526	64.639	61.349	67.928
+57	63	opening-final	line	equal	60	31	32	8	13	5	3	-1	73	32	40.411	30.091	50.731
+57	63	opening-final	line	count	60	31	32	8	13	5	3	-1	73	38	41.781	25.276	58.285
+57	63	opening-final	group	scan	794	440	74	32	25	14	4				1.918	-1.505	5.34
+57	63	opening-final	group	before	662	390	56	30	21	6	4				-0.064	-4.59	4.462
+57	63	opening-final	group	both	401	243	31	21	15	4	2				1.567	-2.258	5.392
+57	63	opening-final	group	cups	299	218	31	21	13	4	2				2.325	-3.301	7.95
+57	63	opening-final	group	whole	13	14	0	1	5	0	1				-3.896	-12.408	4.616
+57	63	opening-final	group	same_last	33	29	15	16	7	0	3				-12.27	-17.288	-7.252
+57	63	opening-final	group	wide	266	165	15	15	14	2	3				-1.62	-4.692	1.453
+57	63	opening-final	group	interior	366	222	29	20	11	4	2				1.693	-1.263	4.649
+57	63	middle-final	line	scan	321	108	82	26	25	15	5	1	1713	674	57.414	52.431	62.397
+57	63	middle-final	line	equal	119	41	27	8	20	5	4	-1	135	47	51.111	41.306	60.917
+57	63	middle-final	line	count	119	41	27	8	20	5	4	-1	135	48	51.481	41.303	61.66
+57	63	middle-final	group	scan	1825	440	107	32	25	14	6				-0.657	-4.039	2.725
+57	63	middle-final	group	before	1385	431	76	31	24	5	7				-1.421	-4.908	2.066
+57	63	middle-final	group	both	758	336	47	27	21	3	6				-0.817	-3.091	1.457
+57	63	middle-final	group	cups	601	298	43	27	18	4	5				-1.047	-3.878	1.784
+57	63	middle-final	group	whole	45	42	5	4	10	2	1				6.23	-4.301	16.761
+57	63	middle-final	group	same_last	50	32	23	16	9	0	1				-8.175	-26.631	10.281
+57	63	middle-final	group	wide	483	215	20	15	17	3	4				-1.033	-3.302	1.237
+57	63	middle-final	group	interior	731	318	43	25	17	2	5				-1.113	-3.402	1.176

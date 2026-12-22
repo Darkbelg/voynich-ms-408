@@ -1,0 +1,19 @@
+scans	measure	condition	sites	matches	unknown
+135-154	G799	end	844	60	13
+135-154	G799	20-80	4060	11	25
+135-154	G799	81-150	10	0	0
+135-154	G799	>150	11	0	0
+135-154	following G75	any	359	341	0
+135-154	following G75	left gap >= 10 or start	29	25	0
+135-154	following G75	left gap >= 15 or start	15	11	0
+135-154	following G75	left gap >= 20 or start	6	3	0
+135-154	following G75	left gap >= 25 or start	3	2	0
+183-205	G799	end	1084	241	39
+183-205	G799	20-80	6056	42	37
+183-205	G799	81-150	7	1	1
+183-205	G799	>150	6	1	0
+183-205	following G75	any	495	414	0
+183-205	following G75	left gap >= 10 or start	44	34	0
+183-205	following G75	left gap >= 15 or start	25	20	0
+183-205	following G75	left gap >= 20 or start	15	11	0
+183-205	following G75	left gap >= 25 or start	8	5	0

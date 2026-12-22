@@ -1,0 +1,1235 @@
+{
+  "figure": [
+    "POLAR",
+    "EXPE",
+    "TOARE",
+    "O\u2019CETE",
+    "O\u2019COR"
+  ],
+  "witnesses": [
+    {
+      "cholar": [
+        "ZL",
+        "IT",
+        "H",
+        "V",
+        "U"
+      ],
+      "chodar": [
+        "R"
+      ]
+    },
+    {
+      "ypchy": [
+        "ZL",
+        "IT",
+        "H",
+        "U",
+        "V"
+      ],
+      "yypchy": [
+        "C"
+      ]
+    },
+    {
+      "doaro": [
+        "ZL",
+        "IT",
+        "H",
+        "U"
+      ],
+      "doary": [
+        "V"
+      ]
+    },
+    {
+      "otydy": [
+        "ZL",
+        "IT",
+        "H",
+        "V",
+        "U"
+      ]
+    },
+    {
+      "otor": [
+        "ZL",
+        "IT",
+        "H",
+        "V",
+        "U"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "inputs": [
+        "cholar",
+        "ypchy",
+        "doaro",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [
+        "H",
+        "IT",
+        "U",
+        "ZL"
+      ],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [],
+        "B": [],
+        "C": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "o": "o",
+                "c": "t",
+                "e": "y",
+                "t": "d",
+                "r": "r",
+                "p": "ch",
+                "l": "l",
+                "a": "a",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "C": {
+                "read": "toaro",
+                "unread": ""
+              }
+            }
+          }
+        ],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "folar",
+          "foln",
+          "polar",
+          "poln"
+        ],
+        [
+          "essfe",
+          "esspe",
+          "exfe",
+          "expe"
+        ],
+        [
+          "toaro",
+          "tono"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "folar",
+          "exfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "folar",
+          "expe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "exfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "expe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "exfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "expe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "exfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "expe",
+          "tono",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "cholar",
+        "ypchy",
+        "doary",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [
+        "V"
+      ],
+      "compatible_permutations": [
+        {
+          "assignment": [
+            "polar",
+            "expe",
+            "toare",
+            "ocete",
+            "ocor"
+          ],
+          "models": [
+            [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "p": "ch",
+                "l": "l",
+                "x": "p"
+              }
+            ]
+          ]
+        }
+      ],
+      "omissions": {
+        "A": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "x": "p",
+                "p": "ch"
+              }
+            ],
+            "prediction": {
+              "A": {
+                "read": "po",
+                "unread": "lar"
+              }
+            }
+          },
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "x": "pc",
+                "p": "h"
+              }
+            ],
+            "prediction": {
+              "A": {
+                "read": "",
+                "unread": "cholar"
+              }
+            }
+          }
+        ],
+        "B": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "p": "ch",
+                "l": "l"
+              }
+            ],
+            "prediction": {
+              "B": {
+                "read": "e",
+                "unread": "pchy"
+              }
+            }
+          }
+        ],
+        "C": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "o": "o",
+                "c": "t",
+                "e": "y",
+                "t": "d",
+                "r": "r",
+                "p": "ch",
+                "l": "l",
+                "a": "a",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "C": {
+                "read": "toare",
+                "unread": ""
+              }
+            }
+          }
+        ],
+        "D": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "p": "ch",
+                "l": "l",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "D": {
+                "read": "ocete",
+                "unread": ""
+              }
+            }
+          }
+        ],
+        "E": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "p": "ch",
+                "l": "l",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "E": {
+                "read": "ocor",
+                "unread": ""
+              }
+            }
+          }
+        ],
+        "CD": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "o": "o",
+                "c": "t",
+                "r": "r",
+                "p": "ch",
+                "l": "l",
+                "a": "a",
+                "e": "y",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "C": {
+                "read": "",
+                "unread": "doary"
+              },
+              "D": {
+                "read": "oce",
+                "unread": "dy"
+              }
+            }
+          }
+        ],
+        "DE": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "p": "ch",
+                "l": "l",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "D": {
+                "read": "o",
+                "unread": "tydy"
+              },
+              "E": {
+                "read": "o",
+                "unread": "tor"
+              }
+            }
+          }
+        ],
+        "CDE": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "p": "ch",
+                "o": "o",
+                "l": "l",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "x": "p"
+              }
+            ],
+            "prediction": {
+              "C": {
+                "read": "",
+                "unread": "doary"
+              },
+              "D": {
+                "read": "o",
+                "unread": "tydy"
+              },
+              "E": {
+                "read": "o",
+                "unread": "tor"
+              }
+            }
+          }
+        ]
+      },
+      "table_outputs": [
+        [
+          "folar",
+          "foln",
+          "polar",
+          "poln"
+        ],
+        [
+          "essfe",
+          "esspe",
+          "exfe",
+          "expe"
+        ],
+        [
+          "toare",
+          "tone"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": true,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "folar",
+          "exfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "folar",
+          "expe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "exfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "expe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "exfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "expe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "exfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "expe",
+          "tone",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "cholar",
+        "yypchy",
+        "doaro",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "folar",
+          "foln",
+          "polar",
+          "poln"
+        ],
+        [
+          "eessfe",
+          "eesspe",
+          "eexfe",
+          "eexpe"
+        ],
+        [
+          "toaro",
+          "tono"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "folar",
+          "eexfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "folar",
+          "eexpe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "eexfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "eexpe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "eexfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "eexpe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "eexfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "eexpe",
+          "tono",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "cholar",
+        "yypchy",
+        "doary",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [],
+        "B": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "p": "ch",
+                "l": "l"
+              }
+            ],
+            "prediction": {
+              "B": {
+                "read": "ee",
+                "unread": "pchy"
+              }
+            }
+          }
+        ],
+        "C": [],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "folar",
+          "foln",
+          "polar",
+          "poln"
+        ],
+        [
+          "eessfe",
+          "eesspe",
+          "eexfe",
+          "eexpe"
+        ],
+        [
+          "toare",
+          "tone"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "folar",
+          "eexfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "folar",
+          "eexpe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "eexfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "foln",
+          "eexpe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "eexfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "polar",
+          "eexpe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "eexfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "poln",
+          "eexpe",
+          "tone",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "chodar",
+        "ypchy",
+        "doaro",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "fotar",
+          "fotn",
+          "potar",
+          "potn"
+        ],
+        [
+          "essfe",
+          "esspe",
+          "exfe",
+          "expe"
+        ],
+        [
+          "toaro",
+          "tono"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "fotar",
+          "exfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotar",
+          "expe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "exfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "expe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "exfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "expe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "exfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "expe",
+          "tono",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "chodar",
+        "ypchy",
+        "doary",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "x": "p",
+                "p": "ch"
+              }
+            ],
+            "prediction": {
+              "A": {
+                "read": "potar",
+                "unread": ""
+              }
+            }
+          },
+          {
+            "model": [
+              1,
+              "",
+              {
+                "t": "d",
+                "o": "o",
+                "a": "a",
+                "r": "r",
+                "e": "y",
+                "c": "t",
+                "x": "pc",
+                "p": "h"
+              }
+            ],
+            "prediction": {
+              "A": {
+                "read": "",
+                "unread": "chodar"
+              }
+            }
+          }
+        ],
+        "B": [],
+        "C": [],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "fotar",
+          "fotn",
+          "potar",
+          "potn"
+        ],
+        [
+          "essfe",
+          "esspe",
+          "exfe",
+          "expe"
+        ],
+        [
+          "toare",
+          "tone"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "fotar",
+          "exfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotar",
+          "expe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "exfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "expe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "exfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "expe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "exfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "expe",
+          "tone",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "chodar",
+        "yypchy",
+        "doaro",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "fotar",
+          "fotn",
+          "potar",
+          "potn"
+        ],
+        [
+          "eessfe",
+          "eesspe",
+          "eexfe",
+          "eexpe"
+        ],
+        [
+          "toaro",
+          "tono"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "fotar",
+          "eexfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotar",
+          "eexpe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "eexfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "eexpe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "eexfe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "eexpe",
+          "toaro",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "eexfe",
+          "tono",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "eexpe",
+          "tono",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        "chodar",
+        "yypchy",
+        "doary",
+        "otydy",
+        "otor"
+      ],
+      "shared_witness_codes": [],
+      "compatible_permutations": [],
+      "omissions": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": [],
+        "E": []
+      },
+      "table_outputs": [
+        [
+          "fotar",
+          "fotn",
+          "potar",
+          "potn"
+        ],
+        [
+          "eessfe",
+          "eesspe",
+          "eexfe",
+          "eexpe"
+        ],
+        [
+          "toare",
+          "tone"
+        ],
+        [
+          "ocete"
+        ],
+        [
+          "ocor"
+        ]
+      ],
+      "table_tuples": 32,
+      "table_includes_figure": false,
+      "table_tuples_also_fitting_strict_rule": [
+        [
+          "fotar",
+          "eexfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotar",
+          "eexpe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "eexfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "fotn",
+          "eexpe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "eexfe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potar",
+          "eexpe",
+          "toare",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "eexfe",
+          "tone",
+          "ocete",
+          "ocor"
+        ],
+        [
+          "potn",
+          "eexpe",
+          "tone",
+          "ocete",
+          "ocor"
+        ]
+      ]
+    }
+  ]
+}

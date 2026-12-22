@@ -1,0 +1,74 @@
+I have now read every file in the packet. Report follows.
+
+---
+
+**FIRST LOOK** (made from page.png + the six views only, before opening signs/words/proofs/draft)
+
+Scan 92, image 092_46v_1006165.tif, 2938 x 3769. Recto-style leaf with one plant drawing; all ink text sits in the top third. Views 3,4,5,6 (y 1144–3769) contain **no writing at all** — only the drawing (flower heads, two large toothed leaves, pale-green stems, red crescents and tan root mass) and blank parchment. Writing is therefore wholly inside views 1 and 2.
+
+Block and row count by eye:
+- Block A: a full-width paragraph of **7 rows**, left edge consistently x≈590–610, top row baseline y≈430, last row baseline y≈790. Rows slope slightly up to the right (right ends sit ~60–80px higher than the left starts).
+- Block B: a right-hand block of **6 rows**, x from ≈1690 to ≈2570, y≈740 down to ≈1015, stepping right/down around the top of the flower heads; last row is short (2 groups only, y≈1000).
+- Row 7 of Block A ends at x≈1500; Block B's first row begins at x≈1690. The interval x≈1500–1690 is **blank parchment, not covered by the drawing** — a true gap of ~185px on a shared baseline band (y≈730–800). Ordinary word gaps on this page run ~15–60px, so this is a genuine split, not a word space; but note the two pieces are on one visual line.
+- Marginal/edge writing: a vertical column of ink fragments along the extreme right, x≈2860–2938, y≈480–1500 (seen in views 2 and 4). The binding/gutter fold line runs at x≈2838–2845; **all of this ink lies beyond that fold**, i.e. on the adjoining leaf, not on this page. Several fragments are cut by the image edge at x=2938.
+- Above row 1 there are small separate-looking marks at roughly x≈600, 870, 1180, 1480, 1830, 2100, 2270 (y≈320–400). Following each row by hand these resolve as the **ascenders/loops of tall gallows belonging to row 1**, not superscripts.
+- Illustration vs ink: no text touches the drawing anywhere; the nearest approach is Block B row 6 (y≈1010) sitting ~80px above the uppermost flower head at x≈1760.
+- Non-ink features: broad pale **green pigment offset** above row 1, x≈850–1950, y≈180–360 (transfer from facing leaf, not writing); a small rust/orange rough patch at approx (780–830, 815–860) sitting under the weak series in row 7; a tiny dark point near (835, 885); scattered brown foxing in blank parchment below (e.g. near 2050–2200, 1050–1200 and 1900–2100, 1700–2100); a green fleck near (1810, 3000) in view 6; grey conservation tape at the head and foot of the gutter (x≈440–560).
+- Cannot see / doubtful: the lowest-contrast ends of Block B rows 10–12 near x≈2500–2570 (thin, pale); the exact number of short slants inside the "arch…bowl" runs in rows 1, 2, 4 and 6; everything right of x≈2900 (edge-cut).
+- Skipped: nothing; but x<442 is binding/edge, and y>1110 carries no ink.
+
+---
+
+**REVIEW**
+
+Structure
+- **7.x / 8.x split.** The draft's decision to treat the y≈730–800 band as row 7 (left, x611–1508) plus row 8 (right, x1693–2566) agrees with what I measure: a 185px blank interval, far above the largest in-row gap recorded anywhere on the page (59). Keep the split, but the two rows share one ruling; a second editor should record them as one physical line with a block break.
+- **Rows 951–959** (x2850–2938) are correctly "held aside". I confirm independently that they lie right of the gutter fold at x≈2838–2845 and belong to the adjoining leaf; the crops in proof3 for 952.1, 953.1, 955.1, 957.1, 959.1 all run into the image edge. Recommend they stay out of any word list for this page. Two specific doubts: 958.1 (?296: 2933,1401,2938,1420) is 5px wide and I can see nothing distinguishable there — propose dropping it as unverifiable; and the ink I can actually see in the strip y1370–1510 sits nearer x≈2890–2915, i.e. ~15–25px **left** of the 958.1/959.1 rectangles — recheck placement.
+
+Rectangles / boundaries
+- **1.1** — ?7 begins at x=562. Every other row on the page starts between x=590 and x=611, and the first ink of row 1 looks to me to be at x≈600. Proposed corrected rectangle: 596,367,636,464 (recheck left edge).
+- **3.11** (draft line 40, "Marked ?64 75") — the ?64 rectangle 2235,483,2298,532 is 63px wide, roughly double every other 64 on the page (26–33px), and it overlaps both the preceding Marked (ends 2245) and the following 75 (starts 2292). This almost certainly covers **two glyphs**. Proposed split: 2240,483,2268,532 and 2268,481,2298,530, with the second left as ?64 / ?296. Possible missing sign here.
+- **4.12** (draft line 55, row 4 end) — +4:2416,509,2492,570 and ?4:2487,512,2551,588 overlap, and the +4 bar rectangle itself (2416,545,2492,570) ends inside the ?4. In the crop one long low bar appears to run continuously under both uprights. Decide between (a) one composite with a single bar crossing both posts, or (b) +4 followed by a plain gallows whose own bar is the same stroke. If one post only sits through the bar, "+Crossed" is the better fit than ?4. Flagged as a join/boundary case, not a sign correction.
+- **11.1** (draft line 112) — triple overlap: ?1 1717–1771, 87 1765–1787, 54 1775–1818, then ?Marked 1819–1866. Three groups share the span 1765–1818. Boundaries need redrawing; I cannot resolve the 87-vs-54 division by eye at this scale.
+- **5.6** (draft line 62) — ?64 1476–1502 overlaps 75 1493–1531; ?36005026 at 1572,634,1595,656 is 23px wide against the usual 13–19 for that mark and overlaps ?54 at 1588. Suspect one boundary too far right.
+- **12.2** (draft line 119) — 57 1864–1891 overlaps ?54 1883–1924; minor, but worth a nudge.
+- **13.1** (draft line 125) — 75:1816,1025,1863,1095 is 47x70, far larger than any other 75 (typically ~26x45). Either the descender is being over-run or two marks are enclosed. Recheck lower bound; I read the row-13 ink as sitting y≈985–1050.
+
+Sign calls to check (all at crop resolution, so flagged rather than asserted)
+- **1.5** (draft line 6, first group "296") — the leading glyph reads to me as a closed round bowl, i.e. **87**, not the two open cups of 296; the rectangle 1099,420,1121,442 is square like the other 87s. This is exactly the "open cup vs arch/bowl" case warned about. Propose 296 → 87.
+- **1.1** (draft line 2) — "?296 ?296" for 612–629 and 630–645 gives four arcs in 33px (~8px each), half the width of arcs elsewhere. Alternative reading: a single 87 or a single 296. Preserve as 296/87 alternatives.
+- **3.9 vs 11.4** — labelled "87 **7** 75" and "87 **3** 75". The two crops look to me like the same word, and the gallows boxes are near-identical (57x55 vs 50x57). Since 3 has two shafts to base and 7 only one, one of these labels is wrong; I read two shafts in both, so the likely correction is **3.9: 7 → 3**. Second editor should settle it on the original.
+- Generally, 7 appears in this draft at two very different sizes (e.g. 68x77 at 1823,334 but 51x56 at 1891,415). That may be real (tall vs short gallows), but the whole 3/7 assignment across rows 1–3 deserves one dedicated pass; I could not separate them reliably in every crop.
+- **7.5** (draft line 86, ?54 at 1162,753,1211,799) — a one-group "word". The crop shows a small cross/star-shaped mark, which does not match the paired loops of group 54. Keep as unresolved; closest visual alternatives in order: 36005026, 799, or a stray/correction mark rather than a word. Also note 7.5 sits directly beside the orange patch flagged at 780,818,821,854.
+- **7.4** (draft line 85) — ends "?64" with no final 75, while the three sister groups 5.8, 7.6, 7.7 (same 296-296-296-64 run) all close with 75. The crop seems to show a descending tail at its right edge. **Possible missing sign**: check x1155–1195, y763–808 for a clipped 75.
+- **+13 counts** — all five are internally consistent with their sub-rectangles: row 1 (4 parts), 2.11 (4), 4.1 (4), 4.4 (3), 6.4 (4), i.e. arch + n-2 slants + bowl. By eye I cannot exclude a **third** slant in 4.10 (draft line 53) and 6.4 (draft line 73), where the minim run looks slightly longer than in 1.12/4.1. Recount on the original between the arch's right leg and the start of the final bowl.
+- **2.11** (draft line 25) — the final sub-rectangle 2122,420,2144,472 overlaps the preceding slant (2111–2127) and runs deeper than the rest of the group. Confirm the closing element is a rounded bowl and not a tailed 75; if tailed, the group is not +13.
+- **10.7** (draft line 110, "dense angled post") — I agree the second element is far heavier and more angled than the 799 sign picture. Note that a line-final ?799 recurs at the ends of rows 7, 9, 11 and 12 and at 6.11, which supports 799 as a genuine line-final habit here; but this particular one should stay uncertain, alternatives 63 or a blotted gallows.
+- **3.6** (draft line 36, "dark wedge separate on right") — the wedge sits just right of the 75 at 1689–1712 and just left of the group-1 ascender at 1741,513. It may not be separate ink at all but the left arm/approach stroke of that following 1. Recommend re-examining as a possible join rather than unexplained ink.
+- **12.x** (draft line 121, "bar pale") and the yellow spot at 2028,972,2047,984 — both confirmed as sensible cautions; the +4 bar there is the faintest on the page.
+
+Unexplained / non-ink
+- The green wash above row 1 (x≈850–1950, y≈180–360) is not recorded in the draft. It is pigment offset, not writing, but it overlaps the ascender zone of row 1 and should be noted so nobody reads it as marginal text.
+- The two "!" marks at 780,818,821,854 and 833,880,845,891 both match what I see; the first is an orange/rust patch in the parchment, the second a single dark point. Neither is ink of the text hand.
+
+---
+
+**LINKS**
+
+LINK 54 2.6 5.3 6.8 8.2
+LINK 4 5.5 11.2
+LINK =5.2 6.3 9.2
+LINK =2.5 2.14 5.7
+LINK =5.8 7.6 7.7
+
+Notes on these: Word 54 and Word 4 are taken on the picture, not on code agreement — reference 54 (and 55, 62) show the hook-initial run closing with loop + tail, which is what 2.6/5.3/6.8/8.2 show, whereas references 83/84/90/92 close without the loop and so are **not** proposed as a cover here. 6.5 ("?1 87 ?3 296 ?64 75") is probably a sixth member of the Word 54 set but its first group is doubtful, so it is left out. 7.4 would join the 5.8/7.6/7.7 repetition if the missing final 75 is confirmed. 12.1 is a one-element-shorter variant of the 2.5/2.14/5.7 set and is deliberately left out. All other candidate links were unresolved at this resolution and are omitted.
+
+---
+
+**LIMITS**
+
+- Covered, read in full: VERIFY.md, source.txt, page.png, view1–view6, signs.png, words1–words9, proof1–proof3, draft.txt. Nothing in the packet was left unread.
+- Rows covered: all 13 text rows (1–13, i.e. 110 word positions) and all 9 held-aside edge rows (951–959). My independent per-row word counts agree with the draft for rows 1, 7, 8 and 13; for rows 2–6 and 9–12 my counts were within ±1 of the draft and I did not treat the difference as a finding.
+- Proof coverage: every labelled crop on proof1 (1.1–5.3), proof2 (5.4–12.5) and proof3 (13.1, 13.2 and the nine 95x.1 held-aside crops) was looked at.
+- Not covered / not verifiable by eye: the interior of the +13 slant runs at 4.10 and 6.4; the 3-vs-7 distinction in several row 1–3 crops; anything right of x≈2900 (cut by the image edge); the faintest line-ends of rows 10–12 beyond x≈2500. No region of the page was skipped, but views 3–6 contain no text and were checked only for stray ink, of which I found none.
+- Method: ordinary colour pictures only, read by eye; no transcription, no sound values, no outside sources, no tools beyond Read. No files were changed.

@@ -1,0 +1,13 @@
+mode	strict	controls	n	at_second	same	relative_end
+index	1	all	35	1	2	0
+index	1	both	6	1	1	0
+index	1	outside	33	0	1	0
+index	0	all	35	1	1	0
+index	0	both	6	1	1	0
+index	0	outside	34	0	0	0
+trial	1	all	37	1	2	1
+trial	1	both	6	1	1	0
+trial	1	outside	35	0	1	1
+trial	0	all	36	1	1	1
+trial	0	both	6	1	1	0
+trial	0	outside	35	0	0	1

@@ -1,0 +1,21 @@
+Reader 09. Native coordinates exclusive right and bottom. Spatial order from upper meeting point rightwards then downward then leftward. No fixed start or traversal. Short inside runs inspected top down. Blank gaps unmeasured. Crop names give scan-x-y, full views scan.jpg.
+- 130 71v s1F1 1709 533 2289 1127
+- 130 71v s1F2 2285 1148 2323 1277
+- 130 71v s1F3 2180 1594 2313 1907
+- 130 71v s1F4 1703 1923 2198 2322
+- 130 71v s1FS 2107 1651 2206 1810
+- 130 72r1 s1F1 3616 568 4116 1165
+- 130 72r1 s1F2 4091 1181 4157 1341
+- 130 72r1 s1F3 3988 1377 4160 1858
+- 130 72r1 s1F4 3454 1887 3999 2291
+- 130 72r1 s1FS 3955 1400 4030 1603
+- 130 72r2 s1F1 5488 571 5998 1150
+- 130 72r2 s1F2 5425 1850 5920 2283
+- 130 72r3 s1F1 7417 398 7651 545
+- 130 72r3 s1F2 7780 685 8054 1071
+- 130 72r3 s1F3 8024 1080 8136 1807
+- 130 72r3 s1FS 7952 1344 8039 1555
+- 130 72r3 s1FT 7933 1551 7985 1719
+- 130 72r3 s1F4 7553 1810 8079 2456
+- 130 72r3 s1F5 7313 2442 7541 2570
+130 endpoints A to b2L. 71v x1675 y535 to x1659 y2312 with gutter x2310 y1277–1594. 72r1 x3610 y563 to x3436 y2246, stain near x4130 y1310. 72r2 x5488 y605 to x5396 y2265, unresolved convergence x5990 y1150–1849, s1F2 tentative reappearance, earlier b4S retained inside. 72r3 x7406 y390 to x7305 y2555. Correction to b4O description. It was outer of two guided bends but a still farther arc runs near x8100 and follows the crown band. F3 covers that separate track and FS FT are inside. Fold between x7651 y545 and x7780 y685, again x7542–7553 y2450. No continuous claim through obscured areas. Interior tracks beyond prior b3 and b4 remain.

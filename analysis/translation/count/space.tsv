@@ -1,0 +1,11 @@
+mode	test	sites	scans	final	H072	H132	two_slants
+index	any	937	154	111	3	6	9
+index	whole	39	32	14	1	1	5
+index	g13	15	13	5	1	1	9
+index	exact	9	8	2	1	1	9
+index	joined	5	5	1	1	1	5
+trial	any	937	154	111	3	6	9
+trial	whole	37	31	13	0	1	4
+trial	g13	15	13	5	1	1	9
+trial	exact	9	8	2	1	1	9
+trial	joined	4	4	0	0	1	4

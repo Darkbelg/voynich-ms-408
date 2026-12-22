@@ -1,0 +1,17 @@
+from assemble import *
+def stats():
+ p=read('provenance.csv')
+ d=read('coverage.csv')
+ rr=read('row-register.csv')
+ ss=read('support-totals.csv')
+ print('n',len(p),'gaps',Counter(r['gap_basis'] for r in p),'scope',Counter(r['scope'] for r in p),'flags',Counter(r['exception'] for r in p))
+ print('conservative',sum(t['scope']=='intervening' and not any(t[k] for k in ['v1_intersecting_envelopes','exception','reading_limit']) for t in p))
+ print('coverage',{k:sum(int(r[k]) for r in d if r['scope']=='dense') for k in d[0] if k.endswith(('_rows','_spans'))})
+ print('status',Counter(r['status'] for r in rr),'actions',Counter(r['action'] for r in rr))
+ print('support',{k:sum(int(r[k]) for r in ss) for k in ss[0] if k.endswith('_px')})
+ print('no overlap',[(r['scan'],r['row']) for r in ss if r['paired_x_px']=='0'])
+ print('status of windows',Counter(t['status'] for t in read('pending.csv')))
+ print('longest combined empty',sorted([(int(t['x1'])-int(t['x0']),t['scan'],t['row'],t['x0'],t['x1']) for t in read('stretches.csv') if t['support']=='neither'],reverse=True)[:5])
+ print('queue',sum(len(t['continuation_y_candidates_only'].split()) for t in sources.values()))
+ print('readers',[(t['reader'],t['spans'],t['visual_gaps']) for t in read('ledger.csv')])
+if __name__=='__main__':stats()

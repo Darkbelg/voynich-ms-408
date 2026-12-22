@@ -1,0 +1,12 @@
+First per segment reader {True: Counter({'■■': 62, '△■': 15, '△△': 1}), False: Counter({'■■': 133, '△■': 41, '△△': 3, '■△': 2})}
+First per segment test {False: Counter({'■■': 87, '△■': 23, '△△': 3, '■△': 2}), True: Counter({'■■': 50, '△■': 19, '■△': 1})}
+Eligible horizontal examples after ▲ Counter({('●', '■'): 1045, ('◆', '■'): 450, ('◆', '△'): 124, ('●', '△'): 11})
+left ▲ match True 140 Counter({'■■': 111, '△■': 25, '△△': 3, '■△': 1})
+△■ scans 16 blocks 10 placement Counter({'under': 16, 'clear': 7, 'top': 2}) diamond on left 8
+■△ scans 1 blocks 1 placement Counter({'clear': 1}) diamond on left 0
+left None match True 155 Counter({'■■': 121, '△■': 30, '△△': 3, '■△': 1})
+△■ scans 19 blocks 11 placement Counter({'under': 19, 'clear': 8, 'top': 3}) diamond on left 8
+■△ scans 1 blocks 1 placement Counter({'clear': 1}) diamond on left 0
+left ▲ match False 162 Counter({'■■': 121, '△■': 36, '△△': 4, '■△': 1})
+△■ scans 17 blocks 11 placement Counter({'under': 18, 'clear': 15, 'top': 2, 'edge': 1}) diamond on left 10
+■△ scans 1 blocks 1 placement Counter({'clear': 1}) diamond on left 0

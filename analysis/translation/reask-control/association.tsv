@@ -1,0 +1,19 @@
+mode	region	condition	eligible	one	focal	focal_one	informative_scans	expected	p_ge
+index	other bath	same_start	85	30	6	1	3	1.3222	0.844444
+index	other bath	specific	85	30	1	0	0	0.0	1.0
+index	other bath	later	85	30	11	6	4	4.6222	0.168025
+index	other sections	same_start	710	117	106	18	32	19.8025	0.775522
+index	other sections	specific	710	117	7	0	2	0.5333	1.0
+index	other sections	later	710	117	149	21	43	26.1997	0.947711
+index	both	same_start	795	147	112	19	35	21.1248	0.79838
+index	both	specific	795	147	8	0	2	0.5333	1.0
+index	both	later	795	147	160	27	47	30.8219	0.881523
+trial	other bath	same_start	85	30	6	1	3	1.3222	0.844444
+trial	other bath	specific	85	30	1	0	0	0.0	1.0
+trial	other bath	later	85	30	11	6	4	4.6222	0.168025
+trial	other sections	same_start	686	109	100	15	31	17.3629	0.84144
+trial	other sections	specific	686	109	7	0	2	0.4583	1.0
+trial	other sections	later	686	109	134	17	40	22.4044	0.963742
+trial	both	same_start	771	139	106	16	34	18.6851	0.858259
+trial	both	specific	771	139	8	0	2	0.4583	1.0
+trial	both	later	771	139	145	23	44	27.0266	0.905653

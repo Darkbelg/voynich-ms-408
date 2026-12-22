@@ -1,0 +1,30 @@
+--- initial/retrieve.py
++++ locked/retrieve.py
+@@ -32,13 +32,14 @@
+         self.data=(base/'catalogue.tsv').read_text().splitlines()
+         assert self.data.pop(0).split('\t')==COLS
+         self.ids={}
++        self.padding={line.split('\t')[0] for line in (base/'padding.tsv').read_text().splitlines()}
+         positions=[]
+         shape=[]
+         for i,line in enumerate(self.data):
+             r=line.split('\t')
+             assert i==int(r[-1]) and r[0] not in self.ids
+             self.ids[r[0]]=i
+-            if not r[-2]:
++            if not r[-2] and r[0] not in self.padding:
+                 positions.append(i)
+                 shape.append((int(r[11])-int(r[9]))/(int(r[12])-int(r[10])))
+         self.pos=np.asarray(positions)
+@@ -47,7 +48,10 @@
+         self.matrix=normalize(self.raw[self.pos].astype(np.float32))
+ 
+     def get(self,key):
+-        return unpack(self.data[self.ids[key]])
++        result=unpack(self.data[self.ids[key]])
++        if key in self.padding:
++            result['block']='white-margin'
++        return result
+ 
+     def rank(self,q,vec,ratio,k):
+         vector=normalize(vec.reshape(1,-1).astype(np.float32))[0]

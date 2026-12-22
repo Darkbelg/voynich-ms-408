@@ -1,0 +1,5 @@
+## Direct check of the actual bull endings, before consulting the readings
+
+In addition to the preselected pages and A and B inventory, read the heads in every non-zodiac eligible ◇A and ◇B, where ◇ is the dropping head. These extra runs are from outside the 15-page sample. Compare them only to the A and B from outside the 15 pages, both overall and within scans and exact endings. The existing set already includes cases of all four sequences on the 15 pages. No rating in this extra sample enters the general test. Batch 8 and 9 readers receive only upper details and the same guide. Check the right projection separately. A very different background rate in one subject area could give misleading comparisons.
+
+Independently compare continuous passages containing at least two recorded upper forms, including the repeated A pattern on scan 200 and a short series of cases with matching endings in one line and firm edges. Use the same guides. Include scan 29 line 2 because the two B forms there were identified in previous work. Keep the two readers’ judgements separate.

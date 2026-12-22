@@ -1,0 +1,17 @@
+stage	mode	star	initial	occurrences	rows	leaves	total	opportunities
+fit	exact	1	G7	24	21	6	160	199
+fit	exact	1	G3	19	17	6	160	770
+fit	exact	0	G7	16	14	5	385	101
+fit	exact	0	G3	28	25	5	385	1629
+fit	bridge	1	G7	28	25	6	160	199
+fit	bridge	1	G3	32	28	6	160	770
+fit	bridge	0	G7	18	15	5	385	101
+fit	bridge	0	G3	37	34	6	385	1629
+check	exact	1	G7	17	16	4	84	112
+check	exact	1	G3	15	15	5	84	382
+check	exact	0	G7	4	4	3	235	51
+check	exact	0	G3	32	32	4	235	916
+check	bridge	1	G7	18	17	4	84	112
+check	bridge	1	G3	23	20	5	84	382
+check	bridge	0	G7	5	5	4	235	51
+check	bridge	0	G3	42	39	4	235	916

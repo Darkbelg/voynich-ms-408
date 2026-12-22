@@ -1,0 +1,41 @@
+ZL3b
+aries cuts 0 [] fits 0 []
+taurus cuts 0 [] fits 0 []
+joint []
+spiked
+aries cuts 1 ['kwjlh'] fits 1 ['kwjlh']
+taurus cuts 1 ['bknwnh'] fits 1 ['bknwnh']
+joint [('kwjlh', 'bknwnh')]
+aries joined 22 ['aiino', 'aiins', 'chysa', 'dyoke', 'eeoda', 'eeody', 'eodyo', 'eokeo', 'iinot', 'iinsh', 'inoto', 'keeod', 'keody', 'odyok', 'odyot', 'okeeo', 'oteee', 'oteod', 'raiin', 'teody', 'yokee', 'yoteo'] fits 4 ['chysa', 'dyoke', 'keody', 'teody']
+taurus joined 11 ['aiinot', 'alaiin', 'alotee', 'cheolo', 'eodaly', 'iinote', 'keodal', 'lcheol', 'loteey', 'okeoda', 'olcheo'] fits 0 []
+joint []
+spiked
+aries joined 23 ['aiino', 'aiins', 'chysa', 'dyoke', 'eeoda', 'eeody', 'eodyo', 'eokeo', 'iinot', 'iinsh', 'inoto', 'keeod', 'keody', 'kwjlh', 'odyok', 'odyot', 'okeeo', 'oteee', 'oteod', 'raiin', 'teody', 'yokee', 'yoteo'] fits 5 ['chysa', 'dyoke', 'keody', 'kwjlh', 'teody']
+taurus joined 13 ['aiinot', 'alaiin', 'alotee', 'bknwnh', 'cheolo', 'eodaly', 'iinote', 'keodal', 'knwnho', 'lcheol', 'loteey', 'okeoda', 'olcheo'] fits 1 ['bknwnh']
+joint [('kwjlh', 'bknwnh')]
+Counter({'pairs with joined 8': 35, 'pairs with joined >8': 15, 'pairs sharing single >=8': 1, 'pairs sharing consecutive groups totalling >=8': 0})
+7-place core f71v.1 aralaiinoteosharokeodalyoteeyteeeyoteeykeororarolcheolsokaikaly
+7-place core f72r1.1 oteeoctheychlolcheololcheoraloteeychedaloteedyokeodalycholchokeolcheo
+7-place core f72r2.6 oteosaiinokeodaiinokeeycheokeodalcholokeolol
+7-place core f72r2.6 ochekaiinokedalqokeodalsaiinotoisotees
+IT2a
+aries cuts 0 [] fits 0 []
+taurus cuts 0 [] fits 0 []
+joint []
+spiked
+aries cuts 1 ['kwjlh'] fits 1 ['kwjlh']
+taurus cuts 1 ['bknwnh'] fits 1 ['bknwnh']
+joint [('kwjlh', 'bknwnh')]
+aries joined 24 ['aiino', 'aiins', 'chysa', 'dyokc', 'dyoke', 'eeoda', 'eeody', 'eodyo', 'eokeo', 'eyote', 'hysai', 'iinot', 'iinsh', 'inoto', 'keeod', 'keody', 'odyok', 'odyot', 'oteee', 'oteod', 'raiin', 'teody', 'yokch', 'yoteo'] fits 7 ['chysa', 'dyokc', 'dyoke', 'hysai', 'keody', 'teody', 'yokch']
+taurus joined 15 ['aiinot', 'alaiin', 'alotee', 'arotam', 'cheolo', 'eodaly', 'iinote', 'keodal', 'lcheol', 'loteey', 'okeoda', 'olcheo', 'otarot', 'tarota', 'ycheol'] fits 0 []
+joint []
+spiked
+aries joined 25 ['aiino', 'aiins', 'chysa', 'dyokc', 'dyoke', 'eeoda', 'eeody', 'eodyo', 'eokeo', 'eyote', 'hysai', 'iinot', 'iinsh', 'inoto', 'keeod', 'keody', 'kwjlh', 'odyok', 'odyot', 'oteee', 'oteod', 'raiin', 'teody', 'yokch', 'yoteo'] fits 8 ['chysa', 'dyokc', 'dyoke', 'hysai', 'keody', 'kwjlh', 'teody', 'yokch']
+taurus joined 17 ['aiinot', 'alaiin', 'alotee', 'arotam', 'bknwnh', 'cheolo', 'eodaly', 'iinote', 'keodal', 'knwnho', 'lcheol', 'loteey', 'okeoda', 'olcheo', 'otarot', 'tarota', 'ycheol'] fits 1 ['bknwnh']
+joint [('kwjlh', 'bknwnh')]
+Counter({'pairs with joined 8': 30, 'pairs with joined >8': 12, 'pairs sharing consecutive groups totalling >=8': 1, 'pairs sharing single >=8': 1})
+7-place core f71v.1 eodalsheeolodyalodycheolotarotamoteodarchpchycparalaiinoteochorokeodalyoteeyteeeyokeeykeororarolcheolsokaikaly
+7-place core f72r1.1 oteeockheycholocheololchearaloteeychedaloteedyokeodalycheolchokeolcheolkyokaiisokeedysheolteycheoraiinydalokocheyshookalsheysholchalaiinchekeolkolotosaraiinotarotamchotamsalokeodararadaldarokeeasaiinoteeyokoiin
+7-place core f72r2.6 oteosaiinokeodaiinokeeycheokeodalcheolokeololcthhyoteeykeeyteyokalaiinokalchalchey
+7-place core f72r2.6 qokeodalsaiin
+coalescences with 3=5 []

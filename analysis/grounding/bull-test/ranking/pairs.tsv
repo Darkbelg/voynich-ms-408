@@ -1,0 +1,101 @@
+A	B	errors	A_hits	A_missing	A_extra	B_hits	B_missing	B_extra	joint_prediction	AB_other_subjects	in_order	with_intervening	warning_or_neutral	context_only	controls	reverse_parallel	reverse_intervening	reverse_warning	same_label	inner_errors	firm_errors	both rams_errors	captions too_errors	embedded_errors	rank
+favourable	May	2	4	Sagittarius	Gemini	0				0									0	4	2	3	2	2	1
+favourable	neck	2	4	Sagittarius	Gemini	0				0									0	4	2	3	2	2	1
+favourable	throat	2	4	Sagittarius	Gemini	0				0									0	4	2	3	2	2	1
+favourable	planting	2	4	Sagittarius	Gemini	0				0	H54b								0	4	2	3	2	2	1
+favourable	Taurus	2	4	Sagittarius	Gemini	0				0						H54b			0	4	2	3	2	2	1
+favourable	Venus	3	4	Sagittarius	Gemini	0	Libra			0				H3		H53d H57		H53c H53e	0	5	3	4	3	3	6
+cold	May	3	3	Scorpio	Aries Gemini	0				0									0	3	3	2	3	3	6
+cold	neck	3	3	Scorpio	Aries Gemini	0				0									0	3	3	2	3	3	6
+cold	throat	3	3	Scorpio	Aries Gemini	0				0									0	3	3	2	3	3	6
+cold	planting	3	3	Scorpio	Aries Gemini	0				0									0	3	3	2	3	3	6
+cold	Taurus	3	3	Scorpio	Aries Gemini	0				0		H5					G1		0	3	3	2	3	3	6
+Moon	May	4	5	Leo Libra Scorpio Sagittarius		0				0									0	6	4	5	4	4	12
+Moon	neck	4	5	Leo Libra Scorpio Sagittarius		0				0			H54f		H54a				0	6	4	5	4	4	12
+Moon	throat	4	5	Leo Libra Scorpio Sagittarius		0				0				H54c					0	6	4	5	4	4	12
+Moon	planting	4	5	Leo Libra Scorpio Sagittarius		0				0		H54b							0	6	4	5	4	4	12
+Moon	Taurus	4	5	Leo Libra Scorpio Sagittarius		0				0	H6b H54b		H54f	H54c					0	6	4	5	4	4	12
+cold	Venus	4	3	Scorpio	Aries Gemini	0	Libra			0				G2		H4b			0	4	4	3	4	4	12
+May	May	5	0		Pisces Aries Gemini Cancer Virgo	0				0									1	3	5	4	5	5	18
+May	neck	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+May	throat	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+May	planting	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+May	Taurus	5	0		Pisces Aries Gemini Cancer Virgo	0				0					S2				0	3	5	4	5	5	18
+neck	May	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+neck	neck	5	0		Pisces Aries Gemini Cancer Virgo	0				0									1	3	5	4	5	5	18
+neck	throat	5	0		Pisces Aries Gemini Cancer Virgo	0				0	S1					H7			0	3	5	4	5	5	18
+neck	planting	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+neck	Taurus	5	0		Pisces Aries Gemini Cancer Virgo	0				0						H9 S1	H7	H54f	0	3	5	4	5	5	18
+throat	May	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+throat	neck	5	0		Pisces Aries Gemini Cancer Virgo	0				0	H7					S1			0	3	5	4	5	5	18
+throat	throat	5	0		Pisces Aries Gemini Cancer Virgo	0				0									1	3	5	4	5	5	18
+throat	planting	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+throat	Taurus	5	0		Pisces Aries Gemini Cancer Virgo	0				0						H7	S1		0	3	5	4	5	5	18
+planting	May	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+planting	neck	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+planting	throat	5	0		Pisces Aries Gemini Cancer Virgo	0				0									0	3	5	4	5	5	18
+planting	planting	5	0		Pisces Aries Gemini Cancer Virgo	0				0									1	3	5	4	5	5	18
+planting	Taurus	5	0		Pisces Aries Gemini Cancer Virgo	0				0							H54b		0	3	5	4	5	5	18
+Moon	Venus	5	5	Leo Libra Scorpio Sagittarius		0	Libra		Libra	0	H53d H67		H53c H53e			H75b			0	7	5	6	5	5	18
+dry	May	5	2	Leo Sagittarius	Pisces Gemini Cancer	0				0									0	5	5	6	5	5	18
+dry	neck	5	2	Leo Sagittarius	Pisces Gemini Cancer	0				0									0	5	5	6	5	5	18
+dry	throat	5	2	Leo Sagittarius	Pisces Gemini Cancer	0				0									0	5	5	6	5	5	18
+dry	planting	5	2	Leo Sagittarius	Pisces Gemini Cancer	0				0									0	5	5	6	5	5	18
+dry	Taurus	5	2	Leo Sagittarius	Pisces Gemini Cancer	0				0	H5					G1			0	5	5	6	5	5	18
+Taurus	May	5	0		Pisces Aries Gemini Cancer Virgo	0				0					G3				0	3	5	4	5	5	18
+Taurus	neck	5	0		Pisces Aries Gemini Cancer Virgo	0				0	H9 S1	H7	H54f						0	3	5	4	5	5	18
+Taurus	throat	5	0		Pisces Aries Gemini Cancer Virgo	0				0	H7	S1		H54c					0	3	5	4	5	5	18
+Taurus	planting	5	0		Pisces Aries Gemini Cancer Virgo	0				0		H54b							0	3	5	4	5	5	18
+Taurus	Taurus	5	0		Pisces Aries Gemini Cancer Virgo	0				0									1	3	5	4	5	5	18
+May	Venus	6	0		Pisces Aries Gemini Cancer Virgo	0	Libra			0									0	4	6	5	6	6	49
+neck	Venus	6	0		Pisces Aries Gemini Cancer Virgo	0	Libra			0									0	4	6	5	6	6	49
+throat	Venus	6	0		Pisces Aries Gemini Cancer Virgo	0	Libra			0									0	4	6	5	6	6	49
+planting	Venus	6	0		Pisces Aries Gemini Cancer Virgo	0	Libra			0									0	4	6	5	6	6	49
+favourable	cold	6	4	Sagittarius	Gemini	0	Pisces Cancer Virgo Scorpio		Pisces Cancer Virgo	0									0	8	6	7	6	6	49
+favourable	dry	6	4	Sagittarius	Gemini	0	Aries Leo Virgo Sagittarius		Aries Virgo Sagittarius	0									0	8	6	7	6	6	49
+Venus	May	6	0	Libra	Pisces Aries Gemini Cancer Virgo	0				0									0	4	6	5	6	6	49
+Venus	neck	6	0	Libra	Pisces Aries Gemini Cancer Virgo	0				0									0	4	6	5	6	6	49
+Venus	throat	6	0	Libra	Pisces Aries Gemini Cancer Virgo	0				0									0	4	6	5	6	6	49
+Venus	planting	6	0	Libra	Pisces Aries Gemini Cancer Virgo	0				0									0	4	6	5	6	6	49
+Venus	Taurus	6	0	Libra	Pisces Aries Gemini Cancer Virgo	0				0	H6a					H75			0	4	6	5	6	6	49
+dry	Venus	6	2	Leo Sagittarius	Pisces Gemini Cancer	0	Libra			0				G2					0	6	6	7	6	6	49
+Taurus	Venus	6	0		Pisces Aries Gemini Cancer Virgo	0	Libra			0	H75			G2		H6a			0	4	6	5	6	6	49
+favourable	favourable	7	4	Sagittarius	Gemini	0	Pisces Aries Cancer Virgo Sagittarius		Pisces Aries Cancer Virgo Sagittarius	0									1	9	7	8	7	7	62
+Venus	Venus	7	0	Libra	Pisces Aries Gemini Cancer Virgo	0	Libra		Libra	0									1	5	7	6	7	7	62
+cold	cold	7	3	Scorpio	Aries Gemini	0	Pisces Cancer Virgo Scorpio		Pisces Cancer Virgo Scorpio	0									1	7	7	6	7	7	62
+cold	dry	7	3	Scorpio	Aries Gemini	0	Aries Leo Virgo Sagittarius		Virgo	0	H4a H5					G1			0	7	7	6	7	7	62
+Moon	cold	8	5	Leo Libra Scorpio Sagittarius		0	Pisces Cancer Virgo Scorpio		Pisces Cancer Virgo Scorpio	0	H4c								0	10	8	9	8	8	66
+Moon	dry	8	5	Leo Libra Scorpio Sagittarius		0	Aries Leo Virgo Sagittarius		Aries Leo Virgo Sagittarius	0									0	10	8	9	8	8	66
+cold	favourable	8	3	Scorpio	Aries Gemini	0	Pisces Aries Cancer Virgo Sagittarius		Pisces Cancer Virgo	0									0	8	8	7	8	8	66
+May	cold	9	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Cancer Virgo Scorpio			0									0	7	9	8	9	9	69
+May	dry	9	0		Pisces Aries Gemini Cancer Virgo	0	Aries Leo Virgo Sagittarius			0									0	7	9	8	9	9	69
+neck	cold	9	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Cancer Virgo Scorpio			0									0	7	9	8	9	9	69
+neck	dry	9	0		Pisces Aries Gemini Cancer Virgo	0	Aries Leo Virgo Sagittarius			0									0	7	9	8	9	9	69
+throat	cold	9	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Cancer Virgo Scorpio			0									0	7	9	8	9	9	69
+throat	dry	9	0		Pisces Aries Gemini Cancer Virgo	0	Aries Leo Virgo Sagittarius			0									0	7	9	8	9	9	69
+planting	cold	9	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Cancer Virgo Scorpio			0									0	7	9	8	9	9	69
+planting	dry	9	0		Pisces Aries Gemini Cancer Virgo	0	Aries Leo Virgo Sagittarius			0									0	7	9	8	9	9	69
+Moon	favourable	9	5	Leo Libra Scorpio Sagittarius		0	Pisces Aries Cancer Virgo Sagittarius		Pisces Aries Cancer Virgo Sagittarius	0		H53d H54b	H53c H53e	H56	H53a H53b H54a H54d H54e				0	11	9	10	9	9	69
+dry	cold	9	2	Leo Sagittarius	Pisces Gemini Cancer	0	Pisces Cancer Virgo Scorpio		Virgo	0	G1			G2		H4a H5			0	9	9	10	9	9	69
+dry	dry	9	2	Leo Sagittarius	Pisces Gemini Cancer	0	Aries Leo Virgo Sagittarius		Aries Leo Virgo Sagittarius	0									1	9	9	10	9	9	69
+Taurus	cold	9	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Cancer Virgo Scorpio			0		G1		G2			H5		0	7	9	8	9	9	69
+Taurus	dry	9	0		Pisces Aries Gemini Cancer Virgo	0	Aries Leo Virgo Sagittarius			0	G1			G2		H5			0	7	9	8	9	9	69
+May	favourable	10	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Cancer Virgo Sagittarius			0									0	8	10	9	10	10	82
+neck	favourable	10	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Cancer Virgo Sagittarius			0					H54a				0	8	10	9	10	10	82
+throat	favourable	10	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Cancer Virgo Sagittarius			0									0	8	10	9	10	10	82
+planting	favourable	10	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Cancer Virgo Sagittarius			0						H54b			0	8	10	9	10	10	82
+Venus	cold	10	0	Libra	Pisces Aries Gemini Cancer Virgo	0	Pisces Cancer Virgo Scorpio			0	H4b								0	8	10	9	10	10	82
+Venus	dry	10	0	Libra	Pisces Aries Gemini Cancer Virgo	0	Aries Leo Virgo Sagittarius			0									0	8	10	9	10	10	82
+dry	favourable	10	2	Leo Sagittarius	Pisces Gemini Cancer	0	Pisces Aries Cancer Virgo Sagittarius		Aries Virgo Sagittarius	0									0	10	10	11	10	10	82
+Taurus	favourable	10	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Cancer Virgo Sagittarius			0	H54b								0	8	10	9	10	10	82
+favourable	Moon	11	4	Sagittarius	Gemini	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		Pisces Aries Cancer Virgo Sagittarius	0							H53d H54b	H53c H53e	0	13	11	12	11	11	90
+Venus	favourable	11	0	Libra	Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Cancer Virgo Sagittarius			0	H53d H57		H53c H53e	H56					0	9	11	10	11	11	90
+cold	Moon	12	3	Scorpio	Aries Gemini	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		Pisces Cancer Virgo Scorpio	0						H4c			0	12	12	11	12	12	92
+Moon	Moon	13	5	Leo Libra Scorpio Sagittarius		0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius	0									1	15	13	14	13	13	93
+May	Moon	14	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius			0									0	12	14	13	14	14	94
+neck	Moon	14	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius			0								H54f	0	12	14	13	14	14	94
+throat	Moon	14	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius			0									0	12	14	13	14	14	94
+planting	Moon	14	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius			0							H54b		0	12	14	13	14	14	94
+dry	Moon	14	2	Leo Sagittarius	Pisces Gemini Cancer	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		Aries Leo Virgo Sagittarius	0									0	14	14	15	14	14	94
+Taurus	Moon	14	0		Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius			0						H6b H54b		H54f	0	12	14	13	14	14	94
+Venus	Moon	15	0	Libra	Pisces Aries Gemini Cancer Virgo	0	Pisces Aries Gemini Cancer Leo Virgo Libra Scorpio Sagittarius		Libra	0	H75b			H56		H53d H67		H53c H53e	0	13	15	14	15	15	100

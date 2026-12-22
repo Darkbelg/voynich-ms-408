@@ -1,0 +1,24 @@
+# Independent photo comparison
+
+[Choices frozen before transcription](choices.tsv) · [SHA-256](choices.sha256) · [Sign observations](ink.tsv) · [Exact crop coordinates, TIFFs, Yale URLs and hashes](windows.tsv)
+
+The candidate set was fixed by the coordinator. I used the [revised definitions](../../../parallel/review/late-guide/definitions.tsv), [key](../../../parallel/review/late-guide/key.png) and [close comparisons](../../../dictionary/10-review/visual/reader-guide/variants.png). The [drawing register](../../../herbal-index/voynich.tsv) supplied the boxes. This was an independent comparison with limits. I had already seen the plant list, including F231, on a historical assignment. The label ink is visible inside some boxes. I froze the drawing choices before enlarging and reading signs. I then [froze the sign observations](ink.sha256) before using [current locations](../../../dictionary/10-review/visual/symbols/current/locations.tsv) to add identifiers. [The linked table](ink-linked.tsv) retains my approximate enclosures and local position numbers. Each row has its closest location on the same scan by area of intersection divided by area of union. The join used no assigned readings. Counting G13 whole gives 23 locations. Expanding the single final compound at 181119007 into the arch, two slants and bowl yields 26 observations.
+
+## Drawing choices
+
+* [F062](F062_overview.png) — [scan 164, f89v1](../../../../images/164_89v_part_and_90r_1006235.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006235)). My closest comparison was [F232](F232.png), weak. Both have a bare branch and a bowed shoot, with long irregular divisions below a common ochre base. The branching point, leaf divisions and striped crown differ. A right branch [runs up against the neighbouring green blade](F232_contact.png) whose other side seems to connect to F233. Its ownership is uncertain. [F108](F108.png) is another possibility for the lower part.
+* [F126](F126_overview.png) — [scan 177, f100r](../../../../images/177_100r_1006248.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006248)). None combines three long, pinched, pointed arms continuous above one tube with this small taper. [F219](F219_overview.png) has shallower lobes. [F231](F231.png) has multiple stalks and regularly cut blades.
+* [F004](F004_overview.png) — [scan 161, f88r](../../../../images/161_88r_1037112.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1037112)). [F102](F102.png) on [scan 176, f99v](../../../../images/176_99v_1006247.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006247)) is closest for two bare stubs, a thick united taper and fine short threads on the sides. Its bands and repeated narrow necks are missing from F004. Weak.
+
+## Adjacent writing
+
+Compare [F231–233 in context](F231_overview.png) on [scan 181, f102v2](../../../../images/181_102v_part_1006252.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006252)).
+
+1. [Under the lobed blade of F062](F062_centre_zoom.png) and [below the divided base of F232](F232_below_zoom.png) I see the same broad pattern. The locations are 164102001–164102005 and 181120001–181120005 respectively. Both have two rings alternating with two tall pairs of stems, and only the second pair crosses a low bar with two cups. The triangular left eye on the first tall pair in F062 is absent in F232. The second right tip is filled in F062 and open inside in F232. The last downward return is much clearer in F062. The [other inscription on the left](F062_left_zoom.png) is different and closer to the vessel. A common plant or part is plausible but the two spellings are not demonstrably identical.
+2. [Under F126](F126_below_zoom.png) the sequence appears to recur at the start of [the writing above F231's long base](F231_below_zoom.png). Compare 177115001–177115006 with 181119001–181119006. After the tall pair are two cups with no clear shared top stroke, a low ring and a long hook. F231 continues after a narrow gap with an arch, two separate slants and a returning bowl. The [upper line at F126](F126_above_zoom.png) belongs spatially between the arms and the next plant. It is another candidate inscription. The drawing mismatch on this second pair weakens a plant-specific interpretation of a shared beginning.
+
+Test for the crossed pair and preceding rings at additional divided bases versus undivided ones while preserving left-eye and terminal-tail variation. The two examples cannot supply a translation.
+
+Run `python3 analysis/translation/history4/photographs/windows.py` from the root to regenerate windows with libvips. Overview images use 60% of the original dimensions and zooms use 300%. The ordinary colour TIFFs remain the evidence.
+
+Run `python3 analysis/translation/history4/photographs/join_ink.py` from the root to reproduce the join. Add `--check` to either command for read-only validation.

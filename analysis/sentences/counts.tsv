@@ -1,0 +1,177 @@
+sample	subset	test	hits	before_star	other_hits	other	leaves_hit
+fit	all	?	2	160	8	385	1
+fit	all	G1	0	160	0	385	0
+fit	all	G296	0	160	1	385	0
+fit	all	G3	1	160	1	385	1
+fit	all	G54	24	160	47	385	6
+fit	all	G57	0	160	0	385	0
+fit	all	G63	13	160	36	385	6
+fit	all	G64	3	160	10	385	3
+fit	all	G75	62	160	137	385	6
+fit	all	G799	16	160	109	385	6
+fit	all	G8	0	160	1	385	0
+fit	all	G87	2	160	4	385	2
+fit	all	G9	37	160	31	385	6
+fit	all	G87 G3 in last 7	41	160	105	385	6
+fit	all	next G7	61	160	23	385	6
+fit	all	short	101	160	30	385	6
+fit	short	?	2	101	0	30	1
+fit	short	G1	0	101	0	30	0
+fit	short	G296	0	101	0	30	0
+fit	short	G3	1	101	1	30	1
+fit	short	G54	11	101	3	30	5
+fit	short	G57	0	101	0	30	0
+fit	short	G63	10	101	5	30	5
+fit	short	G64	0	101	1	30	0
+fit	short	G75	40	101	12	30	6
+fit	short	G799	6	101	3	30	5
+fit	short	G8	0	101	0	30	0
+fit	short	G87	1	101	0	30	1
+fit	short	G9	30	101	5	30	6
+fit	short	G87 G3 in last 7	26	101	10	30	6
+fit	short	next G7	55	101	16	30	6
+fit	short	short	101	101	30	30	6
+fit	long	?	0	59	8	355	0
+fit	long	G1	0	59	0	355	0
+fit	long	G296	0	59	1	355	0
+fit	long	G3	0	59	0	355	0
+fit	long	G54	13	59	44	355	5
+fit	long	G57	0	59	0	355	0
+fit	long	G63	3	59	31	355	3
+fit	long	G64	3	59	9	355	3
+fit	long	G75	22	59	125	355	6
+fit	long	G799	10	59	106	355	4
+fit	long	G8	0	59	1	355	0
+fit	long	G87	1	59	4	355	1
+fit	long	G9	7	59	26	355	5
+fit	long	G87 G3 in last 7	15	59	95	355	5
+fit	long	next G7	6	59	7	355	5
+fit	long	short	0	59	0	355	0
+fit	clear	?	1	128	7	353	1
+fit	clear	G1	0	128	0	353	0
+fit	clear	G296	0	128	1	353	0
+fit	clear	G3	1	128	0	353	1
+fit	clear	G54	18	128	45	353	6
+fit	clear	G57	0	128	0	353	0
+fit	clear	G63	11	128	31	353	5
+fit	clear	G64	2	128	8	353	2
+fit	clear	G75	48	128	123	353	6
+fit	clear	G799	12	128	102	353	5
+fit	clear	G8	0	128	1	353	0
+fit	clear	G87	2	128	4	353	2
+fit	clear	G9	33	128	31	353	6
+fit	clear	G87 G3 in last 7	35	128	99	353	5
+fit	clear	next G7	54	128	16	353	6
+fit	clear	short	84	128	21	353	6
+check	all	?	3	119	23	303	3
+check	all	G1	0	119	1	303	0
+check	all	G296	0	119	0	303	0
+check	all	G3	0	119	0	303	0
+check	all	G54	10	119	33	303	4
+check	all	G57	0	119	1	303	0
+check	all	G63	15	119	39	303	5
+check	all	G64	1	119	11	303	1
+check	all	G75	51	119	95	303	6
+check	all	G799	19	119	75	303	5
+check	all	G8	0	119	0	303	0
+check	all	G87	2	119	5	303	1
+check	all	G9	18	119	20	303	4
+check	all	G87 G3 in last 7	26	119	78	303	6
+check	all	next G7	47	119	17	303	6
+check	all	short	62	119	37	303	6
+check	short	?	0	62	9	37	0
+check	short	G1	0	62	0	37	0
+check	short	G296	0	62	0	37	0
+check	short	G3	0	62	0	37	0
+check	short	G54	2	62	1	37	2
+check	short	G57	0	62	1	37	0
+check	short	G63	13	62	6	37	4
+check	short	G64	1	62	2	37	1
+check	short	G75	27	62	13	37	6
+check	short	G799	5	62	2	37	3
+check	short	G8	0	62	0	37	0
+check	short	G87	0	62	0	37	0
+check	short	G9	14	62	3	37	4
+check	short	G87 G3 in last 7	11	62	9	37	5
+check	short	next G7	40	62	12	37	6
+check	short	short	62	62	37	37	6
+check	long	?	3	57	14	266	3
+check	long	G1	0	57	1	266	0
+check	long	G296	0	57	0	266	0
+check	long	G3	0	57	0	266	0
+check	long	G54	8	57	32	266	2
+check	long	G57	0	57	0	266	0
+check	long	G63	2	57	33	266	1
+check	long	G64	0	57	9	266	0
+check	long	G75	24	57	82	266	5
+check	long	G799	14	57	73	266	5
+check	long	G8	0	57	0	266	0
+check	long	G87	2	57	5	266	1
+check	long	G9	4	57	17	266	2
+check	long	G87 G3 in last 7	15	57	69	266	6
+check	long	next G7	7	57	5	266	3
+check	long	short	0	57	0	266	0
+check	clear	?	3	99	20	283	3
+check	clear	G1	0	99	0	283	0
+check	clear	G296	0	99	0	283	0
+check	clear	G3	0	99	0	283	0
+check	clear	G54	8	99	32	283	3
+check	clear	G57	0	99	1	283	0
+check	clear	G63	12	99	35	283	5
+check	clear	G64	1	99	10	283	1
+check	clear	G75	40	99	92	283	6
+check	clear	G799	15	99	70	283	5
+check	clear	G8	0	99	0	283	0
+check	clear	G87	2	99	4	283	1
+check	clear	G9	18	99	19	283	4
+check	clear	G87 G3 in last 7	21	99	75	283	6
+check	clear	next G7	41	99	14	283	6
+check	clear	short	54	99	34	283	6
+pilot	all	?	0	23	2	61	0
+pilot	all	G1	0	23	0	61	0
+pilot	all	G296	0	23	0	61	0
+pilot	all	G3	0	23	0	61	0
+pilot	all	G54	1	23	4	61	1
+pilot	all	G57	0	23	0	61	0
+pilot	all	G63	5	23	5	61	2
+pilot	all	G64	0	23	3	61	0
+pilot	all	G75	12	23	23	61	2
+pilot	all	G799	1	23	14	61	1
+pilot	all	G8	0	23	0	61	0
+pilot	all	G87	1	23	2	61	1
+pilot	all	G9	3	23	8	61	1
+pilot	all	G87 G3 in last 7	6	23	15	61	2
+pilot	all	next G7	9	23	0	61	2
+pilot	all	short	21	23	0	61	2
+pilot	short	?	0	21	0	0	0
+pilot	short	G1	0	21	0	0	0
+pilot	short	G296	0	21	0	0	0
+pilot	short	G3	0	21	0	0	0
+pilot	short	G54	1	21	0	0	1
+pilot	short	G57	0	21	0	0	0
+pilot	short	G63	5	21	0	0	2
+pilot	short	G64	0	21	0	0	0
+pilot	short	G75	10	21	0	0	2
+pilot	short	G799	1	21	0	0	1
+pilot	short	G8	0	21	0	0	0
+pilot	short	G87	1	21	0	0	1
+pilot	short	G9	3	21	0	0	1
+pilot	short	G87 G3 in last 7	5	21	0	0	2
+pilot	short	next G7	7	21	0	0	2
+pilot	short	short	21	21	0	0	2
+pilot	long	?	0	2	2	61	0
+pilot	long	G1	0	2	0	61	0
+pilot	long	G296	0	2	0	61	0
+pilot	long	G3	0	2	0	61	0
+pilot	long	G54	0	2	4	61	0
+pilot	long	G57	0	2	0	61	0
+pilot	long	G63	0	2	5	61	0
+pilot	long	G64	0	2	3	61	0
+pilot	long	G75	2	2	23	61	1
+pilot	long	G799	0	2	14	61	0
+pilot	long	G8	0	2	0	61	0
+pilot	long	G87	0	2	2	61	0
+pilot	long	G9	0	2	8	61	0
+pilot	long	G87 G3 in last 7	1	2	15	61	1
+pilot	long	next G7	2	2	0	61	1
+pilot	long	short	0	2	0	61	0

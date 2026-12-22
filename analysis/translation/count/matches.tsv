@@ -1,0 +1,147 @@
+strict	place	length	A	B	stars	marked	alternative	forms
+1	window	2	1	1	4	4	5	G87 G3
+1	window	2	1	4	4	4	4	G296 G296 / G3 G296 / G87 G3
+1	window	2	1	5	4	3	4	G3 G296
+1	window	2	1	6	4	5	5	G3 G296 / G87 G3
+1	window	2	2	1	5	4	5	G87 G3
+1	window	2	2	3	5	4	5	G57 G54 / G64 G57
+1	window	2	2	4	5	4	4	G3 G296 / G87 G3
+1	window	2	2	5	5	3	4	G3 G296 / G57 G54
+1	window	2	2	6	5	5	5	G3 G296 / G87 G3
+1	window	2	3	1	6	4	5	G3 G87 / G87 G3
+1	window	2	3	2	6	6	6	G87 G54
+1	window	2	3	3	6	4	5	G57 G54
+1	window	2	3	4	6	4	4	G87 G3
+1	window	2	3	5	6	3	4	G57 G54
+1	window	2	3	6	6	5	5	G87 G3
+1	window	2	4	1	7	4	5	G3 G87 / G87 G3
+1	window	2	4	4	7	4	4	G296 G296 / G3 G296 / G87 G3
+1	window	2	4	5	7	3	4	G3 G296
+1	window	2	4	6	7	5	5	G3 G296 / G87 G3
+1	window	2	5	1		4	5	G87 G3
+1	window	2	5	3		4	5	G64 G57
+1	window	2	5	4		4	4	G296 G296 / G3 G296 / G87 G3
+1	window	2	5	5		3	4	G3 G296
+1	window	2	5	6		5	5	G3 G296 / G87 G3
+1	window	2	6	1	5	4	5	G87 G3 / G87 G64
+1	window	2	6	3	5	4	5	G87 G64
+1	window	2	6	4	5	4	4	G3 G296 / G87 G3
+1	window	2	6	5	5	3	4	G3 G296
+1	window	2	6	6	5	5	5	G296 G87 / G3 G296 / G87 G3 / G87 G64
+1	window	2	7	1	4	4	5	G64 G75
+1	window	2	7	3	4	4	5	G64 G57
+1	window	2	7	4	4	4	4	G296 G296
+1	window	2	7	6	4	5	5	G64 G75
+1	window	3	1	4	4	4	4	G3 G296 G296 / G87 G3 G296
+1	window	3	1	6	4	5	5	G87 G3 G296
+1	window	3	2	4	5	4	4	G87 G3 G296
+1	window	3	2	6	5	5	5	G87 G3 G296
+1	window	3	3	1	6	4	5	G87 G3 G87
+1	window	3	5	4		4	4	G3 G296 G296 / G87 G3 G296
+1	window	3	5	6		5	5	G87 G3 G296
+1	window	3	6	4	5	4	4	G87 G3 G296
+1	window	3	6	6	5	5	5	G296 G87 G64 / G3 G296 G87 / G87 G3 G296
+1	window	4	1	4	4	4	4	G87 G3 G296 G296
+1	window	4	5	4		4	4	G87 G3 G296 G296
+1	window	4	6	6	5	5	5	G3 G296 G87 G64 / G87 G3 G296 G87
+1	start	2	1	1	4	4	5	G87 G3
+1	start	2	1	4	4	4	4	G87 G3
+1	start	2	1	6	4	5	5	G87 G3
+1	start	2	2	1	5	4	5	G87 G3
+1	start	2	2	4	5	4	4	G87 G3
+1	start	2	2	6	5	5	5	G87 G3
+1	start	2	3	1	6	4	5	G87 G3
+1	start	2	3	4	6	4	4	G87 G3
+1	start	2	3	6	6	5	5	G87 G3
+1	start	2	4	1	7	4	5	G87 G3
+1	start	2	4	4	7	4	4	G87 G3
+1	start	2	4	6	7	5	5	G87 G3
+1	start	2	6	1	5	4	5	G87 G3
+1	start	2	6	4	5	4	4	G87 G3
+1	start	2	6	6	5	5	5	G87 G3
+1	start	3	1	4	4	4	4	G87 G3 G296
+1	start	3	1	6	4	5	5	G87 G3 G296
+1	start	3	2	4	5	4	4	G87 G3 G296
+1	start	3	2	6	5	5	5	G87 G3 G296
+1	start	3	3	1	6	4	5	G87 G3 G87
+1	start	3	6	4	5	4	4	G87 G3 G296
+1	start	3	6	6	5	5	5	G87 G3 G296
+1	start	4	1	4	4	4	4	G87 G3 G296 G296
+1	start	4	6	6	5	5	5	G87 G3 G296 G87
+1	end	2	2	3	5	4	5	G57 G54
+1	end	2	2	5	5	3	4	G57 G54
+1	end	2	7	1	4	4	5	G64 G75
+1	end	2	7	6	4	5	5	G64 G75
+0	window	2	1	1	4	4	5	G87 G3
+0	window	2	1	4	4	4	4	G296 G296 / G3 G296 / G87 G3
+0	window	2	1	5	4	3	4	G3 G296
+0	window	2	1	6	4	5	5	G3 G296 / G87 G3
+0	window	2	2	1	5	4	5	G87 G3
+0	window	2	2	3	5	4	5	G57 G54 / G64 G57
+0	window	2	2	4	5	4	4	G3 G296 / G87 G3
+0	window	2	2	5	5	3	4	G3 G296 / G57 G54
+0	window	2	2	6	5	5	5	G3 G296 / G87 G3
+0	window	2	3	1	6	4	5	G3 G87 / G87 G3
+0	window	2	3	2	6	6	6	G87 G54
+0	window	2	3	3	6	4	5	G57 G54
+0	window	2	3	4	6	4	4	G87 G3
+0	window	2	3	5	6	3	4	G57 G54
+0	window	2	3	6	6	5	5	G87 G3
+0	window	2	4	1	7	4	5	G3 G87 / G87 G3
+0	window	2	4	4	7	4	4	G296 G296 / G3 G296 / G87 G3
+0	window	2	4	5	7	3	4	G3 G296
+0	window	2	4	6	7	5	5	G3 G296 / G87 G3
+0	window	2	5	1		4	5	G87 G3
+0	window	2	5	3		4	5	G64 G57
+0	window	2	5	4		4	4	G296 G296 / G3 G296 / G87 G3
+0	window	2	5	5		3	4	G3 G296
+0	window	2	5	6		5	5	G3 G296 / G87 G3
+0	window	2	6	1	5	4	5	G87 G3 / G87 G64
+0	window	2	6	3	5	4	5	G87 G64
+0	window	2	6	4	5	4	4	G3 G296 / G87 G3
+0	window	2	6	5	5	3	4	G3 G296
+0	window	2	6	6	5	5	5	G296 G87 / G3 G296 / G87 G3 / G87 G64
+0	window	2	7	1	4	4	5	G64 G75
+0	window	2	7	3	4	4	5	G64 G57
+0	window	2	7	4	4	4	4	G296 G296
+0	window	2	7	6	4	5	5	G64 G75
+0	window	3	1	4	4	4	4	G3 G296 G296 / G87 G3 G296
+0	window	3	1	6	4	5	5	G87 G3 G296
+0	window	3	2	4	5	4	4	G87 G3 G296
+0	window	3	2	6	5	5	5	G87 G3 G296
+0	window	3	3	1	6	4	5	G87 G3 G87
+0	window	3	5	4		4	4	G3 G296 G296 / G87 G3 G296
+0	window	3	5	6		5	5	G87 G3 G296
+0	window	3	6	4	5	4	4	G87 G3 G296
+0	window	3	6	6	5	5	5	G296 G87 G64 / G3 G296 G87 / G87 G3 G296
+0	window	4	1	4	4	4	4	G87 G3 G296 G296
+0	window	4	5	4		4	4	G87 G3 G296 G296
+0	window	4	6	6	5	5	5	G3 G296 G87 G64 / G87 G3 G296 G87
+0	start	2	1	1	4	4	5	G87 G3
+0	start	2	1	4	4	4	4	G87 G3
+0	start	2	1	6	4	5	5	G87 G3
+0	start	2	2	1	5	4	5	G87 G3
+0	start	2	2	4	5	4	4	G87 G3
+0	start	2	2	6	5	5	5	G87 G3
+0	start	2	3	1	6	4	5	G87 G3
+0	start	2	3	4	6	4	4	G87 G3
+0	start	2	3	6	6	5	5	G87 G3
+0	start	2	4	1	7	4	5	G87 G3
+0	start	2	4	4	7	4	4	G87 G3
+0	start	2	4	6	7	5	5	G87 G3
+0	start	2	6	1	5	4	5	G87 G3
+0	start	2	6	4	5	4	4	G87 G3
+0	start	2	6	6	5	5	5	G87 G3
+0	start	3	1	4	4	4	4	G87 G3 G296
+0	start	3	1	6	4	5	5	G87 G3 G296
+0	start	3	2	4	5	4	4	G87 G3 G296
+0	start	3	2	6	5	5	5	G87 G3 G296
+0	start	3	3	1	6	4	5	G87 G3 G87
+0	start	3	6	4	5	4	4	G87 G3 G296
+0	start	3	6	6	5	5	5	G87 G3 G296
+0	start	4	1	4	4	4	4	G87 G3 G296 G296
+0	start	4	6	6	5	5	5	G87 G3 G296 G87
+0	end	2	2	3	5	4	5	G57 G54
+0	end	2	2	5	5	3	4	G57 G54
+0	end	2	7	1	4	4	5	G64 G75
+0	end	2	7	6	4	5	5	G64 G75

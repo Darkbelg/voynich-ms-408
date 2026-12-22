@@ -1,0 +1,165 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+143	14300101	143001001	target	?	G3	G3	firm match	-
+143	14300103	143001009	target	?	[G3]	[G7]	different	-
+143	14300103	143001010	control	G2	G2	G2	firm match	1
+143	14300103	143001012	target	?	[G63]	[G63]	tentative match	-
+143	14300106	143001019	target	?	G3	G3	firm match	-
+143	14300109	143001034	control	G87	[G87]	[G87]	tentative match	1
+143	14300109	143001035	target	?	G3	G3	firm match	-
+143	14300109	143001036	control	G57	G57	[G57]	tentative match	1
+143	14300201	143002003	target	?	G3	G3	firm match	-
+143	14300203	143002013	target	?	G3	G3	firm match	-
+143	14300203	143002017	target	?	[G75]	[G75]	tentative match	-
+143	14300206	143002025	target	?	G5	G5	firm match	-
+143	14300206	143002026	target	?	G296	G296	firm match	-
+143	14300206	143002027	target	?	[G296]	[G296]	tentative match	-
+143	14300209	143002037	target	?	G3	G3	firm match	-
+143	14300209	143002040	control	G75	[G75]	G75	tentative match	1
+143	14300302	143003011	target	?	G64	G64	firm match	-
+143	14300303	143003015	target	?	G3	G3	firm match	-
+143	14300305	143003026	target	?	G75	G75	firm match	-
+143	14300308	143003033	target	?	[G75]	[G75]	tentative match	-
+143	14300309	143003036	control	G3	G3	G3	firm match	1
+143	14300309	143003039	target	?	G75	G75	firm match	-
+143	14300310	143003043	target	?	[G64]	[G64]	tentative match	-
+143	14300403	143004010	target	?	G3	G3	firm match	-
+143	14300404	143004013	target	?	G5	G5	firm match	-
+143	14300404	143004016	target	?	G64+G63	[G63]	different	-
+143	14300513	143005040	target	?	G54	G87+G54	different	-
+143	14300514	143005041	target	?	G296+G296	G296+G296	firm match	-
+143	14300601	143006001	target	?	G1	G5	different	-
+143	14300603	143006009	target	?	G54	G54	firm match	-
+143	14300701	143007006	target	?	G64	G64	firm match	-
+143	14300709	143007035	target	?	G3	G3	firm match	-
+143	14300805	143008023	target	?	G64	G64	firm match	-
+143	14300902	143009005	target	?	G64	G64	firm match	-
+143	14300908	143009030	target	?	G3	G3	firm match	-
+143	14300910	143009041	target	?	?	[G799]	different	-
+143	14301006	143010027	target	?	G3	G3	firm match	-
+143	14301006	143010031	control	G75	G63	G75	different	0
+143	14301007	143010034	target	?	G3	G3	firm match	-
+143	14301008	143010036	target	?	G3	G3	firm match	-
+143	14301101	143011001	target	?	[G5]	[G5]	tentative match	-
+143	14301102	143011007	target	?	G64	G64	firm match	-
+143	14301103	143011009	target	?	G3	G3	firm match	-
+143	14301105	143011018	target	?	G3	G3	firm match	-
+143	14301105	143011019	control	G2	G2	G2	firm match	1
+143	14301105	143011021	target	?	G63	[G63]	tentative match	-
+143	14301108	143011029	target	?	G3	G3	firm match	-
+143	14301202	143012008	target	?	G3	G3	firm match	-
+143	14301203	143012012	target	?	[G54]	[G54]	tentative match	-
+143	14301205	143012021	target	?	G3	G3	firm match	-
+143	14301304	143013014	target	?	G3	G3	firm match	-
+143	14301304	143013015	control	G5	G5	G5	firm match	1
+143	14301307	143013031	control	G1	G1	G1	firm match	1
+143	14301307	143013033	target	?	G3	G3	firm match	-
+143	14301404	143014015	target	?	G3	G3	firm match	-
+143	14301404	143014016	control	G57	G57	G57	firm match	1
+143	14301410	143014036	target	?	G54	G54	firm match	-
+143	14301501	143015004	target	?	G3	G54	different	-
+143	14301506	143015023	target	?	G3	G3	firm match	-
+143	14301604	143016013	target	?	G64	G64	firm match	-
+143	14301605	143016016	target	?	G3	G3	firm match	-
+143	14301609	143016034	target	?	G799	G799	firm match	-
+143	14301708	143017024	target	?	G3	G3	firm match	-
+143	14301712	143017033	target	?	[G87]	G87	tentative match	-
+143	14301712	143017034	target	?	[G54]	[G54]	tentative match	-
+143	14301807	143018023	target	?	G3	G3	firm match	-
+143	14301808	143018026	target	?	G3	G3	firm match	-
+143	14301809	143018029	target	?	G3	G3	firm match	-
+143	14301809	143018030	control	G57	[G296]+[G8]	[G296]+G8	tentative match	0
+143	14301902	143019004	target	?	[G2]	[G2]	tentative match	-
+143	14301902	143019006	control	G296	G296	G296	firm match	1
+143	14301907	143019021	target	?	G87	G87	firm match	-
+143	14301907	143019022	control	G3	G3	G3	firm match	1
+143	14301908	143019028	target	?	G75	G75	firm match	-
+143	14302001	143020004	target	?	G8	G8	firm match	-
+143	14302005	143020019	target	?	G3	G3	firm match	-
+143	14302105	143021015	target	?	G3	G3	firm match	-
+143	14302205	143022020	target	?	G3	G3	firm match	-
+143	14302207	143022030	target	?	[G75]	G75	tentative match	-
+143	14302208	143022032	target	?	[G54]	G87+G54	different	-
+143	14302305	143023015	target	?	G3	G3	firm match	-
+143	14302306	143023018	target	?	G3	G3	firm match	-
+143	14302306	143023022	control	G75	G75	G75	firm match	1
+143	14302308	143023025	target	?	G87	G87	firm match	-
+143	14302308	143023026	target	?	G87+G54	G54	different	-
+143	14302308	143023027	target	?	G3	G3	firm match	-
+143	14302308	143023028	target	?	[G54]	G54	tentative match	-
+143	14302310	143023030	target	?	G3	G3	firm match	-
+143	14302311	143023036	target	?	G3	G3	firm match	-
+143	14302401	143024001	target	?	G1	[G1]	tentative match	-
+143	14302401	143024006	target	?	G64	G64	firm match	-
+143	14302404	143024024	control	G87	G87	G87	firm match	1
+143	14302404	143024025	control	G3	G3	G3	firm match	1
+143	14302404	143024028	target	?	G64	G64	firm match	-
+143	14302404	143024029	control	G75	G75	G75	firm match	1
+143	14302405	143024031	target	?	G3	G3	firm match	-
+143	14302406	143024034	target	?	G3	G3	firm match	-
+143	14302407	143024039	target	?	G3	G3	firm match	-
+143	14302503	143025009	target	?	G3	G3	firm match	-
+143	14302508	143025028	target	?	G3	G3	firm match	-
+143	14302508	143025031	control	G75	G75	G75	firm match	1
+143	14302601	143026002	target	?	[G87]	[G87]	tentative match	-
+143	14302602	143026005	control	G87	G87	G87	firm match	1
+143	14302602	143026007	target	?	G3	G3	firm match	-
+143	14302603	143026014	target	?	G3	G3	firm match	-
+143	14302604	143026018	target	?	G64	G64	firm match	-
+143	14302604	143026019	target	?	G75	G75	firm match	-
+143	14302606	143026035	target	?	G64	G64	firm match	-
+143	14302703	143027012	target	?	G3	G3	firm match	-
+143	14302703	143027013	target	?	G57	G57	firm match	-
+143	14302703	143027014	control	G63	G63	[G63]	tentative match	1
+143	14302708	143027029	target	?	G87	G87	firm match	-
+143	14302710	143027033	target	?	G87	G87	firm match	-
+143	14302710	143027034	target	?	G3	G3	firm match	-
+143	14302711	143027039	target	?	[G75]	[G75]	tentative match	-
+143	14302804	143028011	target	?	G3	G3	firm match	-
+143	14302805	143028013	target	?	[G87]	[G87]	tentative match	-
+143	14303006	143030018	target	?	[G9]	[G9]	tentative match	-
+143	14303104	143031018	control	G75	G75	G75	firm match	1
+143	14303104	143031019	target	?	G3	G3	firm match	-
+143	14303104	143031023	control	G75	[G75]	[G75]	tentative match	1
+143	14303105	143031025	target	?	G3	G3	firm match	-
+143	14303108	143031038	target	?	G87	[G87]	tentative match	-
+143	14303108	143031039	target	?	G54	G54	firm match	-
+143	14303201	143032001	target	?	G63	G63	firm match	-
+143	14303201	143032003	control	G54	G54	G54	firm match	1
+143	14303204	143032017	target	?	G3	G3	firm match	-
+143	14303205	143032020	target	?	[G54]	[G54]	tentative match	-
+143	14303206	143032022	target	?	G54	G54	firm match	-
+143	14303207	143032024	target	?	?	[G5]	different	-
+143	14303207	143032025	target	?	[G75]	[G296]+[G75]	different	-
+143	14303302	143033005	target	?	G64	G64	firm match	-
+143	14303304	143033015	target	?	[G3]	[G3]	tentative match	-
+143	14303304	143033016	control	G296	G296	G296	firm match	1
+143	14303305	143033020	target	?	[G296]	?	different	-
+143	14303305	143033024	target	?	G64	G64	firm match	-
+143	14303307	143033036	target	?	[G9]	[G9]	tentative match	-
+143	14303405	143034023	target	?	G54	G54	firm match	-
+143	14303406	143034026	target	?	[G296]	?	different	-
+143	14303406	143034027	target	?	G296	[G296]	tentative match	-
+143	14303406	143034028	control	G64	G64	G64	firm match	1
+143	14303502	143035006	target	?	G64	G64	firm match	-
+143	14303601	143036001	target	?	G63	G63	firm match	-
+143	14303605	143036016	target	?	G63	[G63]	tentative match	-
+143	14303606	143036019	target	?	G3	G3	firm match	-
+143	14303606	143036020	target	?	G75	G75	firm match	-
+143	14303607	143036021	target	?	G5	G5	firm match	-
+143	14303607	143036023	target	?	G57	[G57]	tentative match	-
+143	14303607	143036024	target	?	[G54]	[G54]	tentative match	-
+143	14303608	143036025	target	?	G87	G87	firm match	-
+143	14303608	143036026	target	?	G63	G63	firm match	-
+143	14303904	143039019	target	?	[G54]	[G54]	tentative match	-
+143	14303904	143039020	target	?	[G3]	[G3]	tentative match	-
+143	14303904	143039021	control	G75	G75	G75	firm match	1
+143	14304001	143040001	target	?	G75	G75	firm match	-
+143	14304007	143040025	target	?	[G87]	[G87]	tentative match	-
+143	14304007	143040026	target	?	[G54]	[G54]	tentative match	-
+143	14304102	143041007	target	?	G64	G64	firm match	-
+143	14304109	143041030	target	?	G54	G87	different	-
+143	14304201	143042001	target	?	G63	G63	firm match	-
+143	14304208	143042026	target	?	G64	G64	firm match	-
+143	14304307	143043022	target	?	[G799]	G799	tentative match	-
+143	14304307	143043023	control	G75	[G799]	G799	tentative match	0
+143	14304403	143044009	target	?	G3	G3	firm match	-

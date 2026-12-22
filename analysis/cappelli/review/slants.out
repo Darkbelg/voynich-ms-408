@@ -1,0 +1,22 @@
+G13 guide counts (dots): [(2, 48), (3, 1290), (4, 3586), (5, 138)] -> slants = dots-2
+slant groups followed by G9: n=477 k=0:17 (4%) k=1:31 (6%) k=2:265 (56%) k=3:154 (32%) k=4:10 (2%) | preceded by [('G296', 266), ('G87', 160), ('G57', 31)]
+slant groups followed by G63: n=825 k=1:621 (75%) k=2:172 (21%) k=3:30 (4%) k=4:2 (0%) | preceded by [('G57', 645), ('G296', 117), ('G87', 38)]
+slant groups followed by G799: n=94 k=1:77 (82%) k=2:16 (17%) k=3:1 (1%) | preceded by [('G57', 76), ('G296', 12), ('G87', 4)]
+slant groups followed by G54: n=87 k=1:69 (79%) k=2:15 (17%) k=3:3 (3%) | preceded by [('G57', 43), ('G296', 36), ('G64', 4)]
+slant groups followed by G87: n=46 k=1:23 (50%) k=2:21 (46%) k=3:2 (4%) | preceded by [('G57', 36), ('G296', 4), ('G63', 2)]
+slant groups followed by $: n=23 k=1:18 (78%) k=2:3 (13%) k=3:2 (9%) | preceded by [('G57', 19), ('G296', 3), ('G87', 1)]
+--- slant groups by preceding sign and following sign
+  G57 G8^k G63   n= 645 k1:543 k2:100 k3:2
+ G296 G8^k G9    n= 263 k1:7 k2:131 k3:121 k4:4
+  G87 G8^k G9    n= 159 k1:7 k2:124 k3:27 k4:1
+ G296 G8^k G63   n= 117 k1:63 k2:34 k3:20
+  G57 G8^k G799  n=  76 k1:63 k2:13
+  G57 G8^k G54   n=  43 k1:34 k2:7 k3:2
+  G87 G8^k G63   n=  38 k1:9 k2:27 k3:2
+  G57 G8^k G87   n=  36 k1:16 k2:20
+ G296 G8^k G54   n=  36 k1:32 k2:3 k3:1
+  G57 G8^k G64   n=  28 k1:10 k2:15 k3:3
+  G57 G8^k $     n=  19 k1:15 k2:2 k3:2
+  G57 G8^k G9    n=  18 k1:15 k2:2 k3:1
+  G57 G8^k G3    n=  15 k1:9 k2:6
+ G296 G8^k G799  n=  12 k1:10 k2:2

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:">
+  <title>MS 408 · Visual dictionary</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="records.js"></script>
+  <script defer src="geometry.js"></script>
+  <script defer src="evidence.js"></script>
+  <script defer src="retrieval.js"></script>
+  <script defer src="validation-data.js"></script>
+  <script defer src="validation.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <header>
+    <div><small>Beinecke MS 408</small><h1>Visual dictionary</h1></div>
+    <span id="totals"></span>
+    <strong id="stage">Loading local catalogue…</strong>
+  </header>
+  <main>
+    <nav aria-label="Scan catalogue">
+      <div id="examples" hidden></div>
+      <div id="checks" hidden></div>
+      <h2>Coverage map</h2>
+      <select id="layer" aria-label="Coverage layer"><option value="coverage">Layout survey</option><option value="closeCoverage">Paired field inspection</option></select>
+      <input id="search" type="search" aria-label="Find a scan, panel, Yale ID or location" placeholder="Scan, panel, site, span or window">
+      <div class="row"><select id="state" aria-label="Filter by coverage"><option value="">All states</option></select>
+      <select id="split" aria-label="Filter by release set"><option value="">Both sets</option><option>development</option><option>reserve</option></select></div>
+      <div class="row"><span id="count" aria-live="polite"></span><button id="reset">Clear filters</button></div>
+      <div id="grid"></div>
+    </nav>
+    <section aria-label="Scan detail">
+      <div class="row"><div><small id="identity"></small><h2 id="heading"></h2></div>
+        <div class="row"><a id="prev" aria-label="Previous scan across all sets">←</a><a id="next" aria-label="Next scan across all sets">→</a></div>
+      </div>
+      <div id="notice"></div>
+      <div class="row tools">
+        <select id="panel" aria-label="Navigate to panel"></select>
+        <button id="frame">Full frame</button><button id="focus">Fit selection</button>
+        <button id="zero">Original axes</button>
+        <label><input id="angle" aria-label="Display degrees counterclockwise" type="number" step="any">° CCW</label>
+        <label><input id="overlay" type="checkbox"> Map</label>
+      </div>
+      <div id="surface"></div>
+      <div class="row"><output id="pixel">Source pixels</output><span id="size"></span></div>
+      <div id="comparisonCard"></div>
+      <div id="transformed"></div>
+      <div id="source"></div>
+      <details id="survey"><summary>Survey method and limits</summary><p></p></details>
+      <p>Drag to select. Click to inspect a point. Coordinates start at the upper left and exclude the right and bottom edges. A display turn implies no reading order.</p>
+      <div id="legend"></div>
+      <p>Panel outlines are approximate. Choose layout survey or paired field inspection in the map menu. Overlapping automatic guides do not increase either coverage area. Unresolved bands appear separately from the rectangular survey. Unexamined areas have no released assessment.</p>
+    </section>
+    <aside aria-label="Evidence">
+      <small>Source coordinates</small>
+      <h2 id="extent"></h2>
+      <div id="selection"></div>
+      <div id="coverage"></div>
+      <div id="validation"></div>
+      <div id="retrieval"></div>
+      <div id="detail"></div>
+      <div id="evidence"></div>
+    </aside>
+  </main>
+  <noscript>Enable local JavaScript to inspect the catalogue.</noscript>
+</body>
+</html>

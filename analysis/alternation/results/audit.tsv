@@ -1,0 +1,35 @@
+pair	policy	rule	sample	axis	fixed	scan	folio	row	zone	distance	direction	a_ink	a_part	a_code	a_x	a_y	a_pattern	a_before	a_after	b_ink	b_part	b_code	b_x	b_y	b_pattern	b_before	b_after	shafts	counts	bars	strict	reversed	a_panel	a_tile	a_shafts	a_count	a_bar	b_panel	b_tile	b_shafts	b_count	b_bar
+1	local	all	transfer	link	2	162	88v and 89r	18	open	344	1	162018010	1	G7	3490	1008.0	=	G87	G87	162018017	1	G3	3834	1022.5	oo	G87	G64	1	0	1	0	0	3	3	1	2	yes	1	18	2	?	no
+2	local	all	transfer	link	2	168	93v	1	top	862	1	168002002	1	G7	1964	339.5	=	G87	G75	168001011	1	G3	1102	340.5	oo	G87	G87	1	1	1	1	0	1	11	1	2	yes	2	16	2	2	no
+3	local	all	transfer	link	2	170	94v and 95r	1	top	317	1	170013002	1	G7	2303	580.0	=	G87	G57	170013008	1	G3	2620	578.0	oo	G87	G64	1	1	1	1	0	2	17	1	2	yes	4	13	2	2	no
+4	local	all	transfer	link	2	170	94v and 95r	6	under	885	1	170006016	1	G7	1567	917.5	=	G87	G64	170018006	1	G3	2452	912.0	oo	G87	G75	1	1	0	0	0	3	17	1	2	yes	1	17	2	2	?
+5	local	all	transfer	link	2	170	94v and 95r	9	under	845	1	170020002	1	G7	2245	1130.0	=	G75	G64	170009011	1	G3	1400	1124.0	oo	G87	G64	1	1	1	1	0	2	12	1	2	yes	1	10	2	2	no
+6	local	all	transfer	link	2	170	94v and 95r	13	open	242	-1	170023001	1	G3	3314	525.5	^	start	G64	170023008	1	G7	3556	528.5	oo	G296	G64	1	1	0	0	0	1	19	2	2	?	3	7	1	2	?
+7	local	all	transfer	link	2	171	95v (part)	1	top	753	-1	171001001	1	G3	565	588.5	=	start	G87	171001020	1	G7	1318	576.0	oo	G87	G64	1	1	0	0	0	1	7	2	2	yes	4	7	1	2	?
+8	local	all	transfer	link	2	172	95v	8	under	814	1	172008014	1	G7	1232	974.0	=	G9	G87	172008036	1	G3	2046	949.0	oo	G87	G64	1	0	0	0	0	3	14	1	2	yes	4	9	2	3	?
+9	local	all	transfer	link	2	175	99r	5	under	598	1	175005023	1	G7	1484	1555.0	^	G87	G87	175005036	1	G3	2082	1566.0	oo	G87	G87	1	0	1	0	0	1	9	1	2	yes	2	3	2	1	no
+10	local	all	transfer	link	2	177	100r	5	under	623	1	177005014	1	G7	932	2439.5	=	G9	G87	177005028	1	G3	1555	2425.5	oo	G87	G63	1	1	1	1	0	4	14	1	2	yes	2	15	2	2	no
+11	local	all	early	link	2	11	5r	1	top	190	-1	11001001	1	G3	415	585.5	^	start	G87	11001006	1	G7	605	595.5	oo	G75	G87	1	1	0	0	0	3	18	2	2	?	1	4	1	2	?
+12	local	all	early	link	2	25	13r	5	open	202	-1	25005027	1	G3	1498	817.5	=	G87	G87	25005022	1	G7	1296	830.0	oo	G87	G75	1	1	0	0	0	3	2	2	2	?	2	13	1	2	?
+13	local	all	early	link	2	30	15v	1	top	217	1	30001022	1	G7	1674	662.0	=	G87	G87	30001016	1	G3	1457	672.5	oo	G64	G57	1	1	0	0	0	2	5	1	2	yes	4	11	2	2	?
+14	local	all	early	link	2	32	16v	1	top	275	-1	32001010	1	G3	833	608.5	=	G87	G87	32001001	1	G7	558	613.5	oo	start	G63	1	1	0	0	0	2	11	2	2	yes	1	6	1	2	?
+15	local	all	early	link	2	34	17v	4	under	156	1	34004006	1	G7	980	972.5	=	G63	G87	34004001	1	G3	824	977.0	oo	start	G87	1	1	0	0	0	4	10	1	2	yes	2	10	2	2	?
+16	local	all	early	link	2	68	34v	1	top	225	1	68001038	1	G7	2117	514.0	=	G75	G64	68001044	1	G3	2342	499.0	oo	G296	G64	1	1	0	0	0	3	16	1	2	?	3	19	2	2	no
+17	local	all	early	link	2	80	40v	9	under	116	1	80009005	1	G7	643	1051.0	=	G75	G87	80009001	1	G3	527	1053.0	oo	start	G75	1	1	1	1	0	4	5	1	2	yes	3	13	2	2	no
+18	local	all	early	link	2	85	43r	6	under	54	1	85006028	1	G7	1186	756.2	=	G296	G75	85006025	1	G3	1132	750.5	oo	G54	G7	1	1	1	1	0	1	2	1	2	yes	4	19	2	2	no
+19	local	all	early	link	2	85	43r	7	under	182	-1	85007010	1	G3	622	826.0	^	G75	G64	85007015	1	G7	804	839.5	oo	G87	G64	1	1	0	0	0	2	14	2	2	?	2	19	1	2	?
+20	local	all	early	link	2	86	43v	10	open	348	1	86010040	1	G7	2264	927.0	=	G75	G64	86010029	1	G3	1916	924.5	oo	G75	G64	1	0	1	0	0	4	3	1	3	yes	1	5	2	2	no
+21	local	all	early	link	2	91	46r	9	under	241	1	91009032	1	G7	1367	965.0	=	G75	G64	91009023	1	G3	1126	954.0	oo	G54	G63	1	0	1	0	0	4	18	1	2	yes	4	4	2	?	no
+22	local	all	early	link	2	110	55v	18	open	142	1	110018008	1	G7	2062	2501.0	=	G75	G57	110018003	1	G3	1920	2506.0	oo	G296	G64	1	1	0	0	0	3	20	1	2	yes	1	8	2	2	?
+23	local	all	anatomy	link	2	137	76r	42	under	532	1	137042023	1	G7	1353	2684.5	=	G87	G64	137042012	1	G3	821	2679.0	oo	G75	G64	1	1	1	1	0	2	20	1	2	yes	3	8	2	2	no
+24	local	all	anatomy	link	2	138	76v	1	top	160	1	138001024	1	G7	1380	309.0	=	G87	G57	138001019	1	G3	1220	322.5	oo	G75	G75	1	1	1	1	0	1	15	1	2	yes	4	8	2	2	no
+25	local	all	anatomy	link	2	144	79v	12	under	478	1	144012006	1	G7	1156	1115.0	=	G87	G64	144012018	1	G3	1634	1088.5	oo	G87	G64	1	1	1	1	0	2	1	1	2	yes	3	10	2	2	no
+26	local	all	anatomy	link	2	148	81v	14	under	387	1	148014038	1	G7	2356	1233.0	=	G2	G64	148014026	1	G3	1969	1256.5	oo	G87	G64	1	1	1	1	0	3	1	1	2	yes	3	6	2	2	no
+27	local	all	anatomy	link	2	150	82v	7	under	721	1	150007032	1	G7	2015	973.5	=	G75	G64	150007011	1	G3	1294	1025.5	oo	G87	G75	1	1	1	1	0	4	6	1	2	yes	2	6	2	2	no
+28	local	all	anatomy	link	2	153	84r	5	under	945	1	153005001	1	G7	257	1110.5	=	start	G87	153005027	1	G3	1202	1113.0	oo	G87	G64	1	1	1	1	0	1	14	1	2	yes	2	2	2	2	no
+29	local	all	anatomy	link	2	153	84r	8	under	324	1	153008005	1	G7	370	1275.0	=	G54	G6	153008012	1	G3	694	1275.5	oo	G87	G64	1	1	1	1	0	4	2	1	2	yes	3	11	2	2	no
+30	local	all	late	link	2	197	112r	27	under	186	1	197028001	1	G7	317	1870.5	=	start	G87	197028005	1	G3	503	1866.0	oo	G54	G64	1	1	1	1	0	3	9	1	2	yes	3	12	2	2	no
+31	local	all	late	link	2	198	112v	15	under	694	1	198015001	1	G7	796	1089.5	=	start	G87	198015022	1	G3	1490	1148.5	oo	G54	G64	1	1	1	1	0	4	12	1	2	yes	2	4	2	2	no
+32	local	all	late	link	2	198	112v	27	under	1370	-1	198027040	1	G3	2062	1924.5	=	G54	G64	198027001	1	G7	692	1844.0	oo	start	G87	1	1	0	0	0	1	16	2	2	no	4	20	1	2	no
+33	local	all	late	link	2	199	113r	16	open	397	1	199016051	1	G7	2046	1142.5	=	G2	G57	199016041	1	G3	1649	1124.5	oo	G87	G87	1	1	1	1	0	1	13	1	2	yes	2	8	2	2	no
+34	local	all	late	link	2	200	113v	4	under	331	1	200004001	1	G7	406	459.0	=	start	G87	200004009	1	G3	737	455.5	oo	G75	G87	1	1	1	1	0	3	15	1	2	yes	2	9	2	2	no

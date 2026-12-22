@@ -1,0 +1,82 @@
+batch	scan	folio	row	ink	part	box	book	first	second	gap1	gap2	px1	px2	prior_cupend	other	right1	right2	firm	source	split	group	kind	gap	px	status	edge	following	outcome	prior	variant
+elm	26	13v	5	26005004	0	1040 862 1070 913	G75	G75	G75	clear	clear	30	31	0	26005005	G64	G64	1	interval	dev	earlier	wide	29	30	stable	one	1	arch	87 3	G87 G3 G75 G64
+elm	26	13v	6	26007010	0	2032 2396 2065 2456	G75	G75	G75	close	close	8	8	0	26007011	G64	G64	1	interval	dev	earlier	close	6	7	stable	end	0	unknown	87 3	G87 G3 G75 G64
+elm	26	13v	7	26010007	0	1902 2453 1942 2505	G75	G75	[G75]	close	doubtful	14	14	0	26010008	G64	G64	0	interval	dev	earlier	mid	10	11	stable	one	1	arch	87 3	G87 G3 G75 G64
+elm	28	14v	3	28003005	0	965 659 999 726	G75	G75	G75	clear	clear	37	37	0	28003006	G64	G64	1	interval	dev	earlier	wide	31	36	stable	inside	21	arch	75 64	G75 G64 G75 G64
+elm	28	14v	6	28006018	0	1704 959 1739 1043	G75	G75	G75	close	doubtful	17	17	0	28006019	G64	G64	1	interval	dev	earlier	mid	9	18	stable	inside	11	pocket	75 64	G75 G64 G75 G64
+elm	28	14v	6	28006020	0	1782 961 1815 1035	G75	G75	G75	close	doubtful	15	15	0	28006021	G64	G64	1	interval	dev	earlier	mid	11	15	stable	inside	9	pocket	75 64	G75 G64 G75 G64
+elm	28	14v	7	28007011	0	1298 1025 1347 1114	G75	G75	G75	close	close	12	11	0	28007012	G64	G64	1	interval	dev	earlier	close	5	10	unstable	inside	22	pocket	75 64	G75 G64 G75 G64
+elm	28	14v	4	28004027	0	2065 788 2128 884	G75	G75	G75	clear	clear	27	27	0	28004028	G64	G64	1	interval	dev	earlier	wide	20		unresolved	inside	6	pocket	87 64	G87 G64 G75 G64
+elm	28	14v	7	28007016	0	1497 1027 1524 1083	G75	G75	G75	close	close	4	4	0	28007017	G64	G64	1	interval	dev	earlier	close	0	3	stable	inside	17	other	87 64	G87 G64 G75 G64
+elm	28	14v	8	28009006	0	1639 1112 1667 1179	G75	G75	G75	clear	clear	36	36	0	28009007	G64	G64	1	interval	dev	earlier	wide	32	35	stable	one	1	arch	87 64	G87 G64 G75 G64
+fir	44	22v	2	44003020	0	1634 618 1660 667	G75	G75	G75	close	close	7	7	0	44003021	G64	G64	1	interval	dev	earlier	close	5	8	stable	end	0	unknown	3 2	G3 G2 G75 G64
+fir	44	22v	10	44015005	0	883 1272 922 1331	G75	G75	G75	clear	clear	29	28	0	44015006	G64	G64	1	interval	dev	earlier	wide	26	27	unstable	inside	2	arch	3 2	G3 G2 G75 G64
+fir	44	22v	15	44021013	0	1469 1677 1492 1737	G75	G75	G75	clear	clear	27	27	0	44021014	G64	[G64]	0	interval	dev	earlier	wide	27	26	stable	inside	3	other	3 2	G3 G2 G75 G64
+fir	112	56v	2	112002019	0	1600 548 1632 595	G75	[G75]	[G75]	clear	clear	31	31	1	112002020	G64	G64	0	interval	dev	earlier	wide	22	30	stable	inside	10	arch	296 296	G296 G296 G75 G64
+fir	112	56v	3	112003025	0	2098 596 2129 652	G75	G75	[G75]	clear	doubtful	17	16	0	112003026	G64	G64	0	interval	dev	earlier	mid	9	17	stable	inside	2	arch	296 296	G296 G296 G75 G64
+fir	112	56v	7	112008022	0	1772 2125 1812 2176	G75	[G75]	[G75]	clear	doubtful	12	12	1	112008023	G64	G64	0	interval	dev	earlier	close	1	14	faint	end	0	unknown	296 296	G296 G296 G75 G64
+oak	136	75v	19	136019020	0	2400 849 2451 898	G75	G75	G75	doubtful	doubtful	10	10	0	136019021	G64	G64	1	interval	dev	earlier	close	-3	9	stable	one	1	pocket	87 3	G87 G3 G75 G64
+oak	136	75v	30	136050054	0	2428 2376 2464 2432	G75	G75	G75	clear	clear	22	21	0	136050055	G64	G64	1	interval	dev	earlier	mid	12	25	stable	one	1	pocket	87 3	G87 G3 G75 G64
+oak	136	75v	48	136070014	0	2351 2938 2376 2998	G75	G75	G75	clear	clear	28	26	0	136070015	G64	G64	1	interval	dev	earlier	wide	20	26	stable	one	1	arch	87 3	G87 G3 G75 G64
+oak	137	76r	7	137007039	0	2049 667 2080 711	G75	G75	G75	doubtful	doubtful	10	11	0	137007040	G64	G64	1	interval	dev	earlier	close	3	10	stable	inside	6	arch	296 64	G296 G64 G75 G64
+oak	137	76r	33	137033030	0	1720 2100 1754 2167	G75	G75	G75	clear	clear	34	34	0	137033031	G64	G64	1	interval	dev	earlier	wide	25	32	stable	inside	11	pocket	296 64	G296 G64 G75 G64
+oak	137	76r	44	137044029	0	1680 2795 1710 2836	G75	G75	G75	clear	clear	53	54	0	137044030	G64	G64	1	interval	dev	earlier	wide	43	53	stable	inside	13	other	296 64	G296 G64 G75 G64
+maple	142	78v	2	142002030	0	2019 417 2055 458	G75	G75	G75	clear	clear	25	25	0	142002031	G64	G64	1	interval	dev	additional	wide	21	24	stable	inside	14	arch	296 64	G296 G64 G75 G64
+maple	142	78v	3	142003022	0	1728 493 1777 546	G75	G75	G75	clear	clear	35	36	0	142003023	G64	G64	1	interval	dev	additional	wide	31	45	intervening,unstable	inside	21	other	296 64	G296 G64 G75 G64
+maple	142	78v	8	142008028	0	1954 769 1982 813	G75	G75	G75	clear	clear	39	39	0	142008029	G64	G64	1	interval	dev	additional	wide	36	39	stable	inside	14	arch	296 64	G296 G64 G75 G64
+maple	142	78v	8	142008036	0	2251 754 2281 796	G75	G75	[G75]	clear	clear	27	27	0	142008037	G64	G64	0	interval	dev	additional	wide	24	26	stable	inside	6	other	296 64	G296 G64 G75 G64
+maple	142	78v	8	142008041	0	2415 741 2451 783	G75	G75	G75	clear	clear	18	18	0	142008042	G64	G64	1	interval	dev	additional	mid	14	17	stable	one	1	arch	296 64	G296 G64 G75 G64
+maple	142	78v	16	142016009	0	1397 1280 1439 1339	G75	G75	G75	clear	clear	33	32	0	142016010	G64	G64	1	interval	dev	additional	wide	29	32	unstable	inside	25	other	296 64	G296 G64 G75 G64
+maple	142	78v	18	142018013	0	1573 1392 1616 1445	G75	G75	G75	clear	clear	42	41	0	142018014	G64	G64	1	interval	dev	additional	wide	37	41	stable	inside	21	arch	296 64	G296 G64 G75 G64
+maple	142	78v	23	142023037	0	2467 2431 2502 2482	G75	G75	G75	doubtful	close	10	9	0	142023038	G64	G64	1	interval	dev	additional	close	5	8	stable	one	1	pocket	296 64	G296 G64 G75 G64
+ash	154	84v	1	154001011	0	2131 284 2174 337	G75	G75	G75	clear	clear	34	34	0	154001012	G64	G64	1	interval	dev	earlier	wide	26	33	stable	inside	6	arch	296 64	G296 G64 G75 G64
+ash	154	84v	10	154010037	0	1676 997 1717 1055	G75	G75	G75	clear	clear	29	28	0	154010038	G64	G64	1	interval	dev	earlier	wide	22	28	stable	inside	2	arch	296 64	G296 G64 G75 G64
+ash	154	84v	11	154011023	0	1521 1059 1555 1116	G75	G75	G75	clear	clear	36	34	0	154011024	G64	G64	1	interval	dev	earlier	wide	25	35	stable	inside	5	arch	296 64	G296 G64 G75 G64
+ash	154	84v	12	154012027	0	1476 1113 1515 1170	G75	G75	G75	clear	clear	40	39	0	154012028	G64	G64	1	interval	dev	earlier	wide	31	40	stable	inside	18	other	296 64	G296 G64 G75 G64
+ash	154	84v	12	154012037	0	1788 1110 1829 1162	G75	G75	G75	clear	clear	39	39	0	154012038	G64	G64	1	interval	dev	earlier	wide	29	38	stable	inside	8	other	296 64	G296 G64 G75 G64
+ash	154	84v	13	154013029	0	1697 1182 1746 1243	G75	G75	G75	clear	clear	37	38	0	154013030	G64	G64	1	interval	dev	earlier	wide	29	38	unstable	inside	19	other	296 64	G296 G64 G75 G64
+ash	154	84v	13	154013035	0	1905 1175 1947 1236	G75	G75	G75	clear	clear	50	49	0	154013036	G64	G64	1	interval	dev	earlier	wide	43	49	stable	inside	13	other	296 64	G296 G64 G75 G64
+ash	154	84v	14	154014036	0	1868 1246 1912 1297	G75	G75	G75	clear	clear	38	38	0	154014037	G64	G64	1	interval	dev	earlier	wide	30	38	stable	inside	13	other	296 64	G296 G64 G75 G64
+pine	154	84v	15	154015014	0	1073 1294 1107 1353	G75	G75	G75	clear	doubtful	14	14	0	154015015	G64	G64	1	interval	dev	earlier	close	5	13	stable	inside	32	arch	296 64	G296 G64 G75 G64
+pine	154	84v	15	154015034	0	1935 1294 1979 1353	G75	G75	G75	clear	clear	49	50	0	154015035	G64	G64	1	interval	dev	earlier	wide	42	50	unstable	inside	12	other	296 64	G296 G64 G75 G64
+pine	154	84v	17	154017014	0	1059 1417 1092 1469	G75	G75	G75	clear	clear	42	42	0	154017015	G64	G64	1	interval	dev	earlier	wide	31	42	stable	inside	31	arch	296 64	G296 G64 G75 G64
+pine	154	84v	19	154019048	0	2373 1542 2441 1597	G75	G75	G75	doubtful	doubtful	12	13	0	154019049	[G64]	[G64]	0	interval	dev	earlier	close	2		unresolved	one	1	pocket	296 64	G296 G64 G75 G64
+pine	154	84v	28	154028017	0	1203 2151 1247 2215	G75	G75	G75	clear	clear	31	32	0	154028018	G64	G64	1	interval	dev	earlier	wide	21	31	stable	inside	3	arch	296 64	G296 G64 G75 G64
+pine	154	84v	38	154038018	0	1208 2778 1260 2828	G75	G75	G75	clear	clear	32	32	0	154038019	G64	G64	1	interval	dev	earlier	wide	23	31	unstable	inside	19	other	296 64	G296 G64 G75 G64
+ash	154	84v	13	154013047	0	2350 1153 2385 1200	G75	G75	G75	close	close	8	7	0	154013048	[G64]	[G64]	0	interval	dev	earlier	close	-3	6	stable	one	1	pocket	87 3	G87 G3 G75 G64
+pine	154	84v	18	154018030	0	1592 1484 1642 1535	G75	G75	G75	clear	clear	36	36	0	154018031	G64	G64	1	interval	dev	earlier	wide	27	36	stable	inside	16	other	87 3	G87 G3 G75 G64
+birch	180	101v (part) and 102r	1	180001020	0	1505 2383 1542 2457	G75	G75	G75	doubtful	clear	331	338	0	180001021	G64	G64	1	interval	dev	additional	wide	328	337	distant,intervening	inside	18	arch	63 63	G63 G63 G75 G64
+birch	180	101v (part) and 102r	5	180005040	0	2096 2695 2125 2759	G75	G75	[G75]	close	close	11	10	0	180005041	G64	G64	0	interval	dev	additional	close	0	11	stable	inside	18	pocket	63 63	G63 G63 G75 G64
+birch	180	101v (part) and 102r	2	180002046	0	2691 2453 2717 2512	G75	G75	G75	doubtful	doubtful	14	14	0	180002047	G64	G64	1	interval	dev	additional	close	4	13	stable	inside	3	other	87 64	G87 G64 G75 G64
+birch	180	101v (part) and 102r	12	180012023	0	3875 991 3905 1054	G75	G75	G75	clear	clear	37	38	0	180012024	G64	G64	1	interval	dev	additional	wide	28	37	stable	inside	20	arch	87 64	G87 G64 G75 G64
+birch	180	101v (part) and 102r	21	180021024	0	4309 2125 4347 2187	G75	G75	G75	clear	clear	47	47	0	180021025	G64	G64	1	interval	dev	additional	wide	40	47	stable	inside	13	other	87 64	G87 G64 G75 G64
+birch	193	108r	1	193001059	0	2144 241 2185 300	G75	G75	G75	close	close	9	9	0	193001060	G64	G64	1	interval	dev	earlier	close	2	9	stable	one	1	pocket	296 64	G296 G64 G75 G64
+birch	193	108r	45	193045037	0	1741 2818 1780 2874	G75	G75	G75	clear	clear	45	44	0	193045038	G64	G64	1	interval	dev	earlier	wide	36	43	stable	inside	15	arch	296 64	G296 G64 G75 G64
+birch	193	108r	45	193045050	0	2180 2805 2221 2878	G75	G75	G75	clear	clear	28	26	0	193045051	G64	G64	1	interval	dev	earlier	mid	16	27	stable	inside	2	arch	296 64	G296 G64 G75 G64
+teak	203	115r	4	131452	0	1981 462 2068 544	G75	G75	G75	clear	clear	27	27	0	131453	G64	G64	1	interval	dev	earlier	wide	21	58	intervening	inside	5	arch	296 64	G296 G64 G75 G64
+teak	203	115r	8	203008052	0	2042 741 2095 822	G75	G75	G75	clear	clear	24	23	0	203008053	G64	G64	1	interval	dev	earlier	mid	10	25	stable	inside	4	arch	296 64	G296 G64 G75 G64
+teak	203	115r	16	203016012	0	657 1155 698 1212	G75	G75	G75	clear	clear	29	29	0	203016013	G64	G64	1	interval	dev	earlier	mid	17	28	stable	inside	43	arch	296 64	G296 G64 G75 G64
+teak	203	115r	19	203019022	0	889 1328 925 1401	G75	G75	G75	clear	clear	36	35	0	203019023	G64	G64	1	interval	dev	earlier	wide	23	35	stable	inside	41	arch	296 64	G296 G64 G75 G64
+teak	203	115r	26	203026043	0	1972 1844 2018 1909	G75	G75	G75	clear	clear	33	33	0	203026044	G64	G64	1	interval	dev	earlier	wide	20	32	stable	inside	7	arch	296 64	G296 G64 G75 G64
+teak	203	115r	29	203029031	0	1321 2036 1386 2121	G75	G75	G75	close	close	6	6	0	203029032	G64	G64	1	interval	dev	earlier	close	-7		unresolved	inside	20	other	296 64	G296 G64 G75 G64
+teak	203	115r	31	203031016	0	922 2150 976 2215	G75	G75	G75	clear	clear	44	43	0	203031017	G64	G64	1	interval	dev	earlier	wide	30	42	stable	inside	32	other	296 64	G296 G64 G75 G64
+teak	203	115r	38	203038034	0	1659 2677 1692 2743	G75	G75	G75	clear	clear	50	50	0	203038035	G64	G64	1	interval	dev	earlier	wide	37	50	stable	inside	10	arch	296 64	G296 G64 G75 G64
+teak	205	116r	7	205008050	0	1938 555 1973 606	G75	G75	G75	doubtful	close	9	8	0	205008051	G64	G64	1	interval	dev	earlier	close	4	9	stable	one	1	pocket	87 3	G87 G3 G75 G64
+teak	205	116r	15	205016039	0	1588 1003 1618 1050	G75	G75	G75	clear	clear	48	47	0	205016040	G64	G64	1	interval	dev	earlier	wide	40	47	stable	inside	12	arch	87 3	G87 G3 G75 G64
+teak	205	116r	46	205047044	0	1995 2936 2034 2986	G75	[G75]	[G75]	doubtful	doubtful	9	8	0	205047045	G64	G64	0	interval	dev	earlier	close	1	7	stable	one	1	pocket	87 3	G87 G3 G75 G64
+reed	19	9r	1	19001002	0	499 559 523 605	G75	G75	[G75]	close	close	7	6	0	19001003	[G64]	[G64]	0	optical	dev	additional	close	6	5	stable	one	24	other		G3 G75 G64
+reed	23	11r	1	23001014	0	1076 516 1105 568	G75	[G54]	G54	close	close	4	2	0	23001015	G64	G64	0	optical	dev	earlier	close	-3	3	stable	inside	16	arch	5 7	G5 G7b G75 G64
+reed	28	14v	6	28006028	0	2238 972 2272 1038	G75	G75	G75	close	close	6	7	0	28006029	G64	G64	1	optical	dev	earlier	close	2	6	stable	one	1	other	64 2	G64 G2 G75 G64
+reed	34	17v	1	34001015	0	1383 718 1419 768	G75	[G54]	[G54]	close	close	6	6	0	34001016	G64	G64	0	optical	dev	additional	close	5	6	stable	inside	7	arch	87 7	G87 G7a G75 G64
+reed	52	26v	9	52009022	0	1462 1147 1496 1211	G75	G75	G75	close	close	6	6	0	52009023	G64	G64	1	optical	dev	earlier	close	1	5	stable	one	1	pocket	87 64	G87 G64 G75 G64
+reed	66	33v	12	66015001	0	1755 837 1783 901	G75	G75	G75	close	close	3	3	0	66015002	G64	G64	1	optical	dev	earlier	close	-1	3	stable	start	8	arch		G75 G64
+fern	90	45v	3	90003034	0	2406 681 2449 749	G75	G75	G75	close	close	6	6	0	90003035	G64	G64	1	optical	dev	earlier	close	-8	6	stable	end	0	unknown	57 63	G57 G63 G75 G64
+fern	92	46v	4	92004001	0	594 626 619 668	G75	G75	G75	close	close	6	6	0	92004002	[G64]	G64	0	optical	dev	additional	close	4	6	stable	start	41	arch		G75 G64
+fern	100	50v	5	100005041	0	2690 692 2727 733	G75	G75	G75	close	close	6	6	0	100005042	G64	G64	1	optical	dev	additional	close	2	3	stable	end	0	unknown		? G64 G75 G64
+fern	115	58r	26	115026029	0	1794 1930 1827 1989	G75	G75	G75	close	close	5	5	0	115026030	G64	G64	1	optical	dev	earlier	close	-3	4	stable	inside	8	arch	87 7	G87 G7a G75 G64
+fern	119	66r	25	119025001	0	445 2104 474 2151	G75	G75	G75	close	close	4	5	0	119025002	[G64]	[G64]	0	optical	reserve	additional	close	-7	4	stable	start	43	arch		G75 G64
+rush	135	75r	53	135058001	0	1912 1522 1950 1565	G75	G75	[G75]	close	close	6	6	0	135058002	[G64]	[G64]	0	optical	dev	additional	close	-2	5	stable	start	11	arch		G75 G64
+rush	148	81v	11	148011046	0	2444 1044 2495 1092	G75	G75	G75	close	close	3	3	0	148011047	G64	G64	1	optical	reserve	additional	close	-3	2	stable	end	0	unknown	87 54	G87 G54 G75 G64
+rush	157	86v (part) (part of 85-86 foldout)	19	157019007	0	608 1627 648 1681	G75	G75	G75	close	close	7	8	0	157019008	G64	G64	1	optical	dev	additional	close	3	6	stable	inside	31	arch	75 3	G75 G3 G75 G64
+rush	184	103v	7	184007044	0	2455 559 2478 607	G75	[G75]	[G75]	close	close	7	8	0	184007045	G64	G64	0	optical	dev	earlier	close	0	6	stable	one	1	pocket	296 64	G296 G64 G75 G64
+rush	205	116r	43	205044025	0	1475 2812 1505 2843	G75	[G87]	[G75]	close	close	6	6	0	205044026	G64	G64	0	optical	dev	earlier	close	-1	6	stable	inside	13	arch	57 63	G57 G63 G75 G64

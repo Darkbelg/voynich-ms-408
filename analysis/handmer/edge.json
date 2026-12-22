@@ -1,0 +1,92 @@
+{
+  "released_box_candidates": [
+    [
+      38,
+      [
+        "f101v",
+        "26",
+        4616,
+        3134,
+        4941,
+        3218
+      ]
+    ],
+    [
+      68,
+      [
+        "f101v",
+        "26",
+        7690,
+        1717,
+        7895,
+        1795
+      ]
+    ]
+  ],
+  "f101v_ocr_entries": [
+    13,
+    14,
+    39,
+    59
+  ],
+  "f1v_ocr_entry_and_token": [
+    [
+      17,
+      4
+    ]
+  ],
+  "index_base": 0,
+  "caveat": "Spatial inference. The public aligned boxes omit raw fragment IDs.",
+  "across_f103r": {
+    "width": 65,
+    "height": 17,
+    "scale": 0.2,
+    "centre": [
+      409,
+      628
+    ],
+    "approx_full_centre": [
+      2045,
+      3140
+    ],
+    "correlation": 0.728447
+  },
+  "fits": [
+    {
+      "scan180": [
+        4640,
+        3153,
+        4796,
+        3201
+      ],
+      "scan183": [
+        1906,
+        3122,
+        2062,
+        3170
+      ],
+      "dx": 2734,
+      "dy": 31,
+      "correlation": 0.8379,
+      "best_at_least_15_pixels_away": 0.3311
+    },
+    {
+      "scan180": [
+        4810,
+        3141,
+        4942,
+        3198
+      ],
+      "scan183": [
+        2078,
+        3108,
+        2210,
+        3165
+      ],
+      "dx": 2732,
+      "dy": 33,
+      "correlation": 0.8991,
+      "best_at_least_15_pixels_away": 0.2899
+    }
+  ]
+}

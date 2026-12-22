@@ -1,0 +1,21 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+19	1900702	19007008	target	?	[G87]	[G87]	tentative match	-
+19	1900702	19007005	control	G87	G87	G87	firm match	1
+21	2101601	21016001	control	G63	G63	G63	firm match	1
+21	2101601	21016005	target	?	[G87]	[G87]	tentative match	-
+22	2200505	22005017	control	G3	G3b	G3b	firm match	0
+22	2200505	22005018	target	?	[G87]	[G87]	tentative match	-
+41	4100701	41007003	control	G296	G296	G296	firm match	1
+41	4100701	41007002	target	?	[G87]	[G87]	tentative match	-
+44	4402101	44021002	target	?	[G87]	[G87]	tentative match	-
+44	4402101	44021001	control	G5	G5	G5	firm match	1
+46	4601601	46016004	target	?	[G87]	[G87]	tentative match	-
+46	4601601	46016002	control	G87	G87	G87	firm match	1
+49	4900201	49002003	target	?	[G87]	[G87]	tentative match	-
+49	4900201	49002001	control	G15	[G87]	[G9a]	different	0
+62	6200202	62002009	control	G75	[G75]	G75	tentative match	1
+62	6200202	62002006	target	?	[G87]	[G87]	tentative match	-
+62	6200406	62004025	target	?	[G87]	[G87]	tentative match	-
+62	6200202	62002007	control	G4	G4	G4	firm match	1
+62	6200204	62002019	control	G64	G64	G64	firm match	1
+62	6200204	62002018	target	?	[G87]	[G87]	tentative match	-

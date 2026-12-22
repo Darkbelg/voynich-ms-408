@@ -1,0 +1,25 @@
+context	role	feature	examples	yes	no	unclear	leaves	runs
+elsewhere	case	plant	13	7	4	2	4	3501301 5801301 5803001 16211201 17510301 17512701 17600401
+elsewhere	case	person	13	0	13	0	0	
+elsewhere	case	tube	13	0	11	2	0	
+elsewhere	case	stream	13	0	13	0	0	
+elsewhere	case	ring	13	1	9	3	1	15811601
+elsewhere	case	vessel	13	2	11	0	1	16211201 16211301
+elsewhere	comparison	plant	13	8	5	0	4	3500601 5801001 5802701 16221301 16231801 17510201 17512001 17600501
+elsewhere	comparison	person	13	0	12	1	0	
+elsewhere	comparison	tube	13	0	11	2	0	
+elsewhere	comparison	stream	13	0	13	0	0	
+elsewhere	comparison	ring	13	1	9	3	1	15803801
+elsewhere	comparison	vessel	13	1	12	0	1	17510201
+figures	case	plant	7	0	7	0	0	
+figures	case	person	7	4	3	0	3	13602601 13603501 13900101 14910601
+figures	case	tube	7	2	2	3	2	13506401 13900101
+figures	case	stream	7	6	1	0	5	13602601 13603501 13900101 14101001 14910601 15110701
+figures	case	ring	7	0	7	0	0	
+figures	case	vessel	7	1	6	0	1	14101001
+figures	comparison	plant	7	0	7	0	0	
+figures	comparison	person	7	6	1	0	4	13503501 13602501 13603901 13900701 14910501 15110201
+figures	comparison	tube	7	2	3	2	2	13900701 15110201
+figures	comparison	stream	7	5	1	1	3	13503501 13602501 13603901 13900701 14100101
+figures	comparison	ring	7	0	6	1	0	
+figures	comparison	vessel	7	0	7	0	0	

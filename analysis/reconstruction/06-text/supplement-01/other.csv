@@ -1,0 +1,567 @@
+scan,reader,line,order,x0,y0,x1,y1,observed,alternatives,status,export_row
+183,01,side1,1,210,529,240,622,m,grouping open,visible,421
+183,01,side1,2,240,529,360,622,Z,grouping open,visible,422
+183,01,side10,1,330,1897,430,1998,ZR,grouping open,visible,423
+183,01,side11,1,320,2014,430,2117,Z,grouping open,visible,424
+183,01,side12,1,330,2132,440,2234,ZR,grouping open,visible,425
+183,01,side13,1,310,2280,430,2396,Z,grouping open,visible,426
+183,01,side14,1,320,2400,440,2501,Z,grouping open,visible,427
+183,01,side15,1,340,2524,460,2625,ZR,grouping open,visible,428
+183,01,side16,1,310,2752,450,2887,Zw,grouping open,visible,429
+183,01,side17,1,290,2971,420,3099,Zw,grouping open,visible,430
+183,01,side2,1,280,617,380,720,ZR,grouping open,visible,431
+183,01,side3,1,250,796,360,891,Z,grouping open,visible,432
+183,01,side4,1,270,972,380,1080,ZR,grouping open,visible,433
+183,01,side5,1,300,1100,400,1198,Z,grouping open,visible,434
+183,01,side6,1,280,1240,390,1335,Z,grouping open,visible,435
+183,01,side7,1,280,1415,400,1506,ZR,grouping open,visible,436
+183,01,side8,1,300,1591,410,1690,Z,grouping open,visible,437
+183,01,side9,1,300,1720,410,1842,Z,grouping open,visible,438
+183,02,M12,1,258,696,358,996,points,,visual,853
+183,02,M16,1,276,878,377,1178,redpoints,,visual,854
+183,02,M18,1,303,995,398,1295,points,,visual,855
+183,02,M21,1,281,1137,384,1437,points,,visual,856
+183,02,M24,1,290,1317,387,1617,redpoints,,visual,857
+183,02,M27,1,306,1492,404,1792,points,,visual,858
+183,02,M30,1,303,1623,407,1923,points,,visual,859
+183,02,M32,1,338,1800,423,2100,redpoints,,visual,860
+183,02,M35,1,320,1921,429,2221,points,,visual,861
+183,02,M37,1,337,2039,432,2339,redpoints,,visual,862
+183,02,M39,1,313,2183,423,2483,points,,visual,863
+183,02,M42,1,331,2300,435,2600,points,,visual,864
+183,02,M44,1,345,2424,450,2724,redpoints,,visual,865
+183,02,M48,1,319,2673,449,2973,points,,visual,866
+183,02,M52,1,294,2885,423,3185,points~,,visual,867
+183,02,M7,1,258,430,351,730,points,,visual,868
+183,02,M9,1,291,522,369,822,redpoints,,visual,869
+183,02,U14,1,216,831,228,1001,.?,extent unclear,visual,870
+183,02,U17,1,928,978,951,1148,.*,,visual,871
+183,02,U43,1,1290,2417,1306,2587,.?,extent unclear,visual,872
+183,02,U7,1,222,485,235,655,.*,,visual,873
+184,01,fleck,1,2500,1264,2530,1292,.!,grouping open,visible,1218
+184,01,side1,1,370,538,490,687,m,grouping open,visible,1219
+184,01,side10,1,550,2100,670,2234,ZR,grouping open,visible,1220
+184,01,side11,1,550,2350,690,2484,Z,grouping open,visible,1221
+184,01,side12,1,550,2540,690,2665,ZR,grouping open,visible,1222
+184,01,side13,1,570,2760,710,2898,Z,grouping open,visible,1223
+184,01,side2,1,470,630,600,749,ZR,grouping open,visible,1224
+184,01,side3,1,490,787,610,895,Z,grouping open,visible,1225
+184,01,side4,1,490,889,640,1031,ZRw,grouping open,visible,1226
+184,01,side5,1,490,1090,610,1197,Z,grouping open,visible,1227
+184,01,side6,1,510,1253,640,1362,ZR,grouping open,visible,1228
+184,01,side7,1,510,1357,650,1463,Z,grouping open,visible,1229
+184,01,side8,1,540,1741,660,1856,ZR,grouping open,visible,1230
+184,01,side9,1,520,1920,670,2063,Z,grouping open,visible,1231
+184,02,M11,1,499,694,603,994,points,,visual,1570
+184,02,M14,1,501,828,614,1128,redpoints,,visual,1571
+184,02,M16,1,502,994,606,1294,points,,visual,1572
+184,02,M19,1,523,1160,635,1460,redpoints,,visual,1573
+184,02,M21,1,524,1258,635,1558,points,,visual,1574
+184,02,M27,1,548,1645,653,1945,redpoints,,visual,1575
+184,02,M30,1,528,1839,659,2139,points,,visual,1576
+184,02,M33,1,559,2034,669,2334,redpoints,,visual,1577
+184,02,M37,1,559,2261,689,2561,points,,visual,1578
+184,02,M39,1,557,2450,687,2750,redpoints,,visual,1579
+184,02,M43,1,587,2674,705,2974,points,,visual,1580
+184,02,M9,1,476,535,588,835,redpoints,,visual,1581
+184,02,U19,1,2510,1192,2523,1362,.*,,visual,1582
+184,02,U33,1,2577,2119,2593,2289,.?,extent unclear,visual,1583
+184,02,U8,1,370,518,485,688,blot,,visual,1584
+185,01,side1,1,200,734,350,902,ZRw,grouping open,visible,1917
+185,01,side10,1,290,2620,420,2814,ZRw,grouping open,visible,1918
+185,01,side11,1,290,2850,430,3078,Zw,grouping open,visible,1919
+185,01,side2,1,220,909,360,1096,ZRw,grouping open,visible,1920
+185,01,side3,1,230,1170,370,1398,Zw,grouping open,visible,1921
+185,01,side4,1,260,1360,390,1519,ZRw,grouping open,visible,1922
+185,01,side5,1,250,1540,390,1772,Zw,grouping open,visible,1923
+185,01,side6,1,230,1886,370,2086,ZRw,grouping open,visible,1924
+185,01,side7,1,220,2122,380,2327,Zw,grouping open,visible,1925
+185,01,side8,1,260,2301,390,2453,ZRw,grouping open,visible,1926
+185,01,side9,1,260,2471,390,2667,Zw,grouping open,visible,1927
+185,01,stain,1,2340,562,2510,693,m,grouping open,visible,1928
+185,02,M10,1,211,669,336,969,redpoints~,,visual,2254
+185,02,M12,1,225,836,348,1136,redpoints~,,visual,2255
+185,02,M16,1,242,1103,356,1403,points~,,visual,2256
+185,02,M19,1,262,1280,389,1580,redpoints~,,visual,2257
+185,02,M22,1,254,1510,378,1810,points~,,visual,2258
+185,02,M27,1,239,1810,363,2110,redpoints~,,visual,2259
+185,02,M30,1,233,2040,377,2340,points~,,visual,2260
+185,02,M33,1,266,2220,383,2520,redpoints~,,visual,2261
+185,02,M36,1,272,2390,382,2690,points~,,visual,2262
+185,02,M39,1,298,2559,414,2859,redpoints~,,visual,2263
+185,02,M43,1,299,2798,429,3098,points~,,visual,2264
+185,02,U25,1,2395,1767,2413,1937,i?,extent unclear,visual,2265
+186,01,left,1,280,1389,320,1453,ii+?,contact or trace unclear,uncertain,2613
+186,01,patch,1,2430,1660,2490,1715,m,grouping open,visible,2614
+186,01,side1,1,340,584,460,787,ZRw,grouping open,visible,2615
+186,01,side10,1,430,2499,550,2673,Zw,grouping open,visible,2616
+186,01,side11,1,420,2685,560,2875,ZRw,grouping open,visible,2617
+186,01,side2,1,340,811,470,1043,Zw,grouping open,visible,2618
+186,01,side3,1,350,1048,480,1227,ZRw,grouping open,visible,2619
+186,01,side4,1,340,1330,470,1501,Zw,grouping open,visible,2620
+186,01,side5,1,380,1520,500,1713,ZRw,grouping open,visible,2621
+186,01,side6,1,380,1802,500,1980,Zw,grouping open,visible,2622
+186,01,side7,1,380,1970,510,2156,ZRw,grouping open,visible,2623
+186,01,side8,1,400,2127,540,2328,Zw,grouping open,visible,2624
+186,01,side9,1,420,2324,560,2514,ZRw,grouping open,visible,2625
+186,02,L19,1,291,1324,317,1494,ii?,extent unclear,visual,2977
+186,02,M11,1,343,755,463,1055,points~,,visual,2978
+186,02,M15,1,360,965,468,1265,redpoints~,,visual,2979
+186,02,M19,1,343,1255,466,1555,points~,,visual,2980
+186,02,M22,1,386,1460,493,1760,redpoints~,,visual,2981
+186,02,M27,1,385,1729,495,2029,points~,,visual,2982
+186,02,M29,1,388,1920,503,2220,redpoints~,,visual,2983
+186,02,M32,1,408,2055,532,2355,points~,,visual,2984
+186,02,M35,1,425,2261,546,2561,redpoints~,,visual,2985
+186,02,M37,1,437,2410,541,2710,points~,,visual,2986
+186,02,M41,1,424,2631,542,2931,redpoints~,,visual,2987
+186,02,M7,1,340,515,462,815,redpoints~,,visual,2988
+191,03,13m,1,188,856,306,1003,palerays_longthread,,visible,3364
+191,03,14m,1,1809,861,1819,878,slenderdash,,visible,3365
+191,03,16m,1,211,1052,317,1158,redpointed_thread,,visible,3366
+191,03,18m,1,216,1198,313,1375,palepoints_wavytail,,visible,3367
+191,03,21m,1,248,1341,346,1481,redrays_longcurl,,visible,3368
+191,03,23m,1,1066,1520,1074,1530,dot,,visible,3369
+191,03,24m,1,255,1518,341,1672,palerays_curvedthread,,visible,3370
+191,03,27m,1,244,1759,341,1900,redrays_wavythread,,visible,3371
+191,03,30m,1,240,1942,337,2098,palerays_longthread,,visible,3372
+191,03,32m,1,2065,2041,2167,2125,roundpatch_darklowcrescent,split,uncertain,3373
+191,03,34m,1,192,2180,228,2316,threedabs,,visible,3374
+191,03,34m,2,245,2180,340,2316,redrays_curvedthread,,visible,3375
+191,03,38m,1,259,2422,353,2580,palerays_longcurl,,visible,3376
+191,03,42m,1,279,2675,368,2838,redpointed_thread,,visible,3377
+191,03,45m,1,298,2858,396,3007,palerays_curvedthread,,visible,3378
+191,03,48m,1,285,3040,405,3161,darkredrays_faintthread,,visible,3379
+191,03,7m,1,177,594,282,744,redcore_rays_faintthread,,visible,3380
+191,03,foot,1,810,3327,819,3364,finevertical,scratch,uncertain,3381
+191,04,dash,1,1808,860,1820,879,darkSlant,,visible,3752
+191,04,dot,1,1065,1519,1075,1533,darkDot,,visible,3753
+191,04,dots,1,191,2227,229,2245,threeDarkTicks,,visible,3754
+191,04,edge,1,150,3148,167,3167,shortSlant,edge?,uncertain,3755
+191,04,hole,1,2049,2040,2188,2125,roundPalePatch.darkLowerArc,inkOrDamage?,uncertain,3756
+191,04,lowerOverlap,1,1943,2999,2109,3190,doubleBridge.bcsd,,visible,3757
+191,04,lowerOverlap,2,2077,2999,2341,3190,longDoubleBridge.ax.Taih,,visible,3758
+191,04,side1,1,177,586,281,742,redPoints.tail,,visible,3759
+191,04,side10,1,258,2425,355,2582,palePoints.tail,,visible,3760
+191,04,side11,1,280,2673,370,2838,redPoints.tail,,visible,3761
+191,04,side12,1,297,2856,396,3006,palePoints.tail,,visible,3762
+191,04,side13,1,284,3040,406,3178,redPoints.tail,,visible,3763
+191,04,side2,1,188,849,309,1003,palePoints.tail,,visible,3764
+191,04,side3,1,209,1049,318,1166,redPoints.tail,,visible,3765
+191,04,side4,1,215,1207,314,1360,palePoints.tail,,visible,3766
+191,04,side5,1,246,1338,345,1478,redPoints.tail,,visible,3767
+191,04,side6,1,253,1516,344,1674,palePoints.tail,,visible,3768
+191,04,side7,1,241,1754,344,1892,redPoints.tail,,visible,3769
+191,04,side8,1,237,1937,339,2100,palePoints.tail,,visible,3770
+191,04,side9,1,245,2177,341,2323,redPoints.tail,,visible,3771
+191,04,spot,1,151,876,172,910,blueGreySmudge,stain?,uncertain,3772
+192,03,11m,1,417,714,513,829,palecenterpoints,,visible,4144
+192,03,16m,1,397,975,504,1134,redrays_wavytail,,visible,4145
+192,03,20m,1,402,1234,483,1379,palerays_thread,,visible,4146
+192,03,23m,1,414,1430,501,1570,redrays_curvedthread,,visible,4147
+192,03,25f,1,2387,1680,2441,1817,thinwavyline,split,uncertain,4148
+192,03,25f,2,2470,1680,2508,1817,brokenvertical,split,uncertain,4149
+192,03,25m,1,414,1554,505,1695,palerays_curvedthread,,visible,4150
+192,03,29m,1,399,1770,502,1908,redrays_tail,,visible,4151
+192,03,32f,1,642,2005,727,2097,roundpatch_thinline,inkinside,uncertain,4152
+192,03,32m,1,387,1968,488,2111,palerays_thread,,visible,4153
+192,03,35m,1,369,2175,475,2293,redrays_thread,,visible,4154
+192,03,37m,1,391,2290,484,2417,palerays_curvedthread,,visible,4155
+192,03,40m,1,357,2527,464,2671,redrays_curvedthread,,visible,4156
+192,03,42m,1,380,2659,484,2806,palerays_longcurl,,visible,4157
+192,03,45m,1,368,2853,481,2975,redpointed_fainttail,,visible,4158
+192,03,8f,1,2438,528,2463,564,reddab,fleck,uncertain,4159
+192,03,8m,1,404,532,510,664,redrays_thread,,visible,4160
+192,04,dash,1,1460,1460,1483,1483,shortDash,,visible,4530
+192,04,side1,1,403,529,511,648,redCentre.pointed.tail,,visible,4531
+192,04,side10,1,391,2286,483,2418,palePoints.tail,,visible,4532
+192,04,side11,1,357,2526,465,2673,redPoints.tail,,visible,4533
+192,04,side12,1,379,2650,483,2806,palePoints.tail,,visible,4534
+192,04,side13,1,368,2842,482,2969,redPoints.tail,,visible,4535
+192,04,side2,1,417,711,514,836,paleCentre.points.tail,,visible,4536
+192,04,side3,1,396,972,506,1129,redCentre.sixPoints.wavyTail,,visible,4537
+192,04,side4,1,401,1236,484,1376,palePoints.curl,,visible,4538
+192,04,side5,1,412,1415,508,1560,redCentre.points.curl,,visible,4539
+192,04,side6,1,412,1552,508,1700,paleCentre.points.curl,,visible,4540
+192,04,side7,1,399,1767,505,1908,redPoints.tail,,visible,4541
+192,04,side8,1,384,1965,492,2120,palePoints.tail,,visible,4542
+192,04,side9,1,367,2170,479,2316,redPoints.tail,,visible,4543
+192,04,speck,1,2441,528,2460,558,redFleck,stain?,uncertain,4544
+192,04,tear,1,2383,1680,2505,1817,fineHorizontalThenDown,damage?,uncertain,4545
+193,05,m1105,1,226,1102,341,1265,hollow-rays-hooked-end,,visible,4936
+193,05,m1320,1,224,1318,333,1474,filled-rays-left-tail,,visible,4937
+193,05,m1501,1,200,1501,307,1634,pale-rays-fine-tail,,visible,4938
+193,05,m1797,1,195,1797,300,1931,hollow-rays-bent-tail,,visible,4939
+193,05,m1932,1,211,1932,304,2053,red-rays-long-tail,,visible,4940
+193,05,m2175,1,197,2175,298,2308,pale-rays-tail-nears-red,,visible,4941
+193,05,m2308,1,211,2308,304,2435,dark-red-rays-left-hook,,visible,4942
+193,05,m2430,1,199,2427,302,2567,pale-rays-coiled-tail,,visible,4943
+193,05,m2445,1,1431,2443,1446,2456,tiny-diagonal?,join unclear,uncertain,4944
+193,05,m2585,1,208,2584,316,2726,pale-rays-long-upright,,visible,4945
+193,05,m2692,1,2122,2687,2154,2718,orange-spot-on-strokes?,join unclear,uncertain,4946
+193,05,m2746,1,213,2746,324,2891,pale-rays-fine-tail,,visible,4947
+193,05,m2935,1,196,2935,320,3100,red-rays-left-sweep,,visible,4948
+193,05,m570,1,242,565,345,704,red-rays-curled-tail,,visible,4949
+193,05,m735,1,243,734,345,881,pale-rays-left-tail,,visible,4950
+193,05,m742,1,525,736,547,756,orange-spot?,join unclear,uncertain,4951
+193,05,m917,1,235,917,336,1074,open-rays-long-tail,,visible,4952
+193,06,M1,1,241,736,346,875,Pq,d,visible,5358
+193,06,M10,1,210,2306,305,2431,Rq,d,visible,5359
+193,06,M11,1,199,2427,303,2567,Pq,d,visible,5360
+193,06,M12,1,208,2590,319,2711,P,d,visible,5361
+193,06,M13,1,224,2696,261,2745,q,d,visible,5362
+193,06,M14,1,208,2744,323,2893,Pq,d,visible,5363
+193,06,M15,1,193,2930,320,3100,Rq,d,visible,5364
+193,06,M16,1,2119,2690,2152,2720,~p?,m,uncertain,5365
+193,06,M2,1,235,915,337,1073,Pq,d,visible,5366
+193,06,M3,1,226,1103,342,1262,Pq,d,visible,5367
+193,06,M4,1,224,1320,332,1495,Rq,d,visible,5368
+193,06,M5,1,197,1500,310,1638,Pq,d,visible,5369
+193,06,M6,1,192,1795,306,1900,P,d,visible,5370
+193,06,M7,1,223,1890,266,1933,q,d,visible,5371
+193,06,M8,1,210,1933,305,2063,Rq,d,visible,5372
+193,06,M9,1,196,2176,297,2300,Pq,d,visible,5373
+194,05,m1049,1,459,1049,545,1188,red-rays-wave-tail,,visible,5808
+194,05,m1318,1,446,1318,557,1477,pale-rays-faint-angular-tail,,visible,5809
+194,05,m1517,1,484,1517,578,1665,red-core-trailing-left,,visible,5810
+194,05,m1683,1,496,1683,588,1804,empty-rays-s-tail,,visible,5811
+194,05,m1869,1,487,1869,594,2011,open-rays-wavy-tail,,visible,5812
+194,05,m2090,1,451,2090,569,2261,red-centre-paired-long-rays,,visible,5813
+194,05,m2240,1,501,2239,650,2373,open-rays-fine-line-right,,visible,5814
+194,05,m2410,1,467,2410,587,2542,red-centre-long-bent-tail,,visible,5815
+194,05,m2572,1,499,2572,656,2699,pale-rays-faint-thread-right,,visible,5816
+194,05,m2726,1,498,2726,650,2852,red-rays-long-right-line,,visible,5817
+194,05,m2861,1,500,2858,663,2991,pale-rays-right-hairline,,visible,5818
+194,05,m2980,1,500,2980,600,3102,red-rays-curling-tail,,visible,5819
+194,05,m580,1,446,580,536,718,red-centre-narrow-rays-tail,,visible,5820
+194,05,m735,1,1626,711,1773,836,round-tan-stain-through-row,,visible,5821
+194,05,m861,1,448,861,547,982,pale-rays-short-return,,visible,5822
+194,06,M1,1,447,585,537,716,Rq,d,visible,6302
+194,06,M10,1,465,2399,587,2544,Rq,d,visible,6303
+194,06,M11,1,499,2572,603,2699,Pq,d,visible,6304
+194,06,M12,1,499,2719,586,2851,RqD,d,visible,6305
+194,06,M13,1,499,2854,600,2988,Pq,d,visible,6306
+194,06,M14,1,499,2977,606,3100,Rq,d,visible,6307
+194,06,M2,1,446,859,550,982,Pq,d,visible,6308
+194,06,M3,1,458,1047,543,1188,Rq,d,visible,6309
+194,06,M4,1,448,1318,558,1475,Pq,d,visible,6310
+194,06,M5,1,482,1515,581,1668,Rq,d,visible,6311
+194,06,M6,1,498,1683,589,1804,Pq,d,visible,6312
+194,06,M7,1,486,1866,595,2010,Pq,d,visible,6313
+194,06,M8,1,452,2087,567,2264,Rq,d,visible,6314
+194,06,M9,1,500,2234,581,2373,PqD,d,visible,6315
+195,05,m1004,1,232,1004,329,1108,empty-rays-left-hook,,visible,6750
+195,05,m1141,1,216,1141,306,1295,red-core-curled-tail,,visible,6751
+195,05,m1342,1,212,1342,309,1472,open-rays-thin-return,,visible,6752
+195,05,m1501,1,202,1501,300,1637,red-slanted-core-left-trail,,visible,6753
+195,05,m1670,1,216,1670,306,1789,open-rays-short-trail,,visible,6754
+195,05,m1810,1,211,1810,304,1938,red-centre-left-tail,,visible,6755
+195,05,m1928,1,224,1928,311,2049,pale-rays-shared-tail?,join unclear,uncertain,6756
+195,05,m2009,1,1878,2009,1914,2025,cluster-of-black-specks?,join unclear,uncertain,6757
+195,05,m2040,1,237,2040,329,2170,red-centre-narrow-rays,,visible,6758
+195,05,m2200,1,217,2200,325,2339,pale-core-hooked-tail,,visible,6759
+195,05,m2469,1,2301,2467,2423,2525,edge-split-upward-right,,visible,6760
+195,05,m2480,1,229,2480,340,2620,red-core-long-left-curl,,visible,6761
+195,05,m2722,1,209,2722,310,2842,pale-rays-fading-tail,,visible,6762
+195,05,m2918,1,214,2918,309,3061,red-core-double-tail,,visible,6763
+195,05,m549,1,181,549,271,660,red-centre-narrow-rays,,visible,6764
+195,05,m650,1,200,650,286,771,pale-rays-shared-tail?,join unclear,uncertain,6765
+195,05,m817,1,207,817,303,971,red-core-s-shaped-tail,,visible,6766
+195,06,M1,1,181,548,271,650,Rq,d,visible,7264
+195,06,M10,1,220,1924,310,2052,Pq,d,visible,7265
+195,06,M11,1,235,2039,327,2178,Rq,d,visible,7266
+195,06,M12,1,1880,2010,1912,2024,pp?,m,uncertain,7267
+195,06,M13,1,216,2199,322,2310,P,d,visible,7268
+195,06,M14,1,228,2477,338,2618,Rq,d,visible,7269
+195,06,M15,1,2316,2485,2364,2530,~p?,m,uncertain,7270
+195,06,M16,1,207,2723,311,2844,Pq,d,visible,7271
+195,06,M17,1,215,2918,310,3063,Rq,d,visible,7272
+195,06,M2,1,199,645,287,775,Pq,d,visible,7273
+195,06,M3,1,208,814,304,972,Rq,d,visible,7274
+195,06,M4,1,231,1003,329,1131,Pq,d,visible,7275
+195,06,M5,1,213,1140,306,1292,Rq,d,visible,7276
+195,06,M6,1,212,1342,309,1471,Pq,d,visible,7277
+195,06,M7,1,202,1498,299,1640,Rq,d,visible,7278
+195,06,M8,1,215,1670,308,1810,Pq,d,visible,7279
+195,06,M9,1,208,1808,304,1935,Rq,d,visible,7280
+196,05,m1084,1,470,1084,578,1179,pale-rays-no-tail,,visible,7682
+196,05,m1233,1,483,1233,582,1376,red-centre-left-trail,,visible,7683
+196,05,m1349,1,495,1349,599,1441,pale-rays-shared-tail?,join unclear,uncertain,7684
+196,05,m1491,1,499,1491,592,1577,red-centre-two-low-points,,visible,7685
+196,05,m1614,1,487,1614,582,1698,pale-centre,,visible,7686
+196,05,m1740,1,492,1740,590,1828,red-centre-bottom-point,,visible,7687
+196,05,m1830,1,501,1830,596,1918,pale-rays-no-curl,,visible,7688
+196,05,m1936,1,482,1936,587,2057,red-rays-long-left-tail,,visible,7689
+196,05,m2080,1,441,2074,451,2086,small-brown-point?,join unclear,uncertain,7690
+196,05,m2123,1,478,2123,578,2217,pale-rays-no-tail,,visible,7691
+196,05,m2310,1,477,2310,579,2399,red-centre-two-slender-rays,,visible,7692
+196,05,m2431,1,363,2431,431,2466,brown-edge-scuff?,join unclear,uncertain,7693
+196,05,m2578,1,471,2578,581,2678,pale-rays-heavy-low-point,,visible,7694
+196,05,m2794,1,460,2794,571,2893,red-core-long-left-ray,,visible,7695
+196,05,m537,1,479,537,577,652,pale-rays-pointed-tail,,visible,7696
+196,05,m647,1,499,646,510,657,red-fleck?,join unclear,uncertain,7697
+196,05,m681,1,487,681,577,775,red-centre-narrow-bottom,,visible,7698
+196,05,m818,1,488,818,580,907,pale-small-core,,visible,7699
+196,05,m947,1,477,947,576,1038,red-core-open-points,,visible,7700
+196,06,M1,1,479,540,580,655,Pq,d,visible,8154
+196,06,M10,1,490,1734,592,1826,R,d,visible,8155
+196,06,M11,1,497,1826,601,1921,P,d,visible,8156
+196,06,M12,1,478,1935,584,2053,Rq,d,visible,8157
+196,06,M13,1,474,2126,580,2218,P,d,visible,8158
+196,06,M14,1,476,2307,580,2400,R,d,visible,8159
+196,06,M15,1,470,2578,582,2678,P,d,visible,8160
+196,06,M16,1,469,2788,572,2893,R,d,visible,8161
+196,06,M2,1,486,678,579,774,R,d,visible,8162
+196,06,M3,1,487,813,582,904,P,d,visible,8163
+196,06,M4,1,477,945,579,1036,R,d,visible,8164
+196,06,M5,1,467,1082,578,1178,P,d,visible,8165
+196,06,M6,1,480,1231,582,1371,Rq,d,visible,8166
+196,06,M7,1,498,1346,602,1445,P,d,visible,8167
+196,06,M8,1,497,1486,594,1577,R,d,visible,8168
+196,06,M9,1,487,1612,582,1698,P,d,visible,8169
+197,07,I,1,291,2365,317,2384,-,,visible,8498
+197,07,M1,1,156,808,264,975,Rg,,visible,8499
+197,07,M10,1,194,2794,328,2981,Pg,,visible,8500
+197,07,M2,1,155,1095,252,1245,Pg,,visible,8501
+197,07,M3,1,156,1329,255,1480,Rg,,visible,8502
+197,07,M4,1,160,1566,265,1720,Pg,,visible,8503
+197,07,M5,1,141,1819,255,1976,Rg,,visible,8504
+197,07,M6,1,166,2050,271,2191,Pg,,visible,8505
+197,07,M7,1,143,2177,269,2335,Rg,,visible,8506
+197,07,M8,1,167,2416,291,2570,Pg,,visible,8507
+197,07,M9,1,181,2570,291,2750,Rg,,visible,8508
+197,08,m1,1,157,810,257,959,Rj,grouping open,margin,8801
+197,08,m10,1,195,2794,325,2981,Pj,grouping open,margin,8802
+197,08,m2,1,161,1098,248,1241,Pj,grouping open,margin,8803
+197,08,m3,1,162,1330,253,1487,Rj,grouping open,margin,8804
+197,08,m4,1,164,1568,265,1719,Pj,grouping open,margin,8805
+197,08,m5,1,146,1821,248,1974,Rj,grouping open,margin,8806
+197,08,m6,1,172,2050,272,2191,Pj,grouping open,margin,8807
+197,08,m7,1,167,2185,270,2312,Rj,grouping open,margin,8808
+197,08,m8,1,172,2415,282,2553,Pj,grouping open,margin,8809
+197,08,m9,1,184,2574,291,2726,Rj,grouping open,margin,8810
+197,08,ridge,1,1127,730,1437,797,z,grouping open,margin,8811
+198,07,I,1,424,609,450,727,~l?,contact or division open,uncertain,9160
+198,07,J,1,562,1077,588,1099,m,,visible,9161
+198,07,K,1,562,1176,591,1198,m,,visible,9162
+198,07,L,1,513,1526,539,1557,~v,contact or division open,uncertain,9163
+198,07,M1,1,656,767,778,925,Rg,,visible,9164
+198,07,M10,1,448,2738,570,2900,Pg,,visible,9165
+198,07,M11,1,437,2881,563,3034,Rg,,visible,9166
+198,07,M2,1,630,1012,745,1175,Pg,,visible,9167
+198,07,M3,1,573,1312,693,1485,Rg,,visible,9168
+198,07,M4,1,581,1517,703,1695,Pg,,visible,9169
+198,07,M5,1,523,1741,642,1920,Rg,,visible,9170
+198,07,M6,1,518,1956,636,2098,Pg,,visible,9171
+198,07,M7,1,521,2070,639,2235,Rg,,visible,9172
+198,07,M8,1,467,2343,594,2542,Pg,,visible,9173
+198,07,M9,1,465,2512,595,2694,Rg,,visible,9174
+198,07,N,1,419,1625,458,1668,~m,contact or division open,uncertain,9175
+198,07,O,1,411,1865,432,1886,m,,visible,9176
+198,07,Q,1,1922,2392,1961,2432,!m?,contact or division open,uncertain,9177
+198,08,m1,1,664,767,772,923,Rj,grouping open,margin,9493
+198,08,m10,1,416,1867,433,1884,z,grouping open,margin,9494
+198,08,m11,1,521,1950,631,2080,Pj,grouping open,margin,9495
+198,08,m12,1,527,2064,628,2229,Rj,grouping open,margin,9496
+198,08,m13,1,473,2340,590,2549,Pj,grouping open,margin,9497
+198,08,m14,1,1925,2393,1959,2431,z*,grouping open,margin,9498
+198,08,m15,1,469,2519,589,2691,Rj,grouping open,margin,9499
+198,08,m16,1,450,2743,563,2887,Pj,grouping open,margin,9500
+198,08,m17,1,443,2880,554,3028,Rj,grouping open,margin,9501
+198,08,m2,1,636,1009,748,1140,Pj,grouping open,margin,9502
+198,08,m3,1,565,1080,581,1097,z*,grouping open,margin,9503
+198,08,m4,1,566,1180,589,1197,z,grouping open,margin,9504
+198,08,m5,1,575,1316,684,1473,Rj,grouping open,margin,9505
+198,08,m6,1,515,1519,539,1558,z,grouping open,margin,9506
+198,08,m7,1,589,1524,700,1670,Pj,grouping open,margin,9507
+198,08,m8,1,423,1615,469,1662,z,grouping open,margin,9508
+198,08,m9,1,527,1740,637,1888,Rj,grouping open,margin,9509
+198,08,streak,1,1213,740,1575,822,z,grouping open,margin,9510
+199,07,I,1,154,678,175,704,m!,,visible,9911
+199,07,J,1,147,791,177,813,m!,,visible,9912
+199,07,K,1,275,855,310,887,m!+,contact or division open,uncertain,9913
+199,07,L,1,2343,1471,2380,1556,~o?,contact or division open,uncertain,9914
+199,07,M1,1,120,570,195,727,Pg,,visible,9915
+199,07,M10,1,141,2272,224,2401,Rg,,visible,9916
+199,07,M11,1,137,2389,234,2531,Pg,,visible,9917
+199,07,M12,1,120,2611,207,2754,Rg,,visible,9918
+199,07,M13,1,145,2789,252,2960,Pg,,visible,9919
+199,07,M14,1,152,3000,243,3150,Rg,,visible,9920
+199,07,M2,1,120,719,182,839,Rg,,visible,9921
+199,07,M3,1,120,854,206,1005,Pg,,visible,9922
+199,07,M4,1,120,1036,207,1170,Rg,,visible,9923
+199,07,M5,1,125,1250,205,1405,Pg,,visible,9924
+199,07,M6,1,134,1400,226,1559,Rg,,visible,9925
+199,07,M7,1,130,1677,216,1819,Pg,,visible,9926
+199,07,M8,1,134,1865,222,2018,Rg,,visible,9927
+199,07,M9,1,141,2101,226,2235,Pg,,visible,9928
+199,07,N,1,1601,1604,1626,1622,-,,visible,9929
+199,07,P,1,1397,2271,1428,2289,-,,visible,9930
+199,08,dash,1,1400,2276,1425,2284,b,grouping open,margin,10318
+199,08,m1,1,120,573,193,723,Pj,grouping open,margin,10319
+199,08,m10,1,139,1678,211,1815,Pj,grouping open,margin,10320
+199,08,m11,1,143,1868,213,2010,Rj,grouping open,margin,10321
+199,08,m12,1,144,2104,223,2233,Pj,grouping open,margin,10322
+199,08,m13,1,141,2278,220,2403,Rj,grouping open,margin,10323
+199,08,m14,1,141,2390,233,2526,Pj,grouping open,margin,10324
+199,08,m15,1,123,2615,201,2751,Rj,grouping open,margin,10325
+199,08,m16,1,148,2793,243,2964,Pj,grouping open,margin,10326
+199,08,m17,1,157,3006,238,3143,Rj,grouping open,margin,10327
+199,08,m2,1,120,714,180,832,Rj,grouping open,margin,10328
+199,08,m3,1,151,790,173,813,z*,grouping open,margin,10329
+199,08,m4,1,278,858,307,889,z*,grouping open,margin,10330
+199,08,m5,1,120,855,200,1014,Pj,grouping open,margin,10331
+199,08,m6,1,120,1032,205,1177,Rj,grouping open,margin,10332
+199,08,m7,1,128,1252,203,1400,Pj,grouping open,margin,10333
+199,08,m8,1,141,1407,223,1558,Rj,grouping open,margin,10334
+199,08,m9,1,2343,1470,2379,1556,z,grouping open,margin,10335
+200,07,I,1,2460,780,2498,820,m,,visible,10712
+200,07,J,1,287,1470,329,1560,~o?,contact or division open,uncertain,10713
+200,07,K,1,261,2335,277,2357,m,,visible,10714
+200,07,M1,1,294,748,394,893,Pg,,visible,10715
+200,07,M10,1,350,2603,456,2745,Rg,,visible,10716
+200,07,M11,1,357,2811,483,2963,Pg,,visible,10717
+200,07,M12,1,361,2964,476,3097,Rg,,visible,10718
+200,07,M2,1,301,915,401,1049,Rg,,visible,10719
+200,07,M3,1,307,1165,410,1338,Pg,,visible,10720
+200,07,M4,1,319,1370,415,1523,Rg,,visible,10721
+200,07,M5,1,328,1594,443,1755,Pg,,visible,10722
+200,07,M6,1,346,1750,453,1898,Rg,,visible,10723
+200,07,M7,1,338,2070,451,2208,Pg,,visible,10724
+200,07,M8,1,344,2245,445,2379,Rg,,visible,10725
+200,07,M9,1,337,2376,457,2531,Pg,,visible,10726
+200,08,m1,1,290,746,396,889,Pj,grouping open,margin,11085
+200,08,m10,1,347,2245,441,2375,Rj,grouping open,margin,11086
+200,08,m11,1,340,2376,447,2531,Pj,grouping open,margin,11087
+200,08,m12,1,357,2603,452,2709,Rj,grouping open,margin,11088
+200,08,m13,1,362,2814,476,2965,Pj,grouping open,margin,11089
+200,08,m14,1,368,2965,473,3106,Rj,grouping open,margin,11090
+200,08,m2,1,2466,781,2492,810,z*,grouping open,margin,11091
+200,08,m3,1,302,915,392,1061,Rj,grouping open,margin,11092
+200,08,m4,1,308,1170,407,1335,Pj,grouping open,margin,11093
+200,08,m5,1,320,1367,410,1490,Rj,grouping open,margin,11094
+200,08,m6,1,289,1470,326,1560,z,grouping open,margin,11095
+200,08,m7,1,331,1595,435,1755,Pj,grouping open,margin,11096
+200,08,m8,1,350,1753,445,1905,Rj,grouping open,margin,11097
+200,08,m9,1,344,2077,444,2201,Pj,grouping open,margin,11098
+201,09,radialA,1,150,600,200,760,red-rays-tail,,visible,11439
+201,09,radialB,1,150,833,200,969,open-rays-tail,,visible,11440
+201,09,radialC,1,150,1050,220,1206,red-rays-long-tail,,visible,11441
+201,09,radialD,1,150,1310,200,1453,plain-rays,,visible,11442
+201,09,radialE,1,150,1507,220,1658,red-center-rays,,visible,11443
+201,09,radialF,1,150,1700,210,1860,open-rays-dark-point,,visible,11444
+201,09,radialG,1,150,1920,200,2045,red-rays-tail,,visible,11445
+201,09,radialH,1,150,2132,210,2250,bare-rays,,visible,11446
+201,09,radialI,1,150,2280,220,2425,red-rays-tail,,visible,11447
+201,09,radialJ,1,150,2510,200,2625,plain-rays,,visible,11448
+201,09,radialK,1,150,2710,200,2839,red-rays-tail,,visible,11449
+201,09,spots,1,150,790,190,864,two-dark-holes,,visible,11450
+201,10,ray1,1,145,629,195,776,cut red hub tail,joins open,visible,11773
+201,10,ray10,1,145,2496,188,2635,open clipped tips,joins open,visible,11774
+201,10,ray11,1,145,2680,195,2813,red cut hub tail,joins open,visible,11775
+201,10,ray2,1,145,836,205,964,cut open hub,joins open,visible,11776
+201,10,ray3,1,145,1045,220,1208,red partial hub,joins open,visible,11777
+201,10,ray4,1,145,1310,209,1460,open clipped hub,joins open,visible,11778
+201,10,ray5,1,145,1501,220,1661,red partial tail,joins open,visible,11779
+201,10,ray6,1,145,1700,207,1867,partial open tail,joins open,visible,11780
+201,10,ray7,1,145,1911,211,2064,partial red hub,joins open,visible,11781
+201,10,ray8,1,145,2120,205,2275,open cut hub,joins open,visible,11782
+201,10,ray9,1,145,2272,211,2447,red cut tail,joins open,visible,11783
+201,10,voids,1,149,786,189,868,two dark openings,joins open,visible,11784
+202,09,hole,1,2320,786,2500,892,dark-cavities,,visible,12057
+202,09,rayA,1,430,691,510,807,bare-rays,,visible,12058
+202,09,rayB,1,430,868,530,1003,red-rays-tail,,visible,12059
+202,09,rayC,1,430,1050,530,1215,pale-rays-tail,,visible,12060
+202,09,rayD,1,430,1310,520,1495,filled-rays-tail,,visible,12061
+202,09,rayE,1,430,1460,550,1610,bare-rays,,visible,12062
+202,09,rayF,1,430,1638,550,1768,red-rays,,visible,12063
+202,09,rayG,1,490,1872,540,1954,ray-tips-only,mask,uncertain,12064
+202,09,rayH,1,490,2081,570,2251,red-center-tail,mask,uncertain,12065
+202,09,rayI,1,490,2335,560,2479,plain-rays-mask,,visible,12066
+202,09,rayJ,1,430,2560,570,2700,red-rays,,visible,12067
+202,10,damage,1,2313,790,2496,878,three dark voids,joins open,visible,12339
+202,10,ray1,1,430,682,507,825,partial open hub tail,joins open,visible,12340
+202,10,ray10,1,431,2566,573,2710,red hub long points,joins open,visible,12341
+202,10,ray2,1,430,859,522,1003,red partial hub,joins open,visible,12342
+202,10,ray3,1,430,1048,531,1220,open hub tail left,joins open,visible,12343
+202,10,ray4,1,430,1314,528,1495,red hub cut tail left,joins open,visible,12344
+202,10,ray5,1,434,1466,549,1615,open rays long tail,joins open,visible,12345
+202,10,ray6,1,430,1622,546,1778,red centre partial rays,joins open,visible,12346
+202,10,ray7,1,430,1832,534,1924,clipped tips mask,joins open,visible,12347
+202,10,ray8,1,494,2078,573,2245,red hub cut mask,joins open,visible,12348
+202,10,ray9,1,495,2332,567,2488,masked open tips tail,joins open,visible,12349
+203,09,holes,1,280,735,370,905,dark-through-three-rows,,visible,12686
+203,09,rayA,1,140,594,220,723,red-rays-tail,,visible,12687
+203,09,rayB,1,140,728,250,897,plain-rays-left-loss,,visible,12688
+203,09,rayC,1,150,915,260,1120,red-rays-hooked-tail,,visible,12689
+203,09,rayD,1,160,1220,270,1376,red-rays-tail,,visible,12690
+203,09,rayE,1,140,1470,230,1660,plain-rays-tail,,visible,12691
+203,09,rayF,1,140,1753,240,1957,red-rays-tail,,visible,12692
+203,09,rayG,1,140,1973,240,2169,open-rays-tail,,visible,12693
+203,09,rayH,1,140,2344,210,2489,red-rays-orange-below,,visible,12694
+203,09,rayI,1,140,2484,220,2664,bare-rays-long-tail,,visible,12695
+203,09,rayJ,1,140,2708,200,2835,red-rays,,visible,12696
+203,09,rayK,1,140,2830,210,3005,bare-rays-long-tail,,visible,12697
+203,09,spot,1,2300,2802,2340,2858,dark-curved-hole,,visible,12698
+203,09,spots,1,2350,1238,2400,1296,two-black-cavities,,visible,12699
+203,09,spots@947,1,2300,2280,2380,2398,orange-and-black-spots,,visible,12700
+203,10,marks,1,2350,1264,2397,1300,two dark voids,joins open,visible,13040
+203,10,ray1,1,135,566,223,746,red hub cut long tail,joins open,visible,13041
+203,10,ray10,1,135,2670,193,2820,red cut hub,joins open,visible,13042
+203,10,ray11,1,135,2827,217,3009,open hub cut,joins open,visible,13043
+203,10,ray2,1,135,735,249,901,open rays M?lower left tail,possible overlap or loss,uncertain,13044
+203,10,ray3,1,145,913,266,1100,red hub curled tip,joins open,visible,13045
+203,10,ray4,1,147,1232,273,1406,red hub many points tail,joins open,visible,13046
+203,10,ray5,1,135,1469,236,1665,open hub tail left,joins open,visible,13047
+203,10,ray6,1,135,1748,240,1956,red hub cut long tail,joins open,visible,13048
+203,10,ray7,1,135,1960,242,2167,open hub tail left,joins open,visible,13049
+203,10,ray8,1,135,2338,207,2482,partial red hub ochre below,joins open,visible,13050
+203,10,ray9,1,135,2475,218,2670,open cut hub long tail,joins open,visible,13051
+203,10,spots,1,2301,2278,2379,2405,orange dot three dark spots,joins open,visible,13052
+204,09,holeA,1,330,2750,370,2808,pale-opening,,visible,13353
+204,09,holeB,1,2120,2844,2220,2908,two-dark-holes,,visible,13354
+204,09,holes,1,2310,730,2510,898,dark-openings-red-smear,,visible,13355
+204,09,rayA,1,350,624,450,758,red-rays,,visible,13356
+204,09,rayB,1,330,820,450,970,bare-rays,,visible,13357
+204,09,rayC,1,350,954,450,1116,red-rays,,visible,13358
+204,09,rayD,1,330,1240,460,1372,open-rays-tail,,visible,13359
+204,09,rayE,1,350,1418,480,1625,red-rays-tail,,visible,13360
+204,09,rayF,1,370,1608,500,1754,plain-rays,,visible,13361
+204,09,rayG,1,380,1854,500,2029,red-rays-tail,,visible,13362
+204,09,rayH,1,380,2040,500,2205,plain-rays-tail,,visible,13363
+204,09,rayI,1,400,2254,520,2424,red-rays-curled-tail,,visible,13364
+204,09,rayJ,1,410,2445,530,2612,bare-rays-tail,,visible,13365
+204,09,rayK,1,410,2710,540,2927,red-rays-long-tail,,visible,13366
+204,09,spot,1,300,1211,340,1261,two-holes,,visible,13367
+204,09,spot@1215,1,300,2236,330,2261,black-oval,,visible,13368
+204,09,spotB,1,300,2330,330,2350,small-dot,,visible,13369
+204,10,ray1,1,325,626,451,766,red hub tail below,joins open,visible,13682
+204,10,ray10,1,405,2450,531,2620,open centre tail left,joins open,visible,13683
+204,10,ray11,1,404,2680,541,2937,red hub long left curve,joins open,visible,13684
+204,10,ray2,1,326,813,452,962,hollow curved tail,joins open,visible,13685
+204,10,ray3,1,322,974,455,1100,red fill curved tail,joins open,visible,13686
+204,10,ray4,1,336,1234,461,1398,open points long tail,joins open,visible,13687
+204,10,ray5,1,350,1392,485,1642,red hub tail reaches next,joins open,visible,13688
+204,10,ray6,1,369,1603,506,1766,open long tail,joins open,visible,13689
+204,10,ray7,1,376,1858,501,2036,red hub tail left,joins open,visible,13690
+204,10,ray8,1,375,2041,506,2211,open hub tail left,joins open,visible,13691
+204,10,ray9,1,397,2242,530,2425,red centre sweeping tail,joins open,visible,13692
+204,10,spot,1,2469,733,2501,773,red patch,joins open,visible,13693
+204,10,spot2,1,2445,1635,2486,1686,red overlay,joins open,visible,13694
+205,09,holes,1,140,750,350,928,several-dark-losses,,visible,14089
+205,09,holes@1709,1,340,2676,600,2930,large-loss-and-three-smaller,,visible,14090
+205,09,rayA,1,140,524,180,608,plain-ray-tips,,visible,14091
+205,09,rayB,1,140,729,210,821,red-rays,,visible,14092
+205,09,rayC,1,140,848,200,953,pale-rays-dark-point,,visible,14093
+205,09,rayD,1,140,999,220,1100,red-rays,,visible,14094
+205,09,rayE,1,140,1191,200,1272,bare-rays-filled-tip,,visible,14095
+205,09,rayF,1,140,1342,220,1440,red-rays,,visible,14096
+205,09,rayG,1,140,1496,240,1605,open-rays-dark-point,,visible,14097
+205,09,rayH,1,140,1630,240,1730,red-rays,,visible,14098
+205,09,spotI,1,190,2065,210,2084,dark-dot,,visible,14099
+205,10,ray1,1,140,718,215,825,red hub cut rays,joins open,visible,14512
+205,10,ray2,1,140,879,202,970,open tips at loss,joins open,visible,14513
+205,10,ray3,1,140,998,229,1103,red centre clipped,joins open,visible,14514
+205,10,ray4,1,140,1340,227,1449,red fill long points,joins open,visible,14515
+205,10,ray5,1,140,1490,242,1599,open hub dark lower ray,joins open,visible,14516
+205,10,ray6,1,140,1612,245,1738,red centre last rays,joins open,visible,14517

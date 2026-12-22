@@ -1,0 +1,43 @@
+# MS 408 · post-validation · four faces
+
+This release is confined to scans 139, 140, 147 and 148 after release for reading. Nothing here enters the earlier development releases. The lead used High reasoning. The four original Low readers worked separately on the same ink in opposite orders within each pair. The [filtered assignments](sources/pairs.csv), [navigation rectangles](sources/post-validation-navigation.csv) and [Yale index rows](sources/index.csv) are the local inputs. [Offline TIFFs, Yale URLs and SHA-256 values](sources/links.md) identify the sources. The local access date is known. Original download dates and version labels are unconfirmed.
+
+## Reading coverage
+
+The combined table has 3,098 short spans and 1,169 gap entries. All 156 mapped locations have two accounts. These comprise 135 body courses, 18 short groups, two corner locations and one extension of an already counted course. No mapped run is singly examined or left unvisited. These counts describe the inspection, without claiming a complete tracing of every stroke.
+
+|Scan|Body courses|Other locations|Combined spans|Limits of the reading|
+|---|---:|---:|---:|---|
+|139 · 77r|40|11|886|Stream breaks and tube contact, staggered lines and the detached dot below the last course|
+|140 · 77v|37|8|872|Left extension, small forms in the pipe, high contacts and isolated dabs|
+|147 · 81r|31|1|618|Shifted upper endings, pale ink by the crease and orange-brown strokes at the right|
+|148 · 81v|27|1|722|Wear along a ridge, pale left edge, row junctions at right and a small mark beyond the upper writing|
+
+The exact review areas are in [coverage](coverage.csv), [close views](lead/inspection.md) and [comparison](reconciliation.md). No known body continuation was skipped. Where wear obscures a stroke, its original extent and even the presence of a join can be unreadable. The two accounts retain those uncertainties. The overview screens all four faces. The remaining fields outside native crops have no full-resolution reading. These include parts of the drawings, margins and blank fields. Small marks could still be missed there.
+
+## Files and scope
+
+- [Ledger](ledger.csv) and [scan coverage](coverage.csv) record work done. [Route crosswalk](routes.csv) relates each independently mapped course to reader lines and the actual x limits of their boxes. Its left and right control points are estimates for navigation. On 140 the left extension and the rest of upper08 share one course.
+- [Short spans](spans.tsv) are in assignment order, then in filed order. Each reader has separate records. Positions are original TIFF pixels from the upper left with exclusive ends. Numerical order is local inspection order. Spans are descriptions of portions of ink and can include several forms or part of a crossing. They carry no fixed unit size, linguistic direction or prescribed division.
+- [Location index](locations.csv) maps each row number including the header to the original file, row, route and native context. Margin is the minimum signed clearance from that box to the nearest side of the best available reader crop. A negative value signals clipping in that one crop. [Footprints](footprints.csv) gives every reader's exact native crop limits and the complementary overview-only rectangles, including background, binding and other leaves. Coverage by a crop is not a claim that every point in it was studied in detail.
+- [Comparison](reconciliation.md), [native checks and peripheral marks](lead/inspection.md) and [additional row checks](lead/row-checks.md) document remaining ambiguities. On the audit images magenta indicates the increasing-x reader and blue the decreasing-x reader. Each tick is the smaller x limit. Horizontal bars are offset below the **box midpoint** by 19 and 10 original pixels respectively. They show reported reach, not paths of the pen. Several boxes have a common vertical envelope across a sloping row. Use the original before assigning projecting ink.
+- [Compilation](compile.py) uses the [route comparison](review.py) to match each line to the closest course by vertical distance and horizontal extent, followed by visual inspection. It respects reader 01's [filed corrections](readers/01/corrections.md) to 139. The raw first R9 order 1 at x1994 becomes R51 and the missing R27 start and dropped description are restored from the reader's reinspection. The first audit had stopped with `ValueError: invalid literal for int() with base 10: 'NaN'`. The raw files remain as delivered. For steep rows in the rechecked blocks the crosswalk follows the revised row sequence instead of ranking by the midpoint alone.
+- Readers 05 and 06 initially showed as running without an acknowledgement, error message or saved output for about ten minutes. Both sessions were interrupted and resumed in place. Both then filed their work. No reader was replaced. Reader 06 supplied [separate corrections](readers/06/corrections.md) to the first portions of R26–31 on [147](readers/06/147-recheck.tsv) and R13–18 on [148](readers/06/148-recheck.tsv). The compiler substitutes just the requested records, shifts the retained order numbers as directed, clears the first retained gap at each join, and includes the corner pair once. The raw long distances 167, 182, 81 and 111 px included ink on the sloping courses and are excluded from the compiled measurements. Individual records can be recovered via the location index. All originals remain separate.
+
+All four images are single faces. There is no second foldout view of the same writing in the released set. Crop overlap supplies context, never a new course. Folds inside an image, cross-row contacts and returns are retained as uncertainties on that surface. The same writing appears separately for each reader. Neither agreement nor the number of spans measures the number of physical signs. Neighbouring leaves showing through the gutter or over an edge are excluded.
+
+## Gap convention
+
+Each value is the reader's own measurement in original pixels. It refers to the opening **before** the current span in inspection order unless indicated below. Blank means unmeasured. No values were shifted from one side to another, averaged, inferred from box coordinates or substituted across accounts.
+
+- 01, top down and increasing x. The preceding span lies to the left. Contiguous columns with no green value below 140 in the row envelope, accepted when the edges agree with visual estimates within four pixels. The two notes give the measured rectangles.
+- 02, bottom up and decreasing x. The preceding span lies to the right. Longest run free of grayscale below 135 within a 25 px high local strip between dark portions of the half-spans. Fewer than six columns or missing endpoints leave a blank. The two returns to larger x on 139, line 12 order 15 and line 42 order 18, have no gap value.
+- 05, top down and increasing x. The preceding span lies to the left. Columns across a cut with no Pillow L grayscale below 130 over the recorded height. On 147 reader 05 split one sloping course into L6 and L7 across two crops. The first span in L7 has no inferred gap back to L6.
+- 06, bottom up and decreasing x. The preceding span lies to the right. Differences of selected visually located x edges on the native crop within that row. These are estimates. On 147 the last spans of R16 and R31 extend back over the low forms to cover the raised bars. R24 also overlaps at its raised opening. All three of these final spans have blank gap fields. Overlapping projections describe different heights of the same opening.
+
+The [lead distance checks](lead/check_gaps.csv) are separate strips with three thresholds. They do not enter the span table. A [large space on 139](lead/139_410_1235_945_1463.png) between a long falling curve and the next small oval is visible near x648–720 y1350, consistent with the 73 px recorded by 02 at line 29 order 11. The upper curl and tails in adjacent courses would interfere with a taller strip. Such a width is not evidence for a particular division.
+
+
+## Release check
+
+From this directory, the compilation commands are `python3 -B compile.py`, `python3 -B overlay.py 139 140 147 148`, `python3 -B footprints.py` and `python3 -B tables.py`. Use a working copy for regeneration. The [release check](check.py) compares the four original hashes and native crop pixels, validates coordinates, links, paired assignment coverage, row identities, crop footprints and record references. The manifest `frozen.sha256` covers the files here apart from itself. The original TIFF hashes are in the filtered index, outside the list of derived file hashes. Verify the manifest from this directory with `shasum -a 256 -c frozen.sha256`.

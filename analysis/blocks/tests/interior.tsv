@@ -1,0 +1,13 @@
+section	restart	subset	rows	internal	long	positions7_30	before_end
+early	True	all	65	24	44	18	7
+early	True	no_initial	56	17	35	11	3
+early	False	all	839	30	502	19	19
+early	False	no_initial	831	28	494	17	17
+other	True	all	39	21	39	15	11
+other	True	no_initial	15	7	15	6	3
+other	False	all	613	27	523	21	21
+other	False	no_initial	595	26	507	21	21
+late	True	all	80	50	80	26	14
+late	True	no_initial	30	15	30	9	3
+late	False	all	314	16	300	6	6
+late	False	no_initial	301	14	290	5	5

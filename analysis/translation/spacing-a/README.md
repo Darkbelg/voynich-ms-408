@@ -1,0 +1,17 @@
+# Does the same four-position sequence stand together?
+
+**Only the isolated example on f.101v gives good evidence for one compact unit.** I favour a division after the raised hook on f.45r and lean towards a division there on f.4v. The book calls both breaks possible. These examples support comparing shapes in order. Counting three complete repetitions of a word would overstate what the ink shows.
+
+|Scan and source|Ink numbers and original extent|From the hook to the next low loop, in pixels|Judgment|
+|---|---|---|---|
+|010 f.4v, [TIFF](../../../images/010_4v_1006083.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006083)|10006001–005, x2187–2391 y607–700|19 below, 5 including the high curl, 19–27 at comparable heights|The initial ring stands a little apart. A break after 003 is plausible. For 004 I lean towards G57 because the leg projects beyond the loop. The book's G87 with a finishing flick is credible.|
+|089 f.45r, [TIFF](../../../images/089_45r_1006162.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006162)|89002028–032, x1741–1925 y602–677|26 below, 22 including the high curl, 29–37 at comparable heights|Strongest division after 030. The two lobes at 028 have only about 9 columns before the pocket. The last ring and long descent recur after a crossing on the next line.|
+|179 f.101v (part), [TIFF](../../../images/179_101v_part_1006250.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006250)|179105001–004, x1270–1402 y764–848|9 below, 9 including the high curl, 13–15 at comparable heights|A close group, with about 6 columns at the other two body gaps. The loop at 003 is open at top. The final eye has a clear light centre.|
+
+See the [frozen first reading](first.md) for strokes, neighbours and alternatives, and the [book extract](current.tsv) for individual coordinates. I saw the supplied windows in that order. I knew the target locations before reading. The examples are selected and cannot estimate frequency. A useful next test would compare other occurrences chosen by the hooked foot alone, asking whether this following gap differs from other gaps in the same hand.
+
+## Checks
+
+The [measurements](gaps.tsv) use the rightmost and leftmost dark columns in visually selected windows. The table uses Pillow luminance below 132, measured across the lower body, the body with its upper return and successive four-row strips where both outlines are visible. A return can overhang the gap at a different height from its neighbour. At cutoff 146, one isolated pixel at (2310,652) in 010 shortens the low projection to 4. It has no continuous connection to the foot. The other three strips there still give 22–26. Neither threshold defines a word.
+
+Run `python3 analysis/translation/spacing-a/check.py` from the repository root with Pillow. It checks the [source ledger](sources.tsv) hashes against [index.csv](../../../index.csv), verifies the frozen record and rebuilds the [010](010.png), [089](089.png) and [179](179.png) unretouched extracts. The ledger records the missing original retrieval dates for these existing Yale files. The [working inventory](../../dictionary/10-review/visual/symbols/current/locations.tsv), [runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv) and [held cases](../../dictionary/10-review/visual/symbols/current/held.tsv) supply the later comparison. The extract keeps G13 whole with slant count. The first notes expand it.

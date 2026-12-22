@@ -1,0 +1,90 @@
+mode	region	contrast	scope	sample	n	pairs	pages	total	reverse	pooled	later1	later2	cuts
+book	other	resume-turn	all	agree	19	31	12	0.5921	0.7105	0.6711			0.5526
+book	other	resume-turn	all	agree_close	9	11	7	0.5556	0.7778	0.6667			0.5556
+book	other	resume-turn	all	geometry	1	1	1	1.0	0.0	0.0			
+book	other	resume-turn	all	geometry_close	1	1	1	1.0	0.0	0.0			
+book	other	resume-turn	all	shift	1	1	1	1.0	1.0	1.0	1.0	0.0	1.0
+book	other	resume-turn	other	agree	19	31	12	0.5921	0.7105	0.6711			0.5526
+book	other	resume-turn	other	agree_close	9	11	7	0.5556	0.7778	0.6667			0.5556
+book	other	resume-turn	other	geometry	1	1	1	1.0	0.0	0.0			
+book	other	resume-turn	other	geometry_close	1	1	1	1.0	0.0	0.0			
+book	other	resume-turn	other	shift	1	1	1	1.0	1.0	1.0	1.0	0.0	1.0
+book	other	start-resume	all	agree	4	8	4	0.5625	0.5625	0.625			0.5625
+book	other	start-resume	all	agree_close	1	2	1	0.5	1.0	1.0			1.0
+book	other	start-resume	other	agree	4	8	4	0.5625	0.5625	0.625			0.5625
+book	other	start-resume	other	agree_close	1	2	1	0.5	1.0	1.0			1.0
+book	other	start-turn	all	agree	82	266	61	0.6746	0.6343	0.6999			0.6519
+book	other	start-turn	all	agree_close	15	23	13	0.75	0.6667	0.65			0.65
+book	other	start-turn	all	geometry	22	38	20	0.678	0.5417	0.5985			
+book	other	start-turn	all	geometry_close	15	20	15	0.7667	0.4833	0.5333			
+book	other	start-turn	all	shift	83	369	53	0.5799	0.5761	0.6016	0.642	0.5616	
+book	other	start-turn	all	three	5	5	5	0.8	0.4	0.6			0.6
+book	other	start-turn	other	agree	76	238	56	0.6948	0.6381	0.7155			0.668
+book	other	start-turn	other	agree_close	15	23	13	0.75	0.6667	0.65			0.65
+book	other	start-turn	other	geometry	21	36	19	0.6865	0.5198	0.5794			
+book	other	start-turn	other	geometry_close	14	18	14	0.7857	0.4464	0.5			
+book	other	start-turn	other	shift	73	297	46	0.5957	0.5533	0.5907	0.6273	0.5478	
+book	other	start-turn	other	three	5	5	5	0.8	0.4	0.6			0.6
+book	other	start-turn	reserve	agree	6	28	5	0.4187	0.5853	0.502			0.4478
+book	other	start-turn	reserve	geometry	1	2	1	0.5	1.0	1.0			
+book	other	start-turn	reserve	geometry_close	1	2	1	0.5	1.0	1.0			
+book	other	start-turn	reserve	shift	10	72	7	0.4645	0.7425	0.6815	0.7494	0.6624	
+book	star	start-turn	all	agree	62	206	18	0.6375	0.5407	0.6375			0.5766
+book	star	start-turn	all	agree_close	16	35	9	0.5625	0.3542	0.6458			0.4948
+book	star	start-turn	all	geometry	55	218	15	0.3946	0.5325	0.4604			
+book	star	start-turn	all	geometry_close	38	106	12	0.4015	0.5301	0.5276			
+book	star	start-turn	all	shift	121	648	20	0.5719	0.5758	0.5968	0.5882	0.5333	
+book	star	start-turn	all	three	10	25	7	0.5	0.3	0.6	0.575		0.3917
+book	star	start-turn	other	agree	52	170	14	0.611	0.5158	0.6171			0.5987
+book	star	start-turn	other	agree_close	16	35	9	0.5625	0.3542	0.6458			0.4948
+book	star	start-turn	other	geometry	53	210	14	0.4064	0.5495	0.4746			
+book	star	start-turn	other	geometry_close	37	105	11	0.4123	0.5444	0.5419			
+book	star	start-turn	other	shift	90	507	16	0.5293	0.5923	0.6094	0.5812	0.5382	
+book	star	start-turn	other	three	10	25	7	0.5	0.3	0.6	0.575		0.3917
+book	star	start-turn	reserve	agree	10	36	4	0.775	0.67	0.7433	0.8117	0.6483	0.4617
+book	star	start-turn	reserve	geometry	2	8	1	0.0833	0.0833	0.0833	0.6667		
+book	star	start-turn	reserve	geometry_close	1	1	1	0.0	0.0	0.0	1.0		
+book	star	start-turn	reserve	shift	31	141	4	0.6958	0.5278	0.5604	0.6085	0.5191	
+px	other	resume-turn	all	agree	19	31	12	0.5526	0.5789	0.5132			0.5526
+px	other	resume-turn	all	agree_close	9	11	7	0.5556	0.3889	0.5			0.5556
+px	other	resume-turn	all	geometry	3	3	1	1.0	1.0	1.0			
+px	other	resume-turn	all	geometry_close	2	2	1	1.0	1.0	1.0			
+px	other	resume-turn	all	shift	1	1	1	1.0	1.0	1.0	1.0	0.0	1.0
+px	other	resume-turn	other	agree	19	31	12	0.5526	0.5789	0.5132			0.5526
+px	other	resume-turn	other	agree_close	9	11	7	0.5556	0.3889	0.5			0.5556
+px	other	resume-turn	other	geometry	3	3	1	1.0	1.0	1.0			
+px	other	resume-turn	other	geometry_close	2	2	1	1.0	1.0	1.0			
+px	other	resume-turn	other	shift	1	1	1	1.0	1.0	1.0	1.0	0.0	1.0
+px	other	start-resume	all	agree	4	8	4	0.5625	0.5625	0.5625			0.5625
+px	other	start-resume	all	agree_close	1	2	1	1.0	1.0	1.0			1.0
+px	other	start-resume	other	agree	4	8	4	0.5625	0.5625	0.5625			0.5625
+px	other	start-resume	other	agree_close	1	2	1	1.0	1.0	1.0			1.0
+px	other	start-turn	all	agree	82	266	61	0.6519	0.7024	0.6799			0.6519
+px	other	start-turn	all	agree_close	15	23	13	0.65	0.6167	0.6167			0.65
+px	other	start-turn	all	geometry	15	24	14	0.5611	0.5111	0.5833			
+px	other	start-turn	all	geometry_close	7	8	7	0.5	0.4286	0.5714			
+px	other	start-turn	all	shift	66	232	43	0.6425	0.6352	0.6355	0.5976	0.6405	
+px	other	start-turn	all	three	5	5	5	0.6	0.4	0.6			0.6
+px	other	start-turn	other	agree	76	238	56	0.668	0.7089	0.6909			0.668
+px	other	start-turn	other	agree_close	15	23	13	0.65	0.6167	0.6167			0.65
+px	other	start-turn	other	geometry	15	24	14	0.5611	0.5111	0.5833			
+px	other	start-turn	other	geometry_close	7	8	7	0.5	0.4286	0.5714			
+px	other	start-turn	other	shift	56	182	36	0.6701	0.6368	0.6561	0.625	0.6294	
+px	other	start-turn	other	three	5	5	5	0.6	0.4	0.6			0.6
+px	other	start-turn	reserve	agree	6	28	5	0.4478	0.6197	0.5417			0.4478
+px	other	start-turn	reserve	shift	10	50	7	0.4879	0.6257	0.52	0.4441	0.7032	
+px	star	start-turn	all	agree	62	206	18	0.5766	0.4461	0.5188			0.5766
+px	star	start-turn	all	agree_close	16	35	9	0.4948	0.4844	0.3906			0.4948
+px	star	start-turn	all	geometry	32	94	14	0.5162	0.4219	0.4051			
+px	star	start-turn	all	geometry_close	20	51	10	0.4075	0.3925	0.3242			
+px	star	start-turn	all	shift	91	392	19	0.5617	0.526	0.5422	0.5288	0.5683	
+px	star	start-turn	all	three	10	25	7	0.3917	0.475	0.225	0.4167		0.3917
+px	star	start-turn	other	agree	52	170	14	0.5987	0.4299	0.5228			0.5987
+px	star	start-turn	other	agree_close	16	35	9	0.4948	0.4844	0.3906			0.4948
+px	star	start-turn	other	geometry	31	93	13	0.5006	0.4355	0.4181			
+px	star	start-turn	other	geometry_close	20	51	10	0.4075	0.3925	0.3242			
+px	star	start-turn	other	shift	70	300	15	0.5913	0.5344	0.559	0.5004	0.5211	
+px	star	start-turn	other	three	10	25	7	0.3917	0.475	0.225	0.4167		0.3917
+px	star	start-turn	reserve	agree	10	36	4	0.4617	0.53	0.4983	0.7817		0.4617
+px	star	start-turn	reserve	geometry	1	1	1	1.0	0.0	0.0	1.0		
+px	star	start-turn	reserve	shift	21	92	4	0.463	0.4978	0.4863	0.6235	0.7256	

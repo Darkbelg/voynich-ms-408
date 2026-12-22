@@ -1,0 +1,20 @@
+# Visual survey C
+
+I viewed the ordinary colour scans in full and then enlarged the drawings and nearby writing. All coordinates are original pixels from the upper left. Source details and checksums are in the [index](../../../index.csv), rows by scan number.
+
+[158 · 85v and 86r (foldout)](../../../images/158_85v_and_86r_foldout_1006231.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006231)), lower left, x985–1405 y6230–6640. Two roughly circular outlines occupy x1100–1320 y6335–6560. Short crossbars bridge them at eight stations, generally in threes, fainter at lower left. Inside are three small cups or loops near (1192,6413), (1172,6467) and (1226,6475). A dark slanted line between the first two and a paler broken line towards the third suggest a bend near a right angle. The bend lies left and below centre. Neither arm reaches the rim. Writing curves outside it, with groups slanting away to upper right and lower left. The latter extends past the requested box to about (920,6720). Farther upper right a separate bundle of bars cuts across the writing band of the much larger circle near (1430,6230).
+
+## Continuous comparison
+
+Centres below identify the panels. All ten have writing circling a picture and further rings with people and stars. Each also has compact dark writing inside the picture area. I see neither that interior writing nor surrounding figures at the small circle. No central rim here has the eight spaced sets of bars.
+
+- [129 · 71r](../../../images/129_71r_1006202.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006202)) (1290,1780). Horned animal at a leafy stem. Short parallel marks decorate the surrounding containers, especially above left, away from the circular writing.
+- [130 · 71v and 72r](../../../images/130_71v_and_72r_1006203.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006203)), left to right at y≈1410. Pale red and dark red horned animals at baskets (x1430 and 3230) have a similar arrangement despite colour and tail differences. Two people facing each other (5090) and two oppositely facing clawed creatures (7020) have paired forms in the centre. The curved line between the latter bends back on itself.
+- [131 · 72v (part)](../../../images/131_72v_part_1006204.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006204)) (2260,1780) and (4610,1780). An animal with a rising tail and a blue-clad figure holding a star. The latter has a line ending in a pointed shape, unlike the little cups.
+- [132 · 72v (part)](../../../images/132_72v_part_1006205.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006205)) (1660,1700). The balance is the closest candidate if the three little shapes represent one pivot and two pans. Here the pivot is between the pans, with a continuous beam, upright and two sets of hanging lines. The small bent figure lacks all those distinctive details.
+- [133 · 73r](../../../images/133_73r_1006206.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006206)) (1270,1740). A line curves from an animal's mouth to a star. The tail loops separately.
+- [134 · 73v](../../../images/134_73v_1006207.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006207)) (1660,1700). A figure holds a crossbow. Its straight shaft crosses a curved bow and extends well past it.
+
+## Writing worth checking
+
+Rotate 158 x1270–1420 y6255–6405 about 39° clockwise. I see a small open oval, two tall stems with outward loops, a low curve, oval, crossed loop and a descending hook. Compare 132 x1595–1775 y1390–1500 above the beam. The low forms look close, but the tops of the stems meet other ink and the last bend turns differently. Compare also 130 x3120–3310 y1100–1190 above the dark red animal, with an extra low curve, and the short sloping groups on 133 x930–1080 y1370–1520 and 134 x1300–1450 y1360–1510, with differing ends. This resemblance spans several pictures and both circular and separate writing. It gives no secure reading or identification of the small drawing.

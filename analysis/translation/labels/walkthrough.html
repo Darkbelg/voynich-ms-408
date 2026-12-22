@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can the pictures help us read MS 408?</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:2rem max(5%,18px) 4rem;max-width:1220px;background:#faf8f2;color:#1e332e;font:17px/1.53 system-ui,sans-serif}
+a{color:#11605a;text-underline-offset:3px}
+nav,.head,.row{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+nav{font-size:.86rem;border-bottom:1px solid #bbbdae;padding-bottom:1rem}
+nav a{margin-right:1rem}
+h1,h2,h3{font:normal clamp(1.7rem,3vw,2.38rem)/1.14 Georgia,serif;text-wrap:balance;margin:.55em 0}
+h1{font-size:clamp(2.2rem,4.7vw,3.8rem);letter-spacing:-.03em}
+h3{font-size:1.55rem}
+.kicker{font:bold .77rem/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#92502e}
+p{margin:.5em 0 1em;max-width:75ch}
+section{padding:1.6rem 0 2.2rem;border-top:1px solid #b7bbaa;margin-top:1rem}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(16px,3vw,40px);align-items:start}
+.pair{grid-template-columns:1fr 1fr}
+figure{margin:0}
+figcaption,small,footer,summary{font-size:.87rem;line-height:1.5}
+figcaption{margin:.45rem 0 .9rem}
+svg{display:block;width:100%;height:auto;background:#e6ded0}
+#page{aspect-ratio:1/1.14}
+.lens{max-width:380px}
+button{color:#13534e;border:1px solid #427970;background:transparent;padding:.52rem .9rem;border-radius:4px;cursor:pointer;font:600 .85rem system-ui}
+button:hover,button[aria-pressed=true]{color:white;background:#165952}
+:focus-visible{outline:3px solid #af630d;outline-offset:3px}
+.mark rect{fill:none;stroke:#075e61;stroke-width:2.4;vector-effect:non-scaling-stroke}
+.mark text{font:bold 35px sans-serif;fill:white;text-anchor:middle}
+.mark circle{fill:#075e61}
+.clean .mark{display:none}
+.steps{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.1rem 0}
+#test{background:#e8eee8;padding:1.4rem;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:2rem}
+#test h3{margin-top:0}
+#test p:last-child{margin-bottom:0}
+.track{height:15px;background:#d4ded6;margin:.4rem 0 1.15rem}
+.track div{height:100%;background:#11665c}
+.track #control{background:#9e5630}
+.row{font-size:.92em}
+.row strong{font:normal 1.66rem Georgia}
+details{margin:.85rem 0}
+summary{font-weight:bold;cursor:pointer;color:#115a53}
+li{margin:.45em 0}
+footer{padding-top:1em;border-top:1px solid #b7bbaa}
+@media(max-width:720px){body{font-size:16px}.grid,#test{grid-template-columns:1fr;gap:1rem}#page{max-height:70vh}.lens{max-width:100%}#test{padding:1rem}h2{font-size:1.7rem}}
+</style>
+<nav><strong>Beinecke MS 408</strong><span><a href="#repeat">01 &nbsp; A repeat</a><a href="#comparison">02 &nbsp; Controls</a><a href="#root">03 &nbsp; The root</a></span></nav>
+<h1>Can the pictures help us read the text?</h1>
+<p>Imagine covering up a drawing. Could you pick it out again from the writing alone? Follow two cases from the manuscript and see where our predictions stop working.</p>
+<section id="repeat">
+<div class="head"><div class="kicker">01 &nbsp; · &nbsp; Folio 99v &nbsp; / &nbsp; Right margin</div>
+<div><button id="whole" aria-pressed="false">Whole page</button> <button id="marks" aria-pressed="true">Show outlines</button></div></div>
+<h2>One short inscription appears twice</h2>
+<div class="grid">
+<figure>
+<svg id="page" role="img" aria-label="Right side of folio 99v. A lies under the blue hook, B at the end of the line below the crossing bands." viewBox="1740 1405 990 1129">
+<image href="../../parallel/plates/176.jpg" width="2802" height="3697"/>
+<g class="mark"><rect x="2480" y="1638" width="192" height="127" rx="6"/><circle cx="2440" cy="1700" r="29"/><text x="2440" y="1712">A</text>
+<rect x="2397" y="2348" width="192" height="104" rx="6"/><circle cx="2630" cy="2398" r="29"/><text x="2630" y="2410">B</text></g>
+</svg>
+<figcaption>F113 · Both groups sit near the right edge. <a href="../../parallel/plates/176.jpg">Full photograph</a> · <a href="https://collections.library.yale.edu/download/tiff/1006247">Yale</a></figcaption>
+</figure>
+<div>
+<p>Follow the two crossed bands down from the blue hook. Compare the writing just under its tip with the end of the line below the drawing.</p>
+<figure class="lens">
+<svg role="img" aria-label="Enlargement of the detached group." viewBox="2456 1640 240 124"><image href="../../parallel/plates/176.jpg" width="2802" height="3697"/></svg>
+<figcaption>A &nbsp; Under the hook · <a href="../../reading-book/index.html#176/176028001/0">Ink 176028001–006</a></figcaption>
+</figure>
+<figure class="lens">
+<svg role="img" aria-label="Enlargement of the repeated group in the longer line." viewBox="2373 2338 240 124"><image href="../../parallel/plates/176.jpg" width="2802" height="3697"/></svg>
+<figcaption>B &nbsp; In the line · <a href="../../reading-book/index.html#176/176031035/0">Ink 176031035–040</a></figcaption>
+</figure>
+<p>The visual book records the same sequence of six groups in both places. The search found no third complete occurrence. The gap before B is uncertain.</p>
+<p><strong>Two explanations fit.</strong> The writer could be referring back to the drawing, or using a familiar ending at the right edge. Even the subject of the drawing is uncertain.</p>
+</div>
+</div>
+</section>
+<section id="comparison">
+<div class="kicker">02 &nbsp; · &nbsp; Compare the alternatives</div>
+<h2>How often would a match happen anyway?</h2>
+<p>Of 238 small drawings, 112 had a clearly placed candidate inscription and 101 had a complete reading. The three tests below use different samples. Each compares the observed count with what happens when we move the proposed connections around.</p>
+<div class="steps" aria-label="Choose a comparison">
+<button aria-pressed="true">Same panel</button><button aria-pressed="false">Specific passage</button><button aria-pressed="false">Larger drawing</button>
+</div>
+<div id="test" aria-live="polite">
+<div>
+<div class="row">Observed matches <strong id="actual"></strong></div><div class="track"><div id="observed"></div></div>
+<div class="row">Average after reassignment <strong id="expected"></strong></div><div class="track"><div id="control"></div></div>
+<small>Scale from 0 to 6 matches. <a id="table" href="local-controls.tsv">Source table</a></small>
+</div>
+<div><h3 id="question"></h3><p id="method"></p><p id="limit"></p></div>
+</div>
+<details><summary>What counted as a match?</summary>
+<p>The panel and larger drawing tests kept G13 whole and required the same recorded details and divisions. A possible indexed gap counted as a boundary. The passage test combined two tip variants of G3. Keeping the tip distinction gave 3 matches against 3.72 after reassignment.</p>
+<p>A separate test of 83 pairs of scarce captions found no pair together in its own block. Only one pair had both members anywhere in the 38 blocks. This leaves very few opportunities to test their order.</p>
+<small><a href="README.md#what-failed-and-what-remains">Matching rules</a> · <a href="../blades/README.md#does-the-drawing-identify-the-group">Passages</a> · <a href="../paired_labels/README.md">Pairs of captions</a></small></details>
+</section>
+<section id="root">
+<div class="kicker">03 &nbsp; · &nbsp; Folios 102r2 and 18v</div>
+<h2>Try it on a distinctive root</h2>
+<p>Readers matched these pictures by the open loop above the root, projections along its length and a long tip curving back underneath. The test needs no modern species name.</p>
+<div class="grid pair">
+<figure><svg role="img" aria-label="The small branching root with the possible caption outlined." viewBox="5178 2396 1716 1056"><image href="../../parallel/plates/180.jpg" width="8176" height="3864"/><g class="mark"><rect x="5879" y="2632" width="259" height="127" rx="7"/></g></svg>
+<figcaption>F212 · f102r2 · <a href="../../reading-book/index.html#180/180121001/0">Proposed caption</a> · <a href="https://collections.library.yale.edu/download/tiff/1006251">Yale</a></figcaption></figure>
+<figure><svg role="img" aria-label="The root on the page with the larger plant." viewBox="400 2290 2418 1488"><image href="../../parallel/plates/036.jpg" width="2846" height="3781"/></svg>
+<figcaption>f18v · <a href="../../parallel/plates/036.jpg">Larger plant</a> · <a href="https://collections.library.yale.edu/download/tiff/1006109">Yale</a></figcaption></figure>
+</div>
+<p><strong>Prediction.</strong> If the short inscription gives the plant’s name and the author repeats it unchanged in the longer account, that same group should occur on f18v.</p>
+<details id="reveal"><summary>See the closest match and its rival</summary>
+<p>The visual book records nine positions. Three readers favoured eight because they could not separate a tiny cup from a neighbouring stroke. Neither reading matched exactly. With eight positions, allowing one difference gave a tie.</p>
+<figure style="max-width:510px;margin:auto"><svg role="img" aria-label="The short inscription next to the hooked root, enlarged." viewBox="5818 2615 380 160"><image href="../../parallel/plates/180.jpg" width="8176" height="3864"/></svg>
+<figcaption>f102r2 · Proposed caption · <a href="../../reading-book/index.html#180/180121001/0">180121001–009</a></figcaption></figure>
+<div class="grid pair">
+<figure><svg role="img" aria-label="Candidate on the target plant page." viewBox="2317 899 380 160"><image href="../../parallel/plates/036.jpg" width="2846" height="3781"/></svg>
+<figcaption>f18v · One oval missing · <a href="../../reading-book/index.html#36/36007020/0">36007020–026</a></figcaption></figure>
+<figure><svg role="img" aria-label="Equally close rival on folio 88v." viewBox="1238 1079 380 160"><image href="../../parallel/plates/162.jpg" width="9078" height="3777"/></svg>
+<figcaption>f88v · Different ending · <a href="../../reading-book/index.html#162/162005012/0">162005012–019</a> · <a href="https://collections.library.yale.edu/download/tiff/1006233">Yale</a></figcaption></figure>
+</div>
+<p>The close matches also allow the search to cross the book’s proposed word breaks. The text does not select f18v uniquely. <a href="../second_reader/index.html">Inspect all three passages</a></p>
+</details>
+<h3>Where the evidence stops</h3>
+<p>We can point to a repeated inscription. We can also recognise a repeated drawing. We still cannot use the inscription to choose the drawing reliably. An account could describe how to use the pictured material without ever repeating its name.</p>
+</section>
+<footer>These are earlier comparisons, with no change to the readings. <a href="local.tsv">Local matches</a> · <a href="large.tsv">Drawing pairs</a> · <a href="../predictions.md">Prediction record</a> · <a href="../../dictionary/10-review/corpus/sources.csv">Photograph register</a> · <a href="../../../HYPOTHESES.md">Evidence register</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+function toggle(b){const next=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(next));return next}
+$('marks').onclick=e=>$('page').classList.toggle('clean',!toggle(e.currentTarget));
+$('whole').onclick=e=>$('page').setAttribute('viewBox',toggle(e.currentTarget)?'0 0 2802 3697':'1740 1405 990 1129');
+const checks=[
+[6,2.86,'local-controls.tsv','Does the label recur on its own panel?','6 of 101 complete labels did. Reassigning panels among labels of the same length gave 2.86 on average.','This suggests a local connection. Moving between panels can also change the handwriting and the subject.'],
+[5,4.22,'../blades/ownership.tsv','Can we pick the right passage?','5 of 142 proposed label and passage links gave a match. Moving the groups of labels between passages on the same scan gave 4.22 on average.','42.7% of the arrangements did at least as well. This test gives little reason to prefer the assigned passage.'],
+[0,0.92,'transfer.tsv','Does the caption recur with the larger plant?','Across 87 strong or partial picture pairings with clear, complete labels, none repeated exactly. Rotating the proposed larger drawings gave 0.92 matches on average.','Routine exact repetition looks unlikely. The low comparison count makes zero unsurprising, even if some inscriptions are names.']
+];
+const buttons=[...document.querySelectorAll('.steps button')];
+function show(i){
+ const [a,b,url,q,m,l]=checks[i];
+ buttons.forEach((v,j)=>v.setAttribute('aria-pressed',String(i===j)));
+ $('actual').textContent=a;$('expected').textContent=b.toFixed(2);
+ $('observed').style.width=a/6*100+'%';$('control').style.width=b/6*100+'%';
+ $('table').href=url;$('question').textContent=q;$('method').textContent=m;$('limit').textContent=l;
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(0);
+</script>
+</html>

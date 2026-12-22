@@ -1,0 +1,1 @@
+Exploratory follow-up. Check presence of G7 anywhere beyond the first sign on the remaining late pages after 184–185. Compare clear alignments, lengths and prefixes. Test repeated f3r opening motif after tall forms in other plant pages. Compare plausible F174 labels with f94r and controls.

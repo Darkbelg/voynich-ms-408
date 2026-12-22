@@ -1,0 +1,30 @@
+# Does an ending before a wide gap predict a line end?
+
+**Only before we control for the last sign.** A score learned from gaps ranks an ordinary wrap above an interior site 83.8% of the time on reserved scans. With the same final site it wins only 41.2%. With similar widths too, it wins 38.5%. The reversal occurs in all six development bands (38.4–42.3%). A common final sign can suggest a break, but the preceding three locations argue against treating line ends as an ordinary sample of wide spaces. A writer could choose unusual complete words or special forms to fit the available room. Keep readings across the margin searchable. No word or meaning is established.
+
+| Target and comparison | Development wins (targets) | Reserve wins (targets) | Reserve 95% range |
+|---|---:|---:|---:|
+| All line ends vs interiors, same final site | 42.5% (2,927) | 43.8% (559) | 40.9–46.7% |
+| Ordinary wraps, same final site | 41.1% (2,335) | 41.2% (439) | 38.1–44.6% |
+| Ordinary wraps, same last two sites | 43.0% (1,965) | 42.2% (375) | 38.5–46.1% |
+| Ordinary wraps, same final site and similar widths | 39.8% (1,983) | 38.5% (385) | 34.5–42.8% |
+| Fragment joins, same final site and similar widths | 39.6% (358) | 39.7% (31) | 32.4–54.7% |
+| Earlier plant interruptions, same final site and similar widths | 41.1% (99) | 47.2% (11) | 25.0–75.0% |
+| Wide vs close interiors, same final site and similar widths | 70.4% (9,511) | 72.1% (1,897) | 68.5–76.5% |
+
+[Results by band](../../../../../analysis/reading-book/evidence/cupend/predict/summary.tsv) · [Individual rankings](../../../../../analysis/reading-book/evidence/cupend/predict/matches.tsv) · [By final site and cup presence](../../../../../analysis/reading-book/evidence/cupend/predict/subsets.tsv)
+
+Giving scans equal weight gives 39.1% at width-matched reserved wraps. Only five of 26 scans favour the wrap. Restricting targets to those with a G296 among the preceding three sites gives 47.9% (68 wraps) and without one 36.5% (317). The broader result gives little leverage on a pair of cups specifically. The plant subset uses selected rows explicitly described in the [earlier layout reports](../../../../../analysis/reading-book/layout/README.md) on scans 5–118. Adding [later plant rows](../../../../../analysis/reading-book/layout/o.tsv) after the first calculation gives 40.5% (102) and 39.6% (25 on six reserve scans, range 31.1–57.6%). The small sample cannot distinguish a different rule at drawings. Row descriptions may miss the cause of an individual interruption.
+
+**Could rare forms explain the reversal?** In [follow-up checks](../../../../../analysis/reading-book/evidence/cupend/predict/checks.tsv) the four-site ending at a reserved ordinary wrap has fewer training matches on average than its width-matched controls (70 vs 145). Require at least ten training observations on each side, counts within a factor of two, and use the raw wide fractions. Wraps still win only 42.2% (198, range 38.1–46.3%). With the original score and width matching, wraps win 30.9% against wide intervals alone and 53.0% against close intervals alone. This does not establish that a word continues.
+
+## Two margins to inspect
+
+* [f93r row 24](../../../../../analysis/reading-book/index.html#167/167028015/0), 167028012–015 at x934–1047 y2032–2146. The book puts two G296 before G75 and G63. The four locations have [four wide and 58 close](../../../../../analysis/reading-book/evidence/cupend/predict/matches.tsv#L29293) internal training matches. Try reading across the turn. On [row 1](../../../../../analysis/reading-book/index.html#167/167001015/0), 167001012–015 at x816–921 y362–425, only G87 in place of G75 differs in the pooled assignments. A 46 px gap follows. The [training counts](../../../../../analysis/reading-book/evidence/cupend/predict/matches.tsv#L29090) are 67 wide and 21 close. [Local photograph](../../../../../images/167_93r_1006238.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006238)
+* [f107v row 1](../../../../../analysis/reading-book/index.html#192/192001054/0), 192001051–054 at x2343–2438 y147–198. After G2 and two G296 the final G75 gives a strong counterexample, with [154 wide and 11 close](../../../../../analysis/reading-book/evidence/cupend/predict/matches.tsv#L39107) internal matches. Try a break here. [Local photograph](../../../../../images/192_107v_1006263.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006263)
+
+## Method
+
+Run [test.py](../../../../../analysis/reading-book/evidence/cupend/predict/test.py) and then [check.py](../../../../../analysis/reading-book/evidence/cupend/predict/check.py) with Python 3 and `-B`. [Plan](../../../../../analysis/reading-book/evidence/cupend/predict/plan.md) · [Reading book](../../../../../analysis/reading-book/readings.js) · [Model and folds](../../../../../analysis/reading-book/evidence/model.py) · [Source records](../../../../../analysis/dictionary/10-review/corpus/sources.csv)
+
+Use straight rows without an internal stop. Ordinary wraps link consecutive straight rows on one scan with no proposed or uncertain stop at the turn. Require four firm sites within a fragment. Count joined locations once, keep G13 expanded inside its site and pool variants. Exclude overlapping parts and 129–130 throughout. Fit only on development scans outside the tested band. The reserve was used in earlier work. Learn from 20–150 vs −25 to 6 px horizontal box gaps. Starting at the overall wide fraction, update on the last one through four sites in turn, adding 15 observations at the preceding rate. The score sees no right neighbour, widths, labels or proposed divisions. Choose controls on all other rows of the scan, including intermediate gaps. Width matching allows 5 px difference in final box width and 20% in four-site span relative to target. Average wins over controls with ties worth half, then equally over matched targets. Ranges resample whole reserve scans 4,000 times at fixed fitted scores. Examples selected after scoring from the index. No new photograph judgments.

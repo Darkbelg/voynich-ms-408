@@ -1,0 +1,69 @@
+FIRST LOOK
+- Layout: one block of text on the left, x≈360–1460, y≈330–1970. I count 20 rows. Row 1 starts with a looped gallows plume reaching up to y≈330 (x≈390–600). Row 20 is a short last line, x≈585–920. The only marginal writing is the later foliation "24" at 2238–2413,203–282, which is a numeral and not a word candidate. The illustration is a plant (two flower heads, stems, leaves, roots) at x≈1240–2470.
+- Where rows reach the illustration: row 1 ends near the left stem (x≈1455). Rows 10–19 end against leaves at x≈1250–1445. 12.5, 16.5, 17.5 and 19.5 touch the green.
+- Gallows tops that reach into the row above: at 1.3, 2.1, 4.2, 5.6, 9.2/10.2 (filled dark bar), 12.5, 13.5 and 17.2.
+- Gaps that look narrow on the page:
+  - between 1.5 and 1.6 ("ccco✗8aui" reads as continuous)
+  - between 9.3 and 9.4 ("qo8ai…" reads as continuous)
+  - between 12.4 and 12.5
+  - between 20.2 and 20.3
+- Non-ink marks:
+  - green show-through from the facing leaf (views 3 and 5)
+  - a stain at the gutter, x≈56–73, y≈549–589
+  - red-brown marks along the lower fold (views 5 and 6, y≈3570–3600)
+  - curved marks at the left edge of view 5 (y≈3290–3450), which belong to the adjacent leaf
+- Views 4–6 contain no text.
+
+REVIEW
+- 1.1: ?7 is a single shaft with a long horizontal arm ending in a loop (the plume). That matches Group 160001001 better than plain 7. Propose 160001001, alt 7.
+- 1.5/1.6: the gap is about 15px and no word space shows in view 1. This may be a doubtful split; keep it open.
+- 1.6: the last stroke is a rounded bowl rather than a pointed return, so 57 + 36005026 + 36005026 + ?63 reads as one 13 group. Propose 64 +13(4) at 1253,451,1377,519 (arch 1281–1312, two slants, bowl 1344–1377), alt ?63. It looks like 8.5 and 18.3.
+- 2.3: the end has the same rounded bowl. Propose 87 64 +13(n) at 870,555,964,595. I see 1–2 slants, so +13(3), alt +13(4). It looks like 9.1.
+- 3.1/3.2 and 18.1: a lone row-opening 75 sits 21–22px from what follows. In 18.1 the crop shows a clear space between 75 (433,1733,499,1809) and Bare (520). Propose splitting 18.1 into 75 and Bare 296 57 ?54. Keep 3.1 as drafted but mark it a doubtful split.
+- 3.3: the sign after the bench may have a right tail (57) rather than a closed 87. Recheck; alt 57.
+- 3.5, 6.2, 6.3, 12.3, 12.4: the draft codes these gallows as 7, but in the crops they show two shafts reaching the base, like the 3 sheet. The strongest case: 12.3 looks the same as 19.2, which the draft codes 3 87 54. One of the two must be wrong. Propose 12.3 7→3 and 6.3 7→3, alt 7. Check 3.5, 6.2 and 12.4 for the same thing.
+- 9.3/9.4: in view 1 "qo" runs straight into "8ai…" (gap about 12px). This is a doubtful split; consider joining.
+- 10.2: the single post at 587–675 comes down through the Bare bar (586–678). By the rule given, one post through such a bar is +Crossed. Propose +Crossed 57 63, alt ?7 Bare 57 63.
+- 12.4/12.5: the gap is about 12px and "…o8cℓℓ…" looks continuous. This may be a doubtful split. In 12.5, the leaf hides the ink after the bench at about 1300–1335,1275–1305. A final sign may be missing.
+- 4.6: "8a" ends at 1385, right where the leaf edge is. A final sign may be hidden; treat the word as clipped.
+- 15.2: the vertical stroke at the left of the crop (about 740–775, 1490–1525) is a descender from row 14 (most likely the tail of 14.2's 75). It is not part of 15.2.
+- 17.4: the box for the final ?799 only reaches y1697, with no descending tail. The crop shows an "8" with a dark ink dot. Propose ?64, alt 54, and note the dot as possible blot.
+- 19.4: the middle sign could be 87 rather than 57. Recheck.
+- 20.2/20.3: these boxes overlap. 63 (814–848, y1862–1922) and 54 (815–886, y1891–1969) share the same x range. Either the 63 belongs to the left diagonal of 54, or the 54 box should start at about 848. View 3 shows no word space, so a join is possible. Needs a fresh look.
+- 6.1: ?87 at 522–547 is a solid dark blob. Keep ?87, alt blot.
+- 1.7 and the foliation entry 901: as drafted.
+
+LINKS
+LINK 79 1.7 4.1
+LINK 3600606 5.3 7.3 8.2 10.4 13.3 15.5 18.5
+LINK 8000103 13.2 15.3
+LINK 20302610 9.6 15.4 16.3 16.5
+LINK 2400602 18.2 18.4 19.3
+LINK 2400601 2.5 17.5
+LINK 8800108 12.3 19.2
+LINK 3600708 10.7
+LINK 61 16.1 17.3
+LINK =2.3 9.1
+LINK =3.2 4.3
+LINK =5.4 13.4
+
+LIMITS
+- Covered: source.txt, page.png, views 1–6, signs.png, words1–9, proof1–3 and draft.txt. All 20 rows and the foliation entry 901.1 were checked. Images could only be seen at the resolution the Read tool displays, with no zoom.
+- Not resolved by eye:
+  - exact slant counts inside +13 groups (1.6, 2.3, 11.5)
+  - two shafts versus one in small gallows (3.5, 6.2, 12.4, 17.2, 19.5)
+  - 57 versus 87 in 3.3 and 19.4
+- Not checked: I checked no coordinates beyond the cases above.
+- Left out of LINKS because several reference groups look the same:
+  - 8.5, 18.3 (and possibly 1.6) look like Words 60, 503504 and 19402204
+  - 6.5 looks like Words 13, 87 and 19200907
+  - 1.2, 10.3 and 20.2 look like Words 22 and 41
+  - 17.2 looks like Words 70 and 8500414
+  - 11.1 and 13.6 repeat each other but may be Word 13503707
+  - 10.5 may be Word 19200308
+  - 19.4 may be Word 61
+  - 9.3 may be Word 15901506 if it really is split from 9.4
+  - 5.4 and 13.4 may be Word 42
+- Skipped areas: the lower page (y > 1970) and the right half. They hold only the illustration, show-through and edge damage, with no ink text apart from the foliation.
+
+No files were changed.

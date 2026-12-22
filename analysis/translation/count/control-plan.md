@@ -1,0 +1,5 @@
+# A second independently specified compound
+
+The [Castilian reader](../stations-d/README.md) isolated a stronger pair of actions than a forecast for someone born. Bath and bloodletting coincide at 12 and recur separately at 14 and 27. Use the same compound rule as for the [two acts in Picatrix](actions-plan.md). Report how many of the 56 orientations can also explain 9, 10 and 19 in the other list with the same rule and the same orientation. The historical sources are different, so a joint match could support using a shared order. Do not equate the two lists. A relation with blood flow is a further prediction only for shared components. Preserve the difference between bloodletting and making a woman bleed.
+
+For earlier visual reading alternatives, repeat the historical tests with 6, 10 and 19 grouped provisionally, rather than 10 and 18, and try omitting doubtful 20. Inspect 3 and 4 separately because their tips differ. A reading based on equating them must be qualified. The 28 labels on f69v do not have a known reading direction around the wheel.

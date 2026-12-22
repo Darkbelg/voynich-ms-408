@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · Zodiac pictures and month notes</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{max-width:1180px;width:96%;margin:16px auto 50px;background:#f4f1e9;color:#203e37;font:16px/1.48 system-ui,sans-serif}
+h1,h2,p,figure{margin:0}h1,h2{font:normal 34px/1.25 Georgia,serif}h2{font-size:28px;margin-top:27px}
+p{margin:7px 0 14px;max-width:88ch}a{color:#275e54;text-underline-offset:.2em}
+nav,header,figcaption,.label{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+nav{gap:16px;font-size:14px}small,.sub{font-size:14px;color:#625b50}
+#guide,#compare{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+#compare{grid-template-columns:repeat(3,1fr)}
+figure{background:#fffcf5;border:1px solid #dcd7ca;border-radius:7px;overflow:hidden}
+figure:target{outline:3px solid #a0431d;scroll-margin:20px}
+figcaption{padding:7px 12px;line-height:1.35}
+figcaption strong{font:600 19px/1.35 Georgia,serif}
+img{display:block;width:100%}.photo{display:block}.photo img{aspect-ratio:1;object-fit:cover}
+.label{padding:7px 12px;flex-wrap:nowrap;line-height:1.2}
+.label img{width:53%;height:52px;object-fit:contain;object-position:left center}
+.label b{color:#793a23;font-weight:600}.label small{display:block;font-size:12px}
+.sub{padding:0 12px 9px}details{margin:0 12px 10px;font-size:14px}summary{cursor:pointer}details p{margin-bottom:5px}
+.signs{font:28px/1.3 "MS 408 Forms","DejaVu Sans",sans-serif;text-align:center;padding:6px;word-spacing:.06em}
+.signs span{color:#96512d}.under{font-size:14px;margin:0 10px 11px;text-align:center}
+.foot{border-top:1px solid #c9c4b8;padding-top:12px;margin-top:28px;font-size:14px}
+@media(max-width:940px){#guide{grid-template-columns:repeat(3,1fr)}#compare{grid-template-columns:1fr;max-width:525px}}
+@media(max-width:740px){#guide{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:445px){#guide{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><h1>The zodiac in manuscript order</h1><nav><a href="../dial/index.html">Rotate the captions</a><a href="../lunar-actions/index.html">Moon and activities</a><a href="#bulls">Compare the bulls</a><a href="../zodiac130/index.html">Star bearers</a><a href="README.md">Study notes</a></nav></header>
+<p>The heading identifies the picture. The close-up underneath shows the later handwriting with its likely month in English. Select a picture to enlarge it or a month to inspect the ink in the visual book.</p>
+<main id="guide"></main>
+<p><strong>Two signs are missing.</strong> Capricorn (the sea-goat) and Aquarius (the water bearer) would follow the archer. The missing leaf f74 could have held them. The placement between Libra and Sagittarius helps identify the unusual animal on f73r as Scorpio.</p>
+<section id="bulls">
+<h2>The writing beside the bulls</h2>
+<p><a href="../bull-test/index.html">Compare the plant on f24v and look up all 381 occurrences of the two groups.</a></p>
+<p>Follow the light brown line around each muzzle. A small ring and tall strokes lead into a low arch and slants. After a gap the ring and tall strokes recur with a different ending. The darker writing below both arcs reads like <i>may</i>.</p>
+<div id="compare"></div>
+<p>The symbols underneath reproduce the visual book’s grouping. The orange return on f69r may be detached. The two bull passages resemble each other more closely than either resembles f69r. Both bulls also belong to May, so the recurrence alone cannot tell us which idea the writer had in mind.</p>
+<p>The same test finds no matching pair of adjacent groups on the two ram wheels with the book’s current divisions. A match appears when we allow the comparison to begin and end inside a group. <a href="comparisons.tsv">All 66 comparisons</a> · <a href="rings.tsv">Circular writing</a> · <a href="original69.jpg">Full f69r</a></p>
+</section>
+<h2>How much room did they have?</h2>
+<p>Left to right, the pale bull has 15 figures and the red bull has 15. Gemini has 30, including five across the top. Cancer has 30. The red bull, Gemini and Cancer share f72r, to the right of the binding. <a href="layout/130.jpg">Enlarge the spread</a>.</p>
+<a href="layout/130.jpg"><img src="layout/130.jpg" alt="The two bull wheels, the paired figures and the crustaceans across folios 71v and 72r"></a>
+<footer class="foot">Beinecke MS 408, Yale University Library · <a href="../sources.tsv">Original photographs</a> · René Zandbergen’s <a href="../zodiac130/sources/writing.html#zodiac">month table offline</a> / <a href="https://www.voynich.nu/writing.html#zodiac">online</a> · <a href="README.md">Coordinates and evidence</a></footer>
+<script src="wheels.js"></script>
+<script>
+const book=(scan,ink)=>'../../parallel/index.html#'+scan+'/0/'+ink
+const $=id=>document.getElementById(id)
+for(const m of wheels){
+ const f=m.folio, src='wheels/'+f, target=book(m.scan,m.ink)
+ const pic=document.createElement('figure')
+ pic.id='f'+f
+ pic.innerHTML=`<figcaption><strong>${m.name}</strong><small>f${f}</small></figcaption>
+ <a class="photo" href="${src}.jpg"><img src="${src}.jpg" alt="${m.description} on f${f}"></a>
+ <a class="label" href="${target}"><img src="${src}.png" alt="Later handwriting"><b><small>Month</small>${m.month}</b></a>
+ <div class="sub">${m.description}</div>
+ <details><summary>Inspect this note</summary><p>${m.note}</p>
+ <a href="${target}">Ink ${m.ink}</a> · <a href="../../../images/${m.source}">Local scan</a> · <a href="https://collections.library.yale.edu/download/tiff/${m.source.split('_').at(-1).split('.')[0]}">Yale</a></details>`
+ $('guide').append(pic)
+}
+for(const [file,title,folio,ink,info] of [[1,'Pale bull','71v',130034005,'Inner circle · left of the muzzle'],[5,'Red bull','72r1',130077004,'Inner circle · left of the muzzle'],[3,'Wheel with a star','69r',125004011,'Fourth straight line · uncertain return']]){
+ const target=book(Math.floor(ink/1e6),ink)
+ $('compare').insertAdjacentHTML('beforeend',`<figure><figcaption><strong>${title}</strong><small>f${folio}</small></figcaption><a href="${target}"><img src="packet/${file}.png" alt="Writing at ink ${ink}"></a>
+ <div class="signs">▲ ■ ✦ ▼ ▼ ${file===3?'<span>▷</span>':'▷'}　▲ ■ ◆ ▲ ◈</div><div class="under"><a href="${target}">${info}</a></div></figure>`)
+}
+if(location.hash)$(location.hash.slice(1))?.scrollIntoView()
+</script>
+</body></html>

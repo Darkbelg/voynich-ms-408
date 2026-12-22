@@ -1,0 +1,20 @@
+# A displaced herbal section and a second copy
+
+**London, British Library Add MS 41623, Codex Bellunensis**, northeastern Italy, 1400–1440, possibly Belluno or Feltre. The opening pages had already been studied [for names](../../garda-languages/README.md). The [British Library catalogue, Scope & Content and Custodial History](https://searcharchives.bl.uk/catalog/032-002085314) ([offline](../../garda-languages/books/originals/belluno.html)) identifies a different section on nineteen zodiacal and planetary herbs and a separate text on seven planetary herbs. The first text follows **128, 134, 133, 141, 140, 135r**. David Pingree gives this order and reports damage at the opening in [Thessalus Astrologus, Addenda, pp. 330–331](https://catalogustranslationum.org/PDFs/volume07/v07_thessalus_ac.pdf#page=1) ([offline](../origins/originals/pingree.pdf#page=1)). He cites the British catalogue, so agreement is no independent reconstruction. [Fabio Seller's work inventory](https://www.bphv.eu/en/content/liber-de-virtutibus-herbarum-decem-et-novem) ([offline](originals/seller.html), Manuscripts) was a search lead. Its abbreviated London list misses some leaves.
+
+## A practical comparison
+
+[Reader A](reader-a.md) and [reader B](reader-b.md) worked separately from the photographs. Both read a solar gathering clause in the Aries entry, a plural object meaning herbs and the specific name *cicuta* in the recipe. A's reading of a vessel spelling and B's tentative first alias for the Taurus herb are less secure. These are historical plant names.
+
+| London | Montpellier H 277 | What survives the change of copy |
+|---|---|---|
+| [128v](https://bl.digirati.io/images/ark:/81055/vdc_100165293032.0x000100/full/full/0/default.jpg) ([image](originals/128v.jpg)), x455–1240 y1007–1110 | [31v](https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/01385901/doc/first/original) ([image](../origins/originals/h277/068.jpg)), right column x700–1045 y403–1265 | The *cicuta* chapter contains a direction to gather herbs with the Sun in Aries. In Montpellier the gathering words are almost at the foot. The instruction continues on the next page. |
+| [134r](https://bl.digirati.io/images/ark:/81055/vdc_100165293032.0x00010b/full/full/0/default.jpg) ([image](originals/134r.jpg)), x150–1135 y588–914 | [32r](https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/01385914/doc/first/original) ([image](../origins/originals/h277/069.jpg)), right x423–872 y510–960 | Both connect Taurus, *berbena*, an alternative name and an eye preparation. In London the sign appears in both the red title and first black line. Montpellier puts it in the opening text. In Montpellier this is chapter 3, following *cicuta* and sage. Taurus is the second sign. |
+
+A shared herbal tradition explains the match. **One plant per sign** would be too rigid. Even one word per plant would miss synonyms, the name in an index and a recipe which says “the aforesaid herb”. See [the Montpellier study](../origins/findings.md) for a further occurrence under Venus. No connection between the scribes and MS 408 has been demonstrated.
+
+## A lead with uncertain geography
+
+Vienna, Österreichische Nationalbibliothek **3124**, late fourteenth or fifteenth century, probably Italian. [Juste p. 938](https://ptolemaeus.badw.de/files/PAL-Studies_3%2C2.pdf#page=582) ([offline](../zodiac/originals/pal.pdf#page=582)) lists a recipe on 48v, the seven-herb work on 49r–v and the nineteen-herb work on 49v–53r. This reverses the order of the two works in Montpellier and London. The geographical argument supports Italy more strongly than any particular region. This is a catalogue lead only.
+
+[Source register](sources.tsv) · [All 331 London views and other archived material](../../garda-languages/books/sources.csv) · [British Library manifest](https://bl.digirati.io/iiif/ark:/81055/vdc_100165149757.0x000001) ([offline](../../garda-languages/books/originals/belluno.json)). The new register includes fourteen larger photographs, the existing references for those sections, Seller's record and its supporting figures.

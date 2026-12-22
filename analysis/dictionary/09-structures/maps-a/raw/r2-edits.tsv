@@ -1,0 +1,220 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+15	draw	G1.1 M4 G3.1	473	276	810	415	0	Long double bar and left hook meet upright on first baseline.	Crossing may be ornament.
+15	draw	G2.1 G2.2 G3.2	854	289	1133	414	0	Top curls over bar and extended crossed stem.	Left curl faint.
+15	draw	G3.3	1150	297	1277	429	0	Two loops on uprights and descending left shaft.	Close to next line.
+15	draw	G4.2	726	408	837	493	0	Uprights loop above small bodies.	Adjacent lines close.
+15	draw	G4.3	850	421	891	493	0	Curl returns above angled foot.	Separate narrow box kept.
+15	draw	G4.4	922	415	1066	487	0	Raised arc and end curl.	Adjacent lines close.
+15	draw	G5.1	525	497	703	569	0	Curl above final curve.	Adjacent lines close.
+15	draw	G5.2	729	514	1060	582	0	Right return continues past slants.	Faint edge.
+15	draw	G6.1	513	570	730	670	0	Looped stem and descender.	Adjacent lines close.
+15	draw	G7.3	925	650	1109	735	0	Paired top above two shafts.	Close preceding loop kept apart.
+15	draw	G10.2	1716	488	1946	577	0	Paired loops above uprights.	Adjacent lines close.
+15	draw	G13.1	534	2110	879	2252	0	Tall faint upright with loop over row start.	Faint.
+15	draw	G12.1 G12.2 G13.2	900	2124	1166	2264	0	Top loops and returning tip over same baseline.	Leaf above.
+15	draw	G12.3 G13.3	1197	2144	1436	2266	0	Two uprights with loops.	Adjacent lines close.
+15	draw	G18.1 G19.2	1928	2186	2141	2279	0	Long return over end slants.	Adjacent lines close.
+15	draw	G15.4	1003	2326	1185	2425	0	High double loop.	Adjacent lines close.
+15	draw	G16.5	1257	2413	1402	2522	0	High crossed stem.	Close to row above.
+15	draw	G20.3	1918	2275	2145	2365	0	High paired loops.	Adjacent lines close.
+15	draw	G22.1	1524	2431	1732	2517	0	High crossed stem.	Adjacent lines close.
+16	draw	G1.1 G3.1 G6.1	572	312	845	514	0	Stacked long bars meet upright at row start.	Ornamental extension possible.
+16	draw	G2.1 G6.3	997	350	1203	483	0	Paired loops continue to baseline.	Adjacent lines close.
+16	draw	G5.1 G6.4	1229	396	1428	524	0	Paired loops over tall stem.	Adjacent lines close.
+16	draw	G5.2 G6.5	1458	402	1654	505	0	Paired loops over tall stem.	Adjacent lines close.
+16	draw	G4.1 G6.7	1937	376	2232	504	0	Paired loops over tall stem.	Adjacent lines close.
+16	draw	G7.5	1336	492	1536	611	0	Crossed upright and left top sweep.	Adjacent lines close.
+16	draw	G7.7	1741	501	1938	595	0	Crossed pair projects up.	Adjacent lines close.
+16	draw	G8.3	1030	575	1365	667	0	Two high loops.	Middle gap indeterminate.
+16	draw	G9.1	595	649	837	742	0	Two loops rise above stems.	Adjacent lines close.
+16	draw	G10.2 G12.1	899	750	1124	856	0	Nested boxes on one row, tall loops.	Adjacent lines close.
+16	draw	G10.3 G12.3	1306	759	1499	860	0	Near duplicate over same pair and following curves.	Adjacent lines close.
+16	draw	G11.1 G11.2 G13.1	596	812	785	942	0	Tall loop at start and curled tip above row.	Adjacent lines close.
+16	draw	G13.5	1617	884	1968	992	0	Tall paired stem.	Flower touches baseline.
+16	draw	G14.4	1493	978	1854	1071	0	Broad top over shaft.	Flower crosses, continuity uncertain.
+16	exclude	G15.6	1756	1084	1813	1149	0	Yellow bud on branch.	No clear writing here.
+16	draw	G16.6	1572	1155	1657	1237	0	Loop and descending curve left of fork.	Plant overlaps old right edge.
+16	exclude	G17.1	2711	1288	2731	1326	0	Faint spot beyond gutter.	Other leaf.
+16	draw	-	2210	3623	2236	3670	0	Short dark upright with thick head at lower fold.	May be later mark or damage, separate from body.
+17	draw	G2.1 M2 G4.1	330	1022	664	1259	0	Long strokes reach row via left shaft.	May be ornament.
+17	draw	G3.1 G4.3	699	1167	924	1300	0	Paired top continues into baseline.	Grouping provisional.
+17	draw	G4.2	546	1192	673	1285	0	Right curl.	Grouping provisional.
+17	draw	G4.4 G3.2	937	1200	1134	1330	0	Short curved run left of paired shafts and shafts themselves.	Possible gap before uprights.
+17	draw	G5.1 G5.2 G6.1	348	1234	550	1373	0	Two paired tops over same run.	Grouping provisional.
+17	draw	G6.3	649	1260	893	1405	0	Top and end curl.	Grouping provisional.
+17	draw	G6.4 M3	894	1330	1028	1411	0	Duplicate over short arc and loop.	Leaf below.
+17	draw	M5	731	1491	902	1578	0	Bar continues via small curves to high return.	Grouping provisional.
+17	draw	M4 G8.4	910	1482	1074	1595	0	Raised hook over curve.	Grouping provisional.
+17	draw	G10.1 G11.1	350	1596	509	1705	0	Continuous tall paired opening.	Grouping provisional.
+17	draw	G11.2	527	1598	786	1716	0	Double loop.	Grouping provisional.
+17	draw	G11.3	810	1613	1118	1736	0	Two pairs of loops.	Grouping provisional.
+17	draw	G13.1 G14.2 G15.4	1674	1209	1823	1375	0	Crossed shaft between left and right curves.	Grouping provisional.
+17	draw	G14.1 G15.1	1205	1219	1359	1341	0	Tall crossed stem.	Grouping provisional.
+17	draw	G14.3 G15.5	1793	1285	1954	1387	0	End return.	Grouping provisional.
+17	draw	G18.2	1377	1537	1541	1633	0	Raised curl.	Grouping provisional.
+17	draw	G22.1 G24.1 G25.1	361	1793	576	1960	0	High shafts both ends of run.	Grouping provisional.
+17	draw	G24.2 G25.2	582	1875	703	1975	0	Faint raised arc.	Connection unclear.
+17	draw	G23.1 G24.3 G25.3	650	1830	923	1989	0	High paired top.	Grouping provisional.
+17	draw	G23.2 G25.4	919	1819	1128	1986	0	Long horizontal and tall shaft.	Grouping provisional.
+17	draw	G28.1	350	2133	437	2220	0	Descending shaft.	Grouping provisional.
+17	draw	G29.1 G31.1	1189	1853	1386	1985	0	High paired crossing.	Grouping provisional.
+17	draw	G30.1 G30.2 G31.4	1930	1880	2080	1980	0	Two raised marks above row end.	Grouping provisional.
+17	draw	M6 G36.1 G36.2	333	2217	667	2429	0	High arch spans two spaced runs.	Internal gap retained inside joint crop.
+17	draw	G36.6	920	2318	1059	2455	0	Tall loop.	Grouping provisional.
+17	draw	G38.2 G38.3	500	2523	787	2610	0	Near touching baseline curves.	Grouping provisional.
+17	draw	G43.1 G43.2 G44.3	1498	2352	1667	2477	0	Raised arc plus paired upright.	Grouping provisional.
+17	draw	G48.2 G48.3	1378	2760	1486	2812	0	Short adjacent curves.	Faint first curve.
+17	draw	G50.1 G50.2	1190	2889	1346	2963	0	Pale start and adjacent curves.	Grouping provisional.
+18	draw	M1 G1.1 G1.2 M2	473	325	881	566	0	Long high bar crosses two runs.	Flower touches right end, spacing unresolved.
+18	draw	G2.1 G3.1	497	569	733	660	0	Raised curl and paired loops.	Grouping provisional.
+18	draw	G3.2 G21.1	731	590	845	667	0	Same curl and angled end twice.	Flower nearby.
+18	draw	G4.2 G22.1	672	688	827	758	0	Same terminal loop twice.	Grouping provisional.
+18	draw	G5.2 G23.1	702	753	840	837	0	Same final curves twice.	Grouping provisional.
+18	exclude	G5.3	894	787	920	826	0	Leaf point.	No clear writing.
+18	draw	G6.2 G24.1	639	820	915	908	0	Overlap at loop and slants.	Grouping provisional.
+18	draw	G7.2 G26.1	706	899	911	991	0	Same crossed pair and curves.	Grouping provisional.
+18	draw	G8.1 G8.2	505	990	616	1088	0	Raised arc and curves.	Grouping provisional.
+18	draw	G8.3 G28.1	654	980	847	1085	0	Looped stem and shared ending.	Grouping provisional.
+18	exclude	G8.4	872	1034	908	1078	0	Leaf point.	No clear writing.
+18	draw	G9.1 G29.1 G30.1	520	1065	931	1176	0	Paired stems with repeated end.	Grouping provisional.
+18	draw	G10.1 M7 G10.2	510	1189	698	1270	0	Faint lead-in to darker curves.	Pale.
+18	draw	G10.3 G33.1	722	1183	916	1276	0	Overlap at return and bar.	Grouping provisional.
+18	draw	G11.1 G11.2 G11.3 G35.1	510	1286	848	1370	0	Pale opening curl and shared ending.	Grouping provisional.
+18	draw	G12.1	510	1370	763	1450	0	Leftward extension.	Grouping provisional.
+18	draw	G13.1 G17.1 G18.7	1802	369	2073	539	0	Extended shaft and loop.	Grouping provisional.
+18	draw	G14.1 G16.1 G18.6	1531	402	1806	543	0	Crossed top over slants.	Grouping provisional.
+18	draw	G15.1 G18.3 G18.4	1216	412	1375	551	0	High loops above small round and adjacent shaft.	Grouping provisional.
+18	draw	G19.1 G21.3 M3	1169	546	1438	658	0	Raised arc over flower and curves.	Petals overlap.
+18	draw	G20.1 G20.2 G21.7	1907	523	2117	632	0	Paired top and return.	Grouping provisional.
+18	draw	G20.3 G21.8	2132	525	2248	628	0	Dark top over stem.	Grouping provisional.
+18	draw	G27.1	1497	870	1702	965	0	Pale descending opening and upright.	Grouping provisional.
+18	draw	G27.3 G27.4	1881	847	2064	948	0	Top projects above adjoining shaft.	Grouping provisional.
+18	draw	G28.2 G28.3	1392	1000	1519	1067	0	Loop and adjacent curves.	Grouping provisional.
+18	draw	G28.5	1699	940	1900	1050	0	Dark crossed stem.	Grouping provisional.
+18	draw	G28.6 G28.7	1927	923	2212	1033	0	Tall pair joins slants.	Grouping provisional.
+18	draw	G34.1 G35.5 G35.6	1803	1184	2017	1316	0	Crossed shaft and following curves.	Grouping provisional.
+18	draw	G34.2 G35.7	2010	1150	2315	1299	0	High double crossing.	Grouping provisional.
+18	draw	G36.1 G37.1 G38.1	478	2510	701	2705	0	Long double stroke and upright.	Grouping provisional.
+18	draw	G39.3	745	2698	997	2803	0	High paired top.	Grouping provisional.
+18	draw	G40.3	904	2780	1158	2899	0	Loop above upright.	Grouping provisional.
+18	draw	G43.1 G45.5	1041	3055	1134	3147	0	Top return.	Grouping provisional.
+18	draw	G44.1 G45.1	562	3055	706	3146	0	Loop begins high.	Grouping provisional.
+18	draw	G46.1 G48.4	2140	2540	2308	2656	0	Slanted dash above slants.	Possibly separate.
+18	draw	G47.1 G48.2	1681	2555	1964	2680	0	Paired loops.	Grouping provisional.
+18	draw	G49.1	1254	2653	1454	2720	0	Angular end after curves.	Grouping provisional.
+18	draw	G50.1 G51.1	1258	2711	1521	2811	0	End return.	Grouping provisional.
+18	draw	G50.2 G50.3 G51.2	1554	2666	1766	2795	0	Paired loops and faint stroke.	Grouping provisional.
+18	draw	G50.4 G51.4	2074	2645	2303	2775	0	High crossed stem.	Grouping provisional.
+18	draw	G52.1 G53.4	1707	2774	1901	2893	0	Paired high top.	Grouping provisional.
+18	draw	G52.2 G53.5	1893	2775	2081	2888	0	Dark upper loop.	Grouping provisional.
+18	draw	G55.1 G56.7	2140	2949	2331	3051	0	Raised return.	Grouping provisional.
+18	draw	G56.2	1300	2960	1376	3054	0	Paired top and shafts.	Grouping provisional.
+19	draw	G1.1 G3.1	434	470	613	596	0	Tall beginning.	Grouping provisional.
+19	draw	G2.1 G3.3	801	500	1162	611	0	Paired top.	Grouping provisional.
+19	draw	G5.1	439	667	608	768	0	Broad crossed opening.	Grouping provisional.
+19	draw	G5.2	623	663	752	764	0	Paired top.	Grouping provisional.
+19	draw	G6.1 G7.6	1427	743	1670	855	0	Raised arc.	Grouping provisional.
+19	draw	G8.5 G15.1 G15.2	1063	856	1304	938	0	Two narrow duplicates of lower edge.	Grouping provisional.
+19	draw	G8.6 G15.3	1314	864	1441	938	0	Repeated lower edge.	Grouping provisional.
+19	draw	G8.7 G15.4	1459	862	1657	942	0	Repeated lower edge.	Grouping provisional.
+19	draw	G9.1 G10.2	2162	494	2298	628	0	Paired top.	Grouping provisional.
+19	draw	G17.1 G18.2	444	923	680	1064	0	Tall opening.	Grouping provisional.
+19	draw	G17.2 G18.3	711	945	985	1061	0	Tall crossed stem.	Grouping provisional.
+19	draw	G17.3 G17.4 G18.4	994	947	1177	1068	0	High shaft and end curl.	Grouping provisional.
+19	draw	G16.1 G18.5	1223	937	1488	1077	0	High shaft.	Grouping provisional.
+19	exclude	G20.6	1612	1168	1666	1231	0	Flower spike tip.	Writing farther right.
+19	draw	G22.1	669	1292	882	1379	0	High paired top.	Grouping provisional.
+19	draw	G22.3	1156	1285	1328	1382	0	High paired top.	Grouping provisional.
+19	draw	G23.1 G24.1	1988	941	2178	1046	0	Raised hook.	Grouping provisional.
+19	draw	G26.1 M3	1941	1110	2330	1197	0	Repeated leading curl and crossed shaft.	Grouping provisional.
+19	draw	-	530	3094	600	3125	0	Isolated short broken dark dash below leaf.	Possibly incidental.
+20	draw	G1.1 G6.1	575	455	768	627	0	Long high stroke continues into shaft.	Grouping provisional.
+20	draw	G4.1 G6.2	800	515	995	631	0	Double loop.	Grouping provisional.
+20	draw	G4.2 G6.3	1017	486	1217	623	0	Double loop.	Grouping provisional.
+20	draw	G3.1 G3.2 G6.5	1386	486	1688	617	0	Two paired tops.	Grouping provisional.
+20	draw	G3.3 G6.6 G5.1 G12.1	1704	480	1876	613	0	Tall opening to angled foot.	Separate short run after visible gap.
+20	draw	G3.3 G6.6 G5.1 G12.1	1925	514	2056	588	0	Bar under raised curl, round and angle counted twice.	Grouping provisional.
+20	draw	G2.1 G5.2	2071	463	2232	586	0	Loop over crossed stem.	Grouping provisional.
+20	draw	G7.7 G13.1	2015	569	2121	657	0	Duplicated baseline next to petal.	Grouping provisional.
+20	draw	G8.1 G9.1	565	686	749	796	0	Long descending sweep.	Grouping provisional.
+20	draw	G14.1	2070	649	2212	724	0	Round and small curves beyond petal.	Tip of flower at old left edge.
+20	draw	G15.1 G17.3 G25.1	1377	800	1628	941	0	Crossed stem and repeated end strip.	Grouping provisional.
+20	draw	G11.1 G15.2 G17.4 G25.2	1619	801	1797	941	0	Tall loops and repeated lower edge.	Leaf crosses.
+20	draw	G16.1 G16.2 G17.1	578	822	831	948	0	High stem and return.	Grouping provisional.
+20	draw	G16.3 G16.4 G17.2	844	855	1340	956	0	Paired shafts, raised curl and crossed stem.	Internal spacing uncertain.
+20	draw	G11.2 G27.1	1995	805	2136	903	0	Bar and curves before high loops.	Grouping provisional.
+20	draw	G11.3 G11.4 G27.2	2147	816	2310	899	0	Two repeated tops.	Grouping provisional.
+20	exclude	G30.1	2242	3658	2285	3692	0	Small speck at lower fold.	No clear strokes.
+21	exclude	M5	27	849	70	883	0	Hook beyond gutter repeats scan 20 right margin.	Facing leaf.
+21	draw	G1.1 M3 M4 G5.1	356	363	821	567	0	Tall beginning and long stroke with two tips.	Grouping provisional.
+21	draw	G2.1 G5.5	1248	400	1473	544	0	High paired top and left tip.	Grouping provisional.
+21	draw	G4.1 G5.6	1494	427	1708	543	0	Paired top.	Grouping provisional.
+21	draw	G3.1 G3.2 G4.2 G5.7	1717	384	1976	535	0	Two high loops and horizontal extension.	Grouping provisional.
+21	draw	G9.1 G15.1 G15.2	421	786	611	872	0	Repeated lower strip.	Grouping provisional.
+21	draw	G9.2 G15.3 G15.4	637	782	878	867	0	Repeated lower strip.	Grouping provisional.
+21	draw	G9.3 G15.5 G15.6	900	796	1020	869	0	Repeated lower strip.	Grouping provisional.
+21	draw	G9.4 G15.7	1036	781	1172	863	0	Repeated lower strip.	Grouping provisional.
+21	draw	G10.1 G16.2	641	859	802	960	0	High loops.	Grouping provisional.
+21	draw	G12.1 G16.3	824	874	953	964	0	Raised curl.	Grouping provisional.
+21	draw	G12.2 G16.4	974	857	1186	958	0	High loops.	Grouping provisional.
+21	draw	G11.1 G13.1 G16.5	1202	855	1534	959	0	High loops and repeated end.	Grouping provisional.
+21	draw	G13.2 G26.1	1570	876	1667	959	0	Raised hook.	Grouping provisional.
+21	draw	G13.3 G26.2	1662	857	1828	949	0	Paired loops.	Grouping provisional.
+21	draw	G14.1 G25.1 G26.3	1833	847	1930	947	0	Three boxes over short run.	Grouping provisional.
+21	draw	G20.1 G21.1	436	1193	680	1299	0	Raised curl.	Grouping provisional.
+21	draw	G20.2 G21.2	699	1168	856	1280	0	Paired top.	Grouping provisional.
+21	draw	G21.3	884	1161	1031	1278	0	Crossed upright.	Grouping provisional.
+21	draw	G21.4	1058	1165	1268	1275	0	High loops.	Grouping provisional.
+21	draw	G22.3 G23.1	1047	1281	1455	1363	0	Tail descends toward leaf.	Leaf itself below.
+21	draw	G24.3	857	1368	1083	1475	0	Descending first shaft.	Grouping provisional.
+21	draw	G24.4	1090	1366	1314	1475	0	Descending first shaft.	Grouping provisional.
+21	draw	-	1851	1024	1967	1094	0	Loop, small curve and return above petal.	Tip touches blue paint.
+22	draw	G1.1 M1 G3.1	912	409	1269	576	0	Extended double bar with hook and descending shaft.	Grouping provisional.
+22	draw	G2.1 G3.3	1465	457	1670	572	0	Paired loops.	Grouping provisional.
+22	draw	G3.2	1321	481	1461	571	0	Raised hook.	Grouping provisional.
+22	draw	G3.4	1697	472	1846	575	0	Paired loops.	Grouping provisional.
+22	draw	G3.6	2027	486	2225	587	0	Paired loops and return.	Grouping provisional.
+22	draw	G3.7	2237	497	2424	594	0	Paired loops.	Grouping provisional.
+22	draw	G4.3	1247	562	1393	670	0	Crossed pair ends at descending curve.	Internal gap wider than nearby intervals.
+22	draw	G4.3	1401	558	1618	655	0	Short bar then high crossed pair.	Gap provisional.
+22	draw	G4.5	1850	565	2000	663	0	Paired loops.	Grouping provisional.
+22	draw	G4.7	2257	580	2386	694	0	Crossed shaft and tail.	Grouping provisional.
+22	draw	G7.5	1986	695	2228	804	0	High paired loops and hook.	Grouping provisional.
+22	draw	G6.1 G7.6	2245	700	2402	805	0	High paired loops.	Grouping provisional.
+22	draw	G8.7	2240	821	2549	915	0	Two descending shafts.	Grouping provisional.
+22	draw	G9.5	1764	876	2013	1008	0	High loops and descending shaft.	Grouping provisional.
+22	draw	G10.3	1299	966	1591	1066	0	High paired loops.	Grouping provisional.
+23	draw	G2.1 G5.1	412	416	595	546	0	Paired top.	Grouping provisional.
+23	draw	G3.1 G5.3	800	403	942	568	0	High double crossing.	Grouping provisional.
+23	draw	G1.1 G5.4	978	390	1264	569	0	Long double bar and extended shaft.	Grouping provisional.
+23	draw	G3.2 G5.5	1287	429	1430	558	0	High crossed stem.	Grouping provisional.
+23	draw	G3.3 G5.6	1449	459	1574	562	0	Raised hook.	Grouping provisional.
+23	draw	G3.4 G5.7	1567	448	1804	558	0	High paired top.	Grouping provisional.
+23	draw	G4.1 G5.8	1819	435	2034	544	0	High paired top.	Grouping provisional.
+23	draw	G6.1 M3	380	549	667	623	0	Long return at left.	Grouping provisional.
+23	draw	G6.3	920	544	1041	645	0	Paired top and hook.	Grouping provisional.
+23	draw	G6.5	1229	557	1421	649	0	Paired top.	Grouping provisional.
+23	draw	G6.6	1458	555	1695	682	0	Two sets of high loops.	Grouping provisional.
+23	draw	G7.5	1009	637	1192	744	0	High loops and tails.	Grouping provisional.
+23	draw	G8.6 G10.4	1097	709	1258	854	0	High shaft above baseline.	Grouping provisional.
+23	draw	G9.1 G10.6	1457	742	1584	847	0	Crossed top.	Grouping provisional.
+23	draw	G10.1 M4	434	774	617	867	0	Tall paired start to angled end.	Gap before next run.
+23	draw	G10.1 M4	629	782	764	861	0	Repeated final bar and curves.	Grouping provisional.
+23	draw	G11.2 G11.3 G11.4	592	854	724	964	0	Loop and adjacent curved bodies.	Narrow spacing.
+23	exclude	G12.5	1299	913	1340	977	0	Blank discoloured ground beneath return.	No distinct stroke.
+24	draw	G1.1 G3.1	818	1935	1121	2094	0	Tall paired opening.	Grouping provisional.
+24	draw	G3.2	1156	1981	1356	2109	0	High crossing.	Grouping provisional.
+24	draw	G2.1 G3.3	1378	1993	1615	2109	0	Raised arc.	Grouping provisional.
+24	draw	G3.4	1637	2019	1801	2112	0	Paired top.	Grouping provisional.
+24	draw	G4.3	1062	2086	1247	2180	0	Paired top.	Grouping provisional.
+24	draw	G4.4	1280	2095	1482	2188	0	Crossed pair.	Grouping provisional.
+24	draw	G5.4	1322	2174	1464	2267	0	Tall loop.	Grouping provisional.
+24	draw	G6.3	1353	2270	1539	2352	0	Tall loop.	Grouping provisional.
+24	draw	G7.3	1300	2341	1430	2432	0	Tall loop.	Grouping provisional.
+24	draw	G8.1 M2	790	2427	1032	2497	0	Leftward low sweep.	Grouping provisional.
+24	draw	G8.2	1090	2406	1247	2508	0	Tall loop.	Grouping provisional.
+24	draw	G8.4	1409	2423	1577	2521	0	Crossed loop.	Grouping provisional.
+24	exclude	G9.1	1986	1945	2028	1989	0	Red plant stem.	No writing here.
+24	draw	G10.1 G11.1	1988	1982	2148	2088	0	Hook above short bar.	Grouping provisional.
+24	draw	G11.2	2155	1967	2500	2068	0	High crossed stem.	Grouping provisional.
+24	draw	G14.3 G14.4	2342	2224	2475	2309	0	Uprights adjacent to slants and return.	Grouping provisional.

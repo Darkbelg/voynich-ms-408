@@ -1,0 +1,8 @@
+Inspect only your indicated colour panels. Each is a four-column array read left to right then top to bottom. Ignore empty white cells. Each tile is a horizontal detail of the ordinary Yale scan enlarged 2.1 times. Height and left extent deliberately hide neighbouring ink. No prior studies or other files.
+
+From the left, usually within a few pixels of the tile edge, look for a short succession of low right-opening curves, ending before a different shape such as a loop with a small bowl or falling tail. A curve can look more like a shallow scoop or a small c. It may have a line above it. Count distinct low bodies regardless of any line across the tops. Do not count the tip of an upright at the extreme left or the rounded body belonging to the next descending form. If a body is visibly cut off or you cannot decide, state that. Describe visible curves first and keep alternatives. Do not infer word breaks or the number of characters. Do not assume a particular number of curves.
+
+Save a UTF-8 TSV in your own file with exactly these tab-separated fields:
+panel tile observation count alternative bar
+
+Use 1-based numeric panel and tile numbers, counting tiles 1 to 20 within each panel. Use a brief description of the visible ink, an integer for the most likely number of low curves or ? if genuinely open, another integer for an alternative if warranted or - for none, and yes/no/? for whether any one stroke joins the tops of at least two of these curves. A raised mark over a bridge still counts as a bridge. Retain uncertainty when faint or cropped. No need for progress updates until done.

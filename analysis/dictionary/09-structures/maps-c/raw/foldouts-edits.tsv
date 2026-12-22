@@ -1,0 +1,58 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+180	exclude	G62.1	5877	903	5910	936	0	Narrow end of a painted root with a continuous contour leading upward.	Exclude the illustration tip only. Writing runs close below.
+180	exclude	G70.1	5525	1615	5570	1646	0	Narrow end of a painted root with a continuous contour leading upward.	Exclude the illustration tip only. Writing runs close below.
+180	exclude	G71.1	6467	1615	6509	1652	0	Narrow end of a painted root with a continuous contour leading upward.	Exclude the illustration tip only. Writing runs close below.
+180	exclude	G74.4	6465	1667	6533	1730	0	Narrow end of a painted root with a continuous contour leading upward.	Exclude the illustration tip only. Writing runs close below.
+180	exclude	G74.6	7098	1688	7198	1751	0	Narrow end of a painted root with a continuous contour leading upward.	Exclude the illustration tip only. Writing runs close below.
+180	exclude	G69.1	5698	1299	6043	1362	0	Contour of a coloured plant or its branching stems just below the last row.	Neighbouring letter-like marks retained in the row above.
+180	exclude	G69.2	6212	1310	6385	1373	0	Contour of a coloured plant or its branching stems just below the last row.	Neighbouring letter-like marks retained in the row above.
+180	exclude	G69.3	6527	1317	6639	1379	0	Contour of a coloured plant or its branching stems just below the last row.	Neighbouring letter-like marks retained in the row above.
+180	exclude	G69.4	6659	1321	6889	1379	0	Contour of a coloured plant or its branching stems just below the last row.	Neighbouring letter-like marks retained in the row above.
+180	exclude	G74.5	6887	1672	6923	1735	0	Parchment above the row, no distinct cluster.	Raised hooks lie to the left.
+180	exclude	G74.8	7294	1693	7333	1751	0	Parchment above the row, no distinct cluster.	Raised hooks lie to the left.
+180	exclude	G79.9	7192	2025	7254	2088	0	Fold shadow or bare ground in the gap between blocks.	No separate row discernible. Retain the flanking rows.
+180	exclude	G79.10	7273	2030	7380	2093	0	Fold shadow or bare ground in the gap between blocks.	No separate row discernible. Retain the flanking rows.
+180	exclude	G82.1	7338	2054	7468	2117	0	Fold shadow or bare ground in the gap between blocks.	No separate row discernible. Retain the flanking rows.
+180	exclude	G83.1	7112	2108	7420	2171	0	Fold shadow or bare ground in the gap between blocks.	No separate row discernible. Retain the flanking rows.
+180	exclude	G85.3	7073	2151	7139	2214	0	Fold shadow or bare ground in the gap between blocks.	No separate row discernible. Retain the flanking rows.
+180	draw	G63.1 G64.4	6018	914	6167	1059	0	Upright descends from a curved return through a left hook to the low run.	Access crop only. Internal spacing open.
+180	draw	G63.2 G64.5	6189	932	6303	1050	0	Tall forked strokes cross high above the two lower curves.	Access crop only. Internal spacing open.
+180	draw	G64.6	6309	979	6437	1050	0	Low series with a high bent terminal above its right end.	Access crop only. Internal spacing open.
+180	draw	G64.7	6471	942	6670	1064	0	Raised loop, left arm and descending stem meet the low forms.	Access crop only. Internal spacing open.
+180	draw	G68.4	6225	1237	6405	1348	0	Small low oval and two high joined uprights omitted to left of surviving low curves.	Upper return near row above. Tail approaches leaf.
+180	draw	G72.1 G73.1 G75.1	5548	1634	5722	1777	0	Pair of long verticals with a high loop and raised terminal curve at right.	Access crop only. Internal spacing open.
+180	draw	G74.1 G75.4 G75.5	6001	1676	6137	1788	0	Tall arch spans the interval between two low parts.	Access crop only. Internal spacing open.
+180	draw	G74.2 G75.6	6150	1695	6307	1790	0	Raised short curve above a series of low bowls.	Detached mark included spatially, affiliation open.
+180	draw	G74.3 G75.7	6333	1675	6551	1794	0	High crossbar on two uprights above the low run.	Red root touches the interval at right.
+180	draw	G75.9	6791	1693	6969	1783	0	Detached raised curve above left pair of low cups.	Association open.
+180	draw	G74.7 G75.11	7207	1705	7319	1800	0	Intermittent curved stroke above low marks at the fold.	Faint interruption across fold.
+180	draw	G79.5 G81.1 G81.2	6247	1992	6444	2077	0	One row of low strokes and loop with tail. Lower boxes repeat its feet.	No independent row below.
+180	draw	G79.6 G81.3 G81.4 G81.5	6467	1993	6719	2068	0	Low series and raised curve ending in dark loop. Lower boxes repeat parts.	Ends close to preceding row.
+180	draw	G79.7 G81.6	6737	1993	6915	2079	0	Paired uprights and low forms, lower edge boxed twice.	Access crop only. Internal spacing open.
+180	draw	G79.8 G81.7	6934	1997	7141	2086	0	Single descending run with paired uprights and final tail, bottom boxed twice.	Top approaches row above.
+180	draw	G78.8	7091	1952	7368	2046	0	High dark return above low forms over the fold.	Faint right tail.
+180	draw	G80.1 G87.1	5528	2048	5932	2238	0	Row of small connected arches with two long verticals reaching the first low group below.	Could be a flourish. Span preserves both contacts without assigning a value.
+180	draw	G84.1 G87.2	5966	2119	6134	2242	0	Dark paired heads and stems reaching the line below.	Access crop only. Internal spacing open.
+180	draw	G84.2 G84.3 G87.3	6146	2143	6328	2241	0	Faint upturned stroke on left and raised hook on right of low slants.	Access crop only. Internal spacing open.
+180	draw	G84.4 G87.4	6381	2128	6621	2248	0	Crossed high upright pair above a line of low curves.	Access crop only. Internal spacing open.
+180	draw	G85.1 G87.5	6638	2160	6861	2265	0	Tall loop projecting from low forms.	Access crop only. Internal spacing open.
+180	draw	G85.2 G87.6	6899	2166	7118	2285	0	High crossed strokes above group left of gap.	Whitespace split only. Next group crosses the fold.
+180	draw	G86.1 G86.2 G87.6	7134	2163	7454	2298	0	Two high returns straddling a crease above low marks right of gap.	Internal gaps obscured by fold.
+178	draw	G47.8 G52.1	4411	2113	4638	2187	0	Low row with high hook and bold upright. Lower strip boxed twice.	Upper strokes close to row above.
+178	draw	G47.9 G52.2	4665	2116	4829	2180	0	Low series with a raised left curl and dark right hook, lower strip repeated.	Loop of next row below.
+178	draw	G47.16 G52.3	6017	2108	6121	2174	0	Two raised curved ends and slants, feet boxed twice.	Access crop only. Internal spacing open.
+178	draw	G47.17 G52.4 G52.5 G52.6	6159	2113	6318	2178	0	Small low series with dark raised end. Three narrow boxes repeat the base.	Access crop only. Internal spacing open.
+178	draw	G57.6	4240	2260	4418	2371	0	Low oval and upright pair returning high above low slants.	Access crop only. Internal spacing open.
+178	draw	G48.1 G53.2 G57.7	4434	2251	4662	2372	0	Looped head with cross stroke and long left stem continuous to the low line.	Access crop only. Internal spacing open.
+178	draw	G48.2 G57.8	4650	2176	4931	2363	0	Long thin upright from low row to broad high bar and loop, with faint lower sweep.	Could include ornament. High return comes close to line above.
+178	draw	G53.3 G53.4 G50.1 G57.9	4956	2231	5281	2372	0	Two sets of uprights, each with a high return and lower curves, across fold.	Second head was boxed twice. Keep interval open across worn area.
+178	draw	G50.2 G57.10	5328	2243	5504	2347	0	High paired uprights above rounded low marks.	Access crop only. Internal spacing open.
+178	draw	G50.3 G50.4 G57.11	5544	2242	5720	2332	0	Two raised hooks above small low curves and slants.	Access crop only. Internal spacing open.
+178	draw	G50.5 G50.6 G57.12	5736	2229	5914	2314	0	Detached dark drop above left and short hook above right.	Spatial association only.
+178	draw	G50.7 G50.8 G57.13	5948	2225	6108	2309	0	Two raised curls over a row of small curves.	Access crop only. Internal spacing open.
+178	draw	G50.9 G57.14	6149	2191	6339	2312	0	Tall uprights flank a short cross stroke reaching left.	Access crop only. Internal spacing open.
+178	draw	G49.1 G50.10 G57.15	6377	2169	6523	2309	0	High return with stem down to a long low bar and terminal curve.	Access crop only. Internal spacing open.
+178	draw	G49.2 G49.3 G49.4 G57.16	6573	2193	6800	2309	0	Tall narrow crossed pair on the left half, low series to right.	Third upper box over blank area. Fine descending mark meets next row.
+178	draw	G49.5 G51.1 G51.2 G51.3 G57.17 G57.18	6811	2185	7184	2304	0	High fork with left arm over the interval between two low runs, then dark loop near right edge.	Combined viewing window only. Affiliation of the high fork is uncertain.
+178	draw	G60.24	6910	2337	7178	2430	0	Two tall uprights at the far right extend beyond the low run.	Nearby flower below, preceding hook above.
+178	exclude	G59.1	6896	2409	6967	2472	0	Blue flower and rounded lobes below the final row.	No separate writing below this run.

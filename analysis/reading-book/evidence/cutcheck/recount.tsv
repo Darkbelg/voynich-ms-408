@@ -1,0 +1,13 @@
+variants	sample	n	scans	known	product	pair	product_better	pair_better	shared_halves
+0	all_positions	1421	25	781	850.1257	1256.3333	145	514	915
+0	two_known_all_positions	153	21	152	143.0	141.0	4	1	20
+0	two_known_dictionary_only	153	21	152	143.0	141.0	4	1	20
+0	published	152	21	152	143.0	141.0	4	1	20
+0	same_pair	19	9	3	9.5833	9.0833	3	2	1
+0	same_pair_known	2	2	2	2.0	1.0	2	0	0
+1	all_positions	1421	25	757	831.3825	1256.3333	147	536	915
+1	two_known_all_positions	118	20	118	110.0	108.0	4	1	11
+1	two_known_dictionary_only	118	20	118	110.0	108.0	4	1	11
+1	published	118	20	118	110.0	108.0	4	1	11
+1	same_pair	19	9	3	10.0833	9.0833	3	1	1
+1	same_pair_known	2	2	2	2.0	1.0	2	0	0

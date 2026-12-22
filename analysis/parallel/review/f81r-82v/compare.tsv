@@ -1,0 +1,133 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+147	14700107	147001034	target	?	[G87]	[G87]	tentative match	-
+147	14700107	147001035	target	?	[G54]	[G54]	tentative match	-
+147	14700107	147001036	target	?	[G75]	G75	tentative match	-
+147	14700407	147004023	target	?	G54	G54	firm match	-
+147	14700508	147005023	target	?	G63	G63	firm match	-
+147	14700508	147005025	target	?	[G8]	G8	tentative match	-
+147	14700508	147005026	target	?	[G9]	[G9]	tentative match	-
+147	14700508	147005027	target	?	[G9]	[G9]	tentative match	-
+147	14700603	147006006	target	?	[G296]	[G296]	tentative match	-
+147	14700603	147006008	target	?	[G296]	G296	tentative match	-
+147	14700603	147006009	target	?	[G63]	[G63]	tentative match	-
+147	14700605	147006015	target	?	G5	G5	firm match	-
+147	14700605	147006016	control	G87	G87	G87	firm match	1
+147	14700605	147006017	target	?	[G63]	G63	tentative match	-
+147	14700607	147006025	target	?	G87+[G54]	G87+G54	tentative match	-
+147	14701405	147014024	control	G87	G57	G57	firm match	0
+147	14701405	147014026	control	G296	G296	G296	firm match	1
+147	14701405	147014028	control	G64	[G64]	[G64]	tentative match	1
+147	14701405	147014029	target	?	[G75]	G75	tentative match	-
+147	14701606	147016030	control	G63	G63	G63	firm match	1
+147	14701606	147016032	target	?	G75	G75	firm match	-
+147	14701706	147017026	target	?	[G64]	[G64]	tentative match	-
+147	14701902	147019008	control	G296	G296	G296	firm match	1
+147	14701902	147019011	target	?	G75	G75	firm match	-
+147	14701905	147019026	target	?	G799	G799	firm match	-
+147	14702006	147020023	target	?	G63	G63	firm match	-
+147	14702007	147020027	target	?	[G54]	[G54]	tentative match	-
+147	14702107	147021033	target	?	[G54]	G54	tentative match	-
+147	14702304	147023011	target	?	[G63]	G63	tentative match	-
+147	14702304	147023012	target	?	?	?	both open	-
+147	14702304	147023013	target	?	G8	G8	firm match	-
+147	14702304	147023014	target	?	G8	G8	firm match	-
+147	14702304	147023015	target	?	G9	G9a	different	-
+147	14702504	147025011	target	?	G3	G3	firm match	-
+147	14702807	147028026	target	?	[G54]	[G54]	tentative match	-
+147	14703105	147031017	target	?	[G64]	[G64]	tentative match	-
+147	14703111	147031035	target	?	G63	G63	firm match	-
+148	14800206	148002025	control	G8	G8	[G8]	tentative match	1
+148	14800206	148002026	target	?	[G64]	[G9b]	different	-
+148	14800801	148008004	target	?	G54	G54	firm match	-
+148	14801011	148010043	target	?	G799	G799	firm match	-
+148	14801101	148011001	target	?	[G54]	[G54]	tentative match	-
+148	14801101	148011002	target	?	[G5]	[G5]	tentative match	-
+148	14801101	148011004	target	?	G75	G75	firm match	-
+148	14801105	148011019	target	?	[G75]	[G87]	different	-
+148	14801105	148011023	target	?	[G75]	[G75]	tentative match	-
+148	14801106	148011024	target	?	[G1]	[G1]	tentative match	-
+148	14801106	148011025	target	?	G296	G296	firm match	-
+148	14801106	148011027	target	?	[G75]	[G75]	tentative match	-
+148	14801107	148011028	target	?	[G87]	[G87]	tentative match	-
+148	14801107	148011029	target	?	G3	G3	firm match	-
+148	14801107	148011030	target	?	?	[G75]	different	-
+148	14801107	148011031	target	?	[G75]	[G75]	tentative match	-
+148	14801107	148011032	target	?	[G54]	[G54]	tentative match	-
+148	14801107	148011033	target	?	[G54]	[G54]	tentative match	-
+148	14801108	148011036	target	?	[G87]	[G87]	tentative match	-
+148	14801108	148011039	target	?	G75	G75	firm match	-
+148	14801201	148012001	target	?	?	[G1]	different	-
+148	14801302	148013006	target	?	G64	G64	firm match	-
+148	14801303	148013011	target	?	G3	G3	firm match	-
+148	14801303	148013012	control	G296	G296	G296	firm match	1
+148	14801303	148013013	target	?	[G64]	[G64]	tentative match	-
+148	14801401	148014001	target	?	G64	G64	firm match	-
+148	14801403	148014012	target	?	[G5]	[G5]	tentative match	-
+148	14801407	148014032	target	?	G3	G3	firm match	-
+148	14801407	148014033	control	G296	G296	G296	firm match	1
+148	14801501	148015001	target	?	G1+G87	G1	different	-
+148	14801501	148015005	target	?	G54	G54	firm match	-
+148	14801502	148015008	target	?	G64	[G64]	tentative match	-
+148	14801502	148015009	target	?	G75	G75	firm match	-
+148	14801603	148016009	target	?	[G87]	[G87]	tentative match	-
+148	14801603	148016012	target	?	G64	G64	firm match	-
+148	14801603	148016013	target	?	G75	G75	firm match	-
+148	14801606	148016020	target	?	G64	[G64]	tentative match	-
+148	14801607	148016022	target	?	G54	G54	firm match	-
+148	14801701	148017004	target	?	[G2]	[G2]	tentative match	-
+148	14801701	148017005	target	?	[G2]	[G2]	tentative match	-
+148	14801702	148017008	target	?	[G2]	G2	tentative match	-
+148	14801702	148017009	control	G296	G296	G296	firm match	1
+148	14801702	148017010	control	G64	G64	G64	firm match	1
+148	14801801	148018005	target	?	G64	G64	firm match	-
+148	14801801	148018006	target	?	G75	G75	firm match	-
+148	14801802	148018007	target	?	[G2]	[G2]	tentative match	-
+148	14801802	148018009	target	?	G75	G75	firm match	-
+148	14801804	148018012	target	?	G2	G2	firm match	-
+148	14801804	148018013	control	G296	G296	[G296]	tentative match	1
+148	14801804	148018015	target	?	[G75]	G75	tentative match	-
+148	14801901	148019005	target	?	[G296]+[G296]	[G2]	different	-
+148	14801901	148019006	target	?	G75	G75	firm match	-
+148	14802003	148020011	control	G2	G2	G2	firm match	1
+148	14802003	148020013	target	?	[G64]	G64	tentative match	-
+148	14802004	148020019	target	?	G64	G64	firm match	-
+148	14802004	148020020	control	G75	G75	G75	firm match	1
+148	14802005	148020024	target	?	G3	G3	firm match	-
+148	14802005	148020025	target	?	G75	G75	firm match	-
+148	14802101	148021001	target	?	G54	G54	firm match	-
+148	14802101	148021003	target	?	G87	G87	firm match	-
+148	14802103	148021012	target	?	G64	[G64]	tentative match	-
+148	14802103	148021013	control	G75	G75	G75	firm match	1
+148	14802104	148021015	control	G5	G5	G5	firm match	1
+148	14802104	148021017	target	?	G64	G64	firm match	-
+148	14802202	148022007	target	?	[G87]	G87	tentative match	-
+148	14802202	148022008	target	?	G54	G54	firm match	-
+148	14802204	148022016	target	?	[G75]	[G75]	tentative match	-
+148	14802305	148023016	target	?	[G5]	[G5]	tentative match	-
+148	14802305	148023018	control	G64	G64	G64	firm match	1
+148	14802406	148024028	target	?	G64	G64	firm match	-
+148	14802501	148025001	target	?	[G87]	[G87]	tentative match	-
+148	14802501	148025002	target	?	G5	G5	firm match	-
+148	14802501	148025003	control	G296	G296	G296	firm match	1
+148	14802501	148025004	target	?	G64	G64	firm match	-
+148	14802501	148025005	target	?	[G75]	G75	tentative match	-
+148	14802510	148025038	target	?	[G64]	[G64]	tentative match	-
+148	14802601	148026001	target	?	?	?	both open	-
+148	14802601	148026002	target	?	[G87]	[G87]	tentative match	-
+148	14802601	148026003	target	?	[G54]	?	different	-
+148	14802602	148026004	target	?	[G2]	G2	tentative match	-
+148	14802602	148026007	control	G87	G87	G87	firm match	1
+148	14802602	148026008	control	G54	G54	G54	firm match	1
+148	14802706	148027026	target	?	[G5]	[G5]	tentative match	-
+148	14802801	148028001	target	?	[G296]	[G87]	different	-
+149	14900101	149001002	target	?	[G64]	G64	tentative match	-
+149	14910601	149106001	control	G64	G64	G64	firm match	1
+149	14910601	149106004	target	?	G57	G57	firm match	-
+149	14911301	149113005	target	?	[G87]	G87	tentative match	-
+149	14990301	149903001	target	?	?	[G2]	different	-
+149	14990301	149903002	target	?	?	[G296]	different	-
+149	14990401	149904001	target	?	[G2]	[G2]	tentative match	-
+149	14990401	149904002	target	?	[G296]	[G296]	tentative match	-
+150	15001210	150012038	target	?	[G2]	[G2]	tentative match	-
+150	15002607	150026027	control	G2	G2	G2	firm match	1
+150	15002607	150026029	target	?	[G63]	?	different	-

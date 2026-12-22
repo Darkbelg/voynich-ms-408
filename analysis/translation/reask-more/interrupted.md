@@ -1,0 +1,3 @@
+# The intervening group on f69r
+
+Exploratory. The six-position prefix search found one other exact marked opening at 125002003. The expected four-cup group comes one place too late. Its predecessor has another marked opening, a tall pair, a cup, a second bridge and a descending pocket. I have seen the whole row. Does the proposed middle precede a **single intervening group** and a repetition of the left frame, with one more cup in the repeated frame? Take all complete sequences on a single ordinary row, exact middle first, identical surrounding single-bar frame from the first study, both break settings. Compare positive, equal and reverse changes for other middles. Exclude 125, 196 and 199. Check a single intervening group before the middle as a control.

@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · Current sign dictionary</title>
+<style>
+/*FORMS*/
+:root{color-scheme:light;--text:#183a39;--paper:#f7f6f1;--line:#d5dbd2;--muted:#516462;--teal:#086554;--rust:#9c441b}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1440px,93%);font:16px/1.5 system-ui,sans-serif;background:var(--paper);color:var(--text);padding:24px 0}
+a{color:var(--teal);text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:normal;font-family:Georgia,serif;line-height:1.1}
+h1{font-size:clamp(34px,4.1vw,60px);letter-spacing:-.03em;margin:11px 0}
+h2{font-size:clamp(28px,2.4vw,36px)}h3{font-size:1.07rem}
+header{margin-bottom:20px}header p{max-width:81ch;font-size:1.04rem}
+.eyebrow{font-weight:700;letter-spacing:.13em;font-size:12px;color:var(--teal)}
+.flex,nav,.line,.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.line,nav{justify-content:space-between}
+input,button,select{color:inherit;font:inherit;border:1px solid var(--line);background:#fff;cursor:pointer;border-radius:6px;padding:7px 12px}
+input{cursor:text;max-width:100%}button:hover,select:hover{border-color:var(--teal);color:var(--teal)}
+:focus-visible{outline:3px solid #197966;outline-offset:3px}
+button:disabled{opacity:.42;cursor:default}
+button[aria-pressed=true],button.go{background:var(--text);color:white;border-color:var(--text)}
+nav{border-block:1px solid var(--line);padding:12px 0;margin-bottom:16px}
+.controls{gap:5px}.controls button{font-size:15px}
+.meta,small,footer{font-size:14px;color:var(--muted)}
+section{margin-bottom:26px}
+#overview{max-width:96ch;margin:12px 0 17px}
+#collection{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(204px,100%),1fr));gap:13px}
+.tile{display:flex;flex-direction:column;gap:10px;text-align:left;background:#fff;padding:13px;border:1px solid #dfe1da;border-radius:9px;min-width:0}
+.tile:hover{border-color:var(--teal);box-shadow:0 3px 12px #163c3410}
+.tile .line{width:100%;gap:3px}.tile .label{font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.tile .bottom{margin-top:auto;align-items:baseline}
+.tile .count{font-size:15px;font-weight:650}
+.rare{color:var(--rust);font-weight:600}
+.mark{font:normal 40px/1.2 "MS 408 Forms",system-ui,sans-serif;color:var(--teal)}
+header .mark{font-size:1.8em;vertical-align:middle}
+.art{width:100%;display:flex;align-items:center;justify-content:center;min-height:108px;background:#f5f3ed;border-radius:5px;overflow:hidden}
+.art svg{display:block;width:100%;height:118px}
+.tile .art svg{height:124px}
+.dialogtitle{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+dialog{background:var(--paper);color:var(--text);width:min(1050px,96%);max-width:96%;max-height:92dvh;border:0;border-radius:12px;padding:0}
+dialog::backdrop{background:#071d1bbb}
+.bar{position:sticky;z-index:2;top:0;padding:13px 20px;background:white;border-bottom:1px solid var(--line)}
+#inside{padding:20px;overflow-wrap:anywhere}
+#inside h2{margin-bottom:9px}
+.sample{background:white;border:1px solid #dfe1da;border-radius:9px;padding:14px;margin-top:12px}
+.views{display:grid;grid-template-columns:1fr 3fr;gap:14px;margin-bottom:12px;align-items:center}
+.views svg{display:block;width:100%;max-height:280px}.views .art svg{height:173px}
+.focus{stroke:#b0391b;stroke-width:1.3;fill:none}body.hidebox .focus{display:none}
+.symbols{display:inline-flex;flex-wrap:wrap;gap:4px;vertical-align:middle;align-items:center}
+.symbols>button,.symbols>span{min-width:26px;padding:4px;text-align:center;border:1px solid transparent;border-radius:4px}
+.symbols .mark{font-size:36px;color:inherit}
+.symbols button:hover{border-color:var(--teal)}.symbols .current{background:#fbdfbd;color:#823713}
+.sample p{margin-top:5px}.sample small{display:block}
+#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px;margin:16px 0}
+#stats>div{background:white;padding:13px 17px;border-radius:8px;border:1px solid var(--line)}
+#stats b{font:34px Georgia,serif;display:block;color:var(--teal)}
+#queries{padding:14px 0}.wordrow{background:white;padding:12px 15px;border-bottom:1px solid var(--line);display:grid;gap:9px;grid-template-columns:1.1fr 2fr 1fr;align-items:center}
+.wordrow small{display:block}.wordrow:first-child{border-radius:8px 8px 0 0}.wordrow:last-child{border-radius:0 0 8px 8px}
+details{border-block-start:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:600}
+details p{max-width:96ch;margin-top:8px}
+footer{padding:17px 0;border-top:1px solid var(--line)}
+@media(max-width:680px){
+ #collection{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .tile{padding:8px;gap:7px}.tile .art svg{height:95px}.tile .art{min-height:93px}
+ .tile .label{font-size:12px}.tile .count{font-size:14px}
+ .bar,#inside{padding:10px}.views{grid-template-columns:1fr}.views .art svg{height:106px}
+ .wordrow{grid-template-columns:1fr}.controls button,button,select{padding:6px 9px;font-size:14px}
+ .bar{position:static}.tile small{font-size:12px}
+}
+@media print{body{width:100%;padding:0}nav,button.go,footer{display:none}#collection{grid-template-columns:repeat(5,1fr)}.tile{break-inside:avoid}.tile .art svg{height:90px}}
+.ends,.largepair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:center}.ends{width:100%}.largepair{margin:16px auto;width:min(560px,100%)}.largepair .art{background:var(--paper)}.largepair .art svg{height:170px}.context svg{max-height:350px;width:100%;margin-bottom:10px}.sample .line{margin:5px 0}
+</style></head>
+<body>
+<header>
+<div class="eyebrow">BEINECKE MS 408 &nbsp; / &nbsp; VISUAL BOOK</div>
+<h1>Sign dictionary</h1>
+<p>These readings come from the <a href="../../../../parallel/index.html">visual book</a>. Each card pairs a form with a photograph. Counts include tentative readings. A level upper-left join leaves the tip unspecified.</p>
+<p><a href="../g7/index.html">Compare compact <span class="mark">△</span> and extended <span class="mark">◬</span> G7 arms</a> · <a href="current/locations.tsv">All readings</a> · <a href="../../../../font/index.html">Font and keyboard</a></p>
+</header>
+<nav aria-label="Inventory">
+<div class="controls" id="tabs">
+<button data-tab="single" aria-pressed="true">Signs</button>
+<button data-tab="combo" aria-pressed="false">Combinations</button>
+<button data-tab="spans" aria-pressed="false">High links · 11</button>
+<button data-tab="diagram" aria-pressed="false">Diagram marks · 27</button>
+<button data-tab="held" aria-pressed="false">Open readings</button>
+<button data-tab="words" aria-pressed="false">Run lookup</button>
+</div>
+<div class="flex">
+<select id="order" aria-label="Sort"><option value="key">Key order</option><option value="more">Most frequent</option><option value="less">Rarest first</option></select>
+</div></nav>
+<section id="shelf"><p id="overview"></p><div id="collection"></div></section>
+<section id="recount" hidden><h2>Which singletons have company?</h2>
+<p id="intro"></p><div id="stats"></div>
+<p id="test"></p>
+<div id="queries" class="line"><form class="flex" id="find"><select id="searchKind" aria-label="Look up by"><option value="word">Run</option><option value="ink">Ink</option></select><input id="number" placeholder="Number" aria-label="Run or ink number" inputmode="numeric" pattern="[0-9]+" required size="14"><button class="go">Look up</button></form>
+<div class="flex"><button id="sample">Original 50</button><button id="back">Previous</button><span id="page" class="meta"></span><button id="next">Next</button></div></div>
+<p id="heading" class="meta" aria-live="polite"></p><div id="results"></div></section>
+<details id="scope"><summary>Which locations count?</summary>
+<p id="coverage"></p>
+<p>One outline can have several ink numbers. One number may also contain several parts. Counts follow the book with G13 kept whole. The book can also show its arch, slants and return separately. High links and diagram features are included among open readings and have their own tabs.</p>
+</details>
+<details><summary>How to read the forms and counts</summary>
+<p>Brackets keep a connected form together. In G13 the dots count the arch, the recorded slants and the return. When no slant has its own guide, the whole form shows a question mark. Hover a form to see its ink number and any recorded variant.</p>
+<p>The comparison uses the original manuscript-leaf runs and gap judgments. It compares current group sequences and G13 guide counts, pooling tip and arm variants. It excludes held runs, open or tentative assignments, a separately saved variant, G13 without a separate slant, incomplete runs, diagram marks and runs under high links. Equal sequences can still hide differences in the ink.</p>
+<p>Counts refer to indexed observations. Small specimens follow the reading angle in the index. Context images retain the original orientation. The outline shows the selected location. Original pixels start at the upper left and exclude the right and bottom bounds. Examples use the existing cover and up to two other observations. One photograph may show part of another.</p>
+</details>
+<footer class="line"><span>Yale University Library · Ordinary colour photographs · MS 408 Forms</span>
+<div class="flex"><a href="current/key.tsv">Symbol key</a><a href="current/words.tsv">All runs</a><a href="current/held.tsv">All open readings</a><a href="../../corpus/sources.csv">Source manifest</a></div></footer>
+<dialog id="detail" aria-labelledby="name">
+<div class="line bar"><div class="controls"><button id="prevSign">← Previous</button><button id="nextSign">Next →</button></div><label><input id="box" type="checkbox" checked> Outline</label><button id="close">Close</button></div>
+<div id="inside"></div></dialog>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const {groups,aliases,variants,held,plates,words,sources,counts,sample,spans,features,revisions}=JSON.parse($('data').textContent)
+const bySymbol=new Map(groups.map(g=>[g.symbol,g]))
+const fmt=n=>n.toLocaleString('en-US')
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const totals=counts.inventory
+for(const [tab,combo] of [['single',false],['combo',true]]){
+ const button=document.querySelector('[data-tab='+tab+']')
+ button.textContent+=' · '+groups.filter(g=>g.combo===combo).length
+}
+$('coverage').textContent=fmt(totals.original)+' original locations include '+fmt(totals.outside)+' outside page outlines. After joins and splits the book has '+fmt(totals.form)+' assigned forms ('+fmt(totals.tentative)+' tentative), '+fmt(totals.open)+' open readings, '+fmt(totals.separate)+' set aside and '+fmt(totals.folio)+' folio digits.'
+const detail=$('detail')
+let tab='single',items=[],chosen,results=sample,at=0,query=null
+const specimens=held.map(n=>({name:'Unresolved ink',symbol:'?',examples:[n]}))
+const linksList=[176033001,...Object.keys(spans).map(Number).filter(n=>n!==176033001&&n!==18001001),18001001].map(n=>({name:'High link',symbol:'',examples:[n]}))
+const diagram=Object.entries(features).filter(([id])=>!spans[id]).map(([id,name])=>({name,symbol:'',examples:[+id]}))
+const groupLabel=g=>g.combo?'['+g.symbol+']':g.symbol
+function mark(token,id){
+ if(!token)return ''
+ // Keep editorial brackets, guide counts and uncertainty marks in the surrounding type.
+ const variant=variants[id]
+ const count=(token.match(/\./g)||[]).length-2
+ function draw(c){
+  if(!bySymbol.has(c))return esc(c)
+  let shape=c
+  if(variant && (variant.startsWith(c) || c==='△' && variant==='◬'))shape=variant
+  if(c==='◢' && count>=0 && count<=3)shape='?⚀⚁⚂'[count]
+  return '<span class="mark">'+esc(shape)+'</span>'
+ }
+ return '<span>'+Array.from(token,draw).join('')+'</span>'
+}
+function tokens(w,focus=0,active=false){
+ if(!w[2])return ''
+ const ids=w[3].split(' ').map(Number)
+ const details=w[13].split('|')
+ const parts=w[2].match(/(?:\[[^\]]+\]|.)~?/gu)
+ return '<span class="symbols">'+parts.map((p,j)=>{
+  const g=bySymbol.get(p[0]==='['?p[1]:p[0])
+  const h=ids[j]===focus?'current':''
+  const title='Ink '+ids[j]+(g?' · '+g.code:' · unresolved')+(details[j]==='-'?'':' · '+esc(details[j]))
+  return active&&g?'<button class="'+h+'" data-key="'+g.symbol+'" title="'+title+'">'+mark(p,ids[j])+'</button>':'<span class="'+h+'" title="'+title+'">'+mark(p,ids[j])+'</span>'
+ }).join('')+'</span>'
+}
+function photo(id,context=false,part=null){
+ const p=plates[id], [x,y,a,b]=part||p.source, [l,t,w,h]=p.frame
+ const cx=(x+a)/2,cy=(y+b)/2,angle=context?0:words[p.word][5],rad=angle*Math.PI/180
+ const rotated=(u,v)=>Math.abs(u*Math.cos(rad))+Math.abs(v*Math.sin(rad))+10
+ const rw=rotated(a-x,b-y),rh=rotated(b-y,a-x)
+ const bounds=context?[l,t,w,h]:[cx-rw/2,cy-rh/2,rw,rh]
+ return '<svg viewBox="'+bounds.join(' ')+'" role="img" aria-label="Ink '+id+'" style="overflow:hidden"><svg x="'+bounds[0]+'" y="'+bounds[1]+'" width="'+bounds[2]+'" height="'+bounds[3]+'" viewBox="'+bounds.join(' ')+'" overflow="hidden"><g transform="rotate('+(-angle)+' '+cx+' '+cy+')"><image x="'+l+'" y="'+t+'" width="'+w+'" height="'+h+'" href="data:image/webp;base64,'+p.image+'"/></g>'+
+ (context?(spans[id]?[spans[id].left,spans[id].right]:[p.source]).map(([l,t,r,d])=>'<rect class="focus" x="'+l+'" y="'+t+'" width="'+(r-l)+'" height="'+(d-t)+'"/>').join(''):'')+'</svg></svg>'
+}
+function draw(){
+ const isWord=tab==='words'
+ $('recount').hidden=!isWord
+ $('shelf').hidden=isWord
+ const special=['held','spans','diagram'].includes(tab)
+ $('order').hidden=special||isWord
+ for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(b.dataset.tab===tab))
+ if(isWord){renderResults();return}
+ items=tab==='spans'?linksList:tab==='diagram'?diagram:tab==='held'?specimens:groups.filter(g=>g.combo===(tab==='combo'))
+ if(!special&&$('order').value!=='key')items.sort((a,b)=>($('order').value==='more'?-1:1)*(a.count-b.count))
+ const total=items.reduce((sum,g)=>sum+(g.count||0),0)
+ const open=items.filter(g=>g.count===0).map(g=>g.code).join(', ')
+ $('overview').innerHTML=tab==='held'?'<strong>'+fmt(totals.open)+' open readings.</strong> Here are '+items.length+' examples. The <a href="current/held.tsv">complete list</a> includes the review notes and coordinates.':'<strong>'+fmt(total)+' assignments.</strong> '+(tab==='single'?'Select a card to see the ink and its context.':'Brackets keep the parts of each combination together.')+(open?' '+open+' remains in the key for comparison only.':'')
+ if(tab==='spans')$('overview').innerHTML='<strong>Two ends, one upper link.</strong> The old group 176033001 mixed different low forms. Open a card to see both ends and the runs underneath. The first ten come from that group. The eleventh is the f8v span at Board 71. None counts as an extra sign.'
+ if(tab==='diagram')$('overview').innerHTML='<strong>25 ring ornaments and two striped dividers.</strong> These marks occupy spaces in the diagrams. They may serve a purpose. They remain outside the sign and word counts.'
+ $('collection').innerHTML=items.map((g,i)=>{
+  const id=g.examples[0], w=words[plates[id].word], folio=sources[w[0]][0]
+  const top=special?'Ink '+id:g.code+(g.name.startsWith('Group ')?'':' · '+g.name)
+  const bottom=special?folio:!g.count?'Unassigned':fmt(g.count)+(g.count===1?' example':' examples')
+  const note=special?(tab==='held'?'':g.name):!g.count?'Under review':g.name==='Group 124012045'?'Possible divider':g.scans===1?folio+' only':fmt(g.scans)+' scans'
+  const image=spans[id]?'<span class="ends"><span>'+photo(id,false,spans[id].left)+'</span><span>'+photo(id,false,spans[id].right)+'</span></span>':photo(id)
+  return '<button class="tile" data-i="'+i+'"><span class="line"><b class="label">'+esc(top)+'</b>'+mark(groupLabel(g),id)+'</span><span class="art">'+image+'</span><span class="line bottom"><span class="count '+(g.count===1?'rare':'')+'">'+bottom+'</span><small>'+esc(note)+'</small></span></button>'
+ }).join('')
+}
+function links(scan,id){
+ const book=id?'<a href="../../../../parallel/index.html#'+scan+'/0/'+id+'">Visual book</a> &nbsp; ':''
+ const [,file,url]=sources[scan]
+ return book+'<a href="../../../../../'+file+'">Local TIFF</a> &nbsp; <a href="'+url+'">Yale '+url.split('/').pop()+'</a>'
+}
+function pairView(id){
+ const p=plates[id],s=spans[id],scan=words[p.word][0]
+ function end(side,i){
+  const n=s.feet[i], description=!n?'No secure contact':(s.marked.includes(n)?'Marked · long stem':'Separate low form')+' · '+n
+  return '<div><div class="art">'+photo(id,false,s[side])+'</div><small>'+side.toUpperCase()+' &nbsp; '+description+'</small></div>'
+ }
+ return '<article class="sample"><div class="line"><b>'+sources[scan][0]+' · Ink '+id+'</b><small>'+links(scan)+'</small></div><p>'+esc(s.description)+'</p><div class="largepair">'+end('left',0)+end('right',1)+'</div><div class="context">'+photo(id,true)+'</div>'+
+ s.words.map(n=>'<div class="line"><button data-word="'+n+'">Run '+n+' →</button>'+tokens(words[n])+'</div>').join('')+'</article>'
+}
+const notes={
+ 'Group 114017005':'Provisional uncapped peak. Compare the neighbouring capped form G10 on f57v.',
+ 'Group 114040003':'The earlier G19 example is open again. Its photograph remains available for comparison.',
+ 'Group 124012045':'An isolated open square within a gap on f68v. It may be a diagram separator. It has no second occurrence here and is excluded from whole-word counts.',
+ 'Group 7':'The right side turns back high across the longer left upright. <a href="../g7/index.html">Inspect the individual G7 readings</a> for compact, extended and intermediate arms. Compare the extra tier in 160001001 and the faint extension of the left upright in 160007007.',
+ 'Group 169008002':'A bar above two splayed legs. Examples on f57v often have a longer neck. The range overlaps across pages. This lookup remains provisional.',
+ 'Marked':'Compare the short raised forms with the low pairs reached by tall linked stems. The latter retain separate guides and are outside the frequency test.'}
+function openGroup(i){
+ chosen=(i+items.length)%items.length
+ const g=items[chosen]
+ const info=g.count?fmt(g.count)+' locations across '+fmt(g.scans)+(g.scans===1?' scan':' scans')+' · '+g.examples.length+' shown':spans[g.examples[0]]?'Left and right contacts shown separately.':features[g.examples[0]]?'Diagram detail kept outside the single signs.':'No single sign assigned'
+ $('inside').innerHTML='<h2 id="name">'+mark(groupLabel(g))+' '+esc((g.code?g.code+' · ':'')+g.name)+'</h2><p>'+info+'</p>'+(notes[g.name]?'<p>'+notes[g.name]+'</p>':'')+
+ g.examples.map(id=>{
+  if(spans[id])return pairView(id)
+  const p=plates[id], [x,y,a,b]=p.source,w=words[p.word], f=sources[w[0]][0]
+  const tag=revisions.Marked.includes(id)?'Marked · tall linked stem':revisions['Group 169008002'].includes(id)?'f57v · previously 114017006':id===160001001?'Group 7 · two tiers':id===160007007?'Group 7 · compact, filled heads':revisions['Group 7'].includes(id)?'Group 7 · previously 141032001':''
+  return '<article class="sample">'+(p.note?'<p>'+esc(p.note)+'</p>':'')+(tag?'<b class="rare">'+tag+'</b>':'')+'<div class="views"><div class="art">'+photo(id)+'</div>'+photo(id,true)+'</div><div class="line"><b>'+f+' · Ink '+id+'</b>'+tokens(w,id)+'</div><div class="line"><small>Original x '+x+'–'+a+' &nbsp; y '+y+'–'+b+(w[5]?' &nbsp; · &nbsp; Detail turned '+w[5]+'°':'')+'</small><small>'+links(w[0],id)+'</small></div><div class="line"><small>'+(p.near.length?'Compare ink '+p.near.join(' or '):'Gaps &nbsp; '+w[7]+' / '+w[8])+'</small><button data-word="'+p.word+'">Run '+p.word+' →</button></div></article>'
+ }).join('')
+ if(!detail.open)detail.showModal()
+ detail.scrollTop=0
+}
+const old=counts.originally_once_now
+$('intro').textContent='Of the '+fmt(counts.originally_once)+' candidates filed alone in the original dictionary, these are the results under the symbol key.'
+$('stats').innerHTML=[[old.repeated,'now share a sequence'],[old.still_once,'still occur once'],[old.deferred,'need a reading']].map(([n,title])=>'<div><b>'+fmt(n)+'</b>'+title+'</div>').join('')
+const comp=counts.comparable,strict=counts.single_signs_and_clear_gaps
+$('test').textContent='Across the same '+fmt(comp.words)+' comparable word candidates, the number of groups seen once falls from '+fmt(comp.once_before)+' to '+fmt(comp.once_after)+'. Using only single signs and no flagged gaps, the count falls from '+fmt(strict.once_before)+' to '+fmt(strict.once_after)+' on '+fmt(strict.words)+' candidates. These are counts of recorded forms. They cannot establish word identity.'
+let focusInk=null
+function renderResults(){
+ const list=results.slice(at,at+10)
+ const row=words[query]
+ $('heading').textContent=query===null?'Original random sample of 50 · select a form to open its group':!row?'No manuscript run with that number.':!row[10]?'Run '+query+' is outside the comparison.':'Run '+query+' · '+fmt(results.length)+' with this exact sequence, including the selected example'
+ if(focusInk!==null){
+  $('heading').textContent='Ink '+focusInk+(aliases[focusInk]?' · counted with '+aliases[focusInk]:'')+(row?' · run '+query:' · no match')
+ }
+ $('page').textContent=list.length?(at+1)+'–'+(at+list.length)+' of '+fmt(results.length):''
+ $('back').disabled=at===0
+ $('next').disabled=at+10>=results.length
+ $('results').innerHTML=list.map((n,j)=>{
+  const w=words[n],f=sources[w[0]][0]
+  const count=w[10]?(w[10]===1?'Seen once':fmt(w[10])+' occurrences'):w[6]
+  return '<article class="wordrow"><div><strong>'+(query===null?'#'+(at+j+1)+' &nbsp; ':'')+f+' · '+n+'</strong><small>Gaps &nbsp; '+w[7]+' / '+w[8]+'</small></div><div>'+tokens(w,aliases[focusInk]||focusInk,true)+'<small>Ink &nbsp; '+w[14]+(w[13].replace(/[-|]/g,'')?' · '+esc(w[13].split('|').filter(x=>x!=='-').join(', ')):'')+'</small>'+(w[12]?'<button data-span="'+w[12]+'">High link '+w[12]+'</button>':'')+'<small>Box &nbsp; '+w[4]+' &nbsp; '+links(w[0],(n==query && focusInk && (aliases[focusInk]||focusInk))||w[3].split(' ')[0])+'</small></div><div><button data-word="'+n+'">'+count+'</button><small>Original group &nbsp; '+(w[9]||'held')+'</small></div></article>'
+ }).join('')
+}
+function lookup(n,ink=null){
+ focusInk=ink
+ $('searchKind').value=ink!==null?'ink':'word'
+ if(detail.open)detail.close()
+ query=n
+ const w=words[n]
+ results=n===null?sample:!w?[]:!w[10]?[n]:[n,...Object.keys(words).filter(k=>+k!==n&&words[k][2]===w[2]&&words[k][10]).map(Number)]
+ at=0;tab='words';draw()
+ $('number').value=ink??n??''
+ $('queries').scrollIntoView({block:'start'})
+}
+$('tabs').onclick=e=>{if(e.target.dataset.tab){tab=e.target.dataset.tab;draw()}}
+$('order').onchange=draw
+$('collection').onclick=e=>{const b=e.target.closest('button');if(b)openGroup(+b.dataset.i)}
+$('prevSign').onclick=()=>openGroup(chosen-1)
+$('nextSign').onclick=()=>openGroup(chosen+1)
+$('box').onchange=()=>document.body.classList.toggle('hidebox',!$('box').checked)
+$('close').onclick=()=>detail.close()
+detail.onkeydown=e=>{if(e.key==='ArrowRight')openGroup(chosen+1);if(e.key==='ArrowLeft')openGroup(chosen-1)}
+$('sample').onclick=()=>lookup(null)
+$('find').onsubmit=e=>{
+ e.preventDefault()
+ const n=+$('number').value
+ if($('searchKind').value==='word')return lookup(n)
+ const id=String(aliases[n]||n)
+ const match=Object.keys(words).find(k=>words[k][14].split(' ').includes(id))
+ lookup(match?+match:-1,n)
+}
+$('back').onclick=()=>{at=Math.max(0,at-10);renderResults()}
+$('next').onclick=()=>{at+=10;renderResults()}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ if(b.dataset.span){items=linksList;openGroup(items.findIndex(g=>g.examples[0]===+b.dataset.span))}
+ if(b.dataset.word)lookup(+b.dataset.word)
+ if(b.dataset.key){
+  const g=bySymbol.get(b.dataset.key)
+  items=groups.filter(v=>v.combo===g.combo)
+  openGroup(items.indexOf(g))
+ }
+})
+draw()
+</script></body></html>

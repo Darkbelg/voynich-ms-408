@@ -1,0 +1,7 @@
+# Independent scoring amendment before release of votes
+
+The first judge ledger allows links involving confirmed exclusions. The [first implementation](independent_score.py) required every link from a participant to name a participant. That assumption could stop scoring and it omitted links originating at excluded cases. It and its [synthetic check](synthetic.txt) remain intact under [the original manifest](shape-ready.sha256). The lead reported this schema issue after the first ledger was sealed and before independent access to votes.
+
+[Version 2](independent_score_v2.py) retains each directed link with source, target, uncertainty and excluded endpoints, including links between two excluded cases. The scoring graph for each contrast uses only links where both endpoints participate in that contrast. Thus a confirmed non-example contributes no observation, cannot join two otherwise distinct observations and cannot introduce uncertainty by itself. Uncertain eligibility still participates when the other criteria are met. R uses the first ledger. T takes only independently recorded second-ledger links and requires a clear right rim. Unknown context IDs, self-links and links across leaves stop calculation.
+
+Run `python3 independent_score_v2.py` for the [synthetic checks](synthetic-v2.txt). They include uncertain links to an exclusion, links from exclusions, an excluded bridge, two linked exclusions and separate T links. No votes accessed.

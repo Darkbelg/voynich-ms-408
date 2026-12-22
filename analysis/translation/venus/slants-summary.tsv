@@ -1,0 +1,13 @@
+strict	unit	scope	labels	distinct	hitting	eligible_pairs	close	same_entry
+1	all	all	65	60	19	171	21	11
+1	all	outside191	65	60	18	153	18	11
+1	unit	all	65	60	6	15	3	1
+1	unit	outside191	65	60	4	6	1	1
+1	trial	all	65	60	6	15	3	1
+1	trial	outside191	65	60	4	6	1	1
+0	all	all	65	59	19	171	35	26
+0	all	outside191	65	59	18	153	32	25
+0	unit	all	65	59	7	21	7	4
+0	unit	outside191	65	59	5	10	4	4
+0	trial	all	65	59	7	21	7	4
+0	trial	outside191	65	59	5	10	4	4

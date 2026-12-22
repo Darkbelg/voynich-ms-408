@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which root? · MS 408, f99r</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:97%;max-width:1320px;background:#eeede5;color:#1a3e34;font:15px/1.48 "MS 408 Forms",system-ui,sans-serif}
+header,section,nav,.glyphs,.flex{display:flex;align-items:center;gap:12px}
+header{margin:13px 0;justify-content:space-between;flex-wrap:wrap}
+a{color:inherit;text-underline-offset:3px}h1,h2,p{margin:0}
+h1,h2{font:normal 28px/1.16 Georgia,serif}h2{font-size:21px;margin:0 0 9px}
+nav{flex-wrap:wrap}nav,small{font-size:13px}
+button{color:inherit;font:inherit;background:#fcfbf7;border:1px solid #d5d5c9;border-radius:20px;padding:7px 12px;cursor:pointer}
+a:hover,button:hover{color:#8f390f}
+section{align-items:stretch;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:16px}
+article{background:#fcfbf7;border:1px solid #d5d5c9;border-radius:10px;padding:12px;min-width:0}
+canvas{display:block;width:100%;margin:auto;object-fit:contain;background:#e6dfd0;border-radius:5px}
+.plant{height:276px}.strip{height:105px;margin-top:6px;border-radius:5px 5px 0 0}
+.glyphs{gap:2px;justify-content:center;margin:0 0 9px}
+.glyphs a{text-align:center;background:#e5ebe2;font-size:28px;line-height:1.25;padding:4px 0;flex:1;text-decoration:none}
+.glyphs a:nth-child(3),.glyphs a.revised{background:#f7d8b8;color:#753017;font-weight:600}.glyphs small{font-size:12px;display:block}
+p{font-size:14px;line-height:1.42}article p{margin-bottom:7px}
+.flex{font-size:12px;color:#51665e;flex-wrap:wrap;gap:10px}
+.flex a:first-child{margin-right:auto}
+#band canvas{height:auto;aspect-ratio:4.15}#band{margin:0 0 16px}
+#other p,#band p{margin-top:9px}
+footer{padding:0 4px 24px;font-size:13px;color:#526960}
+@media(max-width:850px){section{grid-template-columns:1fr}body{width:94%}#band{overflow-x:auto}#band canvas{min-width:800px}h1{font-size:24px}.plant{height:295px}}
+</style></head>
+<body>
+<header><h1>Which root goes with the inscription on f99r?</h1>
+<nav><a href="README.md">Findings</a><a href="../index.html#opening/18">Outlet test</a><button type="button" id="toggle">Show full plants</button></nav></header>
+<section id="main"></section>
+<article id="band"><h2>f99r · Placement across the first row</h2><canvas></canvas><p>The writing starts to the left of the first pale root. The next group fits just left of the dark red shoulder. The row ends without a corresponding group to the right of the last upright. Other rows on the page allow different placements. <a href="../../parallel/index.html#175/0/175103001">Inspect the top inscription</a> · <a href="../../parallel/index.html#175/0/175112001">Inspect the writing below</a></p></article>
+<section id="other"></section>
+<footer>Ordinary colour photographs from Yale University Library, Beinecke MS 408. Select any sign to inspect its ink. Orange marks the third position and the revised ending. Brackets indicate the tentative slant. <a href="ending/index.html">Compare the endings</a> · <a href="../sources.tsv">Original files and checksums</a> · <a href="../../root-to-page/index.html#69/H080">Earlier plant comparison</a></footer>
+<script src="signs.js"></script>
+<script>
+const data=[
+[175,'99r',1006246,'The red root, #69',[568,136,536,425],[674,141,174,66],175103001,'The red shoulder narrows into fine strokes slanting down to the left. The label sits just above its left edge.'],
+[81,'41r',1006154,'Closest shape',[727,2680,1232,963],[2011,518,219,94],81010018,'The right lobe has a similar fringe. The third sign has a loop. The ending has one likely slant and a broad open return.'],
+[66,'33v',1006139,'Same five groups',[260,2130,2550,1620],[631,1240,177,73],66008001,'Three spoked discs replace the taper. The book records the same five groups, with a doubtful following gap and a much darker third sign.'],
+[175,'99r',1006246,'The pale neighbour, #68',[400,128,547,445],null,175102001,'A high curved arm leaves a narrow shaft above a lower crossing. It has a separate candidate inscription to its left.'],
+[104,'52v',1006177,'Closest to the pale root',[1646,2507,1215,1020],null,null,'A similar crossing. The top has two large arms around an opening and the base spreads into more tips.'],
+[93,'47r',1006166,'The red alternative',[701,3039,765,639],null,null,'A closer colour match. The body leans left and fine lines emerge on both sides.']]
+const el=id=>document.getElementById(id), pad=n=>String(n).padStart(3,'0')
+const images=new Map()
+function load(n){
+  if(!images.has(n)){
+    const i=new Image()
+    i.src='../../parallel/plates/'+pad(n)+'.jpg'
+    images.set(n,i)
+  }
+  return images.get(n)
+}
+function render(canvas,img,rect){
+  const [x,y,w,h]=rect||[0,0,img.naturalWidth,img.naturalHeight]
+  canvas.width=Math.round(1300*w/h)
+  canvas.height=1300
+  if(canvas.width>2100){canvas.width=2100;canvas.height=Math.round(2100*h/w)}
+  const ctx=canvas.getContext('2d')
+  ctx.imageSmoothingQuality='high'
+  ctx.drawImage(img,x,y,w,h,0,0,canvas.width,canvas.height)
+}
+let full=false
+const url=(n,i)=>'../../parallel/index.html#'+n+'/0'+(i?'/'+i:'')
+const draw=[]
+for(const [n,f,yale,label,region,strip,ink,description] of data){
+  const src=load(n)
+  const card=document.createElement('article')
+  card.innerHTML='<h2>f'+f+' · '+label+'</h2><canvas class="plant"></canvas>'
+  const plant=card.querySelector('canvas')
+  draw.push(()=>render(plant,src,full?null:region))
+  if(strip){
+    const pic=document.createElement('canvas')
+    pic.className='strip'
+    card.append(pic)
+    draw.push(()=>render(pic,src,strip))
+    const row=document.createElement('div')
+    row.className='glyphs'
+    readings[ink].forEach(m=>{
+       const sign=document.createElement('a')
+       sign.href=url(n,m.ink)+(m.part>1?'/'+m.part:'')
+       sign.title='Ink '+m.ink+(m.tentative?' · Tentative':'')
+       if(m.ink===81010022)sign.className='revised'
+       sign.innerHTML=(m.tentative?'['+m.sign+']':m.sign)+'<small>'+m.code+'</small>'
+       row.append(sign)
+    })
+    card.append(row)
+    if(n===81)card.insertAdjacentHTML('beforeend','<p><a href="ending/index.html">Compare the endings</a> · [▼] tentative</p>')
+  }
+  const link='../../../images/'+pad(n)+'_'+f+'_'+yale+'.tif'
+  card.insertAdjacentHTML('beforeend','<p>'+description+'</p><div class="flex"><a href="'+url(n,ink)+'">'+(ink?'Ink '+ink:'Open in book')+'</a><a href="'+link+'">Local TIFF</a><a href="https://collections.library.yale.edu/download/tiff/'+yale+'">Yale ↗</a></div>')
+  el(strip?'main':'other').append(card)
+}
+const redraw=()=>draw.forEach(fn=>fn())
+el('toggle').onclick=()=>{full=!full;el('toggle').textContent=full?'Show root details':'Show full plants';redraw()}
+window.addEventListener('load',()=>{
+  for(const img of images.values())if(!img.naturalWidth)throw Error(img.src)
+  redraw()
+  render(document.querySelector('#band canvas'),load(175),[280,105,2340,565])
+  document.body.dataset.ready='true'
+})
+</script>
+</body></html>

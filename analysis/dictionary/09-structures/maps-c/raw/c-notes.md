@@ -1,0 +1,10 @@
+# C · First look at plain pages
+
+Full unturned views, before opening box overlays. Positions here approximate. Yale Beinecke MS 408 [index with original URLs, dimensions and SHA-256](../../../../../index.csv#L146-L151). I checked all six TIFF hashes against that index.
+
+- 145 [80r](../../../../../images/145_80r_1006218.tif) [Yale](https://collections.library.yale.edu/download/tiff/1006218) · Short, spaced runs over a row of heads, including one very close to binding and one lower at right. Dense rows taper toward a blue band. Free horizontal stroke projects left at several starts.
+- 146 [80v](../../../../../images/146_80v_1006219.tif) [Yale](https://collections.library.yale.edu/download/tiff/1006219) · Tall narrow uprights in first row, one at right with red material above. Drawn hand reaches in toward a row from left. Rows break short at intervals and shade lightens near lower left.
+- 147 [81r](../../../../../images/147_81r_1006220.tif) [Yale](https://collections.library.yale.edu/download/tiff/1006220) · Column between two green bands. Long crossbar returns at upper left near outline of band. Pale groups at right extend farther out on first, middle and last rows.
+- 148 [81v](../../../../../images/148_81v_1006221.tif) [Yale](https://collections.library.yale.edu/download/tiff/1006221) · Two blocks rising toward right above green area. Lower block fades at left, crossed by a crease. Separate pair of short groups immediately left of lower row of figures.
+- 149 [82r](../../../../../images/149_82r_1006222.tif) [Yale](https://collections.library.yale.edu/download/tiff/1006222) · Rows flank hanging form, then fill gap. Small group inside horizontal pipe. Two wide returning cross strokes at left in middle. Short groups both above green and near bottom edge beneath figures.
+- 150 [82v](../../../../../images/150_82v_1006223.tif) [Yale](https://collections.library.yale.edu/download/tiff/1006223) · Short runs above figures, under coloured arch, by either side of main block and within lower arches. Some side groups share row heights with central text. Separation by position alone uncertain.

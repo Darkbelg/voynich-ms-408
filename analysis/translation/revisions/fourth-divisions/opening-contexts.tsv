@@ -1,0 +1,1065 @@
+context	pattern	windows	complete	trial	initial	initial_complete
+H001	A	4	3	3	1	1
+H001	B	0	0	0	0	0
+H001	AB	0	0	0	0	0
+H001	BA	0	0	0	0	0
+H001	without first	0	0	0	0	0
+H001	ring	0	0	0	0	0
+H001	ring-B	0	0	0	0	0
+H001	B-ring	0	0	0	0	0
+H002	A	0	0	0	0	0
+H002	B	4	2	2	0	0
+H002	AB	0	0	0	0	0
+H002	BA	0	0	0	0	0
+H002	without first	0	0	0	0	0
+H002	ring	1	1	1	1	1
+H002	ring-B	1	0	0	1	0
+H002	B-ring	0	0	0	0	0
+H003	A	1	1	1	0	0
+H003	B	8	5	5	0	0
+H003	AB	0	0	0	0	0
+H003	BA	0	0	0	0	0
+H003	without first	0	0	0	0	0
+H003	ring	1	1	1	1	1
+H003	ring-B	0	0	0	0	0
+H003	B-ring	0	0	0	0	0
+H004	A	2	0	0	0	0
+H004	B	11	7	7	1	1
+H004	AB	0	0	0	0	0
+H004	BA	0	0	0	0	0
+H004	without first	0	0	0	0	0
+H004	ring	0	0	0	0	0
+H004	ring-B	0	0	0	0	0
+H004	B-ring	0	0	0	0	0
+H005	A	3	1	1	0	0
+H005	B	8	3	3	0	0
+H005	AB	0	0	0	0	0
+H005	BA	0	0	0	0	0
+H005	without first	0	0	0	0	0
+H005	ring	0	0	0	0	0
+H005	ring-B	0	0	0	0	0
+H005	B-ring	0	0	0	0	0
+H006	A	0	0	0	0	0
+H006	B	3	3	3	1	1
+H006	AB	0	0	0	0	0
+H006	BA	0	0	0	0	0
+H006	without first	0	0	0	0	0
+H006	ring	0	0	0	0	0
+H006	ring-B	0	0	0	0	0
+H006	B-ring	0	0	0	0	0
+H007	A	0	0	0	0	0
+H007	B	2	1	1	0	0
+H007	AB	0	0	0	0	0
+H007	BA	0	0	0	0	0
+H007	without first	0	0	0	0	0
+H007	ring	0	0	0	0	0
+H007	ring-B	0	0	0	0	0
+H007	B-ring	0	0	0	0	0
+H008	A	0	0	0	0	0
+H008	B	0	0	0	0	0
+H008	AB	0	0	0	0	0
+H008	BA	0	0	0	0	0
+H008	without first	0	0	0	0	0
+H008	ring	0	0	0	0	0
+H008	ring-B	0	0	0	0	0
+H008	B-ring	0	0	0	0	0
+H009	A	1	1	1	0	0
+H009	B	3	2	2	0	0
+H009	AB	1	1	1	0	0
+H009	BA	0	0	0	0	0
+H009	without first	1	0	0	0	0
+H009	ring	0	0	0	0	0
+H009	ring-B	0	0	0	0	0
+H009	B-ring	0	0	0	0	0
+H010	A	3	2	2	2	2
+H010	B	6	3	3	0	0
+H010	AB	1	1	1	1	1
+H010	BA	0	0	0	0	0
+H010	without first	1	0	0	0	0
+H010	ring	0	0	0	0	0
+H010	ring-B	0	0	0	0	0
+H010	B-ring	0	0	0	0	0
+H011	A	2	1	1	0	0
+H011	B	10	5	5	0	0
+H011	AB	0	0	0	0	0
+H011	BA	0	0	0	0	0
+H011	without first	0	0	0	0	0
+H011	ring	0	0	0	0	0
+H011	ring-B	0	0	0	0	0
+H011	B-ring	0	0	0	0	0
+H012	A	0	0	0	0	0
+H012	B	4	2	2	0	0
+H012	AB	0	0	0	0	0
+H012	BA	0	0	0	0	0
+H012	without first	0	0	0	0	0
+H012	ring	0	0	0	0	0
+H012	ring-B	0	0	0	0	0
+H012	B-ring	0	0	0	0	0
+H013	A	0	0	0	0	0
+H013	B	4	1	1	0	0
+H013	AB	0	0	0	0	0
+H013	BA	0	0	0	0	0
+H013	without first	1	0	0	0	0
+H013	ring	3	3	3	0	0
+H013	ring-B	0	0	0	0	0
+H013	B-ring	0	0	0	0	0
+H014	A	4	2	2	0	0
+H014	B	4	4	4	0	0
+H014	AB	0	0	0	0	0
+H014	BA	0	0	0	0	0
+H014	without first	0	0	0	0	0
+H014	ring	1	0	0	0	0
+H014	ring-B	0	0	0	0	0
+H014	B-ring	0	0	0	0	0
+H015	A	3	1	2	0	0
+H015	B	9	4	4	1	1
+H015	AB	0	0	0	0	0
+H015	BA	0	0	0	0	0
+H015	without first	2	0	0	0	0
+H015	ring	0	0	0	0	0
+H015	ring-B	0	0	0	0	0
+H015	B-ring	0	0	0	0	0
+H016	A	1	0	0	0	0
+H016	B	1	1	1	0	0
+H016	AB	0	0	0	0	0
+H016	BA	0	0	0	0	0
+H016	without first	0	0	0	0	0
+H016	ring	1	0	0	0	0
+H016	ring-B	0	0	0	0	0
+H016	B-ring	0	0	0	0	0
+H017	A	1	0	0	0	0
+H017	B	8	3	3	0	0
+H017	AB	0	0	0	0	0
+H017	BA	0	0	0	0	0
+H017	without first	0	0	0	0	0
+H017	ring	1	1	0	0	0
+H017	ring-B	0	0	0	0	0
+H017	B-ring	0	0	0	0	0
+H018	A	1	1	1	0	0
+H018	B	7	3	3	0	0
+H018	AB	0	0	0	0	0
+H018	BA	0	0	0	0	0
+H018	without first	0	0	0	0	0
+H018	ring	0	0	0	0	0
+H018	ring-B	0	0	0	0	0
+H018	B-ring	0	0	0	0	0
+H019	A	0	0	0	0	0
+H019	B	2	2	2	0	0
+H019	AB	0	0	0	0	0
+H019	BA	0	0	0	0	0
+H019	without first	0	0	0	0	0
+H019	ring	0	0	0	0	0
+H019	ring-B	0	0	0	0	0
+H019	B-ring	0	0	0	0	0
+H020	A	1	0	0	0	0
+H020	B	1	0	0	0	0
+H020	AB	0	0	0	0	0
+H020	BA	0	0	0	0	0
+H020	without first	0	0	0	0	0
+H020	ring	1	1	1	0	0
+H020	ring-B	0	0	0	0	0
+H020	B-ring	0	0	0	0	0
+H021	A	2	1	1	0	0
+H021	B	2	0	0	0	0
+H021	AB	0	0	0	0	0
+H021	BA	0	0	0	0	0
+H021	without first	0	0	0	0	0
+H021	ring	1	1	1	0	0
+H021	ring-B	0	0	0	0	0
+H021	B-ring	0	0	0	0	0
+H022	A	0	0	0	0	0
+H022	B	7	1	1	0	0
+H022	AB	0	0	0	0	0
+H022	BA	0	0	0	0	0
+H022	without first	0	0	0	0	0
+H022	ring	1	1	1	0	0
+H022	ring-B	0	0	0	0	0
+H022	B-ring	1	0	0	0	0
+H023	A	0	0	0	0	0
+H023	B	2	0	0	0	0
+H023	AB	0	0	0	0	0
+H023	BA	0	0	0	0	0
+H023	without first	0	0	0	0	0
+H023	ring	0	0	0	0	0
+H023	ring-B	0	0	0	0	0
+H023	B-ring	0	0	0	0	0
+H024	A	1	1	1	0	0
+H024	B	3	0	0	0	0
+H024	AB	0	0	0	0	0
+H024	BA	0	0	0	0	0
+H024	without first	0	0	0	0	0
+H024	ring	1	0	0	0	0
+H024	ring-B	0	0	0	0	0
+H024	B-ring	0	0	0	0	0
+H025	A	1	0	0	0	0
+H025	B	3	0	0	0	0
+H025	AB	0	0	0	0	0
+H025	BA	0	0	0	0	0
+H025	without first	0	0	0	0	0
+H025	ring	0	0	0	0	0
+H025	ring-B	0	0	0	0	0
+H025	B-ring	0	0	0	0	0
+H026	A	0	0	0	0	0
+H026	B	6	2	1	0	0
+H026	AB	0	0	0	0	0
+H026	BA	0	0	0	0	0
+H026	without first	0	0	0	0	0
+H026	ring	2	2	2	0	0
+H026	ring-B	0	0	0	0	0
+H026	B-ring	0	0	0	0	0
+H027	A	1	1	1	0	0
+H027	B	10	5	5	0	0
+H027	AB	0	0	0	0	0
+H027	BA	0	0	0	0	0
+H027	without first	0	0	0	0	0
+H027	ring	0	0	0	0	0
+H027	ring-B	0	0	0	0	0
+H027	B-ring	0	0	0	0	0
+H028	A	0	0	0	0	0
+H028	B	4	2	2	0	0
+H028	AB	0	0	0	0	0
+H028	BA	0	0	0	0	0
+H028	without first	0	0	0	0	0
+H028	ring	2	1	1	0	0
+H028	ring-B	0	0	0	0	0
+H028	B-ring	0	0	0	0	0
+H029	A	2	2	2	0	0
+H029	B	4	3	3	0	0
+H029	AB	0	0	0	0	0
+H029	BA	0	0	0	0	0
+H029	without first	1	0	0	0	0
+H029	ring	0	0	0	0	0
+H029	ring-B	0	0	0	0	0
+H029	B-ring	0	0	0	0	0
+H030	A	4	1	2	1	1
+H030	B	3	2	2	0	0
+H030	AB	0	0	0	0	0
+H030	BA	0	0	0	0	0
+H030	without first	0	0	0	0	0
+H030	ring	1	1	1	0	0
+H030	ring-B	0	0	0	0	0
+H030	B-ring	0	0	0	0	0
+H031	A	3	3	3	0	0
+H031	B	5	2	3	0	0
+H031	AB	0	0	0	0	0
+H031	BA	0	0	0	0	0
+H031	without first	0	0	0	0	0
+H031	ring	0	0	0	0	0
+H031	ring-B	0	0	0	0	0
+H031	B-ring	0	0	0	0	0
+H032	A	6	3	3	0	0
+H032	B	7	2	2	1	1
+H032	AB	0	0	0	0	0
+H032	BA	0	0	0	0	0
+H032	without first	0	0	0	0	0
+H032	ring	0	0	0	0	0
+H032	ring-B	0	0	0	0	0
+H032	B-ring	0	0	0	0	0
+H033	A	3	2	2	0	0
+H033	B	1	1	1	0	0
+H033	AB	0	0	0	0	0
+H033	BA	0	0	0	0	0
+H033	without first	0	0	0	0	0
+H033	ring	1	1	1	0	0
+H033	ring-B	0	0	0	0	0
+H033	B-ring	0	0	0	0	0
+H034	A	1	1	1	0	0
+H034	B	12	4	4	0	0
+H034	AB	0	0	0	0	0
+H034	BA	0	0	0	0	0
+H034	without first	0	0	0	0	0
+H034	ring	4	3	3	0	0
+H034	ring-B	0	0	0	0	0
+H034	B-ring	1	0	0	0	0
+H035	A	1	0	0	0	0
+H035	B	6	1	1	0	0
+H035	AB	0	0	0	0	0
+H035	BA	0	0	0	0	0
+H035	without first	0	0	0	0	0
+H035	ring	1	0	0	0	0
+H035	ring-B	0	0	0	0	0
+H035	B-ring	0	0	0	0	0
+H036	A	1	0	0	0	0
+H036	B	5	3	3	0	0
+H036	AB	0	0	0	0	0
+H036	BA	0	0	0	0	0
+H036	without first	0	0	0	0	0
+H036	ring	0	0	0	0	0
+H036	ring-B	0	0	0	0	0
+H036	B-ring	0	0	0	0	0
+H037	A	1	1	1	0	0
+H037	B	3	2	2	0	0
+H037	AB	0	0	0	0	0
+H037	BA	0	0	0	0	0
+H037	without first	0	0	0	0	0
+H037	ring	0	0	0	0	0
+H037	ring-B	0	0	0	0	0
+H037	B-ring	0	0	0	0	0
+H038	A	0	0	0	0	0
+H038	B	4	1	1	0	0
+H038	AB	0	0	0	0	0
+H038	BA	0	0	0	0	0
+H038	without first	0	0	0	0	0
+H038	ring	0	0	0	0	0
+H038	ring-B	0	0	0	0	0
+H038	B-ring	0	0	0	0	0
+H039	A	0	0	0	0	0
+H039	B	1	1	1	0	0
+H039	AB	0	0	0	0	0
+H039	BA	0	0	0	0	0
+H039	without first	0	0	0	0	0
+H039	ring	0	0	0	0	0
+H039	ring-B	0	0	0	0	0
+H039	B-ring	0	0	0	0	0
+H040	A	0	0	0	0	0
+H040	B	6	2	2	0	0
+H040	AB	0	0	0	0	0
+H040	BA	0	0	0	0	0
+H040	without first	0	0	0	0	0
+H040	ring	2	0	0	0	0
+H040	ring-B	0	0	0	0	0
+H040	B-ring	0	0	0	0	0
+H041	A	0	0	0	0	0
+H041	B	5	1	1	0	0
+H041	AB	0	0	0	0	0
+H041	BA	0	0	0	0	0
+H041	without first	0	0	0	0	0
+H041	ring	2	1	1	1	1
+H041	ring-B	0	0	0	0	0
+H041	B-ring	0	0	0	0	0
+H042	A	3	3	3	0	0
+H042	B	5	0	0	0	0
+H042	AB	0	0	0	0	0
+H042	BA	0	0	0	0	0
+H042	without first	0	0	0	0	0
+H042	ring	0	0	0	0	0
+H042	ring-B	0	0	0	0	0
+H042	B-ring	0	0	0	0	0
+H043	A	4	2	2	0	0
+H043	B	2	1	0	0	0
+H043	AB	0	0	0	0	0
+H043	BA	1	0	0	0	0
+H043	without first	0	0	0	0	0
+H043	ring	3	2	2	2	2
+H043	ring-B	0	0	0	0	0
+H043	B-ring	0	0	0	0	0
+H044	A	1	0	0	0	0
+H044	B	5	4	4	0	0
+H044	AB	1	0	0	0	0
+H044	BA	0	0	0	0	0
+H044	without first	2	0	0	0	0
+H044	ring	0	0	0	0	0
+H044	ring-B	0	0	0	0	0
+H044	B-ring	0	0	0	0	0
+H045	A	2	1	1	0	0
+H045	B	3	2	2	0	0
+H045	AB	0	0	0	0	0
+H045	BA	0	0	0	0	0
+H045	without first	0	0	0	0	0
+H045	ring	1	0	0	0	0
+H045	ring-B	0	0	0	0	0
+H045	B-ring	0	0	0	0	0
+H046	A	0	0	0	0	0
+H046	B	1	1	1	0	0
+H046	AB	0	0	0	0	0
+H046	BA	0	0	0	0	0
+H046	without first	0	0	0	0	0
+H046	ring	0	0	0	0	0
+H046	ring-B	0	0	0	0	0
+H046	B-ring	0	0	0	0	0
+H047	A	1	1	1	1	1
+H047	B	4	1	1	0	0
+H047	AB	0	0	0	0	0
+H047	BA	0	0	0	0	0
+H047	without first	0	0	0	0	0
+H047	ring	0	0	0	0	0
+H047	ring-B	0	0	0	0	0
+H047	B-ring	0	0	0	0	0
+H048	A	1	1	1	0	0
+H048	B	0	0	0	0	0
+H048	AB	0	0	0	0	0
+H048	BA	0	0	0	0	0
+H048	without first	0	0	0	0	0
+H048	ring	0	0	0	0	0
+H048	ring-B	0	0	0	0	0
+H048	B-ring	0	0	0	0	0
+H049	A	8	4	4	0	0
+H049	B	0	0	0	0	0
+H049	AB	0	0	0	0	0
+H049	BA	0	0	0	0	0
+H049	without first	0	0	0	0	0
+H049	ring	1	0	0	0	0
+H049	ring-B	0	0	0	0	0
+H049	B-ring	0	0	0	0	0
+H050	A	1	1	1	0	0
+H050	B	4	4	3	0	0
+H050	AB	0	0	0	0	0
+H050	BA	0	0	0	0	0
+H050	without first	0	0	0	0	0
+H050	ring	1	1	1	1	1
+H050	ring-B	0	0	0	0	0
+H050	B-ring	0	0	0	0	0
+H052	A	1	1	1	0	0
+H052	B	4	0	0	0	0
+H052	AB	0	0	0	0	0
+H052	BA	0	0	0	0	0
+H052	without first	0	0	0	0	0
+H052	ring	0	0	0	0	0
+H052	ring-B	0	0	0	0	0
+H052	B-ring	0	0	0	0	0
+H053	A	2	1	1	0	0
+H053	B	3	0	0	0	0
+H053	AB	0	0	0	0	0
+H053	BA	0	0	0	0	0
+H053	without first	0	0	0	0	0
+H053	ring	0	0	0	0	0
+H053	ring-B	0	0	0	0	0
+H053	B-ring	0	0	0	0	0
+H054	A	0	0	0	0	0
+H054	B	3	3	3	1	1
+H054	AB	0	0	0	0	0
+H054	BA	0	0	0	0	0
+H054	without first	0	0	0	0	0
+H054	ring	0	0	0	0	0
+H054	ring-B	0	0	0	0	0
+H054	B-ring	0	0	0	0	0
+H055	A	0	0	0	0	0
+H055	B	3	2	2	0	0
+H055	AB	0	0	0	0	0
+H055	BA	0	0	0	0	0
+H055	without first	0	0	0	0	0
+H055	ring	0	0	0	0	0
+H055	ring-B	0	0	0	0	0
+H055	B-ring	0	0	0	0	0
+H056	A	3	2	0	0	0
+H056	B	5	1	1	0	0
+H056	AB	0	0	0	0	0
+H056	BA	0	0	0	0	0
+H056	without first	0	0	0	0	0
+H056	ring	0	0	0	0	0
+H056	ring-B	0	0	0	0	0
+H056	B-ring	0	0	0	0	0
+H057	A	0	0	0	0	0
+H057	B	8	2	2	0	0
+H057	AB	0	0	0	0	0
+H057	BA	0	0	0	0	0
+H057	without first	0	0	0	0	0
+H057	ring	2	2	1	0	0
+H057	ring-B	0	0	0	0	0
+H057	B-ring	0	0	0	0	0
+H058	A	0	0	0	0	0
+H058	B	5	2	2	0	0
+H058	AB	0	0	0	0	0
+H058	BA	0	0	0	0	0
+H058	without first	0	0	0	0	0
+H058	ring	0	0	0	0	0
+H058	ring-B	0	0	0	0	0
+H058	B-ring	0	0	0	0	0
+H059	A	4	3	3	0	0
+H059	B	0	0	0	0	0
+H059	AB	0	0	0	0	0
+H059	BA	0	0	0	0	0
+H059	without first	0	0	0	0	0
+H059	ring	1	0	0	0	0
+H059	ring-B	0	0	0	0	0
+H059	B-ring	0	0	0	0	0
+H060	A	3	2	2	2	2
+H060	B	0	0	0	0	0
+H060	AB	0	0	0	0	0
+H060	BA	0	0	0	0	0
+H060	without first	0	0	0	0	0
+H060	ring	0	0	0	0	0
+H060	ring-B	0	0	0	0	0
+H060	B-ring	0	0	0	0	0
+H061	A	3	1	1	0	0
+H061	B	6	1	1	0	0
+H061	AB	0	0	0	0	0
+H061	BA	0	0	0	0	0
+H061	without first	0	0	0	0	0
+H061	ring	0	0	0	0	0
+H061	ring-B	0	0	0	0	0
+H061	B-ring	0	0	0	0	0
+H062	A	1	0	0	0	0
+H062	B	6	4	4	1	1
+H062	AB	0	0	0	0	0
+H062	BA	0	0	0	0	0
+H062	without first	0	0	0	0	0
+H062	ring	2	1	1	0	0
+H062	ring-B	0	0	0	0	0
+H062	B-ring	1	1	1	0	0
+H063	A	4	2	2	1	1
+H063	B	1	1	1	0	0
+H063	AB	1	1	1	1	1
+H063	BA	0	0	0	0	0
+H063	without first	1	0	0	0	0
+H063	ring	1	0	0	0	0
+H063	ring-B	0	0	0	0	0
+H063	B-ring	0	0	0	0	0
+H064	A	4	2	2	3	1
+H064	B	0	0	0	0	0
+H064	AB	0	0	0	0	0
+H064	BA	0	0	0	0	0
+H064	without first	0	0	0	0	0
+H064	ring	1	1	1	0	0
+H064	ring-B	0	0	0	0	0
+H064	B-ring	0	0	0	0	0
+H065	A	5	1	1	0	0
+H065	B	1	1	1	0	0
+H065	AB	0	0	0	0	0
+H065	BA	0	0	0	0	0
+H065	without first	0	0	0	0	0
+H065	ring	0	0	0	0	0
+H065	ring-B	0	0	0	0	0
+H065	B-ring	0	0	0	0	0
+H066	A	7	0	0	0	0
+H066	B	1	0	0	0	0
+H066	AB	0	0	0	0	0
+H066	BA	0	0	0	0	0
+H066	without first	1	0	0	0	0
+H066	ring	0	0	0	0	0
+H066	ring-B	0	0	0	0	0
+H066	B-ring	0	0	0	0	0
+H067	A	0	0	0	0	0
+H067	B	3	0	0	0	0
+H067	AB	0	0	0	0	0
+H067	BA	0	0	0	0	0
+H067	without first	0	0	0	0	0
+H067	ring	0	0	0	0	0
+H067	ring-B	0	0	0	0	0
+H067	B-ring	0	0	0	0	0
+H068	A	1	0	0	0	0
+H068	B	8	3	3	0	0
+H068	AB	0	0	0	0	0
+H068	BA	0	0	0	0	0
+H068	without first	1	0	0	0	0
+H068	ring	0	0	0	0	0
+H068	ring-B	0	0	0	0	0
+H068	B-ring	0	0	0	0	0
+H069	A	1	1	1	0	0
+H069	B	1	0	0	0	0
+H069	AB	0	0	0	0	0
+H069	BA	0	0	0	0	0
+H069	without first	0	0	0	0	0
+H069	ring	0	0	0	0	0
+H069	ring-B	0	0	0	0	0
+H069	B-ring	0	0	0	0	0
+H070	A	0	0	0	0	0
+H070	B	6	0	0	0	0
+H070	AB	0	0	0	0	0
+H070	BA	0	0	0	0	0
+H070	without first	0	0	0	0	0
+H070	ring	0	0	0	0	0
+H070	ring-B	0	0	0	0	0
+H070	B-ring	0	0	0	0	0
+H071	A	2	1	1	0	0
+H071	B	7	0	0	0	0
+H071	AB	0	0	0	0	0
+H071	BA	0	0	0	0	0
+H071	without first	0	0	0	0	0
+H071	ring	0	0	0	0	0
+H071	ring-B	0	0	0	0	0
+H071	B-ring	0	0	0	0	0
+H072	A	2	2	2	2	2
+H072	B	11	3	3	1	1
+H072	AB	1	1	1	1	1
+H072	BA	0	0	0	0	0
+H072	without first	1	0	0	0	0
+H072	ring	0	0	0	0	0
+H072	ring-B	0	0	0	0	0
+H072	B-ring	0	0	0	0	0
+H073	A	0	0	0	0	0
+H073	B	1	0	0	0	0
+H073	AB	0	0	0	0	0
+H073	BA	0	0	0	0	0
+H073	without first	0	0	0	0	0
+H073	ring	0	0	0	0	0
+H073	ring-B	0	0	0	0	0
+H073	B-ring	0	0	0	0	0
+H074	A	0	0	0	0	0
+H074	B	1	1	0	0	0
+H074	AB	0	0	0	0	0
+H074	BA	0	0	0	0	0
+H074	without first	0	0	0	0	0
+H074	ring	0	0	0	0	0
+H074	ring-B	0	0	0	0	0
+H074	B-ring	0	0	0	0	0
+H075	A	11	3	3	0	0
+H075	B	1	1	1	0	0
+H075	AB	0	0	0	0	0
+H075	BA	0	0	0	0	0
+H075	without first	0	0	0	0	0
+H075	ring	0	0	0	0	0
+H075	ring-B	0	0	0	0	0
+H075	B-ring	0	0	0	0	0
+H076	A	4	4	4	1	1
+H076	B	2	1	1	0	0
+H076	AB	0	0	0	0	0
+H076	BA	0	0	0	0	0
+H076	without first	0	0	0	0	0
+H076	ring	0	0	0	0	0
+H076	ring-B	0	0	0	0	0
+H076	B-ring	0	0	0	0	0
+H077	A	6	3	2	0	0
+H077	B	0	0	0	0	0
+H077	AB	0	0	0	0	0
+H077	BA	0	0	0	0	0
+H077	without first	0	0	0	0	0
+H077	ring	0	0	0	0	0
+H077	ring-B	0	0	0	0	0
+H077	B-ring	0	0	0	0	0
+H078	A	1	0	0	0	0
+H078	B	0	0	0	0	0
+H078	AB	0	0	0	0	0
+H078	BA	0	0	0	0	0
+H078	without first	0	0	0	0	0
+H078	ring	0	0	0	0	0
+H078	ring-B	0	0	0	0	0
+H078	B-ring	0	0	0	0	0
+H080	A	0	0	0	0	0
+H080	B	0	0	0	0	0
+H080	AB	0	0	0	0	0
+H080	BA	0	0	0	0	0
+H080	without first	0	0	0	0	0
+H080	ring	0	0	0	0	0
+H080	ring-B	0	0	0	0	0
+H080	B-ring	0	0	0	0	0
+H081	A	2	1	1	0	0
+H081	B	0	0	0	0	0
+H081	AB	0	0	0	0	0
+H081	BA	0	0	0	0	0
+H081	without first	0	0	0	0	0
+H081	ring	0	0	0	0	0
+H081	ring-B	0	0	0	0	0
+H081	B-ring	0	0	0	0	0
+H082	A	2	2	2	0	0
+H082	B	4	3	3	0	0
+H082	AB	0	0	0	0	0
+H082	BA	0	0	0	0	0
+H082	without first	0	0	0	0	0
+H082	ring	1	0	0	1	0
+H082	ring-B	0	0	0	0	0
+H082	B-ring	0	0	0	0	0
+H084	A	0	0	0	0	0
+H084	B	2	1	1	0	0
+H084	AB	0	0	0	0	0
+H084	BA	0	0	0	0	0
+H084	without first	0	0	0	0	0
+H084	ring	0	0	0	0	0
+H084	ring-B	0	0	0	0	0
+H084	B-ring	0	0	0	0	0
+H085	A	7	4	4	2	2
+H085	B	0	0	0	0	0
+H085	AB	0	0	0	0	0
+H085	BA	0	0	0	0	0
+H085	without first	0	0	0	0	0
+H085	ring	1	1	1	0	0
+H085	ring-B	0	0	0	0	0
+H085	B-ring	0	0	0	0	0
+H086	A	7	1	1	0	0
+H086	B	1	0	0	0	0
+H086	AB	0	0	0	0	0
+H086	BA	0	0	0	0	0
+H086	without first	1	0	0	0	0
+H086	ring	0	0	0	0	0
+H086	ring-B	0	0	0	0	0
+H086	B-ring	0	0	0	0	0
+H088	A	0	0	0	0	0
+H088	B	3	2	2	0	0
+H088	AB	0	0	0	0	0
+H088	BA	0	0	0	0	0
+H088	without first	0	0	0	0	0
+H088	ring	0	0	0	0	0
+H088	ring-B	0	0	0	0	0
+H088	B-ring	0	0	0	0	0
+H089	A	0	0	0	0	0
+H089	B	3	2	2	0	0
+H089	AB	0	0	0	0	0
+H089	BA	0	0	0	0	0
+H089	without first	0	0	0	0	0
+H089	ring	0	0	0	0	0
+H089	ring-B	0	0	0	0	0
+H089	B-ring	0	0	0	0	0
+H090	A	3	2	2	0	0
+H090	B	1	0	0	0	0
+H090	AB	0	0	0	0	0
+H090	BA	0	0	0	0	0
+H090	without first	0	0	0	0	0
+H090	ring	1	1	1	1	1
+H090	ring-B	0	0	0	0	0
+H090	B-ring	0	0	0	0	0
+H091	A	1	1	1	0	0
+H091	B	3	2	2	0	0
+H091	AB	0	0	0	0	0
+H091	BA	0	0	0	0	0
+H091	without first	0	0	0	0	0
+H091	ring	0	0	0	0	0
+H091	ring-B	0	0	0	0	0
+H091	B-ring	0	0	0	0	0
+H092	A	3	2	2	0	0
+H092	B	0	0	0	0	0
+H092	AB	0	0	0	0	0
+H092	BA	0	0	0	0	0
+H092	without first	0	0	0	0	0
+H092	ring	0	0	0	0	0
+H092	ring-B	0	0	0	0	0
+H092	B-ring	0	0	0	0	0
+H093	A	1	0	0	0	0
+H093	B	0	0	0	0	0
+H093	AB	0	0	0	0	0
+H093	BA	0	0	0	0	0
+H093	without first	0	0	0	0	0
+H093	ring	0	0	0	0	0
+H093	ring-B	0	0	0	0	0
+H093	B-ring	0	0	0	0	0
+H094	A	0	0	0	0	0
+H094	B	3	1	1	0	0
+H094	AB	0	0	0	0	0
+H094	BA	0	0	0	0	0
+H094	without first	0	0	0	0	0
+H094	ring	1	1	1	1	1
+H094	ring-B	0	0	0	0	0
+H094	B-ring	0	0	0	0	0
+H095	A	1	1	1	0	0
+H095	B	2	1	1	0	0
+H095	AB	0	0	0	0	0
+H095	BA	0	0	0	0	0
+H095	without first	0	0	0	0	0
+H095	ring	1	1	1	0	0
+H095	ring-B	0	0	0	0	0
+H095	B-ring	0	0	0	0	0
+H096	A	0	0	0	0	0
+H096	B	0	0	0	0	0
+H096	AB	0	0	0	0	0
+H096	BA	0	0	0	0	0
+H096	without first	0	0	0	0	0
+H096	ring	0	0	0	0	0
+H096	ring-B	0	0	0	0	0
+H096	B-ring	0	0	0	0	0
+H097	A	1	0	0	0	0
+H097	B	0	0	0	0	0
+H097	AB	0	0	0	0	0
+H097	BA	0	0	0	0	0
+H097	without first	0	0	0	0	0
+H097	ring	1	0	0	0	0
+H097	ring-B	0	0	0	0	0
+H097	B-ring	0	0	0	0	0
+H098	A	1	0	0	0	0
+H098	B	9	3	3	1	1
+H098	AB	0	0	0	0	0
+H098	BA	0	0	0	0	0
+H098	without first	0	0	0	0	0
+H098	ring	2	2	2	0	0
+H098	ring-B	0	0	0	0	0
+H098	B-ring	0	0	0	0	0
+H099	A	2	1	1	0	0
+H099	B	9	5	5	0	0
+H099	AB	0	0	0	0	0
+H099	BA	0	0	0	0	0
+H099	without first	0	0	0	0	0
+H099	ring	0	0	0	0	0
+H099	ring-B	0	0	0	0	0
+H099	B-ring	0	0	0	0	0
+H100	A	2	0	0	0	0
+H100	B	0	0	0	0	0
+H100	AB	0	0	0	0	0
+H100	BA	0	0	0	0	0
+H100	without first	0	0	0	0	0
+H100	ring	0	0	0	0	0
+H100	ring-B	0	0	0	0	0
+H100	B-ring	0	0	0	0	0
+H101	A	3	1	1	1	1
+H101	B	0	0	0	0	0
+H101	AB	0	0	0	0	0
+H101	BA	0	0	0	0	0
+H101	without first	0	0	0	0	0
+H101	ring	0	0	0	0	0
+H101	ring-B	0	0	0	0	0
+H101	B-ring	0	0	0	0	0
+H102	A	2	1	1	0	0
+H102	B	1	0	0	0	0
+H102	AB	0	0	0	0	0
+H102	BA	0	0	0	0	0
+H102	without first	0	0	0	0	0
+H102	ring	0	0	0	0	0
+H102	ring-B	0	0	0	0	0
+H102	B-ring	0	0	0	0	0
+H103	A	3	1	1	0	0
+H103	B	1	1	1	0	0
+H103	AB	0	0	0	0	0
+H103	BA	0	0	0	0	0
+H103	without first	0	0	0	0	0
+H103	ring	0	0	0	0	0
+H103	ring-B	0	0	0	0	0
+H103	B-ring	0	0	0	0	0
+H104	A	1	1	1	0	0
+H104	B	2	1	1	0	0
+H104	AB	0	0	0	0	0
+H104	BA	0	0	0	0	0
+H104	without first	0	0	0	0	0
+H104	ring	1	1	1	0	0
+H104	ring-B	0	0	0	0	0
+H104	B-ring	0	0	0	0	0
+H105	A	2	0	0	0	0
+H105	B	3	2	2	0	0
+H105	AB	0	0	0	0	0
+H105	BA	0	0	0	0	0
+H105	without first	0	0	0	0	0
+H105	ring	0	0	0	0	0
+H105	ring-B	0	0	0	0	0
+H105	B-ring	0	0	0	0	0
+H106	A	3	1	1	0	0
+H106	B	0	0	0	0	0
+H106	AB	0	0	0	0	0
+H106	BA	0	0	0	0	0
+H106	without first	0	0	0	0	0
+H106	ring	1	0	0	0	0
+H106	ring-B	0	0	0	0	0
+H106	B-ring	0	0	0	0	0
+H107	A	0	0	0	0	0
+H107	B	1	0	0	0	0
+H107	AB	0	0	0	0	0
+H107	BA	0	0	0	0	0
+H107	without first	0	0	0	0	0
+H107	ring	0	0	0	0	0
+H107	ring-B	0	0	0	0	0
+H107	B-ring	0	0	0	0	0
+H108	A	1	1	1	0	0
+H108	B	3	2	2	0	0
+H108	AB	0	0	0	0	0
+H108	BA	0	0	0	0	0
+H108	without first	0	0	0	0	0
+H108	ring	1	1	1	1	1
+H108	ring-B	0	0	0	0	0
+H108	B-ring	0	0	0	0	0
+H109	A	3	2	2	1	1
+H109	B	1	1	1	0	0
+H109	AB	1	1	1	1	1
+H109	BA	0	0	0	0	0
+H109	without first	1	0	0	0	0
+H109	ring	0	0	0	0	0
+H109	ring-B	0	0	0	0	0
+H109	B-ring	0	0	0	0	0
+H110	A	4	3	3	0	0
+H110	B	1	0	0	0	0
+H110	AB	0	0	0	0	0
+H110	BA	0	0	0	0	0
+H110	without first	0	0	0	0	0
+H110	ring	0	0	0	0	0
+H110	ring-B	0	0	0	0	0
+H110	B-ring	0	0	0	0	0
+H111	A	1	0	0	0	0
+H111	B	0	0	0	0	0
+H111	AB	0	0	0	0	0
+H111	BA	0	0	0	0	0
+H111	without first	0	0	0	0	0
+H111	ring	0	0	0	0	0
+H111	ring-B	0	0	0	0	0
+H111	B-ring	0	0	0	0	0
+H112	A	0	0	0	0	0
+H112	B	7	4	4	0	0
+H112	AB	0	0	0	0	0
+H112	BA	0	0	0	0	0
+H112	without first	0	0	0	0	0
+H112	ring	0	0	0	0	0
+H112	ring-B	0	0	0	0	0
+H112	B-ring	0	0	0	0	0
+H113	A	0	0	0	0	0
+H113	B	4	2	2	0	0
+H113	AB	0	0	0	0	0
+H113	BA	0	0	0	0	0
+H113	without first	0	0	0	0	0
+H113	ring	0	0	0	0	0
+H113	ring-B	0	0	0	0	0
+H113	B-ring	0	0	0	0	0
+H114	A	0	0	0	0	0
+H114	B	0	0	0	0	0
+H114	AB	0	0	0	0	0
+H114	BA	0	0	0	0	0
+H114	without first	0	0	0	0	0
+H114	ring	0	0	0	0	0
+H114	ring-B	0	0	0	0	0
+H114	B-ring	0	0	0	0	0
+H115	A	0	0	0	0	0
+H115	B	0	0	0	0	0
+H115	AB	0	0	0	0	0
+H115	BA	0	0	0	0	0
+H115	without first	0	0	0	0	0
+H115	ring	0	0	0	0	0
+H115	ring-B	0	0	0	0	0
+H115	B-ring	0	0	0	0	0
+H116	A	0	0	0	0	0
+H116	B	0	0	0	0	0
+H116	AB	0	0	0	0	0
+H116	BA	0	0	0	0	0
+H116	without first	0	0	0	0	0
+H116	ring	0	0	0	0	0
+H116	ring-B	0	0	0	0	0
+H116	B-ring	0	0	0	0	0
+H117	A	4	2	1	0	0
+H117	B	1	1	1	0	0
+H117	AB	0	0	0	0	0
+H117	BA	0	0	0	0	0
+H117	without first	0	0	0	0	0
+H117	ring	0	0	0	0	0
+H117	ring-B	0	0	0	0	0
+H117	B-ring	0	0	0	0	0
+H118	A	3	1	1	0	0
+H118	B	4	3	3	0	0
+H118	AB	1	1	1	0	0
+H118	BA	0	0	0	0	0
+H118	without first	1	0	0	0	0
+H118	ring	1	0	0	0	0
+H118	ring-B	0	0	0	0	0
+H118	B-ring	0	0	0	0	0
+H119	A	3	1	1	0	0
+H119	B	2	1	1	0	0
+H119	AB	0	0	0	0	0
+H119	BA	0	0	0	0	0
+H119	without first	0	0	0	0	0
+H119	ring	1	0	0	0	0
+H119	ring-B	0	0	0	0	0
+H119	B-ring	0	0	0	0	0
+H121	A	7	3	3	1	1
+H121	B	4	2	2	0	0
+H121	AB	1	1	1	1	1
+H121	BA	0	0	0	0	0
+H121	without first	1	0	0	0	0
+H121	ring	0	0	0	0	0
+H121	ring-B	0	0	0	0	0
+H121	B-ring	0	0	0	0	0
+H122	A	0	0	0	0	0
+H122	B	2	2	2	0	0
+H122	AB	0	0	0	0	0
+H122	BA	0	0	0	0	0
+H122	without first	0	0	0	0	0
+H122	ring	0	0	0	0	0
+H122	ring-B	0	0	0	0	0
+H122	B-ring	0	0	0	0	0
+H123	A	3	1	1	0	0
+H123	B	1	1	1	0	0
+H123	AB	0	0	0	0	0
+H123	BA	0	0	0	0	0
+H123	without first	0	0	0	0	0
+H123	ring	0	0	0	0	0
+H123	ring-B	0	0	0	0	0
+H123	B-ring	0	0	0	0	0
+H124	A	1	0	0	0	0
+H124	B	1	1	1	0	0
+H124	AB	0	0	0	0	0
+H124	BA	0	0	0	0	0
+H124	without first	0	0	0	0	0
+H124	ring	0	0	0	0	0
+H124	ring-B	0	0	0	0	0
+H124	B-ring	0	0	0	0	0
+H125	A	3	0	0	0	0
+H125	B	5	2	2	0	0
+H125	AB	0	0	0	0	0
+H125	BA	0	0	0	0	0
+H125	without first	0	0	0	0	0
+H125	ring	0	0	0	0	0
+H125	ring-B	0	0	0	0	0
+H125	B-ring	0	0	0	0	0
+H126	A	5	4	3	0	0
+H126	B	1	0	0	0	0
+H126	AB	0	0	0	0	0
+H126	BA	0	0	0	0	0
+H126	without first	0	0	0	0	0
+H126	ring	0	0	0	0	0
+H126	ring-B	0	0	0	0	0
+H126	B-ring	0	0	0	0	0
+H127	A	4	2	2	1	1
+H127	B	0	0	0	0	0
+H127	AB	0	0	0	0	0
+H127	BA	0	0	0	0	0
+H127	without first	0	0	0	0	0
+H127	ring	0	0	0	0	0
+H127	ring-B	0	0	0	0	0
+H127	B-ring	0	0	0	0	0
+H128	A	4	2	2	0	0
+H128	B	2	0	0	0	0
+H128	AB	0	0	0	0	0
+H128	BA	0	0	0	0	0
+H128	without first	0	0	0	0	0
+H128	ring	0	0	0	0	0
+H128	ring-B	0	0	0	0	0
+H128	B-ring	0	0	0	0	0
+H129	A	5	2	2	0	0
+H129	B	1	0	0	0	0
+H129	AB	0	0	0	0	0
+H129	BA	0	0	0	0	0
+H129	without first	0	0	0	0	0
+H129	ring	0	0	0	0	0
+H129	ring-B	0	0	0	0	0
+H129	B-ring	0	0	0	0	0
+H130	A	1	1	1	0	0
+H130	B	1	1	1	0	0
+H130	AB	0	0	0	0	0
+H130	BA	0	0	0	0	0
+H130	without first	0	0	0	0	0
+H130	ring	0	0	0	0	0
+H130	ring-B	0	0	0	0	0
+H130	B-ring	0	0	0	0	0
+H131	A	2	1	1	0	0
+H131	B	0	0	0	0	0
+H131	AB	0	0	0	0	0
+H131	BA	0	0	0	0	0
+H131	without first	0	0	0	0	0
+H131	ring	0	0	0	0	0
+H131	ring-B	0	0	0	0	0
+H131	B-ring	0	0	0	0	0
+H132	A	3	1	1	0	0
+H132	B	0	0	0	0	0
+H132	AB	0	0	0	0	0
+H132	BA	0	0	0	0	0
+H132	without first	0	0	0	0	0
+H132	ring	0	0	0	0	0
+H132	ring-B	0	0	0	0	0
+H132	B-ring	0	0	0	0	0
+H133	A	2	0	0	0	0
+H133	B	4	2	2	0	0
+H133	AB	0	0	0	0	0
+H133	BA	0	0	0	0	0
+H133	without first	0	0	0	0	0
+H133	ring	2	0	0	0	0
+H133	ring-B	0	0	0	0	0
+H133	B-ring	0	0	0	0	0
+H134	A	2	0	0	0	0
+H134	B	3	2	2	0	0
+H134	AB	0	0	0	0	0
+H134	BA	0	0	0	0	0
+H134	without first	0	0	0	0	0
+H134	ring	0	0	0	0	0
+H134	ring-B	0	0	0	0	0
+H134	B-ring	0	0	0	0	0
+V38	A	2	0	0	0	0
+V38	B	2	1	1	0	0
+V38	AB	1	0	0	0	0
+V38	BA	0	0	0	0	0
+V38	without first	1	0	0	0	0
+V38	ring	2	2	2	0	0
+V38	ring-B	0	0	0	0	0
+V38	B-ring	0	0	0	0	0
+F153+162	A	5	2	2	0	0
+F153+162	B	4	3	3	0	0
+F153+162	AB	0	0	0	0	0
+F153+162	BA	0	0	0	0	0
+F153+162	without first	0	0	0	0	0
+F153+162	ring	3	2	2	0	0
+F153+162	ring-B	0	0	0	0	0
+F153+162	B-ring	0	0	0	0	0
+185-30	A	1	0	0	0	0
+185-30	B	1	1	1	0	0
+185-30	AB	1	0	0	0	0
+185-30	BA	0	0	0	0	0
+185-30	without first	1	0	0	0	0
+185-30	ring	0	0	0	0	0
+185-30	ring-B	0	0	0	0	0
+185-30	B-ring	0	0	0	0	0
+all	A	705	286	283	53	41
+all	B	556	254	251	13	12
+all	AB	10	7	7	5	5
+all	BA	2	1	1	0	0
+all	without first	25	0	0	0	0
+all	ring	106	48	46	17	15
+all	ring-B	1	0	0	1	0
+all	B-ring	3	1	1	0	0

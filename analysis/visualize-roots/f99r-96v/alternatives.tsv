@@ -1,0 +1,17 @@
+reading	seq	exact	with_unknown	ink
+vessel_rest	G3 G296 G87 G54 G64 G75	0	0	
+vessel_guess	G75 G3 G296 G87 G54 G64 G75	0	0	
+vessel_short	G57 G3 G296 G87 G54 G64 G75	0	0	
+vessel_middle	G3 G296 G87 G54 G64	0	0	
+vessel_short_end	G75 G3 G296 G87 G54 G64 G57	0	0	
+vessel_both_short	G57 G3 G296 G87 G54 G64 G57	0	0	
+vessel_first_four	G75 G3 G296 G87	3	3	174002006 174004008 174006007
+paragraph_start	G3 G87 G54 G3 G296 G296 G75	0	0	
+above_bend	G3 G87 G54 G63 G57 G63 G75	0	0	
+before_tail	G3 G87 G54 G63 G57 G63	0	0	
+first_four	G3 G87 G54 G63	0	0	
+last_three	G57 G63 G75	2	2	174001031 174002004
+last_four	G63 G57 G63 G75	0	0	
+no_tall_start	G87 G54 G63 G57 G63 G75	0	0	
+inner_five	G87 G54 G63 G57 G63	0	0	
+middle_split	G3 G87 G54 G63 G296 G8 G63 G75	0	0	

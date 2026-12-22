@@ -1,0 +1,27 @@
+All G3 positions Counter({'unlabelled': 14220, 'G3a': 1168, 'G3b': 591, 'G3u': 108})
+all outcomes ['G13', 'G2', 'G296', 'G5', 'G54', 'G57', 'G57+G8+G8+G9', 'G75', 'G8', 'G87']
+context 27 informative cells 573 sites conditional association permutation tail 0.0186
+left 49 informative cells 496 sites conditional association permutation tail 0.239
+all n 619 counts a,b [Counter({'G296': 159, 'G57': 74, 'G13': 63, 'G87': 50, 'G2': 34, 'G75': 28, 'G5': 1}), Counter({'G57': 57, 'G296': 51, 'G2': 35, 'G87': 26, 'G13': 18, 'G75': 16, 'G5': 4, 'G57+G8+G8+G9': 1, 'G54': 1, 'G8': 1})]
+G1 n 253 counts a,b [Counter({'G296': 88, 'G13': 30, 'G57': 27, 'G87': 20, 'G2': 14, 'G75': 11}), Counter({'G2': 15, 'G296': 15, 'G87': 10, 'G57': 9, 'G13': 6, 'G75': 6, 'G5': 1, 'G8': 1})]
+other n 347 counts a,b [Counter({'G296': 67, 'G57': 43, 'G13': 32, 'G87': 27, 'G2': 20, 'G75': 17, 'G5': 1}), Counter({'G57': 48, 'G296': 36, 'G2': 18, 'G87': 13, 'G13': 10, 'G75': 10, 'G5': 3, 'G57+G8+G8+G9': 1, 'G54': 1})]
+edge n 19 counts a,b [Counter({'G57': 4, 'G296': 4, 'G87': 3, 'G13': 1}), Counter({'G87': 3, 'G13': 2, 'G2': 2})]
+development 519 correct (pooled, split), bits gained/site ((150.0, 146.0), -0.01659)
+all including reserve 619 correct (pooled, split), bits gained/site ((174.33, 170.5), -0.01182)
+pair outcomes ['G13', 'G75']
+context informative cells 13 scans 8 sites 98 G13 rate difference a minus b 0.3189 exact two-sided tail 0.0091
+held-band pair ranking 58 / 68
+left informative cells 9 scans 6 sites 54 G13 rate difference a minus b 0.5139 exact two-sided tail 0.00355
+held-band pair ranking 31 / 36
+G1 only
+left informative cells 6 scans 6 sites 47 G13 rate difference a minus b 0.4002 exact two-sided tail 0.0378
+Without scans 189 and 201 (last development band)
+left informative cells 4 scans 4 sites 28 G13 rate difference a minus b 0.0969 exact two-sided tail 1.0
+Including split lookalike as G13
+left informative cells 9 scans 6 sites 54 G13 rate difference a minus b 0.5139 exact two-sided tail 0.00355
+all n 125 counts a,b [Counter({'G13': 63, 'G75': 28}), Counter({'G13': 18, 'G75': 16})]
+G1 n 53 counts a,b [Counter({'G13': 30, 'G75': 11}), Counter({'G13': 6, 'G75': 6})]
+other n 69 counts a,b [Counter({'G13': 32, 'G75': 17}), Counter({'G13': 10, 'G75': 10})]
+edge n 3 counts a,b [Counter({'G13': 1}), Counter({'G13': 2})]
+development 119 correct (pooled, split), bits gained/site ((79.0, 75.0), -0.01699)
+all including reserve 125 correct (pooled, split), bits gained/site ((81.0, 77.0), -0.01699)

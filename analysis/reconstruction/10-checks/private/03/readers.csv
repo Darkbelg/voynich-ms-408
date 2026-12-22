@@ -1,0 +1,61 @@
+release,reader,assigned_order,batches,input_rows,replaced_original_rows,exported,filled,zero,original_batches
+01-opening,01,1 2 3 4 5 6 9 10 11 12,3,458,0,458,2,0,r01/batch2/spans.tsv r01/batch3/spans.tsv r01/spans.tsv
+01-opening,02,12 11 10 9 6 5 4 3 2 1,3,275,0,273,0,0,r02/batch2/spans.tsv r02/batch3/spans.tsv r02/spans.tsv
+01-opening,03,13 14 15 16 17 18 19 20 23 24,3,370,0,370,0,0,r03/batch2/spans.tsv r03/batch3/spans.tsv r03/spans.tsv
+01-opening,04,24 23 20 19 18 17 16 15 14 13,3,397,0,397,0,0,r04/batch2/spans.tsv r04/batch3/spans.tsv r04/spans.tsv
+01-opening,05,25 26 27 28 29 30 31 32 35 36,4,410,0,410,0,0,r05/batch2/spans.tsv r05/batch3/spans.tsv r05/spans.tsv r05/supplement/spans.tsv
+01-opening,06,36 35 32 31 30 29 28 27 26 25,4,289,0,289,0,0,r06/batch2/spans.tsv r06/batch3/spans.tsv r06/spans.tsv r06/supplement/spans.tsv
+01-opening,07,37 38 39 40 41 42 43 44 45 46 47 48,3,348,0,348,0,0,r07/batch2/spans.tsv r07/batch3/spans.tsv r07/spans.tsv
+01-opening,08,48 47 46 45 44 43 42 41 40 39 38 37,3,327,0,326,0,0,r08/batch2/spans.tsv r08/batch3/spans.tsv r08/spans.tsv
+01-opening,09,49 50 51 52 53 54 55 56 57 58,3,383,0,362,0,0,r09/batch2/spans.tsv r09/batch3/spans.tsv r09/spans.tsv
+01-opening,10,58 57 56 55 54 53 52 51 50 49,3,383,0,383,0,0,r10/batch2/spans.tsv r10/batch3/spans.tsv r10/spans.tsv
+02-plants,01,61 62 63 64 65 66 67 68,3,751,0,751,8,0,readers/01/batch2.tsv readers/01/batch3.tsv readers/01/spans.tsv
+02-plants,02,68 67 66 65 64 63 62 61,3,701,0,672,8,0,readers/02/batch2.tsv readers/02/batch3.tsv readers/02/spans.tsv
+02-plants,03,71 72 73 74 75 76 77 78,3,406,0,367,8,0,readers/03/batch2.tsv readers/03/batch3.tsv readers/03/spans.tsv
+02-plants,04,78 77 76 75 74 73 72 71,3,573,0,573,8,0,readers/04/batch2.tsv readers/04/batch3.tsv readers/04/spans.tsv
+02-plants,05,81 82 83 84 85 86,3,695,0,693,6,0,readers/05/batch2.tsv readers/05/batch3.tsv readers/05/spans.tsv
+02-plants,06,86 85 84 83 82 81,3,682,0,662,6,0,readers/06/batch2.tsv readers/06/batch3.tsv readers/06/spans.tsv
+02-plants,07,89 90 91 92 93 94,4,537,0,517,6,0,readers/07/batch2.tsv readers/07/batch3.tsv readers/07/batch4.tsv readers/07/spans.tsv
+02-plants,08,94 93 92 91 90 89,3,620,0,606,6,0,readers/08/batch2.tsv readers/08/batch3.tsv readers/08/spans.tsv
+02-plants,09,95 96 97 98 99 100 101 102 103 104,4,722,0,661,9,0,readers/09/batch2.tsv readers/09/batch3.tsv readers/09/batch4.tsv readers/09/spans.tsv
+02-plants,10,104 103 102 101 100 99 98 97 96 95,3,828,0,815,10,0,readers/10/batch2.tsv readers/10/batch3.tsv readers/10/spans.tsv
+03-wheels,01,105 106 107 108,3,155,0,155,35,0,01/spans.tsv 01/spans2.tsv 01/spans3.tsv
+03-wheels,02,108 107 106 105,3,188,0,188,62,0,02/spans.tsv 02/spans2.tsv 02/spans3.tsv
+03-wheels,03,113 114 115 116,3,188,0,188,12,0,03/spans.tsv 03/spans2.tsv 03/spans3.tsv
+03-wheels,04,116 115 114 113,3,243,0,243,36,0,04/spans.tsv 04/spans2.tsv 04/spans3.tsv
+03-wheels,05,117 118 119 120 121 122,4,318,0,318,13,0,05/spans.tsv 05/spans2.tsv 05/spans3.tsv 05/spans4.tsv
+03-wheels,06,122 121 120 119 118 117,4,283,0,283,10,0,06/spans.tsv 06/spans2.tsv 06/spans3.tsv 06/spans4.tsv
+03-wheels,07,123 124 125 126,3,287,0,287,81,0,07/spans.tsv 07/spans2.tsv 07/spans3.tsv
+03-wheels,08,126 125 124 123,3,343,0,343,92,0,08/spans.tsv 08/spans2.tsv 08/spans3.tsv
+03-wheels,09,127 128 129 130 131 132 133 134,4,433,0,433,21,0,09/spans.tsv 09/spans2.tsv 09/spans3.tsv 09/spans4.tsv
+03-wheels,10,134 133 132 131 130 129 128 127,4,454,0,454,32,0,10/spans.tsv 10/spans2.tsv 10/spans3.tsv 10/spans4.tsv
+04-foldouts,01,135 136 137 138,3,219,0,219,83,0,readers/01/spans.tsv readers/01/spans2.tsv readers/01/spans3.tsv
+04-foldouts,02,138 137 136 135,3,284,0,284,24,0,readers/02/spans.tsv readers/02/spans2.tsv readers/02/spans3.tsv
+04-foldouts,03,141 142 143 144 145 146,3,301,0,301,125,0,readers/03/spans.tsv readers/03/spans2.tsv readers/03/spans3.tsv
+04-foldouts,04,146 145 144 143 142 141,3,291,0,291,106,0,readers/04/spans.tsv readers/04/spans2.tsv readers/04/spans3.tsv
+04-foldouts,05,149 150 151 152 153 154,3,319,0,319,15,5,readers/05/spans.tsv readers/05/spans2.tsv readers/05/spans3.tsv
+04-foldouts,06,154 153 152 151 150 149,3,384,0,383,125,0,readers/06/spans.tsv readers/06/spans2.tsv readers/06/spans3.tsv
+04-foldouts,07,155 156 157,3,312,0,312,13,0,readers/07/spans.tsv readers/07/spans2.tsv readers/07/spans3.tsv
+04-foldouts,08,157 156 155,3,352,0,352,120,0,readers/08/spans.tsv readers/08/spans2.tsv readers/08/spans3.tsv
+04-foldouts,09,158,3,402,0,402,10,0,readers/09/spans.tsv readers/09/spans2.tsv readers/09/spans3.tsv
+04-foldouts,10,158,3,327,0,327,29,0,readers/10/spans.tsv readers/10/spans2.tsv readers/10/spans3.tsv
+05-labels,01,159 160 161 162 163 164,3,445,0,445,7,0,r01/batch2.tsv r01/batch3.tsv r01/spans.tsv
+05-labels,02,164 163 162 161 160 159,3,431,0,431,5,0,r02/batch2.tsv r02/batch3.tsv r02/spans.tsv
+05-labels,03,165 166 167 168 169 170,3,415,0,415,21,0,r03/batch2.tsv r03/batch3.tsv r03/spans.tsv
+05-labels,04,170 169 168 167 166 165,3,345,0,345,33,0,r04/batch2.tsv r04/batch3.tsv r04/spans.tsv
+05-labels,05,171 172,3,237,0,237,8,0,r05/batch2.tsv r05/batch3.tsv r05/spans.tsv
+05-labels,06,172 171,3,256,0,256,9,0,r06/batch2.tsv r06/batch3.tsv r06/spans.tsv
+05-labels,07,175 176 177 178,3,309,0,309,18,0,r07/batch2.tsv r07/batch3.tsv r07/spans.tsv
+05-labels,08,178 177 176 175,3,321,0,321,6,0,r08/batch2.tsv r08/batch3.tsv r08/spans.tsv
+05-labels,09,179 180 181 182,3,291,0,291,12,0,r09/batch2.tsv r09/batch3.tsv r09/spans.tsv
+05-labels,10,182 181 180 179,3,306,0,306,14,0,r10/batch2.tsv r10/batch3.tsv r10/spans.tsv
+06-text,01,183 184 185 186,3,531,0,531,72,0,readers/01/b/spans.tsv readers/01/c/spans.tsv readers/01/spans.tsv
+06-text,02,186 185 184 183,3,637,0,637,370,0,readers/02/b/spans.tsv readers/02/c/spans.tsv readers/02/spans.tsv
+06-text,03,191 192,3,319,0,319,186,0,readers/03/b/spans.tsv readers/03/c/spans.tsv readers/03/spans.tsv
+06-text,04,192 191,3,254,0,254,163,0,readers/04/b/spans.tsv readers/04/c/spans.tsv readers/04/spans.tsv
+06-text,05,193 194 195 196,3,575,210,575,444,0,readers/05/b/spans.tsv readers/05/c/spans.tsv readers/05/spans.tsv
+06-text,06,196 195 194 193,3,512,0,506,316,0,readers/06/b/spans.tsv readers/06/c/spans.tsv readers/06/spans.tsv
+06-text,07,197 198 199 200,3,536,359,531,233,0,readers/07/b/spans.tsv readers/07/c/spans.tsv readers/07/spans.tsv
+06-text,08,200 199 198 197,3,422,0,415,287,0,readers/08/b/spans.tsv readers/08/c/spans.tsv readers/08/spans.tsv
+06-text,09,201 202 203 204 205 206 207 208 209 210 211 212 213,3,588,0,587,472,0,readers/09/b/spans.tsv readers/09/c/spans.tsv readers/09/spans.tsv
+06-text,10,213 212 211 210 209 208 207 206 205 204 203 202 201,3,633,0,630,146,0,readers/10/b/spans.tsv readers/10/c/spans.tsv readers/10/spans.tsv

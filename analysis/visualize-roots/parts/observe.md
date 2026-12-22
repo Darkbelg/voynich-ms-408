@@ -1,0 +1,18 @@
+# Read the plant drawings one at a time
+
+Work under analysis/visualize-roots. Use only your assigned photographs in tiles/ and sheets/ (existing unaltered Yale colour photographs reduced for viewing, with ticks each 10% along top and left of every tile). Inspect the full tiles if small or unclear. Do not open prior notes, names, previous comparisons or other observations. No additional agents. Work from visible attachment, shape and location. Ignore writing, plant identity and folio. No outside sources.
+
+For each assigned ID record separately every clearly visible, comparable part belonging to that plant. Identify the main feature large enough to recognise even by itself. Distinguish:
+root — basal rootstock, swollen, branching or thread-like underground part. Can be isolated. Do not treat the end of a leaf stalk or a stem as a root; a green spur is not by itself a leaf.
+leaf — above-ground leaf blades, leaf whorl, spray, frond or leaf pair. Avoid treating basal fringes as leaves.
+head — flowers, buds, fruit or seed clusters. Ignore pigment spots, non-reproductive blades and bleed-through.
+Use the position on the plant and points of attachment. For a little drawing with more than one visible part supply one row per part large enough to recognise. Mark its most distinctive part main and other useful parts extra. A tiny stump is not useful. If ID has no secure part use the best provisional type with low confidence and explain. For H-IDs supply a row per part visible, even if not the most striking feature. Never invent absent parts. Choose a coherent region, e.g. a fan or an opposite leaf tier, not a single tooth or all foliage of a tall tree. For a root, include the full root unless only one division is legible. Never include parts of a neighbouring drawing when you can avoid it. Where two plants share a tile, use these positions: H050 large left, H051 little lower right, H078 left, H079 right, H082 left, H083 right, H086 left, H087 right, H119 left, H120 right.
+
+Write only parts/observations/NN.tsv with a header. Tab-separated, 7 fields:
+id	part	role	confidence	box	tags	visible
+part = root, leaf or head. role = main or extra (exactly one main per ID, maximum one row per part). confidence = clear or low. box = left,top,right,bottom as comma-separated integer percentages 0-100 of that exact assigned tile photograph from its top left, excluding gutters and tick marks. This rectangle encloses an ellipse, so include a little extra around the feature and keep adjacent parts out. Min 5% each way. tags = 3–10 space-separated morphological terms from these lists only. Use all applicable distinctive properties. visible = concise original description of this specific part only (6–16 words), without interpretation or colons.
+Shared tags: single paired triple many crowded sparse rows opposite alternate fan whorl branching horizontal upright drooping arched curved spiral crossed joined separate narrow broad round oval pointed blunt notched scalloped toothed smooth fringed spiny striped spotted segmented loop hooked tapered lobed divided radiating asymmetric pale red brown green blue dark yellow
+Root extras: swollen spindle knotted chain bulb plate thick wiry tuft strands fork comb banded collar stubs tubes holes scales crown trailing
+Leaf extras: heart arrow lance strap kidney star palm serrated feather compound split curled basal stalked sessile veins overlapping
+Head extras: disk cup bell spike ball open closed rays petals beads spray layered rim tuft brush fork hanging
+Check boxes and TSV. Do not rank, suggest names or compare drawings yet. Stop after saving your file and report briefly.

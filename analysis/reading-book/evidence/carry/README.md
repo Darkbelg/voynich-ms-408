@@ -1,0 +1,91 @@
+# Where does the opening divide?
+
+**Follow the low strokes first.** A high hook can fill the space over a genuine interval. Try a word division when both readers see separation at writing height and the next group also occurs independently. An opening that recurs after a short line gives a place to try ¶. The same opening can occur inside continuous writing. The grammar is still unknown.
+
+## Two apparent copies on f107r
+
+[Compare the openings](../../../../analysis/reading-book/index.html#compare/carry). The book gives the same five basic groups at the start of lines 30 and 34, pooling variants. In the first, the fourth sign's low foot leaves **33–36 px** before the next pocket. In the second the readers find **6–7 px**, then about 30 px after the sixth sign. One reader questions the identification of the hook at 191034004. The upper row touches the second opening shaft. Keep the first dot and try reading through the second interval. A word could recur with variable internal spacing, or the similar beginnings could take different continuations. A repeat alone does not choose between them.
+
+[Reader 1](../../../../analysis/reading-book/evidence/carry/double/1.tsv) and [reader 2](../../../../analysis/reading-book/evidence/carry/double/2.tsv) at 191030004 (x483–522 y1948–2014) and 191034004 (x495–522 y2204–2249). [Local f107r](../../../../images/191_107r_1006262.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006262)
+
+[Look inside four lines](../../../../analysis/reading-book/index.html#compare/hookgap). On f40v the foot at 80019016 stops near x1529 and the next pocket begins near x1556, while the two enclosing rectangles leave just 5 px. Both readers give 26 px at body height. Add a tentative dot. On f108r both give 18 px after 193001047, but only one calls it clear. Reopen the interval. On f55v the preceding arch may include the supposed free slant. On f114v a slant further on may belong to the following eye. Such differences could invalidate an apparent parallel.
+
+[Earlier leaves, reader 1](../../../../analysis/reading-book/evidence/carry/old/1.tsv) · [Reader 2](../../../../analysis/reading-book/evidence/carry/old/2.tsv) · [Later leaves, reader 1](../../../../analysis/reading-book/evidence/carry/new/1.tsv) · [Reader 2](../../../../analysis/reading-book/evidence/carry/new/2.tsv) · [Last pair, reader 1](../../../../analysis/reading-book/evidence/carry/last/1.tsv) · [Reader 2](../../../../analysis/reading-book/evidence/carry/last/2.tsv) · [All ten passages with local photographs, Yale URLs and addresses](../../../../analysis/reading-book/evidence/carry/passages.tsv) · [Paired readings and coordinates](../../../../analysis/reading-book/evidence/carry/observations.tsv)
+
+## Why try ¶ after line 33 on f112r?
+
+[Inspect the proposed ending](../../../../analysis/reading-book/index.html#compare/highstar). The [earlier layout review](../../../../analysis/reading-book/layout/r.tsv) already suggested a break here. The [screen for short lines](../../../../analysis/reading-book/evidence/unstared/README.md) initially missed it. The indexed right ends on lines 32–34 fall at x1945, 1711 and 2192. The middle falls short by only 14.4% of the upper span. Two readers independently followed the upward slope of the feet. They end line 32 near (2211–2220, 2074), line 33 near (1696–1698, 2198–2201) and line 34 near (2170–2173, 2239–2240). The shortfall now exceeds a quarter of both neighbouring spans. That clears the 15% width criterion. The next tall return resembles the start of line 31. Its opening has a +2.12 bit score in the book's comparison with ordinary wraps.
+
+The red star at x220 y2238 faces **33**. One reader would place the star there and allow another restart on 34. The other prefers **34** for the restart. There is no exceptional vertical gap. Keep the transition into 33 unresolved. Try a tentative ¶ after 197034033. A heading on line 33 could explain the layout just as well as a sentence. On line 34 both readers see 20–21 px after 197035004 even though the bounding boxes overlap. Try · here. The interval at 197032004 stays open. Both readers see a possible ring at 197032002 where the book has a pocket.
+
+[Reader 1 across the sheet](../../../../analysis/reading-book/evidence/carry/p197/1.md) · [Reader 2](../../../../analysis/reading-book/evidence/carry/p197/2.md) · [Initials, reader 1](../../../../analysis/reading-book/evidence/carry/pair/1.tsv) · [Reader 2](../../../../analysis/reading-book/evidence/carry/pair/2.tsv) · [Local f112r](../../../../images/197_112r_1006268.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006268)
+
+[Follow the lower row](../../../../analysis/reading-book/index.html#compare/bent). At line 37 the same check works in reverse. The line appears short only because the right fragment starting at 197037022 near x1485 is indexed on 36. Both readers follow the lower line to x2174–2175. Keep the end after 197037021. Try reading 197038026 through 197037022–040 before 197039001. The book preserves the indexed order and keeps the two disputed wraps after 197033035 and 197038026 open.
+
+**Best counterexample.** The same five assigned groups begin line 37 of f116r, without a nearby star or a preceding short line. The fourth gap measures only 8 px. Five of the ten indexed parallels even start inside lines. This weakens any claim that these five groups signal a sentence. [Local f116r](../../../../images/205_116r_1006276.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006276) · [Ink 205038001–008](../../../../analysis/reading-book/evidence/carry/last/locations.tsv)
+
+## Which line gets the star?
+
+| Folio and alternative | Independent observations |
+|---|---|
+| f105r, star at x253 y1093 beside line 9. Both favour line 10 after a 105 px step. Reading order of raised fragments remains unclear. | [First](../../../../analysis/reading-book/evidence/carry/p187/1.md) · [Second](../../../../analysis/reading-book/evidence/carry/p187/2.md) |
+| f111v, pale star at x524 y2631 beside 44. Both favour the large return on 45 after a conspicuous blank. | [First](../../../../analysis/reading-book/evidence/carry/p196/1.md) · [Second](../../../../analysis/reading-book/evidence/carry/p196/2.md) |
+| f108v, red star at x509 y2155. Both lean toward 33. A fine diagonal ends short of the star. The opening on 34 scores +3.07 bits and faces its centre. Both prior rows are full. [Leave both open](../../../../analysis/reading-book/index.html#compare/rays). | [First](../../../../analysis/reading-book/evidence/carry/p194/1.md) · [Second](../../../../analysis/reading-book/evidence/carry/p194/2.md) |
+| f112v, red star at x505 y2935. The upper point favours 44. The lower point favours a loop on 45 that also begins 46 without a star. Keep both open. | [First](../../../../analysis/reading-book/evidence/carry/p198/1.md) · [Second](../../../../analysis/reading-book/evidence/carry/p198/2.md) |
+
+[Photographs, Yale originals, retrieval dates and SHA-256 checksums](../../../../analysis/reading-book/evidence/carry/sources.tsv) · [Page reading instructions](../../../../analysis/reading-book/evidence/carry/page.md) · [Guide and gap instructions](../../../../analysis/reading-book/evidence/isolation/task.md)
+
+## Reading through a line end on f80v
+
+[Compare the turn](../../../../analysis/reading-book/index.html#compare/across) and [the continuation](../../../../analysis/reading-book/index.html#compare/continuation). Read a **·** after the descending pocket at 146032034 and continue on the next line. The first seven locations on line 33 give a particularly useful candidate word. A triangular head links to a ring, then come paired shafts, two additional cups, a two-lobed form and a pocket with a descending stroke. Another triangle follows after 50 px. The sequence between the two triangles also occurs between clear intervals on two other pages. It is a useful unit to search for, even if it eventually resolves into smaller words.
+
+| Passage in the photograph | Before the first triangle | Before the second | Independent records |
+|---|---:|---:|---|
+| f80v 32–33, 146032031–034 then 146033001–011 | End of line | 50 px | [First](../../../../analysis/reading-book/evidence/carry/s146/1.tsv) · [Second](../../../../analysis/reading-book/evidence/carry/s146/2.tsv) |
+| f77v 35, 140035024–038 | 37–44 px | 32–33 px | [First](../../../../analysis/reading-book/evidence/carry/s140/1.tsv) · [Second](../../../../analysis/reading-book/evidence/carry/s140/2.tsv) |
+| f83v 7, 152007036–050 | 37–39 px | 33–35 px | [First](../../../../analysis/reading-book/evidence/carry/s152/1.tsv) · [Second](../../../../analysis/reading-book/evidence/carry/s152/2.tsv) |
+
+The [search](../../../../analysis/reading-book/evidence/linkage/repeat/README.md) found two matches of 15 locations, even retaining the book's variant tags. The [photograph readings](../../../../analysis/reading-book/evidence/carry/matches.tsv) support a more limited statement. On f83v above the green arc both readers question the raised hook at 152007036. On f77v a stroke from above grazes the first pair of shafts and the readers differ on its tip. On f80v the right edge of the final small pocket fades. The next sign differs across the three passages. The same seven central positions between gaps are the most convincing part. [Local f80v](../../../../images/146_80v_1006219.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006219) · [Local f77v](../../../../images/140_77v_1006213.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006213) · [Local f83v](../../../../images/152_83v_1006225.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006225)
+
+This was the longest match selected after searching. The eight central locations around the wrap have 110 uninterrupted matches. Even a sentence could end between two common groups. In the [comparison with other possible following lines](../../../../analysis/reading-book/evidence/linkage/repeat/summary.tsv), 36 of 455 ordinary wraps have a match of at least four locations each side against 32.85 expected, and 6 of 85 entry breaks against 2.83. Keep the existing tentative dot on f80v. The result gives no general licence to join sentences across lines.
+
+## Does the seven-location group hold up elsewhere?
+
+[Measure the outside gaps against the six inside ones](../../../../analysis/reading-book/evidence/carry/unit.tsv). We took the firm base assignments at 146033001–007 as a candidate, ignoring all dots and counting G13 parts together. We searched uninterrupted straight fragments, excluding the three faces that supplied the match, repeat panels and scans 129–130 under the same exclusions as the [search for parallels](../../../../analysis/reading-book/evidence/linkage/repeat/plan.md). The table includes the three reference faces for inspection. The counts below exclude them. A flank is measurable if another physical location lies on that side in the same fragment, regardless of its reading. Negative distances mean the enclosing rectangles overlap.
+
+| Sample | Matches | With both neighbours | Both gaps greater than every internal gap | Both at least 20 px | Neither at least 20 px |
+|---|---:|---:|---:|---:|---:|
+| Development | 316 | 269 | 263 | 138 | 44 |
+| Reserve | 25 | 22 | 21 | 15 | 1 |
+
+A separate agent reproduced these counts from the live book without the [study code](../../../../analysis/reading-book/evidence/carry/unit.py). Requiring both neighbours to be firm drops one development example, at 92008008. **284 of 291** measurable groups have more room at both edges than anywhere inside. No internal gap in these 291 reaches 20 px. The following sign can be a triangle, ring, cups or crossed loop. This is a credible repeated unit. It could also be several tightly written elements or a formula. Its selection from a long parallel favours common forms. The widths depend on the outlines used for the signs. The reserve was already used to find the group.
+
+[Inspect the exceptions](../../../../analysis/reading-book/index.html#compare/tails). In six of the seven, a low diagonal from the following crossed loop narrows the measured gap. Even at 135078033 on f75r, where the boxes overlap by 10 px, the readers find 18–20 px at writing height. All seven have a clear gap **after** the final pocket in both reports. The loop itself at 196040042 remains tentative.
+
+The best challenge to an indivisible word is [f76v line 5](../../../../analysis/reading-book/index.html#138/138009023/0), x1572–1720 y510–613. Two matching 13 px box gaps hide a much larger space **before** the descending pocket (34–36 px) than after it (19–20 px). Both readers see separation on both sides. Retain the tentative space before it and add a tentative one after it. Test a stand-alone pocket against a detached ending and a start attached to the following shaft pair. A longer parallel with a different final sign in just this position could help choose. [Local f76v](../../../../images/138_76v_1006211.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006211)
+
+[All 35 positions](../../../../analysis/reading-book/evidence/carry/exceptions.tsv) · [First reader](../../../../analysis/reading-book/evidence/carry/earlier/1.tsv) · [Second reader](../../../../analysis/reading-book/evidence/carry/earlier/2.tsv) · [Later pages, first reader](../../../../analysis/reading-book/evidence/carry/later/1.tsv) · [Second reader](../../../../analysis/reading-book/evidence/carry/later/2.tsv) · [Source checksums for the corpus](../../../../analysis/dictionary/10-review/corpus/sources.csv)
+
+## Does the previous group still predict the opening on a new line?
+
+The [plan](../../../../analysis/reading-book/evidence/carry/plan.md) tested whether a triangle G1 appears before G87 followed by G3. Ignore proposed spaces. Compare following G75 with following G9, G54 or G63. Count each firm physical location once, keep G13 expanded and use its last part as predecessor when appropriate. Exclude overlapping panels and ambiguous transitions. Pool variants in this comparison. The [independent recount](../../../../analysis/reading-book/evidence/carry/audit/README.md) uses separate code on the same book.
+
+| Interval | Following G75 | Following the other three | Within-scan difference |
+|---|---:|---:|---:|
+| Uninterrupted writing | 2,662/4,042 | 742/2,620 | +34.29 percentage points |
+| Ordinary wrap | 152/224 | 156/231 | −0.06 points |
+| Fragment join | 3/39 | 5/46 | +5.71 points |
+| Entry break | 10/18 | 7/10 | 0.00 points |
+
+Across 66 scans supplying both comparisons and using identical scan weights, the first two differences are +33.08 and +0.27 points. Inside lines the development and reserved differences are +32.95 and +40.04. At wraps they are +2.98 and −11.69, with only 72 matched observations on reserved pages. At 40–59 px inside a line the difference persists (+12.00 and +33.03 points). Measuring to the ring includes the width of the triangle itself. Neither distance is a clean test of whether a pen movement explains the effect. Fragment joins and entry breaks are scarce, with only three comparable scans at entry breaks.
+
+A [separate pairing test](../../../../analysis/reading-book/evidence/linkage/README.md) recovered actual neighbours over swapped ones 64.6% of the time inside lines on 13 reserved scans with both kinds of transition. It scored 44.6% at wraps and 50% at entry breaks. The uncertainty includes no difference between the two transitions. [Room above the line](../../../../analysis/reading-book/evidence/clearance/README.md) also fails to explain all the tall shafts. An additional shaft within an opening row remains a weak reason to insert ¶.
+
+**Implication for reading.** Use the preceding pocket to predict a damaged triangle only inside continuous writing. At a margin, test the opening independently. A change at the margin may reflect writing conventions. This evidence cannot tell us whether the sentence continues. The reserve was withheld from fitting and used in earlier studies. These comparisons provide no untouched test of a translation.
+
+## Reproduce the revision
+
+From the reading book directory run the modules `evidence.carry.test`, `evidence.carry.packet`, `evidence.carry.matches`, `evidence.carry.unit` and `evidence.carry.check` with `python3 -m`. The [test](../../../../analysis/reading-book/evidence/carry/test.py) produces [individual locations](../../../../analysis/reading-book/evidence/carry/sites.tsv) and [grouped comparisons](../../../../analysis/reading-book/evidence/carry/summary.tsv). The [selection](../../../../analysis/reading-book/evidence/carry/packet.py) takes every occurrence of the five pooled assignments G7, G57, G8, G63 and G57 at separate firm sites on straight rows without an internal break. The [check](../../../../analysis/reading-book/evidence/carry/check.py) aligns both reports at 85 locations plus 55 around the line-end match and 35 at its exceptions, maps clear to wide and doubtful to unsure for the four changes inside lines, and verifies all sources. Reports are inputs. The book uses [reviewed proposals](../../../../analysis/reading-book/evidence/review.tsv) with [paired inspection](../../../../analysis/reading-book/evidence/inspection/apply.py).
+
+Run `python3 -m evidence.carry.previous` to reconstruct the fifth and fourth editions in memory and verify both original SHA-256 values, using the [23 earlier records](../../../../analysis/reading-book/evidence/carry/before/sites.tsv). Nine decisions changed at that step. The [next two records](../../../../analysis/reading-book/evidence/carry/before/fifth.tsv) preserve the fifth edition before the additional space on f76v. [Independent verification](../../../../analysis/reading-book/evidence/carry/audit/verification.md) · [Earlier reviews](../../../../analysis/reading-book/evidence/carry/before/review.tsv) · [Earlier proposals](../../../../analysis/reading-book/evidence/carry/before/decisions.tsv) · [Earlier paired checks](../../../../analysis/reading-book/evidence/carry/before/outcomes.tsv) · [Earlier counts](../../../../analysis/reading-book/evidence/carry/before/coverage.tsv) · [Current counts](../../../../analysis/reading-book/evidence/coverage.tsv)
+

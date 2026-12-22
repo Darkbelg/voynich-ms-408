@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Describing a drawing: the coded sheet</title><style>:root{--b:#f7f5f0;--i:#22201c;--l:#ddd7ca;--a:#2f5d62;--c:#fff}@media(prefers-color-scheme:dark){:root{--b:#1b1a18;--i:#ece7dc;--l:#3c3933;--a:#8fc1c6;--c:#262421}}body{margin:0 auto;max-width:900px;padding:24px;background:var(--b);color:var(--i);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:var(--a)}table{border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}td,th{border:1px solid var(--l);padding:5px 9px;text-align:left;vertical-align:top;overflow-wrap:normal}img{max-width:100%;height:auto;background:var(--c);border-radius:4px}blockquote{border-left:3px solid var(--l);margin-left:0;padding-left:16px}code{font-size:.88em}h1{line-height:1.2}</style><body><h1 id="describing-a-drawing-the-coded-sheet">Describing a drawing: the coded sheet</h1>
+<p>Describe <strong>what the eye sees on the drawing</strong>, not what a plant of some kind ought to have. The drawings are simple; read lines literally. Do not try to identify the plant.</p>
+<ul>
+<li><em>Terminal body</em>: each separate body at the end of a stalk (flower, bud, fruit or seed head). A composite head counts as one body.</li>
+<li><em>Blade</em>: each separate flat green unit, whether a botanist would call it a leaf or a leaflet.</li>
+<li><em>Ring of blades</em>: three or more blades from one level of an axis.</li>
+</ul>
+<p>One line per drawing, tab-separated, one code per column. Append <code>?</code> to a code when you are not sure (for example <code>opp?</code>). Use <code>h</code> when the part is cut off, hidden or unreadable. Use <code>x</code> when the question does not apply because the part is not drawn.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Question</th>
+<th>Codes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id</td>
+<td>the drawing's number</td>
+<td></td>
+</tr>
+<tr>
+<td>root, stem, leaf, flower, fruit</td>
+<td>is that part drawn?</td>
+<td>y / n / h</td>
+</tr>
+<tr>
+<td>show</td>
+<td>what the drawing shows</td>
+<td>whole (underground and above-ground parts joined) / above (above ground only) / under (underground only) / organ (one detached part) / pieces (several separate parts) / notplant</td>
+</tr>
+<tr>
+<td>rootform</td>
+<td>underground part</td>
+<td>tap (one tapering main root) / many (several equal thick roots from one point) / tuft (fine roots only) / horiz (horizontal body, with or without roots below) / round (one rounded body) / lumps (several swellings or finger-like bodies) / fork (thick body divided into 2–5 limbs)</td>
+</tr>
+<tr>
+<td>stems</td>
+<td>stems rising from the crown</td>
+<td>0 (leaves only) / 1 / 2 / 3 (three to five) / 6 (six or more)</td>
+</tr>
+<tr>
+<td>join</td>
+<td>where root and stem meet</td>
+<td>plain (continuous) / line (drawn line, ring or collar) / step (abrupt shoulder or platform) / cut (flat cut surface from which shoots rise) / scales (scales or leaf bases)</td>
+</tr>
+<tr>
+<td>runner</td>
+<td>runners</td>
+<td>none / plantlet (ends in a second small plant) / ext (sideways extension without plantlet)</td>
+</tr>
+<tr>
+<td>habit</td>
+<td>main stem</td>
+<td>unb (unbranched to the top) / upper (branches only in the upper third) / lower (branches from the lower half) / fork (forks once into 2–3 equal arms) / basal (no leafy stem, everything from the base) / wind (winding or trailing)</td>
+</tr>
+<tr>
+<td>branch</td>
+<td>arrangement of branches</td>
+<td>none / opp (opposite pairs) / alt (one at a time) / ring (several from one level) / repeat (repeated equal forking) / irr (irregular)</td>
+</tr>
+<tr>
+<td>surface</td>
+<td>stem surface</td>
+<td>plain / hair / thorn / joint (rings or swollen joints)</td>
+</tr>
+<tr>
+<td>where</td>
+<td>where leaves sit</td>
+<td>base / stem / both / top (only under the flowers)</td>
+</tr>
+<tr>
+<td>insert</td>
+<td>how blades sit on the axis</td>
+<td>opp / alt / ring / mixed (pairs below, single above) / unclear</td>
+</tr>
+<tr>
+<td>attach</td>
+<td>how a leaf joins</td>
+<td>stalk / sessile (no stalk) / clasp (surrounds the stem) / centre (stalk meets the middle of the blade) / mixed</td>
+</tr>
+<tr>
+<td>divide</td>
+<td>how a leaf is divided</td>
+<td>undiv / lob (less than halfway) / cut (more than halfway, parts still joined) / f3 / f4 / f5 / f6 (six or seven) / f8 (eight or more) separate blades from one point / r3 (1–3 pairs) / r7 (4–7 pairs) / r8 (8 or more pairs) of separate blades in two rows / fine (repeatedly divided into fine segments) / two (two clearly different forms on one plant)</td>
+</tr>
+<tr>
+<td>ringend</td>
+<td>where blades form a ring, does the axis go on beyond it?</td>
+<td>on / end / x (no ring)</td>
+</tr>
+<tr>
+<td>outline</td>
+<td>outline of one blade</td>
+<td>thread / narrow (over 4 times as long as wide) / oval / round (or kidney) / heart (notch at the stalk) / arrow (backward pointing lobes) / wedge (or fan)</td>
+</tr>
+<tr>
+<td>margin</td>
+<td>edge of the blade</td>
+<td>smooth / fine (small teeth) / coarse (large teeth) / scallop / spine</td>
+</tr>
+<tr>
+<td>veins</td>
+<td>veins drawn</td>
+<td>none / mid (midline only) / par (parallel lengthwise) / side (side veins from a midline) / rad (from the stalk point)</td>
+</tr>
+<tr>
+<td>change</td>
+<td>leaves going up the stem</td>
+<td>same / smaller / differ (other shape)</td>
+</tr>
+<tr>
+<td>pos</td>
+<td>where terminal bodies sit</td>
+<td>one (one at the top) / ends (each ends its own branch) / cluster (dense group at the top) / spike (along an upright axis above the leaves) / axil (in leaf angles) / basal (on leafless stalks from the base) / side (hanging on one side of a curved axis)</td>
+</tr>
+<tr>
+<td>count</td>
+<td>number of terminal bodies</td>
+<td>1 / 3 (two or three) / 7 (four to seven) / 20 (eight to twenty) / 21 (more than 20)</td>
+</tr>
+<tr>
+<td>form</td>
+<td>main kind of terminal body</td>
+<td>petals (3–7 separate broad petals) / rays (8 or more narrow rays round a centre) / tube (tube, bell or trumpet) / ball (closed ball or bud) / brush (tuft of threads) / lip (irregular, two-lipped or hooded) / dots (beads or dots) / cup (cup with something projecting)</td>
+</tr>
+<tr>
+<td>petals</td>
+<td>if separate petals, how many</td>
+<td>number, or x</td>
+</tr>
+<tr>
+<td>under</td>
+<td>what sits under it</td>
+<td>none / teeth (cup with pointed teeth) / tiles (scaled or tiled cup) / collar (leaf-like parts) / ball (swollen ball)</td>
+</tr>
+<tr>
+<td>form2</td>
+<td>a second kind of terminal body</td>
+<td>none / round (round, smooth) / crown (round with crown, disc or teeth on top) / pod (long pod or horn) / spiny (spiny or bristly ball) / rib (ribbed or segmented) / bunch (bunch of small round bodies)</td>
+</tr>
+<tr>
+<td>climb</td>
+<td>climbing organs</td>
+<td>none / tendril / wind (the stem winds) / hook (hooks or clinging rootlets)</td>
+</tr>
+<tr>
+<td>marks</td>
+<td>marks on blades</td>
+<td>none / one (one mark per blade) / dots / band (coloured band, tip or half)</td>
+</tr>
+<tr>
+<td>extra</td>
+<td>non-plant attachment</td>
+<td>none / animal / face / vessel</td>
+</tr>
+<tr>
+<td>crootleaf</td>
+<td>colours, as root/leaf/flower/fruit</td>
+<td>e.g. <code>brown/green/blue/x</code></td>
+</tr>
+<tr>
+<td>name</td>
+<td>does readable writing on the picture name the plant, or did a plant, manuscript or published identification come to mind?</td>
+<td><code>-</code> or the words</td>
+</tr>
+<tr>
+<td>note</td>
+<td>anything that matters and has no column, 25 words at most, no plant names</td>
+<td>text or <code>-</code></td>
+</tr>
+</tbody>
+</table></body></html>

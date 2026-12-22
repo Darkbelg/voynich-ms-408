@@ -1,0 +1,31 @@
+# Spacing, independent reading 1
+
+I inspected the [assigned boxes](spacing.tsv) on the ordinary colour TIFFs with adjacent lines or stars visible, then enlarged the ink in libvips. I used the two illustrated keys, definitions and close comparisons from the outset, switching to the late key for 189 and 193. See [source records](../sources.tsv) for provenance. Coordinates are original left, top, right, bottom. G numbers describe shapes in spatial order from left to right with the page upright. Gaps are approximate horizontal clearances between the visible bodies, in original pixels. Neither pen direction nor word divisions follow from this.
+
+## f68r1 [local](../../../images/123_68r_1006196.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006196)
+
+- **123023001–004 (467,1613,538,1716)**. Tight string just right of the pale star, sloping slightly down towards the dark-centred star. Small narrow G87-like oval, then G3 with two eyes on one high bar. Left shaft very pale and hard to follow, two feet apparent. Right foot runs into a small pocket with a right side dropping and turning left below the line (probable G75, possibly a short loop with a faint trailing stroke). A few pixels to the right a separate G63-like hooked rise from a heavy angled base. Small dark spot immediately lower right, uncertain contact. No low bar or distinct internal break.
+- **123030001–003 (629,2050,767,2105)**. Nearly horizontal to the right of a star. Narrow pointed pocket with a faint lower closure and short right edge (G57 probable, G87 possible), about 5 px to two short down-right slants touching at foot level, then a scoop whose faint high rim returns left with an open tip (G9a). No clear bar. About 9 px after the rim comes another G57, with clearer projecting leg, then about 4 px to G63. The final hook seems to rise from the upper side of its foot, faint halfway up. The space after the scoop is visible but smaller than a low pocket.
+- **123037001–003 (1722,2482,1793,2554)**. Right of the star beside the lower face, baseline rising slightly to the right. G64, small angular G87, G54. The middle enclosure lacks a clear projecting leg. The third has a thin right closure, heavy low spur and faint diagonal down-left clear of the star. About 10–12 px to the next pair of cups, appreciably wider than the few pixels between these three.
+- **123037004–007 (1800,2467,1942,2542)**. Same slope. G2 with an uneven shared bar over two feet, no clear raised mark. One additional G296, its foot almost touching both its neighbours but no clear top link. Then G64 with two distinct lobes, about 11–13 px to a curled pocket with a descending right edge and faint leftward return (G75). The space before that last pocket rivals the space after G54.
+
+## f78r [local](../../../images/141_78r_1006214.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006214)
+
+- **141005010–012 (808,613,891,670)**. Horizontal text beneath the pipe. G64, open-bottom G57 with inward left curl and separate-looking right leg joined at the top, then G54. A narrow upper loop crosses into a rightward spur with a long fine diagonal down-left, stopping just above the mark on the next line. Internal body gaps about 3–8 px.
+- **141005013–016 (911,619,1040,686)**. About 27 px clear from the G54 body. Two cups probably G2, the middle of the bar thin, possibly interrupted. A tail from above ends just short of it. One further G296 unbridged, then G64 and a tight G75 with a long left-bending descent towards the line below. No comparable gap before that final pocket. This break after G54 stands out more clearly than on f68r1.
+
+## f79r [local](../../../images/143_79r_1006216.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006216)
+
+- **143040021–023 (1284,2776,1385,2853)**. Horizontal lower text block. Rounded G87-like body visibly open at upper left, then two full G3 shafts joined high with triangular left eye and round right eye. No low bar. About 14–16 px after the right foot is a closed low pocket whose right side trails roughly 10 px down and left (short G75, possibly G57 with extended leg).
+- **143040024 (1398,2788,1431,2852)**. About 15 px farther right, G63 with a slight interruption high in the returning curve. Foot appears to touch the eye of a tall shape on the row below. No extra slant. Comparable spacing on either side of the preceding pocket, so no decisive division here.
+
+## f106r [local](../../../images/189_106r_1006260.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006260)
+
+- **189014014–020 (950,1080,1132,1139)**. Horizontal body text. G64, low angular enclosure (G87 probable, possible short G57), G54 whose upper loop meets the vertical descending from the triangular head above. Its fine lower tail runs down-left, the heavy right spur merges with the first cup of G2. Two feet under a single bare bar, about 8 px then one further G296 almost touching G64, then close G75 descending left beyond the box. No visible opening after G54. Counting the two feet of G2 separately from its neighbour gives three cups in all.
+
+## f108r [local](../../../images/193_108r_1006264.tif) · [Yale](https://collections.library.yale.edu/download/tiff/1006264)
+
+- **193013007 (570,927,677,965)**. Low pocket G57 with its own projecting leg, two free G8 slants with small upturns, then a G9 scoop whose rim returns almost to the left edge, tiny gap possible. No common top bar. The group slopes gently down-right.
+- **193013008–009 (708,936,783,984)**. New G57 with strongly linked oblique leg, about 4 px to a G63 with a dark curled tip and protruding foot. No extra slant. Roughly 38 px between the previous scoop and this pocket. A diagonal in that interval tracks back to the long right edge of a pocket above and does not join either group. The line steps lower to the right here. Space left for that tail could account for the break.
+
+The clearest distinguishing detail in the three long similar sequences is the middle low shape before G54. On f78r its underside is visibly open. On f68r1 and f106r it looks enclosed. The G54 to cup spacing also differs across the three. I would preserve both differences in any comparison. The ink alone does not establish word boundaries or a meaning.

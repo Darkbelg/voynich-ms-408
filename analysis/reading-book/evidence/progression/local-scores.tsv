@@ -1,0 +1,7 @@
+test	method	pairs	wins	ties	losses	stars	scans	per_star	per_scan
+both	loop	16	9	2	5	7	6	0.36905	0.34722
+both	length	16	11	0	5	7	6	0.64286	0.58333
+current	loop	445	242	50	153	66	20	0.57735	0.58121
+current	length	445	256	37	152	66	20	0.65618	0.65026
+exact	loop	37	23	1	13	27	14	0.64815	0.64286
+exact	length	37	0	37	0	27	14	0.5	0.5

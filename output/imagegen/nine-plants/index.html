@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nine plants · MS 408</title>
+<link rel="stylesheet" href="../../../analysis/font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1180px,91vw);background:#faf9f5;color:#20392f;font:16px/1.5 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:#8e4427}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:20px 0;font-size:14px}
+header{border-bottom:1px solid #b9bcae}
+header a:first-child,small,h3,figcaption{font:600 11px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;text-decoration:none}
+footer{border-top:1px solid #b9bcae;margin-top:3em}
+h1,h2,.name{font:400 clamp(42px,5vw,68px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:0}
+h2{font-size:30px;letter-spacing:-.02em}
+h3{margin:0}
+p{margin:10px 0;max-width:67ch}
+.intro{padding:38px 0 15px}
+.intro p{font-size:17px}
+.row{margin:24px 0 15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px;margin-bottom:50px}
+.card{text-decoration:none;display:block}
+.card img{width:100%;display:block;aspect-ratio:2/3;object-fit:contain;transition:filter .2s}
+.card:hover img{filter:brightness(.95)}
+.name{display:block;font-size:clamp(23px,2.4vw,32px);letter-spacing:-.02em;margin-top:12px}
+.sub{display:block;color:#506054;margin-top:5px;font:italic 17px/1.3 Georgia,serif}
+.num{float:right;font:14px/2 system-ui}
+nav{margin:18px 0;font-size:14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{margin:0}
+figure img{display:block;width:100%;height:min(53vw,65vh);background:#e8dfd1;object-fit:contain}
+figcaption{padding:6px 0}
+#detail{display:grid;grid-template-columns:1.75fr 1fr;gap:30px;align-items:start}
+#detail h1{font-size:clamp(34px,3.8vw,52px);margin-top:5px}
+aside{min-width:0}
+aside .sub{font-size:20px;margin-bottom:18px}
+aside p{font-size:15px}
+.links,.meta{font-size:13px;color:#42584b;overflow-wrap:anywhere}
+.links{display:flex;gap:9px 16px;flex-wrap:wrap;margin:12px 0}
+hr{border:0;border-top:1px solid #b9bcae;margin:20px 0}
+.sample{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:10px 0}
+.forms{font:42px/1.3 "MS 408 Forms",serif;text-rendering:geometricPrecision}
+.ink{display:block;flex:none;background-repeat:no-repeat;max-width:100%}
+@media(max-width:900px){#detail{grid-template-columns:1fr;gap:12px}.grid{gap:20px 12px}figure img{height:67vw}}
+@media(max-width:640px){.grid{grid-template-columns:1fr 1fr}.num{float:none;display:block}.sub{font-size:15px}.pair{gap:6px}figcaption,small{font-size:10px}.intro{padding-top:20px}header{font-size:12px}.intro p{font-size:15px}}
+</style>
+<header><a href="#index">Beinecke MS 408 &nbsp; / &nbsp; Herbarium</a><a href="../nine-plants.zip" download>Download nine PNGs ↓</a></header>
+<main></main>
+<footer><span>Yale University Library · Beinecke MS 408</span><div class="links"><a href="../../../PLANTS.md">Working names</a><a href="sources.tsv">Sources &amp; checksums</a><a href="prompts.json">Generation prompts</a></div></footer>
+<script>
+const cards=[{"id": "H017", "name": "Pansy", "taxon": "Viola · wild pansy group", "folio": "f9v", "comparison": "auslasser-197r", "note": "Five flowers combine blue and pale petals with two kinds of foliage. The narrow divisions above contrast with four simple lower blades. The drawing leaves field and wild pansy hard to separate.", "file": "f9v-pansy.png", "tier": "High confidence", "scan": "20", "width": "2812", "height": "3797", "view": "analysis/herbal-index/views/H017.jpg", "source": "images/020_9v_1006093.tif", "url": "https://collections.library.yale.edu/download/tiff/1006093", "runs": [{"word": 2000101, "box": [578, 454, 769, 616], "ink": "20001001 20001002 20001003 20001004 20001005", "forms": "◬▲◆▲◈", "groups": "G7b · G87 · G2 · G87 · G63", "gap": "clear"}]}, {"id": "H011", "name": "Castor", "taxon": "Ricinus communis", "folio": "f6v", "comparison": "marciana-0525", "note": "Star-shaped leaves sit below six prickly heads. A seventh overlaps the stem lower down. The spread of the heads is unusual for castor, but globe thistle fits the leaves poorly.", "file": "f6v-castor.png", "tier": "High confidence", "scan": "14", "width": "2753", "height": "3797", "view": "analysis/herbal-index/views/H011.jpg", "source": "images/014_6v_1006087.tif", "url": "https://collections.library.yale.edu/download/tiff/1006087", "runs": [{"word": 1400101, "box": [593, 411, 713, 492], "ink": "14001001 14001002 14001003 14001004", "forms": "■▲✦◈", "groups": "G3 · G87 · G57 · G63", "gap": "possible"}]}, {"id": "H084", "name": "Herb Paris", "taxon": "Paris · possibly P. quadrifolia", "folio": "f42v", "comparison": "auslasser-130r", "note": "Five broad leaves meet at one level below a solitary star. The reconstruction treats the dark centre as a berry. The four spreading roots leave no clear sign of a creeping rhizome.", "file": "f42v-herb-paris.png", "tier": "High confidence", "scan": "84", "width": "2882", "height": "3769", "view": "analysis/herbal-index/views/H084.jpg", "source": "images/084_42v_1006157.tif", "url": "https://collections.library.yale.edu/download/tiff/1006157", "runs": [{"word": 8400101, "box": [904, 416, 1262, 709], "ink": "84001001 84001002 84001003", "forms": "?◆▲", "groups": "Open · G2 · G87", "gap": "possible"}]}, {"id": "H003", "name": "Water lily", "taxon": "Nenufar · historical group", "folio": "f2v", "comparison": "well336-026", "note": "A deep notch meets the stalk of a round pad above a thick, scarred base. Floating heart fits the flared flower better. The pad hides the flower stalk and the colour remains open.", "file": "f2v-water-lily.png", "tier": "High confidence", "scan": "6", "width": "2771", "height": "3797", "view": "analysis/herbal-index/views/H003.jpg", "source": "images/006_2v_1006079.tif", "url": "https://collections.library.yale.edu/download/tiff/1006079", "runs": [{"word": 600101, "box": [746, 591, 904, 714], "ink": "6001001 6001002 6001003 6001004 6001005 6001006", "forms": "■▲▲▼▼▷", "groups": "G3 · G87 · G87 · G8 · G8 · G9", "gap": "clear"}]}, {"id": "H089", "name": "Poppy", "taxon": "Papaver", "folio": "f44v", "comparison": "jac-0226", "note": "Two ribbed capsules narrow onto their stalks and end in flat discs. Parsley could explain the divided foliage but would leave the capsules unexplained. The species remains open.", "file": "f44v-poppy.png", "tier": "High confidence", "scan": "88", "width": "2882", "height": "3769", "view": "analysis/herbal-index/views/H089.jpg", "source": "images/088_44v_1006161.tif", "url": "https://collections.library.yale.edu/download/tiff/1006161", "runs": [{"word": 8800101, "box": [908, 384, 1033, 484], "ink": "88001001 88001002 88001003", "forms": "■◉▲", "groups": "G3 · G5 · G87", "gap": "clear"}]}, {"id": "H119", "name": "Daisy", "taxon": "Bellis", "folio": "f87v", "comparison": "auslasser-200r", "note": "One bare stalk rises from a fan of spoon-shaped leaves to a small head with many rays. The thick forked root is a poor fit for a daisy. A root from the neighbouring drawing crosses it.", "file": "f87v-daisy.png", "tier": "High confidence", "scan": "160", "width": "2893", "height": "3697", "view": "analysis/herbal-index/views/H119.jpg", "source": "images/160_87v_1043429.tif", "url": "https://collections.library.yale.edu/download/tiff/1043429", "runs": [{"word": 16000101, "box": [771, 371, 1082, 554], "ink": "160001001 160001002 160001003 160001004 160001005", "forms": "◬◆●●✚", "groups": "G7b · G2 · G296 · G296 · G75", "gap": "clear"}, {"word": 16001001, "box": [1320, 2240, 1540, 2397], "ink": "160010001 160010002 160010003 160010004 160010005", "forms": "△◆●●✚", "groups": "G7a · G2 · G296 · G296 · G75", "gap": "clear"}]}, {"id": "H001", "name": "Deadly nightshade", "taxon": "Atropa belladonna", "folio": "f1v", "comparison": "marciana-0075", "note": "Two leafy arches flank a dark dome in a pale cup. The glossy berry is an interpretation. Its position at the very top and the broad, uneven base are difficult to explain.", "file": "f1v-deadly-nightshade.png", "tier": "Original test", "scan": "4", "width": "2804", "height": "3797", "view": "analysis/herbal-index/views/H001.jpg", "source": "images/004_1v_1006077.tif", "url": "https://collections.library.yale.edu/download/tiff/1006077", "runs": [{"word": 400101, "box": [590, 1804, 738, 1945], "ink": "754 755 756 757", "forms": "■◆◈✚", "groups": "G3 · G2 · G63 · G75", "gap": "clear"}]}, {"id": "H004", "name": "Vervain", "taxon": "Verbena officinalis", "folio": "f3r", "comparison": "cotton-054-01", "note": "The historical comparison rests on alternating red and green sweeps and the tuft of roots. A fern also fits the outline. The reconstruction turns the dots into buds, although the drawing shows no distinct flower.", "file": "f3r-vervain.png", "tier": "Original test", "scan": "7", "width": "2691", "height": "3770", "view": "analysis/herbal-index/views/H004.jpg", "source": "images/007_3r_1006080.tif", "url": "https://collections.library.yale.edu/download/tiff/1006080", "runs": [{"word": 700101, "box": [379, 541, 595, 645], "ink": "7001001 7001002 7001003 7001004 7001005", "forms": "■◉●▲◈", "groups": "G3 · G5 · G296 · G87 · G63", "gap": "possible"}]}, {"id": "H072", "name": "Black henbane", "taxon": "Hyoscyamus niger", "folio": "f37v", "comparison": "auslasser-143r", "note": "Three dark ovals with little crowns rise above tiers of scalloped leaves. The round lower blades and long finger-like roots weaken the match. The drawing leaves the nature of the three heads open.", "file": "f37v-black-henbane.png", "tier": "Original test", "scan": "74", "width": "2882", "height": "3769", "view": "analysis/herbal-index/views/H072.jpg", "source": "images/074_37v_1006147.tif", "url": "https://collections.library.yale.edu/download/tiff/1006147", "runs": [{"word": 7400101, "box": [923, 479, 1093, 623], "ink": "74001001 74001002 74001003 74001004 74001005", "forms": "■◉▲★✚", "groups": "G3 · G5 · G87 · G64 · G75", "gap": "possible"}]}];
+const root='../../../', main=document.querySelector('main');
+function section(start,end,title){
+ return '<div class="row"><h2>'+title+'</h2><small>'+String(end-start).padStart(2,'0')+' plates</small></div><div class="grid">'+
+ cards.slice(start,end).map(c=>`<a class="card" href="#${c.id}"><img src="${c.file}" alt="Generated reconstruction of ${c.name}"><span class="name"><span class="num">${c.folio}${c.id==='H119'?' left':''} ↗</span>${c.name}</span><span class="sub">${c.taxon}</span></a>`).join('')+'</div>'
+}
+function specimen(c,r){
+ const [x,y,X,Y]=r.box, w=X-x+28,h=Y-y+28,scale=Math.min(1,196/w,150/h), ink=r.ink.split(' ');
+ const plate=root+'analysis/parallel/plates/'+c.scan.padStart(3,'0')+'.jpg';
+ return `<div class="sample"><a aria-label="Inspect original ink in the visual book" href="${root}analysis/parallel/index.html#${c.scan}/0/${ink[0]}" class="ink" style="width:${w*scale}px;height:${h*scale}px;background-image:url(${plate});background-size:${c.width*scale}px ${c.height*scale}px;background-position:${(14-x)*scale}px ${(14-y)*scale}px"></a><span class="forms" aria-label="${r.groups}">${r.forms}</span></div>
+ <div class="meta">${r.groups}<br><a href="${root}analysis/reading-book/index.html#${c.scan}/${ink[0]}/0">Ink ${ink[0]}–${ink.at(-1)}</a> · ${r.gap} gap after<br> x ${x}–${X} &nbsp; y ${y}–${Y} · scan ${c.scan}</div>`
+}
+function render(){
+ const i=cards.findIndex(c=>c.id===location.hash.slice(1)), c=cards[i];
+ if(!c){
+ main.innerHTML=`<div class="intro"><h1>Nine plants</h1><p>Choose a plant to compare its reconstruction with the manuscript and inspect the opening words. The proposed names guided the generated images. The writing remains undeciphered.</p></div>`+section(0,6,'High-confidence matches')+section(6,9,'Original test plants');
+ }else{
+ main.innerHTML=`<nav><a href="#index">← All plants</a><span><a href="#${cards[(i+8)%9].id}">Previous</a> &nbsp; ${i+1} / 9 &nbsp; <a href="#${cards[(i+1)%9].id}">Next</a></span></nav>
+ <div id="detail"><div><div class="pair">
+ <figure><a href="${root+c.view}"><img src="${root+c.view}" alt="Yale photograph of ${c.folio}"></a><figcaption>${c.folio}${c.id==='H119'?' left':''} · Yale drawing</figcaption></figure>
+ <figure><a href="${c.file}"><img src="${c.file}" alt="Generated ${c.name}"></a><figcaption>AI reconstruction</figcaption></figure></div>
+ <div class="links"><a href="${c.file}" download>Save PNG ↓</a><a href="${root+c.source}">Local TIFF</a><a href="${c.url}">Yale original</a><a href="${root}analysis/herbal-index/index.html#compare/${c.id}/${c.comparison}">Historical comparison</a></div></div>
+ <aside><small>${c.tier} &nbsp; / &nbsp; ${c.id}</small><h1>${c.name}</h1><span class="sub">${c.taxon}</span><p>${c.note}</p>
+ <hr><h3>${c.runs.length===1?'Opening group':'Upper and lower openings'}</h3>
+ <p>${c.id==='H119'?'Two plants share this page. Neither passage clearly labels the daisy.':'The first indexed group begins a passage. Its meaning is open.'}
+ ${c.id==='H084'?'The initial flourish remains unclassified.':c.id==='H011'?'The first gap is especially narrow. The next group could belong with this one.':''}</p>
+ ${c.runs.map(r=>specimen(c,r)).join('')}<p class="meta">MS 408 Forms · G13 expanded · <a href="${root}analysis/dictionary/10-review/visual/reader-guide/index.html">Sign guide</a></p></aside></div>`
+ }
+ window.scrollTo(0,0)
+}
+window.onhashchange=render;render()
+</script>
+</html>

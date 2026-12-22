@@ -1,0 +1,721 @@
+pool	criterion	tied	mode	canister	variant	recipe	drawings	botanical	total	complete	targeted	matched	organ_compatible	jar_in_list	list_in_jar	assignment	unused	extra_botanical	other	absent_terms
+multi	fewest_gaps	salerno-21	lead	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-21	lead	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi	equal_count	salerno-21	lead	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	roots-12	lead	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi	most_drawings	roots-12	lead	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi	equal_count		lead	2	main		4					0					6 7 8 9			
+multi	fewest_gaps	salerno-12a salerno-12b	lead	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi	most_drawings	salerno-12a salerno-12b	lead	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi	equal_count		lead	3	main		2					0					10 11			
+multi	fewest_gaps	salerno-01a	lead	4	main	salerno-01a	4	20	27	yes	0	1	1	0	0	16 = 12 white bryony (rank 1)	13 14 15	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	most_drawings	salerno-01a	lead	4	main	salerno-01a	4	20	27	yes	0	1	1	0	0	16 = 12 white bryony (rank 1)	13 14 15	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count		lead	4	main		4					0					13 14 15 16			
+multi	fewest_gaps		lead	5	main		3					0					17 18 19			
+multi	most_drawings		lead	5	main		3					0					17 18 19			
+multi	equal_count		lead	5	main		3					0					17 18 19			
+multi	fewest_gaps		lead	6	main		3					0					20 21 22			
+multi	most_drawings		lead	6	main		3					0					20 21 22			
+multi	equal_count		lead	6	main		3					0					20 21 22			
+multi	fewest_gaps	english-094	lead	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	most_drawings	english-094	lead	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count		lead	7	main		4					0					23 24 25 26			
+multi	fewest_gaps		lead	8	main		3					0					27 28 29			
+multi	most_drawings		lead	8	main		3					0					27 28 29			
+multi	equal_count		lead	8	main		3					0					27 28 29			
+multi	fewest_gaps	salerno-01a salerno-01b	lead	9	main	salerno-01a	3	20	27	yes	0	1	1	0	0	32 = 3 cuckoo-pint root (rank 1)	30 31	19	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	most_drawings	salerno-01a salerno-01b	lead	9	main	salerno-01a	3	20	27	yes	0	1	1	0	0	32 = 3 cuckoo-pint root (rank 1)	30 31	19	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count		lead	9	main		3					0					30 31 32			
+multi	fewest_gaps		lead	10	main		4					0					33 34 35 36			
+multi	most_drawings		lead	10	main		4					0					33 34 35 36			
+multi	equal_count		lead	10	main		4					0					33 34 35 36			
+multi	fewest_gaps		lead	11	main		2					0					37 38			
+multi	most_drawings		lead	11	main		2					0					37 38			
+multi	equal_count		lead	11	main		2					0					37 38			
+multi	fewest_gaps		lead	12	main		6					0					40 41 42 43 44 45			
+multi	most_drawings		lead	12	main		6					0					40 41 42 43 44 45			
+multi	equal_count		lead	12	main		6					0					40 41 42 43 44 45			
+multi	fewest_gaps		lead	13	main		4					0					46 47 48 49			
+multi	most_drawings		lead	13	main		4					0					46 47 48 49			
+multi	equal_count		lead	13	main		4					0					46 47 48 49			
+multi	fewest_gaps	salerno-29	lead	14	main	salerno-29	5	38	42	yes	0	1	1	0	0	53 = 2 valerian (rank 1)	50 51 52 54	37	4	marsh mallow root | spignel (?) | long aristolochia | round aristolochia | black hellebore | pennyroyal | hyssop | mugwort | cinquefoil | rue | bay leaf | sweet flag | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | laurel berries | gentian (?) | nettle | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi	most_drawings	salerno-29	lead	14	main	salerno-29	5	38	42	yes	0	1	1	0	0	53 = 2 valerian (rank 1)	50 51 52 54	37	4	marsh mallow root | spignel (?) | long aristolochia | round aristolochia | black hellebore | pennyroyal | hyssop | mugwort | cinquefoil | rue | bay leaf | sweet flag | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | laurel berries | gentian (?) | nettle | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi	equal_count		lead	14	main		5					0					50 51 52 53 54			
+multi	fewest_gaps		lead	15	main		3					0					55 56 57			
+multi	most_drawings		lead	15	main		3					0					55 56 57			
+multi	equal_count		lead	15	main		3					0					55 56 57			
+multi	fewest_gaps		lead	16	main		4					0					58 59 60 61			
+multi	most_drawings		lead	16	main		4					0					58 59 60 61			
+multi	equal_count		lead	16	main		4					0					58 59 60 61			
+multi	fewest_gaps		lead	17	main		3					0					62 63 64			
+multi	most_drawings		lead	17	main		3					0					62 63 64			
+multi	equal_count		lead	17	main		3					0					62 63 64			
+multi	fewest_gaps		lead	18	main		3					0					65 66 67			
+multi	most_drawings		lead	18	main		3					0					65 66 67			
+multi	equal_count		lead	18	main		3					0					65 66 67			
+multi	fewest_gaps	german-37	lead	19	main	german-37	12	4	6	yes	0	1	1	0	0	71 = 3 lily roots (rank 1)	68 69 70 72 73 74 75 76 77 78 79	3	2	betony | celandine roots | white horehound (?)
+multi	most_drawings	salerno-16	lead	19	main	salerno-16	12	27	28	yes	0	2	2	0	0	68 = 23 wild carrot (rank 1) | 75 = 15 mandrake (rank 1)	69 70 71 72 73 74 76 77 78 79	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	salerno-11	lead	19	main	salerno-11	12	12	14	yes	0	1	0	0	0	75 = 3 mandrake leaves (rank 1)	68 69 70 71 72 73 74 76 77 78 79	11	2	poplar buds | red poppy | bramble leaf tips | henbane | black nightshade | common stonecrop | lettuce | houseleek | burdock | violet | pennywort
+multi	fewest_gaps	salerno-23	lead	20	main	salerno-23	7	2	4	yes	0	1	1	0	0	82 = 2 radish root (rank 1)	80 81 83 84 85 86	1	2	fennel root
+multi	most_drawings	salerno-23	lead	20	main	salerno-23	7	2	4	yes	0	1	1	0	0	82 = 2 radish root (rank 1)	80 81 83 84 85 86	1	2	fennel root
+multi	equal_count	english-059	lead	20	main	english-059	7	7	7	yes	0	1	1	0	0	83 = 1 lily root (rank 1)	80 81 82 84 85 86	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi	fewest_gaps	english-162	lead	21	main	english-162	7	2	3	yes	0	1	1	0	0	91 = 1 ginger (rank 1)	87 88 89 90 92 93	1	1	pepper
+multi	most_drawings	salerno-16	lead	21	main	salerno-16	7	27	28	yes	0	2	2	0	0	87 = 15 mandrake (rank 1) | 91 = 7 ginger (rank 1)	88 89 90 92 93	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi	equal_count	english-059	lead	21	main	english-059	7	7	7	yes	0	1	1	0	0	90 = 1 lily root (rank 1)	87 88 89 91 92 93	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi	fewest_gaps	salerno-23	lead	23	main	salerno-23	8	2	4	yes	0	1	1	0	0	98 = 2 radish root (rank 1)	95 96 97 99 100 101 102	1	2	fennel root
+multi	most_drawings	salerno-16	lead	23	main	salerno-16	8	27	28	yes	0	2	2	0	0	95 = 23 wild carrot (rank 1) | 101 = 15 mandrake (rank 1)	96 97 98 99 100 102	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count		lead	23	main		8					0					95 96 97 98 99 100 101 102			
+multi	fewest_gaps	german-37	lead	24	main	german-37	6	4	6	yes	0	1	1	0	0	103 = 3 lily roots (rank 1)	104 105 106 107 108	3	2	betony | celandine roots | white horehound (?)
+multi	most_drawings	german-37	lead	24	main	german-37	6	4	6	yes	0	1	1	0	0	103 = 3 lily roots (rank 1)	104 105 106 107 108	3	2	betony | celandine roots | white horehound (?)
+multi	equal_count	english-264	lead	24	main	english-264	6	6	7	yes	0	1	1	0	0	103 = 2 lily (rank 1)	104 105 106 107 108	5	1	iris? | hyssop | fig | raisins | fennel
+multi	fewest_gaps	salerno-23	lead	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi	most_drawings	salerno-23	lead	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi	equal_count	salerno-21	lead	25	main	salerno-21	5	5	6	yes	0	1	1	0	0	110 = 1 mandrake juice (rank 1)	109 111 112 113	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	salerno-04a	lead	27	main	salerno-04a	11	8	12	yes	0	1	1	0	0	115 = 6 ivy gum (rank 1)	116 117 118 119 120 121 122 123 124 125	7	4	marsh mallow root | linseed | fenugreek | squill | turpentine | galbanum | resin
+multi	most_drawings	salerno-04a	lead	27	main	salerno-04a	11	8	12	yes	0	1	1	0	0	115 = 6 ivy gum (rank 1)	116 117 118 119 120 121 122 123 124 125	7	4	marsh mallow root | linseed | fenugreek | squill | turpentine | galbanum | resin
+multi	equal_count		lead	27	main		11					0					115 116 117 118 119 120 121 122 123 124 125			
+multi	fewest_gaps		lead	28	main		5					0					126 127 128 129 130			
+multi	most_drawings		lead	28	main		5					0					126 127 128 129 130			
+multi	equal_count		lead	28	main		5					0					126 127 128 129 130			
+multi	fewest_gaps	roots-12	lead	29	main	roots-12	13	3	8	yes	0	1	1	0	0	133 = 2 maidenhair fern (rank 1)	131 132 134 135 136 137 138 139 140 141 142 143	2	5	cleaned liquorice | dried hyssop
+multi	most_drawings	roots-12	lead	29	main	roots-12	13	3	8	yes	0	1	1	0	0	133 = 2 maidenhair fern (rank 1)	131 132 134 135 136 137 138 139 140 141 142 143	2	5	cleaned liquorice | dried hyssop
+multi	equal_count		lead	29	main		13					0					131 132 133 134 135 136 137 138 139 140 141 142 143			
+multi	fewest_gaps	english-280	lead	30	main	english-280	10	2	3	yes	0	1	1	0	0	159 = 1 mint juice (rank 1)	144 145 146 147 148 158 160 161 162	1	1	wormwood juice
+multi	most_drawings	english-094	lead	30	main	english-094	10	7	7	yes	0	2	2	0	0	146 = 5 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	5	0	violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count	english-015	lead	30	main	english-015	10	10	12	yes	0	2	2	0	0	146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	8	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | agrimony? | Indian myrobalan
+multi	fewest_gaps	german-15 german-46	lead	32	main	german-15	9	2	2	yes	0	1	1	0	0	172 = 2 bay berry powder (rank 1)	154 155 156 157 168 169 170 171	1	0	turnip juice (?)
+multi	most_drawings	german-15 german-46	lead	32	main	german-15	9	2	2	yes	0	1	1	0	0	172 = 2 bay berry powder (rank 1)	154 155 156 157 168 169 170 171	1	0	turnip juice (?)
+multi	equal_count	english-093	lead	32	main	english-093	9	9	11	yes	0	1	1	0	0	156 = 5 mint leaves (rank 1)	154 155 157 168 169 170 171 172	8	2	aloes | turpeth? | colocynth pulp | wormwood leaves | mastic resin | anise | cinnamon | bdellium resin
+multi	fewest_gaps	english-094	lead	33	main	english-094	9	7	7	yes	0	1	1	0	0	174 = 5 polypody fern (rank 1)	173 175 176 186 187 188 189 190	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	most_drawings	english-094	lead	33	main	english-094	9	7	7	yes	0	1	1	0	0	174 = 5 polypody fern (rank 1)	173 175 176 186 187 188 189 190	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count	english-279	lead	33	main	english-279	9	9	9	yes	0	1	1	0	0	174 = 2 polypody fern (rank 1)	173 175 176 186 187 188 189 190	8	0	French lavender flowers? | anise | fennel | licorice | raisins | wormwood leaves | chebulic myrobalan rind? | turpeth?
+multi	fewest_gaps	german-46	lead	34	main	german-46	9	2	2	yes	0	1	1	0	0	179 = 2 mallow (rank 1)	177 178 180 191 192 193 194 195	1	0	green lettuce leaves
+multi	most_drawings	roots-10	lead	34	main	roots-10	9	14	17	yes	0	2	2	0	0	179 = 8 mallow root (rank 1) | 192 = 3 maidenhair fern (rank 1)	177 178 180 191 193 194 195	12	3	horehound | hyssop | calamint | anise seed | celery root | fennel root | fenugreek seed | iris | flax seed | quince seed | seedless raisins | dried figs
+multi	equal_count		lead	34	main		9					0					177 178 179 180 191 192 193 194 195			
+multi	fewest_gaps	german-46	lead	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi	most_drawings	german-46	lead	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi	equal_count	english-090 english-097 english-397	lead	35	main	english-090	10	10	12	yes	0	1	1	0	0	196 = 10 mint leaves (rank 1)	181 182 183 184 185 197 198 199 200	9	2	aloes | turpeth? | colocynth pulp | mastic resin | bdellium resin | ginger | anise | cinnamon | wormwood leaves
+multi	fewest_gaps	salerno-21	lead	38	main	salerno-21	2	5	6	yes	0	1	1	0	0	203 = 1 mandrake juice (rank 1)	204	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-12a salerno-12b	lead	38	main	salerno-12a	2	62	78	yes	0	2	2	1	0	203 = 46 mandrake (rank 1) | 204 = 24 cuckoo-pint (rank 1)		60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi	equal_count		lead	38	main		2					0					203 204			
+multi	fewest_gaps	english-004	lead	39	main	english-004	2	4	4	yes	0	1	1	0	0	206 = 1 borage flowers (rank 1)	205	3	0	violet flowers | purging cassia | tamarind
+multi	most_drawings	english-004	lead	39	main	english-004	2	4	4	yes	0	1	1	0	0	206 = 1 borage flowers (rank 1)	205	3	0	violet flowers | purging cassia | tamarind
+multi	equal_count		lead	39	main		2					0					205 206			
+multi	fewest_gaps	salerno-21	lead	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-21	lead	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	equal_count	salerno-21	lead	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	english-162	lead	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	most_drawings	english-162	lead	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	equal_count	english-162	lead	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	fewest_gaps	targeted-05	lead	42	main	targeted-05	13	2	2	yes	1	1	1	0	0	227 = 2 great plantain juice (rank 1)	214 215 216 218 219 220 221 222 223 224 225 226	1	0	broom seed
+multi	most_drawings	targeted-05	lead	42	main	targeted-05	13	2	2	yes	1	1	1	0	0	227 = 2 great plantain juice (rank 1)	214 215 216 218 219 220 221 222 223 224 225 226	1	0	broom seed
+multi	equal_count		lead	42	main		13					0					214 215 216 218 219 220 221 222 223 224 225 226 227			
+multi	fewest_gaps	english-094	lead	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	most_drawings	english-094	lead	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count		lead	43	main		5					0					229 230 231 232 233			
+multi	fewest_gaps	english-142	lead	44	main	english-142	5	7	8	yes	0	1	1	0	0	237 = 2 cyclamen (rank 1)	234 235 236 238	6	1	mouse-ear hawkweed? | coconut? | squirting cucumber root | nutmeg | sweet flag? | pellitory?
+multi	most_drawings	english-142	lead	44	main	english-142	5	7	8	yes	0	1	1	0	0	237 = 2 cyclamen (rank 1)	234 235 236 238	6	1	mouse-ear hawkweed? | coconut? | squirting cucumber root | nutmeg | sweet flag? | pellitory?
+multi	equal_count		lead	44	main		5					0					234 235 236 237 238			
+multi	fewest_gaps		lead	45	main		3					0					239 240 241			
+multi	most_drawings		lead	45	main		3					0					239 240 241			
+multi	equal_count		lead	45	main		3					0					239 240 241			
+multi	fewest_gaps	trotula-17	both	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi	most_drawings	trotula-17	both	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi	equal_count	salerno-21	both	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	roots-12	both	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi	most_drawings	roots-12	both	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi	equal_count		both	2	main		4					0					6 7 8 9			
+multi	fewest_gaps	salerno-12a salerno-12b	both	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi	most_drawings	salerno-12a salerno-12b	both	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi	equal_count		both	3	main		2					0					10 11			
+multi	fewest_gaps	trotula-03 trotula-08	both	4	main	trotula-03	4	3	4	yes	0	1	1	0	0	16 = 1 marsh mallow (rank 2)	13 14 15	2	1	violet | rose
+multi	most_drawings	trotula-03 trotula-08	both	4	main	trotula-03	4	3	4	yes	0	1	1	0	0	16 = 1 marsh mallow (rank 2)	13 14 15	2	1	violet | rose
+multi	equal_count	english-399 english-415 trotula-22 trotula-23	both	4	main	english-399	4	4	4	yes	0	1	1	0	0	16 = 2 marshmallow (rank 2)	13 14 15	3	0	mallow | barley flour | oats?
+multi	fewest_gaps	german-19	both	5	main	german-19	3	3	4	yes	0	1	1	0	0	19 = 1 horseradish (rank 2)	17 18	2	1	white hellebore | its seeds (?)
+multi	most_drawings	german-19	both	5	main	german-19	3	3	4	yes	0	1	1	0	0	19 = 1 horseradish (rank 2)	17 18	2	1	white hellebore | its seeds (?)
+multi	equal_count	german-19	both	5	main	german-19	3	3	4	yes	0	1	1	0	0	19 = 1 horseradish (rank 2)	17 18	2	1	white hellebore | its seeds (?)
+multi	fewest_gaps		both	6	main		3					0					20 21 22			
+multi	most_drawings		both	6	main		3					0					20 21 22			
+multi	equal_count		both	6	main		3					0					20 21 22			
+multi	fewest_gaps	english-094	both	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	most_drawings	english-094	both	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count		both	7	main		4					0					23 24 25 26			
+multi	fewest_gaps	german-26	both	8	main	german-26	3	2	2	yes	1	1	1	0	0	27 = 1 tormentil (rank 2)	28 29	1	0	bistort or related knotweed (?)
+multi	most_drawings	german-26	both	8	main	german-26	3	2	2	yes	1	1	1	0	0	27 = 1 tormentil (rank 2)	28 29	1	0	bistort or related knotweed (?)
+multi	equal_count	english-155	both	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi	fewest_gaps	salerno-21	both	9	main	salerno-21	3	5	6	yes	0	1	1	0	0	31 = 1 mandrake juice (rank 2)	30 32	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-12a salerno-12b	both	9	main	salerno-12a	3	62	78	yes	0	2	2	0	0	31 = 46 mandrake (rank 2) | 32 = 24 cuckoo-pint (rank 1)	30	60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi	equal_count		both	9	main		3					0					30 31 32			
+multi	fewest_gaps	salerno-01a	both	10	main	salerno-01a	4	20	27	yes	0	2	2	0	0	33 = 12 white bryony (rank 2) | 36 = 3 cuckoo-pint root (rank 2)	34 35	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	most_drawings	salerno-01a	both	10	main	salerno-01a	4	20	27	yes	0	2	2	0	0	33 = 12 white bryony (rank 2) | 36 = 3 cuckoo-pint root (rank 2)	34 35	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count		both	10	main		4					0					33 34 35 36			
+multi	fewest_gaps		both	11	main		2					0					37 38			
+multi	most_drawings		both	11	main		2					0					37 38			
+multi	equal_count		both	11	main		2					0					37 38			
+multi	fewest_gaps	english-094	both	12	main	english-094	6	7	7	yes	0	1	1	0	0	41 = 5 polypody fern (rank 2)	40 42 43 44 45	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	most_drawings	english-094	both	12	main	english-094	6	7	7	yes	0	1	1	0	0	41 = 5 polypody fern (rank 2)	40 42 43 44 45	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count		both	12	main		6					0					40 41 42 43 44 45			
+multi	fewest_gaps		both	13	main		4					0					46 47 48 49			
+multi	most_drawings		both	13	main		4					0					46 47 48 49			
+multi	equal_count		both	13	main		4					0					46 47 48 49			
+multi	fewest_gaps	english-334	both	14	main	english-334	5	3	6	yes	0	1	1	0	0	53 = 1 leek (rank 2)	50 51 52 54	2	3	cabbage | wheat
+multi	most_drawings	english-334	both	14	main	english-334	5	3	6	yes	0	1	1	0	0	53 = 1 leek (rank 2)	50 51 52 54	2	3	cabbage | wheat
+multi	equal_count		both	14	main		5					0					50 51 52 53 54			
+multi	fewest_gaps		both	15	main		3					0					55 56 57			
+multi	most_drawings		both	15	main		3					0					55 56 57			
+multi	equal_count		both	15	main		3					0					55 56 57			
+multi	fewest_gaps		both	16	main		4					0					58 59 60 61			
+multi	most_drawings		both	16	main		4					0					58 59 60 61			
+multi	equal_count		both	16	main		4					0					58 59 60 61			
+multi	fewest_gaps	salerno-01a	both	17	main	salerno-01a	3	20	27	yes	0	1	1	0	0	62 = 12 white bryony (rank 2)	63 64	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	most_drawings	salerno-01a	both	17	main	salerno-01a	3	20	27	yes	0	1	1	0	0	62 = 12 white bryony (rank 2)	63 64	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count		both	17	main		3					0					62 63 64			
+multi	fewest_gaps	german-19	both	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi	most_drawings	german-19	both	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi	equal_count	german-19	both	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi	fewest_gaps	english-162	both	19	main	english-162	12	2	3	yes	0	1	1	0	0	71 = 1 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	1	1	pepper
+multi	most_drawings	salerno-16	both	19	main	salerno-16	12	27	28	yes	0	3	3	0	0	68 = 23 wild carrot (rank 1) | 71 = 7 ginger (rank 2) | 75 = 15 mandrake (rank 1)	69 70 72 73 74 76 77 78 79	24	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	salerno-13	both	19	main	salerno-13	12	12	14	yes	0	1	1	0	0	71 = 6 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	11	2	rose | licorice | cinnamon | cloves | spikenard | galangal | nutmeg | zedoary | storax | watercress | wild celery
+multi	fewest_gaps	english-162	both	20	main	english-162	7	2	3	yes	0	1	1	0	0	83 = 1 ginger (rank 2)	80 81 82 84 85 86	1	1	pepper
+multi	most_drawings	salerno-16	both	20	main	salerno-16	7	27	28	yes	0	3	3	0	0	80 = 15 mandrake (rank 1) | 83 = 7 ginger (rank 2) | 85 = 23 wild carrot (rank 2)	81 82 84 86	24	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	english-059	both	20	main	english-059	7	7	7	yes	0	1	1	0	0	83 = 1 lily root (rank 1)	80 81 82 84 85 86	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi	fewest_gaps	english-162	both	21	main	english-162	7	2	3	yes	0	1	1	0	0	90 = 1 ginger (rank 2)	87 88 89 91 92 93	1	1	pepper
+multi	most_drawings	salerno-01a salerno-01b	both	21	main	salerno-01a	7	20	27	yes	0	2	2	0	0	87 = 6 succulent radish (rank 2) | 90 = 19 ginger (rank 2)	88 89 91 92 93	18	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | pepper
+multi	equal_count	english-059	both	21	main	english-059	7	7	7	yes	0	1	1	0	0	90 = 1 lily root (rank 1)	87 88 89 91 92 93	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi	fewest_gaps	salerno-23	both	23	main	salerno-23	8	2	4	yes	0	1	1	0	0	98 = 2 radish root (rank 1)	95 96 97 99 100 101 102	1	2	fennel root
+multi	most_drawings	salerno-16	both	23	main	salerno-16	8	27	28	yes	0	2	2	0	0	95 = 23 wild carrot (rank 1) | 101 = 15 mandrake (rank 1)	96 97 98 99 100 102	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count		both	23	main		8					0					95 96 97 98 99 100 101 102			
+multi	fewest_gaps	salerno-23	both	24	main	salerno-23	6	2	4	yes	0	1	1	0	0	107 = 2 radish root (rank 2)	103 104 105 106 108	1	2	fennel root
+multi	most_drawings	salerno-16	both	24	main	salerno-16	6	27	28	yes	0	2	2	0	0	103 = 23 wild carrot (rank 2) | 104 = 15 mandrake (rank 2)	105 106 107 108	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	english-264	both	24	main	english-264	6	6	7	yes	0	1	1	0	0	103 = 2 lily (rank 1)	104 105 106 107 108	5	1	iris? | hyssop | fig | raisins | fennel
+multi	fewest_gaps	salerno-23	both	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi	most_drawings	salerno-23	both	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi	equal_count	salerno-21	both	25	main	salerno-21	5	5	6	yes	0	1	1	0	0	110 = 1 mandrake juice (rank 1)	109 111 112 113	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	german-46	both	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi	most_drawings	german-46	both	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi	equal_count		both	27	main		11					0					115 116 117 118 119 120 121 122 123 124 125			
+multi	fewest_gaps	german-46 targeted-05	both	28	main	german-46	5	2	2	yes	0	1	1	0	0	127 = 2 mallow (rank 2)	126 128 129 130	1	0	green lettuce leaves
+multi	most_drawings	german-46 targeted-05	both	28	main	german-46	5	2	2	yes	0	1	1	0	0	127 = 2 mallow (rank 2)	126 128 129 130	1	0	green lettuce leaves
+multi	equal_count	english-373	both	28	main	english-373	5	5	6	yes	0	1	1	0	0	127 = 1 mallow (rank 2)	126 128 129 130	4	1	marshmallow | marshmallow seeds | flax seeds | fig
+multi	fewest_gaps	german-46	both	29	main	german-46	13	2	2	yes	0	1	1	0	0	133 = 2 mallow (rank 2)	131 132 134 135 136 137 138 139 140 141 142 143	1	0	green lettuce leaves
+multi	most_drawings	roots-10	both	29	main	roots-10	13	14	17	yes	0	2	2	0	0	133 = 3 maidenhair fern (rank 1) | 138 = 8 mallow root (rank 2)	131 132 134 135 136 137 139 140 141 142 143	12	3	horehound | hyssop | calamint | anise seed | celery root | fennel root | fenugreek seed | iris | flax seed | quince seed | seedless raisins | dried figs
+multi	equal_count	english-359	both	29	main	english-359	13	13	14	yes	0	1	1	0	0	133 = 9 mallow seeds (rank 2)	131 132 134 135 136 137 138 139 140 141 142 143	12	1	pistachio | pine? | flax seeds | fenugreek | raisins | fig | jujube | sebesten | storax resin? | bdellium resin | mastic resin | frankincense
+multi	fewest_gaps	english-150 english-280	both	30	main	english-150	10	2	3	yes	0	1	1	0	0	145 = 1 agrimony leaves (rank 2)	144 146 147 148 158 159 160 161 162	1	1	olive leaves
+multi	most_drawings	english-094	both	30	main	english-094	10	7	7	yes	0	2	2	0	0	146 = 5 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	5	0	violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count	english-015	both	30	main	english-015	10	10	12	yes	0	2	2	0	0	146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	8	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | agrimony? | Indian myrobalan
+multi	fewest_gaps	german-15 german-46	both	32	main	german-15	9	2	2	yes	0	1	1	0	0	154 = 2 bay berry powder (rank 2)	155 156 157 168 169 170 171 172	1	0	turnip juice (?)
+multi	most_drawings	salerno-01a salerno-01b	both	32	main	salerno-01a	9	20	27	yes	0	2	2	0	0	154 = 7 bay leaf (rank 2) | 156 = 8 sage (rank 2)	155 157 168 169 170 171 172	18	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count	english-093	both	32	main	english-093	9	9	11	yes	0	1	1	0	0	156 = 5 mint leaves (rank 1)	154 155 157 168 169 170 171 172	8	2	aloes | turpeth? | colocynth pulp | wormwood leaves | mastic resin | anise | cinnamon | bdellium resin
+multi	fewest_gaps	german-15	both	33	main	german-15	9	2	2	yes	0	1	1	0	0	190 = 2 bay berry powder (rank 2)	173 174 175 176 186 187 188 189	1	0	turnip juice (?)
+multi	most_drawings	salerno-01a salerno-01b	both	33	main	salerno-01a	9	20	27	yes	0	2	2	0	0	175 = 3 cuckoo-pint root (rank 2) | 190 = 7 bay leaf (rank 2)	173 174 176 186 187 188 189	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count	english-279	both	33	main	english-279	9	9	9	yes	0	1	1	0	0	174 = 2 polypody fern (rank 1)	173 175 176 186 187 188 189 190	8	0	French lavender flowers? | anise | fennel | licorice | raisins | wormwood leaves | chebulic myrobalan rind? | turpeth?
+multi	fewest_gaps	german-46 targeted-05	both	34	main	german-46	9	2	2	yes	0	1	1	0	0	179 = 2 mallow (rank 1)	177 178 180 191 192 193 194 195	1	0	green lettuce leaves
+multi	most_drawings	roots-10	both	34	main	roots-10	9	14	17	yes	0	2	2	0	0	179 = 8 mallow root (rank 1) | 192 = 3 maidenhair fern (rank 1)	177 178 180 191 193 194 195	12	3	horehound | hyssop | calamint | anise seed | celery root | fennel root | fenugreek seed | iris | flax seed | quince seed | seedless raisins | dried figs
+multi	equal_count		both	34	main		9					0					177 178 179 180 191 192 193 194 195			
+multi	fewest_gaps	german-46	both	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi	most_drawings	english-373	both	35	main	english-373	10	5	6	yes	0	2	2	0	0	184 = 1 mallow (rank 1) | 200 = 4 flax seeds (rank 2)	181 182 183 185 196 197 198 199	3	1	marshmallow | marshmallow seeds | fig
+multi	equal_count	english-090 english-097 english-397	both	35	main	english-090	10	10	12	yes	0	1	1	0	0	196 = 10 mint leaves (rank 1)	181 182 183 184 185 197 198 199 200	9	2	aloes | turpeth? | colocynth pulp | mastic resin | bdellium resin | ginger | anise | cinnamon | wormwood leaves
+multi	fewest_gaps	salerno-21	both	38	main	salerno-21	2	5	6	yes	0	1	1	0	0	203 = 1 mandrake juice (rank 1)	204	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-12a salerno-12b	both	38	main	salerno-12a	2	62	78	yes	0	2	2	1	0	203 = 46 mandrake (rank 1) | 204 = 24 cuckoo-pint (rank 1)		60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi	equal_count		both	38	main		2					0					203 204			
+multi	fewest_gaps	english-155	both	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi	most_drawings	english-155	both	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi	equal_count		both	39	main		2					0					205 206			
+multi	fewest_gaps	salerno-21	both	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-21	both	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	equal_count	salerno-21	both	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	english-162	both	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	most_drawings	english-162	both	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	equal_count	english-162	both	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	fewest_gaps	german-46 targeted-05	both	42	main	german-46	13	2	2	yes	0	1	1	0	0	219 = 2 mallow (rank 2)	214 215 216 218 220 221 222 223 224 225 226 227	1	0	green lettuce leaves
+multi	most_drawings	salerno-14	both	42	main	salerno-14	13	35	39	yes	0	3	3	0	0	220 = 29 wormwood (rank 2) | 222 = 19 polypody (rank 1) | 224 = 4 sweet flag (rank 2)	214 215 216 218 219 221 223 225 226 227	32	4	aloe | cinnamon | wall germander | saffron | cassia tree bark | rhubarb | spikenard | costmary | mastic | hazelwort | silphium (?) | squill | asafetida | ammoniacum | bdellium | St John’s wort | dodder | wild cabbage juice | white pepper | long pepper | camel grass | Smyrnian ginger | myrobalans | colocynth | Smyrnian serapinum gum | opoponax | long aristolochia | parsley | felwort | poppy | scammony | black pepper
+multi	equal_count	english-359	both	42	main	english-359	13	13	14	yes	0	1	1	0	0	219 = 9 mallow seeds (rank 2)	214 215 216 218 220 221 222 223 224 225 226 227	12	1	pistachio | pine? | flax seeds | fenugreek | raisins | fig | jujube | sebesten | storax resin? | bdellium resin | mastic resin | frankincense
+multi	fewest_gaps	english-094	both	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	most_drawings	english-094	both	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi	equal_count		both	43	main		5					0					229 230 231 232 233			
+multi	fewest_gaps	salerno-23	both	44	main	salerno-23	5	2	4	yes	0	1	1	0	0	236 = 2 radish root (rank 2)	234 235 237 238	1	2	fennel root
+multi	most_drawings	salerno-01a salerno-01b	both	44	main	salerno-01a	5	20	27	yes	0	2	2	0	0	236 = 6 succulent radish (rank 2) | 237 = 3 cuckoo-pint root (rank 2)	234 235 238	18	7	rosemary | marjoram | pellitory of Spain | rue | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count		both	44	main		5					0					234 235 236 237 238			
+multi	fewest_gaps		both	45	main		3					0					239 240 241			
+multi	most_drawings		both	45	main		3					0					239 240 241			
+multi	equal_count		both	45	main		3					0					239 240 241			
+multi	fewest_gaps	trotula-17	loose	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi	most_drawings	trotula-17	loose	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi	equal_count	salerno-21	loose	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	german-37	loose	2	main	german-37	4	4	6	yes	0	2	2	0	0	6 = 2 celandine roots (rank 1) | 7 = 1 betony (rank 2)	8 9	2	2	lily roots | white horehound (?)
+multi	most_drawings	german-37	loose	2	main	german-37	4	4	6	yes	0	2	2	0	0	6 = 2 celandine roots (rank 1) | 7 = 1 betony (rank 2)	8 9	2	2	lily roots | white horehound (?)
+multi	equal_count	german-37	loose	2	main	german-37	4	4	6	yes	0	2	2	0	0	6 = 2 celandine roots (rank 1) | 7 = 1 betony (rank 2)	8 9	2	2	lily roots | white horehound (?)
+multi	fewest_gaps	english-410	loose	3	main	english-410	2	2	3	yes	0	1	1	0	0	10 = 2 plantain juice (rank 2)	11	1	1	acacia?
+multi	most_drawings	english-410	loose	3	main	english-410	2	2	3	yes	0	1	1	0	0	10 = 2 plantain juice (rank 2)	11	1	1	acacia?
+multi	equal_count	english-410	loose	3	main	english-410	2	2	3	yes	0	1	1	0	0	10 = 2 plantain juice (rank 2)	11	1	1	acacia?
+multi	fewest_gaps	trotula-03 trotula-08	loose	4	main	trotula-03	4	3	4	yes	0	1	1	0	0	16 = 1 marsh mallow (rank 2)	13 14 15	2	1	violet | rose
+multi	most_drawings	trotula-21	loose	4	main	trotula-21	4	6	7	yes	0	2	2	0	0	15 = 6 dove’s-foot cranesbill root (rank 1) | 16 = 5 marsh mallow (rank 2)	13 14	4	1	saxifrage | sea holly | old cabbage | mugwort
+multi	equal_count	english-399 english-415 trotula-22 trotula-23	loose	4	main	english-399	4	4	4	yes	0	1	1	0	0	16 = 2 marshmallow (rank 2)	13 14 15	3	0	mallow | barley flour | oats?
+multi	fewest_gaps	english-041 german-19	loose	5	main	english-041	3	3	4	yes	0	1	1	0	0	17 = 2 celandine (rank 1)	18 19	2	1	rue leaves | agrimony
+multi	most_drawings	english-041 german-19	loose	5	main	english-041	3	3	4	yes	0	1	1	0	0	17 = 2 celandine (rank 1)	18 19	2	1	rue leaves | agrimony
+multi	equal_count	english-041 german-19	loose	5	main	english-041	3	3	4	yes	0	1	1	0	0	17 = 2 celandine (rank 1)	18 19	2	1	rue leaves | agrimony
+multi	fewest_gaps	english-264	loose	6	main	english-264	3	6	7	yes	0	1	1	0	0	22 = 1 iris? (rank 2)	20 21	5	1	lily | hyssop | fig | raisins | fennel
+multi	most_drawings	english-264	loose	6	main	english-264	3	6	7	yes	0	1	1	0	0	22 = 1 iris? (rank 2)	20 21	5	1	lily | hyssop | fig | raisins | fennel
+multi	equal_count		loose	6	main		3					0					20 21 22			
+multi	fewest_gaps	german-15 german-26	loose	7	main	german-15	4	2	2	yes	0	1	1	0	0	23 = 1 turnip juice (?) (rank 1)	24 25 26	1	0	bay berry powder
+multi	most_drawings	german-15 german-26	loose	7	main	german-15	4	2	2	yes	0	1	1	0	0	23 = 1 turnip juice (?) (rank 1)	24 25 26	1	0	bay berry powder
+multi	equal_count		loose	7	main		4					0					23 24 25 26			
+multi	fewest_gaps	german-26	loose	8	main	german-26	3	2	2	yes	1	2	2	0	1	27 = 1 tormentil (rank 2) | 29 = 2 bistort or related knotweed (?) (rank 1)	28	0	0	
+multi	most_drawings	german-26	loose	8	main	german-26	3	2	2	yes	1	2	2	0	1	27 = 1 tormentil (rank 2) | 29 = 2 bistort or related knotweed (?) (rank 1)	28	0	0	
+multi	equal_count	english-155	loose	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi	fewest_gaps	salerno-21	loose	9	main	salerno-21	3	5	6	yes	0	1	1	0	0	31 = 1 mandrake juice (rank 2)	30 32	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-12a salerno-12b	loose	9	main	salerno-12a	3	62	78	yes	0	2	2	0	0	31 = 46 mandrake (rank 2) | 32 = 24 cuckoo-pint (rank 1)	30	60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi	equal_count		loose	9	main		3					0					30 31 32			
+multi	fewest_gaps	english-041 english-355	loose	10	main	english-041	4	3	4	yes	0	1	1	0	0	33 = 2 celandine (rank 1)	34 35 36	2	1	rue leaves | agrimony
+multi	most_drawings	salerno-01a	loose	10	main	salerno-01a	4	20	27	yes	0	2	2	0	0	33 = 12 white bryony (rank 2) | 36 = 3 cuckoo-pint root (rank 2)	34 35	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count	english-400	loose	10	main	english-400	4	4	4	yes	0	1	1	0	0	33 = 2 celandine (rank 1)	34 35 36	3	0	fennel water | vervain | eyebright
+multi	fewest_gaps	salerno-25	loose	11	main	salerno-25	2	6	9	yes	0	1	1	0	0	38 = 4 squill (rank 1)	37	5	3	marsh mallow root | linseed | fenugreek seed | turpentine | galbanum
+multi	most_drawings	salerno-25	loose	11	main	salerno-25	2	6	9	yes	0	1	1	0	0	38 = 4 squill (rank 1)	37	5	3	marsh mallow root | linseed | fenugreek seed | turpentine | galbanum
+multi	equal_count		loose	11	main		2					0					37 38			
+multi	fewest_gaps	english-410	loose	12	main	english-410	6	2	3	yes	0	1	1	0	0	44 = 2 plantain juice (rank 2)	40 41 42 43 45	1	1	acacia?
+multi	most_drawings	english-410	loose	12	main	english-410	6	2	3	yes	0	1	1	0	0	44 = 2 plantain juice (rank 2)	40 41 42 43 45	1	1	acacia?
+multi	equal_count	english-312 english-385 trotula-21	loose	12	main	english-312	6	6	7	yes	0	1	1	0	0	44 = 5 plantain juice (rank 2)	40 41 42 43 45	5	1	myrrh | sarcocolla gum? | cinnamon | frankincense | barley water
+multi	fewest_gaps	german-15	loose	13	main	german-15	4	2	2	yes	0	1	1	0	0	46 = 1 turnip juice (?) (rank 2)	47 48 49	1	0	bay berry powder
+multi	most_drawings	german-15	loose	13	main	german-15	4	2	2	yes	0	1	1	0	0	46 = 1 turnip juice (?) (rank 2)	47 48 49	1	0	bay berry powder
+multi	equal_count	german-37	loose	13	main	german-37	4	4	6	yes	0	1	1	0	0	47 = 1 betony (rank 1)	46 48 49	3	2	celandine roots | lily roots | white horehound (?)
+multi	fewest_gaps	english-334	loose	14	main	english-334	5	3	6	yes	0	1	1	0	0	53 = 1 leek (rank 2)	50 51 52 54	2	3	cabbage | wheat
+multi	most_drawings	salerno-19a	loose	14	main	salerno-19a	5	45	53	yes	0	3	3	0	0	51 = 20 asparagus (rank 1) | 52 = 17 saxifrage (rank 1) | 53 = 2 valerian (rank 1)	50 54	42	8	marsh mallow root | hog’s fennel | long aristolochia | round aristolochia | elecampane | hyssop | pennyroyal | mugwort | creeping cinquefoil | rue | bay leaves | sweet flag | greater knapweed | rosemary | honeysuckle | galingale | wall germander | butcher’s broom | fennel | anise | wild celery | Florentine iris | lovage | gromwell | parsley | sermountain | poppy (?) | watercress (?) | dill | laurel berries | juniper | snakeroot (?) | nettle seed | citron seed | mustard seed | spurge | camel’s hay | costmary | pellitory | frankincense | mastic | myrrh
+multi	equal_count	english-328	loose	14	main	english-328	5	5	6	yes	0	1	1	0	0	51 = 4 asparagus (rank 1)	50 52 53 54	4	1	fennel root | parsley | butcher's broom | smallage?
+multi	fewest_gaps	german-26	loose	15	main	german-26	3	2	2	yes	1	1	1	0	0	55 = 2 bistort or related knotweed (?) (rank 2)	56 57	1	0	tormentil
+multi	most_drawings	german-26	loose	15	main	german-26	3	2	2	yes	1	1	1	0	0	55 = 2 bistort or related knotweed (?) (rank 2)	56 57	1	0	tormentil
+multi	equal_count	english-390 english-404 english-412	loose	15	main	english-390	3	3	4	yes	0	1	1	0	0	56 = 2 plantain (rank 1)	55 57	2	1	barley | pomegranate rind
+multi	fewest_gaps	english-041	loose	16	main	english-041	4	3	4	yes	0	1	1	0	0	60 = 2 celandine (rank 2)	58 59 61	2	1	rue leaves | agrimony
+multi	most_drawings	trotula-21	loose	16	main	trotula-21	4	6	7	yes	0	2	2	0	0	59 = 6 dove’s-foot cranesbill root (rank 1) | 60 = 1 saxifrage (rank 1)	58 61	4	1	sea holly | old cabbage | mugwort | marsh mallow
+multi	equal_count	english-400	loose	16	main	english-400	4	4	4	yes	0	1	1	0	0	60 = 2 celandine (rank 2)	58 59 61	3	0	fennel water | vervain | eyebright
+multi	fewest_gaps	roots-16 roots-18 roots-20	loose	17	main	roots-16	3	7	9	yes	0	1	1	0	0	62 = 1 bryony root (rank 2)	63 64	6	2	dwarf elder root | sea caltrop (?) | squirting cucumber root | squill | iris | fern root
+multi	most_drawings	roots-16 roots-18 roots-20	loose	17	main	roots-16	3	7	9	yes	0	1	1	0	0	62 = 1 bryony root (rank 2)	63 64	6	2	dwarf elder root | sea caltrop (?) | squirting cucumber root | squill | iris | fern root
+multi	equal_count		loose	17	main		3					0					62 63 64			
+multi	fewest_gaps	german-19	loose	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi	most_drawings	german-19	loose	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi	equal_count	german-19	loose	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi	fewest_gaps	english-162	loose	19	main	english-162	12	2	3	yes	0	1	1	0	0	71 = 1 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	1	1	pepper
+multi	most_drawings	salerno-16	loose	19	main	salerno-16	12	27	28	yes	0	4	4	0	0	68 = 23 wild carrot (rank 1) | 71 = 7 ginger (rank 2) | 75 = 15 mandrake (rank 1) | 78 = 12 Florentine iris (rank 1)	69 70 72 73 74 76 77 79	23	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	salerno-13	loose	19	main	salerno-13	12	12	14	yes	0	1	1	0	0	71 = 6 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	11	2	rose | licorice | cinnamon | cloves | spikenard | galangal | nutmeg | zedoary | storax | watercress | wild celery
+multi	fewest_gaps	english-162	loose	20	main	english-162	7	2	3	yes	0	1	1	0	0	83 = 1 ginger (rank 2)	80 81 82 84 85 86	1	1	pepper
+multi	most_drawings	salerno-16	loose	20	main	salerno-16	7	27	28	yes	0	4	4	0	0	80 = 15 mandrake (rank 1) | 83 = 7 ginger (rank 2) | 84 = 12 Florentine iris (rank 1) | 85 = 23 wild carrot (rank 2)	81 82 86	23	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	english-059	loose	20	main	english-059	7	7	7	yes	0	1	1	0	0	83 = 1 lily root (rank 1)	80 81 82 84 85 86	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi	fewest_gaps	english-162	loose	21	main	english-162	7	2	3	yes	0	1	1	0	0	90 = 1 ginger (rank 2)	87 88 89 91 92 93	1	1	pepper
+multi	most_drawings	salerno-16	loose	21	main	salerno-16	7	27	28	yes	0	3	3	0	0	87 = 15 mandrake (rank 1) | 90 = 7 ginger (rank 2) | 91 = 12 Florentine iris (rank 2)	88 89 92 93	24	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi	equal_count	english-059	loose	21	main	english-059	7	7	7	yes	0	1	1	0	0	90 = 1 lily root (rank 1)	87 88 89 91 92 93	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi	fewest_gaps	salerno-23	loose	23	main	salerno-23	8	2	4	yes	0	1	1	0	0	98 = 2 radish root (rank 1)	95 96 97 99 100 101 102	1	2	fennel root
+multi	most_drawings	salerno-16	loose	23	main	salerno-16	8	27	28	yes	0	2	2	0	0	95 = 23 wild carrot (rank 1) | 101 = 15 mandrake (rank 1)	96 97 98 99 100 102	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	salerno-24	loose	23	main	salerno-24	8	8	10	yes	0	1	1	0	0	98 = 2 radish root (?) (rank 1)	95 96 97 99 100 101 102	7	2	fennel root | celery root | Macedonian parsley root (?) | asparagus root | butcher’s broom root (?) | saxifrage root (?) | polypody
+multi	fewest_gaps	salerno-23	loose	24	main	salerno-23	6	2	4	yes	0	1	1	0	0	107 = 2 radish root (rank 2)	103 104 105 106 108	1	2	fennel root
+multi	most_drawings	salerno-16	loose	24	main	salerno-16	6	27	28	yes	0	2	2	0	0	103 = 23 wild carrot (rank 2) | 104 = 15 mandrake (rank 2)	105 106 107 108	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi	equal_count	english-264	loose	24	main	english-264	6	6	7	yes	0	1	1	0	0	103 = 2 lily (rank 1)	104 105 106 107 108	5	1	iris? | hyssop | fig | raisins | fennel
+multi	fewest_gaps	salerno-23	loose	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi	most_drawings	salerno-16	loose	25	main	salerno-16	5	27	28	yes	0	2	2	0	0	110 = 15 mandrake (rank 1) | 111 = 12 Florentine iris (rank 2)	109 112 113	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi	equal_count	salerno-21	loose	25	main	salerno-21	5	5	6	yes	0	1	1	0	0	110 = 1 mandrake juice (rank 1)	109 111 112 113	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	german-46	loose	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi	most_drawings	german-46	loose	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi	equal_count		loose	27	main		11					0					115 116 117 118 119 120 121 122 123 124 125			
+multi	fewest_gaps	german-46 targeted-05	loose	28	main	german-46	5	2	2	yes	0	1	1	0	0	127 = 2 mallow (rank 2)	126 128 129 130	1	0	green lettuce leaves
+multi	most_drawings	salerno-29	loose	28	main	salerno-29	5	38	42	yes	0	2	2	0	0	126 = 13 sweet flag (rank 2) | 130 = 30 nettle (rank 1)	127 128 129	36	4	marsh mallow root | valerian | spignel (?) | long aristolochia | round aristolochia | black hellebore | pennyroyal | hyssop | mugwort | cinquefoil | rue | bay leaf | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | laurel berries | gentian (?) | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi	equal_count	english-006 english-114	loose	28	main	english-006	5	5	5	yes	0	1	1	0	0	129 = 2 violet flowers (rank 1)	126 127 128 130	4	0	borage flowers | plum | purging cassia | tamarind
+multi	fewest_gaps	german-34	loose	29	main	german-34	13	3	4	yes	0	2	2	0	0	133 = 1 wild mallow roots (rank 2) | 136 = 3 olive oil (rank 2)	131 132 134 135 137 138 139 140 141 142 143	1	1	dwarf elder (?)
+multi	most_drawings	salerno-19a	loose	29	main	salerno-19a	13	45	53	yes	0	3	3	0	0	131 = 36 nettle seed (rank 2) | 142 = 15 rosemary (rank 1) | 143 = 34 juniper (rank 2)	132 133 134 135 136 137 138 139 140 141	42	8	marsh mallow root | valerian | hog’s fennel | long aristolochia | round aristolochia | elecampane | hyssop | pennyroyal | mugwort | creeping cinquefoil | rue | bay leaves | sweet flag | greater knapweed | honeysuckle | saxifrage | galingale | wall germander | asparagus | butcher’s broom | fennel | anise | wild celery | Florentine iris | lovage | gromwell | parsley | sermountain | poppy (?) | watercress (?) | dill | laurel berries | snakeroot (?) | citron seed | mustard seed | spurge | camel’s hay | costmary | pellitory | frankincense | mastic | myrrh
+multi	equal_count	english-359	loose	29	main	english-359	13	13	14	yes	0	1	1	0	0	133 = 9 mallow seeds (rank 2)	131 132 134 135 136 137 138 139 140 141 142 143	12	1	pistachio | pine? | flax seeds | fenugreek | raisins | fig | jujube | sebesten | storax resin? | bdellium resin | mastic resin | frankincense
+multi	fewest_gaps	english-150 english-160 english-280	loose	30	main	english-150	10	2	3	yes	0	1	1	0	0	145 = 1 agrimony leaves (rank 2)	144 146 147 148 158 159 160 161 162	1	1	olive leaves
+multi	most_drawings	english-015	loose	30	main	english-015	10	10	12	yes	0	3	3	0	0	145 = 9 agrimony? (rank 2) | 146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 147 158 159 160 161 162	7	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | Indian myrobalan
+multi	equal_count	english-015	loose	30	main	english-015	10	10	12	yes	0	3	3	0	0	145 = 9 agrimony? (rank 2) | 146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 147 158 159 160 161 162	7	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | Indian myrobalan
+multi	fewest_gaps	trotula-04	loose	32	main	trotula-04	9	3	3	yes	0	2	2	0	0	154 = 2 bay leaves (rank 2) | 156 = 1 pennyroyal (rank 1)	155 157 168 169 170 171 172	1	0	willow-weed
+multi	most_drawings	salerno-29	loose	32	main	salerno-29	9	38	42	yes	0	4	4	0	0	154 = 28 laurel berries (rank 2) | 156 = 7 pennyroyal (rank 1) | 170 = 30 nettle (rank 2) | 172 = 12 bay leaf (rank 1)	155 157 168 169 171	34	4	marsh mallow root | valerian | spignel (?) | long aristolochia | round aristolochia | black hellebore | hyssop | mugwort | cinquefoil | rue | sweet flag | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | gentian (?) | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi	equal_count	english-364	loose	32	main	english-364	9	9	10	yes	0	1	1	0	0	168 = 2 iris? (rank 2)	154 155 156 157 169 170 171 172	8	1	birthwort root | fennel | parsley | butcher's broom | asparagus | grass? | smallage? | gentian
+multi	fewest_gaps	german-15	loose	33	main	german-15	9	2	2	yes	0	1	1	0	0	190 = 2 bay berry powder (rank 2)	173 174 175 176 186 187 188 189	1	0	turnip juice (?)
+multi	most_drawings	salerno-12a salerno-12b	loose	33	main	salerno-12a	9	62	78	yes	0	3	3	0	0	174 = 49 poppy (rank 2) | 175 = 24 cuckoo-pint (rank 2) | 190 = 3 laurel berry (rank 2)	173 176 186 187 188 189	59	16	houseleek | cloves | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi	equal_count	english-279	loose	33	main	english-279	9	9	9	yes	0	1	1	0	0	174 = 2 polypody fern (rank 1)	173 175 176 186 187 188 189 190	8	0	French lavender flowers? | anise | fennel | licorice | raisins | wormwood leaves | chebulic myrobalan rind? | turpeth?
+multi	fewest_gaps	german-46 targeted-05	loose	34	main	german-46	9	2	2	yes	0	1	1	0	0	179 = 2 mallow (rank 1)	177 178 180 191 192 193 194 195	1	0	green lettuce leaves
+multi	most_drawings	english-385	loose	34	main	english-385	9	6	7	yes	0	2	2	0	0	177 = 3 water lily (rank 1) | 194 = 5 plantain (rank 2)	178 179 180 191 192 193 195	4	1	lettuce | purslane | white vine leaves? | barley
+multi	equal_count	english-010	loose	34	main	english-010	9	9	10	yes	0	1	1	0	0	177 = 2 violet flowers (rank 2)	178 179 180 191 192 193 194 195	8	1	borage flowers | senna flowers | dodder? | licorice | raisins | Indian myrobalan rind | chebulic myrobalan rind? | emblic myrobalan rind?
+multi	fewest_gaps	german-26 german-46	loose	35	main	german-26	10	2	2	yes	1	1	1	0	0	198 = 2 bistort or related knotweed (?) (rank 1)	181 182 183 184 185 196 197 199 200	1	0	tormentil
+multi	most_drawings	salerno-19a	loose	35	main	salerno-19a	10	45	53	yes	0	4	4	0	0	181 = 15 rosemary (rank 1) | 183 = 30 poppy (?) (rank 1) | 196 = 8 pennyroyal (rank 1) | 197 = 13 sweet flag (rank 2)	182 184 185 198 199 200	41	8	marsh mallow root | valerian | hog’s fennel | long aristolochia | round aristolochia | elecampane | hyssop | mugwort | creeping cinquefoil | rue | bay leaves | greater knapweed | honeysuckle | saxifrage | galingale | wall germander | asparagus | butcher’s broom | fennel | anise | wild celery | Florentine iris | lovage | gromwell | parsley | sermountain | watercress (?) | dill | laurel berries | juniper | snakeroot (?) | nettle seed | citron seed | mustard seed | spurge | camel’s hay | costmary | pellitory | frankincense | mastic | myrrh
+multi	equal_count	english-090 english-097 english-363 english-397	loose	35	main	english-090	10	10	12	yes	0	1	1	0	0	196 = 10 mint leaves (rank 1)	181 182 183 184 185 197 198 199 200	9	2	aloes | turpeth? | colocynth pulp | mastic resin | bdellium resin | ginger | anise | cinnamon | wormwood leaves
+multi	fewest_gaps	salerno-21	loose	38	main	salerno-21	2	5	6	yes	0	1	1	0	0	203 = 1 mandrake juice (rank 1)	204	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-12a salerno-12b	loose	38	main	salerno-12a	2	62	78	yes	0	2	2	1	0	203 = 46 mandrake (rank 1) | 204 = 24 cuckoo-pint (rank 1)		60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi	equal_count		loose	38	main		2					0					203 204			
+multi	fewest_gaps	english-155	loose	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi	most_drawings	english-155	loose	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi	equal_count		loose	39	main		2					0					205 206			
+multi	fewest_gaps	salerno-21	loose	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	most_drawings	salerno-16	loose	40	main	salerno-16	5	27	28	yes	0	2	2	0	0	208 = 15 mandrake (rank 1) | 211 = 12 Florentine iris (rank 2)	207 209 210	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi	equal_count	salerno-21	loose	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi	fewest_gaps	english-162	loose	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	most_drawings	targeted-02	loose	41	main	targeted-02	2	15	16	yes	1	2	2	1	0	212 = 9 ginger (rank 1) | 213 = 1 iris root (rank 2)		13	1	pennyroyal | hyssop | liquorice | tragacanth gum | bitter almonds | pine nuts | cinnamon | pepper | dried figs | date flesh | deseeded raisins | red storax | calamite storax
+multi	equal_count	english-162	loose	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi	fewest_gaps	german-46 targeted-05	loose	42	main	german-46	13	2	2	yes	0	1	1	0	0	219 = 2 mallow (rank 2)	214 215 216 218 220 221 222 223 224 225 226 227	1	0	green lettuce leaves
+multi	most_drawings	english-015	loose	42	main	english-015	13	10	12	yes	0	3	3	0	0	214 = 2 violet flowers (rank 1) | 220 = 7 wormwood (rank 2) | 222 = 3 polypody fern (rank 1)	215 216 218 219 221 223 224 225 226 227	7	2	borage flowers | anise | licorice | raisins | lettuce | agrimony? | Indian myrobalan
+multi	equal_count	eastern-52	loose	42	main	eastern-52	13	13	16	yes	0	2	2	0	0	216 = 1 thistle (rank 2) | 221 = 6 wild carrot seeds (rank 2)	214 215 218 219 220 222 223 224 225 226 227	11	3	mashashtir? | bay leaves? | orange leaves | anise | dodder seeds | bitter almonds | sweet almonds | black chickpeas | Indian spikenard | wild spikenard? | clove flowers
+multi	fewest_gaps	german-32	loose	43	main	german-32	5	2	4	yes	0	1	1	0	0	232 = 2 violet oil (rank 1)	229 230 231 233	1	2	red mugwort juice
+multi	most_drawings	english-094	loose	43	main	english-094	5	7	7	yes	0	2	2	0	0	231 = 5 polypody fern (rank 1) | 232 = 2 violet flowers (rank 1)	229 230 233	5	0	borage flowers | turpeth? | anise | raisins | licorice
+multi	equal_count	english-006 english-114	loose	43	main	english-006	5	5	5	yes	0	1	1	0	0	232 = 2 violet flowers (rank 1)	229 230 231 233	4	0	borage flowers | plum | purging cassia | tamarind
+multi	fewest_gaps	salerno-23	loose	44	main	salerno-23	5	2	4	yes	0	1	1	0	0	236 = 2 radish root (rank 2)	234 235 237 238	1	2	fennel root
+multi	most_drawings	salerno-01a salerno-01b	loose	44	main	salerno-01a	5	20	27	yes	0	2	2	0	0	236 = 6 succulent radish (rank 2) | 237 = 3 cuckoo-pint root (rank 2)	234 235 238	18	7	rosemary | marjoram | pellitory of Spain | rue | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi	equal_count		loose	44	main		5					0					234 235 236 237 238			
+multi	fewest_gaps	trotula-21	loose	45	main	trotula-21	3	6	7	yes	0	1	1	0	0	240 = 6 dove’s-foot cranesbill root (rank 1)	239 241	5	1	saxifrage | sea holly | old cabbage | mugwort | marsh mallow
+multi	most_drawings	trotula-21	loose	45	main	trotula-21	3	6	7	yes	0	1	1	0	0	240 = 6 dove’s-foot cranesbill root (rank 1)	239 241	5	1	saxifrage | sea holly | old cabbage | mugwort | marsh mallow
+multi	equal_count		loose	45	main		3					0					239 240 241			
+multi_less	fewest_gaps	salerno-21	lead	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-21	lead	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	equal_count	salerno-21	lead	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	roots-12	lead	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi_less	most_drawings	roots-12	lead	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi_less	equal_count		lead	2	main		4					0					6 7 8 9			
+multi_less	fewest_gaps	salerno-12a salerno-12b	lead	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi_less	most_drawings	salerno-12a salerno-12b	lead	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi_less	equal_count		lead	3	main		2					0					10 11			
+multi_less	fewest_gaps	salerno-01a	lead	4	main	salerno-01a	4	20	27	yes	0	1	1	0	0	16 = 12 white bryony (rank 1)	13 14 15	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	most_drawings	salerno-01a	lead	4	main	salerno-01a	4	20	27	yes	0	1	1	0	0	16 = 12 white bryony (rank 1)	13 14 15	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count		lead	4	main		4					0					13 14 15 16			
+multi_less	fewest_gaps		lead	5	main		3					0					17 18 19			
+multi_less	most_drawings		lead	5	main		3					0					17 18 19			
+multi_less	equal_count		lead	5	main		3					0					17 18 19			
+multi_less	fewest_gaps		lead	6	main		3					0					20 21 22			
+multi_less	most_drawings		lead	6	main		3					0					20 21 22			
+multi_less	equal_count		lead	6	main		3					0					20 21 22			
+multi_less	fewest_gaps	english-094	lead	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	lead	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count		lead	7	main		4					0					23 24 25 26			
+multi_less	fewest_gaps		lead	8	main		3					0					27 28 29			
+multi_less	most_drawings		lead	8	main		3					0					27 28 29			
+multi_less	equal_count		lead	8	main		3					0					27 28 29			
+multi_less	fewest_gaps	salerno-01a salerno-01b	lead	9	main	salerno-01a	3	20	27	yes	0	1	1	0	0	32 = 3 cuckoo-pint root (rank 1)	30 31	19	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	most_drawings	salerno-01a salerno-01b	lead	9	main	salerno-01a	3	20	27	yes	0	1	1	0	0	32 = 3 cuckoo-pint root (rank 1)	30 31	19	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count		lead	9	main		3					0					30 31 32			
+multi_less	fewest_gaps		lead	10	main		4					0					33 34 35 36			
+multi_less	most_drawings		lead	10	main		4					0					33 34 35 36			
+multi_less	equal_count		lead	10	main		4					0					33 34 35 36			
+multi_less	fewest_gaps		lead	11	main		2					0					37 38			
+multi_less	most_drawings		lead	11	main		2					0					37 38			
+multi_less	equal_count		lead	11	main		2					0					37 38			
+multi_less	fewest_gaps		lead	12	main		6					0					40 41 42 43 44 45			
+multi_less	most_drawings		lead	12	main		6					0					40 41 42 43 44 45			
+multi_less	equal_count		lead	12	main		6					0					40 41 42 43 44 45			
+multi_less	fewest_gaps		lead	13	main		4					0					46 47 48 49			
+multi_less	most_drawings		lead	13	main		4					0					46 47 48 49			
+multi_less	equal_count		lead	13	main		4					0					46 47 48 49			
+multi_less	fewest_gaps	salerno-29	lead	14	main	salerno-29	5	38	42	yes	0	1	1	0	0	53 = 2 valerian (rank 1)	50 51 52 54	37	4	marsh mallow root | spignel (?) | long aristolochia | round aristolochia | black hellebore | pennyroyal | hyssop | mugwort | cinquefoil | rue | bay leaf | sweet flag | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | laurel berries | gentian (?) | nettle | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi_less	most_drawings	salerno-29	lead	14	main	salerno-29	5	38	42	yes	0	1	1	0	0	53 = 2 valerian (rank 1)	50 51 52 54	37	4	marsh mallow root | spignel (?) | long aristolochia | round aristolochia | black hellebore | pennyroyal | hyssop | mugwort | cinquefoil | rue | bay leaf | sweet flag | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | laurel berries | gentian (?) | nettle | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi_less	equal_count		lead	14	main		5					0					50 51 52 53 54			
+multi_less	fewest_gaps		lead	15	main		3					0					55 56 57			
+multi_less	most_drawings		lead	15	main		3					0					55 56 57			
+multi_less	equal_count		lead	15	main		3					0					55 56 57			
+multi_less	fewest_gaps		lead	16	main		4					0					58 59 60 61			
+multi_less	most_drawings		lead	16	main		4					0					58 59 60 61			
+multi_less	equal_count		lead	16	main		4					0					58 59 60 61			
+multi_less	fewest_gaps		lead	17	main		3					0					62 63 64			
+multi_less	most_drawings		lead	17	main		3					0					62 63 64			
+multi_less	equal_count		lead	17	main		3					0					62 63 64			
+multi_less	fewest_gaps		lead	18	main		3					0					65 66 67			
+multi_less	most_drawings		lead	18	main		3					0					65 66 67			
+multi_less	equal_count		lead	18	main		3					0					65 66 67			
+multi_less	fewest_gaps	german-37	lead	19	main	german-37	12	4	6	yes	0	1	1	0	0	71 = 3 lily roots (rank 1)	68 69 70 72 73 74 75 76 77 78 79	3	2	betony | celandine roots | white horehound (?)
+multi_less	most_drawings	salerno-16	lead	19	main	salerno-16	12	27	28	yes	0	2	2	0	0	68 = 23 wild carrot (rank 1) | 75 = 15 mandrake (rank 1)	69 70 71 72 73 74 76 77 78 79	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	salerno-11	lead	19	main	salerno-11	12	12	14	yes	0	1	0	0	0	75 = 3 mandrake leaves (rank 1)	68 69 70 71 72 73 74 76 77 78 79	11	2	poplar buds | red poppy | bramble leaf tips | henbane | black nightshade | common stonecrop | lettuce | houseleek | burdock | violet | pennywort
+multi_less	fewest_gaps	salerno-23	lead	20	main	salerno-23	7	2	4	yes	0	1	1	0	0	82 = 2 radish root (rank 1)	80 81 83 84 85 86	1	2	fennel root
+multi_less	most_drawings	salerno-23	lead	20	main	salerno-23	7	2	4	yes	0	1	1	0	0	82 = 2 radish root (rank 1)	80 81 83 84 85 86	1	2	fennel root
+multi_less	equal_count	english-059	lead	20	main	english-059	7	7	7	yes	0	1	1	0	0	83 = 1 lily root (rank 1)	80 81 82 84 85 86	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi_less	fewest_gaps	english-162	lead	21	main	english-162	7	2	3	yes	0	1	1	0	0	91 = 1 ginger (rank 1)	87 88 89 90 92 93	1	1	pepper
+multi_less	most_drawings	salerno-16	lead	21	main	salerno-16	7	27	28	yes	0	2	2	0	0	87 = 15 mandrake (rank 1) | 91 = 7 ginger (rank 1)	88 89 90 92 93	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-059	lead	21	main	english-059	7	7	7	yes	0	1	1	0	0	90 = 1 lily root (rank 1)	87 88 89 91 92 93	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi_less	fewest_gaps	salerno-23	lead	23	main	salerno-23	8	2	4	yes	0	1	1	0	0	98 = 2 radish root (rank 1)	95 96 97 99 100 101 102	1	2	fennel root
+multi_less	most_drawings	salerno-16	lead	23	main	salerno-16	8	27	28	yes	0	2	2	0	0	95 = 23 wild carrot (rank 1) | 101 = 15 mandrake (rank 1)	96 97 98 99 100 102	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count		lead	23	main		8					0					95 96 97 98 99 100 101 102			
+multi_less	fewest_gaps	german-37	lead	24	main	german-37	6	4	6	yes	0	1	1	0	0	103 = 3 lily roots (rank 1)	104 105 106 107 108	3	2	betony | celandine roots | white horehound (?)
+multi_less	most_drawings	german-37	lead	24	main	german-37	6	4	6	yes	0	1	1	0	0	103 = 3 lily roots (rank 1)	104 105 106 107 108	3	2	betony | celandine roots | white horehound (?)
+multi_less	equal_count	english-264	lead	24	main	english-264	6	6	7	yes	0	1	1	0	0	103 = 2 lily (rank 1)	104 105 106 107 108	5	1	iris? | hyssop | fig | raisins | fennel
+multi_less	fewest_gaps	salerno-23	lead	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi_less	most_drawings	salerno-23	lead	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi_less	equal_count	salerno-21	lead	25	main	salerno-21	5	5	6	yes	0	1	1	0	0	110 = 1 mandrake juice (rank 1)	109 111 112 113	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	salerno-04a	lead	27	main	salerno-04a	11	8	12	yes	0	1	1	0	0	115 = 6 ivy gum (rank 1)	116 117 118 119 120 121 122 123 124 125	7	4	marsh mallow root | linseed | fenugreek | squill | turpentine | galbanum | resin
+multi_less	most_drawings	salerno-04a	lead	27	main	salerno-04a	11	8	12	yes	0	1	1	0	0	115 = 6 ivy gum (rank 1)	116 117 118 119 120 121 122 123 124 125	7	4	marsh mallow root | linseed | fenugreek | squill | turpentine | galbanum | resin
+multi_less	equal_count		lead	27	main		11					0					115 116 117 118 119 120 121 122 123 124 125			
+multi_less	fewest_gaps		lead	28	main		5					0					126 127 128 129 130			
+multi_less	most_drawings		lead	28	main		5					0					126 127 128 129 130			
+multi_less	equal_count		lead	28	main		5					0					126 127 128 129 130			
+multi_less	fewest_gaps	roots-12	lead	29	main	roots-12	13	3	8	yes	0	1	1	0	0	133 = 2 maidenhair fern (rank 1)	131 132 134 135 136 137 138 139 140 141 142 143	2	5	cleaned liquorice | dried hyssop
+multi_less	most_drawings	roots-12	lead	29	main	roots-12	13	3	8	yes	0	1	1	0	0	133 = 2 maidenhair fern (rank 1)	131 132 134 135 136 137 138 139 140 141 142 143	2	5	cleaned liquorice | dried hyssop
+multi_less	equal_count		lead	29	main		13					0					131 132 133 134 135 136 137 138 139 140 141 142 143			
+multi_less	fewest_gaps	english-280	lead	30	main	english-280	10	2	3	yes	0	1	1	0	0	159 = 1 mint juice (rank 1)	144 145 146 147 148 158 160 161 162	1	1	wormwood juice
+multi_less	most_drawings	english-094	lead	30	main	english-094	10	7	7	yes	0	2	2	0	0	146 = 5 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	5	0	violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count	english-015	lead	30	main	english-015	10	10	12	yes	0	2	2	0	0	146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	8	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | agrimony? | Indian myrobalan
+multi_less	fewest_gaps	german-15 german-46	lead	32	main	german-15	9	2	2	yes	0	1	1	0	0	172 = 2 bay berry powder (rank 1)	154 155 156 157 168 169 170 171	1	0	turnip juice (?)
+multi_less	most_drawings	german-15 german-46	lead	32	main	german-15	9	2	2	yes	0	1	1	0	0	172 = 2 bay berry powder (rank 1)	154 155 156 157 168 169 170 171	1	0	turnip juice (?)
+multi_less	equal_count	english-093	lead	32	main	english-093	9	9	11	yes	0	1	1	0	0	156 = 5 mint leaves (rank 1)	154 155 157 168 169 170 171 172	8	2	aloes | turpeth? | colocynth pulp | wormwood leaves | mastic resin | anise | cinnamon | bdellium resin
+multi_less	fewest_gaps	english-094	lead	33	main	english-094	9	7	7	yes	0	1	1	0	0	174 = 5 polypody fern (rank 1)	173 175 176 186 187 188 189 190	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	lead	33	main	english-094	9	7	7	yes	0	1	1	0	0	174 = 5 polypody fern (rank 1)	173 175 176 186 187 188 189 190	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count	english-279	lead	33	main	english-279	9	9	9	yes	0	1	1	0	0	174 = 2 polypody fern (rank 1)	173 175 176 186 187 188 189 190	8	0	French lavender flowers? | anise | fennel | licorice | raisins | wormwood leaves | chebulic myrobalan rind? | turpeth?
+multi_less	fewest_gaps	german-46	lead	34	main	german-46	9	2	2	yes	0	1	1	0	0	179 = 2 mallow (rank 1)	177 178 180 191 192 193 194 195	1	0	green lettuce leaves
+multi_less	most_drawings	roots-10	lead	34	main	roots-10	9	14	17	yes	0	2	2	0	0	179 = 8 mallow root (rank 1) | 192 = 3 maidenhair fern (rank 1)	177 178 180 191 193 194 195	12	3	horehound | hyssop | calamint | anise seed | celery root | fennel root | fenugreek seed | iris | flax seed | quince seed | seedless raisins | dried figs
+multi_less	equal_count		lead	34	main		9					0					177 178 179 180 191 192 193 194 195			
+multi_less	fewest_gaps	german-46	lead	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi_less	most_drawings	german-46	lead	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi_less	equal_count	english-090 english-097 english-397	lead	35	main	english-090	10	10	12	yes	0	1	1	0	0	196 = 10 mint leaves (rank 1)	181 182 183 184 185 197 198 199 200	9	2	aloes | turpeth? | colocynth pulp | mastic resin | bdellium resin | ginger | anise | cinnamon | wormwood leaves
+multi_less	fewest_gaps	salerno-21	lead	38	main	salerno-21	2	5	6	yes	0	1	1	0	0	203 = 1 mandrake juice (rank 1)	204	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-12a salerno-12b	lead	38	main	salerno-12a	2	62	78	yes	0	2	2	1	0	203 = 46 mandrake (rank 1) | 204 = 24 cuckoo-pint (rank 1)		60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi_less	equal_count		lead	38	main		2					0					203 204			
+multi_less	fewest_gaps	english-004	lead	39	main	english-004	2	4	4	yes	0	1	1	0	0	206 = 1 borage flowers (rank 1)	205	3	0	violet flowers | purging cassia | tamarind
+multi_less	most_drawings	english-004	lead	39	main	english-004	2	4	4	yes	0	1	1	0	0	206 = 1 borage flowers (rank 1)	205	3	0	violet flowers | purging cassia | tamarind
+multi_less	equal_count		lead	39	main		2					0					205 206			
+multi_less	fewest_gaps	salerno-21	lead	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-21	lead	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	equal_count	salerno-21	lead	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	english-162	lead	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	most_drawings	english-162	lead	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	equal_count	english-162	lead	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	fewest_gaps	english-094	lead	42	main	english-094	13	7	7	yes	0	1	1	0	0	222 = 5 polypody fern (rank 1)	214 215 216 218 219 220 221 223 224 225 226 227	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	lead	42	main	english-094	13	7	7	yes	0	1	1	0	0	222 = 5 polypody fern (rank 1)	214 215 216 218 219 220 221 223 224 225 226 227	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count		lead	42	main		13					0					214 215 216 218 219 220 221 222 223 224 225 226 227			
+multi_less	fewest_gaps	english-094	lead	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	lead	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count		lead	43	main		5					0					229 230 231 232 233			
+multi_less	fewest_gaps	english-142	lead	44	main	english-142	5	7	8	yes	0	1	1	0	0	237 = 2 cyclamen (rank 1)	234 235 236 238	6	1	mouse-ear hawkweed? | coconut? | squirting cucumber root | nutmeg | sweet flag? | pellitory?
+multi_less	most_drawings	english-142	lead	44	main	english-142	5	7	8	yes	0	1	1	0	0	237 = 2 cyclamen (rank 1)	234 235 236 238	6	1	mouse-ear hawkweed? | coconut? | squirting cucumber root | nutmeg | sweet flag? | pellitory?
+multi_less	equal_count		lead	44	main		5					0					234 235 236 237 238			
+multi_less	fewest_gaps		lead	45	main		3					0					239 240 241			
+multi_less	most_drawings		lead	45	main		3					0					239 240 241			
+multi_less	equal_count		lead	45	main		3					0					239 240 241			
+multi_less	fewest_gaps	trotula-17	both	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi_less	most_drawings	trotula-17	both	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi_less	equal_count	salerno-21	both	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	roots-12	both	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi_less	most_drawings	roots-12	both	2	main	roots-12	4	3	8	yes	0	1	1	0	0	9 = 1 cleaned liquorice (rank 1)	6 7 8	2	5	maidenhair fern | dried hyssop
+multi_less	equal_count		both	2	main		4					0					6 7 8 9			
+multi_less	fewest_gaps	salerno-12a salerno-12b	both	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi_less	most_drawings	salerno-12a salerno-12b	both	3	main	salerno-12a	2	62	78	yes	0	1	1	0	0	10 = 62 cowslip (rank 1)	11	61	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | cuckoo-pint | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin
+multi_less	equal_count		both	3	main		2					0					10 11			
+multi_less	fewest_gaps	trotula-03 trotula-08	both	4	main	trotula-03	4	3	4	yes	0	1	1	0	0	16 = 1 marsh mallow (rank 2)	13 14 15	2	1	violet | rose
+multi_less	most_drawings	trotula-03 trotula-08	both	4	main	trotula-03	4	3	4	yes	0	1	1	0	0	16 = 1 marsh mallow (rank 2)	13 14 15	2	1	violet | rose
+multi_less	equal_count	english-399 english-415 trotula-22 trotula-23	both	4	main	english-399	4	4	4	yes	0	1	1	0	0	16 = 2 marshmallow (rank 2)	13 14 15	3	0	mallow | barley flour | oats?
+multi_less	fewest_gaps	german-19	both	5	main	german-19	3	3	4	yes	0	1	1	0	0	19 = 1 horseradish (rank 2)	17 18	2	1	white hellebore | its seeds (?)
+multi_less	most_drawings	german-19	both	5	main	german-19	3	3	4	yes	0	1	1	0	0	19 = 1 horseradish (rank 2)	17 18	2	1	white hellebore | its seeds (?)
+multi_less	equal_count	german-19	both	5	main	german-19	3	3	4	yes	0	1	1	0	0	19 = 1 horseradish (rank 2)	17 18	2	1	white hellebore | its seeds (?)
+multi_less	fewest_gaps		both	6	main		3					0					20 21 22			
+multi_less	most_drawings		both	6	main		3					0					20 21 22			
+multi_less	equal_count		both	6	main		3					0					20 21 22			
+multi_less	fewest_gaps	english-094	both	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	both	7	main	english-094	4	7	7	yes	0	1	1	0	0	24 = 5 polypody fern (rank 1)	23 25 26	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count		both	7	main		4					0					23 24 25 26			
+multi_less	fewest_gaps	english-155	both	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi_less	most_drawings	english-155	both	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi_less	equal_count	english-155	both	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi_less	fewest_gaps	salerno-21	both	9	main	salerno-21	3	5	6	yes	0	1	1	0	0	31 = 1 mandrake juice (rank 2)	30 32	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-12a salerno-12b	both	9	main	salerno-12a	3	62	78	yes	0	2	2	0	0	31 = 46 mandrake (rank 2) | 32 = 24 cuckoo-pint (rank 1)	30	60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi_less	equal_count		both	9	main		3					0					30 31 32			
+multi_less	fewest_gaps	salerno-01a	both	10	main	salerno-01a	4	20	27	yes	0	2	2	0	0	33 = 12 white bryony (rank 2) | 36 = 3 cuckoo-pint root (rank 2)	34 35	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	most_drawings	salerno-01a	both	10	main	salerno-01a	4	20	27	yes	0	2	2	0	0	33 = 12 white bryony (rank 2) | 36 = 3 cuckoo-pint root (rank 2)	34 35	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count		both	10	main		4					0					33 34 35 36			
+multi_less	fewest_gaps		both	11	main		2					0					37 38			
+multi_less	most_drawings		both	11	main		2					0					37 38			
+multi_less	equal_count		both	11	main		2					0					37 38			
+multi_less	fewest_gaps	english-094	both	12	main	english-094	6	7	7	yes	0	1	1	0	0	41 = 5 polypody fern (rank 2)	40 42 43 44 45	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	both	12	main	english-094	6	7	7	yes	0	1	1	0	0	41 = 5 polypody fern (rank 2)	40 42 43 44 45	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count		both	12	main		6					0					40 41 42 43 44 45			
+multi_less	fewest_gaps		both	13	main		4					0					46 47 48 49			
+multi_less	most_drawings		both	13	main		4					0					46 47 48 49			
+multi_less	equal_count		both	13	main		4					0					46 47 48 49			
+multi_less	fewest_gaps	english-334	both	14	main	english-334	5	3	6	yes	0	1	1	0	0	53 = 1 leek (rank 2)	50 51 52 54	2	3	cabbage | wheat
+multi_less	most_drawings	english-334	both	14	main	english-334	5	3	6	yes	0	1	1	0	0	53 = 1 leek (rank 2)	50 51 52 54	2	3	cabbage | wheat
+multi_less	equal_count		both	14	main		5					0					50 51 52 53 54			
+multi_less	fewest_gaps		both	15	main		3					0					55 56 57			
+multi_less	most_drawings		both	15	main		3					0					55 56 57			
+multi_less	equal_count		both	15	main		3					0					55 56 57			
+multi_less	fewest_gaps		both	16	main		4					0					58 59 60 61			
+multi_less	most_drawings		both	16	main		4					0					58 59 60 61			
+multi_less	equal_count		both	16	main		4					0					58 59 60 61			
+multi_less	fewest_gaps	salerno-01a	both	17	main	salerno-01a	3	20	27	yes	0	1	1	0	0	62 = 12 white bryony (rank 2)	63 64	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	most_drawings	salerno-01a	both	17	main	salerno-01a	3	20	27	yes	0	1	1	0	0	62 = 12 white bryony (rank 2)	63 64	19	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count		both	17	main		3					0					62 63 64			
+multi_less	fewest_gaps	german-19	both	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi_less	most_drawings	german-19	both	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi_less	equal_count	german-19	both	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi_less	fewest_gaps	english-162	both	19	main	english-162	12	2	3	yes	0	1	1	0	0	71 = 1 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	1	1	pepper
+multi_less	most_drawings	salerno-16	both	19	main	salerno-16	12	27	28	yes	0	3	3	0	0	68 = 23 wild carrot (rank 1) | 71 = 7 ginger (rank 2) | 75 = 15 mandrake (rank 1)	69 70 72 73 74 76 77 78 79	24	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	salerno-13	both	19	main	salerno-13	12	12	14	yes	0	1	1	0	0	71 = 6 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	11	2	rose | licorice | cinnamon | cloves | spikenard | galangal | nutmeg | zedoary | storax | watercress | wild celery
+multi_less	fewest_gaps	english-162	both	20	main	english-162	7	2	3	yes	0	1	1	0	0	83 = 1 ginger (rank 2)	80 81 82 84 85 86	1	1	pepper
+multi_less	most_drawings	salerno-16	both	20	main	salerno-16	7	27	28	yes	0	3	3	0	0	80 = 15 mandrake (rank 1) | 83 = 7 ginger (rank 2) | 85 = 23 wild carrot (rank 2)	81 82 84 86	24	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-059	both	20	main	english-059	7	7	7	yes	0	1	1	0	0	83 = 1 lily root (rank 1)	80 81 82 84 85 86	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi_less	fewest_gaps	english-162	both	21	main	english-162	7	2	3	yes	0	1	1	0	0	90 = 1 ginger (rank 2)	87 88 89 91 92 93	1	1	pepper
+multi_less	most_drawings	salerno-01a salerno-01b	both	21	main	salerno-01a	7	20	27	yes	0	2	2	0	0	87 = 6 succulent radish (rank 2) | 90 = 19 ginger (rank 2)	88 89 91 92 93	18	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | pepper
+multi_less	equal_count	english-059	both	21	main	english-059	7	7	7	yes	0	1	1	0	0	90 = 1 lily root (rank 1)	87 88 89 91 92 93	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi_less	fewest_gaps	salerno-23	both	23	main	salerno-23	8	2	4	yes	0	1	1	0	0	98 = 2 radish root (rank 1)	95 96 97 99 100 101 102	1	2	fennel root
+multi_less	most_drawings	salerno-16	both	23	main	salerno-16	8	27	28	yes	0	2	2	0	0	95 = 23 wild carrot (rank 1) | 101 = 15 mandrake (rank 1)	96 97 98 99 100 102	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count		both	23	main		8					0					95 96 97 98 99 100 101 102			
+multi_less	fewest_gaps	salerno-23	both	24	main	salerno-23	6	2	4	yes	0	1	1	0	0	107 = 2 radish root (rank 2)	103 104 105 106 108	1	2	fennel root
+multi_less	most_drawings	salerno-16	both	24	main	salerno-16	6	27	28	yes	0	2	2	0	0	103 = 23 wild carrot (rank 2) | 104 = 15 mandrake (rank 2)	105 106 107 108	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-264	both	24	main	english-264	6	6	7	yes	0	1	1	0	0	103 = 2 lily (rank 1)	104 105 106 107 108	5	1	iris? | hyssop | fig | raisins | fennel
+multi_less	fewest_gaps	salerno-23	both	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi_less	most_drawings	salerno-23	both	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi_less	equal_count	salerno-21	both	25	main	salerno-21	5	5	6	yes	0	1	1	0	0	110 = 1 mandrake juice (rank 1)	109 111 112 113	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	german-46	both	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi_less	most_drawings	german-46	both	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi_less	equal_count		both	27	main		11					0					115 116 117 118 119 120 121 122 123 124 125			
+multi_less	fewest_gaps	german-46	both	28	main	german-46	5	2	2	yes	0	1	1	0	0	127 = 2 mallow (rank 2)	126 128 129 130	1	0	green lettuce leaves
+multi_less	most_drawings	german-46	both	28	main	german-46	5	2	2	yes	0	1	1	0	0	127 = 2 mallow (rank 2)	126 128 129 130	1	0	green lettuce leaves
+multi_less	equal_count	english-373	both	28	main	english-373	5	5	6	yes	0	1	1	0	0	127 = 1 mallow (rank 2)	126 128 129 130	4	1	marshmallow | marshmallow seeds | flax seeds | fig
+multi_less	fewest_gaps	german-46	both	29	main	german-46	13	2	2	yes	0	1	1	0	0	133 = 2 mallow (rank 2)	131 132 134 135 136 137 138 139 140 141 142 143	1	0	green lettuce leaves
+multi_less	most_drawings	roots-10	both	29	main	roots-10	13	14	17	yes	0	2	2	0	0	133 = 3 maidenhair fern (rank 1) | 138 = 8 mallow root (rank 2)	131 132 134 135 136 137 139 140 141 142 143	12	3	horehound | hyssop | calamint | anise seed | celery root | fennel root | fenugreek seed | iris | flax seed | quince seed | seedless raisins | dried figs
+multi_less	equal_count	english-359	both	29	main	english-359	13	13	14	yes	0	1	1	0	0	133 = 9 mallow seeds (rank 2)	131 132 134 135 136 137 138 139 140 141 142 143	12	1	pistachio | pine? | flax seeds | fenugreek | raisins | fig | jujube | sebesten | storax resin? | bdellium resin | mastic resin | frankincense
+multi_less	fewest_gaps	english-150 english-280	both	30	main	english-150	10	2	3	yes	0	1	1	0	0	145 = 1 agrimony leaves (rank 2)	144 146 147 148 158 159 160 161 162	1	1	olive leaves
+multi_less	most_drawings	english-094	both	30	main	english-094	10	7	7	yes	0	2	2	0	0	146 = 5 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	5	0	violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count	english-015	both	30	main	english-015	10	10	12	yes	0	2	2	0	0	146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 145 147 158 159 160 161 162	8	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | agrimony? | Indian myrobalan
+multi_less	fewest_gaps	german-15 german-46	both	32	main	german-15	9	2	2	yes	0	1	1	0	0	154 = 2 bay berry powder (rank 2)	155 156 157 168 169 170 171 172	1	0	turnip juice (?)
+multi_less	most_drawings	salerno-01a salerno-01b	both	32	main	salerno-01a	9	20	27	yes	0	2	2	0	0	154 = 7 bay leaf (rank 2) | 156 = 8 sage (rank 2)	155 157 168 169 170 171 172	18	7	rosemary | marjoram | cuckoo-pint root | pellitory of Spain | rue | succulent radish | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count	english-093	both	32	main	english-093	9	9	11	yes	0	1	1	0	0	156 = 5 mint leaves (rank 1)	154 155 157 168 169 170 171 172	8	2	aloes | turpeth? | colocynth pulp | wormwood leaves | mastic resin | anise | cinnamon | bdellium resin
+multi_less	fewest_gaps	german-15	both	33	main	german-15	9	2	2	yes	0	1	1	0	0	190 = 2 bay berry powder (rank 2)	173 174 175 176 186 187 188 189	1	0	turnip juice (?)
+multi_less	most_drawings	salerno-01a salerno-01b	both	33	main	salerno-01a	9	20	27	yes	0	2	2	0	0	175 = 3 cuckoo-pint root (rank 2) | 190 = 7 bay leaf (rank 2)	173 174 176 186 187 188 189	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count	english-279	both	33	main	english-279	9	9	9	yes	0	1	1	0	0	174 = 2 polypody fern (rank 1)	173 175 176 186 187 188 189 190	8	0	French lavender flowers? | anise | fennel | licorice | raisins | wormwood leaves | chebulic myrobalan rind? | turpeth?
+multi_less	fewest_gaps	german-46	both	34	main	german-46	9	2	2	yes	0	1	1	0	0	179 = 2 mallow (rank 1)	177 178 180 191 192 193 194 195	1	0	green lettuce leaves
+multi_less	most_drawings	roots-10	both	34	main	roots-10	9	14	17	yes	0	2	2	0	0	179 = 8 mallow root (rank 1) | 192 = 3 maidenhair fern (rank 1)	177 178 180 191 193 194 195	12	3	horehound | hyssop | calamint | anise seed | celery root | fennel root | fenugreek seed | iris | flax seed | quince seed | seedless raisins | dried figs
+multi_less	equal_count		both	34	main		9					0					177 178 179 180 191 192 193 194 195			
+multi_less	fewest_gaps	german-46	both	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi_less	most_drawings	english-373	both	35	main	english-373	10	5	6	yes	0	2	2	0	0	184 = 1 mallow (rank 1) | 200 = 4 flax seeds (rank 2)	181 182 183 185 196 197 198 199	3	1	marshmallow | marshmallow seeds | fig
+multi_less	equal_count	english-090 english-097 english-397	both	35	main	english-090	10	10	12	yes	0	1	1	0	0	196 = 10 mint leaves (rank 1)	181 182 183 184 185 197 198 199 200	9	2	aloes | turpeth? | colocynth pulp | mastic resin | bdellium resin | ginger | anise | cinnamon | wormwood leaves
+multi_less	fewest_gaps	salerno-21	both	38	main	salerno-21	2	5	6	yes	0	1	1	0	0	203 = 1 mandrake juice (rank 1)	204	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-12a salerno-12b	both	38	main	salerno-12a	2	62	78	yes	0	2	2	1	0	203 = 46 mandrake (rank 1) | 204 = 24 cuckoo-pint (rank 1)		60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi_less	equal_count		both	38	main		2					0					203 204			
+multi_less	fewest_gaps	english-155	both	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi_less	most_drawings	english-155	both	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi_less	equal_count		both	39	main		2					0					205 206			
+multi_less	fewest_gaps	salerno-21	both	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-21	both	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	equal_count	salerno-21	both	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	english-162	both	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	most_drawings	english-162	both	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	equal_count	english-162	both	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	fewest_gaps	german-46	both	42	main	german-46	13	2	2	yes	0	1	1	0	0	219 = 2 mallow (rank 2)	214 215 216 218 220 221 222 223 224 225 226 227	1	0	green lettuce leaves
+multi_less	most_drawings	salerno-14	both	42	main	salerno-14	13	35	39	yes	0	3	3	0	0	220 = 29 wormwood (rank 2) | 222 = 19 polypody (rank 1) | 224 = 4 sweet flag (rank 2)	214 215 216 218 219 221 223 225 226 227	32	4	aloe | cinnamon | wall germander | saffron | cassia tree bark | rhubarb | spikenard | costmary | mastic | hazelwort | silphium (?) | squill | asafetida | ammoniacum | bdellium | St John’s wort | dodder | wild cabbage juice | white pepper | long pepper | camel grass | Smyrnian ginger | myrobalans | colocynth | Smyrnian serapinum gum | opoponax | long aristolochia | parsley | felwort | poppy | scammony | black pepper
+multi_less	equal_count	english-359	both	42	main	english-359	13	13	14	yes	0	1	1	0	0	219 = 9 mallow seeds (rank 2)	214 215 216 218 220 221 222 223 224 225 226 227	12	1	pistachio | pine? | flax seeds | fenugreek | raisins | fig | jujube | sebesten | storax resin? | bdellium resin | mastic resin | frankincense
+multi_less	fewest_gaps	english-094	both	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	most_drawings	english-094	both	43	main	english-094	5	7	7	yes	0	1	1	0	0	231 = 5 polypody fern (rank 1)	229 230 232 233	6	0	borage flowers | violet flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count		both	43	main		5					0					229 230 231 232 233			
+multi_less	fewest_gaps	salerno-23	both	44	main	salerno-23	5	2	4	yes	0	1	1	0	0	236 = 2 radish root (rank 2)	234 235 237 238	1	2	fennel root
+multi_less	most_drawings	salerno-01a salerno-01b	both	44	main	salerno-01a	5	20	27	yes	0	2	2	0	0	236 = 6 succulent radish (rank 2) | 237 = 3 cuckoo-pint root (rank 2)	234 235 238	18	7	rosemary | marjoram | pellitory of Spain | rue | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count		both	44	main		5					0					234 235 236 237 238			
+multi_less	fewest_gaps		both	45	main		3					0					239 240 241			
+multi_less	most_drawings		both	45	main		3					0					239 240 241			
+multi_less	equal_count		both	45	main		3					0					239 240 241			
+multi_less	fewest_gaps	trotula-17	loose	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi_less	most_drawings	trotula-17	loose	1	main	trotula-17	5	3	5	yes	0	1	1	0	0	5 = 3 wild garlic (rank 2)	1 2 3 4	2	2	lungwort | sage
+multi_less	equal_count	salerno-21	loose	1	main	salerno-21	5	5	6	yes	0	1	1	0	0	2 = 1 mandrake juice (rank 1)	1 3 4 5	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	german-37	loose	2	main	german-37	4	4	6	yes	0	2	2	0	0	6 = 2 celandine roots (rank 1) | 7 = 1 betony (rank 2)	8 9	2	2	lily roots | white horehound (?)
+multi_less	most_drawings	german-37	loose	2	main	german-37	4	4	6	yes	0	2	2	0	0	6 = 2 celandine roots (rank 1) | 7 = 1 betony (rank 2)	8 9	2	2	lily roots | white horehound (?)
+multi_less	equal_count	german-37	loose	2	main	german-37	4	4	6	yes	0	2	2	0	0	6 = 2 celandine roots (rank 1) | 7 = 1 betony (rank 2)	8 9	2	2	lily roots | white horehound (?)
+multi_less	fewest_gaps	english-410	loose	3	main	english-410	2	2	3	yes	0	1	1	0	0	10 = 2 plantain juice (rank 2)	11	1	1	acacia?
+multi_less	most_drawings	english-410	loose	3	main	english-410	2	2	3	yes	0	1	1	0	0	10 = 2 plantain juice (rank 2)	11	1	1	acacia?
+multi_less	equal_count	english-410	loose	3	main	english-410	2	2	3	yes	0	1	1	0	0	10 = 2 plantain juice (rank 2)	11	1	1	acacia?
+multi_less	fewest_gaps	trotula-03 trotula-08	loose	4	main	trotula-03	4	3	4	yes	0	1	1	0	0	16 = 1 marsh mallow (rank 2)	13 14 15	2	1	violet | rose
+multi_less	most_drawings	trotula-21	loose	4	main	trotula-21	4	6	7	yes	0	2	2	0	0	15 = 6 dove’s-foot cranesbill root (rank 1) | 16 = 5 marsh mallow (rank 2)	13 14	4	1	saxifrage | sea holly | old cabbage | mugwort
+multi_less	equal_count	english-399 english-415 trotula-22 trotula-23	loose	4	main	english-399	4	4	4	yes	0	1	1	0	0	16 = 2 marshmallow (rank 2)	13 14 15	3	0	mallow | barley flour | oats?
+multi_less	fewest_gaps	english-041 german-19	loose	5	main	english-041	3	3	4	yes	0	1	1	0	0	17 = 2 celandine (rank 1)	18 19	2	1	rue leaves | agrimony
+multi_less	most_drawings	english-041 german-19	loose	5	main	english-041	3	3	4	yes	0	1	1	0	0	17 = 2 celandine (rank 1)	18 19	2	1	rue leaves | agrimony
+multi_less	equal_count	english-041 german-19	loose	5	main	english-041	3	3	4	yes	0	1	1	0	0	17 = 2 celandine (rank 1)	18 19	2	1	rue leaves | agrimony
+multi_less	fewest_gaps	english-264	loose	6	main	english-264	3	6	7	yes	0	1	1	0	0	22 = 1 iris? (rank 2)	20 21	5	1	lily | hyssop | fig | raisins | fennel
+multi_less	most_drawings	english-264	loose	6	main	english-264	3	6	7	yes	0	1	1	0	0	22 = 1 iris? (rank 2)	20 21	5	1	lily | hyssop | fig | raisins | fennel
+multi_less	equal_count		loose	6	main		3					0					20 21 22			
+multi_less	fewest_gaps	german-15	loose	7	main	german-15	4	2	2	yes	0	1	1	0	0	23 = 1 turnip juice (?) (rank 1)	24 25 26	1	0	bay berry powder
+multi_less	most_drawings	german-15	loose	7	main	german-15	4	2	2	yes	0	1	1	0	0	23 = 1 turnip juice (?) (rank 1)	24 25 26	1	0	bay berry powder
+multi_less	equal_count		loose	7	main		4					0					23 24 25 26			
+multi_less	fewest_gaps	english-155	loose	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi_less	most_drawings	german-25	loose	8	main	german-25	3	6	7	yes	0	2	2	0	0	27 = 1 tormentil (rank 2) | 29 = 2 bistort or related knotweed (?) (rank 1)	28	4	1	cinnamon quills | galangal | cloves | camphor
+multi_less	equal_count	english-155	loose	8	main	english-155	3	3	7	yes	0	1	1	0	0	29 = 1 chicory (rank 2)	27 28	2	4	opium | fenugreek mucilage
+multi_less	fewest_gaps	salerno-21	loose	9	main	salerno-21	3	5	6	yes	0	1	1	0	0	31 = 1 mandrake juice (rank 2)	30 32	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-12a salerno-12b	loose	9	main	salerno-12a	3	62	78	yes	0	2	2	0	0	31 = 46 mandrake (rank 2) | 32 = 24 cuckoo-pint (rank 1)	30	60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi_less	equal_count		loose	9	main		3					0					30 31 32			
+multi_less	fewest_gaps	english-041 english-355	loose	10	main	english-041	4	3	4	yes	0	1	1	0	0	33 = 2 celandine (rank 1)	34 35 36	2	1	rue leaves | agrimony
+multi_less	most_drawings	salerno-01a	loose	10	main	salerno-01a	4	20	27	yes	0	2	2	0	0	33 = 12 white bryony (rank 2) | 36 = 3 cuckoo-pint root (rank 2)	34 35	18	7	rosemary | marjoram | pellitory of Spain | rue | succulent radish | bay leaf | sage | savin | greater fleabane | lesser fleabane | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count	english-400	loose	10	main	english-400	4	4	4	yes	0	1	1	0	0	33 = 2 celandine (rank 1)	34 35 36	3	0	fennel water | vervain | eyebright
+multi_less	fewest_gaps	salerno-25	loose	11	main	salerno-25	2	6	9	yes	0	1	1	0	0	38 = 4 squill (rank 1)	37	5	3	marsh mallow root | linseed | fenugreek seed | turpentine | galbanum
+multi_less	most_drawings	salerno-25	loose	11	main	salerno-25	2	6	9	yes	0	1	1	0	0	38 = 4 squill (rank 1)	37	5	3	marsh mallow root | linseed | fenugreek seed | turpentine | galbanum
+multi_less	equal_count		loose	11	main		2					0					37 38			
+multi_less	fewest_gaps	english-410	loose	12	main	english-410	6	2	3	yes	0	1	1	0	0	44 = 2 plantain juice (rank 2)	40 41 42 43 45	1	1	acacia?
+multi_less	most_drawings	english-410	loose	12	main	english-410	6	2	3	yes	0	1	1	0	0	44 = 2 plantain juice (rank 2)	40 41 42 43 45	1	1	acacia?
+multi_less	equal_count	english-312 english-385 trotula-21	loose	12	main	english-312	6	6	7	yes	0	1	1	0	0	44 = 5 plantain juice (rank 2)	40 41 42 43 45	5	1	myrrh | sarcocolla gum? | cinnamon | frankincense | barley water
+multi_less	fewest_gaps	german-15	loose	13	main	german-15	4	2	2	yes	0	1	1	0	0	46 = 1 turnip juice (?) (rank 2)	47 48 49	1	0	bay berry powder
+multi_less	most_drawings	german-15	loose	13	main	german-15	4	2	2	yes	0	1	1	0	0	46 = 1 turnip juice (?) (rank 2)	47 48 49	1	0	bay berry powder
+multi_less	equal_count	german-37	loose	13	main	german-37	4	4	6	yes	0	1	1	0	0	47 = 1 betony (rank 1)	46 48 49	3	2	celandine roots | lily roots | white horehound (?)
+multi_less	fewest_gaps	english-334	loose	14	main	english-334	5	3	6	yes	0	1	1	0	0	53 = 1 leek (rank 2)	50 51 52 54	2	3	cabbage | wheat
+multi_less	most_drawings	salerno-19a	loose	14	main	salerno-19a	5	45	53	yes	0	3	3	0	0	51 = 20 asparagus (rank 1) | 52 = 17 saxifrage (rank 1) | 53 = 2 valerian (rank 1)	50 54	42	8	marsh mallow root | hog’s fennel | long aristolochia | round aristolochia | elecampane | hyssop | pennyroyal | mugwort | creeping cinquefoil | rue | bay leaves | sweet flag | greater knapweed | rosemary | honeysuckle | galingale | wall germander | butcher’s broom | fennel | anise | wild celery | Florentine iris | lovage | gromwell | parsley | sermountain | poppy (?) | watercress (?) | dill | laurel berries | juniper | snakeroot (?) | nettle seed | citron seed | mustard seed | spurge | camel’s hay | costmary | pellitory | frankincense | mastic | myrrh
+multi_less	equal_count	english-328	loose	14	main	english-328	5	5	6	yes	0	1	1	0	0	51 = 4 asparagus (rank 1)	50 52 53 54	4	1	fennel root | parsley | butcher's broom | smallage?
+multi_less	fewest_gaps	english-410	loose	15	main	english-410	3	2	3	yes	0	1	1	0	0	56 = 2 plantain juice (rank 1)	55 57	1	1	acacia?
+multi_less	most_drawings	english-410	loose	15	main	english-410	3	2	3	yes	0	1	1	0	0	56 = 2 plantain juice (rank 1)	55 57	1	1	acacia?
+multi_less	equal_count	english-390 english-404 english-412	loose	15	main	english-390	3	3	4	yes	0	1	1	0	0	56 = 2 plantain (rank 1)	55 57	2	1	barley | pomegranate rind
+multi_less	fewest_gaps	english-041	loose	16	main	english-041	4	3	4	yes	0	1	1	0	0	60 = 2 celandine (rank 2)	58 59 61	2	1	rue leaves | agrimony
+multi_less	most_drawings	trotula-21	loose	16	main	trotula-21	4	6	7	yes	0	2	2	0	0	59 = 6 dove’s-foot cranesbill root (rank 1) | 60 = 1 saxifrage (rank 1)	58 61	4	1	sea holly | old cabbage | mugwort | marsh mallow
+multi_less	equal_count	english-400	loose	16	main	english-400	4	4	4	yes	0	1	1	0	0	60 = 2 celandine (rank 2)	58 59 61	3	0	fennel water | vervain | eyebright
+multi_less	fewest_gaps	roots-16 roots-18 roots-20	loose	17	main	roots-16	3	7	9	yes	0	1	1	0	0	62 = 1 bryony root (rank 2)	63 64	6	2	dwarf elder root | sea caltrop (?) | squirting cucumber root | squill | iris | fern root
+multi_less	most_drawings	roots-16 roots-18 roots-20	loose	17	main	roots-16	3	7	9	yes	0	1	1	0	0	62 = 1 bryony root (rank 2)	63 64	6	2	dwarf elder root | sea caltrop (?) | squirting cucumber root | squill | iris | fern root
+multi_less	equal_count		loose	17	main		3					0					62 63 64			
+multi_less	fewest_gaps	german-19	loose	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi_less	most_drawings	german-19	loose	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi_less	equal_count	german-19	loose	18	main	german-19	3	3	4	yes	0	1	1	0	0	66 = 1 horseradish (rank 2)	65 67	2	1	white hellebore | its seeds (?)
+multi_less	fewest_gaps	english-162	loose	19	main	english-162	12	2	3	yes	0	1	1	0	0	71 = 1 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	1	1	pepper
+multi_less	most_drawings	salerno-16	loose	19	main	salerno-16	12	27	28	yes	0	4	4	0	0	68 = 23 wild carrot (rank 1) | 71 = 7 ginger (rank 2) | 75 = 15 mandrake (rank 1) | 78 = 12 Florentine iris (rank 1)	69 70 72 73 74 76 77 79	23	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	salerno-13	loose	19	main	salerno-13	12	12	14	yes	0	1	1	0	0	71 = 6 ginger (rank 2)	68 69 70 72 73 74 75 76 77 78 79	11	2	rose | licorice | cinnamon | cloves | spikenard | galangal | nutmeg | zedoary | storax | watercress | wild celery
+multi_less	fewest_gaps	english-162	loose	20	main	english-162	7	2	3	yes	0	1	1	0	0	83 = 1 ginger (rank 2)	80 81 82 84 85 86	1	1	pepper
+multi_less	most_drawings	salerno-16	loose	20	main	salerno-16	7	27	28	yes	0	4	4	0	0	80 = 15 mandrake (rank 1) | 83 = 7 ginger (rank 2) | 84 = 12 Florentine iris (rank 1) | 85 = 23 wild carrot (rank 2)	81 82 86	23	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-059	loose	20	main	english-059	7	7	7	yes	0	1	1	0	0	83 = 1 lily root (rank 1)	80 81 82 84 85 86	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi_less	fewest_gaps	english-162	loose	21	main	english-162	7	2	3	yes	0	1	1	0	0	90 = 1 ginger (rank 2)	87 88 89 91 92 93	1	1	pepper
+multi_less	most_drawings	salerno-16	loose	21	main	salerno-16	7	27	28	yes	0	3	3	0	0	87 = 15 mandrake (rank 1) | 90 = 7 ginger (rank 2) | 91 = 12 Florentine iris (rank 2)	88 89 92 93	24	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-059	loose	21	main	english-059	7	7	7	yes	0	1	1	0	0	90 = 1 lily root (rank 1)	87 88 89 91 92 93	6	0	yarrow | dragon arum? | broad bean flour | rose water | clove | nutmeg
+multi_less	fewest_gaps	salerno-23	loose	23	main	salerno-23	8	2	4	yes	0	1	1	0	0	98 = 2 radish root (rank 1)	95 96 97 99 100 101 102	1	2	fennel root
+multi_less	most_drawings	salerno-16	loose	23	main	salerno-16	8	27	28	yes	0	2	2	0	0	95 = 23 wild carrot (rank 1) | 101 = 15 mandrake (rank 1)	96 97 98 99 100 102	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	salerno-24	loose	23	main	salerno-24	8	8	10	yes	0	1	1	0	0	98 = 2 radish root (?) (rank 1)	95 96 97 99 100 101 102	7	2	fennel root | celery root | Macedonian parsley root (?) | asparagus root | butcher’s broom root (?) | saxifrage root (?) | polypody
+multi_less	fewest_gaps	salerno-23	loose	24	main	salerno-23	6	2	4	yes	0	1	1	0	0	107 = 2 radish root (rank 2)	103 104 105 106 108	1	2	fennel root
+multi_less	most_drawings	salerno-16	loose	24	main	salerno-16	6	27	28	yes	0	2	2	0	0	103 = 23 wild carrot (rank 2) | 104 = 15 mandrake (rank 2)	105 106 107 108	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | Florentine iris | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-264	loose	24	main	english-264	6	6	7	yes	0	1	1	0	0	103 = 2 lily (rank 1)	104 105 106 107 108	5	1	iris? | hyssop | fig | raisins | fennel
+multi_less	fewest_gaps	salerno-23	loose	25	main	salerno-23	5	2	4	yes	0	1	1	0	0	109 = 2 radish root (rank 1)	110 111 112 113	1	2	fennel root
+multi_less	most_drawings	salerno-16	loose	25	main	salerno-16	5	27	28	yes	0	2	2	0	0	110 = 15 mandrake (rank 1) | 111 = 12 Florentine iris (rank 2)	109 112 113	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	salerno-21	loose	25	main	salerno-21	5	5	6	yes	0	1	1	0	0	110 = 1 mandrake juice (rank 1)	109 111 112 113	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	german-46	loose	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi_less	most_drawings	german-46	loose	27	main	german-46	11	2	2	yes	0	1	1	0	0	118 = 2 mallow (rank 2)	115 116 117 119 120 121 122 123 124 125	1	0	green lettuce leaves
+multi_less	equal_count		loose	27	main		11					0					115 116 117 118 119 120 121 122 123 124 125			
+multi_less	fewest_gaps	german-46	loose	28	main	german-46	5	2	2	yes	0	1	1	0	0	127 = 2 mallow (rank 2)	126 128 129 130	1	0	green lettuce leaves
+multi_less	most_drawings	salerno-29	loose	28	main	salerno-29	5	38	42	yes	0	2	2	0	0	126 = 13 sweet flag (rank 2) | 130 = 30 nettle (rank 1)	127 128 129	36	4	marsh mallow root | valerian | spignel (?) | long aristolochia | round aristolochia | black hellebore | pennyroyal | hyssop | mugwort | cinquefoil | rue | bay leaf | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | laurel berries | gentian (?) | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi_less	equal_count	english-006 english-114	loose	28	main	english-006	5	5	5	yes	0	1	1	0	0	129 = 2 violet flowers (rank 1)	126 127 128 130	4	0	borage flowers | plum | purging cassia | tamarind
+multi_less	fewest_gaps	german-34	loose	29	main	german-34	13	3	4	yes	0	2	2	0	0	133 = 1 wild mallow roots (rank 2) | 136 = 3 olive oil (rank 2)	131 132 134 135 137 138 139 140 141 142 143	1	1	dwarf elder (?)
+multi_less	most_drawings	salerno-19a	loose	29	main	salerno-19a	13	45	53	yes	0	3	3	0	0	131 = 36 nettle seed (rank 2) | 142 = 15 rosemary (rank 1) | 143 = 34 juniper (rank 2)	132 133 134 135 136 137 138 139 140 141	42	8	marsh mallow root | valerian | hog’s fennel | long aristolochia | round aristolochia | elecampane | hyssop | pennyroyal | mugwort | creeping cinquefoil | rue | bay leaves | sweet flag | greater knapweed | honeysuckle | saxifrage | galingale | wall germander | asparagus | butcher’s broom | fennel | anise | wild celery | Florentine iris | lovage | gromwell | parsley | sermountain | poppy (?) | watercress (?) | dill | laurel berries | snakeroot (?) | citron seed | mustard seed | spurge | camel’s hay | costmary | pellitory | frankincense | mastic | myrrh
+multi_less	equal_count	english-359	loose	29	main	english-359	13	13	14	yes	0	1	1	0	0	133 = 9 mallow seeds (rank 2)	131 132 134 135 136 137 138 139 140 141 142 143	12	1	pistachio | pine? | flax seeds | fenugreek | raisins | fig | jujube | sebesten | storax resin? | bdellium resin | mastic resin | frankincense
+multi_less	fewest_gaps	english-150 english-160 english-280	loose	30	main	english-150	10	2	3	yes	0	1	1	0	0	145 = 1 agrimony leaves (rank 2)	144 146 147 148 158 159 160 161 162	1	1	olive leaves
+multi_less	most_drawings	english-015	loose	30	main	english-015	10	10	12	yes	0	3	3	0	0	145 = 9 agrimony? (rank 2) | 146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 147 158 159 160 161 162	7	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | Indian myrobalan
+multi_less	equal_count	english-015	loose	30	main	english-015	10	10	12	yes	0	3	3	0	0	145 = 9 agrimony? (rank 2) | 146 = 3 polypody fern (rank 1) | 148 = 1 borage flowers (rank 1)	144 147 158 159 160 161 162	7	2	violet flowers | anise | licorice | raisins | wormwood | lettuce | Indian myrobalan
+multi_less	fewest_gaps	trotula-04	loose	32	main	trotula-04	9	3	3	yes	0	2	2	0	0	154 = 2 bay leaves (rank 2) | 156 = 1 pennyroyal (rank 1)	155 157 168 169 170 171 172	1	0	willow-weed
+multi_less	most_drawings	salerno-29	loose	32	main	salerno-29	9	38	42	yes	0	4	4	0	0	154 = 28 laurel berries (rank 2) | 156 = 7 pennyroyal (rank 1) | 170 = 30 nettle (rank 2) | 172 = 12 bay leaf (rank 1)	155 157 168 169 171	34	4	marsh mallow root | valerian | spignel (?) | long aristolochia | round aristolochia | black hellebore | hyssop | mugwort | cinquefoil | rue | sweet flag | rosemary | saxifrage | galingale (?) | wall germander | butcher’s broom root | fennel | celery | Florentine iris | lovage | gromwell | fennel | sermountain | cardamom (?) | dill | gentian (?) | wild mustard | spurge | camel grass | costus | pellitory of Spain | frankincense | mastic | myrrh
+multi_less	equal_count	english-364	loose	32	main	english-364	9	9	10	yes	0	1	1	0	0	168 = 2 iris? (rank 2)	154 155 156 157 169 170 171 172	8	1	birthwort root | fennel | parsley | butcher's broom | asparagus | grass? | smallage? | gentian
+multi_less	fewest_gaps	german-15	loose	33	main	german-15	9	2	2	yes	0	1	1	0	0	190 = 2 bay berry powder (rank 2)	173 174 175 176 186 187 188 189	1	0	turnip juice (?)
+multi_less	most_drawings	salerno-12a salerno-12b	loose	33	main	salerno-12a	9	62	78	yes	0	3	3	0	0	174 = 49 poppy (rank 2) | 175 = 24 cuckoo-pint (rank 2) | 190 = 3 laurel berry (rank 2)	173 176 186 187 188 189	59	16	houseleek | cloves | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | mandrake | felwort | spurge | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi_less	equal_count	english-279	loose	33	main	english-279	9	9	9	yes	0	1	1	0	0	174 = 2 polypody fern (rank 1)	173 175 176 186 187 188 189 190	8	0	French lavender flowers? | anise | fennel | licorice | raisins | wormwood leaves | chebulic myrobalan rind? | turpeth?
+multi_less	fewest_gaps	german-46	loose	34	main	german-46	9	2	2	yes	0	1	1	0	0	179 = 2 mallow (rank 1)	177 178 180 191 192 193 194 195	1	0	green lettuce leaves
+multi_less	most_drawings	english-385	loose	34	main	english-385	9	6	7	yes	0	2	2	0	0	177 = 3 water lily (rank 1) | 194 = 5 plantain (rank 2)	178 179 180 191 192 193 195	4	1	lettuce | purslane | white vine leaves? | barley
+multi_less	equal_count	english-010	loose	34	main	english-010	9	9	10	yes	0	1	1	0	0	177 = 2 violet flowers (rank 2)	178 179 180 191 192 193 194 195	8	1	borage flowers | senna flowers | dodder? | licorice | raisins | Indian myrobalan rind | chebulic myrobalan rind? | emblic myrobalan rind?
+multi_less	fewest_gaps	german-46	loose	35	main	german-46	10	2	2	yes	0	1	1	0	0	184 = 2 mallow (rank 1)	181 182 183 185 196 197 198 199 200	1	0	green lettuce leaves
+multi_less	most_drawings	salerno-19a	loose	35	main	salerno-19a	10	45	53	yes	0	4	4	0	0	181 = 15 rosemary (rank 1) | 183 = 30 poppy (?) (rank 1) | 196 = 8 pennyroyal (rank 1) | 197 = 13 sweet flag (rank 2)	182 184 185 198 199 200	41	8	marsh mallow root | valerian | hog’s fennel | long aristolochia | round aristolochia | elecampane | hyssop | mugwort | creeping cinquefoil | rue | bay leaves | greater knapweed | honeysuckle | saxifrage | galingale | wall germander | asparagus | butcher’s broom | fennel | anise | wild celery | Florentine iris | lovage | gromwell | parsley | sermountain | watercress (?) | dill | laurel berries | juniper | snakeroot (?) | nettle seed | citron seed | mustard seed | spurge | camel’s hay | costmary | pellitory | frankincense | mastic | myrrh
+multi_less	equal_count	english-090 english-097 english-363 english-397	loose	35	main	english-090	10	10	12	yes	0	1	1	0	0	196 = 10 mint leaves (rank 1)	181 182 183 184 185 197 198 199 200	9	2	aloes | turpeth? | colocynth pulp | mastic resin | bdellium resin | ginger | anise | cinnamon | wormwood leaves
+multi_less	fewest_gaps	salerno-21	loose	38	main	salerno-21	2	5	6	yes	0	1	1	0	0	203 = 1 mandrake juice (rank 1)	204	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-12a salerno-12b	loose	38	main	salerno-12a	2	62	78	yes	0	2	2	1	0	203 = 46 mandrake (rank 1) | 204 = 24 cuckoo-pint (rank 1)		60	16	houseleek | cloves | laurel berry | willow | wild celery | parsley | fennel | wild carrot | stavesacre | sweet flag | myrobalans | licorice | peony | pellitory | costmary | colocynth | mastic | long aristolochia | round aristolochia | roses | wild cabbage juice | hazelwort | wood sage | dittany | basil | bear’s breech | horsemint | oregano | pennyroyal | wall germander | savory | white pepper | black pepper | long pepper | rue seed | watercress | frankincense | balsam | spikenard | saffron | camel grass | Chinese cinnamon | myrrh | opoponax | felwort | spurge | poppy | cinnamon | cloves | ginger | marking nut | balsam tree bark | rhubarb | hog’s fennel | balsam tree fruit | calamite storax | serapinum gum | hazelwort | dragon’s blood resin | cowslip
+multi_less	equal_count		loose	38	main		2					0					203 204			
+multi_less	fewest_gaps	english-155	loose	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi_less	most_drawings	english-155	loose	39	main	english-155	2	3	7	yes	0	1	1	0	0	206 = 1 chicory (rank 2)	205	2	4	opium | fenugreek mucilage
+multi_less	equal_count		loose	39	main		2					0					205 206			
+multi_less	fewest_gaps	salerno-21	loose	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	most_drawings	salerno-16	loose	40	main	salerno-16	5	27	28	yes	0	2	2	0	0	208 = 15 mandrake (rank 1) | 211 = 12 Florentine iris (rank 2)	207 209 210	25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | ginger | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	salerno-21	loose	40	main	salerno-21	5	5	6	yes	0	1	1	0	0	208 = 1 mandrake juice (rank 1)	207 209 210 211	4	1	henbane juice | red poppy juice | opium | storax
+multi_less	fewest_gaps	english-162	loose	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	most_drawings	salerno-16	loose	41	main	salerno-16	2	27	28	yes	0	2	2	1	0	212 = 7 ginger (rank 1) | 213 = 12 Florentine iris (rank 2)		25	1	opium poppy juice | cinnamon | cloves | galangal | spikenard | zedoary | costmary | calamite storax | sweet flag | galingale | hog’s fennel | yellow flag | mandrake | Celtic nard | dog rose | pepper | anise | wild celery | parsley | alexanders | wild carrot | henbane | fennel | sweet basil | cumin
+multi_less	equal_count	english-162	loose	41	main	english-162	2	2	3	yes	0	1	1	0	0	212 = 1 ginger (rank 1)	213	1	1	pepper
+multi_less	fewest_gaps	german-46	loose	42	main	german-46	13	2	2	yes	0	1	1	0	0	219 = 2 mallow (rank 2)	214 215 216 218 220 221 222 223 224 225 226 227	1	0	green lettuce leaves
+multi_less	most_drawings	english-015	loose	42	main	english-015	13	10	12	yes	0	3	3	0	0	214 = 2 violet flowers (rank 1) | 220 = 7 wormwood (rank 2) | 222 = 3 polypody fern (rank 1)	215 216 218 219 221 223 224 225 226 227	7	2	borage flowers | anise | licorice | raisins | lettuce | agrimony? | Indian myrobalan
+multi_less	equal_count	eastern-52	loose	42	main	eastern-52	13	13	16	yes	0	2	2	0	0	216 = 1 thistle (rank 2) | 221 = 6 wild carrot seeds (rank 2)	214 215 218 219 220 222 223 224 225 226 227	11	3	mashashtir? | bay leaves? | orange leaves | anise | dodder seeds | bitter almonds | sweet almonds | black chickpeas | Indian spikenard | wild spikenard? | clove flowers
+multi_less	fewest_gaps	german-32	loose	43	main	german-32	5	2	4	yes	0	1	1	0	0	232 = 2 violet oil (rank 1)	229 230 231 233	1	2	red mugwort juice
+multi_less	most_drawings	english-094	loose	43	main	english-094	5	7	7	yes	0	2	2	0	0	231 = 5 polypody fern (rank 1) | 232 = 2 violet flowers (rank 1)	229 230 233	5	0	borage flowers | turpeth? | anise | raisins | licorice
+multi_less	equal_count	english-006 english-114	loose	43	main	english-006	5	5	5	yes	0	1	1	0	0	232 = 2 violet flowers (rank 1)	229 230 231 233	4	0	borage flowers | plum | purging cassia | tamarind
+multi_less	fewest_gaps	salerno-23	loose	44	main	salerno-23	5	2	4	yes	0	1	1	0	0	236 = 2 radish root (rank 2)	234 235 237 238	1	2	fennel root
+multi_less	most_drawings	salerno-01a salerno-01b	loose	44	main	salerno-01a	5	20	27	yes	0	2	2	0	0	236 = 6 succulent radish (rank 2) | 237 = 3 cuckoo-pint root (rank 2)	234 235 238	18	7	rosemary | marjoram | pellitory of Spain | rue | bay leaf | sage | savin | greater fleabane | lesser fleabane | white bryony | spurge laurel | catmint | mastic gum | frankincense | pellitory | spurge | ginger | pepper
+multi_less	equal_count		loose	44	main		5					0					234 235 236 237 238			
+multi_less	fewest_gaps	trotula-21	loose	45	main	trotula-21	3	6	7	yes	0	1	1	0	0	240 = 6 dove’s-foot cranesbill root (rank 1)	239 241	5	1	saxifrage | sea holly | old cabbage | mugwort | marsh mallow
+multi_less	most_drawings	trotula-21	loose	45	main	trotula-21	3	6	7	yes	0	1	1	0	0	240 = 6 dove’s-foot cranesbill root (rank 1)	239 241	5	1	saxifrage | sea holly | old cabbage | mugwort | marsh mallow
+multi_less	equal_count		loose	45	main		3					0					239 240 241			

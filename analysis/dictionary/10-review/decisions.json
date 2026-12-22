@@ -1,0 +1,4339 @@
+{
+  "version": 1,
+  "revision": 17,
+  "decisions": {
+    "f87r-top": {
+      "kind": "comparison",
+      "label": "Together",
+      "note": "",
+      "updated": "2026-12-18T11:56:40+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "five",
+          "scan": "159",
+          "area": [
+            615,
+            728,
+            702,
+            828
+          ],
+          "crop": [
+            445,
+            675,
+            958,
+            891
+          ],
+          "kind": "Pair",
+          "caption": "Line 5",
+          "width": 2753,
+          "height": 3745,
+          "folio": "f87r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006232",
+          "path": "images/159_87r_1006232.tif",
+          "sha256": "92f0b8bb3bf2767f8132fd6bd109fbf4c694b1c9a7eac5430d49619fe551f9cb"
+        },
+        {
+          "id": "thirteen",
+          "scan": "159",
+          "area": [
+            647,
+            1527,
+            741,
+            1646
+          ],
+          "crop": [
+            475,
+            1480,
+            988,
+            1696
+          ],
+          "kind": "Pair",
+          "caption": "Line 13",
+          "width": 2753,
+          "height": 3745,
+          "folio": "f87r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006232",
+          "path": "images/159_87r_1006232.tif",
+          "sha256": "92f0b8bb3bf2767f8132fd6bd109fbf4c694b1c9a7eac5430d49619fe551f9cb"
+        }
+      ]
+    },
+    "f104r-stems": {
+      "kind": "comparison",
+      "label": "Separate",
+      "note": "",
+      "updated": "2026-12-18T11:56:47+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "turn-left",
+          "scan": "185",
+          "area": [
+            911,
+            181,
+            1000,
+            285
+          ],
+          "crop": [
+            850,
+            145,
+            1110,
+            345
+          ],
+          "kind": "Pair",
+          "caption": "First line, left",
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        },
+        {
+          "id": "two-legs",
+          "scan": "185",
+          "area": [
+            1805,
+            144,
+            1873,
+            230
+          ],
+          "crop": [
+            1722,
+            100,
+            1982,
+            300
+          ],
+          "kind": "Pair",
+          "caption": "First line, right",
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "f75r-bends": {
+      "kind": "comparison",
+      "label": "Unsure",
+      "note": "",
+      "updated": "2026-12-18T11:58:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "two-bends",
+          "scan": "135",
+          "area": [
+            523,
+            2686,
+            579,
+            2728
+          ],
+          "crop": [
+            393,
+            2640,
+            683,
+            2810
+          ],
+          "kind": "Pair",
+          "caption": "First repeat",
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        },
+        {
+          "id": "one-bend",
+          "scan": "135",
+          "area": [
+            1032,
+            2710,
+            1064,
+            2752
+          ],
+          "crop": [
+            893,
+            2652,
+            1183,
+            2822
+          ],
+          "kind": "Pair",
+          "caption": "Third repeat",
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "f75r-start-a": {
+      "kind": "assignment",
+      "label": "Group 1",
+      "note": "Board 1. 1 and 15 together. 2 is a possible match only.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f75r-start-a",
+          "scan": "135",
+          "kind": "Pair",
+          "caption": "Third repeat",
+          "area": [
+            921,
+            2708,
+            970,
+            2778
+          ],
+          "crop": [
+            750,
+            2637,
+            1140,
+            2849
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "f88r-descent-a": {
+      "kind": "assignment",
+      "label": "Group 1",
+      "note": "Board 15. 1 and 15 together. 2 is a possible match only.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f88r-descent-a",
+          "scan": "161",
+          "kind": "Pair",
+          "caption": "Left run",
+          "area": [
+            891,
+            2711,
+            950,
+            2791
+          ],
+          "crop": [
+            725,
+            2645,
+            1115,
+            2857
+          ],
+          "width": 2714,
+          "height": 3735,
+          "folio": "f88r",
+          "url": "https://collections.library.yale.edu/download/tiff/1037112",
+          "path": "images/161_88r_1037112.tif",
+          "sha256": "feb5555c8fb683b7b51cdd4daaa98759acea5e068a08e7c8b7bd8302c73a9c4e"
+        }
+      ]
+    },
+    "f87r-crossing-b": {
+      "kind": "assignment",
+      "label": "Group 4",
+      "note": "Board 4. 4 grouped with 5 and 6.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f87r-crossing-b",
+          "scan": "159",
+          "kind": "Pair",
+          "caption": "Two lines lower",
+          "area": [
+            848,
+            1626,
+            961,
+            1714
+          ],
+          "crop": [
+            709,
+            1564,
+            1099,
+            1776
+          ],
+          "width": 2753,
+          "height": 3745,
+          "folio": "f87r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006232",
+          "path": "images/159_87r_1006232.tif",
+          "sha256": "92f0b8bb3bf2767f8132fd6bd109fbf4c694b1c9a7eac5430d49619fe551f9cb"
+        }
+      ]
+    },
+    "five": {
+      "kind": "assignment",
+      "label": "Group 4",
+      "note": "Board 5. 4 grouped with 5 and 6.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "five",
+          "scan": "159",
+          "area": [
+            615,
+            728,
+            702,
+            828
+          ],
+          "crop": [
+            445,
+            675,
+            958,
+            891
+          ],
+          "kind": "Pair",
+          "caption": "Line 5",
+          "width": 2753,
+          "height": 3745,
+          "folio": "f87r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006232",
+          "path": "images/159_87r_1006232.tif",
+          "sha256": "92f0b8bb3bf2767f8132fd6bd109fbf4c694b1c9a7eac5430d49619fe551f9cb"
+        }
+      ]
+    },
+    "thirteen": {
+      "kind": "assignment",
+      "label": "Group 4",
+      "note": "Board 6. 4 grouped with 5 and 6.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "thirteen",
+          "scan": "159",
+          "area": [
+            647,
+            1527,
+            741,
+            1646
+          ],
+          "crop": [
+            475,
+            1480,
+            988,
+            1696
+          ],
+          "kind": "Pair",
+          "caption": "Line 13",
+          "width": 2753,
+          "height": 3745,
+          "folio": "f87r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006232",
+          "path": "images/159_87r_1006232.tif",
+          "sha256": "92f0b8bb3bf2767f8132fd6bd109fbf4c694b1c9a7eac5430d49619fe551f9cb"
+        }
+      ]
+    },
+    "f87r-crossing-a": {
+      "kind": "assignment",
+      "label": "Group 3",
+      "note": "Board 3. 3 appears to match 8, 11 and 12.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f87r-crossing-a",
+          "scan": "159",
+          "kind": "Pair",
+          "caption": "Upper line",
+          "area": [
+            1245,
+            1462,
+            1381,
+            1558
+          ],
+          "crop": [
+            1118,
+            1404,
+            1508,
+            1616
+          ],
+          "width": 2753,
+          "height": 3745,
+          "folio": "f87r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006232",
+          "path": "images/159_87r_1006232.tif",
+          "sha256": "92f0b8bb3bf2767f8132fd6bd109fbf4c694b1c9a7eac5430d49619fe551f9cb"
+        }
+      ]
+    },
+    "two-legs": {
+      "kind": "assignment",
+      "label": "Group 3",
+      "note": "Board 8. 3 appears to match 8, 11 and 12.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "two-legs",
+          "scan": "185",
+          "area": [
+            1805,
+            144,
+            1873,
+            230
+          ],
+          "crop": [
+            1722,
+            100,
+            1982,
+            300
+          ],
+          "kind": "Pair",
+          "caption": "First line, right",
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "f75r-ink-a": {
+      "kind": "assignment",
+      "label": "Group 3",
+      "note": "Board 11. 3 appears to match 8, 11 and 12.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f75r-ink-a",
+          "scan": "135",
+          "kind": "Pair",
+          "caption": "First repeat",
+          "area": [
+            486,
+            2659,
+            541,
+            2703
+          ],
+          "crop": [
+            318,
+            2575,
+            708,
+            2787
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "f75r-ink-b": {
+      "kind": "assignment",
+      "label": "Group 3",
+      "note": "Board 12. 3 appears to match 8, 11 and 12.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f75r-ink-b",
+          "scan": "135",
+          "kind": "Pair",
+          "caption": "Second repeat",
+          "area": [
+            750,
+            2668,
+            807,
+            2712
+          ],
+          "crop": [
+            583,
+            2584,
+            973,
+            2796
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "f75r-start-b": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 2. Possible match for 1 and 15. Membership undecided.",
+      "updated": "2026-12-18T12:29:51+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f75r-start-b",
+          "scan": "135",
+          "kind": "Pair",
+          "caption": "Fourth repeat",
+          "area": [
+            1160,
+            2707,
+            1204,
+            2777
+          ],
+          "crop": [
+            987,
+            2636,
+            1377,
+            2848
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "f75r-start": {
+      "kind": "comparison",
+      "label": "Unsure",
+      "note": "1 goes with 15. 2 could join them, but the match is uncertain.",
+      "updated": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f75r-start-a",
+          "scan": "135",
+          "kind": "Pair",
+          "caption": "Third repeat",
+          "area": [
+            921,
+            2708,
+            970,
+            2778
+          ],
+          "crop": [
+            750,
+            2637,
+            1140,
+            2849
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        },
+        {
+          "id": "f75r-start-b",
+          "scan": "135",
+          "kind": "Pair",
+          "caption": "Fourth repeat",
+          "area": [
+            1160,
+            2707,
+            1204,
+            2777
+          ],
+          "crop": [
+            987,
+            2636,
+            1377,
+            2848
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "15-891-381": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 21. Earlier folios 7–8 grouping. Recorded shape hook, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-891-381",
+          "scan": "15",
+          "window": "1240",
+          "row": "1",
+          "area": [
+            849,
+            310,
+            932,
+            411
+          ],
+          "crop": [
+            786,
+            276,
+            1116,
+            456
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "unclear",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "16-820-913": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 22. Earlier folios 7–8 grouping. Recorded shape eye, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-820-913",
+          "scan": "16",
+          "window": "1346",
+          "row": "6",
+          "area": [
+            778,
+            842,
+            861,
+            943
+          ],
+          "crop": [
+            715,
+            808,
+            1045,
+            988
+          ],
+          "kind": "Example",
+          "shape": "eye",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-1018-928": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 23. Earlier folios 7–8 grouping. Recorded shape arch, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1018-928",
+          "scan": "16",
+          "window": "1347",
+          "row": "6",
+          "area": [
+            976,
+            857,
+            1059,
+            958
+          ],
+          "crop": [
+            913,
+            823,
+            1243,
+            1003
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-771-459": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 24. Earlier folios 7–8 grouping. Recorded shape faint, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-771-459",
+          "scan": "16",
+          "window": "1309",
+          "row": "1",
+          "area": [
+            729,
+            388,
+            812,
+            489
+          ],
+          "crop": [
+            666,
+            354,
+            996,
+            534
+          ],
+          "kind": "Example",
+          "shape": "faint",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-905-458": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 25. Earlier folios 7–8 grouping. Recorded shape eye, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-905-458",
+          "scan": "16",
+          "window": "1313",
+          "row": "1",
+          "area": [
+            863,
+            387,
+            946,
+            488
+          ],
+          "crop": [
+            800,
+            353,
+            1130,
+            533
+          ],
+          "kind": "Example",
+          "shape": "eye",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-666-906": {
+      "kind": "assignment",
+      "label": "Bare",
+      "note": "Board 26. Earlier folios 7–8 grouping. Recorded shape bare, contact none.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-666-906",
+          "scan": "16",
+          "window": "1345",
+          "row": "6",
+          "area": [
+            624,
+            835,
+            707,
+            936
+          ],
+          "crop": [
+            561,
+            801,
+            891,
+            981
+          ],
+          "kind": "Example",
+          "shape": "bare",
+          "contact": "none",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "15-805-615": {
+      "kind": "assignment",
+      "label": "Bare",
+      "note": "Board 27. Earlier folios 7–8 grouping. Recorded shape bare, contact none.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-805-615",
+          "scan": "15",
+          "window": "1264",
+          "row": "4",
+          "area": [
+            763,
+            544,
+            846,
+            645
+          ],
+          "crop": [
+            700,
+            510,
+            1030,
+            690
+          ],
+          "kind": "Example",
+          "shape": "bare",
+          "contact": "none",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "16-1342-946": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 28. Earlier folios 7–8 grouping. Recorded shape hook, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1342-946",
+          "scan": "16",
+          "window": "1348",
+          "row": "6",
+          "area": [
+            1300,
+            875,
+            1383,
+            976
+          ],
+          "crop": [
+            1237,
+            841,
+            1567,
+            1021
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "unclear",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "15-970-455": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 29. Earlier folios 7–8 grouping. Recorded shape arch, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-970-455",
+          "scan": "15",
+          "window": "1245",
+          "row": "2",
+          "area": [
+            928,
+            384,
+            1011,
+            485
+          ],
+          "crop": [
+            865,
+            350,
+            1195,
+            530
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1423-386": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 30. Earlier folios 7–8 grouping. Recorded shape faint, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1423-386",
+          "scan": "15",
+          "window": "1246",
+          "row": "1",
+          "area": [
+            1381,
+            315,
+            1464,
+            416
+          ],
+          "crop": [
+            1318,
+            281,
+            1648,
+            461
+          ],
+          "kind": "Example",
+          "shape": "faint",
+          "contact": "unclear",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1741-393": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 31. Earlier folios 7–8 grouping. Recorded shape arch, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1741-393",
+          "scan": "15",
+          "window": "1248",
+          "row": "1",
+          "area": [
+            1699,
+            322,
+            1782,
+            423
+          ],
+          "crop": [
+            1636,
+            288,
+            1966,
+            468
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1120-536": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 32. Earlier folios 7–8 grouping. Recorded shape eye, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1120-536",
+          "scan": "15",
+          "window": "1259",
+          "row": "3",
+          "area": [
+            1078,
+            465,
+            1161,
+            566
+          ],
+          "crop": [
+            1015,
+            431,
+            1345,
+            611
+          ],
+          "kind": "Example",
+          "shape": "eye",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-610-2212": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 33. Earlier folios 7–8 grouping. Recorded shape arch, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-610-2212",
+          "scan": "15",
+          "window": "1273",
+          "row": "6",
+          "area": [
+            568,
+            2141,
+            651,
+            2242
+          ],
+          "crop": [
+            505,
+            2107,
+            835,
+            2287
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "unclear",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-616-2289": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 34. Earlier folios 7–8 grouping. Recorded shape hook, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-616-2289",
+          "scan": "15",
+          "window": "1278",
+          "row": "7",
+          "area": [
+            574,
+            2218,
+            657,
+            2319
+          ],
+          "crop": [
+            511,
+            2184,
+            841,
+            2364
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1578-2329": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 35. Earlier folios 7–8 grouping. Recorded shape hook, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1578-2329",
+          "scan": "15",
+          "window": "1283",
+          "row": "7",
+          "area": [
+            1536,
+            2258,
+            1619,
+            2359
+          ],
+          "crop": [
+            1473,
+            2224,
+            1803,
+            2404
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "unclear",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1801-2340": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 36. Earlier folios 7–8 grouping. Recorded shape faint, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1801-2340",
+          "scan": "15",
+          "window": "1284",
+          "row": "7",
+          "area": [
+            1759,
+            2269,
+            1842,
+            2370
+          ],
+          "crop": [
+            1696,
+            2235,
+            2026,
+            2415
+          ],
+          "kind": "Example",
+          "shape": "faint",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1575-2398": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 37. Earlier folios 7–8 grouping. Recorded shape faint, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1575-2398",
+          "scan": "15",
+          "window": "1292",
+          "row": "8",
+          "area": [
+            1533,
+            2327,
+            1616,
+            2428
+          ],
+          "crop": [
+            1470,
+            2293,
+            1800,
+            2473
+          ],
+          "kind": "Example",
+          "shape": "faint",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "15-1558-2482": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 38. Earlier folios 7–8 grouping. Recorded shape hook, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "15-1558-2482",
+          "scan": "15",
+          "window": "1304",
+          "row": "9",
+          "area": [
+            1516,
+            2411,
+            1599,
+            2512
+          ],
+          "crop": [
+            1453,
+            2377,
+            1783,
+            2557
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "gap",
+          "width": 2656,
+          "height": 3721,
+          "folio": "f7r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006088",
+          "path": "images/015_7r_1006088.tif",
+          "sha256": "41b0f6747003824f47a5bf38089e0a71da1fa6f67d4b96d11d40093d27a24cad"
+        }
+      ]
+    },
+    "16-1565-470": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 39. Earlier folios 7–8 grouping. Recorded shape eye, contact touch.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1565-470",
+          "scan": "16",
+          "window": "1311",
+          "row": "1",
+          "area": [
+            1523,
+            399,
+            1606,
+            500
+          ],
+          "crop": [
+            1460,
+            365,
+            1790,
+            545
+          ],
+          "kind": "Example",
+          "shape": "eye",
+          "contact": "touch",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-2022-469": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 40. Earlier folios 7–8 grouping. Recorded shape arch, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-2022-469",
+          "scan": "16",
+          "window": "1312",
+          "row": "1",
+          "area": [
+            1980,
+            398,
+            2063,
+            499
+          ],
+          "crop": [
+            1917,
+            364,
+            2247,
+            544
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-1699-727": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 41. Earlier folios 7–8 grouping. Recorded shape arch, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1699-727",
+          "scan": "16",
+          "window": "1338",
+          "row": "4",
+          "area": [
+            1657,
+            656,
+            1740,
+            757
+          ],
+          "crop": [
+            1594,
+            622,
+            1924,
+            802
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-1840-724": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 42. Earlier folios 7–8 grouping. Recorded shape hook, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1840-724",
+          "scan": "16",
+          "window": "1339",
+          "row": "4",
+          "area": [
+            1798,
+            653,
+            1881,
+            754
+          ],
+          "crop": [
+            1735,
+            619,
+            2065,
+            799
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "unclear",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-1733-953": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 43. Earlier folios 7–8 grouping. Recorded shape hook, contact touch.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1733-953",
+          "scan": "16",
+          "window": "1349",
+          "row": "6",
+          "area": [
+            1691,
+            882,
+            1774,
+            983
+          ],
+          "crop": [
+            1628,
+            848,
+            1958,
+            1028
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "touch",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-1875-958": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 44. Earlier folios 7–8 grouping. Recorded shape hook, contact unclear.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1875-958",
+          "scan": "16",
+          "window": "1349",
+          "row": "6",
+          "area": [
+            1833,
+            887,
+            1916,
+            988
+          ],
+          "crop": [
+            1770,
+            853,
+            2100,
+            1033
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "unclear",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-1528-1028": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 45. Earlier folios 7–8 grouping. Recorded shape faint, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-1528-1028",
+          "scan": "16",
+          "window": "1356",
+          "row": "7",
+          "area": [
+            1486,
+            957,
+            1569,
+            1058
+          ],
+          "crop": [
+            1423,
+            923,
+            1753,
+            1103
+          ],
+          "kind": "Example",
+          "shape": "faint",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "16-640-1165": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 46. Earlier folios 7–8 grouping. Recorded shape eye, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "16-640-1165",
+          "scan": "16",
+          "window": "1364",
+          "row": "9",
+          "area": [
+            598,
+            1094,
+            681,
+            1195
+          ],
+          "crop": [
+            535,
+            1060,
+            865,
+            1240
+          ],
+          "kind": "Example",
+          "shape": "eye",
+          "contact": "gap",
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "17-425-1221": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 47. Earlier folios 7–8 grouping. Recorded shape arch, contact touch.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "17-425-1221",
+          "scan": "17",
+          "window": "",
+          "row": "1",
+          "area": [
+            383,
+            1150,
+            466,
+            1251
+          ],
+          "crop": [
+            320,
+            1116,
+            650,
+            1296
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "touch",
+          "width": 2660,
+          "height": 3719,
+          "folio": "f8r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006090",
+          "path": "images/017_8r_1006090.tif",
+          "sha256": "089728bfae397f512c0eea7f3ad29264c2ec8b8a4f55bf99542d67bbe3b66cd0"
+        }
+      ]
+    },
+    "17-582-1229": {
+      "kind": "assignment",
+      "label": "Bare",
+      "note": "Board 48. Earlier folios 7–8 grouping. Recorded shape bare, contact none.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "17-582-1229",
+          "scan": "17",
+          "window": "",
+          "row": "1",
+          "area": [
+            540,
+            1158,
+            623,
+            1259
+          ],
+          "crop": [
+            477,
+            1124,
+            807,
+            1304
+          ],
+          "kind": "Example",
+          "shape": "bare",
+          "contact": "none",
+          "width": 2660,
+          "height": 3719,
+          "folio": "f8r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006090",
+          "path": "images/017_8r_1006090.tif",
+          "sha256": "089728bfae397f512c0eea7f3ad29264c2ec8b8a4f55bf99542d67bbe3b66cd0"
+        }
+      ]
+    },
+    "17-2010-1355": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 49. Earlier folios 7–8 grouping. Recorded shape hook, contact touch.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "17-2010-1355",
+          "scan": "17",
+          "window": "",
+          "row": "1",
+          "area": [
+            1968,
+            1284,
+            2051,
+            1385
+          ],
+          "crop": [
+            1905,
+            1250,
+            2235,
+            1430
+          ],
+          "kind": "Example",
+          "shape": "hook",
+          "contact": "touch",
+          "width": 2660,
+          "height": 3719,
+          "folio": "f8r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006090",
+          "path": "images/017_8r_1006090.tif",
+          "sha256": "089728bfae397f512c0eea7f3ad29264c2ec8b8a4f55bf99542d67bbe3b66cd0"
+        }
+      ]
+    },
+    "18-1078-520": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 50. Earlier folios 7–8 grouping. Recorded shape arch, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "18-1078-520",
+          "scan": "18",
+          "window": "",
+          "row": "1",
+          "area": [
+            1036,
+            449,
+            1119,
+            550
+          ],
+          "crop": [
+            973,
+            415,
+            1303,
+            595
+          ],
+          "kind": "Example",
+          "shape": "arch",
+          "contact": "gap",
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "18-1530-695": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 51. Earlier folios 7–8 grouping. Recorded shape eye, contact gap.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "18-1530-695",
+          "scan": "18",
+          "window": "",
+          "row": "3",
+          "area": [
+            1488,
+            624,
+            1571,
+            725
+          ],
+          "crop": [
+            1425,
+            590,
+            1755,
+            770
+          ],
+          "kind": "Example",
+          "shape": "eye",
+          "contact": "gap",
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "18-1438-513": {
+      "kind": "assignment",
+      "label": "Bare",
+      "note": "Board 52. Earlier folios 7–8 grouping. Recorded shape bare, contact none.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "18-1438-513",
+          "scan": "18",
+          "window": "",
+          "row": "1",
+          "area": [
+            1396,
+            442,
+            1479,
+            543
+          ],
+          "crop": [
+            1333,
+            408,
+            1663,
+            588
+          ],
+          "kind": "Example",
+          "shape": "bare",
+          "contact": "none",
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "turn-left": {
+      "kind": "assignment",
+      "label": "Group 7",
+      "note": "Board 7. Separate from 8 by the earlier comparison. Single long upright with a shorter return.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "turn-left",
+          "scan": "185",
+          "area": [
+            911,
+            181,
+            1000,
+            285
+          ],
+          "crop": [
+            850,
+            145,
+            1110,
+            345
+          ],
+          "kind": "Pair",
+          "caption": "First line, left",
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "f104r-slants-a": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Board 13. Reference grouping. Two short slants before a broad return, as on 14. Distinct from 59 and 60 within this family.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f104r-slants-a",
+          "scan": "185",
+          "kind": "Pair",
+          "caption": "Upper line",
+          "area": [
+            507,
+            2548,
+            609,
+            2606
+          ],
+          "crop": [
+            363,
+            2471,
+            753,
+            2683
+          ],
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ],
+      "variant": "Form 13"
+    },
+    "f104r-slants-b": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Board 14. Reference grouping. Two short slants before a broad return, as on 13.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f104r-slants-b",
+          "scan": "185",
+          "kind": "Pair",
+          "caption": "Line immediately below",
+          "area": [
+            507,
+            2609,
+            609,
+            2664
+          ],
+          "crop": [
+            363,
+            2530,
+            753,
+            2742
+          ],
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "ink-61": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Board 61. Dictionary match. Two distinct short slants before the return, as on 13 and 14.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-61",
+          "scan": "31",
+          "kind": "Detail",
+          "area": [
+            455,
+            954,
+            556,
+            1005
+          ],
+          "crop": [
+            310,
+            873,
+            700,
+            1085
+          ],
+          "caption": "Board 61",
+          "dictionary": "bands-06/77",
+          "distinction": "short-slants-before-return",
+          "originalArea": [
+            422,
+            947,
+            556,
+            1009
+          ],
+          "width": 2658,
+          "height": 3758,
+          "folio": "f16r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006104",
+          "path": "images/031_16r_1006104.tif",
+          "sha256": "16afae8fc4688a615777c55065a6b5e9092c6f8d7596ac315300c8f72b7c8d6b"
+        }
+      ]
+    },
+    "ink-62": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Board 62. Dictionary match. Two distinct short slants before the return, as on 13 and 14.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-62",
+          "scan": "186",
+          "kind": "Detail",
+          "area": [
+            1020,
+            1298,
+            1123,
+            1351
+          ],
+          "crop": [
+            876,
+            1218,
+            1266,
+            1430
+          ],
+          "caption": "Board 62",
+          "dictionary": "stars-02/15",
+          "distinction": "short-slants-before-return",
+          "originalArea": [
+            938,
+            1275,
+            1125,
+            1378
+          ],
+          "width": 2744,
+          "height": 3704,
+          "folio": "f104v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006257",
+          "path": "images/186_104v_1006257.tif",
+          "sha256": "f91dd53f16bdf1880814daf29dc09442477b5ed8d744d5566d970c19de95482b"
+        }
+      ]
+    },
+    "f88r-descent-b": {
+      "kind": "assignment",
+      "label": "Group 1",
+      "note": "Board 16. Reference grouping with 15. The descent meets ink on the following line.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f88r-descent-b",
+          "scan": "161",
+          "kind": "Pair",
+          "caption": "Next run",
+          "area": [
+            1078,
+            2711,
+            1127,
+            2806
+          ],
+          "crop": [
+            907,
+            2652,
+            1297,
+            2864
+          ],
+          "width": 2714,
+          "height": 3735,
+          "folio": "f88r",
+          "url": "https://collections.library.yale.edu/download/tiff/1037112",
+          "path": "images/161_88r_1037112.tif",
+          "sha256": "feb5555c8fb683b7b51cdd4daaa98759acea5e068a08e7c8b7bd8302c73a9c4e"
+        }
+      ]
+    },
+    "f88r-above-b": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 18. Reference grouping. Short raised hook visible above the bar.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f88r-above-b",
+          "scan": "161",
+          "kind": "Pair",
+          "caption": "Farther right",
+          "area": [
+            1593,
+            2749,
+            1659,
+            2815
+          ],
+          "crop": [
+            1431,
+            2676,
+            1821,
+            2888
+          ],
+          "width": 2714,
+          "height": 3735,
+          "folio": "f88r",
+          "url": "https://collections.library.yale.edu/download/tiff/1037112",
+          "path": "images/161_88r_1037112.tif",
+          "sha256": "feb5555c8fb683b7b51cdd4daaa98759acea5e068a08e7c8b7bd8302c73a9c4e"
+        }
+      ]
+    },
+    "f104v-next-a": {
+      "kind": "assignment",
+      "label": "Bare",
+      "note": "Board 19. Earlier bare versus marked decision applied to the unmarked bar.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f104v-next-a",
+          "scan": "186",
+          "kind": "Pair",
+          "caption": "Left run",
+          "area": [
+            1306,
+            488,
+            1364,
+            552
+          ],
+          "crop": [
+            1140,
+            414,
+            1530,
+            626
+          ],
+          "width": 2744,
+          "height": 3704,
+          "folio": "f104v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006257",
+          "path": "images/186_104v_1006257.tif",
+          "sha256": "f91dd53f16bdf1880814daf29dc09442477b5ed8d744d5566d970c19de95482b"
+        }
+      ]
+    },
+    "f104v-next-b": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 20. Earlier bare versus marked decision applied to the hooked bar.",
+      "updated": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f104v-next-b",
+          "scan": "186",
+          "kind": "Pair",
+          "caption": "Right run",
+          "area": [
+            1459,
+            469,
+            1517,
+            534
+          ],
+          "crop": [
+            1293,
+            395,
+            1683,
+            607
+          ],
+          "width": 2744,
+          "height": 3704,
+          "folio": "f104v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006257",
+          "path": "images/186_104v_1006257.tif",
+          "sha256": "f91dd53f16bdf1880814daf29dc09442477b5ed8d744d5566d970c19de95482b"
+        }
+      ]
+    },
+    "two-bends": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 9. One or two low bends. Comparison with 10 remains uncertain.",
+      "updated": "2026-12-18T12:29:51+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "two-bends",
+          "scan": "135",
+          "area": [
+            523,
+            2686,
+            579,
+            2728
+          ],
+          "crop": [
+            393,
+            2640,
+            683,
+            2810
+          ],
+          "kind": "Pair",
+          "caption": "First repeat",
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "one-bend": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 10. One or two low bends. Comparison with 9 remains uncertain.",
+      "updated": "2026-12-18T12:29:51+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "one-bend",
+          "scan": "135",
+          "area": [
+            1032,
+            2710,
+            1064,
+            2752
+          ],
+          "crop": [
+            893,
+            2652,
+            1183,
+            2822
+          ],
+          "kind": "Pair",
+          "caption": "Third repeat",
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "f88r-above-a": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 17. A descent from the line above reaches this bar. Classification unresolved.",
+      "updated": "2026-12-18T12:29:51+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "f88r-above-a",
+          "scan": "161",
+          "kind": "Pair",
+          "caption": "Near the middle",
+          "area": [
+            1072,
+            2749,
+            1140,
+            2816
+          ],
+          "crop": [
+            911,
+            2676,
+            1301,
+            2888
+          ],
+          "width": 2714,
+          "height": 3735,
+          "folio": "f88r",
+          "url": "https://collections.library.yale.edu/download/tiff/1037112",
+          "path": "images/161_88r_1037112.tif",
+          "sha256": "feb5555c8fb683b7b51cdd4daaa98759acea5e068a08e7c8b7bd8302c73a9c4e"
+        }
+      ]
+    },
+    "ink-53": {
+      "kind": "assignment",
+      "label": "Group 63",
+      "note": "Board 53. Open question. The high return may differ from 54 and 55. Reviewed with 53, 63, 76, 82 and 101. Same group across changes in foot angle.",
+      "updated": "2026-12-18T13:06:02+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-53",
+          "scan": "18",
+          "kind": "Detail",
+          "area": [
+            1079,
+            563,
+            1131,
+            647
+          ],
+          "wide": false,
+          "crop": [
+            910,
+            499,
+            1300,
+            711
+          ],
+          "caption": "Board 53",
+          "dictionary": "trials-early-bridge/19",
+          "distinction": "end-after-round",
+          "originalArea": [
+            983,
+            582,
+            1127,
+            651
+          ],
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "ink-54": {
+      "kind": "assignment",
+      "label": "Group 54",
+      "note": "Board 54. Grouped with 55. The fine diagonal extends farther here.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-54",
+          "scan": "18",
+          "kind": "Detail",
+          "area": [
+            1835,
+            1062,
+            1880,
+            1143
+          ],
+          "crop": [
+            1662,
+            996,
+            2052,
+            1208
+          ],
+          "caption": "Board 54",
+          "dictionary": "trials-early-bridge/20",
+          "distinction": "end-after-round",
+          "originalArea": [
+            1752,
+            1056,
+            1880,
+            1123
+          ],
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "ink-55": {
+      "kind": "assignment",
+      "label": "Group 54",
+      "note": "Board 55. Grouped with 54.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-55",
+          "scan": "18",
+          "kind": "Detail",
+          "area": [
+            1331,
+            493,
+            1374,
+            551
+          ],
+          "crop": [
+            1157,
+            416,
+            1547,
+            628
+          ],
+          "caption": "Board 55",
+          "dictionary": "labels-05/10",
+          "distinction": "end-after-round",
+          "originalArea": [
+            1212,
+            410,
+            1376,
+            548
+          ],
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "ink-56": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 56. Possibly distinct from 57 and 58. Looks o-like, without a clear projecting stroke on the right. No sound assigned.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-56",
+          "scan": "186",
+          "kind": "Detail",
+          "area": [
+            1843,
+            800,
+            1877,
+            834
+          ],
+          "crop": [
+            1665,
+            711,
+            2055,
+            923
+          ],
+          "caption": "Board 56",
+          "dictionary": "trials-early-cross/51",
+          "distinction": "enclosure-before-cross",
+          "originalArea": [
+            1749,
+            777,
+            1906,
+            844
+          ],
+          "width": 2744,
+          "height": 3704,
+          "folio": "f104v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006257",
+          "path": "images/186_104v_1006257.tif",
+          "sha256": "f91dd53f16bdf1880814daf29dc09442477b5ed8d744d5566d970c19de95482b"
+        }
+      ]
+    },
+    "ink-57": {
+      "kind": "assignment",
+      "label": "Group 57",
+      "note": "Board 57. Grouped with 58. A short stroke projects down and right.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-57",
+          "scan": "185",
+          "kind": "Detail",
+          "area": [
+            1166,
+            2374,
+            1200,
+            2406
+          ],
+          "crop": [
+            988,
+            2284,
+            1378,
+            2496
+          ],
+          "caption": "Board 57",
+          "dictionary": "trials-early-cross/49",
+          "distinction": "enclosure-before-cross",
+          "originalArea": [
+            1078,
+            2350,
+            1222,
+            2417
+          ],
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "ink-58": {
+      "kind": "assignment",
+      "label": "Group 57",
+      "note": "Board 58. Grouped with 57. A short stroke projects down and right.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-58",
+          "scan": "185",
+          "kind": "Detail",
+          "area": [
+            2074,
+            2382,
+            2107,
+            2418
+          ],
+          "crop": [
+            1895,
+            2294,
+            2285,
+            2506
+          ],
+          "caption": "Board 58",
+          "dictionary": "trials-early-cross/50",
+          "distinction": "enclosure-before-cross",
+          "originalArea": [
+            1984,
+            2360,
+            2131,
+            2427
+          ],
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "ink-59": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Board 59. Distinct from 13 and 60 within the same family. One short slant is clear.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-59",
+          "scan": "31",
+          "kind": "Detail",
+          "area": [
+            742,
+            1026,
+            845,
+            1089
+          ],
+          "crop": [
+            598,
+            951,
+            988,
+            1163
+          ],
+          "caption": "Board 59",
+          "dictionary": "bands-06/78",
+          "distinction": "short-slants-before-return",
+          "originalArea": [
+            704,
+            1027,
+            854,
+            1090
+          ],
+          "width": 2658,
+          "height": 3758,
+          "folio": "f16r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006104",
+          "path": "images/031_16r_1006104.tif",
+          "sha256": "16afae8fc4688a615777c55065a6b5e9092c6f8d7596ac315300c8f72b7c8d6b"
+        }
+      ],
+      "variant": "Form 59"
+    },
+    "ink-60": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Board 60. Distinct from 13 and 59 within the same family. The feet meet and the count remains uncertain.",
+      "updated": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-60",
+          "scan": "186",
+          "kind": "Detail",
+          "area": [
+            801,
+            1285,
+            915,
+            1345
+          ],
+          "crop": [
+            663,
+            1209,
+            1053,
+            1421
+          ],
+          "caption": "Board 60",
+          "dictionary": "stars-02/14",
+          "distinction": "short-slants-before-return",
+          "originalArea": [
+            708,
+            1260,
+            915,
+            1375
+          ],
+          "width": 2744,
+          "height": 3704,
+          "folio": "f104v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006257",
+          "path": "images/186_104v_1006257.tif",
+          "sha256": "f91dd53f16bdf1880814daf29dc09442477b5ed8d744d5566d970c19de95482b"
+        }
+      ],
+      "variant": "Form 60"
+    },
+    "ink-64": {
+      "kind": "assignment",
+      "label": "Group 64",
+      "note": "Board 64. Same form as 65.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-64",
+          "scan": "18",
+          "kind": "Detail",
+          "area": [
+            561,
+            3066,
+            603,
+            3130
+          ],
+          "wide": false,
+          "crop": [
+            387,
+            2992,
+            777,
+            3204
+          ],
+          "caption": "Board 64",
+          "dictionary": "bands-06/37",
+          "distinction": "waist-of-stack",
+          "originalArea": [
+            556,
+            3058,
+            716,
+            3150
+          ],
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "ink-65": {
+      "kind": "assignment",
+      "label": "Group 64",
+      "note": "Board 65. Same form as 64.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-65",
+          "scan": "18",
+          "kind": "Detail",
+          "area": [
+            958,
+            3066,
+            1010,
+            3137
+          ],
+          "wide": false,
+          "crop": [
+            789,
+            2995,
+            1179,
+            3207
+          ],
+          "caption": "Board 65",
+          "dictionary": "bands-06/38",
+          "distinction": "waist-of-stack",
+          "originalArea": [
+            956,
+            3058,
+            1138,
+            3150
+          ],
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "ink-66": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 66. Closer to 67 than to 68. The faint line to the left is unresolved.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-66",
+          "scan": "185",
+          "kind": "Detail",
+          "area": [
+            307,
+            569,
+            412,
+            625
+          ],
+          "wide": false,
+          "crop": [
+            164,
+            491,
+            554,
+            703
+          ],
+          "caption": "Board 66",
+          "dictionary": "entries-curl/13",
+          "distinction": "hanging-turn",
+          "originalArea": [
+            295,
+            551,
+            453,
+            651
+          ],
+          "width": 2677,
+          "height": 3811,
+          "folio": "f104r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006256",
+          "path": "images/185_104r_1006256.tif",
+          "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+        }
+      ]
+    },
+    "ink-67": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 67. Possible match to 66. Contact with the row below obscures the end.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-67",
+          "scan": "186",
+          "kind": "Detail",
+          "area": [
+            490,
+            842,
+            526,
+            899
+          ],
+          "wide": false,
+          "crop": [
+            313,
+            764,
+            703,
+            976
+          ],
+          "caption": "Board 67",
+          "dictionary": "entries-curl/17",
+          "distinction": "hanging-turn",
+          "originalArea": [
+            483,
+            824,
+            641,
+            924
+          ],
+          "width": 2744,
+          "height": 3704,
+          "folio": "f104v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006257",
+          "path": "images/186_104v_1006257.tif",
+          "sha256": "f91dd53f16bdf1880814daf29dc09442477b5ed8d744d5566d970c19de95482b"
+        }
+      ]
+    },
+    "ink-68": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 68. Uncertain. Less like 66 than 67 is.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-68",
+          "scan": "135",
+          "kind": "Detail",
+          "area": [
+            943,
+            1062,
+            982,
+            1130
+          ],
+          "wide": false,
+          "crop": [
+            767,
+            990,
+            1157,
+            1202
+          ],
+          "caption": "Board 68",
+          "dictionary": "trials-early-loops/14",
+          "distinction": "hanging-turn",
+          "originalArea": [
+            777,
+            1045,
+            978,
+            1108
+          ],
+          "width": 2852,
+          "height": 3759,
+          "folio": "f75r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006208",
+          "path": "images/135_75r_1006208.tif",
+          "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+        }
+      ]
+    },
+    "ink-69": {
+      "kind": "assignment",
+      "label": "Group 7",
+      "note": "Board 69. Same as 7. The right loop returns across one upright. This is the f7v opening from analysis/opening-forms/index.html, detail b.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-69",
+          "scan": "16",
+          "kind": "Detail",
+          "area": [
+            566,
+            307,
+            788,
+            481
+          ],
+          "wide": true,
+          "crop": [
+            367,
+            204,
+            987,
+            584
+          ],
+          "caption": "Board 69",
+          "dictionary": "stars-05/1",
+          "distinction": "wide-span",
+          "originalArea": [
+            562,
+            306,
+            844,
+            522
+          ],
+          "width": 2806,
+          "height": 3797,
+          "folio": "f7v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006089",
+          "path": "images/016_7v_1006089.tif",
+          "sha256": "a02ae3af2d7ff44cc868787dd7ac77bd4b2b5d7864337c719d6e95306a9201d0"
+        }
+      ]
+    },
+    "ink-70": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 70. Distinct from the return in Group 7. Possibly two forms like 18 joined above. Keep the alternatives open for 70 and 71.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-70",
+          "scan": "17",
+          "kind": "Detail",
+          "area": [
+            332,
+            2225,
+            610,
+            2408
+          ],
+          "wide": true,
+          "crop": [
+            161,
+            2126,
+            781,
+            2506
+          ],
+          "caption": "Board 70",
+          "dictionary": "stars-05/2",
+          "distinction": "wide-span",
+          "originalArea": [
+            328,
+            2224,
+            664,
+            2466
+          ],
+          "width": 2660,
+          "height": 3719,
+          "folio": "f8r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006090",
+          "path": "images/017_8r_1006090.tif",
+          "sha256": "089728bfae397f512c0eea7f3ad29264c2ec8b8a4f55bf99542d67bbe3b66cd0"
+        }
+      ]
+    },
+    "ink-71": {
+      "kind": "assignment",
+      "label": "Held aside",
+      "note": "Board 71. Distinct from the return in Group 7. Possibly two forms like 18 joined above. Keep the alternatives open for 70 and 71.",
+      "updated": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-71",
+          "scan": "18",
+          "kind": "Detail",
+          "area": [
+            480,
+            332,
+            846,
+            564
+          ],
+          "wide": true,
+          "crop": [
+            353,
+            258,
+            973,
+            638
+          ],
+          "caption": "Board 71",
+          "dictionary": "stars-05/3",
+          "distinction": "wide-span",
+          "originalArea": [
+            476,
+            318,
+            852,
+            583
+          ],
+          "width": 2791,
+          "height": 3797,
+          "folio": "f8v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006091",
+          "path": "images/018_8v_1006091.tif",
+          "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+        }
+      ]
+    },
+    "ink-63": {
+      "kind": "assignment",
+      "label": "Group 63",
+      "note": "Board 63. Similar in outline to 64, but distinct from Group 64. Keep the two groups adjacent.",
+      "updated": "2026-12-18T13:00:52+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-63",
+          "scan": "31",
+          "kind": "Detail",
+          "area": [
+            397,
+            1094,
+            457,
+            1158
+          ],
+          "wide": false,
+          "crop": [
+            232,
+            1020,
+            622,
+            1232
+          ],
+          "caption": "Board 63",
+          "dictionary": "bands-06/401",
+          "distinction": "waist-of-stack",
+          "originalArea": [
+            419,
+            1093,
+            571,
+            1157
+          ],
+          "width": 2658,
+          "height": 3758,
+          "folio": "f16r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006104",
+          "path": "images/031_16r_1006104.tif",
+          "sha256": "16afae8fc4688a615777c55065a6b5e9092c6f8d7596ac315300c8f72b7c8d6b"
+        }
+      ]
+    },
+    "ink-76": {
+      "kind": "assignment",
+      "label": "Group 63",
+      "note": "Board 76. A high open arc turns back to a nearly horizontal foot. The fleck above it is separate. Reviewed with 53, 63, 76, 82 and 101. Same group across changes in foot angle.",
+      "updated": "2026-12-18T13:06:02+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-76",
+          "scan": "3",
+          "area": [
+            747,
+            489,
+            794,
+            565
+          ],
+          "kind": "Page",
+          "proposal": "",
+          "observation": "A high open arc turns back to a nearly horizontal foot. The fleck above it is separate.",
+          "caption": "Line 1 · 76",
+          "dictionary": "A1.3",
+          "crop": [
+            682,
+            424,
+            859,
+            630
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-82": {
+      "kind": "assignment",
+      "label": "Group 63",
+      "note": "Board 82. The return meets a short heavy diagonal foot. Reviewed with 53, 63, 76, 82 and 101. Same group across changes in foot angle.",
+      "updated": "2026-12-18T13:06:02+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-82",
+          "scan": "3",
+          "area": [
+            1057,
+            493,
+            1096,
+            557
+          ],
+          "kind": "Page",
+          "proposal": "",
+          "observation": "The return meets a short heavy diagonal foot.",
+          "caption": "Line 1 · 82",
+          "dictionary": "A1.7",
+          "crop": [
+            992,
+            428,
+            1161,
+            622
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-101": {
+      "kind": "assignment",
+      "label": "Group 63",
+      "note": "Board 101. A fine line from the oval approaches the diagonal foot under a high arc. Reviewed with 53, 63, 76, 82 and 101. Same group across changes in foot angle.",
+      "updated": "2026-12-18T13:06:02+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-101",
+          "scan": "3",
+          "area": [
+            2111,
+            497,
+            2156,
+            557
+          ],
+          "kind": "Page",
+          "proposal": "",
+          "observation": "A fine line from the oval approaches the diagonal foot under a high arc.",
+          "caption": "Line 1 · 101",
+          "dictionary": "A1.13",
+          "crop": [
+            2046,
+            432,
+            2221,
+            622
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-106": {
+      "kind": "assignment",
+      "label": "Group 63",
+      "note": "Board 106. Broad arc above one low curl. A narrow light interval at the right makes it unclear whether the two strokes meet. Reviewer grouped 106 with 63 despite the apparent break.",
+      "updated": "2026-12-18T13:09:52+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-106",
+          "scan": "3",
+          "area": [
+            556,
+            606,
+            622,
+            666
+          ],
+          "kind": "Page",
+          "proposal": "",
+          "observation": "Broad arc above one low curl. A narrow light interval at the right makes it unclear whether the two strokes meet.",
+          "caption": "Line 2 · 106",
+          "dictionary": "A2.1",
+          "crop": [
+            491,
+            541,
+            687,
+            731
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-89": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 89. Broad high curve above two low bends. The gap below the curve is visible. Reviewer grouped 89 and 123 together.",
+      "updated": "2026-12-18T13:10:46+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-89",
+          "scan": "3",
+          "area": [
+            1543,
+            462,
+            1606,
+            552
+          ],
+          "kind": "Page",
+          "proposal": "Marked",
+          "observation": "Broad high curve above two low bends. The gap below the curve is visible.",
+          "caption": "Line 1 · 89",
+          "dictionary": "A1.10",
+          "crop": [
+            1478,
+            397,
+            1671,
+            617
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-123": {
+      "kind": "assignment",
+      "label": "Marked",
+      "note": "Board 123. Separate arch above a clear low bar joining two bends. Roughly 18 to 20 pixels clear. Reviewer grouped 89 and 123 together.",
+      "updated": "2026-12-18T13:10:46+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-123",
+          "scan": "3",
+          "area": [
+            1555,
+            561,
+            1623,
+            633
+          ],
+          "kind": "Page",
+          "proposal": "Marked",
+          "observation": "Separate arch above a clear low bar joining two bends. Roughly 18 to 20 pixels clear.",
+          "caption": "Line 2 · 123",
+          "dictionary": "A2.8",
+          "crop": [
+            1490,
+            496,
+            1688,
+            698
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-147": {
+      "kind": "assignment",
+      "label": "Group 75",
+      "note": "Board 147. A small loop slopes down on the right, then extends in a long fine curve to the left above the following line. The far end fades. Reviewer grouped 147 with 75 despite the longer left sweep.",
+      "updated": "2026-12-18T13:13:54+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-147",
+          "scan": "3",
+          "area": [
+            1096,
+            715,
+            1161,
+            779
+          ],
+          "kind": "Page",
+          "proposal": "",
+          "observation": "A small loop slopes down on the right, then extends in a long fine curve to the left above the following line. The far end fades.",
+          "caption": "Line 3 · 147",
+          "dictionary": "A3.6",
+          "crop": [
+            1031,
+            650,
+            1226,
+            844
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ]
+    },
+    "ink-337": {
+      "kind": "assignment",
+      "label": "Group 13",
+      "note": "Low angular arch, two distinct slants and a very pale possible third before a bent foot. A narrow arch sits above the second slant. A broader return fades above it.",
+      "updated": "2026-12-18T13:39:40+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "ink-337",
+          "scan": "3",
+          "area": [
+            1081,
+            1557,
+            1235,
+            1628
+          ],
+          "kind": "Page",
+          "proposal": "Group 13",
+          "observation": "Low angular arch, two distinct slants and a very pale possible third before a bent foot. A narrow arch sits above the second slant. A broader return fades above it.",
+          "caption": "Line 10 · 337",
+          "dictionary": "C2.4",
+          "crop": [
+            1016,
+            1492,
+            1300,
+            1693
+          ],
+          "wide": false,
+          "width": 2972,
+          "height": 3766,
+          "folio": "f1r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006076",
+          "path": "images/003_1r_1006076.tif",
+          "sha256": "f78493ff8b753b998b16d28962f3d43a7383bc667c5a87b7931125e6b184d41b"
+        }
+      ],
+      "variant": "Inner arch unresolved"
+    },
+    "phrase-87": {
+      "kind": "word",
+      "label": "Word 87",
+      "note": "A falling pocket follows the two legs. The second triangle begins after a wide space. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-87",
+          "scan": "36",
+          "line": 3,
+          "word": 87,
+          "kind": "Word",
+          "members": [
+            131905,
+            131906,
+            131907,
+            131908
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "A falling pocket follows the two legs. The second triangle begins after a wide space.",
+          "proposal": "Word 13",
+          "caption": "Word candidate 87",
+          "area": [
+            1653,
+            617,
+            1793,
+            704
+          ],
+          "crop": [
+            1598,
+            557,
+            1848,
+            764
+          ],
+          "wide": true,
+          "width": 2846,
+          "height": 3781,
+          "folio": "f18v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006109",
+          "path": "images/036_18v_1006109.tif",
+          "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+        }
+      ],
+      "variant": "Immediate falling loop"
+    },
+    "phrase-88": {
+      "kind": "word",
+      "label": "Word 87",
+      "note": "As in 87, the falling loop sits immediately beside the right foot. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-88",
+          "scan": "36",
+          "line": 3,
+          "word": 88,
+          "kind": "Word",
+          "members": [
+            131909,
+            131910,
+            131911,
+            131912
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "As in 87, the falling loop sits immediately beside the right foot.",
+          "proposal": "Word 13",
+          "caption": "Word candidate 88",
+          "area": [
+            1833,
+            622,
+            1986,
+            713
+          ],
+          "crop": [
+            1778,
+            562,
+            2041,
+            773
+          ],
+          "wide": true,
+          "width": 2846,
+          "height": 3781,
+          "folio": "f18v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006109",
+          "path": "images/036_18v_1006109.tif",
+          "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+        }
+      ],
+      "variant": "Immediate falling loop"
+    },
+    "phrase-90": {
+      "kind": "word",
+      "label": "Word 83",
+      "note": "A marked pair intervenes between the two tall legs and the falling loop. Compare 87 and 88. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-90",
+          "scan": "36",
+          "line": 3,
+          "word": 90,
+          "kind": "Word",
+          "members": [
+            131917,
+            131918,
+            131919,
+            131920,
+            131921
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "A marked pair intervenes between the two tall legs and the falling loop. Compare 87 and 88.",
+          "proposal": "Word 83",
+          "caption": "Word candidate 90",
+          "area": [
+            2232,
+            613,
+            2444,
+            713
+          ],
+          "crop": [
+            2177,
+            553,
+            2499,
+            773
+          ],
+          "wide": true,
+          "width": 2846,
+          "height": 3781,
+          "folio": "f18v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006109",
+          "path": "images/036_18v_1006109.tif",
+          "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+        }
+      ],
+      "variant": "Raised hook"
+    },
+    "phrase-83": {
+      "kind": "word",
+      "label": "Word 83",
+      "note": "Triangle, round, high pair, low linked bends and a hanging loop. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-83",
+          "scan": "36",
+          "line": 2,
+          "word": 83,
+          "kind": "Word",
+          "members": [
+            131818,
+            131819,
+            131820,
+            131821,
+            131822
+          ],
+          "gaps": [
+            "clear",
+            "possible"
+          ],
+          "observation": "Triangle, round, high pair, low linked bends and a hanging loop.",
+          "proposal": "Word 83",
+          "caption": "Word candidate 83",
+          "area": [
+            2173,
+            529,
+            2375,
+            632
+          ],
+          "crop": [
+            2118,
+            469,
+            2430,
+            692
+          ],
+          "wide": true,
+          "width": 2846,
+          "height": 3781,
+          "folio": "f18v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006109",
+          "path": "images/036_18v_1006109.tif",
+          "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+        }
+      ],
+      "variant": "Bare bar"
+    },
+    "phrase-84": {
+      "kind": "word",
+      "label": "Word 83",
+      "note": "Similar to 83 with a dark first bend and much paler link. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-84",
+          "scan": "36",
+          "line": 2,
+          "word": 84,
+          "kind": "Word",
+          "members": [
+            131823,
+            131824,
+            131825,
+            131826,
+            131827
+          ],
+          "gaps": [
+            "possible",
+            "clear"
+          ],
+          "observation": "Similar to 83 with a dark first bend and much paler link.",
+          "proposal": "Word 83",
+          "caption": "Word candidate 84",
+          "area": [
+            2385,
+            535,
+            2570,
+            636
+          ],
+          "crop": [
+            2330,
+            475,
+            2625,
+            696
+          ],
+          "wide": true,
+          "width": 2846,
+          "height": 3781,
+          "folio": "f18v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006109",
+          "path": "images/036_18v_1006109.tif",
+          "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+        }
+      ],
+      "variant": "Faint bar"
+    },
+    "phrase-92": {
+      "kind": "word",
+      "label": "Word 83",
+      "note": "A linked pair before the descending loop. Compare the endings in 83, 84 and 90. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-92",
+          "scan": "36",
+          "line": 4,
+          "word": 92,
+          "kind": "Word",
+          "members": [
+            132001,
+            132002,
+            132003,
+            132004,
+            132005
+          ],
+          "gaps": [
+            "start",
+            "clear"
+          ],
+          "observation": "A linked pair before the descending loop. Compare the endings in 83, 84 and 90.",
+          "proposal": "Word 83",
+          "caption": "Word candidate 92",
+          "area": [
+            1452,
+            682,
+            1648,
+            774
+          ],
+          "crop": [
+            1397,
+            622,
+            1703,
+            834
+          ],
+          "wide": true,
+          "width": 2846,
+          "height": 3781,
+          "folio": "f18v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006109",
+          "path": "images/036_18v_1006109.tif",
+          "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+        }
+      ],
+      "variant": "Bare bar"
+    },
+    "phrase-12": {
+      "kind": "word",
+      "label": "Word 12",
+      "note": "Two low bends finish in a ring. Compare 16 for a close repeat. Group 12 with 16.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-12",
+          "scan": "203",
+          "line": 2,
+          "word": 12,
+          "kind": "Word",
+          "members": [
+            131111,
+            131112,
+            131113,
+            131114,
+            131115,
+            131116
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "Two low bends finish in a ring. Compare 16 for a close repeat.",
+          "proposal": "Word 12",
+          "caption": "Word candidate 12",
+          "area": [
+            613,
+            282,
+            753,
+            375
+          ],
+          "crop": [
+            558,
+            222,
+            808,
+            435
+          ],
+          "wide": true,
+          "width": 2584,
+          "height": 3786,
+          "folio": "f115r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006274",
+          "path": "images/203_115r_1006274.tif",
+          "sha256": "0fff2182c9195080ccb3d2b84e08ae4a2d4d1d8255d7542228f5a4e204d427df"
+        }
+      ]
+    },
+    "phrase-16": {
+      "kind": "word",
+      "label": "Word 12",
+      "note": "The two bends and ring resemble 12. The tall right loop is wider. Group 12 with 16.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-16",
+          "scan": "203",
+          "line": 2,
+          "word": 16,
+          "kind": "Word",
+          "members": [
+            131133,
+            131134,
+            131135,
+            131136,
+            131137,
+            131138
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "The two bends and ring resemble 12. The tall right loop is wider.",
+          "proposal": "Word 12",
+          "caption": "Word candidate 16",
+          "area": [
+            1341,
+            299,
+            1501,
+            380
+          ],
+          "crop": [
+            1286,
+            239,
+            1556,
+            440
+          ],
+          "wide": true,
+          "width": 2584,
+          "height": 3786,
+          "folio": "f115r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006274",
+          "path": "images/203_115r_1006274.tif",
+          "sha256": "0fff2182c9195080ccb3d2b84e08ae4a2d4d1d8255d7542228f5a4e204d427df"
+        }
+      ]
+    },
+    "phrase-13": {
+      "kind": "word",
+      "label": "Word 13",
+      "note": "A falling loop follows the two uprights immediately. Keep separate from 12 and 16.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-13",
+          "scan": "203",
+          "line": 2,
+          "word": 13,
+          "kind": "Word",
+          "members": [
+            131117,
+            131118,
+            131119,
+            131120
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "A falling loop follows the two uprights immediately.",
+          "proposal": "Word 13",
+          "caption": "Word candidate 13",
+          "area": [
+            786,
+            280,
+            909,
+            375
+          ],
+          "crop": [
+            731,
+            220,
+            964,
+            435
+          ],
+          "wide": true,
+          "width": 2584,
+          "height": 3786,
+          "folio": "f115r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006274",
+          "path": "images/203_115r_1006274.tif",
+          "sha256": "0fff2182c9195080ccb3d2b84e08ae4a2d4d1d8255d7542228f5a4e204d427df"
+        }
+      ]
+    },
+    "phrase-4": {
+      "kind": "word",
+      "label": "Word 4",
+      "note": "One open bend between the upright pair and the stack. Compare 8 and 31. Group 4 with 31.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-4",
+          "scan": "203",
+          "line": 1,
+          "word": 4,
+          "kind": "Word",
+          "members": [
+            131018,
+            131019,
+            131020,
+            131021,
+            131022
+          ],
+          "gaps": [
+            "clear",
+            "clear"
+          ],
+          "observation": "One open bend between the upright pair and the stack. Compare 8 and 31.",
+          "proposal": "Word 4",
+          "caption": "Word candidate 4",
+          "area": [
+            960,
+            216,
+            1099,
+            311
+          ],
+          "crop": [
+            905,
+            156,
+            1154,
+            371
+          ],
+          "wide": true,
+          "width": 2584,
+          "height": 3786,
+          "folio": "f115r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006274",
+          "path": "images/203_115r_1006274.tif",
+          "sha256": "0fff2182c9195080ccb3d2b84e08ae4a2d4d1d8255d7542228f5a4e204d427df"
+        }
+      ]
+    },
+    "phrase-31": {
+      "kind": "word",
+      "label": "Word 4",
+      "note": "One low bend between two shafts and the stack, as in 4. Group 4 with 31.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-31",
+          "scan": "194",
+          "line": 1,
+          "word": 31,
+          "kind": "Word",
+          "members": [
+            131315,
+            131316,
+            131317,
+            131318,
+            131319
+          ],
+          "gaps": [
+            "possible",
+            "clear"
+          ],
+          "observation": "One low bend between two shafts and the stack, as in 4.",
+          "proposal": "Word 4",
+          "caption": "Word candidate 31",
+          "area": [
+            1023,
+            222,
+            1157,
+            308
+          ],
+          "crop": [
+            968,
+            162,
+            1212,
+            368
+          ],
+          "wide": true,
+          "width": 2649,
+          "height": 3706,
+          "folio": "f108v",
+          "url": "https://collections.library.yale.edu/download/tiff/1006265",
+          "path": "images/194_108v_1006265.tif",
+          "sha256": "4127373bf8c8d9cc6333fa544254f01105a80d0e0a714ffea9e0424883220970"
+        }
+      ]
+    },
+    "phrase-8": {
+      "kind": "word",
+      "label": "Word 8",
+      "note": "Two open bends between the stems and the stack. Compare 4. Keep separate from 4 and 31.",
+      "updated": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "evidence": [
+        {
+          "id": "phrase-8",
+          "scan": "203",
+          "line": 1,
+          "word": 8,
+          "kind": "Word",
+          "members": [
+            131045,
+            131046,
+            131047,
+            131048,
+            131049,
+            131050
+          ],
+          "gaps": [
+            "clear",
+            "possible"
+          ],
+          "observation": "Two open bends between the stems and the stack. Compare 4.",
+          "proposal": "",
+          "caption": "Word candidate 8",
+          "area": [
+            1890,
+            236,
+            2047,
+            346
+          ],
+          "crop": [
+            1835,
+            176,
+            2102,
+            406
+          ],
+          "wide": true,
+          "width": 2584,
+          "height": 3786,
+          "folio": "f115r",
+          "url": "https://collections.library.yale.edu/download/tiff/1006274",
+          "path": "images/203_115r_1006274.tif",
+          "sha256": "0fff2182c9195080ccb3d2b84e08ae4a2d4d1d8255d7542228f5a4e204d427df"
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-18T11:56:40+00:00",
+      "source": "editor",
+      "before": {
+        "f87r-top": null
+      }
+    },
+    {
+      "at": "2026-12-18T11:56:47+00:00",
+      "source": "editor",
+      "before": {
+        "f104r-stems": null
+      }
+    },
+    {
+      "at": "2026-12-18T11:58:10+00:00",
+      "source": "editor",
+      "before": {
+        "f75r-bends": null
+      }
+    },
+    {
+      "at": "2026-12-18T12:18:08+00:00",
+      "source": "editor",
+      "before": {
+        "f75r-start-a": null,
+        "f88r-descent-a": null,
+        "f87r-crossing-b": null,
+        "five": null,
+        "thirteen": null,
+        "f87r-crossing-a": null,
+        "two-legs": null,
+        "f75r-ink-a": null,
+        "f75r-ink-b": null,
+        "f75r-start-b": null,
+        "f75r-start": null
+      }
+    },
+    {
+      "at": "2026-12-18T12:25:56+00:00",
+      "source": "editor",
+      "before": {
+        "15-891-381": null,
+        "16-820-913": null,
+        "16-1018-928": null,
+        "16-771-459": null,
+        "16-905-458": null,
+        "16-666-906": null,
+        "15-805-615": null,
+        "16-1342-946": null,
+        "15-970-455": null,
+        "15-1423-386": null,
+        "15-1741-393": null,
+        "15-1120-536": null,
+        "15-610-2212": null,
+        "15-616-2289": null,
+        "15-1578-2329": null,
+        "15-1801-2340": null,
+        "15-1575-2398": null,
+        "15-1558-2482": null,
+        "16-1565-470": null,
+        "16-2022-469": null,
+        "16-1699-727": null,
+        "16-1840-724": null,
+        "16-1733-953": null,
+        "16-1875-958": null,
+        "16-1528-1028": null,
+        "16-640-1165": null,
+        "17-425-1221": null,
+        "17-582-1229": null,
+        "17-2010-1355": null,
+        "18-1078-520": null,
+        "18-1530-695": null,
+        "18-1438-513": null,
+        "turn-left": null,
+        "f104r-slants-a": null,
+        "f104r-slants-b": null,
+        "ink-61": null,
+        "ink-62": null,
+        "f88r-descent-b": null,
+        "f88r-above-b": null,
+        "f104v-next-a": null,
+        "f104v-next-b": null
+      }
+    },
+    {
+      "at": "2026-12-18T12:29:51+00:00",
+      "source": "editor",
+      "before": {
+        "f75r-start-b": {
+          "kind": "assignment",
+          "label": "Possible group 1",
+          "note": "Board 2. Possible match for 1 and 15. Membership undecided.",
+          "updated": "2026-12-18T12:18:08+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "f75r-start-b",
+              "scan": "135",
+              "kind": "Pair",
+              "caption": "Fourth repeat",
+              "area": [
+                1160,
+                2707,
+                1204,
+                2777
+              ],
+              "crop": [
+                987,
+                2636,
+                1377,
+                2848
+              ],
+              "width": 2852,
+              "height": 3759,
+              "folio": "f75r",
+              "url": "https://collections.library.yale.edu/download/tiff/1006208",
+              "path": "images/135_75r_1006208.tif",
+              "sha256": "de9968e021f256da2f64c7e616f7e7718802f3fa279e15ff53bba72d9f4b4211"
+            }
+          ]
+        },
+        "two-bends": null,
+        "one-bend": null,
+        "f88r-above-a": null
+      }
+    },
+    {
+      "at": "2026-12-18T12:37:10+00:00",
+      "source": "editor",
+      "before": {
+        "ink-53": null,
+        "ink-54": null,
+        "ink-55": null,
+        "ink-56": null,
+        "ink-57": null,
+        "ink-58": null,
+        "ink-59": null,
+        "ink-60": null,
+        "f104r-slants-a": {
+          "kind": "assignment",
+          "label": "Group 13",
+          "note": "Board 13. Reference grouping. Two short slants before a broad return, as on 14.",
+          "updated": "2026-12-18T12:25:56+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "f104r-slants-a",
+              "scan": "185",
+              "kind": "Pair",
+              "caption": "Upper line",
+              "area": [
+                507,
+                2548,
+                609,
+                2606
+              ],
+              "crop": [
+                363,
+                2471,
+                753,
+                2683
+              ],
+              "width": 2677,
+              "height": 3811,
+              "folio": "f104r",
+              "url": "https://collections.library.yale.edu/download/tiff/1006256",
+              "path": "images/185_104r_1006256.tif",
+              "sha256": "ce88c8b9fc147517fa5e3fbfa99ecf353df343e3433d82ac9cfb0158b9653654"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "at": "2026-12-18T12:55:19+00:00",
+      "source": "editor",
+      "before": {
+        "ink-64": null,
+        "ink-65": null,
+        "ink-66": null,
+        "ink-67": null,
+        "ink-68": null,
+        "ink-69": null,
+        "ink-70": null,
+        "ink-71": null
+      }
+    },
+    {
+      "at": "2026-12-18T13:00:52+00:00",
+      "source": "editor",
+      "before": {
+        "ink-63": null
+      }
+    },
+    {
+      "at": "2026-12-18T13:06:02+00:00",
+      "source": "editor",
+      "before": {
+        "ink-53": {
+          "kind": "assignment",
+          "label": "Held aside",
+          "note": "Board 53. Open question. The high return may differ from 54 and 55.",
+          "updated": "2026-12-18T12:37:10+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "ink-53",
+              "scan": "18",
+              "kind": "Detail",
+              "area": [
+                1079,
+                563,
+                1131,
+                647
+              ],
+              "crop": [
+                910,
+                499,
+                1300,
+                711
+              ],
+              "caption": "Board 53",
+              "dictionary": "trials-early-bridge/19",
+              "distinction": "end-after-round",
+              "originalArea": [
+                983,
+                582,
+                1127,
+                651
+              ],
+              "width": 2791,
+              "height": 3797,
+              "folio": "f8v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006091",
+              "path": "images/018_8v_1006091.tif",
+              "sha256": "b6054c07ecc66c0ae507f3718904b7a1a6d006d400dd9bb3ab1673a35b42d286"
+            }
+          ]
+        },
+        "ink-76": null,
+        "ink-82": null,
+        "ink-101": null
+      }
+    },
+    {
+      "at": "2026-12-18T13:09:52+00:00",
+      "source": "editor",
+      "before": {
+        "ink-106": null
+      }
+    },
+    {
+      "at": "2026-12-18T13:10:46+00:00",
+      "source": "editor",
+      "before": {
+        "ink-89": null,
+        "ink-123": null
+      }
+    },
+    {
+      "at": "2026-12-18T13:13:54+00:00",
+      "source": "editor",
+      "before": {
+        "ink-147": null
+      }
+    },
+    {
+      "at": "2026-12-18T13:39:40+00:00",
+      "source": "editor",
+      "before": {
+        "ink-337": null
+      }
+    },
+    {
+      "at": "2026-12-18T15:34:19+00:00",
+      "source": "editor",
+      "before": {
+        "phrase-87": null,
+        "phrase-88": null,
+        "phrase-90": null,
+        "phrase-83": null,
+        "phrase-84": null,
+        "phrase-92": null
+      }
+    },
+    {
+      "at": "2026-12-18T15:35:18+00:00",
+      "source": "undo",
+      "before": {
+        "phrase-87": {
+          "kind": "word",
+          "label": "Word 13",
+          "note": "A falling pocket follows the two legs. The second triangle begins after a wide space. Accepted f18v distinction. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+          "updated": "2026-12-18T15:34:19+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "phrase-87",
+              "scan": "36",
+              "line": 3,
+              "word": 87,
+              "kind": "Word",
+              "members": [
+                131905,
+                131906,
+                131907,
+                131908
+              ],
+              "gaps": [
+                "clear",
+                "clear"
+              ],
+              "observation": "A falling pocket follows the two legs. The second triangle begins after a wide space.",
+              "proposal": "Word 13",
+              "caption": "Word candidate 87",
+              "area": [
+                1653,
+                617,
+                1793,
+                704
+              ],
+              "crop": [
+                1598,
+                557,
+                1848,
+                764
+              ],
+              "wide": true,
+              "width": 2846,
+              "height": 3781,
+              "folio": "f18v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006109",
+              "path": "images/036_18v_1006109.tif",
+              "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+            }
+          ],
+          "variant": "Immediate falling loop"
+        },
+        "phrase-88": {
+          "kind": "word",
+          "label": "Word 13",
+          "note": "As in 87, the falling loop sits immediately beside the right foot. Accepted f18v distinction. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+          "updated": "2026-12-18T15:34:19+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "phrase-88",
+              "scan": "36",
+              "line": 3,
+              "word": 88,
+              "kind": "Word",
+              "members": [
+                131909,
+                131910,
+                131911,
+                131912
+              ],
+              "gaps": [
+                "clear",
+                "clear"
+              ],
+              "observation": "As in 87, the falling loop sits immediately beside the right foot.",
+              "proposal": "Word 13",
+              "caption": "Word candidate 88",
+              "area": [
+                1833,
+                622,
+                1986,
+                713
+              ],
+              "crop": [
+                1778,
+                562,
+                2041,
+                773
+              ],
+              "wide": true,
+              "width": 2846,
+              "height": 3781,
+              "folio": "f18v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006109",
+              "path": "images/036_18v_1006109.tif",
+              "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+            }
+          ],
+          "variant": "Immediate falling loop"
+        },
+        "phrase-90": {
+          "kind": "word",
+          "label": "Word 83",
+          "note": "A marked pair intervenes between the two tall legs and the falling loop. Compare 87 and 88. Accepted f18v distinction. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+          "updated": "2026-12-18T15:34:19+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "phrase-90",
+              "scan": "36",
+              "line": 3,
+              "word": 90,
+              "kind": "Word",
+              "members": [
+                131917,
+                131918,
+                131919,
+                131920,
+                131921
+              ],
+              "gaps": [
+                "clear",
+                "clear"
+              ],
+              "observation": "A marked pair intervenes between the two tall legs and the falling loop. Compare 87 and 88.",
+              "proposal": "Word 83",
+              "caption": "Word candidate 90",
+              "area": [
+                2232,
+                613,
+                2444,
+                713
+              ],
+              "crop": [
+                2177,
+                553,
+                2499,
+                773
+              ],
+              "wide": true,
+              "width": 2846,
+              "height": 3781,
+              "folio": "f18v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006109",
+              "path": "images/036_18v_1006109.tif",
+              "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+            }
+          ],
+          "variant": "Raised hook"
+        },
+        "phrase-83": {
+          "kind": "word",
+          "label": "Word 83",
+          "note": "Triangle, round, high pair, low linked bends and a hanging loop. Accepted f18v distinction. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+          "updated": "2026-12-18T15:34:19+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "phrase-83",
+              "scan": "36",
+              "line": 2,
+              "word": 83,
+              "kind": "Word",
+              "members": [
+                131818,
+                131819,
+                131820,
+                131821,
+                131822
+              ],
+              "gaps": [
+                "clear",
+                "possible"
+              ],
+              "observation": "Triangle, round, high pair, low linked bends and a hanging loop.",
+              "proposal": "Word 83",
+              "caption": "Word candidate 83",
+              "area": [
+                2173,
+                529,
+                2375,
+                632
+              ],
+              "crop": [
+                2118,
+                469,
+                2430,
+                692
+              ],
+              "wide": true,
+              "width": 2846,
+              "height": 3781,
+              "folio": "f18v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006109",
+              "path": "images/036_18v_1006109.tif",
+              "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+            }
+          ],
+          "variant": "Bare bar"
+        },
+        "phrase-84": {
+          "kind": "word",
+          "label": "Word 83",
+          "note": "Similar to 83 with a dark first bend and much paler link. Accepted f18v distinction. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+          "updated": "2026-12-18T15:34:19+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "phrase-84",
+              "scan": "36",
+              "line": 2,
+              "word": 84,
+              "kind": "Word",
+              "members": [
+                131823,
+                131824,
+                131825,
+                131826,
+                131827
+              ],
+              "gaps": [
+                "possible",
+                "clear"
+              ],
+              "observation": "Similar to 83 with a dark first bend and much paler link.",
+              "proposal": "Word 83",
+              "caption": "Word candidate 84",
+              "area": [
+                2385,
+                535,
+                2570,
+                636
+              ],
+              "crop": [
+                2330,
+                475,
+                2625,
+                696
+              ],
+              "wide": true,
+              "width": 2846,
+              "height": 3781,
+              "folio": "f18v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006109",
+              "path": "images/036_18v_1006109.tif",
+              "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+            }
+          ],
+          "variant": "Faint bar"
+        },
+        "phrase-92": {
+          "kind": "word",
+          "label": "Word 83",
+          "note": "A linked pair before the descending loop. Compare the endings in 83, 84 and 90. Accepted f18v distinction. Keep 87 and 88 separate from 90, 83, 84 and 92.",
+          "updated": "2026-12-18T15:34:19+00:00",
+          "source": "editor",
+          "evidence": [
+            {
+              "id": "phrase-92",
+              "scan": "36",
+              "line": 4,
+              "word": 92,
+              "kind": "Word",
+              "members": [
+                132001,
+                132002,
+                132003,
+                132004,
+                132005
+              ],
+              "gaps": [
+                "start",
+                "clear"
+              ],
+              "observation": "A linked pair before the descending loop. Compare the endings in 83, 84 and 90.",
+              "proposal": "Word 83",
+              "caption": "Word candidate 92",
+              "area": [
+                1452,
+                682,
+                1648,
+                774
+              ],
+              "crop": [
+                1397,
+                622,
+                1703,
+                834
+              ],
+              "wide": true,
+              "width": 2846,
+              "height": 3781,
+              "folio": "f18v",
+              "url": "https://collections.library.yale.edu/download/tiff/1006109",
+              "path": "images/036_18v_1006109.tif",
+              "sha256": "85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251"
+            }
+          ],
+          "variant": "Bare bar"
+        }
+      }
+    },
+    {
+      "at": "2026-12-18T15:37:41+00:00",
+      "source": "editor",
+      "before": {
+        "phrase-87": null,
+        "phrase-88": null,
+        "phrase-90": null,
+        "phrase-83": null,
+        "phrase-84": null,
+        "phrase-92": null,
+        "phrase-12": null,
+        "phrase-16": null,
+        "phrase-13": null,
+        "phrase-4": null,
+        "phrase-31": null,
+        "phrase-8": null
+      }
+    }
+  ]
+}

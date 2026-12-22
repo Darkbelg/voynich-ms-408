@@ -1,0 +1,67 @@
+[
+  {
+    "id": "end-after-round",
+    "title": "The stroke after the oval",
+    "prompt": "Follow the rightmost curve. Which endings belong together?",
+    "items": [
+      [53, "trials-early-bridge/19", [1079, 563, 1131, 647]],
+      [54, "trials-early-bridge/20", [1835, 1062, 1880, 1143]],
+      [55, "labels-05/10", [1331, 493, 1374, 551]]
+    ]
+  },
+  {
+    "id": "enclosure-before-cross",
+    "title": "The small shape between strokes",
+    "prompt": "Compare only the low shape between the uprights and the crossed loop. Does it close the same way?",
+    "items": [
+      [56, "trials-early-cross/51", [1843, 800, 1877, 834]],
+      [57, "trials-early-cross/49", [1166, 2374, 1200, 2406]],
+      [58, "trials-early-cross/50", [2074, 2382, 2107, 2418]]
+    ]
+  },
+  {
+    "id": "short-slants-before-return",
+    "compareGroup": "Group 13",
+    "title": "Short strokes before the return",
+    "prompt": "Group 13 has two short slants. Would either ending fit there?",
+    "items": [
+      [59, "bands-06/78", [742, 1026, 845, 1089]],
+      [60, "stars-02/14", [801, 1285, 915, 1345]],
+      [61, "bands-06/77", [455, 954, 556, 1005]],
+      [62, "stars-02/15", [1020, 1298, 1123, 1351]]
+    ]
+  },
+  {
+    "id": "waist-of-stack",
+    "compareGroup": "Group 64",
+    "title": "Where the two curves meet",
+    "prompt": "Look only at the shape before the low bend. Compare the open curve with the pinched middle in Group 64.",
+    "items": [
+      [63, "bands-06/401", [397, 1094, 457, 1158]],
+      [64, "bands-06/37", [561, 3066, 603, 3130]],
+      [65, "bands-06/38", [958, 3066, 1010, 3137]]
+    ]
+  },
+  {
+    "id": "hanging-turn",
+    "title": "The downward curl",
+    "prompt": "Compare the loop and how far its tail reaches. Which would you file together?",
+    "items": [
+      [66, "entries-curl/13", [307, 569, 412, 625]],
+      [67, "entries-curl/17", [490, 842, 526, 899]],
+      [68, "trials-early-loops/14", [943, 1062, 982, 1130]]
+    ]
+  },
+  {
+    "id": "wide-span",
+    "title": "The long span overhead",
+    "prompt": "Compare the two low bars under each span with the single bar in 18.",
+    "compareGroup": "Marked",
+    "wide": true,
+    "items": [
+      [69, "stars-05/1", [566, 307, 788, 481]],
+      [70, "stars-05/2", [332, 2225, 610, 2408]],
+      [71, "stars-05/3", [480, 332, 846, 564]]
+    ]
+  }
+]

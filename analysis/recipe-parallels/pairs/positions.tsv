@@ -1,0 +1,169 @@
+mode	i	j	distinct	pairs
+botanical	1	2	11	english-066/english-094 english-066/english-277 english-094/english-277 english-191/english-230 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	1	3	8	english-129/english-204 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	1	4	5	english-129/english-204 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18
+botanical	1	5	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	1	6	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	1	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	2	3	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	2	4	5	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 trotula-24/trotula-25
+botanical	2	5	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	2	6	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	2	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	3	4	6	english-129/english-204 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 trotula-24/trotula-25
+botanical	3	5	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	3	6	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	3	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	4	5	5	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 trotula-24/trotula-25
+botanical	4	6	5	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 trotula-24/trotula-25
+botanical	4	7	5	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 trotula-24/trotula-25
+botanical	5	6	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	5	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical	6	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+botanical_reduced	1	2	4	english-066/english-094 english-066/english-277 english-094/english-277 english-191/english-230
+botanical_reduced	1	3	1	english-129/english-204
+botanical_reduced	1	4	1	english-129/english-204
+botanical_reduced	1	5	0	
+botanical_reduced	1	6	0	
+botanical_reduced	1	7	0	
+botanical_reduced	2	3	0	
+botanical_reduced	2	4	0	
+botanical_reduced	2	5	0	
+botanical_reduced	2	6	0	
+botanical_reduced	2	7	0	
+botanical_reduced	3	4	1	english-129/english-204
+botanical_reduced	3	5	0	
+botanical_reduced	3	6	0	
+botanical_reduced	3	7	0	
+botanical_reduced	4	5	0	
+botanical_reduced	4	6	0	
+botanical_reduced	4	7	0	
+botanical_reduced	5	6	0	
+botanical_reduced	5	7	0	
+botanical_reduced	6	7	0	
+whole	1	2	4	eastern-05/eastern-07 english-066/english-094 english-066/english-277 english-094/english-277
+whole	1	3	1	eastern-05/eastern-07
+whole	1	4	2	eastern-05/eastern-07 english-277/english-278
+whole	1	5	0	
+whole	1	6	0	
+whole	1	7	0	
+whole	2	3	1	eastern-05/eastern-07
+whole	2	4	1	eastern-05/eastern-07
+whole	2	5	0	
+whole	2	6	0	
+whole	2	7	0	
+whole	3	4	1	eastern-05/eastern-07
+whole	3	5	0	
+whole	3	6	0	
+whole	3	7	0	
+whole	4	5	0	
+whole	4	6	0	
+whole	4	7	0	
+whole	5	6	0	
+whole	5	7	0	
+whole	6	7	0	
+whole_reduced	1	2	4	eastern-05/eastern-07 english-066/english-094 english-066/english-277 english-094/english-277
+whole_reduced	1	3	1	eastern-05/eastern-07
+whole_reduced	1	4	2	eastern-05/eastern-07 english-277/english-278
+whole_reduced	1	5	0	
+whole_reduced	1	6	0	
+whole_reduced	1	7	0	
+whole_reduced	2	3	1	eastern-05/eastern-07
+whole_reduced	2	4	1	eastern-05/eastern-07
+whole_reduced	2	5	0	
+whole_reduced	2	6	0	
+whole_reduced	2	7	0	
+whole_reduced	3	4	1	eastern-05/eastern-07
+whole_reduced	3	5	0	
+whole_reduced	3	6	0	
+whole_reduced	3	7	0	
+whole_reduced	4	5	0	
+whole_reduced	4	6	0	
+whole_reduced	4	7	0	
+whole_reduced	5	6	0	
+whole_reduced	5	7	0	
+whole_reduced	6	7	0	
+all_botanical	1	2	3	english-066/english-094 english-066/english-277 english-094/english-277
+all_botanical	1	3	0	
+all_botanical	1	4	0	
+all_botanical	1	5	0	
+all_botanical	1	6	0	
+all_botanical	1	7	0	
+all_botanical	2	3	0	
+all_botanical	2	4	0	
+all_botanical	2	5	0	
+all_botanical	2	6	0	
+all_botanical	2	7	0	
+all_botanical	3	4	0	
+all_botanical	3	5	0	
+all_botanical	3	6	0	
+all_botanical	3	7	0	
+all_botanical	4	5	0	
+all_botanical	4	6	0	
+all_botanical	4	7	0	
+all_botanical	5	6	0	
+all_botanical	5	7	0	
+all_botanical	6	7	0	
+S1_raw	1	2	3	english-066/english-094 english-066/english-277 english-094/english-277
+S1_raw	1	3	0	
+S1_raw	1	4	1	english-277/english-278
+S1_raw	1	5	0	
+S1_raw	1	6	0	
+S1_raw	1	7	0	
+S1_raw	2	3	0	
+S1_raw	2	4	0	
+S1_raw	2	5	0	
+S1_raw	2	6	0	
+S1_raw	2	7	0	
+S1_raw	3	4	0	
+S1_raw	3	5	0	
+S1_raw	3	6	0	
+S1_raw	3	7	0	
+S1_raw	4	5	0	
+S1_raw	4	6	0	
+S1_raw	4	7	0	
+S1_raw	5	6	0	
+S1_raw	5	7	0	
+S1_raw	6	7	0	
+parts_dropped	1	2	14	english-066/english-094 english-066/english-277 english-094/english-277 english-191/english-230 roots-01/roots-04 roots-01/roots-05 roots-01/roots-09 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	1	3	8	english-129/english-204 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	1	4	7	english-129/english-204 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20
+parts_dropped	1	5	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	1	6	4	roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	1	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	2	3	10	english-343/roots-04 english-343/roots-05 english-343/roots-09 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	2	4	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	2	5	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	2	6	10	roots-01/roots-04 roots-01/roots-05 roots-01/roots-09 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	2	7	4	roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	3	4	9	english-129/english-204 roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	3	5	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	3	6	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	3	7	7	roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	4	5	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	4	6	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	4	7	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	5	6	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	5	7	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped	6	7	8	roots-01/roots-19 roots-04/roots-05 roots-04/roots-09 roots-05/roots-09 roots-16/roots-18 roots-16/roots-20 roots-18/roots-20 trotula-24/trotula-25
+parts_dropped_reduced	1	2	5	english-066/english-094 english-066/english-277 english-094/english-277 english-191/english-230 roots-01/roots-04
+parts_dropped_reduced	1	3	1	english-129/english-204
+parts_dropped_reduced	1	4	1	english-129/english-204
+parts_dropped_reduced	1	5	0	
+parts_dropped_reduced	1	6	0	
+parts_dropped_reduced	1	7	0	
+parts_dropped_reduced	2	3	1	english-343/roots-04
+parts_dropped_reduced	2	4	0	
+parts_dropped_reduced	2	5	0	
+parts_dropped_reduced	2	6	1	roots-01/roots-04
+parts_dropped_reduced	2	7	0	
+parts_dropped_reduced	3	4	1	english-129/english-204
+parts_dropped_reduced	3	5	0	
+parts_dropped_reduced	3	6	0	
+parts_dropped_reduced	3	7	0	
+parts_dropped_reduced	4	5	0	
+parts_dropped_reduced	4	6	0	
+parts_dropped_reduced	4	7	0	
+parts_dropped_reduced	5	6	0	
+parts_dropped_reduced	5	7	0	
+parts_dropped_reduced	6	7	0	

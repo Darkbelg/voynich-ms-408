@@ -1,0 +1,17 @@
+# f44v · Adjacent groups in row 12
+
+**The photograph supports two consecutive occurrences of G2 followed by G87 and G54** at [88012005–007 and 88012008–010](repeat.png), x1073–1331 y1184–1247. Each has two cups on one bare bar, a separate small ring and a crossed foot with a descending left diagonal. The gap of about 45–50 px is comparable to the gaps on either side. The three bodies within each cluster have gaps under about 10 px. The ink supports testing a repeated group here. Whether that group is a word, or why it occurs twice, remains open.
+
+The best objection is the weak bar on 005 and the faint return of the loop at 010. The thin line over 005 belongs to 88011004, whose descent appears to stop short. A similar descent at 88011008 ends further above 008. I see no separate raised curl on either bar. Both G54 diagonals are visible, the first approaching the right eye of 88013005. The second middle ring at 009 is less clearly closed than 006. A third pair at 011 has the weakest bridge, but after its ring the two independent tall stems of 013 break the repetition.
+
+## Independent record and later check
+
+I used only ink numbers and boxes to locate the passage before saving [first observations](first.md). No earlier reading of this line used. I consulted the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [labelled examples](../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../dictionary/10-review/visual/reader-guide/variants.png) from the start. See the [page context](context.png), [whole line](line.png) and enlarged [left](left.png), [middle](centre.png) and [right](right.png) sections.
+
+The [position table](comparison.tsv) covers 88012001–020 and the continuation to 023, x909–2054 y1150–1272. The [original positions, lines 95–101](../../dictionary/10-review/visual/readings/088.txt#L95), [locations](../../dictionary/10-review/visual/symbols/current/locations.tsv), [runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv) and [held](../../dictionary/10-review/visual/symbols/current/held.tsv) agree with my preferred main groups and seven divisions. No location here is held.
+
+- 88012001–004 and 88012020–023 match at group level. The left tip of 002 looks free through weak ink and that of 021 makes a clear triangular eye. I favour G3a and G3b respectively, with G3a also at 013. The book leaves those tips unspecified.
+- 88012016 is G3a. Count 017 once as G13, expanded as G57, two free G8 and G9 with apparently open return. The book also gives two slants and leaves the return unspecified.
+- At 88012018 the low bar crosses both stems of an apparent G3b and fades just before the right cup. I favour one G4 like 88011014 and 88013014. The tiny hollow spot near (1789,1226) remains unexplained.
+
+Yale University Library, Beinecke MS 408, scan 88 f44v. Ordinary colour [local TIFF](../../../images/088_44v_1006161.tif) and [Yale original 1006161](https://collections.library.yale.edu/download/tiff/1006161). Retrieved 2026-12-18 per [archive register](../../readings-g7/sources.tsv), archive-01 ms408-031.tar.zst. SHA-256 verified against [index](../../../index.csv) as `389fa4d6c41b8a4dc3587b1efa876a77795f1a23e424f6082b47701d8b3520df`. Context and line crops original scale, three sections enlarged three times and the adjacent groups five times.

@@ -1,0 +1,16 @@
+68 outstanding A2 710,510,2690,625 A4 710,615,2690,730 B1–2 695,750,2690,950 B4–5 740,960,2680,1140
+
+67 outstanding A2–4 330,375,2300,585 A6–8 330,590,2340,810 B1–2 300,2440,2300,2650 B4–5 310,2650,2300,2830. B3 left includes fourth tier where center begins later. B6 rightmost ends earlier.
+
+66 outstanding A2–4 610,835,2750,1100 B1 615,1150,2650,1335. B refers to final four tiers on left, three in other fields. A6 on left is tier above tall crossed stroke.
+
+65 outstanding A2–3 350,400,2360,590 A5–6 340,550,2360,775
+
+64 outstanding A2 690,530,2400,640 A4 700,665,2400,800 B1–2 695,1390,2520,1600. Pale B5 already in batch one.
+
+63 outstanding A2 440,415,2040,560 B1–6 430,855,990,1390 B9–13 430,1540,1280,1960
+
+62 outstanding A2 690,525,2600,685 A4 690,640,2620,800 B1–2 680,730,2660,985 B4–5 690,920,2650,1160
+
+61 outstanding A2 240,505,1630,640 A4 240,600,1620,760 B1–5 235,765,1800,1180 B7–10 195,1160,1340,1490
+

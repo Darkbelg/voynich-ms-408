@@ -1,0 +1,91 @@
+policy	middle	metric	sample	targets	hits	expected	difference_pp	low	high
+book	whole	whole	all	8085	155	107.31	0.59	0.137	1.023
+book	whole	whole	early	733	12	7.75	0.58		
+book	whole	whole	other	1597	23	10.54	0.78		
+book	whole	whole	figures	2406	69	43.84	1.046		
+book	whole	whole	late	3349	51	45.18	0.174		
+book	whole	opening	all	8085	977	835.85	1.746	0.991	2.505
+book	whole	opening	early	733	52	52.45	-0.061		
+book	whole	opening	other	1597	129	104.78	1.517		
+book	whole	opening	figures	2406	375	309.65	2.716		
+book	whole	opening	late	3349	421	368.98	1.553		
+book	whole	different	all	8085	822	728.54	1.156	0.474	1.803
+book	whole	different	early	733	40	44.7	-0.641		
+book	whole	different	other	1597	106	94.23	0.737		
+book	whole	different	figures	2406	306	265.81	1.67		
+book	whole	different	late	3349	370	323.79	1.38		
+book	opening	whole	all	15436	249	175.52	0.476	0.238	0.715
+book	opening	whole	early	2075	29	25.95	0.147		
+book	opening	whole	other	3302	48	29.58	0.558		
+book	opening	whole	figures	3717	96	64.93	0.836		
+book	opening	whole	late	6342	76	55.05	0.33		
+book	opening	opening	all	15436	1751	1440.83	2.009	1.482	2.531
+book	opening	opening	early	2075	168	160.54	0.359		
+book	opening	opening	other	3302	303	221.65	2.464		
+book	opening	opening	figures	3717	537	418.46	3.189		
+book	opening	opening	late	6342	743	640.18	1.621		
+book	opening	different	all	15436	1502	1265.31	1.533	1.031	1.991
+book	opening	different	early	2075	139	134.59	0.213		
+book	opening	different	other	3302	255	192.07	1.906		
+book	opening	different	figures	3717	441	353.53	2.353		
+book	opening	different	late	6342	667	585.13	1.291		
+join	whole	whole	all	1249	17	6.32	0.855	0.074	1.642
+join	whole	whole	early	43	2	0.0	4.651		
+join	whole	whole	other	255	0	1.0	-0.392		
+join	whole	whole	figures	164	3	2.5	0.305		
+join	whole	whole	late	787	12	2.82	1.166		
+join	whole	opening	all	1249	138	122.52	1.24	-0.73	3.273
+join	whole	opening	early	43	7	3.5	8.14		
+join	whole	opening	other	255	21	22.45	-0.57		
+join	whole	opening	figures	164	14	23.25	-5.64		
+join	whole	opening	late	787	96	73.32	2.882		
+join	whole	different	all	1249	121	116.2	0.385	-1.406	2.061
+join	whole	different	early	43	5	3.5	3.488		
+join	whole	different	other	255	21	21.45	-0.177		
+join	whole	different	figures	164	11	20.75	-5.945		
+join	whole	different	late	787	84	70.49	1.716		
+join	opening	whole	all	4091	35	19.61	0.376	0.067	0.659
+join	opening	whole	early	243	5	2.25	1.132		
+join	opening	whole	other	1153	5	3.27	0.15		
+join	opening	whole	figures	542	4	4.29	-0.053		
+join	opening	whole	late	2153	21	9.8	0.52		
+join	opening	opening	all	4091	471	388.4	2.019	1.292	2.906
+join	opening	opening	early	243	27	18.0	3.704		
+join	opening	opening	other	1153	115	96.27	1.624		
+join	opening	opening	figures	542	73	68.79	0.777		
+join	opening	opening	late	2153	256	205.34	2.353		
+join	opening	different	all	4091	436	368.79	1.643	0.856	2.676
+join	opening	different	early	243	22	15.75	2.572		
+join	opening	different	other	1153	110	93.0	1.475		
+join	opening	different	figures	542	69	64.5	0.83		
+join	opening	different	late	2153	235	195.54	1.833		
+clear	whole	whole	all	696	11	1.72	1.333	0.189	2.61
+clear	whole	whole	early	16	1	0.0	6.25		
+clear	whole	whole	other	89	0	0.0	0.0		
+clear	whole	whole	figures	34	0	0.0	0.0		
+clear	whole	whole	late	557	10	1.72	1.487		
+clear	whole	opening	all	696	69	63.13	0.843	-1.768	2.622
+clear	whole	opening	early	16	3	0.0	18.75		
+clear	whole	opening	other	89	7	8.75	-1.966		
+clear	whole	opening	figures	34	1	2.83	-5.392		
+clear	whole	opening	late	557	58	51.55	1.158		
+clear	whole	different	all	696	58	61.41	-0.491	-2.854	1.236
+clear	whole	different	early	16	2	0.0	12.5		
+clear	whole	different	other	89	7	8.75	-1.966		
+clear	whole	different	figures	34	1	2.83	-5.392		
+clear	whole	different	late	557	48	49.83	-0.329		
+clear	opening	whole	all	1831	22	8.19	0.754	0.137	1.257
+clear	opening	whole	early	55	2	0.0	3.636		
+clear	opening	whole	other	333	1	1.29	-0.086		
+clear	opening	whole	figures	101	1	0.7	0.297		
+clear	opening	whole	late	1342	18	6.21	0.879		
+clear	opening	opening	all	1831	194	157.94	1.969	0.968	3.534
+clear	opening	opening	early	55	8	0.33	13.939		
+clear	opening	opening	other	333	33	27.08	1.779		
+clear	opening	opening	figures	101	8	7.54	0.46		
+clear	opening	opening	late	1342	145	123.0	1.64		
+clear	opening	different	all	1831	172	149.75	1.215	0.331	2.906
+clear	opening	different	early	55	6	0.33	10.303		
+clear	opening	different	other	333	32	25.79	1.865		
+clear	opening	different	figures	101	7	6.84	0.163		
+clear	opening	different	late	1342	127	116.79	0.761		

@@ -1,0 +1,13 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+36	81	131811	control	G5	G5	G5	firm match	1
+36	81	131812	control	G75	G75	G75	firm match	1
+36	81	131813	target	?	[G9a]	[G9a]	tentative match	-
+81	8101505	81015022	target	?	[G54]	[G1]	different	-
+81	8100602	81006008	control	G296	[G296]	[G296]	tentative match	1
+81	8101505	81015025	control	G296	G296	G296	firm match	1
+81	8101505	81015023	control	G87	[G87]	G87	tentative match	1
+81	8100602	81006009	control	G64	G64	G64	firm match	1
+81	8100602	81006005	target	?	[G1]	[G1]	tentative match	-
+183	18300913	183009057	control	G64	G64	G64	firm match	1
+183	18300913	183009052	target	?	?	?	both open	-
+183	18300913	183009056	control	G296	G296	G296	firm match	1

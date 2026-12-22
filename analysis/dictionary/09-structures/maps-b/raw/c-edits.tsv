@@ -1,0 +1,140 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+133	draw	G3.25 G3.1	1142	689	1349	767	0	High joined loops over continuous top arc run	Seam through upright. No gap evident.
+133	draw	G4.20 G4.1	1142	1127	1285	1207	0	Final slant turns back beside preceding slants	No visible break at box seam.
+133	exclude	G22.1	810	1101	855	1158	0	Contour of standing figure left of dark run	Small oval inside G22.2.
+133	exclude	G7.1	1547	965	1628	1045	0	Chest and upper arm below head	Faint run below in M8.
+133	exclude	G8.1	1542	1007	1593	1069	0	Waist outline above first faint curl	Overlap with M8.
+133	draw	G19.1	493	1738	585	1887	90	High loop pair and long stem clipped beside small oval	Dark tilted group.
+133	exclude	G18.1	658	2147	715	2188	0	Shoulder outline beyond dark run	Fine tail reaches edge of G18.2.
+133	exclude	G17.1	848	2343	894	2389	0	Shoulder below dark run	Small adjacent bends kept in G17.2.
+133	exclude	G14.1	1691	2277	1727	2327	0	Single dot beside shoulder	Possibly intentional dot, no connected run.
+133	exclude	G13.1	1750	2046	1825	2120	0	Arc rule and star stem crossing	Overlaps G4.8.
+133	exclude	G12.2	1767	2211	1818	2258	0	Figure outline beyond dark return	Last dark curl inside G12.1.
+133	draw	G10.1 G11.1	1905	1740	2040	1914	270	Dark high loop goes with upright above small bowls	Touches contour near initial hook.
+133	draw	M14	1543	1880	1607	1978	270	Dark short run between pale ring and arm, displaced from previous box	Nearby contour may touch stem.
+133	exclude	G29.1	829	1735	914	1826	0	Eyes and profile of figure	Dark points inside head.
+134	exclude	G1.1	1704	472	1730	528	0	Contour above chest and before M1	No continuous writing.
+134	draw	G2.33 G2.1	1616	655	1715	766	0	Paired high loops clipped above shared stem and final hook	Dark spot overlaps.
+134	draw	G2.2	1733	668	2025	804	0	High loops spill above top edge	Below figure.
+134	draw	G2.32	1399	679	1588	809	0	Long first tail extends below ring	Lower right includes crown.
+134	draw	G2.25	625	1559	758	1728	90	Two high looped uprights beyond outer edge	Touches rule at base.
+134	draw	G2.26 G2.27	710	1418	785	1550	90	End hook aligned tightly with preceding curls	Star near tip.
+134	exclude	G6.1	1507	885	1558	925	0	Breast and outline above G7.1	Small dark point.
+134	exclude	G9.1	1982	941	2051	1012	0	Hand against slanting star stem	Close to start of dark ink.
+134	exclude	G10.1	1961	970	2011	1030	0	Stem and fingers above oval	Oval within G10.2.
+134	exclude	G10.3	2094	1067	2145	1128	0	Pale hand and arm beyond dark return	Tail within G10.2.
+134	exclude	G13.1	2418	1538	2467	1599	0	Arm and chest above dark run	Upper loop included in G14.1.
+134	exclude	G13.2	2424	1610	2470	1632	0	Slant of arm above run	No separate group.
+134	exclude	G15.1	2401	1815	2457	1867	0	Dark chest curve above run	No separate group.
+134	exclude	G30.1	1893	1971	1925	2019	0	Contour above M12	Initial loop inside M12.
+134	draw	G5.1 M10	1640	1824	1842	1918	0	Single dark irregular run across feet	Feet intersect ink. Earlier G5.1 mostly legs.
+135	draw	G1.1	397	306	657	406	0	High initial loop and paired uprights above earlier box	Clear parchment.
+135	draw	-	572	466	706	517	0	Separate cluster of low curls to right of G3.1	Final tail near next row.
+135	exclude	G13.4	1012	1054	1091	1117	0	Painted edge and parallel outline	Crosses lower ink only at neighbouring box.
+135	draw	G79.1 G79.2	2280	255	2466	353	0	Two marginal figures with descending strokes	Foliation, separate from body.
+135	draw	-	0	1565	32	1892	90	Brown loops and curls at extreme left edge	Partial neighbouring exposure, base cut off.
+135	exclude	G30.1	1431	510	1460	573	0	Green rim only	Small outline.
+135	draw	-	1415	1187	1549	1238	0	Hook and three low strokes under G41.1	Tail descends from prior row.
+135	draw	-	1555	1197	1693	1263	0	Three bowls and upright with descending return	Tall stroke from above touches.
+135	draw	-	1412	1232	1632	1295	0	Raised mark then paired high stems between pool and head	Sloping row.
+135	draw	G43.1	1640	1267	1726	1308	0	Low curls before face	Head was in earlier box.
+135	draw	G44.1	1411	1297	1506	1347	0	Three dark bends above pool	Gap spans pool rim.
+135	draw	G44.1	1616	1300	1734	1368	0	Raised dark mark over curls before chest	Separate across mound.
+135	draw	G44.1	1877	1319	2081	1388	0	Loops after elbow and joined paired upright	Lower stroke close to next row.
+135	exclude	G45.1	1403	1346	1514	1409	0	Hand against green paint	No dark run.
+135	exclude	G48.1	1859	1499	1900	1562	0	Hatched pool rim	Near text.
+135	exclude	G49.1	1817	1568	1893	1631	0	Green edge and outline	Before dark writing.
+135	exclude	G65.7	1921	2386	2002	2449	0	Green pool rim	Near head.
+135	exclude	G67.8	1794	2500	1944	2563	0	Hatching along green slope	No ink baseline.
+135	exclude	G68.7	1731	2571	1860	2634	0	Rim outline and paint	Under slope.
+135	draw	G27.1 G56.1	363	1885	637	1985	0	Long doubled stroke returns to upright under previous line	Possibly flourish.
+135	draw	G55.1 G26.2	546	1849	608	1917	0	Small oval with crossed return	Duplicate strip extends under next group.
+135	draw	G55.2 G26.4	780	1838	909	1897	0	Low group ending in high turn	Duplicate strip.
+135	draw	G55.3 G55.4 G26.5	922	1840	1150	1925	0	Dark group with descenders duplicated by narrow strips	Internal spacing uneven.
+135	exclude	G55.5	1241	1882	1304	1908	0	Pale ground by painted edge	Small spot below.
+135	draw	G58.2	655	1914	832	2021	0	Raised mark and two high loops originally cut off	Downstroke near lower row.
+135	draw	G58.3	848	1939	993	2024	0	Two high heads above low cluster	Descender touches following row.
+135	draw	G56.2 G58.4	990	1922	1163	2021	0	High broad crossing before raised mark and curls	May be separate from curls.
+135	draw	G57.1 G58.6	1347	1949	1538	2042	0	High loops belong over two stems	Heads duplicated separately.
+136	exclude	G13.1	1603	338	1722	378	0	Zigzag filling bent tube	Repeated along drawing.
+136	draw	G1.1 G2.5	1381	365	1535	483	0	High paired heads above last cluster	Descending stem.
+136	draw	G2.1	504	360	723	461	0	Initial broad high curl partially missed	First row.
+136	draw	G2.3	964	358	1154	458	0	Clipped high pair	First row.
+136	draw	G2.4	1179	360	1362	462	0	Clipped crossed stem	First row.
+136	draw	G14.1 G15.3	2073	341	2247	440	0	Raised loop joins crossing	Head boxed separately.
+136	draw	G14.2 G15.4	2256	341	2445	457	0	Paired high heads over two stems	Head boxed separately.
+136	draw	G15.5 G26.1	2464	365	2514	425	0	Single dark hook	Repeated box.
+136	draw	G16.5 G27.1	2462	433	2514	491	0	One loop and descending line	Repeated box.
+136	draw	G17.5 G28.1	2459	489	2512	540	0	One crossed return	Repeated box.
+136	exclude	G38.2	1388	1502	1412	1568	0	Two parallel lines along hanging strip	Between labels.
+136	exclude	G41.1	1515	1435	1546	1483	0	Wavy border between labels	No separate group.
+136	draw	G41.2 G42.1	1533	1451	1626	1535	0	Loop pair above first short row	Top separately boxed.
+136	draw	G50.1 G51.1	2150	1519	2319	1621	0	High loops below last frill	Top separately boxed.
+136	exclude	G53.1	1701	1924	2115	1995	0	Lower bodies and green band	No distinct writing.
+136	draw	G54.1 G55.6	1346	1961	1509	2044	0	Two tall strokes and low curls below band	Other part covers green.
+136	draw	G55.1	448	1863	704	1994	0	Very tall crossed loop extends above row	Pool above.
+136	exclude	G74.1	532	2692	803	2774	0	Duplicate of M3 and M2 plus part of head	Keep separate reader boxes.
+136	exclude	G71.2	1220	2666	1243	2708	0	Hair of small head	Just after last curl.
+136	exclude	G76.1	996	3024	1032	3075	0	Arm and green rim	Above last cluster.
+136	exclude	G87.1	1625	3023	1746	3093	0	Face of small figure	Painted background.
+136	exclude	G88.1	1689	3086	1748	3153	0	Shoulder and blue wash	Near writing.
+136	exclude	G89.1	1500	3166	1723	3241	0	Arm and bottom arc	No text.
+136	draw	G68.1 G69.1 G72.1	480	2594	610	2688	0	Broad upper bar over two low shapes	Multiple overlaps.
+136	draw	G68.2 G72.2	609	2608	735	2706	0	Dark horizontal and long final tail	Tail meets loop below.
+136	draw	G68.3 G72.3	772	2576	930	2664	0	High paired strokes and final turn	Close to upper descender.
+136	draw	G68.4 G72.4	954	2602	1112	2678	0	Low curls with raised loop	Repeated.
+136	draw	G71.1 G73.3 G73.4	1105	2667	1208	2718	0	Four adjacent dark shapes before head	Repeated partial boxes.
+136	draw	G70.1 G70.2 G81.1	1510	2663	1715	2758	0	First two high pairs before space	Row slopes up.
+136	draw	G70.1 G70.2 G81.1	1719	2648	1916	2760	0	Following low oval and high pair	Tail toward next row.
+136	draw	G70.3 G81.2	1927	2642	2071	2753	0	Paired stems, heavy top	Repeated upper portion.
+136	draw	G70.4 G81.3	2077	2628	2240	2740	0	High crossing on slanted group	Repeated upper portion.
+136	draw	G18.6 G29.1	2487	539	2554	611	0	Small oval with dark descending hook	Close to right extremity.
+136	draw	-	2815	143	2868	345	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2827	350	2868	401	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2829	420	2868	467	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2780	466	2818	516	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2792	581	2816	628	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2780	692	2824	774	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2780	863	2813	924	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2782	1038	2808	1073	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2788	1203	2814	1254	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2790	1385	2824	1466	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2792	1549	2823	1614	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+136	draw	-	2790	1794	2829	1850	0	Right sliver, dark stroke apart from clipped row	Adjacent leaf also seen on scan 137.
+137	draw	G1.1	281	138	577	334	0	Large outlined bar with two loops and long vertical	Very close to first low row.
+137	draw	G2.1 G2.2	2235	166	2388	273	0	Two marginal figures with clipped tips	Foliation.
+137	draw	G3.1 G4.3	753	228	922	341	0	High crossing belongs to lower cluster	Head duplicated.
+137	draw	G3.2 G4.4	947	230	1096	357	0	High loop with long descending stem at right	Top boxed separately.
+137	draw	G4.2	568	240	729	339	0	High raised dark hook clipped	Top row.
+137	draw	G4.5	1083	249	1250	342	0	Raised loop extends above row	Top row.
+137	draw	G4.6	1280	245	1455	343	0	Crossed upright and upper loop	Top row.
+137	draw	G31.1	303	1695	445	1765	0	Long hairline left of first curl	Extends into margin.
+137	draw	G35.1	308	1849	557	1950	0	Long bar with vertical extending toward next line	Heading or initial unclear.
+137	draw	G36.2	582	1857	754	1970	0	Double crossing extends above row	Second high form.
+137	draw	G33.4	1169	1801	1287	1869	0	Dark curls followed by crossed fine strokes outside box	Crossing may be cancellation.
+137	draw	G42.1	301	2166	557	2260	0	Long bar and descending upright	Close to low row.
+137	draw	G43.1	363	2210	622	2282	0	First two low curls omitted after long upright	Upright separately boxed.
+137	draw	G49.10 G50.10	1876	2592	2124	2705	0	Crossed high pair over low line	Top separately boxed.
+137	draw	G51.6	1797	2672	1932	2764	0	High paired loops above old edge	Near preceding tail.
+137	exclude	G54.10	1928	2913	1959	2952	0	Short pale speck in gap	No definite sign.
+137	exclude	G56.1	674	3285	717	3328	0	Faint diagonal scratch below last row	No definite run.
+138	draw	G1.1	618	246	833	354	0	Long bar with right loop outside old box	Long left upright meets row.
+138	draw	G1.2 G2.2	852	269	982	397	0	Paired thin upward stems above low bowls	Partial second box.
+138	draw	G1.3 G2.4	1193	252	1349	387	0	High crossing above small oval	Top separately boxed.
+138	draw	G1.4 G2.5	1376	239	1596	337	0	High crossing above oval then low curls	Top separately boxed.
+138	draw	-	2042	217	2244	323	0	Crossed small mark and high paired upright then low curls beside upper head	Close to upper arm.
+138	exclude	G50.1	2330	542	2351	599	0	Edge of foot and pedestal	Label immediately right.
+138	draw	G18.1	705	1315	1006	1474	0	Broad upper bar with stem down to following row	Possible enlarged initial.
+138	draw	G19.1 G21.3	1221	1346	1449	1465	0	High paired crossing over small oval	Top repeated.
+138	draw	G22.1	752	1457	848	1535	0	Two dark low marks beside fingers	Exclude long illustrated arm.
+138	draw	G29.1	766	1865	944	1949	0	Low row and high stem beside hair	Stem approaches next bar.
+138	draw	G30.1 G32.1	772	1940	1017	2107	0	High looped cross with two stems reaching row	Contours of arm intersect.
+138	draw	G33.1	823	2085	960	2164	0	Short dark row right of elbow	Drawing nearby.
+138	draw	G34.1	868	2139	1009	2208	0	Short dark row after water lines	Close to rising tail.
+138	draw	G35.1	861	2198	1021	2265	0	Low curls to right of water	Drawing formerly included.
+138	draw	G36.1	850	2262	1114	2342	0	Two groups after foot	Uncertain gap.
+138	draw	G31.1 G32.7	2104	1972	2305	2083	0	Tall loop and low oval beneath	High loop separately boxed.
+138	draw	G31.2 G32.9	2418	1939	2615	2060	0	High angular top on long stem	Touches low curl.
+138	exclude	G47.1	913	2977	985	3044	0	Water strands at lower left	No written run.
+138	draw	-	2751	1579	2823	1652	0	Paired narrow high loops above low curls at right edge	Incomplete adjacent leaf.
+138	draw	-	2790	2764	2823	2834	0	Small oval and high crossing at right edge	Incomplete adjacent leaf.

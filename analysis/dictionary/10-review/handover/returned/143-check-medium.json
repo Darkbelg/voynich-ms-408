@@ -1,0 +1,25 @@
+{
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 5245,
+      "cacheReadInputTokens": 16099,
+      "cacheCreationInputTokens": 11962,
+      "webSearchRequests": 0,
+      "costUSD": 0.20384780000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2349,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 11962,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "duration_ms": 52365,
+  "num_turns": 11,
+  "total_cost_usd": 0.20384780000000002,
+  "is_error": false,
+  "subtype": "success"
+}

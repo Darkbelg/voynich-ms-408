@@ -1,0 +1,48 @@
+# The fifteen new collections and MS 408
+
+[Open the offline register](index.html) · [Read the 27 word tests](tests.html) · [Compare independent observations](ink.html) · [Explore all labels](labels.html) · [Compare the vessels](vessels.html)
+
+**The strongest result is a possible division of a label. No proposed translation is secure.** On [f. 102v](../../images/181_102v_part_1006252.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006252)) the text below a toothed leaf appears as one run. On [f. 48v](../../images/096_48v_1006169.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006169)) a gap follows position six. Four aligned copies outside the ingredient pages divide there. Compare [the three photographs](label.jpg), [the two parts](results/boundaries.tsv) and [the six recorded occurrences](index.html#label). A different left tip is possible on f. 113r. Outside the ingredient section the two parts individually have 25 and 407 whole-run uses, with two occurrences in reverse order. A proposed plant name must explain these other uses.
+
+For the user’s question about repeated words, [the distinct counts](results/distinct.tsv) give 71 of 168 forms recurring exactly in plant text. Requiring both sets of boundaries leaves 36. Allowing one substitution anywhere increases the 71 to 135. The source set consists of 179 fully assigned detached rows of at least four positions, excluding 19 rows inside vessels and one exposed edge before applying the length and certainty filters. For seven or more positions, 5 of 50 match literally, 23 with one change allowed, zero as complete units by both rules. The [direct recount](results/recount.txt) uses a second substring search on existing book rows, independent of the wildcard index. It returns 41 complete indexed runs at length four or above, of which 36 also fill a trial unit. Counts are by distinct source string with at least one hit. Two source rows with the same string count once. The longer examples provide evidence for splits even where the full words fail.
+
+## Scope and sample
+
+- 17 independent historical readers divided [15 collections](inputs/catalogue.tsv) into nonoverlapping assignments. All 2,854 views are in [coverage.tsv](coverage.tsv). 2,034 were surveyed at contact-sheet scale, 820 also inspected closely. There was no full transcription of every text page. [The 779 records](evidence.tsv) include 760 reader entries and 19 [additional collations](transmission/collation.tsv). They cover 532 views, with 765 original-language fields and accompanying English readings, some only names or short fragments. A dash denotes no supplied text. Brackets preserve readers’ expansions or doubts and ellipses mark omissions. Some texts are normalized by the individual reader. Independent readings of a passage are kept separately.
+- [Reader instructions](ASSIGNMENT.md) · [validation instructions](validate/task.md) · [exact source paths and original URLs](inputs/views.tsv) · [institutions, dates, versions and hashes](../manuscript-shelf/sources.tsv) · [Yale photographs](../dictionary/10-review/corpus/sources.csv). Coordinates are original pixels from upper left. PDFs are cited by shelf view and page in the downloaded PDF. The source crops are derived from the embedded images. All online links in the register have local counterparts. No outside text was needed.
+- The [visual screen](matrix/README.md) scored 2,854 views against 134 large plants and 238 ingredient drawings, using existing Yale boxes. The one million comparisons are computed image similarities. People reviewed the shelf at survey scale and inspected selected pairs at higher resolution. Some readers could see existing Yale captions at lookup. The comparison did not use other historical collections. Shared names and inherited pictures are not counted as independent historical confirmation.
+- The [visual book](../parallel/index.html) and its [reading book](../reading-book/index.html) determine indexed positions. No EVA-based readings or historical symbol tables were used. Form display loads [MS 408 Forms](../font/forms.css). The search uses the 5,635 indexed rows of the reading book, incorporating 39,479 runs, G13 expanded, aliases counted once. It includes labels, rings at their given cut and turned text. Outside locations, folio numbers, separately indexed features and unused material are not silently restored. The book has 204 text-bearing scans out of 213. A page count in the search means scan, including foldouts. Domains in [corpus.py](corpus.py) are layout proxies. A physical row may resume on the other side of a drawing.
+- [Design](predictions/design.md) · [queries](predictions/queries.tsv) · [test conditions](predictions/requirements.md) · [original checksums](predictions/frozen.sha256). The 34 reserved scans were withheld for this text study. Earlier indexing, illustration review and boundary decisions have used the whole book. The 27 queries preceded release. Some separate studies have their own dated selection records. The long label, vessel completion, nineteen-position passage, seed and reversal studies are exploratory. Their subsequent photographed readings are independent checks of the outlines, not independent translations.
+- At study setup [the first input log](predictions/inputs.sha256) recorded an earlier reading-book export. It changed before the final query list was fixed. That log remains intact. [Scoring inputs](results/inputs.sha256) identify the later, verified export. [Replay](results/replay.txt) compares every row and position from all 27 searches against a fresh run on that export. It does not claim the earlier file was identical. No book sources or generated readings were edited here.
+- The original nearest-object model in [labels.tsv](labels.tsv) knew only the first eight internal vessel inscriptions. [Reconciled placements](results/placements.tsv) incorporate the last eleven and the duplicated strip from f. 103r. In the initial root test only one close resolved root remained in reserve. Correcting a nonroot assignment does not change this. Do not equate spatial proximity with the name of the nearest picture. [Pair tests](results/pair-tests.tsv) include 39 fragment and plant combinations, some without any eligible caption. An absent caption is not a failed word match. Only one proposed pairing has a literal hit. The four-position string beside F190 also occurs on 46 plant scans, and a fresh reader disputed its third position. That alternate reading failed to match f. 39r. See [ink checks](ink.html#set6) and [alternative searches](results/sensitivity/alternatives.tsv).
+- The position test uses existing star-to-line annotations, excluding first lines on each scan. [Conditional comparisons](results/measurement.txt) preserve the numbers of star lines and opening signs per page, allocating those signs to starts uniformly within the page. Local dependencies and uncertain star placement make the tail areas descriptive only. The prediction is about position. Determining “take” versus an introductory style would require an independently known action or a convincing internal use.
+
+## Source and test trails
+
+[Transmission](transmission/README.md) · [Vessels](vessels.md) · [Last panels](vessels-late.md) · [Roots and leaves](rootswap/README.md) · [Henbane and nightshade](seeds/README.md) · [Label order](order/README.md) · [Formula reuse](formula/README.md) · [Fever](fever/README.md) · [Dose](dose/README.md) · [Timing](timing/README.md) · [Day and night](hours/README.md) · [Paired ratings and Virgo](ratings/README.md)
+
+## Reproduction
+
+The [original shelf register](inputs/views.tsv) preserves the 2,854 views used in scoring. The shelf has since grown. The check applies the recorded digest to this snapshot and compares each row with the current shelf.
+
+**Reproduction note, 22 December 2026.** The current reading book passes its own build check. Its SHA-256 starts with `0f6d7fbe188c`, whereas [the scored export](results/inputs.sha256) begins with `87a079f54c10`. Before the shelf expansion was built, a temporary replay on the current reading book gave 85,788 matches against the [saved 85,795](results/replay.txt). The check of `counts.tsv` failed. The original results and digest remain intact. To check the 2,854 historical shelf rows independently, run `python3 -c "from check import check_shelf; check_shelf()"` in this directory.
+
+Run in this directory with the local source files, Python 3, Pillow, DejaVu Sans and Node available. A browser can open the static register from disk. No server is needed. The image files are derived locally and may be ignored by version control. Rebuild them with register.py and build.py if absent.
+
+```sh
+python3 sources.py
+python3 register.py
+python3 search.py
+python3 measure.py > results/measurement.txt
+python3 bridge.py
+python3 extras.py
+python3 retest.py
+python3 boundaries.py
+python3 build.py
+python3 replay.py
+python3 independent_count.py
+python3 check.py
+node filter.test.cjs
+```
+
+Search results retain original scan, row, offset, ink, part, uncertainty, trial division and source-run data. “Literal” preserves assigned variants. “Pooled” removes variant suffixes. A single wildcard permits one known substitution, with one window counted once, and no insertion or deletion. For an open query the missing position consumes that allowance. The single-sign candidate has no useful wildcard. The two boundary rules draw on the same ink. An indexed position is not necessarily a letter and an indexed run is not necessarily a word. Re-run the book checks from the repository root as directed in AGENTS.md if any book source changes.

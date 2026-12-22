@@ -1,0 +1,344 @@
+area	what	value	origin
+extract:plants-25-48	Numbered working names in PLANTS.md (recounted from the list: 71)	71 (3 original + 68 additions)	PLANTS.md:3
+extract:plants-25-48	High / moderate confidence among the additions (recounted: 6 / 62)	6 / 62	PLANTS.md:13
+extract:plants-25-48	Drawings reviewed / assigned / open	372 / 86 / 286	PLANTS.md:9
+extract:plants-25-48	Repeat or broader identifications (recounted: 13)	13	PLANTS.md:104
+extract:plants-25-48	Entries 25 to 48, all moderate	24	PLANTS.md:51-74
+extract:plants-25-48	Atlas entries for large drawings and fragments	134 and 238	analysis/session-review/plants.md:7
+extract:plants-25-48	First choices changed by the historical reassessment of the atlas	83	analysis/session-review/plants.md:7
+extract:plants-25-48	Auslasser held-out drawings where the intended genus ranked first by mean score when offered	14 of 15	analysis/medieval-plant-calibration/README.md:22
+extract:plants-25-48	Auslasser drawings where a wrong winner scored at least 80 with the right answer withheld	7 of 15	analysis/medieval-plant-calibration/README.md:24
+extract:plants-25-48	Morgan drawings where two readers agreed on a wrong genus when the right one was withheld	6 of 24	analysis/session-review/plants.md:9
+extract:plants-25-48	External proposal records for MS 408 in the index	933	analysis/herbal-index/README.md:17
+extract:plants-49-71	Distinct working names in the list, of which additions	71, of which 68 additions	PLANTS.md:3
+extract:plants-49-71	Drawings reviewed / assigned / open	372 / 86 / 286 (large 134 / 60 / 74; smaller 238 / 26 / 212)	PLANTS.md:5-9
+extract:plants-49-71	Confidence of the 68 additions	6 high, 62 moderate	PLANTS.md:13
+extract:plants-49-71	Confidence of entries 49-71	23 of 23 moderate, none high	PLANTS.md:75-100
+extract:plants-49-71	Entries 49-71 split by drawing type	4 large drawings (49-52), 19 smaller drawings (53-71)	PLANTS.md:75-100
+extract:plants-49-71	Entries in this range where PLANTS.md says the second reader left the drawing open	5: F178, F220, F006, F143, F042	PLANTS.md:85,87,90,97,100
+extract:plants-49-71	Entries in this range whose current name differs from the older atlas first choice	5: H132 (forget-me-not), F006 (greater celandine), F173 (cranesbill), F160 (campion), F198 (bistort)	PLANTS.md:78,90,93,96,86 against Historical plant matches.csv:540,384,760,734,810
+extract:plants-49-71	Swollen bodies / rows of red dots on f93v	4 bodies, 3 double rows	PLANTS.md:76
+extract:plants-49-71	Upright shoots on f45r	3	PLANTS.md:75
+extract:plants-49-71	Swollen points on the red bar of f95v1	7	analysis/herbal-index/voynich.tsv:133
+extract:plants-49-71	Blue cups on F160	5 (one terminal, two opposite pairs)	analysis/visualize-roots/botanical-index.tsv:94
+extract:plants-49-71	Stalk ends on f102r1 #201, compared with #237's three	5, corrected from 4	analysis/session-review/plants.md:12
+extract:plants-49-71	Calibration: wrong winner scoring at least 80 when the right answer was withheld (Auslasser)	7 of 15	analysis/medieval-plant-calibration/README.md:24
+extract:plants-49-71	Calibration: intended group first by mean score when supplied (Auslasser)	14 of 15	analysis/medieval-plant-calibration/README.md:22
+extract:plants-49-71	Calibration: base alone against rest alone, on 11 drawings with a visible base	6 against 10 correct	analysis/medieval-plant-calibration/README.md:58
+extract:plants-49-71	Pictures in the local plant index filed under Actaea / baneberry	0, from a name search of labels, common names and taxa; an unlabelled one could be missed	analysis/herbal-index/plants.tsv
+extract:bathing	f75r, scan 135: heads in the vertical stack in the narrow green strip	5	analysis/reproductive-tests/02-illustrations/readers/a.md:13; readers/b.md:20
+extract:bathing	f75r, scan 135: heads in the lower group at right	6	analysis/reproductive-tests/02-illustrations/readers/b.md:20
+extract:bathing	f75r, scan 135: all figures (D'Imperio fig. 13)	14, all female, two tubs, top 8 and bottom 6 (read from poor OCR)	analysis/decipherment-review/01-attempts/early/dimperio.pdf#page=93
+extract:bathing	f75r, scan 135: pools	2, green water	analysis/figures/q13.html:121
+extract:bathing	f75v, scan 136: heads in the upper row	10, four facing right and six generally left (fifth almost frontal)	analysis/reproductive-tests/02-illustrations/report.md:13
+extract:bathing	f75v, scan 136: narrow descending paths	10, reaching ten heads	analysis/reproductive-tests/02-illustrations/report.md:13
+extract:bathing	f75v, scan 136: two-line stacks of writing in the row	10, nine between paths and one outside at right	analysis/garda-context/README.md:56
+extract:bathing	f75v, scan 136: fans of radiating lines	2, near (1090,1210) and (1920,1290)	analysis/garda-context/observations-one.md (75v, horizontal row)
+extract:bathing	f75v, scan 136: all figures (D'Imperio fig. 13)	29, two tubs, top 10 and bottom 19 (OCR)	analysis/decipherment-review/01-attempts/early/dimperio.pdf#page=93
+extract:bathing	f76v, scan 138: figures	5, four at the left and one at upper right (Zandbergen); D'Imperio 5 with 4 female and 1 queried	analysis/figures/q13.html:388-389; dimperio.pdf#page=93
+extract:bathing	f77r, scan 139: downward openings in the curved band	5, with four said to eject something	analysis/rescan/readers/baths.md:7; analysis/figures/q13.html:521
+extract:bathing	f77r, scan 139: figures on the band and short inscriptions below	2 figures at the ends, 6 inscriptions in 6 spaces	analysis/rescan/readers/baths.md:7
+extract:bathing	f77r, scan 139: all figures (D'Imperio)	4, of which 3 female and 1 queried (OCR)	dimperio.pdf#page=93
+extract:bathing	f77v, scan 140: figures at the top and hand contacts	3 figures, 4 contacts with ringed ends (1, 2, 1)	analysis/figures/fertility/comparison/report.md:15-17
+extract:bathing	f77v, scan 140: broad spans and written locations at the top	2 broad spans, 5 written locations	analysis/reproductive-tests/03-dictionary/report.md:35
+extract:bathing	f77v, scan 140: all figures (D'Imperio)	7 (OCR)	dimperio.pdf#page=93
+extract:bathing	f78r, scan 141: heads in upper and lower pools	7 above 8, total 15	analysis/reproductive-tests/02-illustrations/report.md:75; dimperio.pdf#page=93
+extract:bathing	f78r, scan 141: incoming lines above the upper pool	2, meeting through a series of sleeves	analysis/shelf-study/readers/buchau463.md:27
+extract:bathing	f78v, scan 142: figures	9, three above the arches and six beyond the step, all facing left	analysis/reproductive-tests/02-illustrations/report.md:31; readers/a.md:15
+extract:bathing	f78v, scan 142: blue arches	7 (D'Imperio: one big tub with 7 'windows')	analysis/reproductive-tests/02-illustrations/report.md:31; dimperio.pdf#page=93
+extract:bathing	f78v, scan 142: tubes leaving at the far right margin	2	analysis/figures/q13.html:744-745
+extract:bathing	f79r, scan 143: all figures (D'Imperio)	7 (OCR)	dimperio.pdf#page=93
+extract:bathing	f79v, scan 144: figures and animals	4 figures (D'Imperio, OCR); 4 animals besides the fish (Zandbergen); D'Imperio's note seems to read 5 animals, uncertain	dimperio.pdf#page=93; analysis/figures/q13.html:920-921
+extract:bathing	f80r, scan 145: all figures (D'Imperio)	16, 15 female and 1 queried; rows read by OCR as 10, 4, 3, which add to 17, so one digit is unreliable	dimperio.pdf#page=93
+extract:bathing	f80v, scan 146: figures and sub-pools	12 figures (D'Imperio, OCR); pool with 3 sub-pools and 5 of the figures (Zandbergen)	dimperio.pdf#page=93; analysis/figures/q13.html:1102-1104
+extract:bathing	f81r, scan 147: heads in upper and lower pools	7 above 6, total 13; two green pools	analysis/reproductive-tests/02-illustrations/report.md:75; readers/b.md:9; dimperio.pdf#page=93
+extract:bathing	f81r, scan 147: tubes	1 connecting tube at left joined by 2 further tubes from the margin	analysis/figures/q13.html:1207
+extract:bathing	f81v, scan 148: figures	16, two ranks of 8 all facing left, one large tub	analysis/reproductive-tests/02-illustrations/readers/a.md:16; readers/b.md:32; dimperio.pdf#page=93
+extract:bathing	f82r, scan 149: figures	15, four above and 11 in the large pool (D'Imperio, OCR)	dimperio.pdf#page=93; analysis/figures/q13.html:1388-1391
+extract:bathing	f82v, scan 150: figures	7 (D'Imperio, OCR); 3 in the large green pool with 2 rainbow-shaped tubes (Zandbergen)	dimperio.pdf#page=93; analysis/figures/q13.html:1477-1479
+extract:bathing	f83r, scan 151: figures	5 (D'Imperio, OCR), scattered	dimperio.pdf#page=93
+extract:bathing	f83v, scan 152: figures	4 (one upper left, two with green globular objects, one lower right)	analysis/figures/q13.html:1665-1667; dimperio.pdf#page=93
+extract:bathing	f84r, scan 153: figures by pool	12 top, 10 middle (two behind others), 11 bottom, total 33	analysis/reproductive-tests/02-illustrations/readers/b.md:36; dimperio.pdf#page=93
+extract:bathing	f84r, scan 153: descending streams in the top scene	7, leaving 6 internal spaces	analysis/reproductive-tests/02-illustrations/report.md:5
+extract:bathing	f84r, scan 153: heads per internal space	2, 2, 2, 2, 1, 1, plus one outside at each end	analysis/reproductive-tests/02-illustrations/report.md:19; analysis/session-review/body-and-sky.md:15
+extract:bathing	f84r, scan 153: facing of the twelve in image order	R L R L R L R L R L L L	analysis/reproductive-tests/03-dictionary/report.md:49
+extract:bathing	f84v, scan 154: heads in upper and lower pools	7 above 8, total 15; two blue pools	analysis/reproductive-tests/02-illustrations/report.md:75; dimperio.pdf#page=93
+extract:bathing	All figures on f75r-f84v except text-only f76r (D'Imperio)	230 figures, 227 female, 3 queried. Page rows as read from OCR add to 230 and 227	analysis/decipherment-review/01-attempts/early/dimperio.pdf#page=93
+extract:bathing	Communal baths on f75-f84 (McLean)	21, of which 15 green and 6 blue; 17 listed as pools and 4 as constructed basins (his item '161' is probably 16)	analysis/figures/green-history/originals/baths.html:60 and :92-95
+extract:bathing	Pages with more than one connected communal bath (McLean)	he writes five but lists six: f75r, f75v, f78r, f81r, f84r, f84v	analysis/figures/green-history/originals/baths.html:97-98
+extract:bathing	Small human figures in the whole manuscript	over 500, mostly female	analysis/figures/illustr.html:935
+extract:bathing	Isolated captions agreed near conduits, individual figures and pools on reserved scans 143-154	14 conduits, 19 individual figures, 6 pools	analysis/grounding/README.md:70
+extract:bathing	Valencia BH 838 f32r: bathers beneath arches	7 figures as 2, 3 and 2 under 3 arches with 4 columns	analysis/rescan/readers/baths.md:5
+extract:bathing	Valencia BH 838 f4r: bathers	more than 10	analysis/medieval-reference/cases/baths/notes.md:11
+extract:bathing	Morgan to Valencia bath picture matching	5 of 9 and 7 of 9 correct	analysis/reproductive-tests/02-illustrations/report.md:41
+extract:bathing	Named-bath searches on MS 408 faces	Sol et Luna 0 of 9 faces, Plagae 0 of 4, Palumbare 0 of 16 plus 0 of 4, boat-slope-bed triplet 0 of 20	bains-texte-clair/RAPPORT.md:17-18; objects.md:7-15; BAINS.md:15
+extract:bathing	Spencer MS 65 illustrated bath texts	6, ff. 96r-102r	analysis/provenance/baths/details/spencer.md:7-16
+extract:plants-01-24	Numbered working names in PLANTS.md	71 (3 original, 6 high, 62 moderate)	PLANTS.md:3 and 13; numbered list recounted at 71
+extract:plants-01-24	All drawings: reviewed, assigned, open	372, 86, 286	PLANTS.md:9
+extract:plants-01-24	Large plants: total, assigned, open, names added	134, 60, 74, 49	PLANTS.md:7
+extract:plants-01-24	Smaller drawings: total, assigned, open, names added	238, 26, 212, 19	PLANTS.md:8
+extract:plants-01-24	Repeat or broader drawings besides F203 and F204	13	PLANTS.md:104 (lines 106-118 recounted)
+extract:plants-01-24	P claims in this area: entries 1-24 plus their added drawings	35 (24 + F203, F204, H040, H010, H121, F162, F153, H037, H112, H009, H091)	PLANTS.md:21-50 and 106-118
+extract:plants-01-24	Picture pairs reviewed before the running list	31 pairs on 13 drawings	analysis/herbal-index/README.md:27
+extract:plants-01-24	Pictures shown to readers A and B for f1v, f3r and f37v	12, supplied without proposed matches; both chose the same nearest picture per folio	analysis/herbal-index/README.md:21
+extract:plants-01-24	Outside proposal records; drawings with at least one catalogue name link	933; 144	analysis/herbal-index/README.md:17 and 52
+extract:plants-01-24	Local catalogue: entries, pictures, collections	4,659 entries, 4,604 pictures, 53 collections	analysis/herbal-index/README.md:31-33
+extract:plants-01-24	Calibration on Auslasser: intended genus first with it offered; wrong winner at 80+ with it withheld	14 of 15; 7 of 15	analysis/medieval-plant-calibration/README.md:5 and 22-24
+extract:plants-01-24	Morgan calibration, two readers agreeing on right genus when offered; on a wrong genus when withheld	6 of 24; 6 of 24	analysis/session-review/plants.md:9
+extract:plants-01-24	Atlas first choices changed by the historical reassessment	83 (44 large drawings, 39 fragments)	analysis/session-review/plants.md:7; handoff/01-plants-and-geography.md:15
+extract:plants-01-24	f1v whole-page scores (Atropa, Solanum, Paeonia)	56, 50.5, 49.5; base alone Paeonia 43, rest alone Atropa 73	analysis/medieval-plant-calibration/README.md:68
+extract:plants-01-24	Drawings flagged as hazardous proposals	55 proposals on 51 drawings, 19 first choices	analysis/reproductive-tests/01-plants/report.md:75
+extract:repeats	Drawings reviewed	372 (134 large, 238 small)	PLANTS.md:5-9
+extract:repeats	Drawings assigned / open	86 / 286	PLANTS.md:5-9
+extract:repeats	Distinct working names	71, including 68 additions	PLANTS.md:3
+extract:repeats	Confidence of additions	6 high, 62 moderate	PLANTS.md:13
+extract:repeats	Repeated and broader drawings beyond F203 and F204	13	PLANTS.md:104
+extract:repeats	Published small-to-large links extracted from Zandbergen's notices	35 links, 34 small and 34 large pages; 9 same plant, 22 resemblance, 4 Petersen	analysis/bouchard-overlap/originals/research/2026-11-18-renvois-entre-plantes/catalogue/RAPPORT.md:3-9
+extract:repeats	Principal links with a reciprocal notice	31	analysis/bouchard-overlap/originals/research/2026-11-18-renvois-entre-plantes/catalogue/RAPPORT.md:11
+extract:repeats	Root-to-page pairs found in both directions	91 (67 small, 64 large); 349 one direction only	analysis/root-to-page/report.md:52-54
+extract:repeats	Root-to-page shortlist	18 pairs, 11 reproduce an older choice	analysis/root-to-page/report.md:52-55
+extract:repeats	Saved pairs kept for review	28 pairs to 24 large plants; 4 large pages chosen twice	analysis/visualize-roots/evidence/README.md:26,39
+extract:repeats	Pairs selected for the gallery 'Which plants appear twice?'	10 of 238	analysis/vessel-comparison/gallery.html
+extract:repeats	Pairs recovered in both directions with details in more than one part or a specific root	4 (203, 206, 240, 212) of 11 saved	analysis/visualize-roots/across/README.md:11
+extract:repeats	Root arms on 205 against f47v	7 against 5	analysis/root-to-page/comparisons.csv:351
+extract:repeats	Tube rims on 73 against 211	7 against 3	analysis/vessel-comparison/identification/plants-a.md:13
+extract:repeats	Vessels with writing inside, by area	14 of 14 (f99, f102r), 0 of 9 (f100-101), 2 of 4 (f102v), 0 of 18 (f88-89)	analysis/vessel-comparison/clusters/README.md:9-12
+extract:repeats	Blind root similarity f3r/f22r and f3r/f19r	5/6 and 4/6	analysis/blind-similarity/README.md section 'The most instructive case'
+extract:repeats	Confirmed sunflowers	0 of 2 candidates	analysis/plant-concordance/sunflower.md:3
+extract:layout	Vessel drawings in ff. 88-102	45 on 12 scans	analysis/session-review/vessels.md:7; analysis/vessel-comparison/canisters.md:43
+extract:layout	Freestanding vessels on scans 161-164 and 175-178	32, in scan order 3, 10, 3, 2, 4, 4, 2, 4 (33 if V09 is split)	analysis/shelf-study/vessels.md:15
+extract:layout	Complete vessels on scans 179-182	13, of which 8 show internal writing in 11 lines	analysis/shelf-study/vessels-late.md:3
+extract:layout	Vessels with internal writing overall	16 vessels, 19 candidate lines	analysis/vessel-comparison/canisters.md:47
+extract:layout	Plant drawings kept for comparison	372 = 134 large views + 238 small drawings	analysis/root-to-page/audit/report.md:5 and :11
+extract:layout	Large plant views and pages	134 views on 129 page or panel addresses in 126 scans; five addresses with two views (f27r, f40v, f42r, f43v, f87v)	analysis/root-to-page/audit/report.md:45
+extract:layout	Small drawings per scan	161: 12; 162: 36; 163: 12; 164: 6; 175: 27; 176: 20; 177: 16; 178: 42; 179: 13; 180: 28 (15 + 4 + 9); 181: 18; 182: 8	analysis/root-to-page/audit/report.md:15-26
+extract:layout	Short-label placement for small drawings	114 clear, 74 uncertain, 50 none	analysis/plant-label-index/README.md:63
+extract:layout	Repeated-view links recorded between photographs	1106 entries (counted by a read-only script)	analysis/dictionary/10-review/visual/overlaps.json
+extract:layout	Locations set aside from the main writing	591 (590 original questions + 1), including 20 repeated views, 5 star points and 1 fibre or shadow patch	analysis/parallel/review/scope/README.md:5
+extract:layout	Edge locations checked by two readers	312, both readers saw writing at 303	analysis/parallel/review/scope/README.md:31-35
+extract:layout	Physical-evidence comparisons	80 comparisons, 66 same definite answer, 3 reversed	analysis/physical-evidence/README.md:13-21
+extract:layout	Leaves and gaps	102 leaves, six gaps, 14 missing numbers	analysis/session-review/README.md:36
+extract:layout	Numbered-leaf scans	204 numbered scans, 244 unique panel names in 213 index entries	analysis/reconstruction/10-checks/private/02.md:9-11
+extract:vessels	Freestanding vessel drawings in all, across 12 scans	45	analysis/vessel-comparison/readers.md:15; analysis/vessel-comparison/canisters.md:43
+extract:vessels	Split of the 45 by section	18 on f88-89, 27 on f99-102	analysis/vessel-comparison/canisters.md:43
+extract:vessels	Split of the 45 by study batch	32 (V1-V32) + 13 (V33-V45)	analysis/shelf-study/vessels.md:15; analysis/shelf-study/vessels-late.md:3
+extract:vessels	V1-V32 per scan, scans 161, 162, 163, 164, 175, 176, 177, 178	3, 10, 3, 2, 4, 4, 2, 4	analysis/shelf-study/vessels.md:15
+extract:vessels	First batch if V9 is counted as two vessels	33	analysis/shelf-study/vessels.md:15
+extract:vessels	Look-alikes left out of the vessel count	22 (11 + 11)	analysis/shelf-study/vessels.tsv:34-44; analysis/shelf-study/vessels-late.tsv:15-25
+extract:vessels	Vessels with internal writing	8 on f99r/v + 8 on f102 = 16	analysis/shelf-study/vessels.md:3; analysis/shelf-study/vessels-late.md:3; analysis/vessel-comparison/canisters.md:47
+extract:vessels	Candidate lines of internal writing	19 (8 + 11), three on V41 and two on V42	analysis/vessel-comparison/canisters.md:47; analysis/vessel-comparison/clusters/README.md:14
+extract:vessels	Sign positions in those lines still tentative or unresolved	58 of 130; only four lines fully classified	analysis/vessel-comparison/canisters.md:47
+extract:vessels	Vessels with internal writing, by group	decorated cylinders 14 of 14, plain tubes 0 of 9, stacked 2 of 4, ornate 0 of 18	analysis/vessel-comparison/clusters/README.md:9-12
+extract:vessels	Folded sheets carrying internal vessel writing	1 (f99 + f102)	analysis/vessel-comparison/clusters/README.md:14
+extract:vessels	Leading plant part beside each group	roots 44 of 47 on f99 and 12 of 13 on f102r; leaves 73 of 86 on f100-101; leaves 14 of 18 on f102v2; roots 8 of 8 on f102v1; roots 53 of 66 agreed on f88-89	analysis/vessel-comparison/clusters/README.md:9-12
+extract:vessels	Outline classes	20 columns on a low base, 3 columns with feet, 4 broad tiers on feet, 12 single bodies on a stem, 6 linked bodies	analysis/vessel-comparison/clusters/reader-shape.md:17-21
+extract:vessels	Proposed historical parallels	40, against 22 of the 45 drawings	analysis/canister-parallels/README.md:51
+extract:vessels	Kinds of parallel	22 objects, 11 manuscripts, 4 prints, 3 paintings	analysis/canister-parallels/README.md:51
+extract:vessels	Parallels where both blind readers chose the proposed vessel	13 of 40; one of the two did so in nine more	analysis/canister-parallels/README.md:55
+extract:vessels	Plants beside the four f99v vessels	8, 6, 5, 1	analysis/vessel-comparison/canisters.md:43
+extract:vessels	Plant drawings assigned to vessels for list tests	227 of 238 to 44 vessels, plus 14 alternatives	analysis/recipe-parallels/README.md:39
+extract:vessels	Historical lists matching a whole vessel group	0 of 287 usable (392 records)	analysis/recipe-parallels/README.md:49; analysis/session-review/vessels.md:17
+extract:vessels	Random rearrangements giving at least one list inclusion	6,620 of 20,000	analysis/recipe-reverse/README.md:44; analysis/session-review/vessels.md:18
+extract:vessels	Lists with exactly two plants that match V38's fixed pair	0 of 44	analysis/session-review/vessels.md:29
+extract:vessels	Containers and plant fragments per ReneZ	45 containers; 241 fragments by Petersen's numbering with 39 and 228 missing; 57 rows	analysis/voynich-ninja/vessels/forum/196.txt:206-210
+extract:vessels	Container count implied by Stolfi	44 (8+18+18 or 26+18), conflicts with 45	analysis/voynich-ninja/vessels/forum/406.txt:2216,2286
+extract:vessels	Vessel labels in Bouchard's study	40 loci, 36 readable, 19 attachments uncertain	analysis/bouchard-overlap/originals/research/2026-12-12-recipients-fin-r/RAPPORT.md:11,53,70; analysis/vessel-comparison/canisters.md:55
+extract:vessels	Labels against objects in one f99r row per Anton	8 labels for 7 objects in the third row, beside a jar with its own internal label	analysis/voynich-ninja/vessels/forum/196.txt:356
+extract:sources	Herbal index entries, collections and available pictures	4,659 entries in 53 collections, 4,604 pictures, 4,576 with some name	analysis/herbal-index/README.md:31-34
+extract:sources	Image pairs ranked by layout, colour and shape (browsing aid, proves no relationship)	1,712,688	analysis/herbal-index/README.md:56
+extract:sources	External plant proposals searched	933 records: 861 at one drawing, 68 with several possible drawings, 4 unplaced	analysis/herbal-index/README.md:52
+extract:sources	Reviewed picture pairs	31 pairs on 13 drawings	analysis/herbal-index/README.md:27
+extract:sources	MS 408 plant drawings indexed	134 large and 238 fragments across 137 scans	analysis/herbal-index/README.md:35
+extract:sources	Name links between index entries and MS 408 drawings	2,473 entries, 13,311 pairs covering all 372 drawings	analysis/herbal-index/README.md:54
+extract:sources	Cross-reference rows, all methods	108,550	analysis/herbal-index/README.md:58
+extract:sources	Rescan agents	19 screening agents and 1 checking agent	analysis/rescan/README.md:56
+extract:sources	Plant pictures in the three Purdue sets	1,241	analysis/rescan/README.md:52
+extract:sources	Bouchard sequence test on MS 408	64 unique page pairs: rectos pass 63, verso 1 passes 13, verso 2 passes 1, all four 0	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/BOTANIQUE.md:34
+extract:sources	Bouchard sequence test controls, exact location	Vienna to New York 11/12, Naples 10/13, Florence to Oxford 14/15	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/BOTANIQUE.md:14-16
+extract:sources	False continuations passing all four thresholds in the controls	0/132, 2/156 and 1/210	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/BOTANIQUE.md:14-16
+extract:sources	Retrospective fits on MS 408	8 of 124,928 pairings, mean after reassignment 8.92, 79.9% of 248,832 reassignments do at least as well	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/BOTANIQUE.md:44
+extract:sources	Candidate images and windows in Bouchard's eight herbals	2,052 images, 1,952 windows	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/BOTANIQUE.md:28
+extract:sources	Captions that could be copied into starred paragraphs	at most 46 of 194 (ZL) or 25 of 195 (IT)	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/INDEX.md:3
+extract:sources	Bath scenes recognised in the related control Ross. 379	1 of 3	analysis/bouchard-overlap/originals/research/2026-12-14-manuscrits-apparentes/BAINS.md:3
+extract:sources	f72v scales, people	10 inner and 20 outer	analysis/rescan/readers/olderdiagrams.md:10
+extract:sources	f70v fish, people and stars	10 inner and 19 outer people, 31 stars	analysis/rescan/readers/older.md:24
+extract:sources	Bull panels, people	5 inner and 10 outer in each of two panels	analysis/rescan/readers/olderdiagrams.md:10
+extract:sources	Cancer panel, people	7 + 11 + 12	analysis/session-review/README.md:24
+extract:sources	Gemini panel, people	9 + 16 + 5	analysis/session-review/README.md:24
+extract:sources	f84r, figures and descents	12 figures, 7 descents	analysis/rescan/readers/baths.md:5
+extract:sources	f75v, descents and heads	10 and 10	analysis/rescan/readers/baths.md:7
+extract:sources	f78r and f84v pools, heads	7 above and 8 below in both. f81r has 7 above and 6 below	analysis/rescan/readers/h277.md:13
+extract:sources	Foldout star field beside the corner device	24 clear stars, about 15 outer and 9 inner	analysis/foldout-corner/README.md:50
+extract:sources	Label-order test	4 of 19 adjacent pairs recur in order, all 4 also in reverse, 0 of 10 triples	analysis/shelf-study/order/README.md:3
+extract:sources	Plant calibration	14 of 15 correct with the target present, 7 of 15 wrong winners at 80 or more with it absent	analysis/medieval-plant-calibration/README.md
+extract:sources	Northern Italian survey	27 manuscript records, 18 in the main selection, 6 with herbs, recipes and zodiac together, 87 link pairs	analysis/north-italy/README.md:3-11
+extract:sources	Surviving leaves and gaps	102 leaves, 14 missing folio numbers in six gaps	analysis/session-review/README.md:36
+extract:sources	Parchment date	1404-1438 at 95.4%, combined samples from leaves 8, 26, 47 and 68	analysis/foldout-corner/README.md:34
+extract:sky	f57v (scan 114): written bands / central figures / diagonal strings / labels near figures / label outside	4 / 4 / 4 / 4 / 1 (Zandbergen; project readers agree on 4 bands, 4 figures, 4 strings)	analysis/f57-mount/q8-offline.html:206-230; analysis/bystroushaak/readings.md:7-17
+extract:sky	f57v (scan 114): signs in the second band	4 x 17 = 68 (Zandbergen, project reader B, reader A 'roughly 17') or 4 x 18 = 72 if a curl and peak are split; no established sign count	analysis/f57-mount/q8-offline.html:260; analysis/dictionary/09-structures/rings/report.md:11; analysis/bystroushaak/readings.md:9
+extract:sky	f57v (scan 114): lobes of the central scalloped outline	8 rounded lobes round a small ring (reader B)	analysis/dictionary/09-structures/rings/b.md:37
+extract:sky	f58r (scan 115): margin stars and their points	3 stars with 6, 7 and 8 points	analysis/star-pages/README.md:17; analysis/star-pages/readers/second.md:7
+extract:sky	f58v (scan 116): margin stars and points	1 star with 6 points	analysis/star-pages/README.md:17,30; analysis/star-pages/readers/second.md:8
+extract:sky	f67r1 (scan 121 left): radial runs / star fields	12 / 12 (project); 12 radial words and a 12-pointed star (Zandbergen)	analysis/dictionary/09-structures/rings/report.md:19; analysis/sky/moon-faces/q09.html:125,148
+extract:sky	f67r1 (scan 121 left): large stars per field, clockwise from just after the near-vertical top run	1, 1, then nine fields of 2, then 1 = 21	analysis/dictionary/09-structures/rings/report.md:19
+extract:sky	f67r1 (scan 121 left): circular text rows	3	analysis/sky/moon-faces/q09.html:137,147
+extract:sky	f67r2 (scan 121 right): segments / faces / red rubrics / inner captions	12 / 12 / 12 / 12	analysis/sky/moon-faces/q09.html:211-239; analysis/bouchard-overlap/originals/research/2026-11-18-secteurs-rouges/RAPPORT.md:3
+extract:sky	f67r2 (scan 121 right): face colours clockwise from the red face just left of noon	R O R O O R R O R O R O, 6 red and 6 ochre. Averyanov's Y R Y Y R R Y R Y R Y R is the same ring from the next face; Stolfi's strict alternation is rejected	analysis/sky/moon-faces/README.md:9; analysis/reproductive-tests/04-astronomy/timing/report.md:33; analysis/sky/moon-faces/twelve-moons.html
+extract:sky	f67r2 (scan 121 right): opposite face pairs sharing a colour	4 of 6	analysis/dictionary/09-structures/rings/report.md:30
+extract:sky	f67r2 (scan 121 right): sectors with an isolated inscription	7 (Zandbergen; Bouchard's two readers, sectors 1,3,5,6,7,8,11 in his numbering); project reader sees 7 at places 1,3,4,5,6,9,11 of its own order plus one doubtful at 10	analysis/sky/moon-faces/q09.html:238; analysis/bouchard-overlap/originals/research/2026-11-18-secteurs-rouges/RAPPORT.md:32; analysis/dictionary/09-structures/rings/report.md:28-30
+extract:sky	f67r2 (scan 121 right): points of the central star	8 (Zandbergen); 'eight uneven points' (project reader C)	analysis/sky/moon-faces/q09.html:212; analysis/dictionary/09-structures/rings/c.md:13
+extract:sky	f67v2 (scan 122 left): circles / radiating lines / labels	1 large and 4 corner circles / 8 lines / 6 labels; 3 to 4 faces in each corner circle (Zandbergen)	analysis/sky/moon-faces/q09.html:320-338
+extract:sky	f67v1 (scan 122 right): segments / stars per segment / radial lines / rim labels / coloured stars	17 / 1 to 3 / 17 / 12 / 3 blue (Zandbergen); project calls the coloured ones green	analysis/sky/moon-faces/q09.html:406-423; analysis/star-pages/README.md:32
+extract:sky	f67v1 (scan 122 right): frame ends flanking the rim writing	24	HANDOFF.md:65
+extract:sky	f68r1 (scan 123 left): stars / labels / faces	29 / 29 / 2 (project, recount and Zandbergen agree)	analysis/sky/README.md:16; analysis/sky/challenge.md:11,45; analysis/sky/moon-faces/q09.html:502-517
+extract:sky	f68r1 (scan 123 left): stars in horizontal bands cut at y 1000, 1300, 1625, 1960, 2300	2, 5, 7, 7, 5, 3	analysis/sky/challenge.md:11
+extract:sky	f68r2 (scan 123 middle): stars / labelled / unlabelled / faces	59 / 24 / 35 / 2; one of the 24 debatable at (3602,1467); Zandbergen also gives 24 labels	analysis/sky/README.md:16; analysis/sky/challenge.md:11,45; analysis/sky/moon-faces/q09.html:609,618
+extract:sky	f68r2 (scan 123 middle): stars in the same horizontal bands	3, 10, 11, 15, 12, 8	analysis/sky/challenge.md:11
+extract:sky	f68r3 (scan 123 right): large stars per sector clockwise from NW	1, 16, 2, 18, 3, 14, 4, 11 (NW, N, NE, E, SE, S, SW, W)	analysis/sky/challenge.md:14-27; analysis/sky/aldebaran-medieval/report.md:59
+extract:sky	f68r3 (scan 123 right): totals	dense 59 (29 + 30 by opposite pairs), sparse 10, large 69; 70 with the small group as one, 76 with its members	analysis/sky/challenge.md:14-31; analysis/sky/challenge/centres.csv
+extract:sky	f68r3 (scan 123 right): stars in the compact group	7 (recount, reader B, both Aldebaran-study readers, Zandbergen) against 6 certain and a possible 7th (reader A)	analysis/sky/challenge.md:27; analysis/reproductive-tests/04-astronomy/report.md:15; analysis/sky/aldebaran-medieval/report.md:23; analysis/sky/moon-faces/q09.html:695
+extract:sky	f68r3 (scan 123 right): spokes / segments / labels	8 / 8 / 12, namely 10 single stars, 1 small group, 1 connecting line	analysis/sky/moon-faces/q09.html:694-717
+extract:sky	f68v3 (scan 124 left): spiral bands / central divisions / labels	8 / 3 / 2 labels and one three-line text (Zandbergen)	analysis/sky/moon-faces/q09.html:800-830
+extract:sky	f68v2 (scan 124 middle): dense sectors clockwise from top / single stars	9, 8, 9, 9 = 35 / 4	analysis/sky/README.md:30; analysis/sky/reverse.csv
+extract:sky	f68v2 (scan 124 middle): centre points / segments / radial inscriptions	8 / 8 / 12, being 8 on boundaries and 4 with a star	analysis/sky/moon-faces/q09.html:904-927; analysis/bouchard-overlap/originals/research/2026-12-14-rose-des-vents/RAPPORT.md:3
+extract:sky	f68v1 (scan 124 right): outer segments / radial texts / circular texts	16 / 8 / 2 (Zandbergen)	analysis/sky/moon-faces/q09.html:990-1010
+extract:sky	f69r (scan 125): hub points / blue spokes / green spokes / radial lines / outer text segments / signs between hub arms	6 / 8 in 4 pairs / 4 / 22 / 16 / 6 (Zandbergen); project also has 4 blue pairs and 4 single green, 12 broad spokes	analysis/sky/scan-126/q10.html:118-144; analysis/grounding/bull-test/month.md:13
+extract:sky	f69v (scan 126 left): radial inscriptions / circular texts	28 / 3; three of the 28 are identical	analysis/sky/scan-126/q10.html:209-226; analysis/bouchard-overlap/originals/research/2026-11-17-f69v-mansions/RAPPORT.md:3-5
+extract:sky	f70r1 (scan 126 middle): hub points / convex shapes / outer radial lines / inner radial words	6 / 9 / 9 / 6 (Zandbergen)	analysis/sky/scan-126/q10.html:307-332
+extract:sky	f70r2 (scan 126 right): star points / rays	8 blue points / 8 rays round one face	analysis/sky/scan-126/q10.html:405-407
+extract:sky	f70v2 Pisces (scan 127): figures / labels / central stars / rings	29 / 30 with the 30th by a central star / 2 / 2	analysis/sky/scan-126/q10.html:498-519; analysis/grounding/centres/README.md:17
+extract:sky	f70v1 dark Aries (scan 128): figures / labels	5 + 10 = 15 / 15	analysis/grounding/centres/layout.md:28; analysis/sky/scan-126/q10.html:601-612
+extract:sky	f71r pale Aries (scan 129): figures	5 + 10 = 15	analysis/grounding/centres/layout.md:28; analysis/grounding/zodiac130/sources/q11.html:322
+extract:sky	f71v pale Taurus (scan 130): figures	5 + 10 = 15, a star by each	analysis/grounding/zodiac130/README.md:13; analysis/grounding/zodiac130/figures-a.md:14
+extract:sky	f72r1 red Taurus (scan 130): figures	5 + 10 = 15; one inner star connection incomplete	analysis/grounding/zodiac130/README.md:14; analysis/grounding/zodiac130/figures-a.md:15
+extract:sky	f72r2 Gemini (scan 130): figures / labels / figures without a clear star	9 + 16 + 5 = 30 (25 in the rings) / 29 / 1 near (5833,1852)	analysis/grounding/zodiac130/README.md:15,18; analysis/grounding/zodiac130/sources/q11.html:618-662
+extract:sky	f72r3 Cancer (scan 130): figures	7 + 11 + 12 = 30; project readers could not trace a star for every figure, Zandbergen says all 30 hold one	analysis/grounding/zodiac130/README.md:16,18; analysis/grounding/zodiac130/sources/q11.html:710-711
+extract:sky	scan 130 overall: figure positions / with writing	90 / 89	analysis/grounding/zodiac130/README.md:30
+extract:sky	f72v3 Leo (scan 131): figures / labels	30 / 30 (Zandbergen); the project index has 31 candidate inscriptions, stated not to establish 31 people	analysis/grounding/zodiac130/sources/q11.html:810-826; analysis/grounding/lunar-actions/label_test.md
+extract:sky	f72v2 Virgo (scan 131): figures / labels	30 / 30 (Zandbergen); END and Bouchard list one figure without a visible star	analysis/grounding/zodiac130/sources/q11.html:905-916; analysis/bouchard-overlap/originals/research/2026-12-14-cinq-figures/RAPPORT.md:23-33
+extract:sky	f72v1 Libra (scan 132): figures / labels	30 / 30 (Zandbergen)	analysis/grounding/zodiac130/sources/q11.html:998-1014
+extract:sky	f73r Scorpio (scan 133): surrounding figures	4 above + 16 outer + 10 inner = 30; 26 if only the rings are counted; stars include one extra central star	analysis/dictionary/09-structures/rings/report.md:34,42; analysis/reproductive-tests/04-astronomy/timing/report.md:35; analysis/grounding/dial/README.md:39
+extract:sky	f73v Sagittarius (scan 134): surrounding figures	4 above + 16 outer + 10 inner = 30; 31 bodies with the central archer; 26 if only the rings are counted	analysis/dictionary/09-structures/rings/report.md:34,42; analysis/grounding/dial/README.md:39
+extract:sky	all zodiac pages: wheels / signs present / ring bands / indexed groups	12 / 10 / 36 / 998, of which 883 fully assigned	analysis/grounding/lunar-actions/README.md:24
+extract:sky	all zodiac pages: figure labels used in the label test	299 candidates, 230 classified, 192 distinct, 69 unresolved	analysis/grounding/lunar-actions/label_test.md:9; analysis/grounding/lunar-actions/README.md:56
+extract:sky	zodiac figures wearing a conspicuous crown	3, one each on Cancer, Leo and Libra (Zandbergen)	analysis/grounding/zodiac130/sources/q11.html:715,815,1003
+extract:sky	f85v-86r foldout (scan 158): circles / circles with star fields / circles without	9 / 7 / 2 (upper left and middle right)	analysis/star-pages/README.md:11; analysis/reproductive-tests/04-astronomy/rosettes/report.md:31
+extract:sky	foldout (scan 158) lower-left oval at (1350,5180), 1150 x 900: stars	24 round one lobed figure	analysis/reproductive-tests/04-astronomy/rosettes/report.md:25
+extract:sky	foldout (scan 158) lower-middle wheel: blue wedges / star fields	7 / 7 (report) against 8 blue wedges (reader B)	analysis/reproductive-tests/04-astronomy/rosettes/report.md:26; analysis/reproductive-tests/04-astronomy/readers/b.md:66
+extract:sky	foldout (scan 158) top-middle wheel: blue wedges / isolated runs	13 / 10 (reader B); 8 isolated runs on the lower wheel	analysis/reproductive-tests/04-astronomy/readers/b.md:66
+extract:sky	foldout (scan 158) centre: tower-like forms	6	analysis/reproductive-tests/04-astronomy/rosettes/report.md:11,33
+extract:sky	foldout (scan 158) tube mouths between upper left and centre	5, four around a fifth	analysis/reproductive-tests/04-astronomy/rosettes/report.md:33
+extract:sky	foldout (scan 158) second building: spires	3	analysis/foldout-buildings/README.md:3
+extract:sky	f85r2 (scan 156 left): figures around the face / text groups	4 / 4	analysis/bouchard-overlap/originals/research/2026-12-14-roue-des-qualites/RAPPORT.md:3,11
+extract:sky	f86v3 (scan 157 right): sectors	4	analysis/bouchard-overlap/originals/research/2026-12-14-roue-des-qualites/RAPPORT.md:3,11
+extract:sky	margin stars f103r-f108v by face (scans 183-194)	103r 19, 103v 14, 104r 13, 104v 13, 105r 10, 105v 10, 106r 16 (15 if a compound star is one), 106v 14, 107r 15, 107v 15, 108r 16, 108v 16 = 171	analysis/star-pages/readers/end.md:13-26; analysis/blocks/README.md:24
+extract:sky	margin stars f111r-f116r by face (scans 195-205)	111r 17, 111v 19, 112r 12, 112v 13, 113r 16, 113v 15, 114r 13, 114v 12, 115r 13, 115v 13, 116r 10 = 153	analysis/star-pages/readers/end.md:27-37
+extract:sky	margin stars f103r-f116r total	324 on 23 faces; 128 on the nine later test faces (without f114v and f115r)	analysis/star-pages/readers/end.md:13-37; analysis/blocks/README.md:24,27
+extract:sky	f103r (scan 183): red stars and their ranks	7 of 19, at 1, 4, 6, 9, 12, 14, 17	analysis/bouchard-overlap/originals/research/2026-12-14-rouge-et-lune/RAPPORT.md:11-22
+extract:sky	colour alternation of neighbouring margin stars on nine later faces	119 of 119 pairs switch	analysis/blocks/README.md:63
+extract:sky	f75v: standing figures / two-line inscriptions	10 / 10	analysis/bouchard-overlap/originals/research/2026-12-15-dix-figures/RAPPORT.md:3
+extract:sky	f49v (scan 98): margin digits	1 to 5 beside rows 2 to 6	analysis/bouchard-overlap/originals/research/2026-11-18-nombres-et-reperes/marge/README.md:3; analysis/sky/README.md:32
+extract:sky	whole manuscript: scans with distinct drawn stars / survey items	41 / 55	analysis/star-pages/README.md:11
+extract:sky	comparison, Getty MS 72 f.22v lunar-mansion wheel: dots at stations 2, 3, 4, 5	2, 7, 18, 2	analysis/sky/aldebaran-medieval/report.md:31,37
+extract:sky	comparison, dated entries in the pseudo-Ptolemy weather calendar	49 in Madrid 10053 or 52 in the edited calendar	analysis/sky/aldebaran-medieval/calendar/report.md:22
+extract:sky	comparison, gestation lengths in the Valens example and rate of change	258, 273 and 288 days; about 109 minutes per degree, so at most three whole-day changes over 30 steps	analysis/dictionary/09-structures/rings/report.md:46; analysis/reproductive-tests/04-astronomy/timing/predictions.md:8
+extract:names	Entries in the herbal index and collections covered	4,659 entries in 53 collections; 4,576 with a recorded name	analysis/herbal-index/README.md ('What was counted'); analysis/herbal-index/plants.tsv
+extract:names	Spelling keys linking a historical spelling to a modern name	935	analysis/herbal-index/names/keys.tsv
+extract:names	Distinct working names; additions by confidence	71 names, 68 additions, 6 high and 62 moderate; 86 of 372 drawings assigned, 286 open	PLANTS.md:3-13
+extract:names	Repeated or broader identifications counted separately	13 drawings in addition to F203 and F204	PLANTS.md:104
+extract:names	Rows with a modern taxon, by book (rows with taxon / rows)	Vienna Dioscorides 400/404; Naples 365/410; Morgan M.652 441/453; Marciana 203/442; Cotton 159/185; Auslasser 83/83; Morgan M.873 71/459 (381 with an English gloss); Clm 28531 59/59; Carrara 58/59; Egerton 747 29/34	analysis/herbal-index/plants.tsv (counted by script)
+extract:names	Books in the index with names but no taxa at all	Rome 505 rows; Wellcome 626 410; Belluno 292; Wellcome 336 203; Florence 176; Pavia 160; Tacuinum 104	analysis/herbal-index/plants.tsv (counted by script)
+extract:names	Lunaria rows, and how many have a taxon	13 rows, 1 with a taxon (marciana-0271)	analysis/herbal-index/plants.tsv
+extract:names	Greek headings whose genus differs between the Vienna, Naples and Morgan M.652 witnesses	81 by string comparison (synonyms not merged, so an upper figure)	analysis/herbal-index/plants.tsv (script scan)
+extract:names	Marciana pictures covered by the 19th-century Elenchus of species	first 213 pictures only	analysis/herbal-index/inputs/marciana/README.md and elenchus.txt
+extract:names	Priority names with no spelling key	lunaria, palma christi (deliberate), dragontea or serpentaria, persicaria, pimpinella, secacul, cardo ortulano, centaurea maior, herba paralisis, consolida media, consolida minor	analysis/herbal-index/names/keys.tsv; analysis/herbal-index/names/README.md:14
+extract:corrections	Medieval drawings with a usable answer key (Sloane 4016 / Auslasser Clm 5905)	20 of 42 (5 of 10 / 15 of 32)	analysis/medieval-plant-calibration/README.md:13, :17
+extract:corrections	CALIBRATION, unaided first answer matches the labelled genus, readers 1 and 2	Sloane 4 and 3 of 5; Auslasser 15 and 15 of 15	analysis/medieval-plant-calibration/README.md:19
+extract:corrections	CALIBRATION, target ranked first by mean score when offered among three	Sloane 3/5; Auslasser 14/15	analysis/medieval-plant-calibration/README.md:22
+extract:corrections	CALIBRATION, wrong winner scoring 80 or more with the target supplied	1/5 and 1/15	analysis/medieval-plant-calibration/README.md:23
+extract:corrections	CALIBRATION, wrong winner scoring 80 or more with the target absent	3/5 and 7/15 (five of the seven led by at least ten points)	analysis/medieval-plant-calibration/README.md:5, :24
+extract:corrections	CALIBRATION, base alone versus rest of plant alone picks the intended group (11 Auslasser drawings with a visible base)	6 versus 10	analysis/medieval-plant-calibration/README.md:58
+extract:corrections	CALIBRATION, intended group uniquely first by trait	habit 11/15, leaf 10/15, flower or fruit 11/14, colour 7/15, root or base 4/11	analysis/medieval-plant-calibration/README.md:50-54
+extract:corrections	Large-drawing atlas leads by score band	below 40: 1; 40-59: 89; 60-79: 42; 80-100: 2	analysis/medieval-plant-calibration/README.md:37-40
+extract:corrections	CALIBRATION, Morgan M.652, both readers chose the catalogue genus when offered	6 of 24	analysis/medieval-plant-calibration-independent/README.md:15
+extract:corrections	CALIBRATION, Morgan M.652, both readers chose the same wrong genus	2 with the genus offered, 6 with it withheld	analysis/medieval-plant-calibration-independent/README.md:16
+extract:corrections	CALIBRATION, Morgan M.652, both declined	13 offered, 16 withheld	analysis/medieval-plant-calibration-independent/README.md:17
+extract:corrections	CALIBRATION, Morgan M.652, agreed names that were correct	6 of 14; all 14 also met score 80 and lead 10	analysis/medieval-plant-calibration-independent/README.md:21
+extract:corrections	CALIBRATION, Morgan M.652, unaided first names correct	5 and 6 of 24	analysis/medieval-plant-calibration-independent/README.md:25
+extract:corrections	CALIBRATION, Morgan M.652, highest mean correct / wrong / tied	11 / 12 / 1 offered; 0 / 23 / 1 withheld	analysis/medieval-plant-calibration-independent/README.md:19
+extract:corrections	CALIBRATION, Morgan M.652, key uniquely first by foliage / by root	10 of 24 / 3 of 21 (root put a rival ahead on 10)	analysis/medieval-plant-calibration-independent/README.md:45-46
+extract:corrections	CALIBRATION, Morgan images where both Greek readers recovered the main name	20 of 24	analysis/medieval-plant-calibration-independent/README.md:23
+extract:corrections	CALIBRATION, the labelled aconite of Morgan 5r when Aconitum was offered	0 of 2 chose it; mean 46.5; unaided guesses Brassica and Sinapis	analysis/medieval-plant-calibration-independent/README.md:76
+extract:corrections	Bouchard masked f88 test, agreed plant names	1 of 22 fragments (Hydrocotyle, low confidence); both readers named labelled wormwood as Cichorium	analysis/decipherment-review/03-plants/bouchard/notes.md:9
+extract:corrections	Bystroushaak automatic label attachment on tagged controls	failed all four	analysis/decipherment-review/03-plants/bystroushaak/notes.md:28
+extract:corrections	Blind root-versus-writing comparison	26 comparisons: 10 agree, 8 disagree, 8 tie; one-sided fraction 0.496; reader sensitivity uncalibrated	analysis/blind-similarity/README.md:21-23, :50
+extract:corrections	Repeatability of four-picture pair choice, two readers on 16 fragments	same alternative 11 times	analysis/visualize-roots/README.md:100
+extract:corrections	Working plant names in the current list	71 names on 86 of 372 drawings; 286 open; 6 additions high, 62 moderate	PLANTS.md:3-13
+extract:corrections	Plants in use for reading tests	3 names covering 5 drawings	HANDOFF.md:9; analysis/herbal-index/README.md:5
+extract:corrections	Atlas first choices changed by the historical revision	83 (44 large drawings, 39 fragments)	handoff/01-plants-and-geography.md:15
+extract:corrections	Assigned drawings whose current name differs from the revised atlas first choice	at least 26, including f3r and f37v	derived by comparing PLANTS.md with Historical plant matches.csv
+extract:corrections	External plant proposals recorded	933 records (not votes)	analysis/herbal-index/README.md:17; analysis/herbal-index/proposals/README.md:3
+extract:corrections	Fresh gallery search, small drawings to large pages	91 pairs supported in both directions; 44 small drawings and nine large views with no lead	analysis/root-to-page/report.md:54
+extract:corrections	Vessels	45 depictions on 12 scans: 32 on scans 161-164 and 175-178, 13 on 179-182	analysis/vessel-comparison/canisters.md:43; analysis/shelf-study/vessels.md:15; analysis/shelf-study/vessels-late.md:3
+extract:corrections	Vessels with internal writing	16 drawings, 19 candidate lines; 14 of 14 decorated single cylinders, 0 of 9 plain tubes	analysis/session-review/vessels.md:7, :9
+extract:corrections	Historical lists fully matched by a vessel's pictured plants	0 of 287 eligible lists; 0 of 44 two-plant lists for V38	analysis/session-review/vessels.md:17, :29
+extract:corrections	Shuffles giving at least one two-plant inclusion like V38	6,620 of 20,000	analysis/session-review/vessels.md:18
+extract:corrections	Zodiac figures	Taurus 15+15, Gemini 9+16+5, Cancer 7+11+12; Pisces 29 and Leo 31 candidate inscriptions	analysis/session-review/body-and-sky.md:22
+extract:corrections	f68r star fields	29 and 59; opposing sectors of the third wheel 29 and 30	analysis/session-review/body-and-sky.md:37
+extract:corrections	Native range overlap of 105 mapped herbal leads	France 91, Italy 90, northwestern Balkans 88	handoff/01-plants-and-geography.md:27
+extract:corrections	Surviving and missing leaves	102 leaves; six gaps totalling 14 numbered leaves	analysis/session-review/book-and-place.md:8
+extract:corrections	Parchment date	1404-1438 at 95.4 percent, four samples combined	analysis/session-review/book-and-place.md:7
+extract:passages	Historical ingredient-list records assembled	392 (287 closed with two or more botanicals, 74 with one, 26 with none, 5 excluded)	analysis/recipe-parallels/README.md:45-46
+extract:passages	Lists that fit any complete vessel group	0 of 287	analysis/recipe-parallels/README.md:49
+extract:passages	Small drawings counted beside vessels	238 (237 in the first count; 227 with 44 vessels in the first grouping)	analysis/recipe-parallels/README.md:39
+extract:passages	Drawings with an atlas name / assigned to groups	136 of 238 named, 130 assigned	analysis/recipe-reverse/README.md:26-28
+extract:passages	Groups covered by pooled lists / by one list	3 of 40 / 1 of 40	analysis/recipe-reverse/README.md:26-28
+extract:passages	Random relabellings reaching the pooled and single-list results	18,277 and 6,620 of 20,000	analysis/recipe-reverse/control/README.md:11-13
+extract:passages	Two-botanical historical lists compared with two-drawing groups	44, none match	analysis/recipe-reverse/v38/controls/README.md:31
+extract:passages	Five-root drawing comparisons	175 comparisons, 0 distinctive; reader A 59 partial, reader B 60, 48 shared, 71 agreed conflicts	analysis/recipe-reverse/scoring/README.md:15
+extract:passages	Successive recipe pairs checked	49, 3 possible	analysis/reproductive-tests/05-recipes/report.md:7
+extract:passages	Vervain rows among 392 lists	7 rows from 5 passages	analysis/rescan/f3r/README.md:68
+extract:passages	Trotula paragraphs naming henbane or nightshade	9 (48, 66, 70, 155, 218, 219, 223, 230, 252), only 66 with both	analysis/recipe-reverse/v38/controls/green/README.md:3-19
+extract:passages	Potio Sancti Pauli ingredients	78 total, 62 botanical	analysis/recipe-reverse/README.md:34
+extract:passages	Populeon	12 plants, 14 inputs with pork fat and wine	analysis/recipe-reverse/v38/properties/black-nightshade.md:20-28
+extract:passages	Rome MS 459 oil pages	14 vessels or implements (6 on f.183v, 8 on f.184r) above 14 initials O	analysis/recipe-reverse/rome-visual/README.md:7-22
+extract:passages	People per zodiac wheel	Fish 29 (31 stars), Rams 15+15, Bulls 15+15, Pair 5+16+9, Crab 12+11+7, Lion 17/18+12, Maiden 18+12, Scales 20+10, Scorpion 4+16+10, Archer 4+16+10	analysis/shelf-study/hours/README.md:32
+extract:passages	Freestanding vessels in MS 408	45 (32 on scans 161-164 and 175-178, 13 on scans 179-182)	analysis/shelf-study/vessels.md and vessels-late.md
+extract:passages	Inscriptions inside vessels 19-26	8	analysis/shelf-study/vessels.md:3
+extract:passages	Lines on vessels 36-43	11 lines on 8 vessels	analysis/shelf-study/vessels-late.md:3
+extract:passages	Canister gallery	40 comparisons covering 22 of 45 drawings; both readers chose the proposed vessel in 13 of 40	analysis/canister-parallels/README.md:55-57
+extract:passages	Medieval reference pilot	10 manuscripts, 6 languages, 37 pages, 62 passages, 517 line rows	analysis/medieval-reference/README.md
+extract:passages	Shelf study	15 collections, 2,854 views, 779 evidence rows	analysis/shelf-study/README.md; analysis/shelf-study/evidence.tsv
+extract:passages	Herbal image pairs screened	1,061,688; shuffles 177 of 499 and 387 of 499 reach the best runs	analysis/shelf-study/matrix/README.md
+extract:passages	Sterility bath timing test	0 of 17 reserved cases	analysis/shelf-study/timing/README.md:5-10
+gaps:drawings	Claims already in the extracted list (L 237, V 229, P 212, D 201, R 162, N 157, S 152, K 107)	1457	analysis/claim-review/history/extracted.tsv
+gaps:drawings	Large drawings (H) with no P claim in the extracted list	65 of 134	comparison of extracted.tsv with analysis/herbal-index/drawings.tsv
+gaps:drawings	Small drawings (F) with no P claim in the extracted list	191	comparison of extracted.tsv with analysis/herbal-index/drawings.tsv
+gaps:drawings	Earlier plant proposals in the register; tied to an exact drawing; folio level; unplaced	933; 861; 68; 4	analysis/herbal-index/proposals/proposals.tsv; analysis/herbal-index/proposals/README.md
+gaps:drawings	Largest proposers in the register: Petersen, Ethel Voynich, Edith Sherwood, 'Sherwood'	196, 195, 130, 78	analysis/herbal-index/proposals/proposals.tsv
+gaps:drawings	Proposals per drawing in the reproductive test ledger; distinct taxon strings	892; 351	analysis/reproductive-tests/01-plants/methods.md:12
+gaps:drawings	Small-to-large pairs supported in both directions; small drawings covered; large views covered	91; 67; 64	analysis/root-to-page/report.md#What was searched
+gaps:drawings	Pairs with one positive direction only	349	analysis/root-to-page/report.md#What was searched
+gaps:drawings	Small drawings and large views with no fresh A/B lead	44 and 9	analysis/root-to-page/report.md#What was searched
+gaps:drawings	Shortlisted pairs (same part, at least one A); how many repeat the older single choice	18; 11	analysis/root-to-page/report.md#What was searched
+gaps:drawings	Published page proposals for small drawings; small drawings covered	35; 34	analysis/root-to-page/report.md#What was searched
+gaps:drawings	Rows of comparisons.csv by level and how many pairs were missing from the extracted list: both, short, prior, one, foil	73/55, 18/5, 126/119, 349/335, 169/167	analysis/root-to-page/comparisons.csv checked against extracted.tsv
+gaps:drawings	Repeated-plant pairs in Bouchard's test that met all placement and picture criteria	1 of 9 (F094 with f96v)	analysis/bouchard-overlap/originals/research/2026-11-17-plantes-repetees/RAPPORT.md:3
+gaps:drawings	thisisntjon catalogue rows; pairs; rated same; rated plausible	127; 39; 7; 22	analysis/decipherment-review/03-plants/jon/notes.md:11-27
+gaps:drawings	Vessel labels; readable; judged uncertainly attached	40; 36; 19	analysis/bouchard-overlap/originals/research/2026-12-12-recipients-fin-r/RAPPORT.md:5,11
+gaps:drawings	Herbal views with two votes for subdivided leaves; simpler leaves; no verdict	2; 98; 20 of 120	analysis/bouchard-overlap/originals/research/2026-12-15-feuilles-et-ombelles/RAPPORT.md:26
+gaps:drawings	Candidate small-drawing locations beside vessels; on scans 175-182; after removing the plant below V3 and the 15 possible continuations	238; 172; 222	analysis/recipe-parallels/reader-b/README.md:13
+gaps:drawings	Drawings per row on f99r and on f99v	12, 7, 7, 1 and 8, 6, 5, 1	analysis/recipe-parallels/reader-b/README.md:3
+gaps:drawings	Row counts for V30, V31, V32 on f101r and the alternative	10, 10, 9 or 20, 0, 9	analysis/recipe-parallels/reader-b/README.md:17
+gaps:uses	Surviving leaves, lost numbered leaves and gatherings	102 leaves; 14 numbered leaves (28 sides) lost in six gaps; 18 gatherings; 213 photographs	analysis/session-review/book-and-place.md:8
+gaps:uses	Zodiac figures by ring	Taurus 15+15; Gemini 9+16+5; Cancer 7+11+12	analysis/session-review/body-and-sky.md:22
+gaps:uses	Candidate zodiac inscriptions	Pisces 29; Leo 31	analysis/session-review/body-and-sky.md:22
+gaps:uses	Visible margin stars on the star pages	324	analysis/star-pages/README.md:21
+gaps:uses	Margin stars per page, f103r-f108v	103r 19, 103v 14, 104r 13, 104v 13, 105r 10, 105v 10, 106r 16, 106v 14, 107r 15, 107v 15, 108r 16, 108v 16	analysis/star-pages/README.md:61-80
+gaps:uses	Margin stars per page, f111r-f114v	111r 17, 111v 19, 112r 12, 112v 13, 113r 16, 113v 15, 114r 13, 114v 12	analysis/star-pages/README.md:61-80
+gaps:uses	Star fields of the f68r wheels	left 29 labelled; middle 59 with 24 labelled; right 18+11 and 16+14, together 59	analysis/sky/README.md:16,26,30
+gaps:uses	f68v2 star groups	9, 8, 9, 9	analysis/sky/README.md:16,26,30
+gaps:uses	f66r margin columns	15 words and 34 single characters	analysis/f57-mount/q8.html:771
+gaps:uses	f57v second ring	17 signs repeated four times	analysis/f57-mount/q8.html:260
+gaps:uses	Endura episodes in the Cathar source survey	36 episodes, 20 of which use the word	analysis/pinkosand/history/README.md:10
+gaps:uses	Starred paragraphs supposed originally present	about 365	analysis/decipherment-review/01-attempts/early/dimperio.pdf#page=27 (garbled OCR, check the page)

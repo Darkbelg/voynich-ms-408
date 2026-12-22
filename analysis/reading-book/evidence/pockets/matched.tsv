@@ -1,0 +1,33 @@
+sample	test	comparison	groups	selected	other	delta
+dev	before	G3 vs other	112	205	2586	0.01361
+dev	leftwide	G3 vs other	112	205	2586	0.01361
+dev	rightwide	G3 vs other	112	205	2586	-0.53527
+dev	before	G3 vs G4,6,7	52	196	89	0.01433
+dev	leftwide	G3 vs G4,6,7	52	196	89	0.00462
+dev	rightwide	G3 vs G4,6,7	52	196	89	-0.15293
+dev	before	G64 vs other	82	242	610	-0.21115
+dev	leftwide	G64 vs other	82	242	610	-0.25726
+dev	rightwide	G64 vs other	82	242	610	0.10345
+dev	cup	G64 vs other	76	214	506	-0.04874
+dev	before	G64 vs other by cup	99	207	405	-0.22687
+dev	leftwide	G64 vs other by cup	99	207	405	-0.26034
+dev	rightwide	G64 vs other by cup	99	207	405	0.10323
+dev	before	G87 before G64	191	381	1461	0.00068
+dev	leftwide	G87 before G64	191	381	1461	0.00068
+dev	rightwide	G87 before G64	191	381	1461	0.00232
+reserve	before	G3 vs other	24	38	520	0.05106
+reserve	leftwide	G3 vs other	24	38	520	0.05106
+reserve	rightwide	G3 vs other	24	38	520	-0.48127
+reserve	before	G3 vs G4,6,7	10	36	18	0.07818
+reserve	leftwide	G3 vs G4,6,7	10	36	18	0.07818
+reserve	rightwide	G3 vs G4,6,7	10	36	18	-0.02867
+reserve	before	G64 vs other	15	44	97	-0.17949
+reserve	leftwide	G64 vs other	15	44	97	-0.20221
+reserve	rightwide	G64 vs other	15	44	97	0.08701
+reserve	cup	G64 vs other	15	41	83	0.02726
+reserve	before	G64 vs other by cup	22	37	77	-0.15717
+reserve	leftwide	G64 vs other by cup	22	37	77	-0.19391
+reserve	rightwide	G64 vs other by cup	22	37	77	0.06255
+reserve	before	G87 before G64	36	99	229	0.01309
+reserve	leftwide	G87 before G64	36	99	229	0.01309
+reserve	rightwide	G87 before G64	36	99	229	-0.01272

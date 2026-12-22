@@ -1,0 +1,13 @@
+Single starts by row and tail ink count Counter({('line', '1'): 1298, ('ring', '1'): 71, ('turned', '1'): 38, ('label', '1'): 14, ('line', '4'): 5})
+Repeated starts by row and tail ink count Counter({('line', '1 1'): 29})
+Tentative single, double 1 0
+Windows by row and eligibility Counter({('line', 1): 221, ('line', 0): 12, ('ring', 0): 10, ('turned', 0): 6, ('label', 0): 1})
+Expanded unique centres 29
+adjacent 27 median larger flank 6 median absolute difference 4
+near (1 to 4 sites) 31 median larger flank 2 median absolute difference 3
+Covered repeats 6 median difference in larger flank -0.5
+any separated 150 median larger flank 0.0 median absolute difference 3.0
+Covered repeats 16 median difference in larger flank -1.0
+Same-segment repeats, panels, scans 27 24 23
+Donors removed through overlap 5
+Pairing observed, expected, fixed observed, upper tail under exchangeability 27 26.983 10 0.59162

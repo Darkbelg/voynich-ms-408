@@ -1,0 +1,239 @@
+drawing	column	code	statement	source
+F006	root	y	“just above the thick twisted roots” / “above thick, crossing red roots”	PLANTS.md:90 ; analysis/herbal-index/voynich.tsv:141
+F006	stem	?	“branching spray”	analysis/herbal-index/voynich.tsv:141
+F006	leaf	y	“One leaf splits into three distinct little fans”	PLANTS.md:90
+F006	flower	n	“with no flower for confirmation”	PLANTS.md:90
+F006	show	whole	“Small rounded lobes on a branching spray above thick, crossing red roots.”	analysis/herbal-index/voynich.tsv:141
+F006	rootform	?	“the root forks much higher than expected” / “Long reddish roots fan out then cross and loop among each other” / “Long tapering strands crossing repeatedly”	Historical plant matches.csv:385 ; analysis/plant-label-index/visual_a.tsv:7 ; analysis/root-to-page/comparisons.csv:566
+F006	join	?	“X191 has angular crossing roots, drawn obliquely without a flat crown”	analysis/visualize-roots/across/records/visual-c.md:19
+F006	habit	?	“on a branching spray”	analysis/herbal-index/voynich.tsv:141
+F006	branch	?	“on a branching spray” / “has different divisions along the rib”	analysis/herbal-index/voynich.tsv:141 ; PLANTS.md:90
+F006	divide	?	“One leaf splits into three distinct little fans, each with three rounded ends” / “It is the repeated three-way division that tips my decision” / “Deep rounded cuts favour celandine. Separate sets of three leaflets would support columbine” / “lacks the plant’s larger terminal leaf divisions”	PLANTS.md:90 ; PLANTS.md:90 ; analysis/herbal-index/voynich.tsv:141 ; Historical plant matches.csv:384
+F006	outline	wedge	“three distinct little fans” / “The small fan-like leaflets fit”	PLANTS.md:90 ; Historical plant matches.csv:385
+F006	margin	scallop	“each with three rounded ends” / “Green fingers subdivided into smaller rounded lobes” / “Small rounded lobes”	PLANTS.md:90 ; analysis/root-to-page/comparisons.csv:565 ; analysis/herbal-index/voynich.tsv:141
+F006	pos	x	“with no flower for confirmation”	PLANTS.md:90
+F006	count	x	“with no flower for confirmation”	PLANTS.md:90
+F006	form	x	“with no flower for confirmation”	PLANTS.md:90
+F006	petals	x	“with no flower for confirmation”	PLANTS.md:90
+F006	under	x	“with no flower for confirmation”	PLANTS.md:90
+F006	crootleaf	red/green/x/?	“crossing red roots” / “Long reddish roots” / “Green fingers ... interwoven orange roots”	analysis/herbal-index/voynich.tsv:141 ; analysis/plant-label-index/visual_a.tsv:7 ; analysis/root-to-page/comparisons.csv:565
+F006	special	roots twist and cross, leaving loops	“thick twisted roots” / “cross and loop among each other” / “crossing repeatedly to leave elongated openings”	PLANTS.md:90 ; analysis/plant-label-index/visual_a.tsv:7 ; analysis/root-to-page/comparisons.csv:566
+F006	special	height at which the root forks	“the root forks much higher than expected”	Historical plant matches.csv:385
+F006	special	root thickness and long pointed ends	“thick, crossing red roots” / “instead of long points”	analysis/herbal-index/voynich.tsv:141 ; analysis/root-to-page/comparisons.csv:565
+F006	special	leaf position above the roots	“Look at the upper right, just above the thick twisted roots”	PLANTS.md:90
+F006	special	blade size small	“Small rounded lobes”	analysis/herbal-index/voynich.tsv:141
+F016	root	y	“The thick root forks low into two long tapering arms”	PLANTS.md:89
+F016	stem	y	“A long bent shoot” / “just left of the ascending stem of 16”	PLANTS.md:89 ; analysis/plant-label-index/ink_a.tsv:17
+F016	leaf	y	“ends in a deeply divided palm”	PLANTS.md:89
+F016	show	whole	“Blunt palmate leaf on a bent stalk above a thick fork”	analysis/herbal-index/voynich.tsv:151
+F016	rootform	fork	“The thick root forks low into two long tapering arms” / “a thick fork dividing into long red tails” / “two long bent arms”	PLANTS.md:89 ; analysis/herbal-index/voynich.tsv:151 ; analysis/root-to-page/comparisons.csv:618
+F016	stems	1	“A long bent shoot”	PLANTS.md:89
+F016	habit	unb	“A long bent shoot ends in a deeply divided palm” / “Y branches repeatedly”	PLANTS.md:89 ; analysis/root-to-page/comparisons.csv:618
+F016	branch	none	“A long bent shoot ends in a deeply divided palm” / “Herbal drawing repeats the form on paired branches”	PLANTS.md:89 ; analysis/plant-label-index/visual_a.tsv:17
+F016	where	?	“A long bent shoot ends in a deeply divided palm”	PLANTS.md:89
+F016	attach	stalk	“Blunt palmate leaf on a bent stalk”	analysis/herbal-index/voynich.tsv:151
+F016	divide	cut	“a deeply divided palm” / “Deep lobes and a strong root fit white bryony better than a shallowly lobed marshmallow leaf” / “the lobes are unusually numerous” / “About nine rounded rays”	PLANTS.md:89 ; analysis/herbal-index/voynich.tsv:151 ; Historical plant matches.csv:404 ; analysis/root-to-page/comparisons.csv:618
+F016	outline	?	“Blunt palmate leaf” / “Black bryony’s heart-shaped blades fit less well”	analysis/herbal-index/voynich.tsv:151 ; PLANTS.md:89
+F016	margin	?	“unlike the multiple toothed leaves”	analysis/reproductive-tests/01-plants/report.md:63
+F016	climb	none	“There is no clear tendril” / “No tendril is visible”	PLANTS.md:89 ; Historical plant matches.csv:404
+F016	crootleaf	red/green/?/?	“long red tails” / “solid green center on pale curved branch”	analysis/herbal-index/voynich.tsv:151 ; analysis/root-to-page/comparisons.csv:618
+F016	special	number of lobes about nine, unusually many	“About nine rounded rays” / “the lobes are unusually numerous”	analysis/root-to-page/comparisons.csv:618 ; Historical plant matches.csv:404
+F016	special	lobe shape: narrow, blunt, unequal fingers	“has more of the narrow fingers” / “Many unequal blunt fingerlike lobes”	PLANTS.md:89 ; analysis/plant-label-index/visual_a.tsv:17
+F016	special	lobes radiate from a solid compact green centre	“radiate from a compact green centre” / “around solid green center”	analysis/plant-label-index/visual_a.tsv:17 ; analysis/root-to-page/comparisons.csv:618
+F016	special	root forks low; arms long, bent, tapering	“forks low into two long tapering arms” / “two long bent arms”	PLANTS.md:89 ; analysis/root-to-page/comparisons.csv:618
+F016	special	root arms run sideways or diagonally	“thick sideways root branches” / “short of the diagonal root of 16”	analysis/root-to-page/comparisons.csv:619 ; analysis/plant-label-index/ink_a.tsv:16
+F016	special	shoot or stalk is long and bent	“A long bent shoot” / “on a bent stalk”	PLANTS.md:89 ; analysis/herbal-index/voynich.tsv:151
+F016	special	foliage sparse, a single leaf	“#16 shows a divided base with sparse foliage” / “Blunt palmate leaf”	analysis/reproductive-tests/01-plants/report.md:63 ; analysis/herbal-index/voynich.tsv:151
+F036	root	y	“A long tapering root crosses the right blade”	PLANTS.md:84
+F036	stem	?	“on arched stems”	analysis/root-to-page/comparisons.csv:624
+F036	leaf	y	“Two long narrow blades”	PLANTS.md:84
+F036	show	whole	“Two long arrow-like leaves with curled basal lobes above an exceptionally long bent root”	analysis/herbal-index/voynich.tsv:171
+F036	rootform	?	“A long tapering root” / “Long sideways curving unbranched root” / “long creeping root” / “Its short tuber is quite unlike this long tapering axis”	PLANTS.md:84 ; analysis/root-to-page/comparisons.csv:625 ; Historical plant matches.csv:444 ; Historical plant matches.csv:445
+F036	stems	?	“Pointed hanging green blades with projections flanking attachment on arched stems”	analysis/root-to-page/comparisons.csv:624
+F036	join	?	“the brown neck”	analysis/plant-label-index/ink_a.tsv:37
+F036	runner	?	“long creeping root” / “The long wandering base”	Historical plant matches.csv:444 ; analysis/herbal-index/voynich.tsv:171
+F036	attach	stalk	“flared backward lobes at the stalk”	PLANTS.md:84
+F036	divide	undiv	“Two long narrow blades each have a pair of flared backward lobes at the stalk”	PLANTS.md:84
+F036	outline	arrow	“Two long narrow blades each have a pair of flared backward lobes at the stalk” / “Two long arrow-like leaves” / “The backward-pointing lobes recall arum”	PLANTS.md:84 ; analysis/herbal-index/voynich.tsv:171 ; Historical plant matches.csv:445
+F036	margin	?	“Herbal projections run down both sides”	analysis/plant-label-index/visual_a.tsv:37
+F036	veins	?	“the centre has a pale stripe”	analysis/plant-label-index/visual_a.tsv:37
+F036	crootleaf	brown/green/?/?	“The long tan strand” / “between the brown neck and green blade” / “Long green blade”	analysis/root-to-page/audit/report.md:32 ; analysis/plant-label-index/ink_a.tsv:37 ; analysis/plant-label-index/visual_a.tsv:37
+F036	special	two leaves only	“Two long narrow blades”	PLANTS.md:84
+F036	special	blade length-to-width ratio (long and narrow)	“Two long narrow blades” / “The narrow blades”	PLANTS.md:84 ; Historical plant matches.csv:444
+F036	special	basal lobes prominent, flared, spreading	“The prominent lobes make the sheep’s sorrel type preferable” / “spreading basal points”	PLANTS.md:84 ; Historical plant matches.csv:444
+F036	special	basal lobes curled, thin, horn-like, in pairs	“curled basal lobes” / “thin curling hornlike projections” / “pairs of curled horns”	analysis/herbal-index/voynich.tsv:171 ; analysis/plant-label-index/visual_a.tsv:37 ; analysis/root-to-page/comparisons.csv:625
+F036	special	root exceptionally long and bent, at the margin	“an exceptionally long bent root at the margin”	analysis/herbal-index/voynich.tsv:171
+F036	special	root unusually thick	“The drawn root is unusually thick”	Historical plant matches.csv:444
+F036	special	root crosses the right blade	“A long tapering root crosses the right blade”	PLANTS.md:84
+F036	special	root continues below the crop beside F045	“the strand continues beside the reddish fingers of #45”	analysis/root-to-page/audit/report.md:32
+F036	special	root unbranched, runs sideways	“Long sideways curving unbranched root”	analysis/root-to-page/comparisons.csv:625
+F036	special	blades hang, pointed	“Pointed hanging green blades”	analysis/root-to-page/comparisons.csv:624
+F042	root	y	“Several adjacent club-shaped roots”	PLANTS.md:100
+F042	stem	y	“A slender branching shoot”	PLANTS.md:100
+F042	leaf	y	“a small, round notched blade”	PLANTS.md:100
+F042	show	whole	“One notched rounded blade and a little heart-shaped base” / “Round blade with notch at stalk above brown root”	analysis/herbal-index/voynich.tsv:176 ; analysis/root-to-page/comparisons.csv:379
+F042	rootform	?	“Several adjacent club-shaped roots meet at one narrow neck” / “The root fingers merge into one body” / “The hand-shaped tuber is close” / “but has a creeping, fibrous rootstock”	PLANTS.md:100 ; Historical plant matches.csv:454 ; Historical plant matches.csv:455 ; PLANTS.md:100
+F042	stems	1	“A slender branching shoot”	PLANTS.md:100
+F042	join	?	“meet at one narrow neck” / “F045 has one solid collar above long tapered roots, unlike F042” / “from a thick shoulder” / “Y crown narrower”	PLANTS.md:100 ; PLANTS.md:349 ; analysis/plant-label-index/visual_a.tsv:42 ; analysis/root-to-page/comparisons.csv:379
+F042	runner	?	“but has a creeping, fibrous rootstock”	PLANTS.md:100
+F042	habit	?	“A slender branching shoot bears a small, round notched blade at the fork”	PLANTS.md:100
+F042	branch	?	“A slender branching shoot”	PLANTS.md:100
+F042	where	stem	“bears a small, round notched blade at the fork”	PLANTS.md:100
+F042	insert	?	“bears a small, round notched blade at the fork”	PLANTS.md:100
+F042	attach	stalk	“Round blade with notch at stalk”	analysis/root-to-page/comparisons.csv:379
+F042	divide	undiv	“One notched rounded blade”	analysis/herbal-index/voynich.tsv:176
+F042	outline	?	“a small, round notched blade” / “Round blade with notch at stalk” / “the blade is far too round”	PLANTS.md:100 ; analysis/root-to-page/comparisons.csv:379 ; Historical plant matches.csv:455
+F042	crootleaf	brown/?/?/?	“brown root”	analysis/root-to-page/comparisons.csv:379
+F042	special	roots club-shaped, separate and adjacent	“Several adjacent club-shaped roots” / “Closely spaced narrow curved prongs”	PLANTS.md:100 ; analysis/plant-label-index/visual_a.tsv:42
+F042	special	each root narrows to a long thread; clubs long	“Each narrows to a long thread” / “where the clubs are much shorter”	PLANTS.md:100 ; PLANTS.md:100
+F042	special	roots straight or curved, sweeping to one side	“several straight tapered points” / “narrow curved prongs sweep to one side” / “several curved claws”	analysis/herbal-index/voynich.tsv:176 ; analysis/plant-label-index/visual_a.tsv:42 ; analysis/root-to-page/comparisons.csv:379
+F042	special	base body heart-shaped, compact	“a little heart-shaped base” / “compact root cluster”	analysis/herbal-index/voynich.tsv:176 ; Historical plant matches.csv:454
+F042	special	single blade	“One notched rounded blade” / “three blades rather than one”	analysis/herbal-index/voynich.tsv:176 ; analysis/root-to-page/comparisons.csv:379
+F042	special	notch in the blade at the stalk	“fits the notch” / “notch at stalk”	PLANTS.md:100 ; analysis/root-to-page/comparisons.csv:379
+F042	special	blade small, sits at the fork	“a small, round notched blade at the fork”	PLANTS.md:100
+F071	root	y	“to two root threads”	PLANTS.md:95
+F071	stem	y	“The cut stem” / “Narrow erect stalk”	PLANTS.md:95 ; analysis/visualize-roots/botanical-index.tsv:5
+F071	flower	n	“missing flower”	PLANTS.md:95
+F071	show	?	“The cut stem continues down through overlapping pale scales to two root threads” / “A stack of fleshy scales suggests a lily bulb”	PLANTS.md:95 ; Historical plant matches.csv:556
+F071	rootform	?	“The unusually elongated bulb” / “Elongate, tapering, with a red central band” / “The jointed, branching outline resembles ginger”	PLANTS.md:95 ; analysis/visualize-roots/botanical-index.tsv:5 ; Historical plant matches.csv:557
+F071	stems	1	“The cut stem” / “Narrow erect stalk”	PLANTS.md:95 ; analysis/visualize-roots/botanical-index.tsv:5
+F071	join	scales	“The cut stem continues down through overlapping pale scales” / “Buds or overlapping sheaths would be stronger evidence”	PLANTS.md:95 ; Historical plant matches.csv:557
+F071	pos	x	“missing flower”	PLANTS.md:95
+F071	count	x	“missing flower”	PLANTS.md:95
+F071	form	x	“missing flower”	PLANTS.md:95
+F071	petals	x	“missing flower”	PLANTS.md:95
+F071	under	x	“missing flower”	PLANTS.md:95
+F071	crootleaf	?	“overlapping pale scales ... on both sides of the red axis” / “Overlapping red and pale scales” / “Brown central spine” / “Rust-coloured broken central streak”	PLANTS.md:95 ; analysis/herbal-index/voynich.tsv:205 ; analysis/plant-label-index/visual_b.tsv:23 ; analysis/vessel-comparison/identification/red.md:16
+F071	special	overlapping scales	“Marciana’s martagon bulb shows the overlap” / “unlike the distinct scales on F071” / “Individual overlapping scales are hard to separate”	PLANTS.md:95 ; PLANTS.md:361 ; Historical plant matches.csv:556
+F071	special	no continuous outer layer	“has a continuous outer layer”	PLANTS.md:95
+F071	special	scales in two ranks on both sides of the axis	“shows the scales on both sides of the red axis” / “two ranks of overlapping, obliquely ascending lobes” / “flanked by successive opposed ribs”	PLANTS.md:95 ; analysis/visualize-roots/botanical-index.tsv:5 ; analysis/plant-label-index/visual_b.tsv:23
+F071	special	scale tips turn up	“has two ranks of scales like F071, but the tips turn down instead of up” / “obliquely ascending lobes”	PLANTS.md:369 ; analysis/visualize-roots/botanical-index.tsv:5
+F071	special	shape of the scale tips (pointed, rounded, blunt disagree)	“The repeated pointed scales” / “lobes with rounded ends” / “#71 has close blunt lobes” / “adjoining blunt panels”	analysis/herbal-index/voynich.tsv:205 ; analysis/visualize-roots/botanical-index.tsv:5 ; analysis/vessel-comparison/rows/roots-a.md:7 ; analysis/root-to-page/comparisons.csv:106
+F071	special	red central axis	“the red axis” / “meet at a reddish midline” / “a ragged red centre”	PLANTS.md:95 ; analysis/root-to-page/comparisons.csv:105 ; analysis/herbal-index/voynich.tsv:205
+F071	special	stem continues through the bulb	“The cut stem continues down through overlapping pale scales”	PLANTS.md:95
+F071	special	bulb unusually long and narrow	“The unusually elongated bulb” / “a surprisingly long, narrow row”	PLANTS.md:95 ; analysis/herbal-index/voynich.tsv:205
+F071	special	two long threads curving lower left	“two root threads” / “tapering into two long tails sweeping left” / “Two slender extensions curve to the lower left”	PLANTS.md:95 ; analysis/herbal-index/voynich.tsv:205 ; analysis/visualize-roots/botanical-index.tsv:5
+F071	special	scales close together, no gaps	“Herbal ribs open outward and leave gaps” / “close blunt lobes”	analysis/plant-label-index/visual_b.tsv:23 ; analysis/vessel-comparison/rows/roots-a.md:7
+F116	root	?	“Unequal basal fork with a filiform left arm” / “#116 offers the blades alone” / “The forked arrow below the left leaves comes from the neighbouring spiral”	analysis/visualize-roots/botanical-index.tsv:50 ; analysis/root-to-page/report.md:43 ; analysis/visualize-roots/across/records/visual-d.md:7
+F116	stem	y	“A long stem coils through a full turn”	PLANTS.md:82
+F116	leaf	y	“The small arrow blades”	PLANTS.md:82
+F116	flower	n	“No flower separates the two bindweeds” / “No open funnel is visible”	PLANTS.md:82 ; Historical plant matches.csv:646
+F116	fruit	n	“Y trails down in two arcs instead of tight spiral and bears red clusters” / “has no terminal sprays” / “red clusters of 94 absent”	analysis/root-to-page/comparisons.csv:412 ; analysis/root-to-page/comparisons.csv:413 ; analysis/root-to-page/comparisons.csv:414
+F116	show	?	“#116 offers the blades alone” / “Unequal basal fork”	analysis/root-to-page/report.md:43 ; analysis/visualize-roots/botanical-index.tsv:50
+F116	rootform	?	“Unequal basal fork with a filiform left arm and a thicker right arm recurved upwards” / “a thin left strand parts from a thicker upturned hook”	analysis/visualize-roots/botanical-index.tsv:50 ; analysis/herbal-index/voynich.tsv:250
+F116	stems	1	“A long stem coils through a full turn” / “Y has upright separate shoots”	PLANTS.md:82 ; analysis/root-to-page/comparisons.csv:416
+F116	habit	wind	“the winding stem” / “Trailing growth”	PLANTS.md:82 ; Historical plant matches.csv:646
+F116	where	stem	“on short curved stalks along a bending stem”	analysis/root-to-page/comparisons.csv:415
+F116	insert	?	“green sagittate blades radiating outwards” / “spreading around a recurving stem”	analysis/visualize-roots/botanical-index.tsv:50 ; analysis/root-to-page/comparisons.csv:413
+F116	attach	stalk	“Short stalks bear green sagittate blades” / “on short curved stalks”	analysis/visualize-roots/botanical-index.tsv:50 ; analysis/root-to-page/comparisons.csv:415
+F116	divide	undiv	“Repeated triangular arrows with recessed base” / “Pointed lobes on a trailing shoot”	analysis/root-to-page/comparisons.csv:412 ; Historical plant matches.csv:647
+F116	outline	arrow	“The small arrow blades have two narrow backward points” / “Several acute arrowheads with basal barbs”	PLANTS.md:82 ; analysis/root-to-page/comparisons.csv:416
+F116	change	same	“repeated even at the inner tip” / “Repeated triangular arrows”	PLANTS.md:82 ; analysis/root-to-page/comparisons.csv:412
+F116	pos	x	“No flower separates the two bindweeds”	PLANTS.md:82
+F116	count	x	“No flower separates the two bindweeds”	PLANTS.md:82
+F116	form	x	“No open funnel is visible”	Historical plant matches.csv:646
+F116	petals	x	“No flower separates the two bindweeds”	PLANTS.md:82
+F116	under	x	“No flower separates the two bindweeds”	PLANTS.md:82
+F116	form2	none	“has no terminal sprays” / “red clusters of 94 absent”	analysis/root-to-page/comparisons.csv:413 ; analysis/root-to-page/comparisons.csv:414
+F116	climb	wind	“A long stem coils through a full turn” / “Ivy usually clings to a support instead of winding around it” / “Clinging rootlets are unclear”	PLANTS.md:82 ; analysis/herbal-index/voynich.tsv:250 ; Historical plant matches.csv:647
+F116	crootleaf	?/green/x/x	“Reddish axis ... green sagittate blades”	analysis/visualize-roots/botanical-index.tsv:50
+F116	special	stem makes one full tight coil	“coils through a full turn” / “has a tighter coil and narrower arrows” / “coiled in a single spiral” / “X curls to a tight spiral”	PLANTS.md:82 ; PLANTS.md:91 ; analysis/visualize-roots/botanical-index.tsv:50 ; analysis/root-to-page/comparisons.csv:413
+F116	special	backward points narrow and sharply separated	“two narrow backward points” / “weaker on the sharply separated basal points” / “deep basal V”	PLANTS.md:82 ; PLANTS.md:82 ; analysis/root-to-page/comparisons.csv:843
+F116	special	a blade at the inner tip, in the centre of the coil	“repeated even at the inner tip” / “One similar blade occupies the centre of the coil” / “one points inward”	PLANTS.md:82 ; analysis/visualize-roots/botanical-index.tsv:50 ; analysis/herbal-index/voynich.tsv:250
+F116	special	blades small, narrow, triangular	“The small arrow blades” / “narrower arrows” / “Short-stalked triangular blades”	PLANTS.md:82 ; PLANTS.md:91 ; analysis/root-to-page/comparisons.csv:417
+F116	special	stem reddish	“Reddish axis” / “a reddish spiral”	analysis/visualize-roots/botanical-index.tsv:50 ; analysis/herbal-index/voynich.tsv:250
+F116	special	unequal basal fork, right arm hooked upwards	“a thicker right arm recurved upwards”	analysis/visualize-roots/botanical-index.tsv:50
+F116	special	right blades cropped	“Several right blades cropped”	analysis/visualize-roots/botanical-index.tsv:50
+F117	root	y	“Follow the main stem down to its own root tuft”	PLANTS.md:83
+F117	stem	y	“the main stem” / “Erect stem”	PLANTS.md:83 ; analysis/visualize-roots/botanical-index.tsv:51
+F117	leaf	y	“Three opposed pairs of pointed blades”	PLANTS.md:83
+F117	flower	n	“A mint remains possible without flowers” / “no clear flower”	PLANTS.md:83 ; analysis/visualize-roots/across/records/visual-d.md:7
+F117	fruit	n	“There is no clear woody twig or fruit cluster”	Historical plant matches.csv:649
+F117	show	whole	“Follow the main stem down to its own root tuft”	PLANTS.md:83
+F117	rootform	tuft	“its own root tuft” / “small splayed roots” / “Pale slender divisions spread in an arch around a shorter reddish central tuft”	PLANTS.md:83 ; analysis/visualize-roots/across/records/visual-d.md:7 ; analysis/visualize-roots/botanical-index.tsv:51
+F117	stems	1	“the main stem” / “Only one axis with three pairs”	PLANTS.md:83 ; analysis/visualize-roots/across/records/reverse-c.md:20
+F117	habit	unb	“Only one axis with three pairs plus a terminal triangle at the edge” / “on a straight axis”	analysis/visualize-roots/across/records/reverse-c.md:20 ; analysis/herbal-index/voynich.tsv:251
+F117	branch	none	“Only one axis” / “attached directly to a single stem” / “would require the leafy branches here to recur at F117. They do not”	analysis/visualize-roots/across/records/reverse-c.md:20 ; analysis/shelf-study/readers/canon-evidence.tsv:14 ; analysis/shelf-study/readers/canon-evidence.tsv:14
+F117	surface	?	“stinging hairs cannot both be established”	Historical plant matches.csv:648
+F117	where	stem	“Erect stem with three opposite pairs” / “Paired serrated lance blades in tiers”	analysis/visualize-roots/botanical-index.tsv:51 ; analysis/herbal-index/voynich.tsv:251
+F117	insert	opp	“Three opposed pairs of pointed blades” / “the clear opposite pairs on F117” / “Opposite pairs and stinging hairs cannot both be established”	PLANTS.md:83 ; PLANTS.md:262 ; Historical plant matches.csv:648
+F117	attach	stalk	“stalked, triangular blades” / “on short curved stalks” / “attached directly to a single stem”	analysis/visualize-roots/botanical-index.tsv:51 ; analysis/visualize-roots/across/records/visual-d.md:7 ; analysis/shelf-study/readers/canon-evidence.tsv:14
+F117	divide	?	“A rowan leaflet series would need a terminal leaflet” / “If they belong to one compound leaf, a terminal leaflet would help rowan” / “simple paired triangular leaves”	PLANTS.md:83 ; analysis/herbal-index/voynich.tsv:251 ; analysis/shelf-study/readers/canon-evidence.tsv:14
+F117	outline	?	“pointed blades” / “Paired serrated lance blades” / “long triangles with flat bases” / “truncate at the base”	PLANTS.md:83 ; analysis/herbal-index/voynich.tsv:251 ; analysis/plant-label-index/visual_c.tsv:24 ; analysis/visualize-roots/botanical-index.tsv:51
+F117	margin	fine	“saw teeth visible on both margins” / “finely dentate along both long margins” / “tiny teeth”	PLANTS.md:83 ; analysis/visualize-roots/botanical-index.tsv:51 ; analysis/herbal-index/voynich.tsv:251
+F117	change	?	“Three opposed tiers of long triangular blades” / “Opposed rows of long triangles”	analysis/herbal-index/voynich.tsv:251 ; analysis/plant-label-index/visual_c.tsv:24
+F117	pos	x	“A mint remains possible without flowers”	PLANTS.md:83
+F117	count	x	“A mint remains possible without flowers”	PLANTS.md:83
+F117	form	x	“no clear flower”	analysis/visualize-roots/across/records/visual-d.md:7
+F117	petals	x	“no clear flower”	analysis/visualize-roots/across/records/visual-d.md:7
+F117	under	x	“no clear flower”	analysis/visualize-roots/across/records/visual-d.md:7
+F117	form2	none	“There is no clear woody twig or fruit cluster”	Historical plant matches.csv:649
+F117	crootleaf	?/green/x/x	“Pale slender divisions ... shorter reddish central tuft” / “X is green, sharply triangular”	analysis/visualize-roots/botanical-index.tsv:51 ; analysis/root-to-page/comparisons.csv:49
+F117	special	exactly three pairs of blades	“Three opposed pairs” / “Three opposite pairs of long triangles” / “Herbal has an extra pair”	PLANTS.md:83 ; analysis/visualize-roots/across/records/visual-d.md:7 ; analysis/plant-label-index/visual_c.tsv:24
+F117	special	spacing of the pairs	“shows similar spacing” / “repeating at close intervals”	PLANTS.md:83 ; analysis/root-to-page/comparisons.csv:51
+F117	special	presence or absence of a terminal blade	“would need a terminal leaflet” / “Short upright green blade above the highest pair” / “A truncated upright shape at the top” / “a terminal triangle at the edge”	PLANTS.md:83 ; analysis/visualize-roots/botanical-index.tsv:51 ; analysis/visualize-roots/across/records/visual-d.md:7 ; analysis/visualize-roots/across/records/reverse-c.md:20
+F117	special	flat, squared blade bases	“flat bases” / “almost straight transverse bases” / “nearly square bases”	analysis/plant-label-index/visual_c.tsv:24 ; analysis/visualize-roots/across/records/visual-d.md:7 ; analysis/visualize-roots/evidence/observations.tsv:11
+F117	special	teeth on both margins	“saw teeth visible on both margins” / “fine teeth on both long sides”	PLANTS.md:83 ; analysis/visualize-roots/across/records/reverse-c.md:20
+F117	special	root tuft separate from the coiled neighbour	“It is separate from the coiled vine beside it”	PLANTS.md:83
+F117	special	reddish centre among pale spreading roots	“fine spreading prongs with a reddish centre”	analysis/herbal-index/voynich.tsv:251
+F117	special	stem straight and upright, not woody	“on a straight axis” / “no clear woody twig”	analysis/herbal-index/voynich.tsv:251 ; Historical plant matches.csv:649
+F133	root	y	“brown root with a row of short arms on the right” / “The stock is shorter than in Vienna”	analysis/root-to-page/comparisons.csv:312 ; PLANTS.md:114
+F133	stem	y	“several long stalks rise together”	PLANTS.md:114
+F133	leaf	y	“a dense cluster of overlapping green blades”	analysis/visualize-roots/botanical-index.tsv:67
+F133	flower	n	“No five-petalled flower or wheel of fruits is visible”	Historical plant matches.csv:681
+F133	fruit	n	“No five-petalled flower or wheel of fruits is visible”	Historical plant matches.csv:681
+F133	show	whole	“Ochre swelling with slender left projections ... Slender ascending stalks bear a dense cluster”	analysis/visualize-roots/botanical-index.tsv:67
+F133	rootform	?	“Ochre swelling with slender left projections, several unequal right spurs and thicker descending divisions” / “The stock is shorter than in Vienna”	analysis/visualize-roots/botanical-index.tsv:67 ; PLANTS.md:114
+F133	stems	?	“several long stalks rise together” / “on a branching stem” / “on parallel shoots”	PLANTS.md:114 ; analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:842
+F133	habit	?	“several long stalks rise together” / “on a branching stem” / “on forked stalks”	PLANTS.md:114 ; analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:312
+F133	branch	?	“on a branching stem” / “Separate rounded fans on fine branches” / “on pale forks”	analysis/herbal-index/voynich.tsv:267 ; Historical plant matches.csv:680 ; analysis/root-to-page/comparisons.csv:315
+F133	where	?	“several long stalks rise together” / “Separate curved fans at successive levels” / “X leaves crowd at the top”	PLANTS.md:114 ; analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:818
+F133	insert	?	“Multiple pairs of green curls” / “do not form tall regular paired rows” / “Some blade attachments hidden”	analysis/root-to-page/comparisons.csv:818 ; analysis/root-to-page/comparisons.csv:842 ; analysis/visualize-roots/botanical-index.tsv:67
+F133	attach	stalk	“the two basal lobes turn in towards the stalk” / “Slender ascending stalks bear a dense cluster”	PLANTS.md:114 ; analysis/visualize-roots/botanical-index.tsv:67
+F133	divide	?	“There is little indication of one continuous mallow blade” / “Their characteristic divided outer edges are indistinct” / “Broad, shallow, rounded lobes fit”	analysis/herbal-index/voynich.tsv:267 ; Historical plant matches.csv:680 ; Historical plant matches.csv:681
+F133	outline	?	“the two basal lobes turn in towards the stalk, giving each blade a deep notch” / “widens away from its stalks” / “mostly rounded with a deep basal sinus” / “Separate rounded fans”	PLANTS.md:114 ; PLANTS.md:114 ; analysis/visualize-roots/botanical-index.tsv:67 ; Historical plant matches.csv:680
+F133	margin	?	“Their characteristic divided outer edges are indistinct” / “X lacks external hooks”	Historical plant matches.csv:680 ; analysis/root-to-page/comparisons.csv:825
+F133	pos	x	“No five-petalled flower or wheel of fruits is visible”	Historical plant matches.csv:681
+F133	count	x	“No five-petalled flower or wheel of fruits is visible”	Historical plant matches.csv:681
+F133	form	x	“No five-petalled flower or wheel of fruits is visible” / “conspicuous blue tops absent in X”	Historical plant matches.csv:681 ; analysis/root-to-page/comparisons.csv:312
+F133	petals	x	“No five-petalled flower”	Historical plant matches.csv:681
+F133	under	x	“No five-petalled flower or wheel of fruits is visible”	Historical plant matches.csv:681
+F133	form2	none	“No five-petalled flower or wheel of fruits is visible”	Historical plant matches.csv:681
+F133	crootleaf	brown/green/x/x	“Ochre swelling ... green blades” / “Notched green discs on pale forks and brown root”	analysis/visualize-roots/botanical-index.tsv:67 ; analysis/root-to-page/comparisons.csv:315
+F133	special	deep notch at the stalk	“giving each blade a deep notch” / “deep lower notches” / “short inward notches”	PLANTS.md:114 ; analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:842
+F133	special	basal lobes or lowest tips turn inwards	“the two basal lobes turn in towards the stalk” / “the lowest tips turning inward” / “inward curling lower edges”	PLANTS.md:114 ; analysis/plant-label-index/visual_c.tsv:40 ; analysis/root-to-page/comparisons.csv:312
+F133	special	blades cupped, rolled or curled	“Many cup-shaped or rolled lobes” / “Dark curling blades with inrolled ends”	analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:313
+F133	special	blades overlap in a dense stack	“Stacked overlapping rounded arches” / “a dense cluster of overlapping green blades” / “F133 more crowded notched blades”	analysis/plant-label-index/visual_c.tsv:40 ; analysis/visualize-roots/botanical-index.tsv:67 ; analysis/shelf-study/readers/amadio-evidence.tsv:13
+F133	special	many blades	“Many green rounded blades” / “Only three discs well apart in Y”	analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:315
+F133	special	stock short	“The stock is shorter than in Vienna”	PLANTS.md:114
+F133	special	root with a one-sided row of right spurs and downward prongs	“several horizontal right spurs and thicker downward prongs” / “one-sided claws” / “a row of short arms on the right”	analysis/herbal-index/voynich.tsv:267 ; analysis/root-to-page/comparisons.csv:315 ; analysis/root-to-page/comparisons.csv:312
+F133	special	stalks long and slender	“several long stalks” / “Slender ascending stalks”	PLANTS.md:114 ; analysis/visualize-roots/botanical-index.tsv:67
+F143	root	y	“above an angled root” / “Rounded tan swelling joined by a slender horizontal axis”	analysis/herbal-index/voynich.tsv:277 ; analysis/visualize-roots/botanical-index.tsv:77
+F143	stem	y	“A short bare trunk” / “Short green stem”	PLANTS.md:97 ; analysis/visualize-roots/botanical-index.tsv:77
+F143	leaf	y	“a dense oblique fan of narrow, acuminate blades”	analysis/visualize-roots/botanical-index.tsv:77
+F143	flower	n	“no round stalked heads in front”	analysis/root-to-page/comparisons.csv:366
+F143	fruit	n	“No cones settle the species” / “without clear cones or berries”	PLANTS.md:97 ; analysis/reproductive-tests/01-plants/report.md:28
+F143	show	whole	“Dense tapered mass of pointed green sprays above an angled root.”	analysis/herbal-index/voynich.tsv:277
+F143	rootform	?	“Rounded tan swelling joined by a slender horizontal axis to a smaller expansion” / “an angled root” / “its long tan horizontal root”	analysis/visualize-roots/botanical-index.tsv:77 ; analysis/herbal-index/voynich.tsv:277 ; analysis/plant-label-index/ink_c.tsv:50
+F143	stems	1	“A short bare trunk supports a single tapering mass” / “where separate trunks spread into a broad crown”	PLANTS.md:97 ; PLANTS.md:97
+F143	habit	?	“A short bare trunk supports a single tapering mass. Inside it, narrow side sprays ascend steeply” / “Single tall green mass with spiky flanks on bare stem”	PLANTS.md:97 ; analysis/root-to-page/comparisons.csv:369
+F143	branch	?	“narrow side sprays ascend steeply” / “Rosemary has more open sprays”	PLANTS.md:97 ; PLANTS.md:97
+F143	where	stem	“A short bare trunk supports a single tapering mass” / “on bare stem”	PLANTS.md:97 ; analysis/root-to-page/comparisons.csv:369
+F143	insert	unclear	“Whorls of three and berry-like cones are uncertain” / “Overlapping blades obscure their attachments”	Historical plant matches.csv:701 ; analysis/visualize-roots/botanical-index.tsv:77
+F143	attach	?	“Overlapping blades obscure their attachments”	analysis/visualize-roots/botanical-index.tsv:77
+F143	divide	?	“narrow side sprays ascend steeply, with much finer strokes along their edges” / “visibly toothed along individual fingers” / “Minute overlapping scales are unresolved”	PLANTS.md:97 ; analysis/root-to-page/comparisons.csv:859 ; Historical plant matches.csv:700
+F143	outline	narrow	“narrow, acuminate blades” / “pointed needles” / “closely packed narrow spikes”	analysis/visualize-roots/botanical-index.tsv:77 ; Historical plant matches.csv:701 ; analysis/plant-label-index/visual_c.tsv:50
+F143	margin	fine	“fine marginal teeth” / “much finer strokes along their edges” / “visibly toothed along individual fingers”	analysis/visualize-roots/botanical-index.tsv:77 ; PLANTS.md:97 ; analysis/root-to-page/comparisons.csv:859
+F143	veins	par	“dark longitudinal lines”	analysis/visualize-roots/botanical-index.tsv:77
+F143	form	x	“no round stalked heads in front”	analysis/root-to-page/comparisons.csv:366
+F143	form2	none	“No cones settle the species” / “without clear cones or berries”	PLANTS.md:97 ; analysis/reproductive-tests/01-plants/report.md:28
+F143	crootleaf	brown/green/x/x	“Rounded tan swelling ... Short green stem”	analysis/visualize-roots/botanical-index.tsv:77
+F143	special	short bare trunk	“A short bare trunk” / “on a short base”	PLANTS.md:97 ; analysis/plant-label-index/visual_c.tsv:50
+F143	special	one trunk and one mass, no separate trunks or divided crown	“a single tapering mass” / “No divided crown” / “X forms one plume with no distinct paired levels”	PLANTS.md:97 ; analysis/root-to-page/comparisons.csv:369 ; analysis/root-to-page/comparisons.csv:868
+F143	special	overall outline tapering, compact, not broad	“a single tapering mass” / “A compact tapering green spray”	PLANTS.md:97 ; Historical plant matches.csv:700
+F143	special	foliage dense rather than open	“A dense sloping spray” / “Rosemary has more open sprays”	analysis/herbal-index/voynich.tsv:277 ; PLANTS.md:97
+F143	special	side sprays ascend steeply	“narrow side sprays ascend steeply” / “long oblique narrow jagged points”	PLANTS.md:97 ; analysis/root-to-page/comparisons.csv:365
+F143	special	finer strokes along the spray edges	“much finer strokes along their edges”	PLANTS.md:97
+F143	special	scales on the sprays unresolved	“Minute overlapping scales are unresolved”	Historical plant matches.csv:700
+F143	special	root of two swellings joined by a bar, hook and two prongs	“joined by a slender horizontal axis to a smaller expansion bearing an ascending hook and two descending curved prongs” / “a bulb joined by a horizontal bar”	analysis/visualize-roots/botanical-index.tsv:77 ; analysis/herbal-index/voynich.tsv:277
+F143	special	spray slopes	“A dense sloping spray” / “a dense oblique fan”	analysis/herbal-index/voynich.tsv:277 ; analysis/visualize-roots/botanical-index.tsv:77

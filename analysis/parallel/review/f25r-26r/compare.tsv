@@ -1,0 +1,59 @@
+scan	run	ink	role	previous	reader1	reader2	outcome	both_match_prior
+49	4900108	49001028	target	?	[G9a]	[G87]	different	-
+49	4900108	49001030	target	?	G64	G64	firm match	-
+49	4900108	49001031	target	?	[G75]	[G75]	tentative match	-
+49	4900109	49001032	target	?	[G63]	[G63]	tentative match	-
+49	4900109	49001033	target	?	[G75]	[G75]	tentative match	-
+49	4900201	49002001	target	?	[G9a]	[G9a]	tentative match	-
+49	4900201	49002003	target	?	[G9a]	[G87]	different	-
+49	4900205	49002018	control	G57	G57	G57	firm match	1
+49	4900205	49002020	target	?	G63	G63	firm match	-
+49	4900206	49002022	control	G87	G87	G87	firm match	1
+49	4900206	49002023	target	?	[G64]	[G64]	tentative match	-
+49	4900207	49002025	target	?	[G87]	[G87]	tentative match	-
+49	4900207	49002026	target	?	[G2]	[G2]	tentative match	-
+49	4900207	49002027	control	G75	G75	G75	firm match	1
+49	4900309	49003031	target	?	[G296]	[G296]	tentative match	-
+49	4900405	49004018	target	?	G63	G63	firm match	-
+49	4900601	49006004	target	?	G54	G54	firm match	-
+49	4900703	49007011	control	G87	[G87]	[G87]	tentative match	1
+49	4900703	49007014	target	?	[G63]	[G63]	tentative match	-
+49	4990201	49902001	target	?	?	?	both open	-
+50	5000101	50001001	target	?	[G7]	[G7]	tentative match	-
+50	5000101	50001002	target	?	[G87]	G87	tentative match	-
+50	5000101	50001003	target	?	G296	[G296]	tentative match	-
+50	5000101	50001004	target	?	[G296]	[G296]	tentative match	-
+50	5000101	50001006	target	?	[G8]	G8	tentative match	-
+50	5000101	50001007	target	?	[G8]	[G8]	tentative match	-
+50	5000101	50001008	target	?	[G9]	[G9]	tentative match	-
+50	5000106	50001019	target	?	G7	G7	firm match	-
+50	5000106	50001021	control	G296	[G296]	G296	tentative match	1
+50	5000106	50001022	control	G75	G75	G75	firm match	1
+50	5000108	50001030	target	?	G7	G7	firm match	-
+50	5000201	50002001	target	?	G64	G64	firm match	-
+50	5000201	50002003	target	?	[G87]	G87	tentative match	-
+50	5000205	50002013	target	?	[G63]	[G63]	tentative match	-
+50	5000301	50003001	target	?	[G87]	[G87]	tentative match	-
+50	5000301	50003002	target	?	[G63]	[G63]	tentative match	-
+50	5000301	50003004	target	?	G87	G87	firm match	-
+50	5000307	50003020	target	?	G64	G64	firm match	-
+50	5000307	50003021	target	?	G5	G5	firm match	-
+50	5000406	50004021	target	?	G54	G54	firm match	-
+50	5000501	50005001	target	?	[G64]	[G64]	tentative match	-
+50	5000505	50005022	target	?	G54	G54	firm match	-
+50	5000604	50006017	control	G87	G87	G87	firm match	1
+50	5000604	50006022	target	?	[G54]	[G54]	tentative match	-
+50	5000701	50007001	control	G2	G2	G2	firm match	1
+50	5000701	50007003	target	?	?	[G75]	different	-
+50	5000703	50007007	target	?	G296+G296	[G296]+[G296]	tentative match	-
+50	5000703	50007010	control	G8	G8	G8	firm match	1
+51	5100101	51001002	target	?	[G63]	[G63]	tentative match	-
+51	5100801	51008001	target	?	[G2]	G2	tentative match	-
+51	5100801	51008005	target	?	G64	G64	firm match	-
+51	5101201	51012001	target	?	?	[G2]	different	-
+51	5102601	51026001	control	G64	G64	G64	firm match	1
+51	5102601	51026002	target	?	[G75]	[G57]	different	-
+51	5102802	51028005	target	?	[G57]	[G57]	tentative match	-
+51	5102802	51028007	control	G8	G8	G8	firm match	1
+51	5190201	51902001	target	?	?	?	both open	-
+51	5190301	51903001	target	?	?	?	both open	-

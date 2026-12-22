@@ -1,0 +1,265 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+167	exclude	G10.6	1412	542	1597	615	0	Plant contour or pigment only	Adjacent writing kept
+167	exclude	G11.3	1299	657	1370	708	0	Plant contour or pigment only	Adjacent writing kept
+167	exclude	G44.1	1702	473	1754	540	0	Plant contour or pigment only	Adjacent writing kept
+167	exclude	G18.4	1210	1017	1287	1084	0	Plant contour or pigment only	Adjacent writing kept
+167	draw	G1.1 G3.2 G5.1	624	312	919	448	0	Upper loop and upright continue into this row	Group extent only
+167	draw	G3.3 G8.1	963	324	1222	423	0	Same baseline boxed twice with cropped top	Group extent only
+167	draw	G2.1 G2.2 G3.4	1244	288	1445	412	0	Upper loop and upright continue into this row	Group extent only
+167	draw	G2.3 G2.4 G3.5	1483	261	1751	402	0	Upper loop and upright continue into this row	Group extent only
+167	draw	G2.5 G3.6 G43.1	1769	284	2046	396	0	Upper loop and upright continue into this row	Group extent only
+167	draw	G43.2 G4.6	1965	352	2207	456	0	Upper loop and upright continue into this row	Group extent only
+167	draw	G4.2 G6.6	1278	419	1319	482	0	Same narrow curl repeated	Group extent only
+167	draw	G10.3 G12.1	717	569	988	672	0	Repeated lower left of one run	Group extent only
+167	draw	G11.1 G11.2 G13.4	800	670	885	736	0	Two small boxes inside one short run	Group extent only
+167	draw	G17.3	880	924	1143	1029	0	Upper loop and upright continue into this row	Group extent only
+167	draw	M2	835	1034	992	1089	0	Left run across stain below G17.3	Gap at stain
+167	draw	M2	1008	1011	1197	1084	0	Tall crossed pair and curls on same lower baseline	Close to previous line
+167	draw	M3	752	2350	1003	2407	0	Three low curves extend left of former box and lead to slants	Internal gap possible
+167	draw	M3	1024	2352	1085	2402	0	Separate arc to right of slants	Isolated stroke
+167	draw	M3	894	2400	1106	2486	0	Crossed uprights and curls below slants	Top close to row above
+168	exclude	G7.6	1807	558	1824	612	0	Plant contour or pigment only	Adjacent writing kept
+168	exclude	G14.3	1525	892	1582	955	0	Plant contour or pigment only	Adjacent writing kept
+168	exclude	G14.4	1709	895	1756	958	0	Plant contour or pigment only	Adjacent writing kept
+168	exclude	G21.1	2371	374	2441	439	0	Plant contour or pigment only	Adjacent writing kept
+168	exclude	G30.1	2415	898	2489	954	0	Plant contour or pigment only	Adjacent writing kept
+168	draw	G1.1 G3.1	779	239	1012	366	0	Upper loop and upright continue into this row	Group extent only
+168	draw	G2.1 G3.2	1039	266	1212	361	0	Upper loop and upright continue into this row	Group extent only
+168	draw	G2.2 G2.3 G3.3	1236	264	1469	360	0	Upper loop and upright continue into this row	Group extent only
+168	draw	G2.4 G3.4	1501	257	1679	365	0	Upper loop and upright continue into this row	Group extent only
+168	draw	G2.5 G3.5	1706	266	1824	365	0	Upper loop and upright continue into this row	Group extent only
+168	draw	G16.1 G17.1	2162	269	2342	364	0	Upper loop and upright continue into this row	Group extent only
+168	draw	M2	2378	282	2455	356	0	Round mark left of curled stroke omitted	Next run starts across gap
+168	draw	G7.2 G9.1	1216	566	1417	639	0	Duplicate strip on same line	Group extent only
+168	draw	G8.2 G31.1	1000	634	1136	703	0	Single stem also boxed separately	Group extent only
+168	draw	G9.2 G10.1	1704	598	1861	692	0	Upper loop and upright continue into this row	Group extent only
+168	draw	G10.2	1876	631	1919	681	0	Curl just left of paired stems	Single isolated shape
+168	draw	G24.1 G25.1	2388	560	2611	635	0	Duplicate lower strip	Group extent only
+168	draw	G29.2 M9	2368	841	2470	910	0	Two curls and oval before leaf	Leaf interrupts row
+168	draw	G29.2 M9	2502	848	2585	915	0	Three forms beyond leaf	Slender plant contour to right
+168	draw	G22.1	2414	439	2517	503	0	Run right of berry	Berry omitted
+169	draw	G1.1 G3.1	403	417	584	524	0	Upper loop and upright continue into this row	Group extent only
+169	draw	G1.2 G3.2	626	418	783	524	0	Upper loop and upright continue into this row	Group extent only
+169	draw	G2.1 G3.5	1265	418	1521	520	0	Upper loop and upright continue into this row	Group extent only
+169	draw	G2.2 G3.6	1538	409	1769	507	0	Upper loop and upright continue into this row	Group extent only
+169	draw	G3.7	1798	414	2042	501	0	Upper loop and upright continue into this row	Group extent only
+169	draw	G8.1 G9.1	440	776	576	839	0	Overlapping boxes repeat strokes from one row	Group extent only
+169	draw	G8.2 G9.2	603	765	752	837	0	Overlapping boxes repeat strokes from one row	Group extent only
+169	draw	G8.3 G9.3	778	761	1003	837	0	Overlapping boxes repeat strokes from one row	Group extent only
+169	draw	G8.4 G9.4 G9.5	1044	756	1202	836	0	Overlapping boxes repeat strokes from one row	Group extent only
+169	draw	G8.5 G9.6	1238	755	1363	829	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	exclude	G2.4	2046	607	2097	648	0	Plant contour or pigment only	Adjacent writing kept
+170	exclude	G4.4	2025	613	2072	678	0	Plant contour or pigment only	Adjacent writing kept
+170	draw	G1.1	1013	519	1181	601	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G1.4	1586	526	1833	605	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G3.1 G1.5	1856	527	2115	606	0	Lower curves and curl repeat at end of first row	Interior gap uncertain
+170	draw	G16.1 G16.2 G17.1	2307	492	2560	604	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G16.3 G17.2	2588	492	2799	600	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G23.1 G25.1	2261	990	2359	1088	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G24.1 G25.4	2674	959	2822	1073	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G29.1 G30.2	3511	456	3725	551	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G29.2 G30.3	3770	453	3924	546	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G30.1	3315	440	3476	558	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G30.6	4331	441	4508	545	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G30.7	4543	451	4755	541	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G30.8	4783	451	4894	540	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G35.1 G42.8	4716	812	4847	903	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G35.2 G42.9	4860	803	5129	903	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G36.1 G36.2 G42.6	4247	810	4499	901	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G48.1	5665	520	5842	622	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G48.4	6126	517	6322	617	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G48.7	6644	514	6910	605	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G52.1 G55.7	6760	810	6977	895	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G52.2 G55.8	7013	806	7133	895	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G52.3 G55.10	7238	806	7363	898	0	Upper loop and upright continue into this row	Group extent only
+170	draw	G2.3 G4.2	1644	600	1797	676	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G9.2 G10.3	1185	930	1303	1006	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G9.3 G10.4	1332	931	1567	1008	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G34.1 G38.1 G40.1	3312	736	3424	827	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G34.2 G40.2	3468	755	3588	827	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G34.3 G40.3	3625	749	3829	821	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G34.4 G41.1	3879	750	4025	827	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G39.1 G41.2	4074	759	4243	826	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G33.5 G37.1	4125	695	4309	767	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G51.1 G54.1	5667	762	5802	825	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G51.2 G54.2	5832	752	5993	828	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G51.3 G54.3	6015	750	6120	827	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G51.4 G54.4	6151	752	6207	821	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G51.5 G54.5	6222	755	6383	825	0	Overlapping boxes repeat strokes from one row	Group extent only
+170	draw	G51.6 G54.6	6412	759	6614	830	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G3.1	562	514	742	615	0	Upper loop and upright continue into this row	Group extent only
+171	draw	G2.1 G3.2	746	497	894	606	0	Upper loop and upright continue into this row	Group extent only
+171	draw	G3.4	1091	502	1281	598	0	Upper loop and upright continue into this row	Group extent only
+171	draw	G1.1 G3.5	1319	487	1484	602	0	Upper loop and upright continue into this row	Group extent only
+171	draw	G6.1 G8.1	599	738	730	804	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G6.5 G8.2	1385	721	1601	801	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G10.1 G13.1	604	857	730	920	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G10.2 G13.3	993	857	1171	921	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G11.1 G15.1	1365	841	1580	911	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G11.2 G15.2	1621	830	1784	904	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G12.2 G16.1	1384	885	1582	963	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G6.8 G17.1	2054	701	2358	775	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G7.1 G18.1	2086	749	2351	829	0	Overlapping boxes repeat strokes from one row	Group extent only
+171	draw	G11.3 G21.1	1811	829	1872	897	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G1.2 G2.1 G3.1	578	399	1049	550	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G2.2 G3.3	1276	430	1547	544	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G3.2	1068	452	1236	542	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G3.4	1578	436	1794	539	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G3.5	1800	444	1953	533	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G3.6	1968	438	2126	527	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G3.8	2229	419	2425	511	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G10.1 G14.2	797	776	992	881	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G12.1 G14.5	1362	770	1549	879	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G13.1 G14.6	1575	784	1750	881	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G16.8 G17.8	2303	914	2518	1021	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G16.7 G21.4	2117	926	2288	1039	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G17.1 G24.1	607	1004	769	1075	0	Two rectangles through same strokes	Right edge before separate run
+172	draw	G15.6 G19.3 G19.4	1765	859	1882	928	0	Repeated row left of crossed post	Group extent only
+172	draw	G15.7	1894	846	2039	928	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G6.1 G8.1	571	673	741	744	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G6.2 G8.2	751	664	913	740	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G6.3 G8.3	942	641	1032	733	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G7.1 G9.3 G11.1	901	707	1061	786	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G7.2 G9.4	1083	726	1192	784	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G15.2 G19.1	880	864	1050	940	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G15.4 G19.2	1431	874	1542	943	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G17.3 G24.2	972	990	1043	1070	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G17.4 G24.3	1103	991	1226	1071	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G17.5 G24.4	1238	995	1390	1071	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G18.1 G22.2	969	1049	1128	1126	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G18.2 G22.3	1143	1049	1190	1119	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G23.1 G26.5	1189	1120	1421	1200	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G23.2 G26.6	1452	1122	1521	1183	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G27.7 G29.1	1466	1172	1674	1248	0	Overlapping boxes repeat strokes from one row	Group extent only
+172	draw	G28.1 G30.2	798	1247	997	1318	0	Overlapping boxes repeat strokes from one row	Group extent only
+173	draw	-	1414	449	1514	535	0	Round form, two looped posts and downcurled end after G5.6	Right edge by contour
+173	draw	G2.1 G3.6	1280	272	1437	390	0	Upper loop and upright continue into this row	Group extent only
+173	draw	G3.5	1083	280	1240	398	0	Crossed posts above blue patch	Blue partly covers row
+173	draw	G3.3	580	324	739	418	0	Upper loop and upright continue into this row	Group extent only
+173	draw	G9.5	907	736	1132	825	0	Upper loop and upright continue into this row	Group extent only
+173	draw	G11.1	307	903	482	981	0	Upper loop and upright continue into this row	Group extent only
+173	draw	G11.5	1135	876	1324	965	0	Upper loop and upright continue into this row	Group extent only
+173	draw	G12.5	1385	969	1545	1039	0	Crossed stem and low marks finish before green outline	Group extent only
+173	draw	G13.4	863	1032	1092	1107	0	Low forms end before leaf and M1	M1 already boxed
+173	draw	G15.2	636	1192	862	1289	0	Upper loop and upright continue into this row	Group extent only
+174	exclude	G11.2	1245	859	1303	922	0	Plant contour or pigment only	Adjacent writing kept
+174	exclude	G13.5	1155	979	1419	1042	0	Plant contour or pigment only	Adjacent writing kept
+174	exclude	G15.5	1229	1105	1292	1156	0	Plant contour or pigment only	Adjacent writing kept
+174	draw	G1.1 G3.1 G3.2 G3.3 G4.1 G4.2	501	302	910	458	0	Two posts extend down left of row, raised arcs above low forms	Interior spacing undecided
+174	draw	G2.1 G4.3	959	333	1307	445	0	Upper loop and upright continue into this row	Group extent only
+174	draw	G19.1 G20.1	1531	315	1782	426	0	Upper loop and upright continue into this row	Group extent only
+174	draw	G6.1 G6.2 G7.1	562	525	866	625	0	Upper loop and upright continue into this row	Group extent only
+174	draw	G6.3 G7.2	874	507	994	621	0	Raised horizontal over small oval	Group extent only
+174	draw	G6.4 G6.5 G7.3	954	505	1206	626	0	Raised curves immediately above low run	Some may touch preceding row
+174	draw	G7.4	1224	512	1493	604	0	Upper loop and upright continue into this row	Group extent only
+174	draw	G22.1	1711	507	1805	590	0	Crossed pair between green leaves	Group extent only
+174	draw	G10.2	802	783	1031	863	0	Curls and slants before gap	Group extent only
+174	draw	G10.2	1044	791	1314	863	0	Round forms and low strokes after gap	Leaf at right
+174	draw	G11.1 G12.3	1067	862	1227	959	0	Crossed post and high curve up to leaf	Group extent only
+175	exclude	G7.1	1620	153	1787	183	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G9.1	1989	155	2035	194	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G13.1	675	472	720	525	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G15.1	1461	611	1477	665	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G17.1	1945	560	2047	597	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G20.1	1319	792	1346	855	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G20.2	1358	794	1383	849	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G27.1	595	1099	632	1148	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G28.1	420	1112	507	1160	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G27.6	1394	1112	1427	1160	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G38.1	503	1411	524	1474	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G43.1	2067	1744	2142	1804	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G44.3	897	1756	931	1804	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G44.4	1042	1775	1103	1804	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G57.1	417	2075	529	2138	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G67.1	1505	3020	1662	3083	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G69.10	1940	3076	2102	3139	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	exclude	G71.10	1930	3208	2102	3271	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+175	draw	G5.1 G6.1	1455	160	1564	238	0	Post and curl reach top edge	Group extent only
+175	draw	G16.1	1480	627	1700	713	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G19.1 G23.1	539	766	752	880	0	Tall post beside vessel rim	Group extent only
+175	draw	G19.2 G23.2	774	783	951	881	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G23.3	1119	848	1279	909	0	Low strokes to right of dark green leaf	Group extent only
+175	draw	G21.1 G23.7	1836	831	1994	933	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G22.1 G23.9	2231	846	2329	935	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.2 G39.1	546	1415	735	1549	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G39.2	766	1449	922	1550	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.3 G39.3	950	1444	1096	1550	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.4 G39.4	1120	1459	1210	1551	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.5 G39.5	1253	1459	1445	1562	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.7 G39.7	1688	1476	1847	1583	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.8 G39.8	1877	1496	2046	1590	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G38.9 G39.9	2063	1468	2304	1591	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G66.1 G66.2 G68.1	353	2993	604	3113	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G68.2	630	3017	817	3118	0	Upper loop and upright continue into this row	Group extent only
+175	draw	G29.1 G37.1	2204	1113	2411	1185	0	Overlapping boxes repeat strokes from one row	Group extent only
+175	draw	G44.1 G45.1 G46.1	540	1750	690	1827	0	Overlapping boxes repeat strokes from one row	Group extent only
+175	draw	G44.2 G47.1 G48.1	689	1740	854	1828	0	Overlapping boxes repeat strokes from one row	Group extent only
+175	draw	G49.1 G50.1	933	1742	1050	1837	0	Overlapping boxes repeat strokes from one row	Group extent only
+175	draw	G51.1 G51.2 G52.1	1155	1764	1355	1847	0	Overlapping boxes repeat strokes from one row	Group extent only
+176	exclude	G7.1	1478	264	1605	298	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G9.1	1750	85	1832	109	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G16.1	869	620	899	682	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G21.1	999	931	1052	979	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G21.4	1235	931	1313	979	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G23.4	2475	688	2497	745	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G43.1	912	1637	971	1682	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G51.2	2325	1701	2336	1758	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G53.1	650	2110	705	2169	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G54.8	2271	2223	2358	2283	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G71.1	645	2814	664	2877	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G74.5	1276	2998	1550	3061	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G75.1	1719	2492	1769	2523	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	exclude	G82.1	1721	2975	1764	3028	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+176	draw	G1.1	592	188	750	288	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G2.1 G3.1	837	211	961	287	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G14.1	2316	139	2491	230	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G17.2	1002	631	1207	730	0	Crossed posts and low curves to gap	Group extent only
+176	draw	G17.2 G15.1 G16.3	1215	636	1428	731	0	Posts over right part after gap	Root hairs enter above
+176	draw	G16.4 G17.3	1462	603	1755	711	0	Curl and crossed posts	Group extent only
+176	draw	G37.1 G39.5	1663	1347	1926	1457	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G38.1 G38.2 G39.2	852	1345	1196	1456	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G38.3 G39.3	1238	1331	1364	1456	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G39.8	2367	1326	2536	1421	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G45.1	740	1674	916	1762	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G48.1	1358	1665	1544	1766	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G49.1 G50.1	1684	1664	1900	1756	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G44.1 G51.1	2174	1654	2310	1764	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G44.2 G44.3 G52.1	2470	1652	2662	1721	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G53.2 G54.1	671	2119	877	2228	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G54.4	1329	2161	1626	2256	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G54.5	1666	2169	1856	2272	0	Upper loop and upright continue into this row	Group extent only
+176	draw	-	1001	2273	1039	2312	0	Small ring between G55.2 and G56.1	Gap to both
+176	draw	G58.6	1643	2384	1835	2457	0	Slants finish before leaf edge	Group extent only
+176	draw	G66.1 G67.5	1343	2502	1466	2627	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G76.1	1732	2520	1902	2614	0	Upper loop and upright continue into this row	Group extent only
+176	draw	G78.1	1765	2684	1939	2770	0	Run ends before scalloped edge	Group extent only
+176	draw	G83.1 G84.1 G85.1	2185	2999	2421	3110	0	Upper loop and upright continue into this row	Group extent only
+177	exclude	G12.1	2148	606	2204	638	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+177	exclude	G16.1	947	1064	957	1121	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+177	exclude	G17.1	1412	1036	1425	1080	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+177	exclude	G36.2	519	2307	593	2370	0	Drawing contour, pigment or page edge only	Adjacent writing kept
+177	draw	G2.1	431	150	702	240	0	Small arcs above low forms	Group extent only
+177	draw	G3.1	735	109	998	231	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G4.1 G5.1	1082	101	1230	186	0	Looped tops close to edge and low forms below	Group extent only
+177	draw	G6.1 G7.1	1541	154	1735	273	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G11.2	2200	507	2355	596	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G15.1 G15.2 G16.2	966	1033	1096	1127	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G18.1	1830	985	2018	1068	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G20.1 G22.1	301	1281	507	1419	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G21.1 G21.2 G22.3	699	1306	1007	1422	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G21.3 G22.4	1052	1322	1204	1419	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G22.8	1895	1315	2104	1411	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G25.8 G27.1 G26.1	1731	1561	1862	1664	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G28.1	826	1650	1003	1746	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G29.1 G29.2 G30.1	656	2008	818	2107	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G34.1 G34.2 G35.1	1773	1938	1924	2038	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G36.1 G39.1	334	2330	540	2466	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G37.1 G39.5	1295	2331	1490	2452	0	Long horizontal with descending posts framing low run	Group extent only
+177	draw	G37.2 G39.6	1509	2342	1679	2447	0	Upper loop and upright continue into this row	Group extent only
+177	draw	G39.9	2037	2295	2210	2413	0	Upper loop and upright continue into this row	Group extent only
+172	draw	G10.2 G14.3	1023	801	1156	875	0	Small raised arc boxed again	Boundary near adjacent row
+175	draw	G27.4 G30.1	971	1105	1110	1168	0	Repeated run before root	Boundary near adjacent row
+175	draw	G27.5 G31.2 G32.1	1241	1111	1367	1181	0	Repeated strokes, tall post	Boundary near adjacent row
+175	draw	G27.7 G33.1	1439	1106	1516	1174	0	Post pair below previous row	Boundary near adjacent row
+175	draw	G31.1 G26.5	1158	1056	1319	1129	0	Duplicate lower strip	Boundary near adjacent row
+175	draw	G34.1 G35.1	1755	1126	1916	1213	0	Paired tall posts and lower run	Boundary near adjacent row

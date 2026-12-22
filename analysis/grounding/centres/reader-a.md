@@ -1,0 +1,20 @@
+# Independent visual pass A
+
+I looked at the eight ordinary colour TIFFs in sequence at 1/8 scale, then at full-resolution rectangles around all twelve centres. No editions or comparisons outside these scans. Source keys are row numbers in the order column of the [Yale index](../../../index.csv), which gives the TIFF URLs and SHA-256 values. Coordinates are original pixels from upper left. View is x,y,width,height. Dark writing is a smaller approximate box in the same format. For the spreads I number the pictures left to right.
+
+| Scan and view | Dark writing | What I see |
+|---|---|---|
+| [127, 70v](../../../images/127_70v_part_1006200.tif) 1320,1050,1390,1320 | 1825,1740,160,87 | Two scaled fish facing opposite ways, upper head left. Dark group between them. Two stars. A **second**, lighter upright group to the right of the upper star (1930,1285,180,105) sits below the arc of writing. No equally clear counterpart at the lower star. |
+| [128, 70v](../../../images/128_70v_part_1006201.tif) 1280,1330,800,700 | 1630,1745,160,80 | Green-brown four-legged animal with two curved horns turned back, mouth to green tree, one foreleg up. Dark group under belly with tall loop near left. Plain narrow circular border, no close writing along it here. |
+| [129, 71r](../../../images/129_71r_1006202.tif) 880,1390,830,790 | 1205,1860,165,95 | Pale outline of similar horned animal against green stem. Very similar dark group between legs, descending to right. Writing curves tightly round the whole picture. |
+| [130, 71v and 72r](../../../images/130_71v_and_72r_1006203.tif) 1 · 1020,1030,740,740 | 1305,1540,85,80 | Pale red animal with long rising horns, muzzle against green mass in a lattice container. Short group below belly, low return on right, small separate mark above right. |
+| 130, 2 · 2810,1030,800,770 | 3075,1485,90,80 | Deep red animal, same pose and container, trailing tail. Similar short group under belly with low hooked return. No equally obvious raised mark. |
+| 130, 3 · 4740,1010,800,780 | 5020,1460,130,60 | Two clothed people face one another, hands meeting. Dark group between figures below hands, long lower strokes at both ends. |
+| 130, 4 · 6600,1040,800,750 | 6915,1540,105,63 | Two clawed, segmented creatures in opposite directions, green above red. Dark group **below** red body, near legs, two tall narrow loops. |
+| [131, 72v](../../../images/131_72v_part_1006204.tif) 1 · 1850,1320,870,865 | 2150,1940,150,85 | Large open-mouthed four-legged animal, raised forepaw, red spot on hind leg, tuft rising over back. Dark group at foot level, long curve under middle. |
+| 131, 2 · 4170,1320,885,890 | 4370,1830,175,105 | Blue-hatted person with flared blue-streaked garment holding a star by a line. Dark group below hands to left of skirt, bar above part of it. |
+| [132, 72v](../../../images/132_72v_part_1006205.tif) 1280,1270,810,800 | 1595,1800,205,100 | Two pans hanging from beam. Dark group below, angling upward to right, bar and tall loop. |
+| [133, 73r](../../../images/133_73r_1006206.tif) 840,1340,850,810 | 1125,1895,220,85 | Green animal with looped tail, line from mouth area to star above. Writing meets feet. Bar then tall loop as in previous. Several small groups **outside** the enclosing line are also very dark. |
+| [134, 73v](../../../images/134_73v_1006207.tif) 1230,1310,830,790 | 1640,1830,205,100 | Blue-clothed person with crossbow angled down left. Writing between and across feet, hard to separate from outlines. Smaller dark groups outside circle here too. |
+
+Every centre has one compact dark group aligned roughly with the picture, distinct from writing that turns with the circle. The two adjacent pairs of near-matching animal designs also have closely matching dark groups within each pair. The small differences above the two red animals make exact identity less certain. The bars and loops shared across unlike pictures near the end caution against treating a shared detail as a shared whole. Darkness alone cannot separate the groups or date them. These comparisons locate repeated writing for inspection. They do not establish that the dark groups translate any part of the rings.

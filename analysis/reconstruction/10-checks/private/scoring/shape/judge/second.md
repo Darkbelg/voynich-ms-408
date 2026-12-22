@@ -1,0 +1,5 @@
+Use the same images and your locked calls. Keep the prior file unchanged. Only evaluate IDs with eligible Y or U and right Y. Do not change any rim call. From the outer right edge of that rim require the first upright centre 0–45 px beyond its outer right edge, then a second 7–32 px farther right. Measure centres at 12 px above junction level. Both strokes must reach within 12 px of that level and rise to at least 30 px above it, linked by a visible high stroke at least 20 px above level. Allow tilt and crossings. A low bend, slant or other body first, a single long stroke with only a short high return, or blank support fails. Do not borrow a descending stroke from above. Obscured contacts, borderline distances, ambiguous contours or competing row assignments are unclear.
+
+Write uprights.tsv with header
+id	call	landmarks	links
+In the original order, call Y if clear, N if failed, U if uncertain. Include the relevant centres, rise and link height or intervening evidence or ambiguity, in original pixels relative to the nominated position. Use links as before, considering the ink in this comparison. Preserve all exclusions by leaving them in the earlier file.

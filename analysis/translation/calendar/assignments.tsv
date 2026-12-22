@@ -1,0 +1,9 @@
+mode	constraint	sign	value	opposite	code	all_signs
+book	ordinary	Pisces	28	Virgo	G87 G3 G296 G87 G63	Pisces Aries Taurus Cancer Leo Virgo Libra Scorpio
+book	ordinary	Aries	19	Libra	G87 G3 G87 G54	Aries Taurus Leo Virgo Libra
+book	ordinary	Taurus	3	Scorpio	G57 G54	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius
+book	ordinary	Libra	21	Aries	G87 G3 G296 G57 G54	Aries Libra
+trial	ordinary	Pisces	28	Virgo	G87 G3 G296 G87 G63	Pisces Aries Taurus Cancer Leo Virgo Libra Scorpio
+trial	ordinary	Aries	19	Libra	G87 G3 G87 G54	Aries Taurus Leo Virgo Libra
+trial	ordinary	Taurus	3	Scorpio	G57 G54	Pisces Aries Taurus Gemini Cancer Virgo Scorpio Sagittarius
+trial	ordinary	Libra	21	Aries	G87 G3 G296 G57 G54	Aries Libra

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · Evidence for proposed readings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f1;color:#242c29;font:16px/1.53 system-ui,sans-serif}
+main{width:min(900px,92%);margin:40px auto 80px}
+header{border-top:3px solid #18594d;padding-top:20px}h1{font:normal clamp(30px,5vw,47px)/1.1 Georgia,serif;margin:12px 0}
+.over,dt{font-weight:600;letter-spacing:.05em;font-size:12px;color:#365c53;text-transform:uppercase}
+a{color:#14584d;text-underline-offset:3px}nav,p{max-width:76ch}nav{font-size:14px;line-height:2}
+form{margin-top:24px;display:grid;grid-template-columns:1fr auto auto;gap:8px}input,select,button{font:inherit;border:1px solid #aebdb6;padding:10px 12px;border-radius:6px;min-width:0;background:#fff;color:inherit}
+button,summary,select{cursor:pointer}button{background:#154f44;color:white}
+#total{margin:14px 0;color:#526960;font-size:14px}
+details{border-top:1px solid #cdd7cf;background:#fffdfa}summary{padding:16px 38px 16px 18px;position:relative;display:block}
+summary::after{position:absolute;content:'+';right:17px;top:17px;font-size:20px;color:#14584d}
+details[open] summary::after{content:'−'}summary::-webkit-details-marker{display:none}
+strong{font:600 20px/1.32 Georgia,serif;display:block;margin:4px 0}
+.status{color:#843f24;font-size:14px}dl{margin:0 18px;display:grid;grid-template-columns:120px 1fr;gap:10px}dt{padding-top:4px}
+dd{margin:0}details{overflow-wrap:anywhere}.refs{margin:16px 18px 22px;padding-top:12px;border-top:1px dashed #cdd7cf;font-size:14px}
+.refs p{margin:4px 0}summary:hover{background:#edf4ef}
+@media(max-width:620px){form{grid-template-columns:1fr auto}input{grid-column:1/-1}dl{display:block}dd{margin:3px 0 12px}main{margin-top:18px}}
+</style></head>
+<body><main><header><span class="over">Beinecke MS 408 &nbsp; / &nbsp; Research catalogue</span>
+<h1>Evidence for proposed readings</h1>
+<p>Search claims, methods, results and locations. Open an entry to see what the evidence can establish. Some attempts use the same illustrations or transcriptions. Their results overlap. Select <em>Archive headings</em> to search the wider bibliography. These headings retain the authors’ wording. English topic hints are automatic and can miss relevant work.</p>
+<nav><a href="README.md">Conclusions</a> · <a href="experiments.md">Ranked tests</a> · <a href="06-challenge/report.md">Independent checks</a> · <a href="01-attempts/attempts.csv">Attempts CSV</a> · <a href="02-assumptions/assumptions.csv">Assumptions CSV</a> · <a href="03-plants/cases.csv">Plant cases CSV</a> · <a href="references/headings.csv">Archive headings CSV</a></nav></header>
+<form><input aria-label="Search all fields" id="query" type="search" placeholder="Search a folio, author, word or method"><select aria-label="Section" id="section"><option value="">Reviewed records</option><option value="all">Include archive headings</option><!--options--></select><button type="reset">Reset</button></form>
+<div role="status" id="total"></div><noscript>Expand any record below to read it. Search and filters require JavaScript.</noscript>
+<section><!--items--></section></main>
+<script>
+const q=document.querySelector('#query'),sel=document.querySelector('#section'),count=document.querySelector('#total'),form=document.querySelector('form');
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const rows=Array.from(document.querySelectorAll('details'),d=>[d,fold(d.textContent)]);
+function filter(){
+ const terms=fold(q.value.trim()).split(/\s+/);let n=0;
+ for(const [d,words] of rows){
+   d.hidden=(sel.value ? sel.value!=="all" && sel.value!==d.dataset.section : d.dataset.section==="references")||!terms.every(t=>words.includes(t));
+   if(!d.hidden)n++;
+ }
+ count.textContent=n+' matching entries'+(n?'':' · Try fewer terms or reset the filters.');
+}
+form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);
+form.addEventListener('reset',()=>{for(const [d] of rows)d.open=false;setTimeout(filter,0)});filter();
+</script></body></html>

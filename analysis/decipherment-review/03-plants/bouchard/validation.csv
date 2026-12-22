@@ -1,0 +1,45 @@
+view,fragment,label,class,proposed_face,score_on_proposed_face,faces_compared_including_target,scoring_faces,all_matches_locus_position_group_score
+H_separe,F80,oaro,A,f51r,0,10,0,
+H_separe,F86,cheotchy,A,f9v,0,10,0,
+H_separe,F94,tolsasy,A,f96v,0,10,0,
+H_separe,F95,otoldy,A,f44r,1,10,3,f9v.4/5/otol/1 f44r.3/4/otol/1 f13v.1/5/otol/1
+H_separe,F102,otoky,A,f3v,0,10,0,
+H_separe,F133,opchor,A,f13v,0,10,0,
+H_separe,F212,koldarod,A,f18v,0,10,0,
+H_separe,F213,odalydary,A,f23r,0,10,0,
+H_separe,F225,sarol,A,f36r,0,10,1,f96v.2/5/saro/1
+H_separe,F240,loralody,A,f19r,0,10,0,
+H_separe,F113,doldam,B,f55r,0,1,0,
+H_joint,F80,oaro,A,f51r,0,10,0,
+H_joint,F86,cheotchy,A,f9v,0,10,0,
+H_joint,F94,tolsasy,A,f96v,0,10,0,
+H_joint,F95,otoldy,A,f44r,1,10,3,f9v.4/5/otol/1 f44r.3/4/otol/1 f13v.1/5/otol/1
+H_joint,F102,otoky,A,f3v,0,10,0,
+H_joint,F133,opchor,A,f13v,0,10,0,
+H_joint,F212,koldarod,A,f18v,0,10,0,
+H_joint,F213,odalydary,A,f23r,0,10,0,
+H_joint,F225,sarol,A,f36r,0,10,1,f96v.2/5/saro/1
+H_joint,F240,loralody,A,f19r,0,10,0,
+H_joint,F113,doldam,B,f55r,0,1,0,
+ZL_separe,F80,oaro,A,f51r,0,10,0,
+ZL_separe,F86,cheotchy,A,f9v,0,10,0,
+ZL_separe,F94,tolsasy,A,f96v,0,10,0,
+ZL_separe,F95,otoldy,A,f44r,0,10,2,f9v.4/6/otol/1 f13v.1/5/otol/1
+ZL_separe,F102,otoky,A,f3v,0,10,0,
+ZL_separe,F133,opchor,A,f13v,0,10,0,
+ZL_separe,F212,koldarod,A,f18v,0,10,0,
+ZL_separe,F213,odalydary,A,f23r,0,10,0,
+ZL_separe,F225,sarol,A,f36r,0,10,1,f96v.2/5/saro/1
+ZL_separe,F240,loralody,A,f19r,0,10,0,
+ZL_separe,F113,doldam,B,f55r,0,1,0,
+ZL_joint,F80,oaro,A,f51r,0,10,0,
+ZL_joint,F86,cheotchy,A,f9v,0,10,0,
+ZL_joint,F94,tolsasy,A,f96v,0,10,0,
+ZL_joint,F95,otoldy,A,f44r,0,10,2,f9v.4/4/otol/1 f13v.1/5/otol/1
+ZL_joint,F102,otoky,A,f3v,0,10,0,
+ZL_joint,F133,opchor,A,f13v,0,10,0,
+ZL_joint,F212,koldarod,A,f18v,0,10,0,
+ZL_joint,F213,odalydary,A,f23r,0,10,0,
+ZL_joint,F225,sarol,A,f36r,0,10,1,f96v.2/5/saro/1
+ZL_joint,F240,loralody,A,f19r,0,10,0,
+ZL_joint,F113,doldam,B,f55r,0,1,0,

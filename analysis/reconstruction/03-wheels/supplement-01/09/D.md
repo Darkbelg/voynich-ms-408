@@ -1,0 +1,23 @@
+Reader 09. Native coordinates exclusive right and bottom. Spatial order from upper meeting point leftwards then downward then rightward. No fixed start or traversal. Short inside runs inspected top down. Blank gaps unmeasured. Crop names give scan-x-y, full views scan.jpg.
+- 133 73r s1DU 895 557 1003 652
+- 133 73r s1DV 1452 570 1542 650
+- 133 73r s1DW 1655 641 1814 759
+- 133 73r s1D1 336 751 975 1377
+- 133 73r s1D2 243 1410 389 2149
+- 133 73r s1DS 496 1744 585 1886
+- 133 73r s1DT 841 1031 972 1129
+- 133 73r s1DX 646 1229 733 1311
+- 133 73r s1DY 543 1422 613 1529
+- 133 73r s1D3 364 2176 904 2662
+- 134 73v s1DU 1195 582 1287 648
+- 134 73v s1DV 1453 507 1589 600
+- 134 73v s1DW 2003 574 2160 667
+- 134 73v s1DX 1052 656 1313 849
+- 134 73v s1D1 744 750 1391 1391
+- 134 73v s1D2 626 1423 801 2015
+- 134 73v s1DS 920 1452 1038 1621
+- 134 73v s1DT 922 1778 992 1905
+- 134 73v s1DY 1254 1008 1368 1086
+- 134 73v s1DZ 1017 1170 1131 1303
+- 134 73v s1D3 789 2055 1290 2602
+133 x976 y759 A to x906 y2660 b2L past three star contacts. 134 x1414 y762 A to x1315 y2610 b2L. Upper projecting figure intervals inspected left to right with prior S between U and V on 133 and between V and W on 134. X on 134 records marks separately. Remaining upper interior figures inside band are a separate track. No firm loss inferred at rays. Remaining right arcs beyond A.

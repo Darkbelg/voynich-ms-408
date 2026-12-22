@@ -1,0 +1,10 @@
+# Mapping after first observations
+
+[Preserved first reading and sources](README.md) · [Position records](positions.tsv) · [Extraction](map.py)
+
+**Principal disagreement, [196018023–024](junction.png).** The book assigns a separate cup to x1482–1504 and G13 with two free slants to x1504–1589. I see only one cup before three angled strokes and the final scoop. The stroke at x1510 is a downstroke with a fine right spur. I cannot isolate a second pocket there. I lean towards a cup and three free slants because the top link looks broken. If the narrow gap is lost ink, the first slant belongs to the cup, yielding a single G13 with two free slants across both locations. The apparent break near the left tip of the returning bowl also favours an open return. A diagonal at upper right descends from the row above.
+
+- **[A](A.png), 196017006–019.** At 006–008 one extra cup follows the raised bridge. The clear gap leads to 009–011, with a ring, free-tipped G3a and G13 containing two free slants. At 012–015 two extra cups follow the raised bridge. The triangle at 016 descends towards the next row. The book counts one free slant at 019, as I do.
+- **[B](B.png), 196018015–030.** At 017 there is one free slant. At 018–021 the book groups the first two low feet under G5 and leaves two additional cups. This fits the four visible feet, though the connection of the raised loop to the second foot is less clear than at 025. The left tip at 022 appears free. At 025–027 only one extra cup follows G5. A clearer gap precedes the ring at 028. At 029 the left tip loops back. At 030 one slant intervenes before the bowl.
+
+The [locations](../../dictionary/10-review/visual/symbols/current/locations.tsv), [runs](../../dictionary/10-review/visual/symbols/current/words.tsv), [key](../../dictionary/10-review/visual/symbols/current/key.tsv) and [held cases](../../dictionary/10-review/visual/symbols/current/held.tsv) cover 30 selected positions. None is held. G13 stays whole in the records. The [source log](../../star-pages/sources.csv) verifies the same TIFF by 2026-12-17. No book edits.

@@ -1,0 +1,63 @@
+case	id	title	selection	readers
+latin	t04v	Fresh figs	Core	la
+latin	t05r	Grapes	Core	la
+latin	t05v	Peaches	Core	la
+latin	t06r	Plums	Core	la
+italian	brionia	Bryony · faded opening	Follow-up	it
+italian	brionia-side	Bryony · side label	Follow-up	it
+italian	brionia-root	Bryony · lower label	Follow-up	it
+italian	camomila	Chamomile · paragraph	Core	it
+italian	camomila-root	Chamomile · lower label	Core	it
+occitan	before	Lung or stomach	Follow-up	check-inside
+occitan	children	Women wishing for children	Follow-up	check-inside
+occitan	after	Freckles and spots	Follow-up	check-inside
+occitan	fenolh	Fennel water	Core	oc
+occitan	uffrasia	Eyebright water	Core	oc
+occitan	mayre	A second name and missed periods	Core	oc
+occitan	saluia	Sage water · heart outline	Core	oc
+occitan	scabiosa	Scabious water · heart outline	Core	oc
+occitan	fum	Last water · fumitory?	Core	oc
+french	a	Starch · making and naming	Core	fr
+french	b	Antimonium · opening	Follow-up	fr
+english	four-r	Two headings, three remedies?	Core	en
+german	guide	How to read the figure	Follow-up	de
+german	temples	At the temples	Follow-up	check-german
+german	ankles	After childbirth	Follow-up	check-german
+german	toes	A delayed event	Follow-up	check-german
+german	moon	Timing by the Moon	Follow-up	check-timing
+german	january	January	Core	de
+german	february	February	Core	de
+german	march_a	March · first column	Core	de
+german	march_b	March · second column	Core	de
+german	april	April	Core	de
+german	may	May	Core	de
+german	june_r	June · recto	Core	de
+german	june_v	June · verso	Continuation	check-timing
+baths	sudatorium	I · The sweating room	Core	ba
+baths	sulphatara	II · Sulphatara	Continuation	ba
+baths	index-s	Index · three S entries	Follow-up	check-index
+baths	saluiana	XIX · Saluiana	Follow-up	ba2
+obstetrics	birth	Four figures, three captions	Follow-up	fo|check-legends
+obstetrics	conception	Opening on conception	Core + continuation	ob|check-column
+obstetrics	signs	The twelve signs	Core	zo|check-verses
+obstetrics	planets	Seven planets	Follow-up	zo|check-verses
+obstetrics	wheel	Inside the lunar wheel	Core	ob|check-ring
+paired	paired114v	Zodiac verses · comparison	Follow-up	pa
+paired	paired115r	Zodiac verses · body parts	Follow-up	pa
+ghent	exchange	Birth and conception exchange places	Follow-up	check-12r
+ghent	opposite	An exception attributed to Abraham	Follow-up	check-12r
+ghent	title	What the table promises	Follow-up	check-ghent-left
+ghent	lookup	From birth back to conception	Follow-up	check-ghent-left|check-dates
+ghent	return	The check in Scorpio	Follow-up	check-ghent-right|luna-close|check-dates
+ghent	aries	Born under Aries · Venus and marriage	Follow-up	aries-first
+ghent	wives	Two wives, one, or none	Follow-up	aries-lower|aries-second
+ghent	months	What do nine months measure?	Follow-up	aries-turn
+ghent	girl	A girl born under Aries	Follow-up	aries-f|aries-f2
+ghent	bull	Taurus · sons and daughters	Follow-up	taurus
+ghent	sextile	The Moon named in the heading	Follow-up	ghent-symbol
+ghent	square	Venus in square · baths and marriage	Follow-up	square|ghent-symbol
+ghent	join	Venus in conjunction · marriage and travel	Follow-up	venus|ghent-symbol
+ghent	opposition	The Moon opposite the Sun	Follow-up	couplets|ghent-symbol
+ghent	verses	Six signs above six pairs of verses	Follow-up	couplets|ghent-symbol
+paired	lunary-start	The first two lunar days	Follow-up	luna-start
+paired	lunary-end	Day thirty and the limit of the rule	Follow-up	luna-end

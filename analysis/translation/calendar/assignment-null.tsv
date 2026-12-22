@@ -1,0 +1,9 @@
+mode	constraint	assignments	perms	at_least_one	max_assignments
+book	ordinary	1	240	60	2
+book	clear_separator	0	240	0	0
+book	also_unit_on_opposite	0	240	0	0
+book	only_two_signs	0	240	0	0
+trial	ordinary	1	240	60	2
+trial	clear_separator	0	240	0	0
+trial	also_unit_on_opposite	0	240	0	0
+trial	only_two_signs	0	240	0	0

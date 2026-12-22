@@ -1,0 +1,25 @@
+# Three short captions on f99
+
+I favour one caption above each of the three sideways specimens on f99r, in their left-to-right order. On f99v I favour the second orange specimen in the row, with lower confidence. The short groups share a probable opening of G87, G3, G57 and G54, with different G3 tips. Only the f99v group clearly stops there. The pictures do not settle whether the repeated part describes a particular object or part.
+
+Coordinates below are approximate original pixels from upper left. I inspected whole pages, the neighbouring rows and details, using the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and [late examples](../../parallel/review/late-guide/key.png). I used no transcriptions or earlier reports. I previously saw the f99v page while reviewing its bottom drawings. G numbers describe the ink here. I have no independent ink IDs from the photograph.
+
+## Scan 175, f99r, x430–1820 y370–955
+
+The upper run of nine hanging drawings has writing by the upper stems, including the bundle of open tubes. Below their ends there are three more short groups around three horizontally extended drawings before the continuous lines begin. The third short group at x1940–2120 y590–685 lies above the pale rightmost body and its long ribbons. This distribution favours the following assignments without requiring one group per drawing as a rule.
+
+- **x693–828 y488–566.** Likely for the horizontal orange tuft beside the red vessel, x555–1090 y558–780. It sits over the thickest part of the tuft. The tail of the hanging twisted pale drawing at x665 comes close, but that picture already has a group by its top. A detached dot near x697 y530 sits above the initial low G87. At x722–767 the G3 has a short bare left tip (G3a), two separate shafts and a nearly filled right oval. A pocket with a short leg at x749–770 favours G57. The heavy crossed foot at x771–797 trails down left. Its upper eye looks broken or rubbed, probably G54. After about 8 px another rounded body at x805–828 has a heavy lower lip and a pale break at upper left. I lean G87, with an open G9-like return possible. The gap before it is comparable to the gap before G3. No clear internal division.
+- **x1483–1702 y633–710.** I lean to the long reddish bristled drawing, x1120–1710 y530–838. The writing follows its upper edge toward the upturned right end. The strongest rival is the pale body on the right, whose bent neck ends almost against the fourth form near x1616 y666. The writing continues under that end. I cannot exclude two groups flanking this neck. The tubes above have a separate group by their top. The initial G87 precedes a clear G3b with light centres in both eyes. The G57 at x1555–1590 has a long but attached right leg. G54 at x1591–1618 has a triangular eye and a short fine tail to lower left. At x1624–1652 a second G57 is open below. The final short angled stroke and high eye with a fine right descent at x1659–1702 favour G799. A faint link makes a separate slant possible. Gaps of about 6–8 px on either side of the second G57 give little reason to split there.
+
+## Scan 176, f99v, x780–1670 y1480–1860
+
+**x968–1081 y1674–1757.** The group lies between the first narrow neck and a broader pronged neck. The right end is about 25 px from the pronged neck, the left end about 40 px from the first upright at body height. I favour the pronged neck descending into the bent orange body at x1040–1420 y1820–2140. There is already writing just left of the first narrow neck, and the next short group at x1215–1332 is across the pronged neck. A real alternative is a second group for the first picture, with the x1215 group alone for the second. Other rows on this page show writing on either side of a stem. No leader resolves this.
+
+A low closed G87 at x968–987 precedes two full shafts under a high bar. The right eye is clear but the left triangular spur is filled, so G3u with a possible loop. G57 at x1032–1059 has a short slant attached to the top of the pocket. The last upright eye at x1060–1081 has a dark low crossing, short right spur and fine diagonal to x1056 below left, a strong G54. The gaps beside the shafts are about 10–12 px at body height. The last two bodies nearly meet. No free intervening slant or subsequent ring before the drawing.
+
+## Photographs
+
+Ordinary Yale University Library, Beinecke MS 408. SHA-256 verified against the [index](../../../index.csv), which gives no retrieval date or version.
+
+- f99r [local TIFF](../../../images/175_99r_1006246.tif) · [Yale 1006246](https://collections.library.yale.edu/download/tiff/1006246) · `65a9e79c833c16dc44137ab15424d645833a1b08a6e1e46ae5b63fe12061a065`
+- f99v [local TIFF](../../../images/176_99v_1006247.tif) · [Yale 1006247](https://collections.library.yale.edu/download/tiff/1006247) · `754d4e0846fc7734fef11a059c3ae74ce19b18695ae8fb5a4169156f6f6d93fc`

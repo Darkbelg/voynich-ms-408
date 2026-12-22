@@ -1,0 +1,3 @@
+# Follow-up after looking up six windows
+
+All three late examples have the same additional initial G1 and no extra ending. One is tentative. This is exploratory. Count exact whole runs of the form G1 plus caption in scans 183–206, compare unmodified and other single added beginnings, both for the clear captions and other six-position forms beginning G87. Separate the G87 G7 subclass if counts allow. Count eligible types as well as tokens and repeat with tentative positions included. Check the pictures for the boundary between G1 and G87. This is evidence for a candidate division only, insufficient to identify either the function of G1 or a noun.

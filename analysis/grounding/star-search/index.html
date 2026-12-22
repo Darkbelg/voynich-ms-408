@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star inscriptions · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#282a27;background:#f6f4ee;font:15px/1.45 "MS 408 Forms",system-ui,sans-serif}
+main{width:min(1120px,94%);margin:22px auto 60px}a{color:#175b54;text-underline-offset:3px}h1,h2,p{margin:0}
+h1,h2{font:normal clamp(30px,5vw,44px)/1.2 Georgia,serif;letter-spacing:-.02em}h2{font-size:26px}
+nav,.line,.links,.actions,.options{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
+nav{border-bottom:1px solid #d6d3c7;font-size:14px;padding-bottom:12px;margin-bottom:16px}
+.links,.options{justify-content:flex-start}.links{margin:14px 0}.links a,.jump{padding:5px 10px;background:#e6ece5;border-radius:4px;text-decoration:none}
+.actions{margin:12px 0}.actions select{flex:1;min-width:0}small,.muted,label,footer{font-size:14px;color:#565c54}
+label{display:block}input,button,select{font:inherit;color:#223530;border:1px solid #c1c6b9;border-radius:5px;background:#fffefa;max-width:100%;padding:8px;min-height:40px}
+button,select{cursor:pointer}button:disabled{opacity:.5;cursor:default}input[type=checkbox]{min-height:0;accent-color:#175b54}
+button:hover,a:hover{color:#994415}select,input[type=search]{display:block;width:100%}
+.filters{display:grid;grid-template-columns:1fr 1.65fr 1.12fr 1fr;gap:10px;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{min-width:0;padding:14px;background:#fffefa;border:1px solid #dad7cb;border-radius:9px}
+canvas{display:block;width:100%;border-radius:4px;margin:10px 0;background:#e9e1d6}
+.signs{font:34px/1.3 "MS 408 Forms","DejaVu Sans",sans-serif;letter-spacing:.025em;white-space:pre-wrap;overflow-wrap:anywhere}
+.codes{font-size:15px;color:#555a51;word-spacing:3px}.under{text-align:center}
+.foot{border-top:1px solid #e5e2d9;margin-top:10px;padding-top:8px;font-size:13px;overflow-wrap:anywhere}
+.note{background:#eee9dd;border-left:3px solid #997344;padding:10px 14px;margin:12px 0}
+#places{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;max-height:160px;overflow:auto}
+#places button{min-height:28px;padding:3px 8px;font-size:14px}#places button[aria-current=true]{background:#20574f;color:#fff}
+section,footer{margin-top:20px;padding-top:16px;border-top:1px solid #d6d3c7}summary{cursor:pointer;color:#175b54}
+#signList{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:7px;max-height:200px;overflow:auto;margin-top:10px}
+#component{width:160px}#signList a{display:block;padding:5px;background:white;text-align:center}
+@media(max-width:780px){.filters{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.actions select{flex-basis:100%}article{padding:10px}.links{gap:6px}.links a{font-size:13px} .signs{font-size:28px}}
+</style></head>
+<body><main>
+<nav><a href="../../parallel/index.html">← Visual book</a><a href="../frequency/index.html">Sky and plant pages</a><a href="#signs">Individual signs ↓</a><a href="README.md">Research notes</a></nav>
+<h1>Writing beside the stars</h1>
+<p class="muted">370 positions across the star fields, wheels and zodiac. Compare the ink before treating a repeated shape as the same word.</p>
+<div class="links"><a href="#S28/6702201">f34r gained</a><a href="#S28/8201004">f41v lost</a><a href="#S31/7101503">A gap by a star</a><a href="#S58/10800501">A gap on f54v</a><a href="#Z233/6201005">Libra and f31v</a><a href="#V40/12800603">A pair in Aries</a><a href="return/index.html">Taurus and f112r</a><a href="#S30/19301303">A wider space</a></div>
+<details><summary>Places to check on panels with no whole match</summary>
+<p>Two earlier and two fresh readings favour the required shape in each of these gaps. All remain tentative.</p>
+<div class="links"><a href="#S18/300403">S18 · f1r</a><a href="#S22/13508607">S22 / S27 · f75r</a><a href="#S22/14201405">f78v</a><a href="#S22/17801813">f101r right</a><a href="#S58/4301301">S58 · f22r</a><a href="#S58/10800501">f54v</a><a href="#S61/7300801">S61 · f37r</a><a href="#Z75/12618401">Taurus · f70r2</a><a href="#Z233/6201005">Libra · f31v</a></div>
+<p>Compare the spacing separately on <a href="#S23/14304005">f79r</a> and <a href="#S30/19301303">f108r</a>.</p></details>
+<div class="filters">
+<label>Find by ID, folio, ink or sign<input type="search" id="find" placeholder="S31, f68r, G3, Taurus…"></label>
+<label>Position or part <select id="site"></select></label>
+<label>Comparison <select id="mode"></select></label>
+<label>Destination <select id="section"></select></label></div>
+<div class="options"><label><input id="same" type="checkbox"> Include same scan</label><label><input id="firm" type="checkbox"> Clear outer boundaries only</label><label><input id="wide" type="checkbox"> More context</label><span id="counts" class="muted"></span></div>
+<div class="actions"><button id="prev">← Previous</button><select aria-label="Occurrence" id="which"></select><button id="next">Next →</button></div>
+<div class="grid" id="photos"></div>
+<div id="note" class="note" aria-live="polite"></div>
+<div id="changes" class="links"></div>
+<strong id="pageCount"></strong><div id="places"></div>
+<details><summary>How to read these results</summary>
+<p>Whole repeats use the current book’s signs and divisions. A pair means two adjacent groups in one passage. A star may separate them at the source. A possible space, a clear space, a longer group or a different shape each gets a separate list. Components of divided inscriptions have their own entries, such as V40.1.</p>
+<p>Both a question mark and a tentative classification display as ?. The lists show what would fit. Brackets indicate tentative readings. A wider gap allows two to four components per box. Two gaps allow one to four each. Some locations have several possible completions. A lack of matches only applies to the material and search rules described in the notes.</p>
+</details>
+<section id="signs"><div class="line"><h2>Individual signs</h2><select aria-label="Individual sign" id="component"></select></div>
+<div id="doubt" class="links"></div>
+<p id="signCount"></p><p class="muted">Each link opens an example on that panel in the book. Counts include clear signs next to gaps. They exclude doubtful readings and the material held aside.</p>
+<div id="signList"></div>
+<details><summary id="missingTitle"></summary><p class="muted">Numbers in parentheses count all unresolved or tentative marks in the panel’s main runs. The link opens the first of them, which may have a completely different shape.</p><div class="links" id="missing"></div></details></section>
+<footer class="line"><a href="summary.tsv">All results by source</a><a href="matches.tsv">All comparisons</a><a href="readings.tsv">Reader notes</a><a href="sign-pages.tsv">Individual sign counts</a><a href="../sources.tsv">Yale sources</a></footer>
+</main><script src="data.js"></script><script src="viewer.js"></script></body></html>

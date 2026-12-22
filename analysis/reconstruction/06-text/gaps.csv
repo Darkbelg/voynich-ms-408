@@ -1,0 +1,14 @@
+reader,batches,traversal,side,basis,blank_and_exceptions
+01,a,increasing x,preceding,lower bound in explicit subwindow with grayscale minimum over 135,only four readings and windows may straddle boxes
+01,b c,increasing x,preceding,limited 51-column search with minimum over 140 across vertical envelope,minimum run five and blanks unresolved or unmeasured
+02,a b c,increasing x,preceding,visual edge estimates at row height,blank unresolved or unmeasured
+03,a b c,increasing x,preceding,visual edge differences ignoring adjacent rows,blank includes overlap
+04,a b c,increasing x,preceding,visual edge differences ignoring adjacent rows,uncertain by several pixels
+05,a b c,increasing x,preceding,visual estimates with grid,see c correction for scan 194
+06,a b c,increasing x,preceding,visual extent estimates,196 a A3 reports 30 where endpoints differ by 31
+07,a,increasing x,none,no widths reported,all unmeasured
+07,b c,increasing x,preceding,reconstructed from restored bounds in corrected.tsv,below six suppressed and other blanks unresolved or unreported. 198 b C4 disputed
+08,a,increasing x,preceding,visual differences of rounded endpoints,blank unresolved or unmeasured
+08,b c,increasing x,preceding,visual differences of rounded endpoints,below 15 suppressed or unclear
+09,a b c,increasing x,preceding,visual estimates at native scale,notes give ten pixel reporting threshold in b and c. Treat smaller and missing entries as unknown
+10,a b c,increasing x,preceding,visual estimates at native scale,blank unmeasured

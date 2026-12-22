@@ -1,0 +1,3 @@
+# How often does the loose test fit something else?
+
+After seeing 20 and 23 indexed windows and five shared spelling triples across the two orders, I will score other first ingredients on single lines. Four of those five triples recur on different scans. Hold both vervain and mint pools and distance rules fixed. Replace the short plantain with the 20 other three-position units closest in overall line frequency by absolute log ratio. Compare distinct triples that reverse on different scans. Exclude all shared scans from the particular pair of passages, without imposing a new limit on how many other times each can also occur together. Compare the long term separately. This diagnoses the usefulness of the rule with common words. It gives no independent significance test.

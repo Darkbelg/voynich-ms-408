@@ -1,0 +1,11 @@
+# Lower right, local IDs before renumbering
+
+I inspected the unrotated Yale colour TIFF on f1v and compared crops on f1r. The line and local IDs below locate the original pixel boxes in the six JSON files. These are lookup proposals.
+
+- 15.14 has two distinct short slants. In 18.15 the second stroke bends left at the top and seems separate from the cupped foot. It may belong with that foot. Keep the four rectangles. In 20.12 the only likely slant near x2051 could be the right leg of the low arch. The top of the return is dark but its right side is very faint. Compare the clear extra slant after the arch in f1r 315 and 349. The three boxes for 20.12 locate candidate pieces only. I held the whole form aside. 15.2–3 and 19.13–14 each show a short right leg and an arc over a separate foot without a distinct slant between them.
+- 20.6 has one long shaft and a broad return crossing it. The two high loops and short foot resemble f1r 601. I see no second bar at the foot. The full pairs at 15.7 and 15.12 have two stems reaching the low row. The line crossing both stems at 18.4 runs between low hooks. A diagonal reaching its high right loop descends from 17.7.
+- 19.15 has a fine upright continuous with the left end of the bar. The arch above that upright is very faint. Compare f1r 540, where the outline visibly returns to the bar. The two detached marks at 15.15 and 15.17 have light spaces below them. The dark opening at x2415 is beside the second mark.
+- 17.17 has a pale outline open low at right. A short right leg as in f1r 79 is possible but I see no clear projection beyond the base. I used Group 87 tentatively as for f1r 94. The curl at 19.6 has a dark inward tip and a clear interruption on the right, so I held it aside. The third bends at 15.5 and 16.5 have similar neighbours to f1r 510.
+- 20.1 includes the elevated curve extending above G19.1. The left end of this curve turns inward as in f1r 177. I see a gap before the single low foot and no clear crossing. It fits Group 63 for lookup.
+
+I reviewed the other reader's lower-right notes only after recording these six rows. Their uncertainty about 20.12 also argues against using its candidate pieces in any count of short slants.

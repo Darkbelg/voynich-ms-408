@@ -1,0 +1,73 @@
+sample	rule	model	form	quality	with_n	with_positive	with_mean	with_any_joint	without_n	without_positive	without_mean	without_any_joint	matched_with	matched_without	matched_positive	expected_from_controls	matched_difference	upper_tail
+plant	eligible	all	A	cold	39	13	-0.257245		59	26	-0.179274		37	52	12	18.790476	-0.183526	0.980415
+plant	eligible	all	A	dry	27	21	0.618785		49	36	0.484405		27	38	21	17.183333	0.141358	0.162753
+plant	eligible	all	A	joint	25	3	0.149963	7	44	4	0.115127	9	25	35	3	3.666667	-0.026667	0.43247
+plant	eligible	all	B	cold	14	5	-0.29723		84	34	-0.195816		14	47	5	6.148504	-0.082036	0.870812
+plant	eligible	all	B	dry	11	8	0.524493		65	49	0.53344		11	31	8	7.821429	0.016234	0.547811
+plant	eligible	all	B	joint	11	1	0.132528	2	58	6	0.126842	14	11	31	1	1.383333	-0.034848	0.792899
+plant	eligible	all	both	cold	9	3	-0.272655		89	36	-0.203998		9	52	3	4.222335	-0.135815	0.923648
+plant	eligible	all	both	dry	6	4	0.397328		70	53	0.543701		6	23	4	4.227273	-0.037879	0.645542
+plant	eligible	all	both	joint	6	0	0.076301	1	63	7	0.132648	15	6	23	0	1.390909	-0.231818	1.0
+plant	eligible	all	B only vs A only	cold	5	2	-0.341463		30	10	-0.252622		5	9	2	0.428571	0.314286	0.6
+plant	eligible	all	B only vs A only	dry	5	4	0.677091		21	17	0.682059		5	7	4	4.8	-0.16	0.888889
+plant	eligible	all	B only vs A only	joint	5	1	0.2	1	19	3	0.173224	6	5	7	1	0.2	0.16	0.722222
+plant	eligible	lead	A	cold	17	10	0.176471		33	15	-0.110101		16	24	9	7.016667	0.123958	0.51724
+plant	eligible	lead	A	dry	10	7	0.5		24	17	0.477778		10	14	7	8.166667	-0.116667	0.693981
+plant	eligible	lead	A	joint	9	2	0.185185	3	20	2	0.1075	3	9	11	2	3.0	-0.111111	0.604167
+plant	eligible	lead	B	cold	7	4	0.285714		43	21	-0.06124		7	18	4	3.047619	0.136054	0.540278
+plant	eligible	lead	B	dry	4	1	0.083334		30	23	0.537778		4	6	1	4.0	-0.75	1.0
+plant	eligible	lead	B	joint	4	0	0.083333	1	25	4	0.139333	5	4	5	0	1.5	-0.375	1.0
+plant	eligible	lead	both	cold	6	3	0.166667		44	22	-0.037121		6	15	3	2.714286	0.047619	0.725
+plant	eligible	lead	both	dry	3	1	0.222222		31	23	0.509677		3	4	1	3.0	-0.666667	1.0
+plant	eligible	lead	both	joint	3	0	0.111111	1	26	4	0.133974	5	3	4	0	1.5	-0.5	1.0
+plant	eligible	lead	B only vs A only	cold	1	1	1.0		11	7	0.181818		1	1	1	0.0	1.0	0.5
+plant	eligible	lead	B only vs A only	dry	1	0	-0.333333		7	6	0.619048		1	1	0	1.0	-1.0	1.0
+plant	eligible	lead	B only vs A only	joint	1	0	0.0	0	6	2	0.222222	2	1	1	0	0.0	0.0	1.0
+plant	firm	all	A	cold	18	7	-0.165349		80	32	-0.220418		16	51	6	7.5	-0.09375	0.781853
+plant	firm	all	A	dry	12	9	0.570886		64	48	0.524881		12	40	9	7.477273	0.126894	0.320764
+plant	firm	all	A	joint	12	1	0.182595	4	57	6	0.116202	12	12	38	1	1.674242	-0.056187	0.76568
+plant	firm	all	B	cold	6	3	-0.222364		92	36	-0.209517		6	32	3	2.287719	0.118713	0.585734
+plant	firm	all	B	dry	4	2	0.346364		72	55	0.542466		4	12	2	3.333333	-0.333333	0.964773
+plant	firm	all	B	joint	4	0	0.0	0	65	7	0.13561	16	4	12	0	0.666667	-0.166667	1.0
+plant	firm	all	both	cold	1	0	-1.0		97	39	-0.202162		1	12	0	0.416667	-0.416667	1.0
+plant	firm	all	both	dry	1	1	1.0		75	56	0.525907		1	11	1	0.727273	0.272727	0.75
+plant	firm	all	both	joint	1	0	0.0	0	68	7	0.129627	16	1	11	0	0.090909	-0.090909	1.0
+plant	firm	all	B only vs A only	cold	5	3	-0.066837		17	7	-0.116252		3	3	2	1.0	0.333333	0.777778
+plant	firm	all	B only vs A only	dry	3	1	0.128485		11	8	0.531876		1	1	0	1.0	-1.0	1.0
+plant	firm	all	B only vs A only	joint	3	0	0.0	0	11	1	0.199194	4	1	1	0	0.0	0.0	1.0
+plant	opening	all	A	cold	12	3	-0.250451		86	36	-0.204701		12	51	3	5.860294	-0.238358	0.981597
+plant	opening	all	A	dry	9	5	0.365595		67	52	0.554517		9	40	5	6.99697	-0.221886	0.923596
+plant	opening	all	A	joint	9	2	0.171296	2	60	5	0.121217	14	9	38	2	1.390909	0.067677	0.326331
+plant	opening	all	B	cold	5	1	-0.69874		93	38	-0.184043		5	51	1	2.230144	-0.246029	0.930769
+plant	opening	all	B	dry	4	4	0.845992		72	53	0.514709		4	34	4	2.65	0.3375	0.225928
+plant	opening	all	B	joint	4	0	0.114451	1	65	7	0.128567	15	4	34	0	0.366667	-0.091667	1.0
+plant	opening	all	both	cold	0	0			98	39	-0.210303		0	0	0			
+plant	opening	all	both	dry	0	0			76	57	0.532145		0	0	0			
+plant	opening	all	both	joint	0	0		0	69	7	0.127749	16	0	0	0			
+plant	opening	all	B only vs A only	cold	5	1	-0.69874		12	3	-0.250451		4	8	1	0.333333	0.166667	0.4
+plant	opening	all	B only vs A only	dry	4	4	0.845992		9	5	0.365595		4	6	4	2.833333	0.291667	0.333333
+plant	opening	all	B only vs A only	joint	4	0	0.114451	1	9	2	0.171296	2	4	6	0	0.5	-0.125	1.0
+single	eligible	all	A	cold	37	13	-0.252695		57	26	-0.162535		35	48	12	17.67684	-0.162195	0.971711
+single	eligible	all	A	dry	25	20	0.64513		47	36	0.52217		25	35	20	16.385714	0.144571	0.186103
+single	eligible	all	A	joint	23	3	0.163003	7	42	4	0.120609	9	23	32	3	3.333333	-0.014493	0.440365
+single	eligible	all	B	cold	14	5	-0.29723		80	34	-0.180662		14	45	5	6.316176	-0.094013	0.887636
+single	eligible	all	B	dry	11	8	0.524493		61	48	0.572145		11	29	8	8.056277	-0.005116	0.611355
+single	eligible	all	B	joint	11	1	0.132528	2	54	6	0.136238	14	11	29	1	1.424242	-0.038567	0.799479
+single	eligible	all	both	cold	9	3	-0.272655		85	36	-0.190121		9	50	3	4.361111	-0.151235	0.935337
+single	eligible	all	both	dry	6	4	0.397328		66	52	0.580095		6	22	4	4.393939	-0.065657	0.696023
+single	eligible	all	both	joint	6	0	0.076301	1	59	7	0.141642	15	6	22	0	1.424242	-0.237374	1.0
+single	eligible	all	B only vs A only	cold	5	2	-0.341463		28	10	-0.246279		5	9	2	0.428571	0.314286	0.6
+single	eligible	all	B only vs A only	dry	5	4	0.677091		19	16	0.723383		5	7	4	4.8	-0.16	0.888889
+single	eligible	all	B only vs A only	joint	5	1	0.2	1	17	3	0.193604	6	5	7	1	0.2	0.16	0.722222
+early	eligible	all	A	cold	36	12	-0.273652		46	21	-0.178163		34	44	11	16.933333	-0.17451	0.979165
+early	eligible	all	A	dry	25	19	0.618973		38	30	0.605822		25	31	19	15.683333	0.132667	0.231255
+early	eligible	all	A	joint	24	3	0.156211	7	35	4	0.1277	7	24	30	3	3.666667	-0.027778	0.43247
+early	eligible	all	B	cold	14	5	-0.29723		68	28	-0.204202		14	47	5	6.148504	-0.082036	0.870812
+early	eligible	all	B	dry	11	8	0.524493		52	41	0.629349		11	31	8	7.821429	0.016234	0.547811
+early	eligible	all	B	joint	11	1	0.132528	2	48	6	0.140849	12	11	31	1	1.383333	-0.034848	0.792899
+early	eligible	all	both	cold	9	3	-0.272655		73	30	-0.213604		9	52	3	4.222335	-0.135815	0.923648
+early	eligible	all	both	dry	6	4	0.397328		57	45	0.633537		6	23	4	4.227273	-0.037879	0.645542
+early	eligible	all	both	joint	6	0	0.076301	1	53	7	0.146429	13	6	23	0	1.390909	-0.231818	1.0
+early	eligible	all	B only vs A only	cold	5	2	-0.341463		27	9	-0.273984		5	9	2	0.428571	0.314286	0.6
+early	eligible	all	B only vs A only	dry	5	4	0.677091		19	15	0.688966		5	7	4	4.8	-0.16	0.888889
+early	eligible	all	B only vs A only	joint	5	1	0.2	1	18	3	0.182848	6	5	7	1	0.2	0.16	0.722222

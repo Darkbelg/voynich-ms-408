@@ -1,0 +1,57 @@
+# Choosing the right canister
+
+20 December 2026 · [Working premises](../../HYPOTHESES.md) · [45 drawings](canisters.tsv) · [19 possible inscriptions](inscriptions.tsv) · [Earlier study](README.md)
+
+The [historical search](../canister-parallels/README.md) compares these drawings with surviving vessels and illustrations. [Browse the comparisons](../canister-parallels/index.html) or [compare the two Deruta jars](../canister-parallels/index.html#jars-1501).
+
+The [recipe comparison](../recipe-parallels/README.md) sets out the [proposed ingredient groups](../recipe-parallels/index.html#formulas) and [illustrated manuscripts](../recipe-parallels/index.html#folios) and tests the groups against 392 historical lists and variants.
+
+**What would a reader have to recognise to choose the right canister?** Assume that each canister had its own properties and was consistently used for the same purpose. In the practitioner’s understanding, a wrong choice could promote conception when the aim was to prevent it, or reduce the chance of conception when the aim was to promote it. The properties might belong to the vessel, its contents or both. This premise concerns the intended use. The manuscript has yet to establish either effect.
+
+Keep two readings in play.
+
+1. **The canister held the ingredients shown.** The pictures could tell a reader what to take from it.
+2. **The canister held a preparation made from the ingredients shown.** The pictures could tell a reader what went into the product stored there.
+
+For the next comparison, first find the same distinctive plant part in two different combinations, with the canister writing hidden. Record which drawings belong together and where the grouping is unclear. If the same inscription follows that part as its companions change, that favours a reference to the ingredient. If it follows a particular combination across several examples, that favours a preparation. Either pattern could also arise in ordinary stockkeeping. To distinguish the two fertility aims we need an independent clue to the intended use in the accompanying text. A repeated canister alone cannot tell us which way the effect goes.
+
+## The fourth canister on f99r
+
+[Compare both passages](../visualize-roots/f99r-96v/index.html#vessel). Use **G75 at the start** as the working reading proposed in discussion. Keeping the last G75 gives **✚ ■ ● ▲ □ ★ ✚** (G75 G3 G296 G87 G54 G64 G75) in both places.
+
+| Location | Ink | Original Yale pixels |
+|---|---|---|
+| [f99r](../../images/175_99r_1006246.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006246)), fourth red canister, no. 22 in the register | 175133001–007 | x299–483 y2658–2760. Inspect down to y2772 for the possible tail. |
+| [f51r](../../images/101_51r_1006174.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006174)), line 13 before the stem | 101013022–028 | x1444–1662 y1412–1538 |
+
+**I think the same sequence of outlines is likely.** The downward turn at the start of f99r favours G75. Paint obscures the join. The [earlier readers split between G57 and G75](../parallel/review/f99r-100v/compare.tsv#L24). The [visual book](../parallel/review/unreadable.md#L1136) and the inscription register retain the question mark. The last curl also deserves caution.
+
+The readers below worked separately with the ordinary colour scans and illustrated guides, without the proposed match. They shared the same sign categories. See the [later-scan definitions](../parallel/review/late-guide/definitions.tsv) and [key](../parallel/review/late-guide/key.png), the [f51r definitions](../dictionary/10-review/visual/reader-guide/definitions.tsv) and [key](../dictionary/10-review/visual/reader-guide/key.png), and the [close comparisons](../dictionary/10-review/visual/reader-guide/variants.png).
+
+* **Reader A, f99r.** Favoured G75 at the start. The right edge turns left near (319,2749) beneath the curl. Continuity toward (304,2770) is unclear. The next tall form has two posts near x332 and x342 and a right eye. The cup at x355–370 might close, followed by a clearer ring. The diagonal, upper lobe and last return are less certain. A scratch could account for the low trace near (454,2760), leaving G57 possible at the end.
+* **Reader B, f99r.** Read G75 G3 G296 G87 G54 G64 with G75 likely last. The first turn runs from (320,2744) into red toward (298,2772). Saw a left spur, broad right eye, cup, ring, crossing tail and low pocket with an obscured upper lobe. A break near x475 makes the final descent toward (451,2764) uncertain. G57 remains possible there.
+* **Reader C, f51r.** Read all seven groups as above. The first and last descents turn left toward (1460,1529) and (1637,1527). The second form has a large right eye and a short left prong. A left eye is unclear. The gap before the sequence is about 40 pixels, with gaps of 4–12 pixels inside.
+
+Grouping both tall forms as G3 could hide a meaningful difference. The editors give `yteoldy` on f99r and `ykeoldy` on f51r. Compare ZL [f99r.45](../../handoff/sources/ZL3b-n.txt#L6292) and [f51r.13](../../handoff/sources/ZL3b-n.txt#L2244) ([original](https://www.voynich.nu/data/ZL3b-n.txt)), and IT [f99r.45](../../handoff/sources/IT2a-n.txt#L4092) and [f51r.13](../../handoff/sources/IT2a-n.txt#L1394) ([original](https://www.voynich.nu/data/IT2a-n.txt)). Both editions use EVA conventions. Their agreement cannot settle the ink.
+
+Only [f51r](../visualize-roots/f99r-96v/vessel.tsv#L43) has the complete sequence among 2,915 fully classified seven-group runs in the current index. Accepting G75 adds f99r as a second occurrence. Five other runs share the last six groups with another opening. One begins G87 on [f99v](../../images/176_99v_1006247.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006247)), 176021010–016, x1009–1217 y1500–1614, with uncertain spaces on both sides. These are counts of occurrences using the book’s divisions and pooled variants. See the [count](../grounding/frequency/book-counts.tsv#L6360), [display rules](../grounding/frequency/common.py) and [exclusions](../grounding/frequency/inventory.py).
+
+**The layout complicates the reading.** We found f51r by searching the writing. Its crossed root most closely resembles [drawing 80](../visualize-roots/top-five.tsv#L66), beside the **second** canister on f99r. The **fourth** stands beside [drawing 94](../visualize-roots/top-five.tsv#L151), whose foliage and hanging clusters point to [f96v](../../images/174_96v_1006245.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006245)). The writing above the bend, 175134001–007, x621–868 y2453–2592, is separate. [Neither complete sequence was found on f96v](../visualize-roots/f99r-96v/README.md#L32). The repetition gives us a passage to compare. It does not yet let us name an ingredient, preparation or fertility effect.
+
+## What the registers count
+
+The [layout survey](readers.md#L13) counted 18 freestanding drawings on f88–89 and 27 on f99–102. A continuous stem counted once. The unpainted outline on f101r is included. These are 45 depictions across 12 scans. How often the same physical canister or kind of canister recurs is open. On f99v the four canisters accompany eight, six, five and one plant drawings respectively. On f100v one stands beside three tiers. [One row per recipe](README.md#how-well-does-one-jar-per-recipe-fit) is an unsafe starting assumption.
+
+[Canisters](canisters.tsv) gives scan-order numbers, original pixel bounds with margins, local scans and Yale URLs. Right and bottom crop bounds are exclusive. Blank rim coordinates mean the earlier study supplied no agreed top. A zero in `selected_lines` means no internal line was selected. Nearby writing remains separate.
+
+[Inscriptions](inscriptions.tsv) records 19 candidate lines inside 16 drawings, four on each side of f99, eight on scan 180 and three on scan 181. On [f102v2](../../images/181_102v_part_1006252.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006252)), 181108001 and 181115001 begin lines on the body and pedestal of one continuous form. See the [earlier close readings](../reconstruction/05-labels/report.md#L9). Of 130 displayed positions, 58 are unresolved or tentative. Only four lines have no question marks. The register keeps the book’s run boxes and masks tentative groups as `?` in the [current display](../grounding/display.cjs).
+
+The [earlier test](../grounding/README.md#L40) found none of 12 further runs beginning G87 G3 G57 G63 within 260 pixels of 35 agreed vessel tops. That rule would miss all 11 selected f102 lines measured from their own rims and reach just three of eight on f99. For example, 176101001–007 lies inside the first f99v canister. Its centre (502,756.5) is 474.50 pixels from its own top and 242.51 from the next. The [rule](../grounding/evaluate.py#L73) assigned it to the [second top](../grounding/results/objects.tsv#L363). Start with enclosure when deciding where a line belongs. Its meaning remains open.
+
+## Earlier research
+
+* **Michael W. Mönnich (2008)** saw a resemblance at first glance between the simple cylinders and pharmacy jars called albarelli. The ornate forms reminded him of display vessels for theriac. He questioned the pharmacy interpretation because such illustrations were unusual in herbals and recipe books. He also [warned against assuming the following passages were recipes](kit.txt#L296) based on that identification. See the [local text, lines 216–235](kit.txt#L216) and [original, PDF p. 4, right column](https://publikationen.bibliothek.kit.edu/1000008289/19112432#page=4). The comparison offers no identification of the contents.
+* The [f99 search](register.csv) found none of the eight proposed canister inscriptions repeated intact in the eight paragraphs in either edition. Bouchard’s [paired plant labels](../bouchard-overlap/originals/research/2026-11-18-paires-ingredients/RAPPORT.md#L7) ([original](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-11-18-paires-ingredients/RAPPORT.md#L7)) returned 0 of 37 testable pairs locally and 0 of 62 together in 261 jointly delimited Quire 20 entries. These findings weaken the expectation that a recipe repeats its labels verbatim.
+* Bouchard found final EVA `r` in 0 of 36 proposed canister labels versus 22 of 141 plant-fragment labels, counting first words. [Comparison](../bouchard-overlap/originals/research/2026-12-10-etiquettes-et-objets/RAPPORT.md#L13) ([original](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-10-etiquettes-et-objets/RAPPORT.md#L13)). The feature emerged among 54 tests, 19 attachments were uncertain and the prediction failed on tubes and basins. [Follow-up](../bouchard-overlap/originals/research/2026-12-12-recipients-fin-r/RAPPORT.md#L58) ([original](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-12-recipients-fin-r/RAPPORT.md#L58)). These transcription tests cannot identify a canister’s purpose.
+
+Source records with dates and checksums cover the [Yale photographs](../grounding/sources.tsv), [historical study and transcriptions](sources.csv) and [Bouchard archive](../bouchard-overlap/sources.csv). The [archive index](../../archive-index.tsv#L33694) places Mönnich’s PDF in `ms408-028.tar.zst`. The extracted text is available directly here.

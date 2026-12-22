@@ -1,0 +1,16 @@
+# Pilot instructions and data contract
+
+Read repository AGENTS.md first. Only write under your assigned cases/<id>/ (including temporary files), no global changes. Independent case curators should not read other cases. Inspect project holdings, prior research and archive-index.tsv before downloading. Many indexed binaries are absent here. Fetch public original sources into originals/ (use require_escalated on sandbox network failure), keep derived files separate. Use web.run for research. Prefer a small complete facsimile set where available, e.g. PDF of whole MS, or whole IIIF set at usable size plus high-res folios. Save raw catalogues, manifests, sources, supporting figures, metadata. Record any gaps, blocks, and failed URLs in notes. No bulk unbounded downloads. No source uploads. No modern advice.
+ 
+Choose one authentic 1350–1500 manuscript and a continuous passage by a structural rule before transcription. Aim 10–25+ lines in a legible passage (or multiple short consecutive entries), including troublesome lines. When images located send coordinator the path, folio, chosen region/lines ASAP for blind second reading. Do not send proposed words at that stage. You are the first reader. Save initial reading as first.md before comparing editions. No further agents yourself. Distinguish hand from author, date of copy from composition. Use explicit uncertainty. Do not pad with unsupported claims. Document in notes.md with online and relative offline links, exact locators, prior holdings, selection, limitations, arrangement, competing explanations and grammatical discussion. Write in English.
+ 
+For integration create these UTF-8 files within your assigned folder. Paths relative to that folder. TSVs use tab separated fields with header exactly as below, no tabs/newlines in fields, no quoting syntax. Multiple blocks as necessary.
+ 
+sources.tsv (all external originals, one row per file including scans, use sha256sum or hashlib)
+path	url	institution	retrieved	version	sha256
+passages.tsv (one row per coherent passage or block on ONE image, id unique within case, bbox left,top,right,bottom original pixels exclusive, summary of uncertainty in caution, image path to complete local page image JPG/PNG, if from PDF give PDF source as source, URL in sources.tsv. Include English translation, preserving unresolved parts. Use controlled topics separated by | from herbal,pharmacy,reproduction,astrology,bathing,other)
+id	shelfmark	date	origin	language	work	topics	folio	location	image	bbox	source	english	grammar	layout	caution
+lines.tsv (one row per physical line. passage refers to id. Plain text, keep spelling, punctuation, uncertain spaces, abbreviations incl. signs as visible in diplomatic, use parentheses for supplied expansion letters in expanded and square brackets for editorial uncertainty or gaps. Document exceptions. No forced expansions.)
+passage	line	diplomatic	expanded	note
+
+If no image obtainable after serious attempts, save a documented catalogue lead, never backfill readings. Include exact retrieval dates from system clock, checksum, versions where available. Prioritize a verified manageable pilot. Finish within about 12–16 minutes of starting if possible. No Git operations. 

@@ -1,0 +1,16 @@
+A eligible 15 same count 9 same count contrary to key 1 ['07']
+shared tight alignment ['01', '04', '11', '12', '15', '16']
+one 15 positions
+split 2/5 types, 3/7 pairs {'d': ['12', '6'], 'o': ['6', '7']}
+merge 2/5 types, 5/9 pairs {'6': ['O', 'd', 'o'], '5': ['i', 'r']}
+two 15 positions
+split 2/5 types, 3/7 pairs {'d': ['14', '6'], 'o': ['6', '7']}
+merge 2/5 types, 5/9 pairs {'6': ['O', 'd', 'o'], '5': ['i', 'r']}
+B eligible 12 same count 11 same count contrary to key 5 ['20', '21', '28', '29', '33']
+shared tight alignment ['24', '25', '27', '32']
+one 23 positions
+split 1/5 types, 3/17 pairs {'e': ['2', '3']}
+merge 2/4 types, 11/25 pairs {'2': ['a', 'e', 'o'], '5': ['b', 'l']}
+two 23 positions
+split 2/5 types, 4/17 pairs {'e': ['3', '7'], 'b': ['21', '5']}
+merge 4/5 types, 13/26 pairs {'7': ['a', 'e', 'o'], '3': ['c', 'e'], '21': ['b', 'k'], '5': ['b', 'l']}

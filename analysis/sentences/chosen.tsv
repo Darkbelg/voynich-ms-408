@@ -1,0 +1,37 @@
+mode	length	rule	pattern	sample	hits	before_star	other_hits	other	leaves_hit
+parts	1	excess	G9	fit	37	160	31	385	6
+parts	1	excess	G9	check	18	119	20	303	4
+parts	1	excess	G9	pilot	3	23	8	61	1
+parts	1	frequency	G75	fit	62	160	137	385	6
+parts	1	frequency	G75	check	51	119	95	303	6
+parts	1	frequency	G75	pilot	12	23	23	61	2
+parts	2	excess	G8 G9	fit	37	160	28	385	6
+parts	2	excess	G8 G9	check	18	119	20	303	4
+parts	2	excess	G8 G9	pilot	3	23	8	61	1
+parts	2	frequency	G8 G9	fit	37	160	28	385	6
+parts	2	frequency	G8 G9	check	18	119	20	303	4
+parts	2	frequency	G8 G9	pilot	3	23	8	61	1
+parts	3	excess	G8 G8 G9	fit	27	160	19	385	6
+parts	3	excess	G8 G8 G9	check	10	119	9	303	2
+parts	3	excess	G8 G8 G9	pilot	1	23	4	61	1
+parts	3	frequency	G8 G8 G9	fit	27	160	19	385	6
+parts	3	frequency	G8 G8 G9	check	10	119	9	303	2
+parts	3	frequency	G8 G8 G9	pilot	1	23	4	61	1
+combined	1	excess	G13.2	fit	22	160	11	385	6
+combined	1	excess	G13.2	check	6	119	9	303	1
+combined	1	excess	G13.2	pilot	1	23	2	61	1
+combined	1	frequency	G75	fit	62	160	137	385	6
+combined	1	frequency	G75	check	51	119	95	303	6
+combined	1	frequency	G75	pilot	12	23	23	61	2
+combined	2	excess	G296 G75	fit	15	160	10	385	5
+combined	2	excess	G296 G75	check	7	119	4	303	4
+combined	2	excess	G296 G75	pilot	2	23	2	61	1
+combined	2	frequency	G64 G75	fit	31	160	59	385	6
+combined	2	frequency	G64 G75	check	24	119	40	303	6
+combined	2	frequency	G64 G75	pilot	7	23	11	61	2
+combined	3	excess	G296 G64 G75	fit	22	160	24	385	6
+combined	3	excess	G296 G64 G75	check	15	119	17	303	6
+combined	3	excess	G296 G64 G75	pilot	3	23	3	61	1
+combined	3	frequency	G296 G64 G75	fit	22	160	24	385	6
+combined	3	frequency	G296 G64 G75	check	15	119	17	303	6
+combined	3	frequency	G296 G64 G75	pilot	3	23	3	61	1

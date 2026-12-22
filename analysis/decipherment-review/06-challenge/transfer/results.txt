@@ -1,0 +1,54 @@
+Nine synthetic pairs passed both modes.
+
+ZL3b
+f99v.31 lower f99v.34 end end
+blocked f88v.12 otor[a:y]
+f89r2.18 upper f89r2.14 none inside
+f102v2.29 upper f102v2.21 inside inside
+f102v2.29 lower f102v2.31 none inside
+cuts upper
+ cyclic: [0, 0, 0, 0, 0, 0]
+ permutations: [(0, 720)]
+ comparison-only permutations: [(0, 120)]
+cuts lower
+ donor 1 target 1 f99v.31 6346 f99v.34 6350
+ cyclic: [1, 0, 0, 0, 0, 0]
+ permutations: [(0, 600), (1, 120)]
+ comparison-only permutations: [(0, 120)]
+joined upper
+ donor 2 target 1 f88v.14 5756 f99v.22 6335
+ cyclic: [0, 1, 0, 0, 0, 0]
+ permutations: [(0, 600), (1, 120)]
+ comparison-only permutations: [(0, 120)]
+joined lower
+ donor 1 target 1 f99v.31 6346 f99v.34 6350
+ donor 6 target 5 f102v2.29 6613 f89r2.24 5853
+ cyclic: [1, 1, 0, 0, 0, 0]
+ permutations: [(0, 504), (1, 192), (2, 24)]
+ comparison-only permutations: [(0, 96), (1, 24)]
+ Synthetic comparison suffix injections, extra cut and interior decoys passed: 17
+Hypothetical f102v2.22 final s f102v2.29 joined
+
+IT2a
+f99v.31 lower f99v.34 none end
+f89r2.18 upper f89r2.14 none inside
+blocked f102v2.29 e???ddy
+cuts upper
+ cyclic: [0, 0, 0, 0, 0, 0]
+ permutations: [(0, 720)]
+ comparison-only permutations: [(0, 120)]
+cuts lower
+ cyclic: [0, 0, 0, 0, 0, 0]
+ permutations: [(0, 720)]
+ comparison-only permutations: [(0, 120)]
+joined upper
+ donor 2 target 1 f88v.14 3736 f99v.22 4122
+ cyclic: [0, 1, 0, 0, 0, 0]
+ permutations: [(0, 600), (1, 120)]
+ comparison-only permutations: [(0, 120)]
+joined lower
+ donor 1 target 1 f99v.31 4131 f99v.34 4134
+ cyclic: [1, 0, 0, 0, 0, 0]
+ permutations: [(0, 600), (1, 120)]
+ comparison-only permutations: [(0, 120)]
+ Synthetic comparison suffix injections, extra cut and interior decoys passed: 17

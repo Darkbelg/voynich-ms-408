@@ -1,0 +1,10 @@
+part	position	n	controls	hits	false_positives	difference	mean_shuffle	geq
+root	start	29	63	1	12	-0.15599	-0.01497	0.968
+leaf	start	4	88	0	4	-0.04545	0.0503	0.864
+mixed	start	59	33	8	0	0.13559	0.01602	0.272
+root	end	29	63	3	3	0.05583	0.13605	0.982
+leaf	end	4	88	1	9	0.14773	0.01432	0.124
+mixed	end	59	33	6	2	0.04109	-0.01323	0.335
+root	any	29	63	6	11	0.03229	0.14584	0.948
+leaf	any	4	88	0	7	-0.07955	-0.06787	0.739
+mixed	any	59	33	12	3	0.11248	0.06913	0.451

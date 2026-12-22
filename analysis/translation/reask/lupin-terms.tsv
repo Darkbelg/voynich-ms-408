@@ -1,0 +1,25 @@
+mode	term	panels	lupin	wormwood	in_both
+index	G1 G87 G3 G57 G63	23	1	2	1
+index	G2 G4 G75	42	1	2	1
+index	G3 G2 G87 G64 G75	9	0	1	0
+index	G5 G296 G75	33	0	0	0
+index	G64 G13.1	56	0	1	0
+index	G64 G13.2	119	6	1	0
+index	G64 G57 G54	45	1	1	1
+index	G64 G75	76	0	0	0
+index	G75 G3 G75	25	2	1	1
+index	G87 G3 G13.2	50	4	1	1
+index	G87 G3 G57 G63	36	1	2	1
+index	G87 G3 G75	58	4	2	1
+trial	G1 G87 G3 G57 G63	23	1	2	1
+trial	G2 G4 G75	43	1	2	1
+trial	G3 G2 G87 G64 G75	9	0	1	0
+trial	G5 G296 G75	31	0	0	0
+trial	G64 G13.1	54	0	1	0
+trial	G64 G13.2	119	6	1	0
+trial	G64 G57 G54	43	1	1	1
+trial	G64 G75	70	0	0	0
+trial	G75 G3 G75	24	2	1	1
+trial	G87 G3 G13.2	50	3	1	1
+trial	G87 G3 G57 G63	35	1	2	1
+trial	G87 G3 G75	57	4	2	1

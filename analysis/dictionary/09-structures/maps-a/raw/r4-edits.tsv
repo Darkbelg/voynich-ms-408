@@ -1,0 +1,195 @@
+scan	action	replaces	x0	y0	x1	y1	turn	visible	caution
+43	draw	G1.1 G5.1	327	363	602	506	0	Tall twin loop with leftward curl above row opening.	Curl assignment by contact.
+43	draw	G2.1 G5.2	608	381	801	502	0	Top joins tall stems dipping into row.	Left curl near previous end.
+43	draw	G5.3	832	397	1086	509	0	Pale paired high mark on upright.	Faint shading through leaf.
+43	draw	G3.1 G5.4	1117	399	1216	514	0	Two loops on uprights beside low rounds.	Close to next row.
+43	draw	G3.2 G5.5	1241	407	1398	523	0	Connected tall pair above short slants.	Close row spacing.
+43	draw	G5.6 G4.1	1416	464	1564	531	0	Low slants ending in returning curve before clear interval.	Gap for indexing only.
+43	draw	G5.6 G4.1	1571	426	1915	531	0	Oval followed by raised strokes, final loop rises into G4.1.	Faint central strokes.
+43	draw	G7.5 G11.1	1058	584	1214	667	0	Low hooked end with small downstroke.	Tail proximity.
+43	draw	G7.6 G11.2	1224	598	1396	671	0	Both boxes cross one line of dark strokes.	Uneven baseline.
+43	draw	G8.1 G12.1 G13.1	333	638	526	743	0	Initial tall pair and terminal curved head belong to one row.	Close to upper line.
+43	draw	G8.2 G13.2	547	651	683	750	0	Raised loop pair over short run.	Contact at left.
+43	draw	G9.1 G13.4	874	652	992	764	0	High mark continues down to horizontal.	Edge faint.
+43	draw	G10.1 G13.6	1237	667	1469	778	0	Upper loop connected to stem beside low oval.	Near lower line.
+43	exclude	G16.1	1376	850	1475	913	0	Blue wash below row.	No distinct writing visible.
+43	draw	G19.1 G21.4	824	1487	927	1626	0	Long upright joins high loop and low cross stroke.	High loop clear.
+43	draw	G20.1 G21.1	359	1487	496	1610	0	Tall pair starts run.	Upper left thin.
+43	draw	G21.6 G22.1 G22.2	1140	1546	1326	1663	0	Hanging opening curve and tall pair before slants.	Right gap narrow.
+43	exclude	G21.7	1278	1542	1434	1605	0	Branch contours above writing.	No distinct writing visible.
+43	exclude	G22.4	1450	1606	1534	1669	0	Ochre branch over row.	No distinct writing visible.
+43	draw	G25.6 G24.6	1239	1779	1364	1853	0	Two low curves and descending tail before broad space.	Tail near next row.
+43	draw	G25.6 G24.6	1373	1728	1606	1843	0	Crossed upright and raised loop pair on row.	Small isolated fleck above.
+43	exclude	G29.1	1732	1550	1829	1598	0	Branch contour with adjacent loop below.	No distinct writing visible.
+43	draw	G30.1	1661	1556	2055	1656	0	Paired high strokes to right of stem above baseline.	Branch overlaps upper left.
+43	draw	G32.1 G33.1	1676	1730	1841	1836	0	Twin loops rise from central pair of strokes.	Left opening low.
+43	draw	-	2310	252	2381	364	0	Two curved lobes under strip beside folio number.	Part of adjacent leaf number, not main text.
+44	draw	G1.1 G2.1 G3.1	749	427	1031	563	0	Paired high loops and left hook begin line, raised return at end.	First and last marks reach below.
+44	draw	G2.2 G3.2	1050	425	1251	557	0	High angular loop with upright reaching row.	Graphic grouping only.
+44	draw	G3.3	1284	468	1398	568	0	Tall pair flanked by low rounds.	Graphic grouping only.
+44	draw	G2.3 G3.4	1403	470	1555	576	0	Raised pair above crosspiece.	Graphic grouping only.
+44	draw	G2.4 G3.5	1572	488	1721	582	0	Raised pair above adjacent curves.	Graphic grouping only.
+44	exclude	G6.1	1360	719	1466	782	0	Scalloped leaf contour or paint.	No distinct writing visible.
+44	exclude	G14.2	1309	872	1342	906	0	Scalloped leaf contour or paint.	No distinct writing visible.
+44	exclude	G16.3	1369	948	1421	1010	0	Scalloped leaf contour or paint.	No distinct writing visible.
+44	exclude	G23.1	1227	1257	1255	1299	0	Scalloped leaf contour or paint.	No distinct writing visible.
+44	exclude	G24.4	1193	1280	1220	1339	0	Scalloped leaf contour or paint.	No distinct writing visible.
+44	draw	G7.2	1024	719	1199	837	0	Two low hooks with raised pair before broad interval.	Tail near next row.
+44	draw	G7.2	1204	739	1342	843	0	Cross stroke and low round before tall pair.	Leaf at right.
+44	draw	G8.3 G14.1	1108	834	1342	906	0	Both overlap same greyed run.	Ink loss or smudge.
+44	draw	G9.1 G15.1 G16.1	717	875	888	989	0	Broad opening curl descends to row.	Graphic grouping only.
+44	draw	G15.2 G15.3 G16.2	904	906	1166	1011	0	High return over run ending before oval.	Stain masks parts.
+44	draw	G15.2 G15.3 G16.2	1169	907	1359	1009	0	Low round before high pair, slants and return.	Touches green.
+44	draw	G17.2 G21.1	906	1005	1015	1072	0	Short curves covered twice.	Graphic grouping only.
+44	draw	G19.1 G22.1	735	1137	934	1245	0	High twin stems followed by low curves, duplicate lower fragment.	Following row also rises here.
+44	draw	G19.4	1278	1159	1477	1267	0	Raised pair with low hooked chain before distinct space.	Lower edge beside leaf.
+44	draw	G19.4	1492	1170	1854	1269	0	Round and twin stems before slants and loops.	Small spot above unclear.
+44	draw	G20.1 G24.2	938	1251	1093	1326	0	Upper loop on left and final return.	Graphic grouping only.
+44	draw	G20.2 G24.3	1099	1264	1154	1326	0	Single bend above low detached short stroke.	Unclear relation to preceding return.
+44	draw	G25.2	986	1311	1173	1403	0	Stop before scalloped leaf.	Graphic grouping only.
+44	draw	G10.1	2188	473	2498	561	0	Raised hooks visible over low forms.	Graphic grouping only.
+45	draw	G1.1 G2.2	622	353	832	470	0	Hook at left joins raised stem.	Graphic grouping only.
+45	draw	G1.2 G2.5	1291	376	1463	478	0	Angular head above upright.	Graphic grouping only.
+45	draw	G1.3 G2.6	1482	377	1667	486	0	Loop at top descends to row.	Graphic grouping only.
+45	draw	G2.4	995	367	1270	474	0	Raised loops over left half and small elevated arch on right.	Graphic grouping only.
+45	draw	G4.6 G6.5	1189	591	1342	696	0	Raised loop pair at beginning of low run.	Graphic grouping only.
+45	draw	G5.1 G6.8	1664	598	1864	702	0	Loop on upright crossed by small curve.	Graphic grouping only.
+45	draw	G6.7	1465	602	1639	709	0	Paired loops above second stroke.	Graphic grouping only.
+45	draw	G7.9 G8.9	1728	735	1891	835	0	Paired loops attached to long stems.	Graphic grouping only.
+45	draw	G8.8	1410	771	1595	837	0	Slants and curves before wide interval.	Graphic grouping only.
+45	draw	G8.8	1608	769	1707	838	0	Three dark shapes after space.	Graphic grouping only.
+45	draw	G9.1 G10.1	332	834	457	906	0	Lower box duplicates ink on same row.	Graphic grouping only.
+45	draw	G9.2 G10.2	482	832	673	900	0	Lower box duplicates ink on same row.	Graphic grouping only.
+45	draw	G9.3 G10.3	694	830	872	899	0	Lower box duplicates ink on same row.	Graphic grouping only.
+45	draw	G9.4 G10.4	897	833	1140	906	0	Lower box duplicates ink on same row.	Graphic grouping only.
+45	draw	G9.5 G10.5	1160	836	1259	900	0	Lower box duplicates ink on same row.	Graphic grouping only.
+45	draw	G9.6 G10.6	1283	845	1507	908	0	Lower box duplicates ink on same row.	Graphic grouping only.
+45	draw	G9.7 G10.7	1531	849	1714	907	0	Lower box duplicates ink on same row.	Graphic grouping only.
+46	draw	M1 G3.1	669	380	912	556	0	Tall opening followed by low loops doubled across baseline.	Graphic grouping only.
+46	draw	G2.1 G3.2 G3.3	933	482	1168	559	0	One row indexed twice across lower halves.	Graphic grouping only.
+46	draw	G1.1 G2.3	1443	428	1619	538	0	Loop pair above attached upright.	Graphic grouping only.
+46	draw	G1.2 G2.4 G4.1	1654	443	1788	559	0	Loops and duplicate lower piece on same row.	Graphic grouping only.
+46	draw	G1.3 G2.6 G16.1 G16.2	1902	440	2074	547	0	High loops and duplicate lower pieces.	Graphic grouping only.
+46	draw	G2.7 G16.3	2098	445	2347	544	0	Tall pair and duplicate lower strip.	Graphic grouping only.
+46	draw	G2.8 G16.4	2358	472	2391	534	0	Same short bend.	Graphic grouping only.
+46	draw	G20.1 G21.2	2224	819	2408	914	0	High terminal curve returns toward slant.	Graphic grouping only.
+46	draw	G21.1	1970	821	2203	913	0	Loop pair and small raised hook above line.	Graphic grouping only.
+46	draw	-	1977	930	2099	990	0	Bent stroke, round and crossed strokes on right of blue ray.	Very close to ray but distinct.
+46	draw	G24.1	2016	1047	2167	1130	0	Low cross and tall pair after leaf fringe.	Fringe touches row.
+47	draw	G1.1 G2.2	766	405	963	540	0	Tall angular loop left and terminal return.	Graphic grouping only.
+47	draw	G2.3	989	426	1084	543	0	Pale narrow arch directly above low curves.	Air gap uncertain.
+47	exclude	G3.6	1424	543	1450	586	0	Edge of green leaf.	No distinct writing visible.
+47	draw	G17.1	446	1485	736	1579	0	Oval and looped crossed strokes to final return before gap.	Tiny fleck above.
+47	draw	G17.1	753	1493	929	1575	0	Round and small curves before raised return.	Graphic grouping only.
+47	draw	G17.4	1193	1478	1248	1547	0	Isolated bent stroke extends past edge.	Graphic grouping only.
+47	draw	G19.1	420	1636	617	1717	0	Left sweep into bent shape above low curves.	Opening flourish.
+47	draw	-	1221	1696	1266	1747	0	Distinct dark reversed bend after G20.5, below G19.5.	Detached, line assignment provisional.
+48	draw	G1.1 G6.8	2263	418	2387	567	0	Dark bulb on high upright ending at low curves.	Graphic grouping only.
+48	draw	G2.1 G6.6	1879	448	2156	567	0	Angular high loop descends into line.	Graphic grouping only.
+48	draw	G3.1 G6.7	2183	461	2265	565	0	Pair of loops on tall stems.	Graphic grouping only.
+48	draw	G4.1 G6.1	626	474	842	594	0	Raised crossed strokes descend to first line.	Graphic grouping only.
+48	draw	G5.1 G6.4	1273	492	1582	588	0	Small paired loops over low curves.	Graphic grouping only.
+48	draw	G5.2 G6.5	1625	460	1829	574	0	Extended top above first strokes.	Graphic grouping only.
+48	draw	G6.2	868	489	1081	597	0	High pale loop over darker crossing.	Graphic grouping only.
+48	draw	G6.3	1108	482	1229	590	0	Pale hook above upright at green wash.	Graphic grouping only.
+48	draw	G11.1 G12.1	633	931	834	1040	0	High pair continuous with initial stems.	Graphic grouping only.
+48	draw	G12.3	1021	925	1150	1050	0	High loop over rise from horizontal.	Graphic grouping only.
+48	draw	G12.4	1159	954	1236	1056	0	Detached curve above two low forms.	Connection unclear.
+48	draw	G14.1 G15.1	647	1123	842	1226	0	Two raised heads on low run.	Graphic grouping only.
+48	draw	G19.1 G20.1	654	1462	772	1563	0	Left rising stroke over low dark ink.	Touches smudge.
+48	draw	G20.3	944	1464	1065	1568	0	Paired raised strokes over low horizontal.	Graphic grouping only.
+48	draw	G20.7	1508	1447	1719	1548	0	Raised loop near green leaf.	Graphic grouping only.
+49	draw	G1.1 G3.3	1019	329	1111	441	0	Paired high loops on uprights.	Graphic grouping only.
+49	draw	G1.2 G3.4	1125	344	1275	438	0	Raised fleck above low curve.	Affiliation provisional.
+49	draw	G2.1 G3.6	1674	323	1883	437	0	Pale angular high stroke over opening.	Graphic grouping only.
+49	draw	G7.1 G9.1 G9.2	398	679	719	779	0	Tall pair and low chain over two duplicate strips.	Descender near following line.
+49	draw	G9.3 G10.2	574	742	800	835	0	Top pair attached to next line.	Graphic grouping only.
+49	draw	G10.1	412	765	544	844	0	Pale pair rises toward previous line.	Graphic grouping only.
+49	draw	G7.6 G11.1	1548	664	1731	732	0	Same low strokes boxed twice.	Graphic grouping only.
+49	draw	G7.7 G11.2	1773	659	1999	731	0	Same low strokes boxed twice.	Graphic grouping only.
+50	draw	G1.1 G3.5	1601	343	1835	455	0	Raised loop pair on high stroke.	Graphic grouping only.
+50	draw	G1.2 G3.6	1887	356	2094	456	0	Raised loop pair on tall stems.	Graphic grouping only.
+50	draw	G1.3 G3.7	2130	331	2359	466	0	Pair of loops on high upright.	Graphic grouping only.
+50	draw	G2.1 G3.8	2374	377	2475	462	0	Raised terminal curve.	Graphic grouping only.
+50	draw	G3.2	1202	345	1274	446	0	Two stems with faint high curves.	Graphic grouping only.
+50	draw	G7.1 G8.1	823	686	919	754	0	Duplicate lower parts.	Graphic grouping only.
+50	draw	G7.2 G8.2	948	658	1170	755	0	Tall pair above doubled baseline.	Graphic grouping only.
+50	draw	G7.3 G8.3 G8.4	1196	683	1358	754	0	Low forms boxed twice.	Graphic grouping only.
+50	draw	G7.4 G8.5	1396	679	1564	754	0	Duplicate lower parts.	Graphic grouping only.
+50	draw	G7.5 G8.6	1598	691	1812	754	0	Duplicate lower parts.	Graphic grouping only.
+50	draw	G9.1	804	747	1007	819	0	Low forms around extended upright pair before interval.	Following marks could continue.
+50	draw	G9.1	1016	754	1197	820	0	Crossed and curved strokes before space.	Graphic grouping only.
+50	draw	G9.1	1209	740	1426	821	0	Crossed upright and loop pair before curves.	Graphic grouping only.
+50	exclude	G11.1	2182	749	2233	775	0	Clear gap between rows beneath slants.	No distinct writing visible.
+50	exclude	G11.2	2275	749	2301	780	0	Clear gap between rows beneath slants.	No distinct writing visible.
+50	draw	G11.3 G12.3	2173	766	2409	843	0	Terminal high bend over small slants, separate bend farther right.	Faint overlaps.
+51	draw	G1.1 G1.2 G2.1	302	366	507	479	0	Both high pairs rise from opening run.	Graphic grouping only.
+51	draw	G1.3 G9.1	1045	405	1203	507	0	Angular loop joins tall first stroke.	Graphic grouping only.
+51	draw	G8.1 G9.2	1221	419	1457	516	0	Dark high pair above central upright.	Graphic grouping only.
+51	draw	G8.2 G9.3	1492	421	1659	522	0	Pale high pair above left strokes.	Graphic grouping only.
+51	exclude	G10.1	1034	528	1055	568	0	Only plant stem contours.	No distinct writing visible.
+51	exclude	G12.3	1664	668	1729	731	0	Only plant stem contours.	No distinct writing visible.
+51	exclude	G19.1	1665	678	1725	741	0	Only plant stem contours.	No distinct writing visible.
+51	exclude	G29.1	1428	919	1478	982	0	Only plant stem contours.	No distinct writing visible.
+51	draw	G4.5 G11.1	1151	564	1353	650	0	Small oval with descending tail before tall pair.	Tail near branch.
+51	draw	G6.5 G13.1	1020	716	1165	815	0	Bent stroke followed by two low forms, final tail returns left.	Branch immediately to right.
+51	draw	G11.3 G18.1	1629	597	1745	664	0	Same dark strokes before right branch.	Graphic grouping only.
+51	draw	G12.4 G19.2	1760	679	1918	745	0	First dark loop in same row as slants.	Graphic grouping only.
+51	draw	G14.1 G20.1	1684	738	1911	805	0	First half of same line appears twice.	Graphic grouping only.
+51	draw	G15.1 G15.2 G16.1	1962	444	2294	557	0	Two tall shapes extend upward from top right row.	Graphic grouping only.
+51	draw	G7.3 G6.3	720	712	846	840	0	Fine downcurve from row above.	Tail close to next row.
+51	draw	G7.1 G21.2	328	768	534	861	0	Fine tail extends down from terminal loop.	Graphic grouping only.
+51	draw	G21.1 G24.1	313	835	429	950	0	Raised crossed shape follows left stem down to run.	Graphic grouping only.
+51	draw	G23.1 G24.2	447	865	658	959	0	Heavy dark loop pair.	Graphic grouping only.
+51	draw	G22.1 G24.5	982	856	1276	958	0	Upright pair at start, high arch near end and isolated bend beside stem.	Terminal bend may be separate.
+51	draw	G28.1 G28.2 G29.2	1495	850	1930	998	0	Two raised strokes reach down to row after right fork.	Small spaces flank tall forms.
+51	draw	G30.1	1522	981	1587	1043	0	Low oval and loop beside leaf.	Right loop intersects paint.
+52	exclude	G1.1	1460	370	1495	431	0	Dark patch continuous with upper diagonal stain.	No distinct writing visible.
+52	draw	G2.1 G5.1	578	445	809	561	0	Pale high hooked stem rises above low opening.	Graphic grouping only.
+52	draw	G3.1 G3.2 G5.4	1298	383	1537	542	0	Dark left knot on long upright, right pair of lighter high loops.	Upper edge near diagonal stain.
+52	draw	G5.5	1551	460	1614	525	0	Isolated curved stroke bends left beyond box.	Graphic grouping only.
+52	draw	G5.8	1920	397	2135	515	0	High loops over upright.	Graphic grouping only.
+52	draw	G3.3 G5.9	2167	379	2347	502	0	Paired high top over opening strokes.	Graphic grouping only.
+52	draw	G5.10	2370	390	2507	509	0	Pale paired top above upright.	Graphic grouping only.
+52	draw	G4.1 G5.11	2525	412	2651	512	0	Elevated dark hook on line.	Graphic grouping only.
+52	draw	G7.1 G8.1 G8.2	584	628	804	733	0	Leading sweep and loop attached to central upright.	Graphic grouping only.
+52	draw	G7.2 G8.3	800	615	957	721	0	Top loops on upright with cross stroke extending left.	Cross stroke reaches previous return.
+52	draw	G11.11 G12.9	2519	805	2721	931	0	Tail curves down and left from final low form.	Graphic grouping only.
+52	draw	G14.1 G15.1	558	1116	812	1253	0	Two long tapering tails sweep left from baseline.	Graphic grouping only.
+52	draw	G14.2	830	1100	1018	1266	0	Final low stroke descends then sweeps left toward foliage.	Graphic grouping only.
+52	draw	G14.3	1041	1097	1272	1185	0	High angular loop above rising terminal pair.	Graphic grouping only.
+53	draw	G1.1 G2.2	789	479	1035	595	0	Tall loop pair over low row.	Graphic grouping only.
+53	draw	G1.2 G2.3	1048	438	1282	599	0	Long lateral flourish above upright ending at low curve.	Extends over next run.
+53	draw	G6.3	800	837	1103	949	0	High loops on crossed pair and arch over right half.	Graphic grouping only.
+53	draw	G6.4 G6.5	1083	816	1416	940	0	Long rising stem supports paired loops over two sets of low curves.	Thin low horizontal across gap.
+53	draw	G7.2	549	941	631	1032	0	Isolated pair of tall uprights with loops.	Graphic grouping only.
+53	exclude	G8.1	1632	525	1686	588	0	Plant contour or green edge.	No distinct writing visible.
+53	exclude	G9.1	1620	568	1660	628	0	Plant contour or green edge.	No distinct writing visible.
+53	exclude	G27.1	1644	2220	1667	2269	0	Plant contour or green edge.	No distinct writing visible.
+53	exclude	G29.4	1984	2349	2019	2402	0	Plant contour or green edge.	No distinct writing visible.
+53	exclude	G31.1	1758	2468	1861	2512	0	Plant contour or green edge.	No distinct writing visible.
+53	draw	G9.2	1686	551	1751	630	0	Pale upturned stroke and detached upper hook.	Near blue petal.
+53	draw	G10.2	1831	593	2118	714	0	Large returning loop at right edge and pair at left.	Graphic grouping only.
+53	draw	G15.1 G17.2 G18.4	1090	2165	1272	2311	0	Broad head on long upright.	Graphic grouping only.
+53	draw	G16.1 G18.1	467	2164	650	2303	0	Opening upright supports high pair.	Graphic grouping only.
+53	draw	G17.1 G18.3	833	2189	1100	2301	0	High pair continuous with long stems.	Graphic grouping only.
+53	draw	G19.3	815	2293	902	2391	0	Isolated dark paired stems with high loops.	Graphic grouping only.
+53	draw	G19.6	1166	2302	1264	2394	0	Dark upper pair on two tall stems.	Graphic grouping only.
+53	draw	G20.1 G21.3	908	2383	1143	2484	0	Two pale loops over following uprights.	Right loop approaches descending tail.
+53	draw	G20.2 G19.5	1072	2327	1176	2437	0	Low round with long tapering tail.	Passes next raised loop.
+53	draw	G22.1 G23.3	783	2490	941	2584	0	Two arches above low chain.	Graphic grouping only.
+53	draw	G22.2 G23.4	972	2481	1019	2572	0	Small dark descending return.	Graphic grouping only.
+53	draw	G24.1 G25.3	846	2566	1023	2682	0	Terminal arch curves down to low end.	Graphic grouping only.
+53	draw	G23.2	532	2484	762	2587	0	High paired top extends left above preceding strokes.	Graphic grouping only.
+53	draw	G23.7	1235	2479	1312	2568	0	Isolated paired stems joined to top.	Graphic grouping only.
+53	draw	G25.5	1246	2558	1596	2664	0	Large high pair over horizontal and row.	Graphic grouping only.
+53	draw	G27.2 G28.1	1634	2221	1838	2332	0	High arc connected at right.	Graphic grouping only.
+53	draw	G30.2	1763	2399	1960	2500	0	High loops to left of round and descending hooked end.	Tail near leaf.
+53	draw	-	0	415	29	508	0	Two clipped hooks at left edge.	Facing page, repeats scan 52.
+53	draw	-	0	505	50	592	0	Dark loops and descending tail.	Facing page, repeats scan 52.
+53	draw	-	0	568	68	670	0	Two partial curves, right with tall return.	Facing page, repeats scan 52.
+53	draw	-	0	650	49	706	0	Clipped curved strokes with low slants.	Facing page, repeats scan 52.
+53	draw	-	0	704	52	781	0	Slants and raised hook.	Facing page, repeats scan 52.
+53	draw	-	0	795	68	903	0	Loop and round with extended tail.	Facing page, repeats scan 52.
+53	draw	-	0	900	13	943	0	Tip of return.	Facing page, repeats scan 52.
+53	draw	-	0	958	66	1081	0	Low round and paired curves with downward tail.	Facing page, repeats scan 52.

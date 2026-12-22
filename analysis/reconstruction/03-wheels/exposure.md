@@ -1,0 +1,12 @@
+# Navigation and possible prior cues
+
+The lead saw the free-text view_note column of the project [panel inventory](../../../inventory/panels.csv) when selecting development rows. The [initial brief](instructions.md) allowed the readers to use that inventory for navigation. It did not explicitly exclude the last field. No exposure log at field level exists here. Reader 09 [identified an interruption](09/notes3.md) and 10 [located an opening farther inward](10/notes3.md) on 132 during their third passes. They followed different bands. I cannot certify that any individual reader saw or avoided that field. Batch 4 used only the filtered table and geometry chosen after comparing earlier coverage. The later briefs gave geometric targets and did not ask for independent discovery of features or layouts. [Filtered navigation](navigation.csv) retains only scan, panel and the four coordinate fields for this range's development panels. Use it for future work. No reader was restarted or shown another observer's report.
+
+Readers | Scans where their assigned rows could carry earlier descriptions | Treatment
+---|---|---
+01–04 | No free-text notes on assigned rows | Same imaging and models still limit independence
+05–06 | 122 | Possible edge duplication cue. Reader 06 [explicitly excludes the exposed edge](06/notes.md). This does not identify the source of the judgment.
+07–08 | 123, 124, 126 | Creases, layout and associated writing described. Other scans may name these panels as possible duplicates, beyond this pair's assigned range.
+09–10 | 127–132 | Descriptions of figures, folds, a possible repeated edge, an opening and a proposed relationship between two views. Reader 09 [leaves slivers at context level](09/notes.md).
+
+Specifically quarantine possible shared strips on 122/123 and 126/127 from repeat counts. The [130 window](lead/1300-check.png) at 72r1 (2320,1040)–(3250,1830) shows darker, differently situated ink inside a ragged perimeter. The [132 window](lead/132-check.png) at 72v1 (1820,1280)–(2600,2050) shows lines through an opening. I sought these windows after seeing the cue. Do not join the interior traces to the surrounding lines or count the two openings as independent evidence of a match. Whether they correspond geometrically needs separate registration. A further possible 118/119 edge repetition is suggested in [05](05/notes3.md) and [06](06/notes3.md). It is unverified. All raw observations stand.

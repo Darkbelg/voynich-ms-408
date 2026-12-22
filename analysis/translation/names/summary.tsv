@@ -1,0 +1,72 @@
+plant	working	decision	result	index	shelf	ambiguous	broader	competitor	contrast	name	product	unlabelled	variety
+1	Deadly nightshade	PLANTS.md#L21	candidate	6	5	4	0	4	0	3	0	0	0
+2	Vervain	PLANTS.md#L22	candidate	13	9	2	0	2	1	16	0	0	1
+3	Black henbane	PLANTS.md#L23	candidate	6	11	0	12	1	1	2	0	0	1
+4	Pansy	PLANTS.md#L27	broader only	7	3	0	4	1	4	0	1	0	0
+5	Castor	PLANTS.md#L28	candidate	9	1	3	0	1	2	3	0	0	1
+6	Herb Paris	PLANTS.md#L29	candidate	5	4	2	0	1	1	5	0	0	0
+7	Water lily	PLANTS.md#L30	candidate	8	1	1	0	0	0	5	0	0	3
+8	Poppy	PLANTS.md#L31	candidate	22	9	0	0	3	3	5	1	0	19
+9	Daisy	PLANTS.md#L32	ambiguous only	5	1	4	0	2	0	0	0	0	0
+10	Knapweed	PLANTS.md#L36	candidate	6	1	0	1	1	4	0	0	0	1
+11	Hemp	PLANTS.md#L37	candidate	9	0	0	0	1	3	3	0	0	2
+12	Borage	PLANTS.md#L38	candidate	7	4	0	4	0	0	7	0	0	0
+13	Cranesbill	PLANTS.md#L39	candidate	7	1	2	0	2	0	4	0	0	0
+14	Lunaria	PLANTS.md#L40	candidate	5	5	0	0	0	0	3	0	0	7
+15	Dropwort	PLANTS.md#L41	candidate	6	0	0	0	1	1	4	0	0	0
+16	Nigella	PLANTS.md#L42	candidate	6	1	2	0	1	0	4	0	0	0
+17	Rupturewort	PLANTS.md#L43	candidate	5	0	2	0	1	0	2	0	0	0
+18	Yarrow	PLANTS.md#L44	candidate	6	1	1	0	1	0	5	0	0	0
+19	Black bryony	PLANTS.md#L45	candidate	5	1	1	0	1	1	3	0	0	0
+20	Self-heal	PLANTS.md#L46	ambiguous only	3	0	2	0	1	0	0	0	0	0
+21	Speedwell	PLANTS.md#L47	ambiguous only	7	1	4	0	2	2	0	0	0	0
+22	Masterwort	PLANTS.md#L48	gap	1	0	0	0	1	0	0	0	0	0
+23	Bistort	PLANTS.md#L49	candidate	7	2	2	0	1	0	6	0	0	0
+24	Bogbean	PLANTS.md#L50	gap	3	0	0	0	1	2	0	0	0	0
+25	Plantain	PLANTS.md#L51	candidate	10	10	1	0	1	0	10	2	0	6
+26	Campion	PLANTS.md#L52	candidate	4	0	2	0	1	0	1	0	0	0
+27	Butterbur	PLANTS.md#L53	candidate	4	0	1	0	1	0	2	0	0	0
+28	Lupin	PLANTS.md#L54	candidate	8	0	0	0	1	0	4	0	0	3
+29	Mercury	PLANTS.md#L55	candidate	5	3	0	0	1	3	2	0	0	2
+30	Houseleek	PLANTS.md#L56	candidate	4	0	0	0	1	0	3	0	0	0
+31	Thistle	PLANTS.md#L57	candidate	6	0	2	0	2	0	2	0	0	0
+32	Dragon arum	PLANTS.md#L58	candidate	7	3	0	0	0	1	7	0	0	2
+33	Eryngo	PLANTS.md#L59	candidate	4	0	0	0	0	2	2	0	0	0
+34	Moss	PLANTS.md#L60	gap	3	0	0	0	1	2	0	0	0	0
+35	Spotted persicaria	PLANTS.md#L61	candidate	6	0	0	0	1	2	3	0	0	0
+36	Burnet	PLANTS.md#L62	candidate	8	4	5	0	0	1	6	0	0	0
+37	Bittercress	PLANTS.md#L63	gap	2	0	0	0	1	0	0	0	1	0
+38	Burdock	PLANTS.md#L64	candidate	4	0	0	0	1	0	3	0	0	0
+39	Elecampane	PLANTS.md#L65	candidate	6	2	1	0	2	0	5	0	0	0
+40	Pot marigold	PLANTS.md#L66	candidate	4	0	0	0	1	0	3	0	0	0
+41	Ground ivy	PLANTS.md#L67	candidate	4	0	1	0	1	0	2	0	0	0
+42	Artichoke or cardoon	PLANTS.md#L68	gap	4	0	0	0	2	2	0	0	0	0
+43	Twinflower	PLANTS.md#L69	gap	2	0	0	0	2	0	0	0	0	0
+44	Asarabacca	PLANTS.md#L70	candidate	9	0	0	0	2	0	7	0	0	0
+45	Teasel	PLANTS.md#L71	candidate	7	1	2	0	1	0	3	0	0	2
+46	Liquorice	PLANTS.md#L72	candidate	6	2	0	0	1	0	7	0	0	0
+47	Wood anemone	PLANTS.md#L73	broader only	3	0	0	2	0	0	0	0	1	0
+48	Comfrey	PLANTS.md#L74	candidate	9	1	0	0	1	3	6	0	0	0
+49	Germander	PLANTS.md#L75	candidate	10	1	4	0	1	3	3	0	0	0
+50	Peony	PLANTS.md#L76	candidate	8	2	0	0	1	0	4	0	0	5
+51	Baneberry	PLANTS.md#L77	gap	3	1	0	0	4	0	0	0	0	0
+52	Wormwood	PLANTS.md#L78	candidate	8	4	0	0	1	0	6	0	0	5
+53	Bindweed	PLANTS.md#L82	candidate	5	0	0	0	1	0	4	0	0	0
+54	Nettle	PLANTS.md#L83	candidate	5	1	0	0	1	1	4	0	0	0
+55	Sorrel	PLANTS.md#L84	broader only	8	0	0	3	2	3	0	0	0	0
+56	Wild strawberry	PLANTS.md#L85	candidate	5	0	0	0	1	0	4	0	0	0
+57	Tuberous orchid	PLANTS.md#L86	candidate	15	3	4	0	2	2	10	0	0	0
+58	Oak	PLANTS.md#L87	candidate	6	2	0	0	0	0	5	3	0	0
+59	Maidenhair fern	PLANTS.md#L88	candidate	6	1	1	0	0	1	5	0	0	0
+60	White bryony	PLANTS.md#L89	candidate	7	1	0	0	0	1	7	0	0	0
+61	Columbine	PLANTS.md#L90	candidate	2	0	0	0	1	0	1	0	0	0
+62	Ivy	PLANTS.md#L91	candidate	6	0	0	0	1	0	5	0	0	0
+63	Polypody	PLANTS.md#L92	candidate	6	2	1	0	0	0	7	0	0	0
+64	Cinquefoil	PLANTS.md#L93	candidate	11	3	1	0	2	0	11	0	0	0
+65	Solomon’s seal	PLANTS.md#L94	candidate	9	1	3	0	1	2	4	0	0	0
+66	Lily	PLANTS.md#L95	candidate	9	3	0	0	1	0	6	0	0	5
+67	Cowslip	PLANTS.md#L96	candidate	7	0	2	0	1	0	4	0	0	0
+68	Cypress	PLANTS.md#L97	candidate	4	0	0	0	1	0	3	0	0	0
+69	Cyclamen	PLANTS.md#L98	candidate	6	1	0	0	1	0	6	0	0	0
+70	Mint	PLANTS.md#L99	candidate	9	4	0	0	1	0	5	0	0	7
+71	Lesser celandine	PLANTS.md#L100	candidate	8	1	1	0	1	3	3	0	1	0

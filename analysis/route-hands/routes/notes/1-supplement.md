@@ -1,0 +1,3 @@
+Detail and coarse repeat views. No rating or nearest changes. Detail 1 P r1 left shows a tiny open-looking raised loop above the bar where coarse shows a spot. Coarse 3 45 r2 middle merges the small loops, obscuring contacts. No further recognition.
+
+Coarse 2 83 partial against each at low confidence. U-like tall loop over short strokes r2 left, W-like deep hanging strokes r2 right and spaced clusters, P-like short teeth and horizontal bars r3 center. Across all three rows the low strokes form unusually dense dark strips with long horizontal extensions and few distinct twin posts or separate rounds. Cannot tell how much actually joins or whether small loops close. No close counterpart added.
