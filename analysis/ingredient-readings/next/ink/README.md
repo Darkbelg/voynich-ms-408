@@ -1,0 +1,34 @@
+# A closer match on another plant panel
+
+25 December 2026 · [Compare all 33 windows](index.html) · [Rule fixed before reading](protocol.md) · [Two readings per site](scores.tsv) · [Coordinates](locations.tsv) · [Sources and hashes](sources.tsv)
+
+**The five positions on f99v do not single out f39v.** Five other occurrences on four plant panels fit the f99v outlines better under the original divisions. On f39v the fourth sign appears to have a little projecting leg. This removes one argument for associating the passage with f39v. The separate six-position inscription on the vessel remains undecided.
+
+## Follow the right side of the small enclosure
+
+| Passage and original image coordinates | Observations from the photographs |
+|---|---|
+| [f99v, line 16](windows/32.png) · [Yale](https://collections.library.yale.edu/download/tiff/1006247) · 176016014–018, x1317–1498 y843–960 | At **176016017** a dark floor encloses a pale centre. The little nick at lower right could conceal a short leg. I favour a ring, G87. The last, heavily filled hook belongs to the next position. |
+| [f39v, line 11](windows/03.png) · [Yale](https://collections.library.yale.edu/download/tiff/1006151) · 78011015–019, x1297–1465 y2735–2815 | At **78011018** the lower return joins the right stroke above its end. A point projects near x1420 y2792. I favour the pocket with a short leg, G57. The [book](../../../dictionary/10-review/visual/symbols/current/locations.tsv) assigns G87. The second position also has a faint rim. |
+| [f90r2, line 31](windows/23.png) · [Yale](https://collections.library.yale.edu/download/tiff/1006235) · 164031003–007, x5928–6117 y2377–2473 | At **164031006** the rim returns into the base without a separate leg. A good comparison for the f99v ring. The tall pair has a heavier right lobe and the final hook has a more open head. These differences remain visible within the same five broad readings. |
+
+The [earlier band study](../../../rescan/distinct/retry/band/README.md#two-extra-correspondences-worth-checking) correctly reported an exact catalogue match. It also flagged the missing tip assignments. [The earlier tally reader](../../../translation/tally-g/README.md#L57) already recognised the plant outline touching the opening triangle on f99v. We used those records to choose sites. Neither source supplied the new readers' answers.
+
+## What the two passes establish
+
+Eight readers worked in four pairs on mixed packets. Each first read the [illustrated definitions](../../../dictionary/10-review/visual/reader-guide/definitions.tsv) and opened the labelled [key](../../../dictionary/10-review/visual/reader-guide/key.png) and [variants](../../../dictionary/10-review/visual/reader-guide/variants.png), using the [alternate key](../../../parallel/review/late-guide/key.png) and [definitions](../../../parallel/review/late-guide/definitions.tsv) for late scans. The 33 windows comprise one vessel passage, all 26 whole occurrences from the earlier plant comparison and six controls. All six control tips agreed with their prior assignments. They are a check on the procedure, outside the 26.
+
+* **Left tip.** Both readers saw a free tip at 11 occurrences on nine plant panels, a loop at 14 and an obscured tip at one. At [f37r line 1](windows/19.png) the left turn encloses a light space. At [line 9](windows/22.png) the corresponding stroke ends freely. Both shapes can occur on one plant panel. Whether they function differently remains open.
+* **Five positions.** With both first readers agreeing at all five positions, [f37r line 9](windows/22.png), [f54r line 18](windows/17.png), [f90r2 line 31](windows/23.png) and [f93r lines 20](windows/12.png) and [31](windows/06.png) match the reading on f99v. Sixteen occurrences differ at one or more positions. Five are open. Those could raise four panels to eight at most within the original set. The two f93r occurrences are on the same page. This is a count of retained comparisons within the original search, not an exhaustive new inventory of every possible spelling.
+* **Outer spaces.** Both readers supported both breaks at all five matching plant occurrences. On f99v the opening meets the drawn stalk. One reader marked the left edge joined to the drawing, the other supported a break from the earlier writing. Both describe 38–40 pixels to the previous writing. Under the frozen requirement for two supported edges throughout, the **source itself falls short**. We cannot call these five independently bounded copies of one word.
+* **Check for differences between readers.** After seeing the fourth-position disagreement with the index, I gave two additional readers the same seven locations in opposite orders. [One](fourth-one.md) and [two](fourth-two.md) both group f39v with [f40r](windows/24.png), a control with a visible projecting leg. Both lean towards the f90r2 comparison for f99v. Both leave the nick on f99v open. This checks how a single reader compares all three shapes. It adds no new occurrences to the count.
+
+The best objection is that the point is an incidental extension of a ring, or that dark ink conceals a similar point on f99v. That would reopen the fourth-position distinction. **It would still leave several plant panels with the same free left tip.** Finding the same outline on f90r2 gives no reason by itself to assign its plant to the vessel. No working transcription, book division, species or meaning has been changed. The evidence and reversal conditions for H19, H20 and H12 are in the [decision history](../../../../HYPOTHESES.md#decision-history).
+
+## Check the evidence
+
+Read the original records separately for packets [A1](a1.tsv) and [A2](a2.tsv), [B1](b1.tsv) and [B2](b2.tsv), [C1](c1.tsv) and [C2](c2.tsv), [D1](d1.tsv) and [D2](d2.tsv). The [card](card.md) gave the coding rules. The [selection key](selection.tsv) was withheld. Joined inventory locations count once. G13 stays whole in the [earlier search](../../../rescan/distinct/retry/band/check.py). The five-position target contains no G13.
+
+The [source register](sources.tsv) gives each TIFF path relative to the project root, Yale URL, scan, version and both file hashes. We restored nine missing scans on 25 December from the [Yale index](../../../../index.csv). Earlier retrieval dates are unknown where the [previous ledger](../../../rescan/shared/sources.tsv) lacks one. All 25 original TIFF hashes were verified. The included windows are unscaled crops with adjacent writing.
+
+From this directory run `python3 -B prepare.py --check`, `python3 -B score.py --check` and `python3 -B viewer.py --check`. To extract the windows again, restore the original TIFFs and run `python3 -B prepare.py --photos` with libvips. Regenerate the scores and page without the check flags only after inspecting changes. The uncertainty marks and conflicting divisions remain in the individual readings.

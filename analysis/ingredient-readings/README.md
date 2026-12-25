@@ -1,6 +1,6 @@
 # Can the plant references recover an ingredient?
 
-25 December 2026 · [Full research record](record.md) · [Next AI experiment](next/README.md) · [Photographs side by side](index.html) · [Results register](results.tsv) · [Source files, URLs and checksums](sources.tsv) · [Decisions](../../HYPOTHESES.md#decision-history)
+25 December 2026 · [Full research record](record.md) · [New evidence and revised plan](next/README.md) · [Photographs side by side](index.html) · [Results register](results.tsv) · [Source files, URLs and checksums](sources.tsv) · [Decisions](../../HYPOTHESES.md#decision-history)
 
 **One candidate can now be checked more precisely.** The short version on f111v row 42 has a parallel on f76r. It does not consistently accompany the following expression. I would keep the f76r comparison and leave the ingredient blank.
 

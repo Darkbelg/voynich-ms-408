@@ -1,0 +1,11 @@
+sample	coding	drawings	root	blade	both	unresolved	possible_shared_targets	single_part_scans
+all	two_readers	238	55	22	133	28	6	161 162 175 176 177 178 179 180 181
+all	initial_part	238	50	11	158	19	6	161 163 175 176 179 180 181
+clear_complete	two_readers	101	28	10	51	12	1	175 176 178 179 180 181
+clear_complete	initial_part	101	29	4	59	9	2	163 175 176 179 180 181
+strong_or_partial	two_readers	87	23	9	46	9	1	175 176 178 179 180 181
+strong_or_partial	initial_part	87	23	3	54	7	1	163 175 176 179 180 181
+strong	two_readers	25	8	1	11	5	0	175 176 179 180
+strong	initial_part	25	7	1	13	4	0	175 176 179 180
+working_name	two_readers	10	0	0	9	1	0	-
+working_name	initial_part	10	0	0	10	0	0	-

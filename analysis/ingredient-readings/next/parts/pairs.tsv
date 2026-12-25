@@ -1,0 +1,18 @@
+sample	coding	possible_target	root_ids	blade_ids
+all	two_readers	H033	F070 F095 F212	F226
+all	two_readers	H048	F085	F192
+all	two_readers	H094	F004	F219
+all	two_readers	H110	F097 F113	F222
+all	two_readers	H120	F089	F220
+all	two_readers	H134	F102	F215
+all	initial_part	H033	F070 F095 F212	F226
+all	initial_part	H044	F053	F214
+all	initial_part	H094	F004	F219
+all	initial_part	H110	F097	F222
+all	initial_part	H120	F089	F220
+all	initial_part	H134	F102	F215
+clear_complete	two_readers	H110	F097 F113	F222
+clear_complete	initial_part	H044	F053	F214
+clear_complete	initial_part	H110	F097	F222
+strong_or_partial	two_readers	H110	F097 F113	F222
+strong_or_partial	initial_part	H110	F097	F222

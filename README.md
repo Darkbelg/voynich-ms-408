@@ -4,7 +4,9 @@ This repository records an attempt to read Beinecke MS 408. **We have no indepen
 
 Start with the [research conclusions and corrections](analysis/session-audit/README.md#3-what-to-carry-forward), the [ranked hypotheses](HYPOTHESES.md) or the [illustrated sign guide](analysis/dictionary/10-review/visual/reader-guide/README.md). The [plant label study](analysis/translation/labels/README.md) shows why even a convincing identification of a drawing can leave the adjacent writing unread.
 
-**[Plant references and abbreviations so far](analysis/ingredient-readings/record.md)** · [27 known occurrences](analysis/ingredient-readings/next/sites.tsv) · [Five investigations](analysis/ingredient-readings/README.md) · [13 photographic details to compare locally](analysis/ingredient-readings/index.html) · [Next test with independent AI readers](analysis/ingredient-readings/next/README.md). The five proposed plant links let us trace possible references under an assumption. No ingredient has been independently verified.
+**[Plant references and abbreviations so far](analysis/ingredient-readings/record.md)** · [27 known occurrences](analysis/ingredient-readings/next/sites.tsv) · [Five investigations](analysis/ingredient-readings/README.md) · [13 photographic details to compare locally](analysis/ingredient-readings/index.html) · [New evidence and revised plan](analysis/ingredient-readings/next/README.md). No ingredient has been independently verified.
+
+[Compare the fourth position on f99v, f39v and f90r2 locally](analysis/ingredient-readings/next/ink/index.html) or [read the visual findings](analysis/ingredient-readings/next/ink/README.md). The five-position group has close alternatives on four plant panels. The [historical check](analysis/ingredient-readings/next/companion/README.md) tests when two known materials identify a third.
 
 ## Using this snapshot
 

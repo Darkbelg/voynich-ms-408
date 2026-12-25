@@ -1,0 +1,55 @@
+roster_row	candidate	use	scan	panel	line	segment	row_slot	segment_slot	block	anchor	side	intervening	outside	gap1_px	gap2_px	prior_immediate	two_plus	allow_single	all_firm	exposure	names_windows_row	context_sites_row	context_edges_row
+2	F058	plant	78	0	12	12	middle	last	34+39	7801204	left	7801203	7801202	37	40	eligible	eligible	eligible	0	previously examined	24	4	953
+2	F058	plant	78	0	12	12	middle	last	34+39	7801204	right					segment edge	first edge	first edge		previously examined	24	5	953
+3	F058	other	127	0		58			69-70	12705801	left					segment edge	first edge	first edge		previously examined	54	16	954
+3	F058	other	127	0		58			69-70	12705801	right					segment edge	first edge	first edge		previously examined	54	17	954
+4	F058	other	130	3		82			71-74	13008201	left					segment edge	first edge	first edge		previously examined	57	20	955
+4	F058	other	130	3		82			71-74	13008201	right					segment edge	first edge	first edge		previously examined	57	21	955
+5	F058	other	144	0	3	3	last	last	79+80	14400307	left	14400306	14400305	20	20	eligible	eligible	eligible	1	previously examined	94	22	956
+5	F058	other	144	0	3	3	last	last	79+80	14400307	right					segment edge	first edge	first edge		previously examined	94	23	956
+6	F058	caption	163	0		112			87-90	16311201	left					source	source	source		previously examined	177		957
+6	F058	caption	163	0		112			87-90	16311201	right					source	source	source		previously examined	177		957
+7	F058	other	191	0	11	11	last	last	107+112	19101112	left	19101111	19101110	27	33	eligible	eligible	eligible	1	previously examined	229	38	958
+7	F058	other	191	0	11	11	last	last	107+112	19101112	right					segment edge	first edge	first edge		previously examined	229	39	958
+8	F058	other	191	0	45	45	last	last	107+112	19104510	left	19104509	19104508	33	43	eligible	eligible	eligible	1	previously examined	232	40	959
+8	F058	other	191	0	45	45	last	last	107+112	19104510	right					segment edge	first edge	first edge		previously examined	232	41	959
+9	F069	plant	66	0	8	8	first	first	33+40	6600801	left					segment edge	first edge	first edge		previously examined	15	2	748
+9	F069	plant	66	0	8	8	first	first	33+40	6600801	right	6600802	6600803	31	54	eligible	eligible	eligible	0	previously examined	15	3	748
+10	F069	other	115	0	18	18	first	first	58+65	11501801	left					segment edge	first edge	first edge		previously examined	38	12	749
+10	F069	other	115	0	18	18	first	first	58+65	11501801	right	11501802	11501803	17	19	eligible	eligible	eligible	0	previously examined	38	13	749
+11	F069	other	155	0	14	14	first	first	85-86	15501401	left					segment edge	first edge	first edge		previously examined	141	30	750
+11	F069	other	155	0	14	14	first	first	85-86	15501401	right	15501402	15501403	38	36	eligible	second unresolved sign	second unresolved sign		previously examined	141	31	750
+12	F069	caption	175	0		103			99-102	17510301	left					source	source	source		previously examined	190		751
+12	F069	caption	175	0		103			99-102	17510301	right					source	source	source		previously examined	190		751
+13	F069	other	180	1	1	1	middle	middle	99-102	18000107	left	18000106	18000105	328	24	eligible	eligible	eligible	0	previously examined	197	32	752
+13	F069	other	180	1	1	1	middle	middle	99-102	18000107	right	18000108	18000109	208	33	eligible	eligible	eligible	0	previously examined	197	33	752
+14	F081	plant	88	0	7	7	last	last	44+45	8800705	left	8800704	8800703	19	26	eligible	eligible	eligible	0	previously examined	30	8	1298
+14	F081	plant	88	0	7	7	last	last	44+45	8800705	right					segment edge	first edge	first edge		previously examined	30	9	1298
+15	F081	caption	175	0		117			99-102	17511701	left					source	source	source		previously examined	191		1299
+15	F081	caption	175	0		117			99-102	17511701	right					source	source	source		previously examined	191		1299
+16	F101	plant	80	0	18	18	last	last	33+40	8001806	left	8001805	8001804	8	43	eligible	eligible	eligible	0	previously examined	28	6	1031
+16	F101	plant	80	0	18	18	last	last	33+40	8001806	right					segment edge	first edge	first edge		previously examined	28	7	1031
+17	F101	other	130	1		7			71-74	13000704	left	13000703				no shared row	first unmapped	first unmapped		previously examined	55	18	1032
+17	F101	other	130	1		7			71-74	13000704	right	13000705				no shared row	first unmapped	first unmapped		previously examined	55	19	1032
+18	F101	other	144	0	33	33	last	last	79+80	14403310	left	14403309	14403308	23	15	eligible	eligible	eligible	0	previously examined	101	24	1033
+18	F101	other	144	0	33	33	last	last	79+80	14403310	right					segment edge	first edge	first edge		previously examined	101	25	1033
+19	F101	other	146	0	41	41	middle	middle	79+80	14604102	left	14604101		18		eligible	second edge	second edge		previously examined	111	26	1034
+19	F101	other	146	0	41	41	middle	middle	79+80	14604102	right	14604103	14604104	22	31	incomplete or short	first no separate slant	first no separate slant		previously examined	111	27	1034
+20	F101	other	149	0	12	12	last	last	77+82	14901209	left	14901208	14901207	4	19	eligible	eligible	eligible	0	previously examined	122	28	1035
+20	F101	other	149	0	12	12	last	last	77+82	14901209	right					segment edge	first edge	first edge		previously examined	122	29	1035
+21	F101	caption	176	0		8			99-102	17600801	left					source	source	source		previously examined	192		1036
+21	F101	caption	176	0		8			99-102	17600801	right					source	source	source		previously examined	192		1036
+22	F101	other	189	0	16	16	middle	middle	106+113	18901605	left	18901604	18901603	25	50	incomplete or short	first short	eligible	1	previously examined	223	34	1037
+22	F101	other	189	0	16	16	middle	middle	106+113	18901605	right	18901606	18901607	41	17	eligible	eligible	eligible	1	previously examined	223	35	1037
+23	F101	other	189	0	28	28	middle	middle	106+113	18902809	left	18902808	18902807	17	37	eligible	eligible	eligible	1	previously examined	225	36	1038
+23	F101	other	189	0	28	28	middle	middle	106+113	18902809	right	18902810		37		eligible	second edge	second edge		previously examined	225	37	1038
+24	F101	other	200	0	10	10	middle	middle	106+113	20001005	left	20001004	20001003	20	6	eligible	eligible	eligible	0	previously examined	251	42	1039
+24	F101	other	200	0	10	10	middle	middle	106+113	20001005	right	20001006	20001007	15	20	eligible	eligible	eligible	0	previously examined	251	43	1039
+25	F101	other	200	0	45	45	middle	middle	106+113	20004503	left	20004502	20004501	11	6	incomplete or short	first short	eligible	0	previously examined	257	44	1040
+25	F101	other	200	0	45	45	middle	middle	106+113	20004503	right	20004504	20004505	12	28	eligible	eligible	eligible	0	previously examined	257	45	1040
+26	F224	plant	113	0	6	6	middle	middle	57+66	11300606	left	11300605	11300604	60	33	incomplete or short	first unresolved sign	first unresolved sign		previously examined	35	10	1923
+26	F224	plant	113	0	6	6	middle	middle	57+66	11300606	right	11300607	11300608	45	17	eligible	second unresolved sign	second unresolved sign		previously examined	35	11	1923
+27	F224	other	124	1		14			67-68	12401405	left	12401404				no shared row	first unmapped	first unmapped		previously examined	50	14	1924
+27	F224	other	124	1		14			67-68	12401405	right	12401406				no shared row	first unmapped	first unmapped		previously examined	50	15	1924
+28	F224	caption	181	0		112			99-102	18111201	left					source	source	source		previously examined	200		1925
+28	F224	caption	181	0		112			99-102	18111201	right					source	source	source		previously examined	200		1925

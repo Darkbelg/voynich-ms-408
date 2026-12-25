@@ -1,0 +1,13 @@
+selection	subset	pairs	shared_in_intersection	predictions	correct	frequent_correct	both_correct	frequency_ties
+all	eligible	2058	1000	52	2	177	2	0
+all	covered	1717	1000	52	2	140	2	0
+all	no_intersection	369	0	0	0	41	0	0
+all	multiple	1637	998	0	0	131	0	0
+all	unique	52	2	52	2	5	2	0
+all	unique_both_narrowed	52	2	52	2	5	2	0
+first_per_heading_pair	eligible	1229	555	29	0	100	0	0
+first_per_heading_pair	covered	1008	555	29	0	69	0	0
+first_per_heading_pair	no_intersection	238	0	0	0	34	0	0
+first_per_heading_pair	multiple	962	555	0	0	65	0	0
+first_per_heading_pair	unique	29	0	29	0	1	0	0
+first_per_heading_pair	unique_both_narrowed	29	0	29	0	1	0	0

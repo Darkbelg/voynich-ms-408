@@ -47,4 +47,4 @@ Defer a proposed interpretation of [the four lines on f77v](../../translation/ou
 
 Return one table of predictions, competing readings, observed ink, coordinates and failures. Revisit the ranked claims only when evidence warrants it. [Earlier audit](../../session-audit/README.md) · [History of curl research](../curl/prior.md) · [Sources](sources.tsv).
 
-**Follow-up, 25 December 2026.** [The D113 prediction](../../ingredient-readings/2/README.md) missed in three passages on two sheets. The [separate transfer test for divisions around two curls](../../ingredient-readings/next/README.md#5-keep-the-boundary-question-separate) remains to be run.
+**Follow-up, 25 December 2026.** [The D113 prediction](../../ingredient-readings/2/README.md) missed in three passages on two sheets. The [separate transfer test for divisions around two curls](../../ingredient-readings/next/first-plan.md#5-keep-the-boundary-question-separate) remains to be run.

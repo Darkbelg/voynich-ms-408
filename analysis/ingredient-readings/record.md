@@ -1,6 +1,6 @@
 # What we can read from the plant comparisons
 
-25 December 2026 · [Next experiment with AI readers](next/README.md) · [All 27 locations](next/sites.tsv) · [Five completed investigations](README.md) · [Compare 13 details of the ink](index.html) · [Decisions and objections](../../HYPOTHESES.md#decision-history)
+25 December 2026 · [New evidence and revised plan](next/README.md) · [All 27 locations](next/sites.tsv) · [Five completed investigations](README.md) · [Compare 13 details of the ink](index.html) · [Decisions and objections](../../HYPOTHESES.md#decision-history)
 
 **We can point to possible repeated references. We still cannot supply a verified ingredient, amount or instruction.** The most useful conditional reading is on f107r. If the caption F058 names the plant on f39v and retains that sense in the starred text, rows 11 and 45 both end with “plant of f39v”. The two endings are on one page. A recurring formula would also explain them. No plant species or spoken word follows from this comparison.
 
@@ -58,9 +58,16 @@ Our [poppy trial](../rescan/distinct/retry/poppy/README.md) used the full F081 i
 
 I gave **milk** too much weight. It was the common next ingredient in two selected lists. The [fuller prescriptions](../rescan/distinct/retry/prior-work/plan/README.md#why-the-first-prediction-changes) first direct the reader to make lozenges. [Holding out the chapter](../rescan/distinct/retry/prior-work/plan/control/README.md) removes the shared answer. The [English witness](../rescan/distinct/retry/prior-work/plan/english/README.md) lacks the needed leaf in the available images. Milk stays out of the translation.
 
+## What changed when we tested the next plan?
+
+* The [neighbour audit](next/coverage/README.md) found no eligible comparison among all 27 occurrences. The first AI rule could pass on location alone. I retired that rule and kept the [original plan](next/first-plan.md) for audit.
+* The [33-window reading](next/ink/README.md) removes one reason to favour f39v. At the fourth position, compare the ring at 176016017 with the short leg at 78011018. [Inspect both at the same scale](next/ink/index.html). Five other occurrences on four plant panels match the broad shapes under the indexed cuts. This leaves the separate vessel heading open.
+* The [historical trial](next/companion/README.md) gave the reader two exact clues and one guaranteed shared ingredient. Of 2,058 pairs, 52 returned one answer. Two were right and both depended on one list. The most frequent ingredient alone did better.
+* The [picture comparison](next/parts/README.md) traced all 238 drawings and asked two readers to compare five fragments against f55r and f24r. The crossed roots and lobed blade support a comparison with f55r. They cannot establish a shared species or a second contrasting plant. [The Irish example](next/history/irish.md) shows how the same phrase can refer back to different plants.
+
 ## What could change the conclusion?
 
-The [AI experiment](next/README.md) asks whether knowing which plant recurs helps locate an expression with the same role when a **different plant** replaces it. The first test uses historical recipes with all readable language hidden. In MS 408 we would need an independent reason to recognise a change of plant or preparation on fresh sheets. A repeated wording alone cannot supply its own answer key.
+The [revised plan](next/README.md) starts at a disputed break on f102v2, where it matters whether a possible caption belongs to the line of prose. In MS 408 we would need an independent reason to recognise a change of plant or preparation on fresh sheets. A repeated wording alone cannot supply its own answer key.
 
 The [source ledger](sources.tsv), [74 recorded results](results.tsv), [historical passages and line numbers](3/curator.md), [sheet exclusions](2/independent.md) and [book inventory](../parallel/inventory.cjs) preserve how to check this. G13 stays whole and its slants remain recorded. The [Yale index](../../index.csv) maps scans to originals. The repository includes the thirteen comparison details. Full scans, local source mirrors and large plates stay in the offline archive. With the originals restored, run the [reproduction steps](README.md#evidence-and-reproduction).
 

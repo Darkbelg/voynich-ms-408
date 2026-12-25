@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MS 408 · The fourth position on f99v, f39v and f90r2</title>
+<link rel="stylesheet" href="../../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:2.4rem clamp(14px,3vw,54px) 5rem;background:#f7f5ef;color:#202b29;max-width:1480px;font:16px/1.45 system-ui,sans-serif}
+a{color:#106056;text-underline-offset:.18em}header,.overline{font-size:.77rem;letter-spacing:.07em;color:#3e645d;text-transform:uppercase;font-weight:650}h1,h2,h3{font:normal clamp(2.2rem,4vw,3.8rem)/1.07 Georgia,serif;margin:14px 0}
+.intro{max-width:830px;font-size:1.04rem}h2{font-size:1.7rem;margin:28px 0 16px}h3{font-size:1.85rem;margin:12px 0}small{font:normal .9rem system-ui;color:#58615b}nav{display:flex;position:sticky;top:0;gap:6px;padding:.7rem 0;background:#f7f5ef;z-index:5;flex-wrap:wrap;border-bottom:1px solid #c8c8bc}
+input{position:absolute;width:1px;height:1px;opacity:0}label{border:1px solid #b1b8ae;padding:7px 12px;border-radius:4px;cursor:pointer;font-size:.88rem}input:checked+label{background:#154f47;color:white;border-color:#154f47}input:focus-visible+label{outline:3px solid #c56c28;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:1rem}
+article{background:#fffefa;border:1px solid #dcdcd3;padding:1rem;border-radius:6px;scroll-margin-top:100px}
+article:target{outline:2px solid #a34a24}header{display:flex;justify-content:space-between}header b{font-variant-numeric:tabular-nums;color:#857965}
+.plate,.view{display:block;position:relative;overflow:hidden}.view{aspect-ratio:1.68;background:#e8e4da}.view img{position:absolute;width:var(--size);left:50%;top:50%;transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy)))}
+.view:after{content:"";position:absolute;bottom:0;left:var(--guide);width:var(--length);height:4px;background:#a8441c;border-top:1px solid #fff9}
+.detail,.context{display:none}body:has(#detail:checked) .view,body:has(#context:checked) .view{display:none}
+body:has(#detail:checked) .detail,body:has(#context:checked) .context{display:block}
+.note{min-height:3em;font:1rem/1.42 Georgia,serif}.meta,.spec,details{font-size:.85rem}.spec{font-weight:600}.meta{font-variant-numeric:tabular-nums;color:#435350}
+summary{cursor:pointer;color:#11594f;font-weight:600}details{border-top:1px solid #deddd7;padding-top:.7rem}
+@media(max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{display:block}article{margin-bottom:1rem}body{padding-top:1rem}.note{min-height:0}label{font-size:.79rem;padding:6px 8px}}
+</style>
+<body>
+<div class="overline">Beinecke MS 408 &nbsp; / &nbsp; Ordinary colour photographs &nbsp; / &nbsp; 25 December 2026</div>
+<h1>Does f99v point to f39v?</h1>
+<p class="intro">The tall pair has a free left tip in all three examples. Just to its right, the little pocket on f39v ends in a projecting leg. The outlines on f99v and f90r2 look closer to one another. The readings below concern visible shapes. The plant names remain unknown.</p>
+<p class="meta"><a href="README.md">Findings</a> &nbsp; · &nbsp; <a href="protocol.md">Reading rule</a> &nbsp; · &nbsp; <a href="scores.tsv">All 33 scores</a> &nbsp; · &nbsp; <a href="sources.tsv">Sources</a> &nbsp; · &nbsp; <a href="../../../dictionary/10-review/visual/reader-guide/index.html">Illustrated guide</a></p>
+<nav aria-label="View all photographs at the same scale">
+<input id="group" name="scale" type="radio" checked><label for="group">Five positions</label>
+<input id="detail" name="scale" type="radio"><label for="detail">Fourth position</label>
+<input id="context" name="scale" type="radio"><label for="context">Context</label>
+</nav>
+<p class="meta">The rust line marks the indexed width. Select a photograph for its original crop. The two close views use the same scale across all cards.</p>
+<!-- photographs -->
+</body></html>

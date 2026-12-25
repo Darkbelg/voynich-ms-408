@@ -73,4 +73,4 @@ Keep the two photo records, the list of exclusions, one row per eligible example
 
 No proposed herb, liquid, operation or value of G75 has been added to the dictionary.
 
-**Follow-up, 25 December 2026.** [The five investigations and release decision](../../../../../ingredient-readings/README.md) are recorded. The [new plan](../../../../../ingredient-readings/next/README.md) tests what plant links add when readable grammar is hidden.
+**Follow-up, 25 December 2026.** [The five investigations and release decision](../../../../../ingredient-readings/README.md) are recorded. The [first proposal](../../../../../ingredient-readings/next/first-plan.md) was revised after the [coverage, photographic and historical checks](../../../../../ingredient-readings/next/README.md).
