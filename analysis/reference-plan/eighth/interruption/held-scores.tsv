@@ -1,0 +1,37 @@
+screen	mode	code	side	scope	leaves	rows	drawing	mean_controls	ordinary	sites	edge	difference_pp	low_pp	high_pp
+plant	width	G75	before	baseline	22	136	59	52.468	245	630		4.8	-3.25	12.86
+plant	width	G75	before	line	22	131	56	49.552	237	614	43	9.92	-0.87	20.91
+plant	width	G75	before	near	22	118	48	46.423	222	573	35	11.02	-1.56	23.48
+plant	width	G75	after	baseline	22	136	25	3.417	13	630		15.87	7.73	24.81
+plant	width	G75	after	line	22	131	25	3.167	12	609	9	12.21	5.97	20.37
+plant	width	G75	after	near	22	131	25	3.167	12	609	9	12.21	5.97	20.37
+plant	width	G799	before	baseline	22	136	6	1.762	9	630		3.12	0.58	6.26
+plant	width	G799	before	line	22	131	6	1.762	9	614	21	-11.45	-19.85	-3.1
+plant	width	G799	before	near	22	118	6	1.762	9	573	19	-11.02	-20.14	-2.63
+plant	index	G75	before	baseline	23	138	60	51.953	303	809		5.83	-1.28	12.89
+plant	index	G75	before	line	23	133	57	48.92	291	787	45	9.02	-2.33	20.0
+plant	index	G75	before	near	22	119	48	44.541	272	735	36	10.08	-2.65	23.08
+plant	index	G75	after	baseline	23	138	25	4.349	23	809		14.96	6.73	24.18
+plant	index	G75	after	line	23	133	25	4.149	22	774	9	12.03	5.83	20.14
+plant	index	G75	after	near	23	133	25	4.149	22	774	9	12.03	5.83	20.14
+plant	index	G799	before	baseline	23	138	6	1.862	12	809		3.0	0.22	6.38
+plant	index	G799	before	line	23	133	6	1.862	12	787	21	-11.28	-20.0	-2.9
+plant	index	G799	before	near	22	119	6	1.862	12	735	19	-10.92	-20.0	-2.59
+all	width	G75	before	baseline	23	142	63	53.802	249	646		6.48	-1.08	14.93
+all	width	G75	before	line	23	137	60	50.885	241	630	45	10.95	0.74	22.22
+all	width	G75	before	near	23	123	52	47.756	226	588	37	12.2	0.83	24.37
+all	width	G75	after	baseline	23	142	26	3.417	13	646		15.9	8.11	24.77
+all	width	G75	after	line	23	137	26	3.167	12	625	9	12.41	6.25	20.45
+all	width	G75	after	near	23	137	26	3.167	12	625	9	12.41	6.25	20.45
+all	width	G799	before	baseline	23	142	6	1.762	9	646		2.98	0.5	5.94
+all	width	G799	before	line	23	137	6	1.762	9	630	21	-10.95	-19.05	-3.17
+all	width	G799	before	near	23	123	6	1.762	9	588	19	-10.57	-19.4	-2.54
+all	index	G75	before	baseline	24	144	64	53.686	311	836		7.16	0.21	14.56
+all	index	G75	before	line	24	139	61	50.653	299	814	47	10.07	-0.66	22.0
+all	index	G75	before	near	23	124	52	45.774	279	760	38	11.29	0.0	23.93
+all	index	G75	after	baseline	24	144	26	4.349	23	836		15.04	7.09	24.03
+all	index	G75	after	line	24	139	26	4.149	22	801	9	12.23	6.13	20.49
+all	index	G75	after	near	24	139	26	4.149	22	801	9	12.23	6.13	20.49
+all	index	G799	before	baseline	24	144	6	1.862	12	836		2.87	0.19	6.05
+all	index	G799	before	line	24	139	6	1.862	12	814	21	-10.79	-19.27	-2.9
+all	index	G799	before	near	23	124	6	1.862	12	760	19	-10.48	-19.38	-2.52

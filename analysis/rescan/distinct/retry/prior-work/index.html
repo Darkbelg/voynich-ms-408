@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two inscriptions across three leaves · MS 408</title>
+<link rel="stylesheet" href="../../../../font/forms.css">
+<style>
+*{box-sizing:border-box}
+body{max-width:1120px;padding:24px;margin:auto;color:#212e2e;background:#fbfaf7;font:16px/1.48 system-ui,sans-serif}
+h1,h2{font:normal clamp(1.7em,4vw,2.4em)/1.1 Georgia,serif;margin:12px 0}
+h2{font-size:1.55em;margin-bottom:5px}
+a{color:#0a605c;text-underline-offset:3px}
+nav,small{font-size:.84rem;letter-spacing:.015em}
+p{max-width:81ch;margin:.6em 0}
+.controls{margin:18px 0 10px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+label{cursor:pointer} input{accent-color:#175c58}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+figure{margin:0;border-top:1px solid #9fa79f}
+figure a{display:block}
+figcaption{padding:5px 0}
+small{display:block;color:#4c5c58}
+svg{display:block;width:100%;background:#dfc6a9}
+path{fill:none;stroke:#003b43;stroke-width:1.7}
+body:has(#marks:not(:checked)) path{display:none}
+footer{border-top:1px solid #9fa79f;margin-top:24px;padding-top:10px}
+@media(max-width:670px){body{padding:14px}section{grid-template-columns:1fr}}
+</style>
+<nav>Beinecke MS 408 &nbsp; / &nbsp; <a href="README.md">Study notes</a> &nbsp; / &nbsp; <a href="../index.html#pair">Earlier comparisons</a></nav>
+<h1>Do both inscriptions recur on f115v?</h1>
+<p>On f115v the four shapes beside the tubes have space on both sides. The five beside the red root occur within longer writing. Compare the gaps with the separate inscriptions on f99r and the groups on f33v.</p>
+<div class="controls"><label><input id="marks" type="checkbox" checked> Mark the stretches being compared</label><small>Select a photograph for the surrounding lines. All six details use the same scale.</small></div>
+<section id="grid"></section>
+<footer>
+<p>The brackets mark sites from the earlier search. They do not decide where words begin or end. In the last detail the thin line that approaches the ring descends from the line above. The left tip of the tall pair is faint.</p>
+<nav>Ordinary colour photographs · Yale University Library &nbsp;
+<a href="https://collections.library.yale.edu/download/tiff/1006246">f99r</a> ·
+<a href="https://collections.library.yale.edu/download/tiff/1006139">f33v</a> ·
+<a href="https://collections.library.yale.edu/download/tiff/1006275">f115v</a> ·
+<a href="sources.tsv">Local originals</a></nav>
+</footer>
+<script>
+const cells=[
+ ['f99r','F069 · red root','175103001–005','f99r',1420,420,420,42,691,148,834,202],
+ ['f99r','F073 · open tubes','175108001–004','f99r',1420,420,420,42,1453,161,1567,239],
+ ['f33v','Start of line 8','66008001–005','f33v',1250,423,520,1070,646,1254,794,1302],
+ ['f33v','Fifth group of line 8','66008019–022','f33v',1250,423,520,1070,1396,1287,1531,1356],
+ ['f115v','Line 37 · inside a longer group','204037033–037','row37',493,216,1870,2414,2039,2498,2212,2550],
+ ['f115v','Line 40 · wider gaps on both sides','204040017–020','row40',512,210,1300,2620,1470,2678,1623,2742]
+];
+for(const [page,label,ids,file,w,h,offX,offY,x,y,r,b] of cells){
+ const left=x-offX, right=r-offX, top=y-offY, bottom=b-offY;
+ const px=Math.floor((left+right)/2)-146, py=Math.floor((top+bottom)/2)-55;
+ const fig=document.createElement('figure');
+ fig.innerHTML='<figcaption><strong>'+page+'</strong> &nbsp; '+label+'<small>'+ids+' &nbsp; x '+x+'–'+r+' &nbsp; y '+y+'–'+b+'</small></figcaption>'+
+ '<a href="details/'+page+'.png"><svg aria-label="'+page+' '+label+' in context" role="img" viewBox="'+px+' '+py+' 292 110">'+
+ '<image width="'+w+'" height="'+h+'" href="details/'+file+'.png"/>'+
+ '<path d="M'+left+' '+(top-2)+'v-6h8 M'+right+' '+(top-2)+'v-6h-8 M'+left+' '+(bottom+2)+'v6h8 M'+right+' '+(bottom+2)+'v6h-8"/></svg></a>';
+ document.getElementById('grid').append(fig);
+}
+</script>
+</html>

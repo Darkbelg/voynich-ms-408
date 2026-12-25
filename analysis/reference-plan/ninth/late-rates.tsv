@@ -1,0 +1,168 @@
+zone	mode	form	before	place	n	G799	G54	G63	G75	G9	G87	G296	G64	G13.1	G13.2	rest
+late	index	whole	*	break	1	0	0	1	0	0	0	0	0	0	0	
+late	index	whole	*	inner	8093	59	1191	1474	3603	159	228	18	137	335	793	G13.3 34 / G3 23 / G57 14 / G10 5 / G8 4 / G7 4 / G5 4 / G2 3 / G13.2G9a 2 / G1 1 / G4 1 / G13.0 1
+late	index	whole	*	last	1004	234	119	110	378	22	16	1	28	37	49	G13.3 3 / G3 2 / G13.2G9b 1 / G8 1 / G13.0 1 / G57 1 / G1 1
+late	index	whole	G1	inner	14	0	0	0	0	0	12	1	0	0	1	
+late	index	whole	G10	last	2	0	0	0	2	0	0	0	0	0	0	
+late	index	whole	G13.0	inner	1	0	0	0	1	0	0	0	0	0	0	
+late	index	whole	G13.1	inner	2	0	1	0	1	0	0	0	0	0	0	
+late	index	whole	G13.1	last	1	0	0	0	1	0	0	0	0	0	0	
+late	index	whole	G13.2	inner	2	0	0	2	0	0	0	0	0	0	0	
+late	index	whole	G13.2	last	3	1	0	1	1	0	0	0	0	0	0	
+late	index	whole	G13.3	inner	1	0	0	0	0	0	1	0	0	0	0	
+late	index	whole	G13.3	last	1	0	0	0	1	0	0	0	0	0	0	
+late	index	whole	G2	inner	239	0	16	16	148	0	23	2	13	6	12	G57 2 / G5 1
+late	index	whole	G2	last	29	0	1	2	17	0	1	0	6	1	0	G13.3 1
+late	index	whole	G296	inner	1533	0	7	55	1212	1	133	4	80	14	8	G3 11 / G57 3 / G7 2 / G1 1 / G13.3 1 / G8 1
+late	index	whole	G296	last	56	4	0	3	42	0	1	0	4	0	2	
+late	index	whole	G3	inner	798	1	18	1	140	0	7	1	0	195	414	G13.3 15 / G2 2 / G5 1 / G13.2G9a 1 / G57 1 / G13.0 1
+late	index	whole	G3	last	88	0	0	0	50	0	0	0	0	14	23	G13.3 1
+late	index	whole	G4	inner	180	0	0	0	171	0	1	0	1	2	4	G57 1
+late	index	whole	G4	last	13	0	0	0	9	0	0	0	2	2	0	
+late	index	whole	G5	inner	63	0	1	0	33	0	15	6	2	1	3	G10 1 / G13.3 1
+late	index	whole	G5	last	4	0	0	0	2	0	0	0	2	0	0	
+late	index	whole	G54	inner	92	0	4	17	26	0	10	1	0	6	25	G7 1 / G13.3 1 / G10 1
+late	index	whole	G54	last	59	3	1	12	29	0	7	0	4	1	1	G57 1
+late	index	whole	G57	inner	1344	36	579	696	19	3	0	0	5	0	0	G8 2 / G2 1 / G4 1 / G5 1 / G3 1
+late	index	whole	G57	last	280	162	75	37	2	1	1	0	1	0	0	G8 1
+late	index	whole	G6	inner	11	0	0	0	9	0	0	0	0	0	2	
+late	index	whole	G6	last	3	0	0	0	3	0	0	0	0	0	0	
+late	index	whole	G63	inner	135	0	3	0	17	0	6	1	7	23	73	G13.3 3 / G10 1 / G57 1
+late	index	whole	G63	last	65	0	1	0	44	0	5	0	0	6	8	G13.0 1
+late	index	whole	G64	inner	2124	0	15	2	1794	0	6	2	0	77	210	G13.3 11 / G57 6 / G13.2G9a 1
+late	index	whole	G64	last	205	0	5	3	170	1	0	0	0	13	12	G13.3 1
+late	index	whole	G7	inner	27	0	0	0	9	0	1	0	0	2	15	
+late	index	whole	G7	last	6	0	0	0	3	0	0	0	0	0	2	G13.2G9b 1
+late	index	whole	G75	inner	5	0	1	1	0	0	0	0	2	0	0	G3 1
+late	index	whole	G75	last	6	0	0	4	0	0	1	0	0	0	1	
+late	index	whole	G8	inner	576	17	30	354	3	155	12	0	1	0	0	G10 1 / G8 1 / G7 1 / G5 1
+late	index	whole	G8	last	92	45	2	23	1	20	0	0	1	0	0	
+late	index	whole	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+late	index	whole	G87	inner	946	5	516	330	20	0	1	0	26	9	26	G3 10 / G13.3 2 / G10 1
+late	index	whole	G87	last	90	19	34	25	1	0	0	0	8	0	0	G3 2 / G1 1
+late	index	whole	G9	last	1	0	0	0	0	0	0	1	0	0	0	
+late	index	expanded	*	break	1	0	0	1	0	0	0	0	0	0	0	
+late	index	expanded	*	inner	8306	59	1191	1474	3603	1537	228	18	137	0	0	G3 23 / G57 14 / G10 5 / G8 4 / G7 4 / G5 4 / G2 3 / G1 1 / G4 1
+late	index	expanded	*	last	1012	234	119	110	378	121	16	1	28	0	0	G3 2 / G8 1 / G57 1 / G1 1
+late	index	expanded	G1	inner	13	0	0	0	0	0	12	1	0	0	0	
+late	index	expanded	G10	last	2	0	0	0	2	0	0	0	0	0	0	
+late	index	expanded	G2	inner	221	0	16	16	148	0	23	2	13	0	0	G57 2 / G5 1
+late	index	expanded	G2	last	27	0	1	2	17	0	1	0	6	0	0	
+late	index	expanded	G296	inner	1510	0	7	55	1212	1	133	4	80	0	0	G3 11 / G57 3 / G7 2 / G1 1 / G8 1
+late	index	expanded	G296	last	54	4	0	3	42	0	1	0	4	0	0	
+late	index	expanded	G3	inner	172	1	18	1	140	0	7	1	0	0	0	G2 2 / G5 1 / G57 1
+late	index	expanded	G3	last	50	0	0	0	50	0	0	0	0	0	0	
+late	index	expanded	G4	inner	174	0	0	0	171	0	1	0	1	0	0	G57 1
+late	index	expanded	G4	last	11	0	0	0	9	0	0	0	2	0	0	
+late	index	expanded	G5	inner	58	0	1	0	33	0	15	6	2	0	0	G10 1
+late	index	expanded	G5	last	4	0	0	0	2	0	0	0	2	0	0	
+late	index	expanded	G54	inner	60	0	4	17	26	0	10	1	0	0	0	G7 1 / G10 1
+late	index	expanded	G54	last	57	3	1	12	29	0	7	0	4	0	0	G57 1
+late	index	expanded	G57	inner	1345	36	579	696	19	4	0	0	5	0	0	G8 2 / G2 1 / G4 1 / G5 1 / G3 1
+late	index	expanded	G57	last	281	162	75	37	2	2	1	0	1	0	0	G8 1
+late	index	expanded	G6	inner	9	0	0	0	9	0	0	0	0	0	0	
+late	index	expanded	G6	last	3	0	0	0	3	0	0	0	0	0	0	
+late	index	expanded	G63	inner	36	0	3	0	17	0	6	1	7	0	0	G10 1 / G57 1
+late	index	expanded	G63	last	50	0	1	0	44	0	5	0	0	0	0	
+late	index	expanded	G64	inner	1825	0	15	2	1794	0	6	2	0	0	0	G57 6
+late	index	expanded	G64	last	179	0	5	3	170	1	0	0	0	0	0	
+late	index	expanded	G7	inner	10	0	0	0	9	0	1	0	0	0	0	
+late	index	expanded	G7	last	3	0	0	0	3	0	0	0	0	0	0	
+late	index	expanded	G75	inner	5	0	1	1	0	0	0	0	2	0	0	G3 1
+late	index	expanded	G75	last	5	0	0	4	0	0	1	0	0	0	0	
+late	index	expanded	G8	inner	1953	17	30	354	3	1532	12	0	1	0	0	G10 1 / G8 1 / G7 1 / G5 1
+late	index	expanded	G8	last	190	45	2	23	1	118	0	0	1	0	0	
+late	index	expanded	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+late	index	expanded	G87	inner	909	5	516	330	20	0	1	0	26	0	0	G3 10 / G10 1
+late	index	expanded	G87	last	90	19	34	25	1	0	0	0	8	0	0	G3 2 / G1 1
+late	index	expanded	G9	inner	6	0	1	2	2	0	1	0	0	0	0	
+late	index	expanded	G9	last	6	1	0	1	3	0	0	1	0	0	0	
+late	trial	whole	*	inner	8106	59	1198	1479	3612	159	218	16	134	336	799	G13.3 34 / G3 23 / G57 14 / G7 5 / G10 5 / G5 4 / G2 3 / G8 3 / G13.2G9a 2 / G1 1 / G4 1 / G13.0 1
+late	trial	whole	*	last	1003	235	119	108	378	22	16	1	28	37	49	G13.3 3 / G3 2 / G13.2G9b 1 / G8 1 / G13.0 1 / G57 1 / G1 1
+late	trial	whole	G1	inner	12	0	0	0	0	0	10	1	0	0	1	
+late	trial	whole	G10	last	2	0	0	0	2	0	0	0	0	0	0	
+late	trial	whole	G13.0	inner	1	0	0	0	1	0	0	0	0	0	0	
+late	trial	whole	G13.1	inner	2	0	1	0	1	0	0	0	0	0	0	
+late	trial	whole	G13.1	last	1	0	0	0	1	0	0	0	0	0	0	
+late	trial	whole	G13.2	inner	2	0	0	2	0	0	0	0	0	0	0	
+late	trial	whole	G13.2	last	2	1	0	0	1	0	0	0	0	0	0	
+late	trial	whole	G13.3	inner	1	0	0	0	0	0	1	0	0	0	0	
+late	trial	whole	G13.3	last	1	0	0	0	1	0	0	0	0	0	0	
+late	trial	whole	G2	inner	237	0	16	16	148	0	21	1	13	6	12	G57 2 / G5 1 / G7 1
+late	trial	whole	G2	last	29	0	1	2	17	0	1	0	6	1	0	G13.3 1
+late	trial	whole	G296	inner	1540	0	7	56	1220	1	131	4	80	14	8	G3 11 / G57 3 / G7 2 / G1 1 / G13.3 1 / G8 1
+late	trial	whole	G296	last	56	4	0	3	42	0	1	0	4	0	2	
+late	trial	whole	G3	inner	802	1	20	1	140	0	7	1	0	195	416	G13.3 15 / G2 2 / G5 1 / G13.2G9a 1 / G57 1 / G13.0 1
+late	trial	whole	G3	last	88	0	0	0	50	0	0	0	0	14	23	G13.3 1
+late	trial	whole	G4	inner	179	0	0	0	170	0	1	0	1	2	4	G57 1
+late	trial	whole	G4	last	13	0	0	0	9	0	0	0	2	2	0	
+late	trial	whole	G5	inner	62	0	1	0	33	0	14	6	2	1	3	G10 1 / G13.3 1
+late	trial	whole	G5	last	4	0	0	0	2	0	0	0	2	0	0	
+late	trial	whole	G54	inner	90	0	4	17	26	0	8	1	0	6	25	G7 1 / G13.3 1 / G10 1
+late	trial	whole	G54	last	59	3	1	12	29	0	7	0	4	1	1	G57 1
+late	trial	whole	G57	inner	1346	36	580	698	19	3	0	0	5	0	0	G2 1 / G4 1 / G5 1 / G3 1 / G8 1
+late	trial	whole	G57	last	280	162	75	37	2	1	1	0	1	0	0	G8 1
+late	trial	whole	G6	inner	12	0	0	0	10	0	0	0	0	0	2	
+late	trial	whole	G6	last	3	0	0	0	3	0	0	0	0	0	0	
+late	trial	whole	G63	inner	134	0	3	0	18	0	5	0	7	23	73	G13.3 3 / G10 1 / G57 1
+late	trial	whole	G63	last	65	0	1	0	44	0	5	0	0	6	8	G13.0 1
+late	trial	whole	G64	inner	2126	0	15	2	1792	0	6	2	0	77	214	G13.3 11 / G57 6 / G13.2G9a 1
+late	trial	whole	G64	last	205	0	5	3	170	1	0	0	0	13	12	G13.3 1
+late	trial	whole	G7	inner	27	0	0	0	9	0	1	0	0	2	15	
+late	trial	whole	G7	last	6	0	0	0	3	0	0	0	0	0	2	G13.2G9b 1
+late	trial	whole	G75	inner	5	0	1	1	0	0	0	0	2	0	0	G3 1
+late	trial	whole	G75	last	5	0	0	3	0	0	1	0	0	0	1	
+late	trial	whole	G8	inner	576	17	31	353	3	155	12	0	1	0	0	G10 1 / G8 1 / G7 1 / G5 1
+late	trial	whole	G8	last	92	45	2	23	1	20	0	0	1	0	0	
+late	trial	whole	G87	inner	952	5	519	333	22	0	1	0	23	10	26	G3 10 / G13.3 2 / G10 1
+late	trial	whole	G87	last	91	20	34	25	1	0	0	0	8	0	0	G3 2 / G1 1
+late	trial	whole	G9	last	1	0	0	0	0	0	0	1	0	0	0	
+late	index	tagged	*	break	1	0	0	1	0	0	0	0	0	0	0	
+late	index	tagged	*	inner	8093	59	1191	1474	3603	146	228	18	137	335	793	G13.3 34 / G3 23 / G57 14 / G9a 12 / G10 5 / G8 4 / G7a 4 / G5 4 / G2 3 / G13.2G9a 2 / G9b 1 / G1 1 / G4 1 / G13.0 1
+late	index	tagged	*	last	1004	234	119	110	378	17	16	1	28	37	49	G9a 5 / G13.3 3 / G3 2 / G13.2G9b 1 / G8 1 / G13.0 1 / G57 1 / G1 1
+late	index	tagged	G1	inner	14	0	0	0	0	0	12	1	0	0	1	
+late	index	tagged	G10	last	2	0	0	0	2	0	0	0	0	0	0	
+late	index	tagged	G13.0	inner	1	0	0	0	1	0	0	0	0	0	0	
+late	index	tagged	G13.1	inner	2	0	1	0	1	0	0	0	0	0	0	
+late	index	tagged	G13.1	last	1	0	0	0	1	0	0	0	0	0	0	
+late	index	tagged	G13.2	inner	2	0	0	2	0	0	0	0	0	0	0	
+late	index	tagged	G13.2	last	3	1	0	1	1	0	0	0	0	0	0	
+late	index	tagged	G13.3	inner	1	0	0	0	0	0	1	0	0	0	0	
+late	index	tagged	G13.3	last	1	0	0	0	1	0	0	0	0	0	0	
+late	index	tagged	G2	inner	239	0	16	16	148	0	23	2	13	6	12	G57 2 / G5 1
+late	index	tagged	G2	last	29	0	1	2	17	0	1	0	6	1	0	G13.3 1
+late	index	tagged	G296	inner	1533	0	7	55	1212	1	133	4	80	14	8	G3 11 / G57 3 / G7a 2 / G1 1 / G13.3 1 / G8 1
+late	index	tagged	G296	last	56	4	0	3	42	0	1	0	4	0	2	
+late	index	tagged	G3	inner	475	1	18	1	125	0	7	1	0	183	120	G13.3 13 / G2 2 / G5 1 / G13.2G9a 1 / G57 1 / G13.0 1
+late	index	tagged	G3	last	72	0	0	0	47	0	0	0	0	14	10	G13.3 1
+late	index	tagged	G3a	inner	196	0	0	0	8	0	0	0	0	11	176	G13.3 1
+late	index	tagged	G3a	last	7	0	0	0	1	0	0	0	0	0	6	
+late	index	tagged	G3b	inner	110	0	0	0	6	0	0	0	0	1	102	G13.3 1
+late	index	tagged	G3b	last	9	0	0	0	2	0	0	0	0	0	7	
+late	index	tagged	G3u	inner	17	0	0	0	1	0	0	0	0	0	16	
+late	index	tagged	G4	inner	180	0	0	0	171	0	1	0	1	2	4	G57 1
+late	index	tagged	G4	last	13	0	0	0	9	0	0	0	2	2	0	
+late	index	tagged	G5	inner	63	0	1	0	33	0	15	6	2	1	3	G10 1 / G13.3 1
+late	index	tagged	G5	last	4	0	0	0	2	0	0	0	2	0	0	
+late	index	tagged	G54	inner	92	0	4	17	26	0	10	1	0	6	25	G7a 1 / G13.3 1 / G10 1
+late	index	tagged	G54	last	59	3	1	12	29	0	7	0	4	1	1	G57 1
+late	index	tagged	G57	inner	1344	36	579	696	19	1	0	0	5	0	0	G8 2 / G9a 1 / G9b 1 / G2 1 / G4 1 / G5 1 / G3 1
+late	index	tagged	G57	last	280	162	75	37	2	1	1	0	1	0	0	G8 1
+late	index	tagged	G6	inner	11	0	0	0	9	0	0	0	0	0	2	
+late	index	tagged	G6	last	3	0	0	0	3	0	0	0	0	0	0	
+late	index	tagged	G63	inner	134	0	3	0	17	0	6	1	7	23	72	G13.3 3 / G10 1 / G57 1
+late	index	tagged	G63	last	65	0	1	0	44	0	5	0	0	6	8	G13.0 1
+late	index	tagged	G63a	inner	1	0	0	0	0	0	0	0	0	0	1	
+late	index	tagged	G64	inner	2124	0	15	2	1794	0	6	2	0	77	210	G13.3 11 / G57 6 / G13.2G9a 1
+late	index	tagged	G64	last	205	0	5	3	170	0	0	0	0	13	12	G9a 1 / G13.3 1
+late	index	tagged	G75	inner	5	0	1	1	0	0	0	0	2	0	0	G3 1
+late	index	tagged	G75	last	6	0	0	4	0	0	1	0	0	0	1	
+late	index	tagged	G7a	inner	27	0	0	0	9	0	1	0	0	2	15	
+late	index	tagged	G7a	last	5	0	0	0	2	0	0	0	0	0	2	G13.2G9b 1
+late	index	tagged	G7u	last	1	0	0	0	1	0	0	0	0	0	0	
+late	index	tagged	G8	inner	576	17	30	354	3	144	12	0	1	0	0	G9a 11 / G10 1 / G8 1 / G7a 1 / G5 1
+late	index	tagged	G8	last	92	45	2	23	1	16	0	0	1	0	0	G9a 4
+late	index	tagged	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+late	index	tagged	G87	inner	946	5	516	330	20	0	1	0	26	9	26	G3 10 / G13.3 2 / G10 1
+late	index	tagged	G87	last	90	19	34	25	1	0	0	0	8	0	0	G3 2 / G1 1
+late	index	tagged	G9	last	1	0	0	0	0	0	0	1	0	0	0	

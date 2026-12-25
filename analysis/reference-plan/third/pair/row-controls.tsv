@@ -1,0 +1,10 @@
+mode	conditioning	lines	F050_rows	F053_rows	F050_end_hits	F053_end_hits	together	expected	tail
+strict	face	800	17	19	11	0	2	0.4772	0.076563
+strict	position	800	17	19	11	0	2	0.7796	0.176022
+strict	length	800	17	19	11	0	2	1.0186	0.265144
+firm	face	800	6	4	3	0	0	0.0227	1.0
+firm	position	800	6	4	3	0	0	0	1
+firm	length	800	6	4	3	0	0	0	1
+details	face	800	25	32	18	0	5	0.941	0.001417
+details	position	800	25	32	18	0	5	1.3241	0.004885
+details	length	800	25	32	18	0	5	1.4293	0.004723

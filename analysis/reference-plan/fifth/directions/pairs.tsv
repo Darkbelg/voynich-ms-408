@@ -1,0 +1,17 @@
+comparison	segment1	segment2	longest	wildcard_max	portion1	portion2
+inside	32	36	2	2	G87 G3	G87 G3
+inside	36	40	3	3	G87 G3 G296	G87 G3 G296
+inside	40	44	3	3	G3 G296 G296	G3 G296 G296
+inside	44	32	1	1	G87	G87
+outside	33	37	4	4	G63 G57 G63 G75	G63 G57 G63 G75
+outside	37	41	1	1	G57	G57
+outside	41	45	1	1	G296	G296
+outside	45	33	1	1	G75	G75
+spanning star	32	36	4	4	G63 G57 G63 G75	G63 G57 G63 G75
+spanning star	36	40	3	3	G87 G3 G296	G87 G3 G296
+spanning star	40	44	3	3	G3 G296 G296	G3 G296 G296
+spanning star	44	32	2	2	G296 G75	G296 G75
+intervening arms	34	35	2	2	G296 G63	G296 G63
+intervening arms	38	39	2	2	G3 G296	G3 G296
+intervening arms	42	43	1	2	G64	G64
+intervening arms	46	31	3	3	G87 G3 G296	G87 G3 G296

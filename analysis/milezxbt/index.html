@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checking the 96.4% claim · Beinecke MS 408</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:2rem max(4%,1rem) 4rem;max-width:1180px;background:#faf9f5;color:#202b29;font:17px/1.5 system-ui,sans-serif}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75em;border-bottom:1px solid #c9d1c9;padding-bottom:1em;font-size:.86em}
+a{color:#145552;text-underline-offset:3px}
+h1,h2{font:normal clamp(2.1rem,5vw,3.8rem)/1.08 Georgia,serif;letter-spacing:-.03em;margin:.6em 0 .35em}
+h2{font-size:clamp(1.7rem,3vw,2.1rem);margin-top:1.55em}
+p{max-width:77ch;margin:.7rem 0 1.15rem}
+.plates{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+figure{margin:0}
+figure a{display:block;position:relative;overflow:hidden;background:#080e18;aspect-ratio:3/4}
+img{display:block;width:100%;height:100%;object-fit:contain}
+#poster{position:absolute;height:auto;width:453%;top:-41.8%;left:-52.3%;max-width:none}
+figcaption{font-size:.92em;line-height:1.4;padding-top:.45rem}
+figcaption b{display:block;margin-bottom:.2rem}
+#frames{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.15em 0}
+button{color:#164d47;background:transparent;font:inherit;font-size:.95em;font-variant-numeric:tabular-nums;padding:.44rem .75rem;border-radius:.25rem;border:1px solid #8a9b91;cursor:pointer}
+button:hover{background:#e2eee8}
+button[aria-pressed=true]{background:#164d47;color:white}
+.movie{display:grid;grid-template-columns:minmax(0,3fr) minmax(238px,1fr);gap:1.3rem;align-items:start}
+video{width:100%;aspect-ratio:16/9;background:#080e18}
+.chart{position:relative;background:#080e18}
+.chart video{display:block}
+.chart svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.chart path{fill:none;stroke:white;stroke-width:2}
+.chart line{stroke:#ccc;stroke-width:2;stroke-dasharray:6 6}
+.chart text{fill:white;font:22px system-ui}
+label{display:inline-flex;gap:.45em;align-items:center;margin-bottom:1em;cursor:pointer}
+input{width:1.15rem;height:1.15rem;accent-color:#145552}
+table{width:100%;font-size:.9em;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:.37em .25em;border-bottom:1px solid #c9d1c9;text-align:left}
+td:last-child,th:last-child{text-align:right}
+caption{text-align:left;font-weight:650;color:#145552;margin:0 0 .45rem}
+footer{border:0;border-top:1px solid #c9d1c9;margin-top:2rem;padding-top:1rem;justify-content:flex-start;gap:1.45em}
+@media (max-width:830px){.movie{grid-template-columns:1fr}.plates{gap:.65rem}figcaption{font-size:.86em}}
+@media (max-width:570px){.plates{grid-template-columns:1fr 1fr}.plates figure:first-child{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:.65rem}body{font-size:16px}}
+</style>
+<header><b>BEINECKE MS 408 &nbsp; / &nbsp; SOURCE CHECK</b><span>22 December 2026 &nbsp; · &nbsp; <a href="https://x.com/milezxbt/status/2135469239658336571">Milez on X</a></span></header>
+<main>
+<h1>What does 96.4% measure?</h1>
+<p>Milez calls this a structural fit for Romance shorthand. The video gives no scoring rule or translated example. We can check the page on screen and the way the numbers change.</p>
+<h2>Which side of the leaf is shown?</h2>
+<div class="plates">
+<figure><a href="originals/poster.jpg"><img id="poster" src="originals/poster.jpg" alt="The scanner panel shows a blue plant with roots above ten lines."></a><figcaption><b>Video · labelled f1r</b>All ten lines lie below the roots. Open the full poster to see the label.</figcaption></figure>
+<figure><a href="../parallel/plates/003.jpg"><img src="../parallel/plates/003.jpg" alt="Yale photograph of the first recto"></a><figcaption><b>Yale · f1r</b>Four blocks of text, red marks on the left and faint green showing through.</figcaption></figure>
+<figure><a href="../parallel/plates/004.jpg"><img src="../parallel/plates/004.jpg" alt="Yale photograph of the first verso"></a><figcaption><b>Yale · f1v</b>Writing flanks the stem above a broad, shaded root.</figcaption></figure>
+</div>
+<h2>Can two formulas trace the final chart?</h2>
+<p>At 00:24 the curves appear to show measurements for 240 folios. I used the graph to the left of the dashed line to estimate two smooth curves. Switch on the white lines and follow them across the right third.</p>
+<label><input id="toggle" type="checkbox" checked>Show calculated curves</label>
+<div class="chart">
+<video id="final" src="originals/video.mp4#t=24" playsinline preload="auto" aria-label="The video’s final chart at 24 seconds"></video>
+<svg viewBox="0 0 1920 1080" aria-hidden="true">
+<path id="green"></path><path id="red"></path>
+<line x1="1256" x2="1256" y1="229" y2="695"></line>
+<text x="1273" y="338">Prediction region</text>
+</svg>
+</div>
+<p>In the last 567 columns, the average distance from the green line was <b>0.21 pixels</b> at full resolution. For the red line it was <b>0.51 pixels</b>. The chart looks illustrative. Only the original scores for individual pages could tell us what was measured.</p>
+<h2>Can a clock reproduce the scores?</h2>
+<p>Select a time to compare the recording with a calculation using only time and the final values. The six times below were reserved after fitting the timing to other frames. All 42 readings matched.</p>
+<div id="frames" aria-label="Six comparison times"></div>
+<div class="movie">
+<video id="clip" src="originals/video.mp4" playsinline preload="auto" aria-label="Selected frame of Milez’s video"></video>
+<table aria-live="polite">
+<caption id="moment">Selected frame</caption>
+<thead><tr><th>Display</th><th>Predicted</th></tr></thead>
+<tbody id="values"></tbody>
+</table>
+</div>
+<p>The footer already announces 96.4% while the counter is rising. <a href="originals/video.mp4">Watch all 26 seconds</a>. At 00:20 the video claims 84% of labels matched period terms without naming a single term.</p>
+<p><strong>The timing explains the animation.</strong> A real study could have been illustrated this way. Verifying one would require the underlying analysis and examples tied to actual ink.</p>
+</main>
+<footer><a href="README.md">Findings and sources</a><a href="originals/video.mp4">Full video</a><a href="plot.py">Chart measurements</a><a href="readings.tsv">Frame readings</a><a href="predictions.txt">Predictions</a><a href="check.py">Calculation</a><a href="sources.tsv">Archive</a></footer>
+<script>
+const paths=document.querySelectorAll('.chart path'), toggle=document.querySelector('#toggle');
+const {sin,exp}=Math;
+const curves=[u=>96.4-6*exp(-6*u)+1.2*sin(31*u)+.6*sin(73*u),
+              u=>21+3.5*sin(23*u)+2*sin(57*u+.7)-2*u];
+paths.forEach((path,i)=>{
+  const points=Array.from({length:1695},(_,k)=>[128+k,676-4.3*curves[i](k/1694)]);
+  path.setAttribute('d','M'+points.join(' L'));
+});
+function overlay(){for(const path of paths) path.style.display=toggle.checked?'':'none'}
+toggle.onchange=overlay;
+overlay();
+const clip=document.querySelector('#clip'), bar=document.querySelector('#frames');
+const ease=x=>1-(1-Math.max(0,Math.min(1,x)))**3;
+const labels=['Profiles','Random hoax','Mono-substitution','Medieval Latin','Hebrew abjad','Old Turkic','Romance shorthand'];
+function choose(frame){
+  clip.pause();
+  clip.currentTime=(frame+.5)/30;
+  for(const button of bar.children) button.setAttribute('aria-pressed',String(Number(button.value)===frame));
+  const t=(frame-180)/30, factor=.35+.65*ease((t-.15)/3.4);
+  const numbers=[Math.round(2400000*ease(t/3.6)).toLocaleString('en-US'),
+    ...[14,21,48,54,63,96.4].map((x,i)=>(x*factor).toFixed(i===5?1:0)+'%')];
+  document.querySelector('#moment').textContent='Frame '+frame+' at '+(frame/30).toFixed(3)+' s';
+  document.querySelector('#values').replaceChildren(...labels.map((label,i)=>{
+    const row=document.createElement('tr');
+    row.insertCell().textContent=label;
+    row.insertCell().textContent=numbers[i];
+    return row;
+  }));
+}
+for(const f of [190,205,220,235,250,265]){
+  const button=document.createElement('button');
+  button.textContent=(f/30).toFixed(3)+' s';
+  button.value=f;
+  button.onclick=()=>choose(f);
+  bar.append(button);
+}
+choose(190);
+</script>
+</html>

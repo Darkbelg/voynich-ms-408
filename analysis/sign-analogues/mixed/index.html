@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to read numbers among words · Vienna and a Venetian handbook</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{max-width:970px;margin:0 auto;background:#faf8f3;padding:22px 26px 52px;font:16px/1.45 system-ui;color:#172d38}h1,h2{font:normal 32px/1.12 Georgia,serif;letter-spacing:-.02em;margin:7px 0 16px}
+.label{font-size:12px;letter-spacing:.13em;color:#724331;font-weight:700;text-transform:uppercase}a{color:#11554e;text-underline-offset:3px}
+.row{display:grid;grid-template-columns: minmax(0, 1fr) 285px;align-items:center;gap:21px;padding:14px 0;border-top:1px solid #c8c0b1}
+figure{margin:0;position:relative}img{display:block;width:100%;height:auto}figure i{position:absolute;border:2.5px solid #00685b;box-shadow:0 0 0 1px #fff9;border-radius:6px;pointer-events:none}
+figure i.number{border-color:#a03714}b{color:#005d50}strong{color:#973812}h3{margin:0 0 4px;font-size:17px}p{margin:5px 0 10px}.row p{margin:0}.row h3{font-size:16px}
+#examples{padding-bottom:8px}#examples small{font-size:13px;font-weight:500;color:#625b4e;float:right;margin-top:3px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px}section{border-top:1px solid #c8c0b1;padding:20px 0}article p{font-size:15px}article img{margin:8px 0}button{padding:7px 12px;color:#234039;background:#f9f8ef;border:1px solid #386056;cursor:pointer;border-radius:5px}
+.hide i{display:none}footer{font-size:14px;margin-top:22px}
+@media(max-width:720px){body{padding:17px}.gallery,.row{grid-template-columns:1fr;gap:11px}h1,h2{font-size:26px}}
+</style>
+<section id="spacing"><div class="label">Five lines in each sample · Equal height for the small letters</div>
+<h2>How much room does the writing take?</h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+<div><h3>Vienna · f17v</h3><a href="vienna-rows.png"><img src="vienna-band.png" alt="Five closely set rows in the Latin calendar"></a></div>
+<div><h3>Voynich · f103r</h3><a href="stars.png"><img src="../details/space1.png" alt="Five selected Voynich lines f103r"></a></div>
+<div><h3>Voynich · f37v</h3><a href="../details/space0.png"><img src="../details/space0.png" alt="Five selected Voynich lines f37v"></a></div></div>
+<p style="margin-top:20px">The lines are about 2.2 small letter heights apart in Vienna and 3.4 and 3.9 in the two Voynich passages. Each strip spans 24 small letter heights across. <a href="density.tsv">Measurements</a></p>
+<p><a href="vienna-rows.png">The first five Vienna prose lines</a> include at least 20 Latin letters and six different digits. <a href="plant.png">The first five lines of f37v</a> give 13 working groups, or 14 with named variants. The lengths and systems of classification differ. The Voynich text also repeats a small set of shapes. Under the working classification, 15 groups cover 156,534 of the 158,557 assigned marks. Keeping named variants separate lowers that share from 98.7% to 97.3%. These groups may represent letters, parts of letters or combinations. <a href="counts.tsv">Counts and alternatives</a></p></section>
+<main id="examples">
+<div class="label">Vienna · Austrian National Library · Cod. 2440</div>
+<h1>What the marks mean inside Latin words</h1>
+<div class="row"><figure><a href="line-original.png"><img src="line.png" alt="The line et hoc iterum per four cycles, with the ending of iterum and the numeral highlighted"></a><i style="left:34.8%;top:19%;width:7.6%;height:66%"></i><i class="number" style="left:50.5%;top:15%;width:7.6%;height:69%"></i></figure>
+<div><small>f17v</small><h3>ite<b>rum</b> per <strong>4</strong> cyclos</h3><p>“Again for four cycles.” The open mark supplies <b>-rum</b>. The looped one means <strong>four</strong>.</p></div></div>
+<div class="row"><figure><a href="../numbers/forms/details/annos.png"><img src="years.png" alt="1438 annos showing an 8 and a final s"></a><i class="number" style="left:34.8%;top:12%;width:9.5%;height:66%"></i><i style="left:88.4%;top:11%;width:9.5%;height:66%"></i></figure>
+<div><small>f13v</small><h3>143<strong>8</strong> anno<b>s</b></h3><p>The date ends in <strong>8</strong>. The word <em>annos</em> means “years.” Its last letter is <b>s</b>.</p></div></div>
+<div class="row"><figure><a href="conus.png"><img src="conus-small.png" alt="Two lines of text with similar tailed marks at the end of unius and start of consequenter"></a><i style="left:61%;top:1%;width:9.2%;height:45%"></i><i style="left:17.2%;top:55%;width:9.5%;height:44%"></i></figure>
+<div><small>f20r</small><h3>uni<b>us</b> gradus</h3><p>“Of one degree.” The upper mark supplies <b>-us</b>.</p><h3 style="margin-top:7px">sic <b>con</b>sequenter</h3><p>“And so on.” The lower mark supplies <b>con-</b>.</p></div></div>
+</main>
+<section>
+<button id="toggle" type="button" aria-pressed="true">Hide outlines</button> &nbsp; <a href="../numbers/forms/details/longcon.png">See the longer spelling on f19r</a>
+<p style="margin-top:18px">Green marks a letter or an abbreviation. Rust marks a number. The words beside the photographs expand the handwriting, including other abbreviations. The open form for <em>-rum</em> differs from the numeral. The line gives a way to tell them apart in this particular hand.</p>
+<p>One warning about the shapes. The first column of the <a href="table43.png">table</a> advances by 76 years. The third year is 1591. Its second digit is a medieval 5 that can easily look like a modern 4. <a href="line3.png">The prose</a> likewise gives 1515 through 1533, a 19-year span.</p><h2>How do numerals and words share a page?</h2><p>For a page using two languages, see <a href="../nine/index.html#languages">Latin and German together in a medical manuscript</a>.</p>
+<div class="gallery">
+<article><h3>Latin calendar · Vienna, f17v</h3><a href="../numbers/originals/c043.jpg"><img src="vienna.jpg" alt="Calendar table above prose with worked numerical examples"></a>
+<p>A table sits above the instructions. The years that appear in columns turn up again inside the sentences. The first example above is about halfway down the writing, below the table.</p></article>
+<article><h3>Venetian handbook · Michael of Rhodes, 10a</h3>
+<a href="../../route-hands/sources/michael/images/010a_o.jpg"><img src="../../route-hands/sources/michael/images/010a_o.jpg" alt="Five lines of arithmetic followed by instruction and a series of exercises"></a>
+<p>Michael began the book in 1434. Above the braided divider, words and fractions share a line. Below the prose he lines up the examples.</p></article></div>
+<h3>Michael’s calculation, lines 1–5</h3>
+<a href="../../route-hands/sources/michael/page_10a.html"><img src="calculation.png" alt="Five lines of arithmetic, the fourth containing five times nine gives forty-five"></a>
+<p>The fourth line works out five times nine, giving 45. Dividing by six gives the amount on the last line, 7 lire and 10 soldi. A calculation lets us check a digit independently of its shape.</p>
+</section>
+<section>
+<h2>How close is the Voynich writing?</h2>
+<div class="gallery"><article><h3>Venetian service record · 92a</h3><a href="../../route-hands/sources/michael/images/092a_o.jpg"><img src="voyage.png" alt="The first three entries on Michael’s page 92a"></a><p>The years 1418, 1419 and 1420 recur at a similar point in successive entries. The titles can be spelled out or shortened.</p></article>
+<article><h3>Voynich · f37v</h3><a href="../../../images/074_37v_1006147.tif"><img src="../details/row1.png" alt="The first line of Voynich f37v, with a two-shaft form and three number-like forms"></a><p>The last three shapes of the central group in the first line resemble Vienna digits. No amount or date has been established here. <a href="../../route-hands/routes/report.md">An earlier test of the Venetian hand</a> found differences at the feet of the tall loops.</p></article></div>
+<footer><a href="README.md">Evidence and source links</a> · <a href="../numbers/inside/words.md">Abbreviations in context</a> · <a href="../numbers/forms/README.md">The history of 4</a></footer>
+</section>
+<script>
+const button=document.getElementById('toggle');
+button.addEventListener('click',()=>{let off=document.getElementById('examples').classList.toggle('hide');button.textContent=off?'Show outlines':'Hide outlines';button.setAttribute('aria-pressed',String(!off))});
+</script></html>

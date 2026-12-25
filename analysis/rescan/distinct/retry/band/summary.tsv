@@ -1,0 +1,5 @@
+mode	query_types	target_types	shared	cosine	rank_first	rank_last	near_first	near_last	reverse_first	reverse_last	face_first	face_last	leader	lead_cosine
+whole	22	43	2	0.01612534	61	61	8	8	11	11	2	2	f28r	0.12227365
+details	23	46	1	0.03315148	7	7	1	1	3	3	2	2	f24r	0.07201455
+firm	0	6	0	0	1	129	1	21	11	33	1	4	f1v	0
+six	106	255	2	0.00926814	42	42	4	4	8	8	3	3	f28r	0.04639405

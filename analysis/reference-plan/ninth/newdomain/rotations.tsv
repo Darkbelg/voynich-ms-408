@@ -1,0 +1,3245 @@
+mode	placement	test	rule	insert	offset	assigned	sole	new_sole
+base	clear	block	literal		0	1	1	0
+base	clear	block	literal		1	2	0	0
+base	clear	block	literal		2	0	0	0
+base	clear	block	literal		3	2	0	0
+base	clear	block	literal		4	1	0	0
+base	clear	block	literal		5	1	0	0
+base	clear	block	literal		6	0	0	0
+base	clear	block	literal		7	0	0	0
+base	clear	block	literal		8	0	0	0
+base	clear	block	literal		9	0	0	0
+base	clear	block	literal		10	0	0	0
+base	clear	block	literal		11	0	0	0
+base	clear	block	literal		12	1	0	0
+base	clear	block	literal		13	2	0	0
+base	clear	block	literal		14	2	1	0
+base	clear	block	literal		15	1	0	0
+base	clear	block	literal		16	1	0	0
+base	clear	block	literal		17	0	0	0
+base	clear	block	literal		18	1	0	0
+base	clear	block	literal		19	0	0	0
+base	clear	block	literal		20	1	0	0
+base	clear	block	literal		21	0	0	0
+base	clear	block	literal		22	0	0	0
+base	clear	block	literal		23	1	0	0
+base	clear	block	literal		24	2	1	0
+base	clear	block	literal		25	1	0	0
+base	clear	block	literal		26	0	0	0
+base	clear	block	literal		27	0	0	0
+base	clear	block	literal		28	0	0	0
+base	clear	block	literal		29	0	0	0
+base	clear	block	literal		30	1	0	0
+base	clear	block	literal		31	1	0	0
+base	clear	block	literal		32	1	0	0
+base	clear	block	fixed	G296 G64	0	0	0	0
+base	clear	block	fixed	G296 G64	1	0	0	0
+base	clear	block	fixed	G296 G64	2	0	0	0
+base	clear	block	fixed	G296 G64	3	0	0	0
+base	clear	block	fixed	G296 G64	4	0	0	0
+base	clear	block	fixed	G296 G64	5	0	0	0
+base	clear	block	fixed	G296 G64	6	0	0	0
+base	clear	block	fixed	G296 G64	7	0	0	0
+base	clear	block	fixed	G296 G64	8	0	0	0
+base	clear	block	fixed	G296 G64	9	0	0	0
+base	clear	block	fixed	G296 G64	10	0	0	0
+base	clear	block	fixed	G296 G64	11	0	0	0
+base	clear	block	fixed	G296 G64	12	0	0	0
+base	clear	block	fixed	G296 G64	13	0	0	0
+base	clear	block	fixed	G296 G64	14	0	0	0
+base	clear	block	fixed	G296 G64	15	0	0	0
+base	clear	block	fixed	G296 G64	16	0	0	0
+base	clear	block	fixed	G296 G64	17	0	0	0
+base	clear	block	fixed	G296 G64	18	0	0	0
+base	clear	block	fixed	G296 G64	19	0	0	0
+base	clear	block	fixed	G296 G64	20	0	0	0
+base	clear	block	fixed	G296 G64	21	0	0	0
+base	clear	block	fixed	G296 G64	22	0	0	0
+base	clear	block	fixed	G296 G64	23	0	0	0
+base	clear	block	fixed	G296 G64	24	0	0	0
+base	clear	block	fixed	G296 G64	25	0	0	0
+base	clear	block	fixed	G296 G64	26	0	0	0
+base	clear	block	fixed	G296 G64	27	0	0	0
+base	clear	block	fixed	G296 G64	28	0	0	0
+base	clear	block	fixed	G296 G64	29	0	0	0
+base	clear	block	fixed	G296 G64	30	0	0	0
+base	clear	block	fixed	G296 G64	31	0	0	0
+base	clear	block	fixed	G296 G64	32	0	0	0
+base	clear	adjacent_forward	literal		0	0	0	0
+base	clear	adjacent_forward	literal		1	0	0	0
+base	clear	adjacent_forward	literal		2	0	0	0
+base	clear	adjacent_forward	literal		3	0	0	0
+base	clear	adjacent_forward	literal		4	0	0	0
+base	clear	adjacent_forward	literal		5	0	0	0
+base	clear	adjacent_forward	literal		6	0	0	0
+base	clear	adjacent_forward	literal		7	0	0	0
+base	clear	adjacent_forward	literal		8	0	0	0
+base	clear	adjacent_forward	literal		9	0	0	0
+base	clear	adjacent_forward	literal		10	0	0	0
+base	clear	adjacent_forward	literal		11	0	0	0
+base	clear	adjacent_forward	literal		12	0	0	0
+base	clear	adjacent_forward	literal		13	0	0	0
+base	clear	adjacent_forward	literal		14	0	0	0
+base	clear	adjacent_forward	literal		15	0	0	0
+base	clear	adjacent_forward	literal		16	0	0	0
+base	clear	adjacent_forward	literal		17	0	0	0
+base	clear	adjacent_forward	literal		18	0	0	0
+base	clear	adjacent_forward	literal		19	0	0	0
+base	clear	adjacent_forward	literal		20	0	0	0
+base	clear	adjacent_forward	literal		21	0	0	0
+base	clear	adjacent_forward	literal		22	0	0	0
+base	clear	adjacent_forward	literal		23	0	0	0
+base	clear	adjacent_forward	literal		24	0	0	0
+base	clear	adjacent_forward	literal		25	0	0	0
+base	clear	adjacent_forward	literal		26	0	0	0
+base	clear	adjacent_forward	literal		27	0	0	0
+base	clear	adjacent_forward	literal		28	0	0	0
+base	clear	adjacent_forward	literal		29	0	0	0
+base	clear	adjacent_forward	literal		30	0	0	0
+base	clear	adjacent_forward	literal		31	0	0	0
+base	clear	adjacent_forward	literal		32	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	0	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	1	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	2	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	3	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	4	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	5	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	6	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	7	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	8	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	9	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	10	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	11	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	12	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	13	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	14	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	15	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	16	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	17	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	18	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	19	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	20	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	21	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	22	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	23	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	24	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	25	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	26	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	27	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	28	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	29	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	30	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	31	0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	32	0	0	0
+base	clear	adjacent_reverse	literal		0	0	0	0
+base	clear	adjacent_reverse	literal		1	0	0	0
+base	clear	adjacent_reverse	literal		2	0	0	0
+base	clear	adjacent_reverse	literal		3	0	0	0
+base	clear	adjacent_reverse	literal		4	0	0	0
+base	clear	adjacent_reverse	literal		5	0	0	0
+base	clear	adjacent_reverse	literal		6	0	0	0
+base	clear	adjacent_reverse	literal		7	0	0	0
+base	clear	adjacent_reverse	literal		8	0	0	0
+base	clear	adjacent_reverse	literal		9	0	0	0
+base	clear	adjacent_reverse	literal		10	0	0	0
+base	clear	adjacent_reverse	literal		11	0	0	0
+base	clear	adjacent_reverse	literal		12	0	0	0
+base	clear	adjacent_reverse	literal		13	0	0	0
+base	clear	adjacent_reverse	literal		14	0	0	0
+base	clear	adjacent_reverse	literal		15	0	0	0
+base	clear	adjacent_reverse	literal		16	0	0	0
+base	clear	adjacent_reverse	literal		17	0	0	0
+base	clear	adjacent_reverse	literal		18	0	0	0
+base	clear	adjacent_reverse	literal		19	0	0	0
+base	clear	adjacent_reverse	literal		20	0	0	0
+base	clear	adjacent_reverse	literal		21	0	0	0
+base	clear	adjacent_reverse	literal		22	0	0	0
+base	clear	adjacent_reverse	literal		23	0	0	0
+base	clear	adjacent_reverse	literal		24	0	0	0
+base	clear	adjacent_reverse	literal		25	0	0	0
+base	clear	adjacent_reverse	literal		26	0	0	0
+base	clear	adjacent_reverse	literal		27	0	0	0
+base	clear	adjacent_reverse	literal		28	0	0	0
+base	clear	adjacent_reverse	literal		29	0	0	0
+base	clear	adjacent_reverse	literal		30	0	0	0
+base	clear	adjacent_reverse	literal		31	0	0	0
+base	clear	adjacent_reverse	literal		32	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	0	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	1	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	2	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	3	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	4	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	5	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	6	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	7	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	8	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	9	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	10	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	11	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	12	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	13	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	14	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	15	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	16	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	17	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	18	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	19	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	20	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	21	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	22	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	23	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	24	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	25	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	26	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	27	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	28	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	29	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	30	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	31	0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	32	0	0	0
+base	clear	adjacent_both	literal		0	0	0	0
+base	clear	adjacent_both	literal		1	0	0	0
+base	clear	adjacent_both	literal		2	0	0	0
+base	clear	adjacent_both	literal		3	1	1	0
+base	clear	adjacent_both	literal		4	0	0	0
+base	clear	adjacent_both	literal		5	0	0	0
+base	clear	adjacent_both	literal		6	0	0	0
+base	clear	adjacent_both	literal		7	0	0	0
+base	clear	adjacent_both	literal		8	0	0	0
+base	clear	adjacent_both	literal		9	0	0	0
+base	clear	adjacent_both	literal		10	0	0	0
+base	clear	adjacent_both	literal		11	0	0	0
+base	clear	adjacent_both	literal		12	0	0	0
+base	clear	adjacent_both	literal		13	0	0	0
+base	clear	adjacent_both	literal		14	0	0	0
+base	clear	adjacent_both	literal		15	0	0	0
+base	clear	adjacent_both	literal		16	0	0	0
+base	clear	adjacent_both	literal		17	0	0	0
+base	clear	adjacent_both	literal		18	0	0	0
+base	clear	adjacent_both	literal		19	0	0	0
+base	clear	adjacent_both	literal		20	0	0	0
+base	clear	adjacent_both	literal		21	0	0	0
+base	clear	adjacent_both	literal		22	0	0	0
+base	clear	adjacent_both	literal		23	0	0	0
+base	clear	adjacent_both	literal		24	0	0	0
+base	clear	adjacent_both	literal		25	0	0	0
+base	clear	adjacent_both	literal		26	0	0	0
+base	clear	adjacent_both	literal		27	0	0	0
+base	clear	adjacent_both	literal		28	0	0	0
+base	clear	adjacent_both	literal		29	0	0	0
+base	clear	adjacent_both	literal		30	0	0	0
+base	clear	adjacent_both	literal		31	0	0	0
+base	clear	adjacent_both	literal		32	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	0	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	1	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	2	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	3	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	4	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	5	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	6	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	7	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	8	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	9	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	10	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	11	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	12	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	13	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	14	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	15	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	16	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	17	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	18	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	19	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	20	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	21	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	22	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	23	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	24	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	25	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	26	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	27	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	28	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	29	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	30	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	31	0	0	0
+base	clear	adjacent_both	fixed	G296 G64	32	0	0	0
+base	clear	band_forward	literal		0	0	0	0
+base	clear	band_forward	literal		1	0	0	0
+base	clear	band_forward	literal		2	0	0	0
+base	clear	band_forward	literal		3	0	0	0
+base	clear	band_forward	literal		4	0	0	0
+base	clear	band_forward	literal		5	0	0	0
+base	clear	band_forward	literal		6	0	0	0
+base	clear	band_forward	literal		7	0	0	0
+base	clear	band_forward	literal		8	0	0	0
+base	clear	band_forward	literal		9	0	0	0
+base	clear	band_forward	literal		10	0	0	0
+base	clear	band_forward	literal		11	0	0	0
+base	clear	band_forward	literal		12	0	0	0
+base	clear	band_forward	literal		13	0	0	0
+base	clear	band_forward	literal		14	0	0	0
+base	clear	band_forward	literal		15	0	0	0
+base	clear	band_forward	literal		16	0	0	0
+base	clear	band_forward	literal		17	0	0	0
+base	clear	band_forward	literal		18	0	0	0
+base	clear	band_forward	literal		19	0	0	0
+base	clear	band_forward	literal		20	0	0	0
+base	clear	band_forward	literal		21	0	0	0
+base	clear	band_forward	literal		22	0	0	0
+base	clear	band_forward	literal		23	0	0	0
+base	clear	band_forward	literal		24	0	0	0
+base	clear	band_forward	literal		25	0	0	0
+base	clear	band_forward	literal		26	0	0	0
+base	clear	band_forward	literal		27	0	0	0
+base	clear	band_forward	literal		28	0	0	0
+base	clear	band_forward	literal		29	0	0	0
+base	clear	band_forward	literal		30	0	0	0
+base	clear	band_forward	literal		31	0	0	0
+base	clear	band_forward	literal		32	0	0	0
+base	clear	band_forward	fixed	G296 G64	0	0	0	0
+base	clear	band_forward	fixed	G296 G64	1	0	0	0
+base	clear	band_forward	fixed	G296 G64	2	0	0	0
+base	clear	band_forward	fixed	G296 G64	3	0	0	0
+base	clear	band_forward	fixed	G296 G64	4	0	0	0
+base	clear	band_forward	fixed	G296 G64	5	0	0	0
+base	clear	band_forward	fixed	G296 G64	6	0	0	0
+base	clear	band_forward	fixed	G296 G64	7	0	0	0
+base	clear	band_forward	fixed	G296 G64	8	0	0	0
+base	clear	band_forward	fixed	G296 G64	9	0	0	0
+base	clear	band_forward	fixed	G296 G64	10	0	0	0
+base	clear	band_forward	fixed	G296 G64	11	0	0	0
+base	clear	band_forward	fixed	G296 G64	12	0	0	0
+base	clear	band_forward	fixed	G296 G64	13	0	0	0
+base	clear	band_forward	fixed	G296 G64	14	0	0	0
+base	clear	band_forward	fixed	G296 G64	15	0	0	0
+base	clear	band_forward	fixed	G296 G64	16	0	0	0
+base	clear	band_forward	fixed	G296 G64	17	0	0	0
+base	clear	band_forward	fixed	G296 G64	18	0	0	0
+base	clear	band_forward	fixed	G296 G64	19	0	0	0
+base	clear	band_forward	fixed	G296 G64	20	0	0	0
+base	clear	band_forward	fixed	G296 G64	21	0	0	0
+base	clear	band_forward	fixed	G296 G64	22	0	0	0
+base	clear	band_forward	fixed	G296 G64	23	0	0	0
+base	clear	band_forward	fixed	G296 G64	24	0	0	0
+base	clear	band_forward	fixed	G296 G64	25	0	0	0
+base	clear	band_forward	fixed	G296 G64	26	0	0	0
+base	clear	band_forward	fixed	G296 G64	27	0	0	0
+base	clear	band_forward	fixed	G296 G64	28	0	0	0
+base	clear	band_forward	fixed	G296 G64	29	0	0	0
+base	clear	band_forward	fixed	G296 G64	30	0	0	0
+base	clear	band_forward	fixed	G296 G64	31	0	0	0
+base	clear	band_forward	fixed	G296 G64	32	0	0	0
+base	clear	band_reverse	literal		0	0	0	0
+base	clear	band_reverse	literal		1	0	0	0
+base	clear	band_reverse	literal		2	0	0	0
+base	clear	band_reverse	literal		3	0	0	0
+base	clear	band_reverse	literal		4	0	0	0
+base	clear	band_reverse	literal		5	0	0	0
+base	clear	band_reverse	literal		6	0	0	0
+base	clear	band_reverse	literal		7	0	0	0
+base	clear	band_reverse	literal		8	0	0	0
+base	clear	band_reverse	literal		9	0	0	0
+base	clear	band_reverse	literal		10	0	0	0
+base	clear	band_reverse	literal		11	0	0	0
+base	clear	band_reverse	literal		12	0	0	0
+base	clear	band_reverse	literal		13	0	0	0
+base	clear	band_reverse	literal		14	0	0	0
+base	clear	band_reverse	literal		15	0	0	0
+base	clear	band_reverse	literal		16	0	0	0
+base	clear	band_reverse	literal		17	0	0	0
+base	clear	band_reverse	literal		18	0	0	0
+base	clear	band_reverse	literal		19	0	0	0
+base	clear	band_reverse	literal		20	0	0	0
+base	clear	band_reverse	literal		21	0	0	0
+base	clear	band_reverse	literal		22	0	0	0
+base	clear	band_reverse	literal		23	0	0	0
+base	clear	band_reverse	literal		24	0	0	0
+base	clear	band_reverse	literal		25	0	0	0
+base	clear	band_reverse	literal		26	0	0	0
+base	clear	band_reverse	literal		27	0	0	0
+base	clear	band_reverse	literal		28	0	0	0
+base	clear	band_reverse	literal		29	0	0	0
+base	clear	band_reverse	literal		30	0	0	0
+base	clear	band_reverse	literal		31	0	0	0
+base	clear	band_reverse	literal		32	0	0	0
+base	clear	band_reverse	fixed	G296 G64	0	0	0	0
+base	clear	band_reverse	fixed	G296 G64	1	0	0	0
+base	clear	band_reverse	fixed	G296 G64	2	0	0	0
+base	clear	band_reverse	fixed	G296 G64	3	0	0	0
+base	clear	band_reverse	fixed	G296 G64	4	0	0	0
+base	clear	band_reverse	fixed	G296 G64	5	0	0	0
+base	clear	band_reverse	fixed	G296 G64	6	0	0	0
+base	clear	band_reverse	fixed	G296 G64	7	0	0	0
+base	clear	band_reverse	fixed	G296 G64	8	0	0	0
+base	clear	band_reverse	fixed	G296 G64	9	0	0	0
+base	clear	band_reverse	fixed	G296 G64	10	0	0	0
+base	clear	band_reverse	fixed	G296 G64	11	0	0	0
+base	clear	band_reverse	fixed	G296 G64	12	0	0	0
+base	clear	band_reverse	fixed	G296 G64	13	0	0	0
+base	clear	band_reverse	fixed	G296 G64	14	0	0	0
+base	clear	band_reverse	fixed	G296 G64	15	0	0	0
+base	clear	band_reverse	fixed	G296 G64	16	0	0	0
+base	clear	band_reverse	fixed	G296 G64	17	0	0	0
+base	clear	band_reverse	fixed	G296 G64	18	0	0	0
+base	clear	band_reverse	fixed	G296 G64	19	0	0	0
+base	clear	band_reverse	fixed	G296 G64	20	0	0	0
+base	clear	band_reverse	fixed	G296 G64	21	0	0	0
+base	clear	band_reverse	fixed	G296 G64	22	0	0	0
+base	clear	band_reverse	fixed	G296 G64	23	0	0	0
+base	clear	band_reverse	fixed	G296 G64	24	0	0	0
+base	clear	band_reverse	fixed	G296 G64	25	0	0	0
+base	clear	band_reverse	fixed	G296 G64	26	0	0	0
+base	clear	band_reverse	fixed	G296 G64	27	0	0	0
+base	clear	band_reverse	fixed	G296 G64	28	0	0	0
+base	clear	band_reverse	fixed	G296 G64	29	0	0	0
+base	clear	band_reverse	fixed	G296 G64	30	0	0	0
+base	clear	band_reverse	fixed	G296 G64	31	0	0	0
+base	clear	band_reverse	fixed	G296 G64	32	0	0	0
+base	clear	band_both	literal		0	0	0	0
+base	clear	band_both	literal		1	0	0	0
+base	clear	band_both	literal		2	0	0	0
+base	clear	band_both	literal		3	1	1	0
+base	clear	band_both	literal		4	0	0	0
+base	clear	band_both	literal		5	0	0	0
+base	clear	band_both	literal		6	0	0	0
+base	clear	band_both	literal		7	0	0	0
+base	clear	band_both	literal		8	0	0	0
+base	clear	band_both	literal		9	0	0	0
+base	clear	band_both	literal		10	0	0	0
+base	clear	band_both	literal		11	0	0	0
+base	clear	band_both	literal		12	0	0	0
+base	clear	band_both	literal		13	0	0	0
+base	clear	band_both	literal		14	0	0	0
+base	clear	band_both	literal		15	0	0	0
+base	clear	band_both	literal		16	0	0	0
+base	clear	band_both	literal		17	0	0	0
+base	clear	band_both	literal		18	0	0	0
+base	clear	band_both	literal		19	0	0	0
+base	clear	band_both	literal		20	0	0	0
+base	clear	band_both	literal		21	0	0	0
+base	clear	band_both	literal		22	0	0	0
+base	clear	band_both	literal		23	0	0	0
+base	clear	band_both	literal		24	0	0	0
+base	clear	band_both	literal		25	0	0	0
+base	clear	band_both	literal		26	0	0	0
+base	clear	band_both	literal		27	0	0	0
+base	clear	band_both	literal		28	0	0	0
+base	clear	band_both	literal		29	0	0	0
+base	clear	band_both	literal		30	0	0	0
+base	clear	band_both	literal		31	0	0	0
+base	clear	band_both	literal		32	0	0	0
+base	clear	band_both	fixed	G296 G64	0	0	0	0
+base	clear	band_both	fixed	G296 G64	1	0	0	0
+base	clear	band_both	fixed	G296 G64	2	0	0	0
+base	clear	band_both	fixed	G296 G64	3	0	0	0
+base	clear	band_both	fixed	G296 G64	4	0	0	0
+base	clear	band_both	fixed	G296 G64	5	0	0	0
+base	clear	band_both	fixed	G296 G64	6	0	0	0
+base	clear	band_both	fixed	G296 G64	7	0	0	0
+base	clear	band_both	fixed	G296 G64	8	0	0	0
+base	clear	band_both	fixed	G296 G64	9	0	0	0
+base	clear	band_both	fixed	G296 G64	10	0	0	0
+base	clear	band_both	fixed	G296 G64	11	0	0	0
+base	clear	band_both	fixed	G296 G64	12	0	0	0
+base	clear	band_both	fixed	G296 G64	13	0	0	0
+base	clear	band_both	fixed	G296 G64	14	0	0	0
+base	clear	band_both	fixed	G296 G64	15	0	0	0
+base	clear	band_both	fixed	G296 G64	16	0	0	0
+base	clear	band_both	fixed	G296 G64	17	0	0	0
+base	clear	band_both	fixed	G296 G64	18	0	0	0
+base	clear	band_both	fixed	G296 G64	19	0	0	0
+base	clear	band_both	fixed	G296 G64	20	0	0	0
+base	clear	band_both	fixed	G296 G64	21	0	0	0
+base	clear	band_both	fixed	G296 G64	22	0	0	0
+base	clear	band_both	fixed	G296 G64	23	0	0	0
+base	clear	band_both	fixed	G296 G64	24	0	0	0
+base	clear	band_both	fixed	G296 G64	25	0	0	0
+base	clear	band_both	fixed	G296 G64	26	0	0	0
+base	clear	band_both	fixed	G296 G64	27	0	0	0
+base	clear	band_both	fixed	G296 G64	28	0	0	0
+base	clear	band_both	fixed	G296 G64	29	0	0	0
+base	clear	band_both	fixed	G296 G64	30	0	0	0
+base	clear	band_both	fixed	G296 G64	31	0	0	0
+base	clear	band_both	fixed	G296 G64	32	0	0	0
+base	clear	plant	literal		0	1	0	0
+base	clear	plant	literal		1	1	0	0
+base	clear	plant	literal		2	1	0	0
+base	clear	plant	literal		3	0	0	0
+base	clear	plant	literal		4	1	0	0
+base	clear	plant	literal		5	0	0	0
+base	clear	plant	literal		6	1	0	0
+base	clear	plant	literal		7	2	0	0
+base	clear	plant	literal		8	1	0	0
+base	clear	plant	literal		9	1	0	0
+base	clear	plant	literal		10	0	0	0
+base	clear	plant	literal		11	1	0	0
+base	clear	plant	literal		12	0	0	0
+base	clear	plant	literal		13	0	0	0
+base	clear	plant	literal		14	1	0	0
+base	clear	plant	literal		15	2	0	0
+base	clear	plant	literal		16	0	0	0
+base	clear	plant	literal		17	1	0	0
+base	clear	plant	literal		18	1	0	0
+base	clear	plant	literal		19	1	0	0
+base	clear	plant	literal		20	0	0	0
+base	clear	plant	literal		21	2	0	0
+base	clear	plant	literal		22	1	0	0
+base	clear	plant	literal		23	1	0	0
+base	clear	plant	literal		24	0	0	0
+base	clear	plant	literal		25	0	0	0
+base	clear	plant	literal		26	1	0	0
+base	clear	plant	literal		27	1	0	0
+base	clear	plant	literal		28	0	0	0
+base	clear	plant	literal		29	1	0	0
+base	clear	plant	literal		30	1	0	0
+base	clear	plant	fixed	G296 G64	0	1	0	0
+base	clear	plant	fixed	G296 G64	1	1	0	0
+base	clear	plant	fixed	G296 G64	2	0	0	0
+base	clear	plant	fixed	G296 G64	3	0	0	0
+base	clear	plant	fixed	G296 G64	4	1	0	0
+base	clear	plant	fixed	G296 G64	5	0	0	0
+base	clear	plant	fixed	G296 G64	6	0	0	0
+base	clear	plant	fixed	G296 G64	7	0	0	0
+base	clear	plant	fixed	G296 G64	8	0	0	0
+base	clear	plant	fixed	G296 G64	9	0	0	0
+base	clear	plant	fixed	G296 G64	10	0	0	0
+base	clear	plant	fixed	G296 G64	11	0	0	0
+base	clear	plant	fixed	G296 G64	12	0	0	0
+base	clear	plant	fixed	G296 G64	13	0	0	0
+base	clear	plant	fixed	G296 G64	14	0	0	0
+base	clear	plant	fixed	G296 G64	15	0	0	0
+base	clear	plant	fixed	G296 G64	16	0	0	0
+base	clear	plant	fixed	G296 G64	17	0	0	0
+base	clear	plant	fixed	G296 G64	18	0	0	0
+base	clear	plant	fixed	G296 G64	19	1	0	0
+base	clear	plant	fixed	G296 G64	20	0	0	0
+base	clear	plant	fixed	G296 G64	21	0	0	0
+base	clear	plant	fixed	G296 G64	22	0	0	0
+base	clear	plant	fixed	G296 G64	23	0	0	0
+base	clear	plant	fixed	G296 G64	24	0	0	0
+base	clear	plant	fixed	G296 G64	25	0	0	0
+base	clear	plant	fixed	G296 G64	26	1	0	0
+base	clear	plant	fixed	G296 G64	27	0	0	0
+base	clear	plant	fixed	G296 G64	28	1	0	0
+base	clear	plant	fixed	G296 G64	29	1	0	0
+base	clear	plant	fixed	G296 G64	30	0	0	0
+base	wide	block	literal		0	1	1	0
+base	wide	block	literal		1	3	0	0
+base	wide	block	literal		2	1	0	0
+base	wide	block	literal		3	2	0	0
+base	wide	block	literal		4	2	1	0
+base	wide	block	literal		5	3	0	0
+base	wide	block	literal		6	1	0	0
+base	wide	block	literal		7	1	0	0
+base	wide	block	literal		8	1	0	0
+base	wide	block	literal		9	1	0	0
+base	wide	block	literal		10	0	0	0
+base	wide	block	literal		11	0	0	0
+base	wide	block	literal		12	2	0	0
+base	wide	block	literal		13	2	0	0
+base	wide	block	literal		14	2	1	0
+base	wide	block	literal		15	2	1	0
+base	wide	block	literal		16	1	0	0
+base	wide	block	literal		17	0	0	0
+base	wide	block	literal		18	3	0	0
+base	wide	block	literal		19	1	0	0
+base	wide	block	literal		20	1	0	0
+base	wide	block	literal		21	1	0	0
+base	wide	block	literal		22	1	0	0
+base	wide	block	literal		23	1	0	0
+base	wide	block	literal		24	2	1	0
+base	wide	block	literal		25	2	0	0
+base	wide	block	literal		26	1	0	0
+base	wide	block	literal		27	1	0	0
+base	wide	block	literal		28	1	0	0
+base	wide	block	literal		29	1	0	0
+base	wide	block	literal		30	2	0	0
+base	wide	block	literal		31	2	0	0
+base	wide	block	literal		32	3	0	0
+base	wide	block	fixed	G296 G64	0	0	0	0
+base	wide	block	fixed	G296 G64	1	0	0	0
+base	wide	block	fixed	G296 G64	2	0	0	0
+base	wide	block	fixed	G296 G64	3	0	0	0
+base	wide	block	fixed	G296 G64	4	0	0	0
+base	wide	block	fixed	G296 G64	5	0	0	0
+base	wide	block	fixed	G296 G64	6	0	0	0
+base	wide	block	fixed	G296 G64	7	0	0	0
+base	wide	block	fixed	G296 G64	8	0	0	0
+base	wide	block	fixed	G296 G64	9	0	0	0
+base	wide	block	fixed	G296 G64	10	0	0	0
+base	wide	block	fixed	G296 G64	11	0	0	0
+base	wide	block	fixed	G296 G64	12	0	0	0
+base	wide	block	fixed	G296 G64	13	0	0	0
+base	wide	block	fixed	G296 G64	14	0	0	0
+base	wide	block	fixed	G296 G64	15	0	0	0
+base	wide	block	fixed	G296 G64	16	0	0	0
+base	wide	block	fixed	G296 G64	17	0	0	0
+base	wide	block	fixed	G296 G64	18	0	0	0
+base	wide	block	fixed	G296 G64	19	0	0	0
+base	wide	block	fixed	G296 G64	20	0	0	0
+base	wide	block	fixed	G296 G64	21	0	0	0
+base	wide	block	fixed	G296 G64	22	0	0	0
+base	wide	block	fixed	G296 G64	23	0	0	0
+base	wide	block	fixed	G296 G64	24	0	0	0
+base	wide	block	fixed	G296 G64	25	0	0	0
+base	wide	block	fixed	G296 G64	26	0	0	0
+base	wide	block	fixed	G296 G64	27	0	0	0
+base	wide	block	fixed	G296 G64	28	0	0	0
+base	wide	block	fixed	G296 G64	29	0	0	0
+base	wide	block	fixed	G296 G64	30	0	0	0
+base	wide	block	fixed	G296 G64	31	0	0	0
+base	wide	block	fixed	G296 G64	32	0	0	0
+base	wide	adjacent_forward	literal		0	0	0	0
+base	wide	adjacent_forward	literal		1	0	0	0
+base	wide	adjacent_forward	literal		2	0	0	0
+base	wide	adjacent_forward	literal		3	0	0	0
+base	wide	adjacent_forward	literal		4	0	0	0
+base	wide	adjacent_forward	literal		5	0	0	0
+base	wide	adjacent_forward	literal		6	0	0	0
+base	wide	adjacent_forward	literal		7	0	0	0
+base	wide	adjacent_forward	literal		8	0	0	0
+base	wide	adjacent_forward	literal		9	0	0	0
+base	wide	adjacent_forward	literal		10	0	0	0
+base	wide	adjacent_forward	literal		11	0	0	0
+base	wide	adjacent_forward	literal		12	0	0	0
+base	wide	adjacent_forward	literal		13	0	0	0
+base	wide	adjacent_forward	literal		14	0	0	0
+base	wide	adjacent_forward	literal		15	0	0	0
+base	wide	adjacent_forward	literal		16	0	0	0
+base	wide	adjacent_forward	literal		17	0	0	0
+base	wide	adjacent_forward	literal		18	0	0	0
+base	wide	adjacent_forward	literal		19	0	0	0
+base	wide	adjacent_forward	literal		20	0	0	0
+base	wide	adjacent_forward	literal		21	0	0	0
+base	wide	adjacent_forward	literal		22	0	0	0
+base	wide	adjacent_forward	literal		23	0	0	0
+base	wide	adjacent_forward	literal		24	0	0	0
+base	wide	adjacent_forward	literal		25	0	0	0
+base	wide	adjacent_forward	literal		26	0	0	0
+base	wide	adjacent_forward	literal		27	0	0	0
+base	wide	adjacent_forward	literal		28	0	0	0
+base	wide	adjacent_forward	literal		29	0	0	0
+base	wide	adjacent_forward	literal		30	0	0	0
+base	wide	adjacent_forward	literal		31	0	0	0
+base	wide	adjacent_forward	literal		32	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	0	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	1	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	2	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	3	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	4	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	5	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	6	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	7	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	8	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	9	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	10	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	11	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	12	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	13	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	14	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	15	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	16	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	17	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	18	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	19	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	20	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	21	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	22	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	23	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	24	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	25	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	26	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	27	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	28	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	29	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	30	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	31	0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	32	0	0	0
+base	wide	adjacent_reverse	literal		0	0	0	0
+base	wide	adjacent_reverse	literal		1	0	0	0
+base	wide	adjacent_reverse	literal		2	0	0	0
+base	wide	adjacent_reverse	literal		3	0	0	0
+base	wide	adjacent_reverse	literal		4	0	0	0
+base	wide	adjacent_reverse	literal		5	0	0	0
+base	wide	adjacent_reverse	literal		6	0	0	0
+base	wide	adjacent_reverse	literal		7	0	0	0
+base	wide	adjacent_reverse	literal		8	0	0	0
+base	wide	adjacent_reverse	literal		9	0	0	0
+base	wide	adjacent_reverse	literal		10	0	0	0
+base	wide	adjacent_reverse	literal		11	0	0	0
+base	wide	adjacent_reverse	literal		12	0	0	0
+base	wide	adjacent_reverse	literal		13	0	0	0
+base	wide	adjacent_reverse	literal		14	0	0	0
+base	wide	adjacent_reverse	literal		15	0	0	0
+base	wide	adjacent_reverse	literal		16	0	0	0
+base	wide	adjacent_reverse	literal		17	0	0	0
+base	wide	adjacent_reverse	literal		18	0	0	0
+base	wide	adjacent_reverse	literal		19	0	0	0
+base	wide	adjacent_reverse	literal		20	0	0	0
+base	wide	adjacent_reverse	literal		21	0	0	0
+base	wide	adjacent_reverse	literal		22	0	0	0
+base	wide	adjacent_reverse	literal		23	0	0	0
+base	wide	adjacent_reverse	literal		24	0	0	0
+base	wide	adjacent_reverse	literal		25	0	0	0
+base	wide	adjacent_reverse	literal		26	0	0	0
+base	wide	adjacent_reverse	literal		27	0	0	0
+base	wide	adjacent_reverse	literal		28	0	0	0
+base	wide	adjacent_reverse	literal		29	0	0	0
+base	wide	adjacent_reverse	literal		30	0	0	0
+base	wide	adjacent_reverse	literal		31	0	0	0
+base	wide	adjacent_reverse	literal		32	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	0	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	1	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	2	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	3	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	4	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	5	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	6	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	7	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	8	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	9	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	10	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	11	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	12	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	13	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	14	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	15	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	16	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	17	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	18	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	19	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	20	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	21	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	22	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	23	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	24	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	25	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	26	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	27	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	28	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	29	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	30	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	31	0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	32	0	0	0
+base	wide	adjacent_both	literal		0	0	0	0
+base	wide	adjacent_both	literal		1	0	0	0
+base	wide	adjacent_both	literal		2	0	0	0
+base	wide	adjacent_both	literal		3	1	1	0
+base	wide	adjacent_both	literal		4	0	0	0
+base	wide	adjacent_both	literal		5	0	0	0
+base	wide	adjacent_both	literal		6	0	0	0
+base	wide	adjacent_both	literal		7	0	0	0
+base	wide	adjacent_both	literal		8	0	0	0
+base	wide	adjacent_both	literal		9	0	0	0
+base	wide	adjacent_both	literal		10	0	0	0
+base	wide	adjacent_both	literal		11	0	0	0
+base	wide	adjacent_both	literal		12	0	0	0
+base	wide	adjacent_both	literal		13	0	0	0
+base	wide	adjacent_both	literal		14	0	0	0
+base	wide	adjacent_both	literal		15	0	0	0
+base	wide	adjacent_both	literal		16	0	0	0
+base	wide	adjacent_both	literal		17	0	0	0
+base	wide	adjacent_both	literal		18	0	0	0
+base	wide	adjacent_both	literal		19	0	0	0
+base	wide	adjacent_both	literal		20	0	0	0
+base	wide	adjacent_both	literal		21	0	0	0
+base	wide	adjacent_both	literal		22	0	0	0
+base	wide	adjacent_both	literal		23	0	0	0
+base	wide	adjacent_both	literal		24	0	0	0
+base	wide	adjacent_both	literal		25	0	0	0
+base	wide	adjacent_both	literal		26	0	0	0
+base	wide	adjacent_both	literal		27	0	0	0
+base	wide	adjacent_both	literal		28	0	0	0
+base	wide	adjacent_both	literal		29	0	0	0
+base	wide	adjacent_both	literal		30	0	0	0
+base	wide	adjacent_both	literal		31	0	0	0
+base	wide	adjacent_both	literal		32	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	0	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	1	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	2	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	3	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	4	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	5	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	6	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	7	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	8	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	9	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	10	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	11	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	12	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	13	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	14	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	15	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	16	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	17	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	18	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	19	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	20	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	21	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	22	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	23	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	24	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	25	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	26	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	27	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	28	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	29	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	30	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	31	0	0	0
+base	wide	adjacent_both	fixed	G296 G64	32	0	0	0
+base	wide	band_forward	literal		0	0	0	0
+base	wide	band_forward	literal		1	0	0	0
+base	wide	band_forward	literal		2	0	0	0
+base	wide	band_forward	literal		3	0	0	0
+base	wide	band_forward	literal		4	0	0	0
+base	wide	band_forward	literal		5	0	0	0
+base	wide	band_forward	literal		6	0	0	0
+base	wide	band_forward	literal		7	0	0	0
+base	wide	band_forward	literal		8	0	0	0
+base	wide	band_forward	literal		9	0	0	0
+base	wide	band_forward	literal		10	0	0	0
+base	wide	band_forward	literal		11	0	0	0
+base	wide	band_forward	literal		12	0	0	0
+base	wide	band_forward	literal		13	0	0	0
+base	wide	band_forward	literal		14	0	0	0
+base	wide	band_forward	literal		15	0	0	0
+base	wide	band_forward	literal		16	0	0	0
+base	wide	band_forward	literal		17	0	0	0
+base	wide	band_forward	literal		18	0	0	0
+base	wide	band_forward	literal		19	0	0	0
+base	wide	band_forward	literal		20	0	0	0
+base	wide	band_forward	literal		21	0	0	0
+base	wide	band_forward	literal		22	0	0	0
+base	wide	band_forward	literal		23	0	0	0
+base	wide	band_forward	literal		24	0	0	0
+base	wide	band_forward	literal		25	0	0	0
+base	wide	band_forward	literal		26	0	0	0
+base	wide	band_forward	literal		27	0	0	0
+base	wide	band_forward	literal		28	0	0	0
+base	wide	band_forward	literal		29	0	0	0
+base	wide	band_forward	literal		30	0	0	0
+base	wide	band_forward	literal		31	0	0	0
+base	wide	band_forward	literal		32	0	0	0
+base	wide	band_forward	fixed	G296 G64	0	0	0	0
+base	wide	band_forward	fixed	G296 G64	1	0	0	0
+base	wide	band_forward	fixed	G296 G64	2	0	0	0
+base	wide	band_forward	fixed	G296 G64	3	0	0	0
+base	wide	band_forward	fixed	G296 G64	4	0	0	0
+base	wide	band_forward	fixed	G296 G64	5	0	0	0
+base	wide	band_forward	fixed	G296 G64	6	0	0	0
+base	wide	band_forward	fixed	G296 G64	7	0	0	0
+base	wide	band_forward	fixed	G296 G64	8	0	0	0
+base	wide	band_forward	fixed	G296 G64	9	0	0	0
+base	wide	band_forward	fixed	G296 G64	10	0	0	0
+base	wide	band_forward	fixed	G296 G64	11	0	0	0
+base	wide	band_forward	fixed	G296 G64	12	0	0	0
+base	wide	band_forward	fixed	G296 G64	13	0	0	0
+base	wide	band_forward	fixed	G296 G64	14	0	0	0
+base	wide	band_forward	fixed	G296 G64	15	0	0	0
+base	wide	band_forward	fixed	G296 G64	16	0	0	0
+base	wide	band_forward	fixed	G296 G64	17	0	0	0
+base	wide	band_forward	fixed	G296 G64	18	0	0	0
+base	wide	band_forward	fixed	G296 G64	19	0	0	0
+base	wide	band_forward	fixed	G296 G64	20	0	0	0
+base	wide	band_forward	fixed	G296 G64	21	0	0	0
+base	wide	band_forward	fixed	G296 G64	22	0	0	0
+base	wide	band_forward	fixed	G296 G64	23	0	0	0
+base	wide	band_forward	fixed	G296 G64	24	0	0	0
+base	wide	band_forward	fixed	G296 G64	25	0	0	0
+base	wide	band_forward	fixed	G296 G64	26	0	0	0
+base	wide	band_forward	fixed	G296 G64	27	0	0	0
+base	wide	band_forward	fixed	G296 G64	28	0	0	0
+base	wide	band_forward	fixed	G296 G64	29	0	0	0
+base	wide	band_forward	fixed	G296 G64	30	0	0	0
+base	wide	band_forward	fixed	G296 G64	31	0	0	0
+base	wide	band_forward	fixed	G296 G64	32	0	0	0
+base	wide	band_reverse	literal		0	0	0	0
+base	wide	band_reverse	literal		1	0	0	0
+base	wide	band_reverse	literal		2	0	0	0
+base	wide	band_reverse	literal		3	0	0	0
+base	wide	band_reverse	literal		4	0	0	0
+base	wide	band_reverse	literal		5	0	0	0
+base	wide	band_reverse	literal		6	0	0	0
+base	wide	band_reverse	literal		7	0	0	0
+base	wide	band_reverse	literal		8	0	0	0
+base	wide	band_reverse	literal		9	0	0	0
+base	wide	band_reverse	literal		10	0	0	0
+base	wide	band_reverse	literal		11	0	0	0
+base	wide	band_reverse	literal		12	0	0	0
+base	wide	band_reverse	literal		13	0	0	0
+base	wide	band_reverse	literal		14	0	0	0
+base	wide	band_reverse	literal		15	0	0	0
+base	wide	band_reverse	literal		16	0	0	0
+base	wide	band_reverse	literal		17	0	0	0
+base	wide	band_reverse	literal		18	0	0	0
+base	wide	band_reverse	literal		19	0	0	0
+base	wide	band_reverse	literal		20	0	0	0
+base	wide	band_reverse	literal		21	0	0	0
+base	wide	band_reverse	literal		22	0	0	0
+base	wide	band_reverse	literal		23	0	0	0
+base	wide	band_reverse	literal		24	0	0	0
+base	wide	band_reverse	literal		25	0	0	0
+base	wide	band_reverse	literal		26	0	0	0
+base	wide	band_reverse	literal		27	0	0	0
+base	wide	band_reverse	literal		28	0	0	0
+base	wide	band_reverse	literal		29	0	0	0
+base	wide	band_reverse	literal		30	0	0	0
+base	wide	band_reverse	literal		31	0	0	0
+base	wide	band_reverse	literal		32	0	0	0
+base	wide	band_reverse	fixed	G296 G64	0	0	0	0
+base	wide	band_reverse	fixed	G296 G64	1	0	0	0
+base	wide	band_reverse	fixed	G296 G64	2	0	0	0
+base	wide	band_reverse	fixed	G296 G64	3	0	0	0
+base	wide	band_reverse	fixed	G296 G64	4	0	0	0
+base	wide	band_reverse	fixed	G296 G64	5	0	0	0
+base	wide	band_reverse	fixed	G296 G64	6	0	0	0
+base	wide	band_reverse	fixed	G296 G64	7	0	0	0
+base	wide	band_reverse	fixed	G296 G64	8	0	0	0
+base	wide	band_reverse	fixed	G296 G64	9	0	0	0
+base	wide	band_reverse	fixed	G296 G64	10	0	0	0
+base	wide	band_reverse	fixed	G296 G64	11	0	0	0
+base	wide	band_reverse	fixed	G296 G64	12	0	0	0
+base	wide	band_reverse	fixed	G296 G64	13	0	0	0
+base	wide	band_reverse	fixed	G296 G64	14	0	0	0
+base	wide	band_reverse	fixed	G296 G64	15	0	0	0
+base	wide	band_reverse	fixed	G296 G64	16	0	0	0
+base	wide	band_reverse	fixed	G296 G64	17	0	0	0
+base	wide	band_reverse	fixed	G296 G64	18	0	0	0
+base	wide	band_reverse	fixed	G296 G64	19	0	0	0
+base	wide	band_reverse	fixed	G296 G64	20	0	0	0
+base	wide	band_reverse	fixed	G296 G64	21	0	0	0
+base	wide	band_reverse	fixed	G296 G64	22	0	0	0
+base	wide	band_reverse	fixed	G296 G64	23	0	0	0
+base	wide	band_reverse	fixed	G296 G64	24	0	0	0
+base	wide	band_reverse	fixed	G296 G64	25	0	0	0
+base	wide	band_reverse	fixed	G296 G64	26	0	0	0
+base	wide	band_reverse	fixed	G296 G64	27	0	0	0
+base	wide	band_reverse	fixed	G296 G64	28	0	0	0
+base	wide	band_reverse	fixed	G296 G64	29	0	0	0
+base	wide	band_reverse	fixed	G296 G64	30	0	0	0
+base	wide	band_reverse	fixed	G296 G64	31	0	0	0
+base	wide	band_reverse	fixed	G296 G64	32	0	0	0
+base	wide	band_both	literal		0	0	0	0
+base	wide	band_both	literal		1	0	0	0
+base	wide	band_both	literal		2	0	0	0
+base	wide	band_both	literal		3	1	1	0
+base	wide	band_both	literal		4	0	0	0
+base	wide	band_both	literal		5	0	0	0
+base	wide	band_both	literal		6	0	0	0
+base	wide	band_both	literal		7	0	0	0
+base	wide	band_both	literal		8	0	0	0
+base	wide	band_both	literal		9	0	0	0
+base	wide	band_both	literal		10	0	0	0
+base	wide	band_both	literal		11	0	0	0
+base	wide	band_both	literal		12	0	0	0
+base	wide	band_both	literal		13	0	0	0
+base	wide	band_both	literal		14	0	0	0
+base	wide	band_both	literal		15	0	0	0
+base	wide	band_both	literal		16	0	0	0
+base	wide	band_both	literal		17	0	0	0
+base	wide	band_both	literal		18	0	0	0
+base	wide	band_both	literal		19	0	0	0
+base	wide	band_both	literal		20	0	0	0
+base	wide	band_both	literal		21	0	0	0
+base	wide	band_both	literal		22	0	0	0
+base	wide	band_both	literal		23	0	0	0
+base	wide	band_both	literal		24	0	0	0
+base	wide	band_both	literal		25	0	0	0
+base	wide	band_both	literal		26	0	0	0
+base	wide	band_both	literal		27	0	0	0
+base	wide	band_both	literal		28	0	0	0
+base	wide	band_both	literal		29	0	0	0
+base	wide	band_both	literal		30	0	0	0
+base	wide	band_both	literal		31	0	0	0
+base	wide	band_both	literal		32	0	0	0
+base	wide	band_both	fixed	G296 G64	0	0	0	0
+base	wide	band_both	fixed	G296 G64	1	0	0	0
+base	wide	band_both	fixed	G296 G64	2	0	0	0
+base	wide	band_both	fixed	G296 G64	3	0	0	0
+base	wide	band_both	fixed	G296 G64	4	0	0	0
+base	wide	band_both	fixed	G296 G64	5	0	0	0
+base	wide	band_both	fixed	G296 G64	6	0	0	0
+base	wide	band_both	fixed	G296 G64	7	0	0	0
+base	wide	band_both	fixed	G296 G64	8	0	0	0
+base	wide	band_both	fixed	G296 G64	9	0	0	0
+base	wide	band_both	fixed	G296 G64	10	0	0	0
+base	wide	band_both	fixed	G296 G64	11	0	0	0
+base	wide	band_both	fixed	G296 G64	12	0	0	0
+base	wide	band_both	fixed	G296 G64	13	0	0	0
+base	wide	band_both	fixed	G296 G64	14	0	0	0
+base	wide	band_both	fixed	G296 G64	15	0	0	0
+base	wide	band_both	fixed	G296 G64	16	0	0	0
+base	wide	band_both	fixed	G296 G64	17	0	0	0
+base	wide	band_both	fixed	G296 G64	18	0	0	0
+base	wide	band_both	fixed	G296 G64	19	0	0	0
+base	wide	band_both	fixed	G296 G64	20	0	0	0
+base	wide	band_both	fixed	G296 G64	21	0	0	0
+base	wide	band_both	fixed	G296 G64	22	0	0	0
+base	wide	band_both	fixed	G296 G64	23	0	0	0
+base	wide	band_both	fixed	G296 G64	24	0	0	0
+base	wide	band_both	fixed	G296 G64	25	0	0	0
+base	wide	band_both	fixed	G296 G64	26	0	0	0
+base	wide	band_both	fixed	G296 G64	27	0	0	0
+base	wide	band_both	fixed	G296 G64	28	0	0	0
+base	wide	band_both	fixed	G296 G64	29	0	0	0
+base	wide	band_both	fixed	G296 G64	30	0	0	0
+base	wide	band_both	fixed	G296 G64	31	0	0	0
+base	wide	band_both	fixed	G296 G64	32	0	0	0
+base	wide	plant	literal		0	1	0	0
+base	wide	plant	literal		1	1	0	0
+base	wide	plant	literal		2	1	0	0
+base	wide	plant	literal		3	2	0	0
+base	wide	plant	literal		4	1	0	0
+base	wide	plant	literal		5	0	0	0
+base	wide	plant	literal		6	1	0	0
+base	wide	plant	literal		7	0	0	0
+base	wide	plant	literal		8	2	0	0
+base	wide	plant	literal		9	1	0	0
+base	wide	plant	literal		10	1	0	0
+base	wide	plant	literal		11	1	0	0
+base	wide	plant	literal		12	1	0	0
+base	wide	plant	literal		13	0	0	0
+base	wide	plant	literal		14	1	0	0
+base	wide	plant	literal		15	1	0	0
+base	wide	plant	literal		16	0	0	0
+base	wide	plant	literal		17	0	0	0
+base	wide	plant	literal		18	3	0	0
+base	wide	plant	literal		19	0	0	0
+base	wide	plant	literal		20	1	0	0
+base	wide	plant	literal		21	0	0	0
+base	wide	plant	literal		22	0	0	0
+base	wide	plant	literal		23	1	0	0
+base	wide	plant	literal		24	1	0	0
+base	wide	plant	literal		25	1	0	0
+base	wide	plant	literal		26	0	0	0
+base	wide	plant	literal		27	1	0	0
+base	wide	plant	literal		28	0	0	0
+base	wide	plant	literal		29	2	0	0
+base	wide	plant	literal		30	2	0	0
+base	wide	plant	literal		31	1	0	0
+base	wide	plant	literal		32	0	0	0
+base	wide	plant	literal		33	2	0	0
+base	wide	plant	literal		34	3	0	0
+base	wide	plant	literal		35	1	0	0
+base	wide	plant	literal		36	0	0	0
+base	wide	plant	literal		37	2	0	0
+base	wide	plant	literal		38	1	0	0
+base	wide	plant	literal		39	0	0	0
+base	wide	plant	literal		40	0	0	0
+base	wide	plant	literal		41	1	0	0
+base	wide	plant	literal		42	1	0	0
+base	wide	plant	literal		43	0	0	0
+base	wide	plant	literal		44	1	0	0
+base	wide	plant	literal		45	1	0	0
+base	wide	plant	literal		46	0	0	0
+base	wide	plant	literal		47	0	0	0
+base	wide	plant	literal		48	1	0	0
+base	wide	plant	fixed	G296 G64	0	1	0	0
+base	wide	plant	fixed	G296 G64	1	1	0	0
+base	wide	plant	fixed	G296 G64	2	0	0	0
+base	wide	plant	fixed	G296 G64	3	0	0	0
+base	wide	plant	fixed	G296 G64	4	0	0	0
+base	wide	plant	fixed	G296 G64	5	0	0	0
+base	wide	plant	fixed	G296 G64	6	1	0	0
+base	wide	plant	fixed	G296 G64	7	0	0	0
+base	wide	plant	fixed	G296 G64	8	0	0	0
+base	wide	plant	fixed	G296 G64	9	1	0	0
+base	wide	plant	fixed	G296 G64	10	0	0	0
+base	wide	plant	fixed	G296 G64	11	0	0	0
+base	wide	plant	fixed	G296 G64	12	0	0	0
+base	wide	plant	fixed	G296 G64	13	0	0	0
+base	wide	plant	fixed	G296 G64	14	0	0	0
+base	wide	plant	fixed	G296 G64	15	0	0	0
+base	wide	plant	fixed	G296 G64	16	0	0	0
+base	wide	plant	fixed	G296 G64	17	0	0	0
+base	wide	plant	fixed	G296 G64	18	0	0	0
+base	wide	plant	fixed	G296 G64	19	0	0	0
+base	wide	plant	fixed	G296 G64	20	0	0	0
+base	wide	plant	fixed	G296 G64	21	0	0	0
+base	wide	plant	fixed	G296 G64	22	1	0	0
+base	wide	plant	fixed	G296 G64	23	0	0	0
+base	wide	plant	fixed	G296 G64	24	0	0	0
+base	wide	plant	fixed	G296 G64	25	1	0	0
+base	wide	plant	fixed	G296 G64	26	0	0	0
+base	wide	plant	fixed	G296 G64	27	0	0	0
+base	wide	plant	fixed	G296 G64	28	0	0	0
+base	wide	plant	fixed	G296 G64	29	0	0	0
+base	wide	plant	fixed	G296 G64	30	0	0	0
+base	wide	plant	fixed	G296 G64	31	0	0	0
+base	wide	plant	fixed	G296 G64	32	0	0	0
+base	wide	plant	fixed	G296 G64	33	0	0	0
+base	wide	plant	fixed	G296 G64	34	0	0	0
+base	wide	plant	fixed	G296 G64	35	1	0	0
+base	wide	plant	fixed	G296 G64	36	1	0	0
+base	wide	plant	fixed	G296 G64	37	0	0	0
+base	wide	plant	fixed	G296 G64	38	0	0	0
+base	wide	plant	fixed	G296 G64	39	0	0	0
+base	wide	plant	fixed	G296 G64	40	0	0	0
+base	wide	plant	fixed	G296 G64	41	0	0	0
+base	wide	plant	fixed	G296 G64	42	0	0	0
+base	wide	plant	fixed	G296 G64	43	1	0	0
+base	wide	plant	fixed	G296 G64	44	0	0	0
+base	wide	plant	fixed	G296 G64	45	1	0	0
+base	wide	plant	fixed	G296 G64	46	1	0	0
+base	wide	plant	fixed	G296 G64	47	1	0	0
+base	wide	plant	fixed	G296 G64	48	0	0	0
+tagged	clear	block	literal		0	0	0	0
+tagged	clear	block	literal		1	2	0	0
+tagged	clear	block	literal		2	0	0	0
+tagged	clear	block	literal		3	0	0	0
+tagged	clear	block	literal		4	0	0	0
+tagged	clear	block	literal		5	1	0	0
+tagged	clear	block	literal		6	0	0	0
+tagged	clear	block	literal		7	0	0	0
+tagged	clear	block	literal		8	0	0	0
+tagged	clear	block	literal		9	0	0	0
+tagged	clear	block	literal		10	0	0	0
+tagged	clear	block	literal		11	0	0	0
+tagged	clear	block	literal		12	0	0	0
+tagged	clear	block	literal		13	1	0	0
+tagged	clear	block	literal		14	1	1	0
+tagged	clear	block	literal		15	0	0	0
+tagged	clear	block	literal		16	0	0	0
+tagged	clear	block	literal		17	0	0	0
+tagged	clear	block	literal		18	0	0	0
+tagged	clear	block	literal		19	0	0	0
+tagged	clear	block	literal		20	0	0	0
+tagged	clear	block	literal		21	0	0	0
+tagged	clear	block	literal		22	0	0	0
+tagged	clear	block	literal		23	1	0	0
+tagged	clear	block	literal		24	1	1	0
+tagged	clear	block	literal		25	0	0	0
+tagged	clear	block	literal		26	0	0	0
+tagged	clear	block	literal		27	0	0	0
+tagged	clear	block	literal		28	0	0	0
+tagged	clear	block	literal		29	0	0	0
+tagged	clear	block	literal		30	0	0	0
+tagged	clear	block	literal		31	1	0	0
+tagged	clear	block	literal		32	1	0	0
+tagged	clear	block	fixed	G296 G64	0	0	0	0
+tagged	clear	block	fixed	G296 G64	1	0	0	0
+tagged	clear	block	fixed	G296 G64	2	0	0	0
+tagged	clear	block	fixed	G296 G64	3	0	0	0
+tagged	clear	block	fixed	G296 G64	4	0	0	0
+tagged	clear	block	fixed	G296 G64	5	0	0	0
+tagged	clear	block	fixed	G296 G64	6	0	0	0
+tagged	clear	block	fixed	G296 G64	7	0	0	0
+tagged	clear	block	fixed	G296 G64	8	0	0	0
+tagged	clear	block	fixed	G296 G64	9	0	0	0
+tagged	clear	block	fixed	G296 G64	10	0	0	0
+tagged	clear	block	fixed	G296 G64	11	0	0	0
+tagged	clear	block	fixed	G296 G64	12	0	0	0
+tagged	clear	block	fixed	G296 G64	13	0	0	0
+tagged	clear	block	fixed	G296 G64	14	0	0	0
+tagged	clear	block	fixed	G296 G64	15	0	0	0
+tagged	clear	block	fixed	G296 G64	16	0	0	0
+tagged	clear	block	fixed	G296 G64	17	0	0	0
+tagged	clear	block	fixed	G296 G64	18	0	0	0
+tagged	clear	block	fixed	G296 G64	19	0	0	0
+tagged	clear	block	fixed	G296 G64	20	0	0	0
+tagged	clear	block	fixed	G296 G64	21	0	0	0
+tagged	clear	block	fixed	G296 G64	22	0	0	0
+tagged	clear	block	fixed	G296 G64	23	0	0	0
+tagged	clear	block	fixed	G296 G64	24	0	0	0
+tagged	clear	block	fixed	G296 G64	25	0	0	0
+tagged	clear	block	fixed	G296 G64	26	0	0	0
+tagged	clear	block	fixed	G296 G64	27	0	0	0
+tagged	clear	block	fixed	G296 G64	28	0	0	0
+tagged	clear	block	fixed	G296 G64	29	0	0	0
+tagged	clear	block	fixed	G296 G64	30	0	0	0
+tagged	clear	block	fixed	G296 G64	31	0	0	0
+tagged	clear	block	fixed	G296 G64	32	0	0	0
+tagged	clear	adjacent_forward	literal		0	0	0	0
+tagged	clear	adjacent_forward	literal		1	0	0	0
+tagged	clear	adjacent_forward	literal		2	0	0	0
+tagged	clear	adjacent_forward	literal		3	0	0	0
+tagged	clear	adjacent_forward	literal		4	0	0	0
+tagged	clear	adjacent_forward	literal		5	0	0	0
+tagged	clear	adjacent_forward	literal		6	0	0	0
+tagged	clear	adjacent_forward	literal		7	0	0	0
+tagged	clear	adjacent_forward	literal		8	0	0	0
+tagged	clear	adjacent_forward	literal		9	0	0	0
+tagged	clear	adjacent_forward	literal		10	0	0	0
+tagged	clear	adjacent_forward	literal		11	0	0	0
+tagged	clear	adjacent_forward	literal		12	0	0	0
+tagged	clear	adjacent_forward	literal		13	0	0	0
+tagged	clear	adjacent_forward	literal		14	0	0	0
+tagged	clear	adjacent_forward	literal		15	0	0	0
+tagged	clear	adjacent_forward	literal		16	0	0	0
+tagged	clear	adjacent_forward	literal		17	0	0	0
+tagged	clear	adjacent_forward	literal		18	0	0	0
+tagged	clear	adjacent_forward	literal		19	0	0	0
+tagged	clear	adjacent_forward	literal		20	0	0	0
+tagged	clear	adjacent_forward	literal		21	0	0	0
+tagged	clear	adjacent_forward	literal		22	0	0	0
+tagged	clear	adjacent_forward	literal		23	0	0	0
+tagged	clear	adjacent_forward	literal		24	0	0	0
+tagged	clear	adjacent_forward	literal		25	0	0	0
+tagged	clear	adjacent_forward	literal		26	0	0	0
+tagged	clear	adjacent_forward	literal		27	0	0	0
+tagged	clear	adjacent_forward	literal		28	0	0	0
+tagged	clear	adjacent_forward	literal		29	0	0	0
+tagged	clear	adjacent_forward	literal		30	0	0	0
+tagged	clear	adjacent_forward	literal		31	0	0	0
+tagged	clear	adjacent_forward	literal		32	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	0	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	1	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	2	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	3	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	4	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	5	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	6	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	7	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	8	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	9	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	10	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	11	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	12	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	13	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	14	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	15	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	16	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	17	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	18	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	19	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	20	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	21	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	22	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	23	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	24	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	25	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	26	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	27	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	28	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	29	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	30	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	31	0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	32	0	0	0
+tagged	clear	adjacent_reverse	literal		0	0	0	0
+tagged	clear	adjacent_reverse	literal		1	0	0	0
+tagged	clear	adjacent_reverse	literal		2	0	0	0
+tagged	clear	adjacent_reverse	literal		3	0	0	0
+tagged	clear	adjacent_reverse	literal		4	0	0	0
+tagged	clear	adjacent_reverse	literal		5	0	0	0
+tagged	clear	adjacent_reverse	literal		6	0	0	0
+tagged	clear	adjacent_reverse	literal		7	0	0	0
+tagged	clear	adjacent_reverse	literal		8	0	0	0
+tagged	clear	adjacent_reverse	literal		9	0	0	0
+tagged	clear	adjacent_reverse	literal		10	0	0	0
+tagged	clear	adjacent_reverse	literal		11	0	0	0
+tagged	clear	adjacent_reverse	literal		12	0	0	0
+tagged	clear	adjacent_reverse	literal		13	0	0	0
+tagged	clear	adjacent_reverse	literal		14	0	0	0
+tagged	clear	adjacent_reverse	literal		15	0	0	0
+tagged	clear	adjacent_reverse	literal		16	0	0	0
+tagged	clear	adjacent_reverse	literal		17	0	0	0
+tagged	clear	adjacent_reverse	literal		18	0	0	0
+tagged	clear	adjacent_reverse	literal		19	0	0	0
+tagged	clear	adjacent_reverse	literal		20	0	0	0
+tagged	clear	adjacent_reverse	literal		21	0	0	0
+tagged	clear	adjacent_reverse	literal		22	0	0	0
+tagged	clear	adjacent_reverse	literal		23	0	0	0
+tagged	clear	adjacent_reverse	literal		24	0	0	0
+tagged	clear	adjacent_reverse	literal		25	0	0	0
+tagged	clear	adjacent_reverse	literal		26	0	0	0
+tagged	clear	adjacent_reverse	literal		27	0	0	0
+tagged	clear	adjacent_reverse	literal		28	0	0	0
+tagged	clear	adjacent_reverse	literal		29	0	0	0
+tagged	clear	adjacent_reverse	literal		30	0	0	0
+tagged	clear	adjacent_reverse	literal		31	0	0	0
+tagged	clear	adjacent_reverse	literal		32	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	0	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	1	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	2	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	3	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	4	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	5	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	6	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	7	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	8	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	9	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	10	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	11	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	12	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	13	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	14	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	15	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	16	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	17	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	18	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	19	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	20	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	21	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	22	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	23	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	24	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	25	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	26	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	27	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	28	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	29	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	30	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	31	0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	32	0	0	0
+tagged	clear	adjacent_both	literal		0	0	0	0
+tagged	clear	adjacent_both	literal		1	0	0	0
+tagged	clear	adjacent_both	literal		2	0	0	0
+tagged	clear	adjacent_both	literal		3	0	0	0
+tagged	clear	adjacent_both	literal		4	0	0	0
+tagged	clear	adjacent_both	literal		5	0	0	0
+tagged	clear	adjacent_both	literal		6	0	0	0
+tagged	clear	adjacent_both	literal		7	0	0	0
+tagged	clear	adjacent_both	literal		8	0	0	0
+tagged	clear	adjacent_both	literal		9	0	0	0
+tagged	clear	adjacent_both	literal		10	0	0	0
+tagged	clear	adjacent_both	literal		11	0	0	0
+tagged	clear	adjacent_both	literal		12	0	0	0
+tagged	clear	adjacent_both	literal		13	0	0	0
+tagged	clear	adjacent_both	literal		14	0	0	0
+tagged	clear	adjacent_both	literal		15	0	0	0
+tagged	clear	adjacent_both	literal		16	0	0	0
+tagged	clear	adjacent_both	literal		17	0	0	0
+tagged	clear	adjacent_both	literal		18	0	0	0
+tagged	clear	adjacent_both	literal		19	0	0	0
+tagged	clear	adjacent_both	literal		20	0	0	0
+tagged	clear	adjacent_both	literal		21	0	0	0
+tagged	clear	adjacent_both	literal		22	0	0	0
+tagged	clear	adjacent_both	literal		23	0	0	0
+tagged	clear	adjacent_both	literal		24	0	0	0
+tagged	clear	adjacent_both	literal		25	0	0	0
+tagged	clear	adjacent_both	literal		26	0	0	0
+tagged	clear	adjacent_both	literal		27	0	0	0
+tagged	clear	adjacent_both	literal		28	0	0	0
+tagged	clear	adjacent_both	literal		29	0	0	0
+tagged	clear	adjacent_both	literal		30	0	0	0
+tagged	clear	adjacent_both	literal		31	0	0	0
+tagged	clear	adjacent_both	literal		32	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	0	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	1	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	2	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	3	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	4	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	5	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	6	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	7	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	8	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	9	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	10	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	11	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	12	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	13	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	14	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	15	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	16	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	17	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	18	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	19	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	20	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	21	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	22	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	23	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	24	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	25	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	26	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	27	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	28	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	29	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	30	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	31	0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	32	0	0	0
+tagged	clear	band_forward	literal		0	0	0	0
+tagged	clear	band_forward	literal		1	0	0	0
+tagged	clear	band_forward	literal		2	0	0	0
+tagged	clear	band_forward	literal		3	0	0	0
+tagged	clear	band_forward	literal		4	0	0	0
+tagged	clear	band_forward	literal		5	0	0	0
+tagged	clear	band_forward	literal		6	0	0	0
+tagged	clear	band_forward	literal		7	0	0	0
+tagged	clear	band_forward	literal		8	0	0	0
+tagged	clear	band_forward	literal		9	0	0	0
+tagged	clear	band_forward	literal		10	0	0	0
+tagged	clear	band_forward	literal		11	0	0	0
+tagged	clear	band_forward	literal		12	0	0	0
+tagged	clear	band_forward	literal		13	0	0	0
+tagged	clear	band_forward	literal		14	0	0	0
+tagged	clear	band_forward	literal		15	0	0	0
+tagged	clear	band_forward	literal		16	0	0	0
+tagged	clear	band_forward	literal		17	0	0	0
+tagged	clear	band_forward	literal		18	0	0	0
+tagged	clear	band_forward	literal		19	0	0	0
+tagged	clear	band_forward	literal		20	0	0	0
+tagged	clear	band_forward	literal		21	0	0	0
+tagged	clear	band_forward	literal		22	0	0	0
+tagged	clear	band_forward	literal		23	0	0	0
+tagged	clear	band_forward	literal		24	0	0	0
+tagged	clear	band_forward	literal		25	0	0	0
+tagged	clear	band_forward	literal		26	0	0	0
+tagged	clear	band_forward	literal		27	0	0	0
+tagged	clear	band_forward	literal		28	0	0	0
+tagged	clear	band_forward	literal		29	0	0	0
+tagged	clear	band_forward	literal		30	0	0	0
+tagged	clear	band_forward	literal		31	0	0	0
+tagged	clear	band_forward	literal		32	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	0	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	1	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	2	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	3	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	4	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	5	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	6	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	7	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	8	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	9	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	10	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	11	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	12	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	13	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	14	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	15	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	16	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	17	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	18	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	19	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	20	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	21	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	22	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	23	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	24	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	25	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	26	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	27	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	28	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	29	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	30	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	31	0	0	0
+tagged	clear	band_forward	fixed	G296 G64	32	0	0	0
+tagged	clear	band_reverse	literal		0	0	0	0
+tagged	clear	band_reverse	literal		1	0	0	0
+tagged	clear	band_reverse	literal		2	0	0	0
+tagged	clear	band_reverse	literal		3	0	0	0
+tagged	clear	band_reverse	literal		4	0	0	0
+tagged	clear	band_reverse	literal		5	0	0	0
+tagged	clear	band_reverse	literal		6	0	0	0
+tagged	clear	band_reverse	literal		7	0	0	0
+tagged	clear	band_reverse	literal		8	0	0	0
+tagged	clear	band_reverse	literal		9	0	0	0
+tagged	clear	band_reverse	literal		10	0	0	0
+tagged	clear	band_reverse	literal		11	0	0	0
+tagged	clear	band_reverse	literal		12	0	0	0
+tagged	clear	band_reverse	literal		13	0	0	0
+tagged	clear	band_reverse	literal		14	0	0	0
+tagged	clear	band_reverse	literal		15	0	0	0
+tagged	clear	band_reverse	literal		16	0	0	0
+tagged	clear	band_reverse	literal		17	0	0	0
+tagged	clear	band_reverse	literal		18	0	0	0
+tagged	clear	band_reverse	literal		19	0	0	0
+tagged	clear	band_reverse	literal		20	0	0	0
+tagged	clear	band_reverse	literal		21	0	0	0
+tagged	clear	band_reverse	literal		22	0	0	0
+tagged	clear	band_reverse	literal		23	0	0	0
+tagged	clear	band_reverse	literal		24	0	0	0
+tagged	clear	band_reverse	literal		25	0	0	0
+tagged	clear	band_reverse	literal		26	0	0	0
+tagged	clear	band_reverse	literal		27	0	0	0
+tagged	clear	band_reverse	literal		28	0	0	0
+tagged	clear	band_reverse	literal		29	0	0	0
+tagged	clear	band_reverse	literal		30	0	0	0
+tagged	clear	band_reverse	literal		31	0	0	0
+tagged	clear	band_reverse	literal		32	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	0	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	1	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	2	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	3	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	4	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	5	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	6	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	7	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	8	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	9	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	10	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	11	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	12	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	13	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	14	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	15	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	16	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	17	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	18	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	19	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	20	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	21	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	22	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	23	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	24	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	25	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	26	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	27	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	28	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	29	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	30	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	31	0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	32	0	0	0
+tagged	clear	band_both	literal		0	0	0	0
+tagged	clear	band_both	literal		1	0	0	0
+tagged	clear	band_both	literal		2	0	0	0
+tagged	clear	band_both	literal		3	0	0	0
+tagged	clear	band_both	literal		4	0	0	0
+tagged	clear	band_both	literal		5	0	0	0
+tagged	clear	band_both	literal		6	0	0	0
+tagged	clear	band_both	literal		7	0	0	0
+tagged	clear	band_both	literal		8	0	0	0
+tagged	clear	band_both	literal		9	0	0	0
+tagged	clear	band_both	literal		10	0	0	0
+tagged	clear	band_both	literal		11	0	0	0
+tagged	clear	band_both	literal		12	0	0	0
+tagged	clear	band_both	literal		13	0	0	0
+tagged	clear	band_both	literal		14	0	0	0
+tagged	clear	band_both	literal		15	0	0	0
+tagged	clear	band_both	literal		16	0	0	0
+tagged	clear	band_both	literal		17	0	0	0
+tagged	clear	band_both	literal		18	0	0	0
+tagged	clear	band_both	literal		19	0	0	0
+tagged	clear	band_both	literal		20	0	0	0
+tagged	clear	band_both	literal		21	0	0	0
+tagged	clear	band_both	literal		22	0	0	0
+tagged	clear	band_both	literal		23	0	0	0
+tagged	clear	band_both	literal		24	0	0	0
+tagged	clear	band_both	literal		25	0	0	0
+tagged	clear	band_both	literal		26	0	0	0
+tagged	clear	band_both	literal		27	0	0	0
+tagged	clear	band_both	literal		28	0	0	0
+tagged	clear	band_both	literal		29	0	0	0
+tagged	clear	band_both	literal		30	0	0	0
+tagged	clear	band_both	literal		31	0	0	0
+tagged	clear	band_both	literal		32	0	0	0
+tagged	clear	band_both	fixed	G296 G64	0	0	0	0
+tagged	clear	band_both	fixed	G296 G64	1	0	0	0
+tagged	clear	band_both	fixed	G296 G64	2	0	0	0
+tagged	clear	band_both	fixed	G296 G64	3	0	0	0
+tagged	clear	band_both	fixed	G296 G64	4	0	0	0
+tagged	clear	band_both	fixed	G296 G64	5	0	0	0
+tagged	clear	band_both	fixed	G296 G64	6	0	0	0
+tagged	clear	band_both	fixed	G296 G64	7	0	0	0
+tagged	clear	band_both	fixed	G296 G64	8	0	0	0
+tagged	clear	band_both	fixed	G296 G64	9	0	0	0
+tagged	clear	band_both	fixed	G296 G64	10	0	0	0
+tagged	clear	band_both	fixed	G296 G64	11	0	0	0
+tagged	clear	band_both	fixed	G296 G64	12	0	0	0
+tagged	clear	band_both	fixed	G296 G64	13	0	0	0
+tagged	clear	band_both	fixed	G296 G64	14	0	0	0
+tagged	clear	band_both	fixed	G296 G64	15	0	0	0
+tagged	clear	band_both	fixed	G296 G64	16	0	0	0
+tagged	clear	band_both	fixed	G296 G64	17	0	0	0
+tagged	clear	band_both	fixed	G296 G64	18	0	0	0
+tagged	clear	band_both	fixed	G296 G64	19	0	0	0
+tagged	clear	band_both	fixed	G296 G64	20	0	0	0
+tagged	clear	band_both	fixed	G296 G64	21	0	0	0
+tagged	clear	band_both	fixed	G296 G64	22	0	0	0
+tagged	clear	band_both	fixed	G296 G64	23	0	0	0
+tagged	clear	band_both	fixed	G296 G64	24	0	0	0
+tagged	clear	band_both	fixed	G296 G64	25	0	0	0
+tagged	clear	band_both	fixed	G296 G64	26	0	0	0
+tagged	clear	band_both	fixed	G296 G64	27	0	0	0
+tagged	clear	band_both	fixed	G296 G64	28	0	0	0
+tagged	clear	band_both	fixed	G296 G64	29	0	0	0
+tagged	clear	band_both	fixed	G296 G64	30	0	0	0
+tagged	clear	band_both	fixed	G296 G64	31	0	0	0
+tagged	clear	band_both	fixed	G296 G64	32	0	0	0
+tagged	clear	plant	literal		0	0	0	0
+tagged	clear	plant	literal		1	0	0	0
+tagged	clear	plant	literal		2	1	0	0
+tagged	clear	plant	literal		3	0	0	0
+tagged	clear	plant	literal		4	0	0	0
+tagged	clear	plant	literal		5	0	0	0
+tagged	clear	plant	literal		6	0	0	0
+tagged	clear	plant	literal		7	1	0	0
+tagged	clear	plant	literal		8	0	0	0
+tagged	clear	plant	literal		9	0	0	0
+tagged	clear	plant	literal		10	0	0	0
+tagged	clear	plant	literal		11	0	0	0
+tagged	clear	plant	literal		12	0	0	0
+tagged	clear	plant	literal		13	0	0	0
+tagged	clear	plant	literal		14	1	0	0
+tagged	clear	plant	literal		15	1	0	0
+tagged	clear	plant	literal		16	0	0	0
+tagged	clear	plant	literal		17	0	0	0
+tagged	clear	plant	literal		18	0	0	0
+tagged	clear	plant	literal		19	1	0	0
+tagged	clear	plant	literal		20	0	0	0
+tagged	clear	plant	literal		21	1	1	0
+tagged	clear	plant	literal		22	0	0	0
+tagged	clear	plant	literal		23	0	0	0
+tagged	clear	plant	literal		24	0	0	0
+tagged	clear	plant	literal		25	0	0	0
+tagged	clear	plant	literal		26	1	0	0
+tagged	clear	plant	literal		27	0	0	0
+tagged	clear	plant	literal		28	0	0	0
+tagged	clear	plant	literal		29	0	0	0
+tagged	clear	plant	literal		30	0	0	0
+tagged	clear	plant	fixed	G296 G64	0	0	0	0
+tagged	clear	plant	fixed	G296 G64	1	0	0	0
+tagged	clear	plant	fixed	G296 G64	2	0	0	0
+tagged	clear	plant	fixed	G296 G64	3	0	0	0
+tagged	clear	plant	fixed	G296 G64	4	0	0	0
+tagged	clear	plant	fixed	G296 G64	5	0	0	0
+tagged	clear	plant	fixed	G296 G64	6	0	0	0
+tagged	clear	plant	fixed	G296 G64	7	0	0	0
+tagged	clear	plant	fixed	G296 G64	8	0	0	0
+tagged	clear	plant	fixed	G296 G64	9	0	0	0
+tagged	clear	plant	fixed	G296 G64	10	0	0	0
+tagged	clear	plant	fixed	G296 G64	11	0	0	0
+tagged	clear	plant	fixed	G296 G64	12	0	0	0
+tagged	clear	plant	fixed	G296 G64	13	0	0	0
+tagged	clear	plant	fixed	G296 G64	14	0	0	0
+tagged	clear	plant	fixed	G296 G64	15	0	0	0
+tagged	clear	plant	fixed	G296 G64	16	0	0	0
+tagged	clear	plant	fixed	G296 G64	17	0	0	0
+tagged	clear	plant	fixed	G296 G64	18	0	0	0
+tagged	clear	plant	fixed	G296 G64	19	0	0	0
+tagged	clear	plant	fixed	G296 G64	20	0	0	0
+tagged	clear	plant	fixed	G296 G64	21	0	0	0
+tagged	clear	plant	fixed	G296 G64	22	0	0	0
+tagged	clear	plant	fixed	G296 G64	23	0	0	0
+tagged	clear	plant	fixed	G296 G64	24	0	0	0
+tagged	clear	plant	fixed	G296 G64	25	0	0	0
+tagged	clear	plant	fixed	G296 G64	26	0	0	0
+tagged	clear	plant	fixed	G296 G64	27	0	0	0
+tagged	clear	plant	fixed	G296 G64	28	0	0	0
+tagged	clear	plant	fixed	G296 G64	29	0	0	0
+tagged	clear	plant	fixed	G296 G64	30	0	0	0
+tagged	wide	block	literal		0	0	0	0
+tagged	wide	block	literal		1	3	0	0
+tagged	wide	block	literal		2	1	0	0
+tagged	wide	block	literal		3	0	0	0
+tagged	wide	block	literal		4	0	0	0
+tagged	wide	block	literal		5	3	0	0
+tagged	wide	block	literal		6	1	0	0
+tagged	wide	block	literal		7	1	0	0
+tagged	wide	block	literal		8	1	0	0
+tagged	wide	block	literal		9	1	0	0
+tagged	wide	block	literal		10	0	0	0
+tagged	wide	block	literal		11	0	0	0
+tagged	wide	block	literal		12	1	0	0
+tagged	wide	block	literal		13	1	0	0
+tagged	wide	block	literal		14	1	1	0
+tagged	wide	block	literal		15	0	0	0
+tagged	wide	block	literal		16	0	0	0
+tagged	wide	block	literal		17	0	0	0
+tagged	wide	block	literal		18	1	0	0
+tagged	wide	block	literal		19	1	0	0
+tagged	wide	block	literal		20	0	0	0
+tagged	wide	block	literal		21	1	0	0
+tagged	wide	block	literal		22	1	0	0
+tagged	wide	block	literal		23	1	0	0
+tagged	wide	block	literal		24	1	1	0
+tagged	wide	block	literal		25	1	0	0
+tagged	wide	block	literal		26	1	0	0
+tagged	wide	block	literal		27	1	0	0
+tagged	wide	block	literal		28	1	0	0
+tagged	wide	block	literal		29	1	0	0
+tagged	wide	block	literal		30	1	0	0
+tagged	wide	block	literal		31	2	0	0
+tagged	wide	block	literal		32	3	0	0
+tagged	wide	block	fixed	G296 G64	0	0	0	0
+tagged	wide	block	fixed	G296 G64	1	0	0	0
+tagged	wide	block	fixed	G296 G64	2	0	0	0
+tagged	wide	block	fixed	G296 G64	3	0	0	0
+tagged	wide	block	fixed	G296 G64	4	0	0	0
+tagged	wide	block	fixed	G296 G64	5	0	0	0
+tagged	wide	block	fixed	G296 G64	6	0	0	0
+tagged	wide	block	fixed	G296 G64	7	0	0	0
+tagged	wide	block	fixed	G296 G64	8	0	0	0
+tagged	wide	block	fixed	G296 G64	9	0	0	0
+tagged	wide	block	fixed	G296 G64	10	0	0	0
+tagged	wide	block	fixed	G296 G64	11	0	0	0
+tagged	wide	block	fixed	G296 G64	12	0	0	0
+tagged	wide	block	fixed	G296 G64	13	0	0	0
+tagged	wide	block	fixed	G296 G64	14	0	0	0
+tagged	wide	block	fixed	G296 G64	15	0	0	0
+tagged	wide	block	fixed	G296 G64	16	0	0	0
+tagged	wide	block	fixed	G296 G64	17	0	0	0
+tagged	wide	block	fixed	G296 G64	18	0	0	0
+tagged	wide	block	fixed	G296 G64	19	0	0	0
+tagged	wide	block	fixed	G296 G64	20	0	0	0
+tagged	wide	block	fixed	G296 G64	21	0	0	0
+tagged	wide	block	fixed	G296 G64	22	0	0	0
+tagged	wide	block	fixed	G296 G64	23	0	0	0
+tagged	wide	block	fixed	G296 G64	24	0	0	0
+tagged	wide	block	fixed	G296 G64	25	0	0	0
+tagged	wide	block	fixed	G296 G64	26	0	0	0
+tagged	wide	block	fixed	G296 G64	27	0	0	0
+tagged	wide	block	fixed	G296 G64	28	0	0	0
+tagged	wide	block	fixed	G296 G64	29	0	0	0
+tagged	wide	block	fixed	G296 G64	30	0	0	0
+tagged	wide	block	fixed	G296 G64	31	0	0	0
+tagged	wide	block	fixed	G296 G64	32	0	0	0
+tagged	wide	adjacent_forward	literal		0	0	0	0
+tagged	wide	adjacent_forward	literal		1	0	0	0
+tagged	wide	adjacent_forward	literal		2	0	0	0
+tagged	wide	adjacent_forward	literal		3	0	0	0
+tagged	wide	adjacent_forward	literal		4	0	0	0
+tagged	wide	adjacent_forward	literal		5	0	0	0
+tagged	wide	adjacent_forward	literal		6	0	0	0
+tagged	wide	adjacent_forward	literal		7	0	0	0
+tagged	wide	adjacent_forward	literal		8	0	0	0
+tagged	wide	adjacent_forward	literal		9	0	0	0
+tagged	wide	adjacent_forward	literal		10	0	0	0
+tagged	wide	adjacent_forward	literal		11	0	0	0
+tagged	wide	adjacent_forward	literal		12	0	0	0
+tagged	wide	adjacent_forward	literal		13	0	0	0
+tagged	wide	adjacent_forward	literal		14	0	0	0
+tagged	wide	adjacent_forward	literal		15	0	0	0
+tagged	wide	adjacent_forward	literal		16	0	0	0
+tagged	wide	adjacent_forward	literal		17	0	0	0
+tagged	wide	adjacent_forward	literal		18	0	0	0
+tagged	wide	adjacent_forward	literal		19	0	0	0
+tagged	wide	adjacent_forward	literal		20	0	0	0
+tagged	wide	adjacent_forward	literal		21	0	0	0
+tagged	wide	adjacent_forward	literal		22	0	0	0
+tagged	wide	adjacent_forward	literal		23	0	0	0
+tagged	wide	adjacent_forward	literal		24	0	0	0
+tagged	wide	adjacent_forward	literal		25	0	0	0
+tagged	wide	adjacent_forward	literal		26	0	0	0
+tagged	wide	adjacent_forward	literal		27	0	0	0
+tagged	wide	adjacent_forward	literal		28	0	0	0
+tagged	wide	adjacent_forward	literal		29	0	0	0
+tagged	wide	adjacent_forward	literal		30	0	0	0
+tagged	wide	adjacent_forward	literal		31	0	0	0
+tagged	wide	adjacent_forward	literal		32	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	0	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	1	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	2	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	3	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	4	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	5	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	6	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	7	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	8	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	9	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	10	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	11	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	12	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	13	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	14	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	15	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	16	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	17	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	18	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	19	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	20	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	21	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	22	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	23	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	24	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	25	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	26	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	27	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	28	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	29	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	30	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	31	0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	32	0	0	0
+tagged	wide	adjacent_reverse	literal		0	0	0	0
+tagged	wide	adjacent_reverse	literal		1	0	0	0
+tagged	wide	adjacent_reverse	literal		2	0	0	0
+tagged	wide	adjacent_reverse	literal		3	0	0	0
+tagged	wide	adjacent_reverse	literal		4	0	0	0
+tagged	wide	adjacent_reverse	literal		5	0	0	0
+tagged	wide	adjacent_reverse	literal		6	0	0	0
+tagged	wide	adjacent_reverse	literal		7	0	0	0
+tagged	wide	adjacent_reverse	literal		8	0	0	0
+tagged	wide	adjacent_reverse	literal		9	0	0	0
+tagged	wide	adjacent_reverse	literal		10	0	0	0
+tagged	wide	adjacent_reverse	literal		11	0	0	0
+tagged	wide	adjacent_reverse	literal		12	0	0	0
+tagged	wide	adjacent_reverse	literal		13	0	0	0
+tagged	wide	adjacent_reverse	literal		14	0	0	0
+tagged	wide	adjacent_reverse	literal		15	0	0	0
+tagged	wide	adjacent_reverse	literal		16	0	0	0
+tagged	wide	adjacent_reverse	literal		17	0	0	0
+tagged	wide	adjacent_reverse	literal		18	0	0	0
+tagged	wide	adjacent_reverse	literal		19	0	0	0
+tagged	wide	adjacent_reverse	literal		20	0	0	0
+tagged	wide	adjacent_reverse	literal		21	0	0	0
+tagged	wide	adjacent_reverse	literal		22	0	0	0
+tagged	wide	adjacent_reverse	literal		23	0	0	0
+tagged	wide	adjacent_reverse	literal		24	0	0	0
+tagged	wide	adjacent_reverse	literal		25	0	0	0
+tagged	wide	adjacent_reverse	literal		26	0	0	0
+tagged	wide	adjacent_reverse	literal		27	0	0	0
+tagged	wide	adjacent_reverse	literal		28	0	0	0
+tagged	wide	adjacent_reverse	literal		29	0	0	0
+tagged	wide	adjacent_reverse	literal		30	0	0	0
+tagged	wide	adjacent_reverse	literal		31	0	0	0
+tagged	wide	adjacent_reverse	literal		32	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	0	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	1	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	2	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	3	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	4	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	5	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	6	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	7	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	8	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	9	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	10	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	11	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	12	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	13	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	14	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	15	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	16	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	17	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	18	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	19	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	20	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	21	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	22	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	23	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	24	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	25	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	26	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	27	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	28	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	29	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	30	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	31	0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	32	0	0	0
+tagged	wide	adjacent_both	literal		0	0	0	0
+tagged	wide	adjacent_both	literal		1	0	0	0
+tagged	wide	adjacent_both	literal		2	0	0	0
+tagged	wide	adjacent_both	literal		3	0	0	0
+tagged	wide	adjacent_both	literal		4	0	0	0
+tagged	wide	adjacent_both	literal		5	0	0	0
+tagged	wide	adjacent_both	literal		6	0	0	0
+tagged	wide	adjacent_both	literal		7	0	0	0
+tagged	wide	adjacent_both	literal		8	0	0	0
+tagged	wide	adjacent_both	literal		9	0	0	0
+tagged	wide	adjacent_both	literal		10	0	0	0
+tagged	wide	adjacent_both	literal		11	0	0	0
+tagged	wide	adjacent_both	literal		12	0	0	0
+tagged	wide	adjacent_both	literal		13	0	0	0
+tagged	wide	adjacent_both	literal		14	0	0	0
+tagged	wide	adjacent_both	literal		15	0	0	0
+tagged	wide	adjacent_both	literal		16	0	0	0
+tagged	wide	adjacent_both	literal		17	0	0	0
+tagged	wide	adjacent_both	literal		18	0	0	0
+tagged	wide	adjacent_both	literal		19	0	0	0
+tagged	wide	adjacent_both	literal		20	0	0	0
+tagged	wide	adjacent_both	literal		21	0	0	0
+tagged	wide	adjacent_both	literal		22	0	0	0
+tagged	wide	adjacent_both	literal		23	0	0	0
+tagged	wide	adjacent_both	literal		24	0	0	0
+tagged	wide	adjacent_both	literal		25	0	0	0
+tagged	wide	adjacent_both	literal		26	0	0	0
+tagged	wide	adjacent_both	literal		27	0	0	0
+tagged	wide	adjacent_both	literal		28	0	0	0
+tagged	wide	adjacent_both	literal		29	0	0	0
+tagged	wide	adjacent_both	literal		30	0	0	0
+tagged	wide	adjacent_both	literal		31	0	0	0
+tagged	wide	adjacent_both	literal		32	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	0	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	1	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	2	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	3	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	4	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	5	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	6	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	7	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	8	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	9	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	10	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	11	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	12	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	13	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	14	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	15	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	16	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	17	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	18	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	19	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	20	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	21	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	22	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	23	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	24	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	25	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	26	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	27	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	28	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	29	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	30	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	31	0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	32	0	0	0
+tagged	wide	band_forward	literal		0	0	0	0
+tagged	wide	band_forward	literal		1	0	0	0
+tagged	wide	band_forward	literal		2	0	0	0
+tagged	wide	band_forward	literal		3	0	0	0
+tagged	wide	band_forward	literal		4	0	0	0
+tagged	wide	band_forward	literal		5	0	0	0
+tagged	wide	band_forward	literal		6	0	0	0
+tagged	wide	band_forward	literal		7	0	0	0
+tagged	wide	band_forward	literal		8	0	0	0
+tagged	wide	band_forward	literal		9	0	0	0
+tagged	wide	band_forward	literal		10	0	0	0
+tagged	wide	band_forward	literal		11	0	0	0
+tagged	wide	band_forward	literal		12	0	0	0
+tagged	wide	band_forward	literal		13	0	0	0
+tagged	wide	band_forward	literal		14	0	0	0
+tagged	wide	band_forward	literal		15	0	0	0
+tagged	wide	band_forward	literal		16	0	0	0
+tagged	wide	band_forward	literal		17	0	0	0
+tagged	wide	band_forward	literal		18	0	0	0
+tagged	wide	band_forward	literal		19	0	0	0
+tagged	wide	band_forward	literal		20	0	0	0
+tagged	wide	band_forward	literal		21	0	0	0
+tagged	wide	band_forward	literal		22	0	0	0
+tagged	wide	band_forward	literal		23	0	0	0
+tagged	wide	band_forward	literal		24	0	0	0
+tagged	wide	band_forward	literal		25	0	0	0
+tagged	wide	band_forward	literal		26	0	0	0
+tagged	wide	band_forward	literal		27	0	0	0
+tagged	wide	band_forward	literal		28	0	0	0
+tagged	wide	band_forward	literal		29	0	0	0
+tagged	wide	band_forward	literal		30	0	0	0
+tagged	wide	band_forward	literal		31	0	0	0
+tagged	wide	band_forward	literal		32	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	0	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	1	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	2	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	3	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	4	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	5	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	6	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	7	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	8	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	9	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	10	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	11	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	12	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	13	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	14	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	15	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	16	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	17	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	18	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	19	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	20	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	21	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	22	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	23	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	24	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	25	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	26	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	27	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	28	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	29	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	30	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	31	0	0	0
+tagged	wide	band_forward	fixed	G296 G64	32	0	0	0
+tagged	wide	band_reverse	literal		0	0	0	0
+tagged	wide	band_reverse	literal		1	0	0	0
+tagged	wide	band_reverse	literal		2	0	0	0
+tagged	wide	band_reverse	literal		3	0	0	0
+tagged	wide	band_reverse	literal		4	0	0	0
+tagged	wide	band_reverse	literal		5	0	0	0
+tagged	wide	band_reverse	literal		6	0	0	0
+tagged	wide	band_reverse	literal		7	0	0	0
+tagged	wide	band_reverse	literal		8	0	0	0
+tagged	wide	band_reverse	literal		9	0	0	0
+tagged	wide	band_reverse	literal		10	0	0	0
+tagged	wide	band_reverse	literal		11	0	0	0
+tagged	wide	band_reverse	literal		12	0	0	0
+tagged	wide	band_reverse	literal		13	0	0	0
+tagged	wide	band_reverse	literal		14	0	0	0
+tagged	wide	band_reverse	literal		15	0	0	0
+tagged	wide	band_reverse	literal		16	0	0	0
+tagged	wide	band_reverse	literal		17	0	0	0
+tagged	wide	band_reverse	literal		18	0	0	0
+tagged	wide	band_reverse	literal		19	0	0	0
+tagged	wide	band_reverse	literal		20	0	0	0
+tagged	wide	band_reverse	literal		21	0	0	0
+tagged	wide	band_reverse	literal		22	0	0	0
+tagged	wide	band_reverse	literal		23	0	0	0
+tagged	wide	band_reverse	literal		24	0	0	0
+tagged	wide	band_reverse	literal		25	0	0	0
+tagged	wide	band_reverse	literal		26	0	0	0
+tagged	wide	band_reverse	literal		27	0	0	0
+tagged	wide	band_reverse	literal		28	0	0	0
+tagged	wide	band_reverse	literal		29	0	0	0
+tagged	wide	band_reverse	literal		30	0	0	0
+tagged	wide	band_reverse	literal		31	0	0	0
+tagged	wide	band_reverse	literal		32	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	0	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	1	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	2	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	3	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	4	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	5	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	6	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	7	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	8	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	9	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	10	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	11	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	12	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	13	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	14	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	15	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	16	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	17	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	18	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	19	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	20	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	21	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	22	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	23	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	24	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	25	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	26	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	27	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	28	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	29	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	30	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	31	0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	32	0	0	0
+tagged	wide	band_both	literal		0	0	0	0
+tagged	wide	band_both	literal		1	0	0	0
+tagged	wide	band_both	literal		2	0	0	0
+tagged	wide	band_both	literal		3	0	0	0
+tagged	wide	band_both	literal		4	0	0	0
+tagged	wide	band_both	literal		5	0	0	0
+tagged	wide	band_both	literal		6	0	0	0
+tagged	wide	band_both	literal		7	0	0	0
+tagged	wide	band_both	literal		8	0	0	0
+tagged	wide	band_both	literal		9	0	0	0
+tagged	wide	band_both	literal		10	0	0	0
+tagged	wide	band_both	literal		11	0	0	0
+tagged	wide	band_both	literal		12	0	0	0
+tagged	wide	band_both	literal		13	0	0	0
+tagged	wide	band_both	literal		14	0	0	0
+tagged	wide	band_both	literal		15	0	0	0
+tagged	wide	band_both	literal		16	0	0	0
+tagged	wide	band_both	literal		17	0	0	0
+tagged	wide	band_both	literal		18	0	0	0
+tagged	wide	band_both	literal		19	0	0	0
+tagged	wide	band_both	literal		20	0	0	0
+tagged	wide	band_both	literal		21	0	0	0
+tagged	wide	band_both	literal		22	0	0	0
+tagged	wide	band_both	literal		23	0	0	0
+tagged	wide	band_both	literal		24	0	0	0
+tagged	wide	band_both	literal		25	0	0	0
+tagged	wide	band_both	literal		26	0	0	0
+tagged	wide	band_both	literal		27	0	0	0
+tagged	wide	band_both	literal		28	0	0	0
+tagged	wide	band_both	literal		29	0	0	0
+tagged	wide	band_both	literal		30	0	0	0
+tagged	wide	band_both	literal		31	0	0	0
+tagged	wide	band_both	literal		32	0	0	0
+tagged	wide	band_both	fixed	G296 G64	0	0	0	0
+tagged	wide	band_both	fixed	G296 G64	1	0	0	0
+tagged	wide	band_both	fixed	G296 G64	2	0	0	0
+tagged	wide	band_both	fixed	G296 G64	3	0	0	0
+tagged	wide	band_both	fixed	G296 G64	4	0	0	0
+tagged	wide	band_both	fixed	G296 G64	5	0	0	0
+tagged	wide	band_both	fixed	G296 G64	6	0	0	0
+tagged	wide	band_both	fixed	G296 G64	7	0	0	0
+tagged	wide	band_both	fixed	G296 G64	8	0	0	0
+tagged	wide	band_both	fixed	G296 G64	9	0	0	0
+tagged	wide	band_both	fixed	G296 G64	10	0	0	0
+tagged	wide	band_both	fixed	G296 G64	11	0	0	0
+tagged	wide	band_both	fixed	G296 G64	12	0	0	0
+tagged	wide	band_both	fixed	G296 G64	13	0	0	0
+tagged	wide	band_both	fixed	G296 G64	14	0	0	0
+tagged	wide	band_both	fixed	G296 G64	15	0	0	0
+tagged	wide	band_both	fixed	G296 G64	16	0	0	0
+tagged	wide	band_both	fixed	G296 G64	17	0	0	0
+tagged	wide	band_both	fixed	G296 G64	18	0	0	0
+tagged	wide	band_both	fixed	G296 G64	19	0	0	0
+tagged	wide	band_both	fixed	G296 G64	20	0	0	0
+tagged	wide	band_both	fixed	G296 G64	21	0	0	0
+tagged	wide	band_both	fixed	G296 G64	22	0	0	0
+tagged	wide	band_both	fixed	G296 G64	23	0	0	0
+tagged	wide	band_both	fixed	G296 G64	24	0	0	0
+tagged	wide	band_both	fixed	G296 G64	25	0	0	0
+tagged	wide	band_both	fixed	G296 G64	26	0	0	0
+tagged	wide	band_both	fixed	G296 G64	27	0	0	0
+tagged	wide	band_both	fixed	G296 G64	28	0	0	0
+tagged	wide	band_both	fixed	G296 G64	29	0	0	0
+tagged	wide	band_both	fixed	G296 G64	30	0	0	0
+tagged	wide	band_both	fixed	G296 G64	31	0	0	0
+tagged	wide	band_both	fixed	G296 G64	32	0	0	0
+tagged	wide	plant	literal		0	0	0	0
+tagged	wide	plant	literal		1	0	0	0
+tagged	wide	plant	literal		2	0	0	0
+tagged	wide	plant	literal		3	0	0	0
+tagged	wide	plant	literal		4	0	0	0
+tagged	wide	plant	literal		5	0	0	0
+tagged	wide	plant	literal		6	0	0	0
+tagged	wide	plant	literal		7	0	0	0
+tagged	wide	plant	literal		8	1	0	0
+tagged	wide	plant	literal		9	0	0	0
+tagged	wide	plant	literal		10	0	0	0
+tagged	wide	plant	literal		11	0	0	0
+tagged	wide	plant	literal		12	0	0	0
+tagged	wide	plant	literal		13	0	0	0
+tagged	wide	plant	literal		14	0	0	0
+tagged	wide	plant	literal		15	0	0	0
+tagged	wide	plant	literal		16	0	0	0
+tagged	wide	plant	literal		17	0	0	0
+tagged	wide	plant	literal		18	2	0	0
+tagged	wide	plant	literal		19	0	0	0
+tagged	wide	plant	literal		20	0	0	0
+tagged	wide	plant	literal		21	0	0	0
+tagged	wide	plant	literal		22	0	0	0
+tagged	wide	plant	literal		23	0	0	0
+tagged	wide	plant	literal		24	0	0	0
+tagged	wide	plant	literal		25	0	0	0
+tagged	wide	plant	literal		26	0	0	0
+tagged	wide	plant	literal		27	0	0	0
+tagged	wide	plant	literal		28	0	0	0
+tagged	wide	plant	literal		29	2	0	0
+tagged	wide	plant	literal		30	2	2	0
+tagged	wide	plant	literal		31	0	0	0
+tagged	wide	plant	literal		32	0	0	0
+tagged	wide	plant	literal		33	0	0	0
+tagged	wide	plant	literal		34	1	0	0
+tagged	wide	plant	literal		35	0	0	0
+tagged	wide	plant	literal		36	0	0	0
+tagged	wide	plant	literal		37	1	0	0
+tagged	wide	plant	literal		38	0	0	0
+tagged	wide	plant	literal		39	0	0	0
+tagged	wide	plant	literal		40	0	0	0
+tagged	wide	plant	literal		41	0	0	0
+tagged	wide	plant	literal		42	1	0	0
+tagged	wide	plant	literal		43	0	0	0
+tagged	wide	plant	literal		44	0	0	0
+tagged	wide	plant	literal		45	0	0	0
+tagged	wide	plant	literal		46	0	0	0
+tagged	wide	plant	literal		47	0	0	0
+tagged	wide	plant	literal		48	0	0	0
+tagged	wide	plant	fixed	G296 G64	0	0	0	0
+tagged	wide	plant	fixed	G296 G64	1	0	0	0
+tagged	wide	plant	fixed	G296 G64	2	0	0	0
+tagged	wide	plant	fixed	G296 G64	3	0	0	0
+tagged	wide	plant	fixed	G296 G64	4	0	0	0
+tagged	wide	plant	fixed	G296 G64	5	0	0	0
+tagged	wide	plant	fixed	G296 G64	6	0	0	0
+tagged	wide	plant	fixed	G296 G64	7	0	0	0
+tagged	wide	plant	fixed	G296 G64	8	0	0	0
+tagged	wide	plant	fixed	G296 G64	9	0	0	0
+tagged	wide	plant	fixed	G296 G64	10	0	0	0
+tagged	wide	plant	fixed	G296 G64	11	0	0	0
+tagged	wide	plant	fixed	G296 G64	12	0	0	0
+tagged	wide	plant	fixed	G296 G64	13	0	0	0
+tagged	wide	plant	fixed	G296 G64	14	0	0	0
+tagged	wide	plant	fixed	G296 G64	15	0	0	0
+tagged	wide	plant	fixed	G296 G64	16	0	0	0
+tagged	wide	plant	fixed	G296 G64	17	0	0	0
+tagged	wide	plant	fixed	G296 G64	18	0	0	0
+tagged	wide	plant	fixed	G296 G64	19	0	0	0
+tagged	wide	plant	fixed	G296 G64	20	0	0	0
+tagged	wide	plant	fixed	G296 G64	21	0	0	0
+tagged	wide	plant	fixed	G296 G64	22	0	0	0
+tagged	wide	plant	fixed	G296 G64	23	0	0	0
+tagged	wide	plant	fixed	G296 G64	24	0	0	0
+tagged	wide	plant	fixed	G296 G64	25	0	0	0
+tagged	wide	plant	fixed	G296 G64	26	0	0	0
+tagged	wide	plant	fixed	G296 G64	27	0	0	0
+tagged	wide	plant	fixed	G296 G64	28	0	0	0
+tagged	wide	plant	fixed	G296 G64	29	0	0	0
+tagged	wide	plant	fixed	G296 G64	30	0	0	0
+tagged	wide	plant	fixed	G296 G64	31	0	0	0
+tagged	wide	plant	fixed	G296 G64	32	0	0	0
+tagged	wide	plant	fixed	G296 G64	33	0	0	0
+tagged	wide	plant	fixed	G296 G64	34	0	0	0
+tagged	wide	plant	fixed	G296 G64	35	1	1	1
+tagged	wide	plant	fixed	G296 G64	36	0	0	0
+tagged	wide	plant	fixed	G296 G64	37	0	0	0
+tagged	wide	plant	fixed	G296 G64	38	0	0	0
+tagged	wide	plant	fixed	G296 G64	39	0	0	0
+tagged	wide	plant	fixed	G296 G64	40	0	0	0
+tagged	wide	plant	fixed	G296 G64	41	0	0	0
+tagged	wide	plant	fixed	G296 G64	42	0	0	0
+tagged	wide	plant	fixed	G296 G64	43	0	0	0
+tagged	wide	plant	fixed	G296 G64	44	0	0	0
+tagged	wide	plant	fixed	G296 G64	45	0	0	0
+tagged	wide	plant	fixed	G296 G64	46	0	0	0
+tagged	wide	plant	fixed	G296 G64	47	0	0	0
+tagged	wide	plant	fixed	G296 G64	48	0	0	0
+firm	clear	block	literal		0	0	0	0
+firm	clear	block	literal		1	0	0	0
+firm	clear	block	literal		2	0	0	0
+firm	clear	block	literal		3	0	0	0
+firm	clear	block	literal		4	0	0	0
+firm	clear	block	literal		5	1	1	0
+firm	clear	block	literal		6	0	0	0
+firm	clear	block	literal		7	0	0	0
+firm	clear	block	literal		8	0	0	0
+firm	clear	block	literal		9	0	0	0
+firm	clear	block	literal		10	0	0	0
+firm	clear	block	literal		11	0	0	0
+firm	clear	block	literal		12	0	0	0
+firm	clear	block	literal		13	1	1	0
+firm	clear	block	literal		14	1	1	0
+firm	clear	block	literal		15	0	0	0
+firm	clear	block	literal		16	0	0	0
+firm	clear	block	literal		17	0	0	0
+firm	clear	block	literal		18	0	0	0
+firm	clear	block	literal		19	0	0	0
+firm	clear	block	literal		20	0	0	0
+firm	clear	block	literal		21	0	0	0
+firm	clear	block	literal		22	0	0	0
+firm	clear	block	literal		23	0	0	0
+firm	clear	block	literal		24	0	0	0
+firm	clear	block	literal		25	0	0	0
+firm	clear	block	literal		26	0	0	0
+firm	clear	block	literal		27	0	0	0
+firm	clear	block	literal		28	0	0	0
+firm	clear	block	literal		29	0	0	0
+firm	clear	block	literal		30	0	0	0
+firm	clear	block	literal		31	0	0	0
+firm	clear	block	literal		32	0	0	0
+firm	clear	block	fixed	G296 G64	0	0	0	0
+firm	clear	block	fixed	G296 G64	1	0	0	0
+firm	clear	block	fixed	G296 G64	2	0	0	0
+firm	clear	block	fixed	G296 G64	3	0	0	0
+firm	clear	block	fixed	G296 G64	4	0	0	0
+firm	clear	block	fixed	G296 G64	5	0	0	0
+firm	clear	block	fixed	G296 G64	6	0	0	0
+firm	clear	block	fixed	G296 G64	7	0	0	0
+firm	clear	block	fixed	G296 G64	8	0	0	0
+firm	clear	block	fixed	G296 G64	9	0	0	0
+firm	clear	block	fixed	G296 G64	10	0	0	0
+firm	clear	block	fixed	G296 G64	11	0	0	0
+firm	clear	block	fixed	G296 G64	12	0	0	0
+firm	clear	block	fixed	G296 G64	13	0	0	0
+firm	clear	block	fixed	G296 G64	14	0	0	0
+firm	clear	block	fixed	G296 G64	15	0	0	0
+firm	clear	block	fixed	G296 G64	16	0	0	0
+firm	clear	block	fixed	G296 G64	17	0	0	0
+firm	clear	block	fixed	G296 G64	18	0	0	0
+firm	clear	block	fixed	G296 G64	19	0	0	0
+firm	clear	block	fixed	G296 G64	20	0	0	0
+firm	clear	block	fixed	G296 G64	21	0	0	0
+firm	clear	block	fixed	G296 G64	22	0	0	0
+firm	clear	block	fixed	G296 G64	23	0	0	0
+firm	clear	block	fixed	G296 G64	24	0	0	0
+firm	clear	block	fixed	G296 G64	25	0	0	0
+firm	clear	block	fixed	G296 G64	26	0	0	0
+firm	clear	block	fixed	G296 G64	27	0	0	0
+firm	clear	block	fixed	G296 G64	28	0	0	0
+firm	clear	block	fixed	G296 G64	29	0	0	0
+firm	clear	block	fixed	G296 G64	30	0	0	0
+firm	clear	block	fixed	G296 G64	31	0	0	0
+firm	clear	block	fixed	G296 G64	32	0	0	0
+firm	clear	adjacent_forward	literal		0	0	0	0
+firm	clear	adjacent_forward	literal		1	0	0	0
+firm	clear	adjacent_forward	literal		2	0	0	0
+firm	clear	adjacent_forward	literal		3	0	0	0
+firm	clear	adjacent_forward	literal		4	0	0	0
+firm	clear	adjacent_forward	literal		5	0	0	0
+firm	clear	adjacent_forward	literal		6	0	0	0
+firm	clear	adjacent_forward	literal		7	0	0	0
+firm	clear	adjacent_forward	literal		8	0	0	0
+firm	clear	adjacent_forward	literal		9	0	0	0
+firm	clear	adjacent_forward	literal		10	0	0	0
+firm	clear	adjacent_forward	literal		11	0	0	0
+firm	clear	adjacent_forward	literal		12	0	0	0
+firm	clear	adjacent_forward	literal		13	0	0	0
+firm	clear	adjacent_forward	literal		14	0	0	0
+firm	clear	adjacent_forward	literal		15	0	0	0
+firm	clear	adjacent_forward	literal		16	0	0	0
+firm	clear	adjacent_forward	literal		17	0	0	0
+firm	clear	adjacent_forward	literal		18	0	0	0
+firm	clear	adjacent_forward	literal		19	0	0	0
+firm	clear	adjacent_forward	literal		20	0	0	0
+firm	clear	adjacent_forward	literal		21	0	0	0
+firm	clear	adjacent_forward	literal		22	0	0	0
+firm	clear	adjacent_forward	literal		23	0	0	0
+firm	clear	adjacent_forward	literal		24	0	0	0
+firm	clear	adjacent_forward	literal		25	0	0	0
+firm	clear	adjacent_forward	literal		26	0	0	0
+firm	clear	adjacent_forward	literal		27	0	0	0
+firm	clear	adjacent_forward	literal		28	0	0	0
+firm	clear	adjacent_forward	literal		29	0	0	0
+firm	clear	adjacent_forward	literal		30	0	0	0
+firm	clear	adjacent_forward	literal		31	0	0	0
+firm	clear	adjacent_forward	literal		32	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	0	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	1	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	2	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	3	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	4	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	5	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	6	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	7	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	8	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	9	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	10	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	11	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	12	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	13	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	14	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	15	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	16	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	17	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	18	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	19	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	20	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	21	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	22	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	23	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	24	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	25	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	26	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	27	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	28	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	29	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	30	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	31	0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	32	0	0	0
+firm	clear	adjacent_reverse	literal		0	0	0	0
+firm	clear	adjacent_reverse	literal		1	0	0	0
+firm	clear	adjacent_reverse	literal		2	0	0	0
+firm	clear	adjacent_reverse	literal		3	0	0	0
+firm	clear	adjacent_reverse	literal		4	0	0	0
+firm	clear	adjacent_reverse	literal		5	0	0	0
+firm	clear	adjacent_reverse	literal		6	0	0	0
+firm	clear	adjacent_reverse	literal		7	0	0	0
+firm	clear	adjacent_reverse	literal		8	0	0	0
+firm	clear	adjacent_reverse	literal		9	0	0	0
+firm	clear	adjacent_reverse	literal		10	0	0	0
+firm	clear	adjacent_reverse	literal		11	0	0	0
+firm	clear	adjacent_reverse	literal		12	0	0	0
+firm	clear	adjacent_reverse	literal		13	0	0	0
+firm	clear	adjacent_reverse	literal		14	0	0	0
+firm	clear	adjacent_reverse	literal		15	0	0	0
+firm	clear	adjacent_reverse	literal		16	0	0	0
+firm	clear	adjacent_reverse	literal		17	0	0	0
+firm	clear	adjacent_reverse	literal		18	0	0	0
+firm	clear	adjacent_reverse	literal		19	0	0	0
+firm	clear	adjacent_reverse	literal		20	0	0	0
+firm	clear	adjacent_reverse	literal		21	0	0	0
+firm	clear	adjacent_reverse	literal		22	0	0	0
+firm	clear	adjacent_reverse	literal		23	0	0	0
+firm	clear	adjacent_reverse	literal		24	0	0	0
+firm	clear	adjacent_reverse	literal		25	0	0	0
+firm	clear	adjacent_reverse	literal		26	0	0	0
+firm	clear	adjacent_reverse	literal		27	0	0	0
+firm	clear	adjacent_reverse	literal		28	0	0	0
+firm	clear	adjacent_reverse	literal		29	0	0	0
+firm	clear	adjacent_reverse	literal		30	0	0	0
+firm	clear	adjacent_reverse	literal		31	0	0	0
+firm	clear	adjacent_reverse	literal		32	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	0	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	1	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	2	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	3	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	4	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	5	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	6	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	7	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	8	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	9	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	10	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	11	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	12	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	13	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	14	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	15	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	16	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	17	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	18	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	19	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	20	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	21	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	22	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	23	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	24	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	25	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	26	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	27	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	28	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	29	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	30	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	31	0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	32	0	0	0
+firm	clear	adjacent_both	literal		0	0	0	0
+firm	clear	adjacent_both	literal		1	0	0	0
+firm	clear	adjacent_both	literal		2	0	0	0
+firm	clear	adjacent_both	literal		3	0	0	0
+firm	clear	adjacent_both	literal		4	0	0	0
+firm	clear	adjacent_both	literal		5	0	0	0
+firm	clear	adjacent_both	literal		6	0	0	0
+firm	clear	adjacent_both	literal		7	0	0	0
+firm	clear	adjacent_both	literal		8	0	0	0
+firm	clear	adjacent_both	literal		9	0	0	0
+firm	clear	adjacent_both	literal		10	0	0	0
+firm	clear	adjacent_both	literal		11	0	0	0
+firm	clear	adjacent_both	literal		12	0	0	0
+firm	clear	adjacent_both	literal		13	0	0	0
+firm	clear	adjacent_both	literal		14	0	0	0
+firm	clear	adjacent_both	literal		15	0	0	0
+firm	clear	adjacent_both	literal		16	0	0	0
+firm	clear	adjacent_both	literal		17	0	0	0
+firm	clear	adjacent_both	literal		18	0	0	0
+firm	clear	adjacent_both	literal		19	0	0	0
+firm	clear	adjacent_both	literal		20	0	0	0
+firm	clear	adjacent_both	literal		21	0	0	0
+firm	clear	adjacent_both	literal		22	0	0	0
+firm	clear	adjacent_both	literal		23	0	0	0
+firm	clear	adjacent_both	literal		24	0	0	0
+firm	clear	adjacent_both	literal		25	0	0	0
+firm	clear	adjacent_both	literal		26	0	0	0
+firm	clear	adjacent_both	literal		27	0	0	0
+firm	clear	adjacent_both	literal		28	0	0	0
+firm	clear	adjacent_both	literal		29	0	0	0
+firm	clear	adjacent_both	literal		30	0	0	0
+firm	clear	adjacent_both	literal		31	0	0	0
+firm	clear	adjacent_both	literal		32	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	0	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	1	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	2	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	3	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	4	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	5	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	6	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	7	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	8	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	9	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	10	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	11	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	12	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	13	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	14	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	15	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	16	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	17	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	18	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	19	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	20	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	21	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	22	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	23	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	24	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	25	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	26	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	27	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	28	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	29	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	30	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	31	0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	32	0	0	0
+firm	clear	band_forward	literal		0	0	0	0
+firm	clear	band_forward	literal		1	0	0	0
+firm	clear	band_forward	literal		2	0	0	0
+firm	clear	band_forward	literal		3	0	0	0
+firm	clear	band_forward	literal		4	0	0	0
+firm	clear	band_forward	literal		5	0	0	0
+firm	clear	band_forward	literal		6	0	0	0
+firm	clear	band_forward	literal		7	0	0	0
+firm	clear	band_forward	literal		8	0	0	0
+firm	clear	band_forward	literal		9	0	0	0
+firm	clear	band_forward	literal		10	0	0	0
+firm	clear	band_forward	literal		11	0	0	0
+firm	clear	band_forward	literal		12	0	0	0
+firm	clear	band_forward	literal		13	0	0	0
+firm	clear	band_forward	literal		14	0	0	0
+firm	clear	band_forward	literal		15	0	0	0
+firm	clear	band_forward	literal		16	0	0	0
+firm	clear	band_forward	literal		17	0	0	0
+firm	clear	band_forward	literal		18	0	0	0
+firm	clear	band_forward	literal		19	0	0	0
+firm	clear	band_forward	literal		20	0	0	0
+firm	clear	band_forward	literal		21	0	0	0
+firm	clear	band_forward	literal		22	0	0	0
+firm	clear	band_forward	literal		23	0	0	0
+firm	clear	band_forward	literal		24	0	0	0
+firm	clear	band_forward	literal		25	0	0	0
+firm	clear	band_forward	literal		26	0	0	0
+firm	clear	band_forward	literal		27	0	0	0
+firm	clear	band_forward	literal		28	0	0	0
+firm	clear	band_forward	literal		29	0	0	0
+firm	clear	band_forward	literal		30	0	0	0
+firm	clear	band_forward	literal		31	0	0	0
+firm	clear	band_forward	literal		32	0	0	0
+firm	clear	band_forward	fixed	G296 G64	0	0	0	0
+firm	clear	band_forward	fixed	G296 G64	1	0	0	0
+firm	clear	band_forward	fixed	G296 G64	2	0	0	0
+firm	clear	band_forward	fixed	G296 G64	3	0	0	0
+firm	clear	band_forward	fixed	G296 G64	4	0	0	0
+firm	clear	band_forward	fixed	G296 G64	5	0	0	0
+firm	clear	band_forward	fixed	G296 G64	6	0	0	0
+firm	clear	band_forward	fixed	G296 G64	7	0	0	0
+firm	clear	band_forward	fixed	G296 G64	8	0	0	0
+firm	clear	band_forward	fixed	G296 G64	9	0	0	0
+firm	clear	band_forward	fixed	G296 G64	10	0	0	0
+firm	clear	band_forward	fixed	G296 G64	11	0	0	0
+firm	clear	band_forward	fixed	G296 G64	12	0	0	0
+firm	clear	band_forward	fixed	G296 G64	13	0	0	0
+firm	clear	band_forward	fixed	G296 G64	14	0	0	0
+firm	clear	band_forward	fixed	G296 G64	15	0	0	0
+firm	clear	band_forward	fixed	G296 G64	16	0	0	0
+firm	clear	band_forward	fixed	G296 G64	17	0	0	0
+firm	clear	band_forward	fixed	G296 G64	18	0	0	0
+firm	clear	band_forward	fixed	G296 G64	19	0	0	0
+firm	clear	band_forward	fixed	G296 G64	20	0	0	0
+firm	clear	band_forward	fixed	G296 G64	21	0	0	0
+firm	clear	band_forward	fixed	G296 G64	22	0	0	0
+firm	clear	band_forward	fixed	G296 G64	23	0	0	0
+firm	clear	band_forward	fixed	G296 G64	24	0	0	0
+firm	clear	band_forward	fixed	G296 G64	25	0	0	0
+firm	clear	band_forward	fixed	G296 G64	26	0	0	0
+firm	clear	band_forward	fixed	G296 G64	27	0	0	0
+firm	clear	band_forward	fixed	G296 G64	28	0	0	0
+firm	clear	band_forward	fixed	G296 G64	29	0	0	0
+firm	clear	band_forward	fixed	G296 G64	30	0	0	0
+firm	clear	band_forward	fixed	G296 G64	31	0	0	0
+firm	clear	band_forward	fixed	G296 G64	32	0	0	0
+firm	clear	band_reverse	literal		0	0	0	0
+firm	clear	band_reverse	literal		1	0	0	0
+firm	clear	band_reverse	literal		2	0	0	0
+firm	clear	band_reverse	literal		3	0	0	0
+firm	clear	band_reverse	literal		4	0	0	0
+firm	clear	band_reverse	literal		5	0	0	0
+firm	clear	band_reverse	literal		6	0	0	0
+firm	clear	band_reverse	literal		7	0	0	0
+firm	clear	band_reverse	literal		8	0	0	0
+firm	clear	band_reverse	literal		9	0	0	0
+firm	clear	band_reverse	literal		10	0	0	0
+firm	clear	band_reverse	literal		11	0	0	0
+firm	clear	band_reverse	literal		12	0	0	0
+firm	clear	band_reverse	literal		13	0	0	0
+firm	clear	band_reverse	literal		14	0	0	0
+firm	clear	band_reverse	literal		15	0	0	0
+firm	clear	band_reverse	literal		16	0	0	0
+firm	clear	band_reverse	literal		17	0	0	0
+firm	clear	band_reverse	literal		18	0	0	0
+firm	clear	band_reverse	literal		19	0	0	0
+firm	clear	band_reverse	literal		20	0	0	0
+firm	clear	band_reverse	literal		21	0	0	0
+firm	clear	band_reverse	literal		22	0	0	0
+firm	clear	band_reverse	literal		23	0	0	0
+firm	clear	band_reverse	literal		24	0	0	0
+firm	clear	band_reverse	literal		25	0	0	0
+firm	clear	band_reverse	literal		26	0	0	0
+firm	clear	band_reverse	literal		27	0	0	0
+firm	clear	band_reverse	literal		28	0	0	0
+firm	clear	band_reverse	literal		29	0	0	0
+firm	clear	band_reverse	literal		30	0	0	0
+firm	clear	band_reverse	literal		31	0	0	0
+firm	clear	band_reverse	literal		32	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	0	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	1	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	2	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	3	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	4	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	5	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	6	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	7	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	8	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	9	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	10	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	11	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	12	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	13	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	14	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	15	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	16	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	17	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	18	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	19	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	20	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	21	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	22	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	23	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	24	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	25	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	26	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	27	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	28	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	29	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	30	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	31	0	0	0
+firm	clear	band_reverse	fixed	G296 G64	32	0	0	0
+firm	clear	band_both	literal		0	0	0	0
+firm	clear	band_both	literal		1	0	0	0
+firm	clear	band_both	literal		2	0	0	0
+firm	clear	band_both	literal		3	0	0	0
+firm	clear	band_both	literal		4	0	0	0
+firm	clear	band_both	literal		5	0	0	0
+firm	clear	band_both	literal		6	0	0	0
+firm	clear	band_both	literal		7	0	0	0
+firm	clear	band_both	literal		8	0	0	0
+firm	clear	band_both	literal		9	0	0	0
+firm	clear	band_both	literal		10	0	0	0
+firm	clear	band_both	literal		11	0	0	0
+firm	clear	band_both	literal		12	0	0	0
+firm	clear	band_both	literal		13	0	0	0
+firm	clear	band_both	literal		14	0	0	0
+firm	clear	band_both	literal		15	0	0	0
+firm	clear	band_both	literal		16	0	0	0
+firm	clear	band_both	literal		17	0	0	0
+firm	clear	band_both	literal		18	0	0	0
+firm	clear	band_both	literal		19	0	0	0
+firm	clear	band_both	literal		20	0	0	0
+firm	clear	band_both	literal		21	0	0	0
+firm	clear	band_both	literal		22	0	0	0
+firm	clear	band_both	literal		23	0	0	0
+firm	clear	band_both	literal		24	0	0	0
+firm	clear	band_both	literal		25	0	0	0
+firm	clear	band_both	literal		26	0	0	0
+firm	clear	band_both	literal		27	0	0	0
+firm	clear	band_both	literal		28	0	0	0
+firm	clear	band_both	literal		29	0	0	0
+firm	clear	band_both	literal		30	0	0	0
+firm	clear	band_both	literal		31	0	0	0
+firm	clear	band_both	literal		32	0	0	0
+firm	clear	band_both	fixed	G296 G64	0	0	0	0
+firm	clear	band_both	fixed	G296 G64	1	0	0	0
+firm	clear	band_both	fixed	G296 G64	2	0	0	0
+firm	clear	band_both	fixed	G296 G64	3	0	0	0
+firm	clear	band_both	fixed	G296 G64	4	0	0	0
+firm	clear	band_both	fixed	G296 G64	5	0	0	0
+firm	clear	band_both	fixed	G296 G64	6	0	0	0
+firm	clear	band_both	fixed	G296 G64	7	0	0	0
+firm	clear	band_both	fixed	G296 G64	8	0	0	0
+firm	clear	band_both	fixed	G296 G64	9	0	0	0
+firm	clear	band_both	fixed	G296 G64	10	0	0	0
+firm	clear	band_both	fixed	G296 G64	11	0	0	0
+firm	clear	band_both	fixed	G296 G64	12	0	0	0
+firm	clear	band_both	fixed	G296 G64	13	0	0	0
+firm	clear	band_both	fixed	G296 G64	14	0	0	0
+firm	clear	band_both	fixed	G296 G64	15	0	0	0
+firm	clear	band_both	fixed	G296 G64	16	0	0	0
+firm	clear	band_both	fixed	G296 G64	17	0	0	0
+firm	clear	band_both	fixed	G296 G64	18	0	0	0
+firm	clear	band_both	fixed	G296 G64	19	0	0	0
+firm	clear	band_both	fixed	G296 G64	20	0	0	0
+firm	clear	band_both	fixed	G296 G64	21	0	0	0
+firm	clear	band_both	fixed	G296 G64	22	0	0	0
+firm	clear	band_both	fixed	G296 G64	23	0	0	0
+firm	clear	band_both	fixed	G296 G64	24	0	0	0
+firm	clear	band_both	fixed	G296 G64	25	0	0	0
+firm	clear	band_both	fixed	G296 G64	26	0	0	0
+firm	clear	band_both	fixed	G296 G64	27	0	0	0
+firm	clear	band_both	fixed	G296 G64	28	0	0	0
+firm	clear	band_both	fixed	G296 G64	29	0	0	0
+firm	clear	band_both	fixed	G296 G64	30	0	0	0
+firm	clear	band_both	fixed	G296 G64	31	0	0	0
+firm	clear	band_both	fixed	G296 G64	32	0	0	0
+firm	clear	plant	literal		0	0	0	0
+firm	clear	plant	literal		1	0	0	0
+firm	clear	plant	literal		2	1	0	0
+firm	clear	plant	literal		3	0	0	0
+firm	clear	plant	literal		4	0	0	0
+firm	clear	plant	literal		5	0	0	0
+firm	clear	plant	literal		6	0	0	0
+firm	clear	plant	literal		7	1	0	0
+firm	clear	plant	literal		8	0	0	0
+firm	clear	plant	literal		9	0	0	0
+firm	clear	plant	literal		10	0	0	0
+firm	clear	plant	literal		11	0	0	0
+firm	clear	plant	literal		12	0	0	0
+firm	clear	plant	literal		13	0	0	0
+firm	clear	plant	literal		14	0	0	0
+firm	clear	plant	literal		15	0	0	0
+firm	clear	plant	literal		16	0	0	0
+firm	clear	plant	literal		17	0	0	0
+firm	clear	plant	literal		18	0	0	0
+firm	clear	plant	literal		19	1	1	0
+firm	clear	plant	literal		20	0	0	0
+firm	clear	plant	literal		21	0	0	0
+firm	clear	plant	literal		22	0	0	0
+firm	clear	plant	literal		23	0	0	0
+firm	clear	plant	literal		24	0	0	0
+firm	clear	plant	literal		25	0	0	0
+firm	clear	plant	literal		26	0	0	0
+firm	clear	plant	literal		27	0	0	0
+firm	clear	plant	literal		28	0	0	0
+firm	clear	plant	fixed	G296 G64	0	0	0	0
+firm	clear	plant	fixed	G296 G64	1	0	0	0
+firm	clear	plant	fixed	G296 G64	2	0	0	0
+firm	clear	plant	fixed	G296 G64	3	0	0	0
+firm	clear	plant	fixed	G296 G64	4	0	0	0
+firm	clear	plant	fixed	G296 G64	5	0	0	0
+firm	clear	plant	fixed	G296 G64	6	0	0	0
+firm	clear	plant	fixed	G296 G64	7	0	0	0
+firm	clear	plant	fixed	G296 G64	8	0	0	0
+firm	clear	plant	fixed	G296 G64	9	0	0	0
+firm	clear	plant	fixed	G296 G64	10	0	0	0
+firm	clear	plant	fixed	G296 G64	11	0	0	0
+firm	clear	plant	fixed	G296 G64	12	0	0	0
+firm	clear	plant	fixed	G296 G64	13	0	0	0
+firm	clear	plant	fixed	G296 G64	14	0	0	0
+firm	clear	plant	fixed	G296 G64	15	0	0	0
+firm	clear	plant	fixed	G296 G64	16	0	0	0
+firm	clear	plant	fixed	G296 G64	17	0	0	0
+firm	clear	plant	fixed	G296 G64	18	0	0	0
+firm	clear	plant	fixed	G296 G64	19	0	0	0
+firm	clear	plant	fixed	G296 G64	20	0	0	0
+firm	clear	plant	fixed	G296 G64	21	0	0	0
+firm	clear	plant	fixed	G296 G64	22	0	0	0
+firm	clear	plant	fixed	G296 G64	23	0	0	0
+firm	clear	plant	fixed	G296 G64	24	0	0	0
+firm	clear	plant	fixed	G296 G64	25	0	0	0
+firm	clear	plant	fixed	G296 G64	26	0	0	0
+firm	clear	plant	fixed	G296 G64	27	0	0	0
+firm	clear	plant	fixed	G296 G64	28	0	0	0
+firm	wide	block	literal		0	0	0	0
+firm	wide	block	literal		1	0	0	0
+firm	wide	block	literal		2	0	0	0
+firm	wide	block	literal		3	0	0	0
+firm	wide	block	literal		4	0	0	0
+firm	wide	block	literal		5	3	2	0
+firm	wide	block	literal		6	0	0	0
+firm	wide	block	literal		7	0	0	0
+firm	wide	block	literal		8	0	0	0
+firm	wide	block	literal		9	0	0	0
+firm	wide	block	literal		10	0	0	0
+firm	wide	block	literal		11	0	0	0
+firm	wide	block	literal		12	0	0	0
+firm	wide	block	literal		13	1	1	0
+firm	wide	block	literal		14	1	1	0
+firm	wide	block	literal		15	0	0	0
+firm	wide	block	literal		16	0	0	0
+firm	wide	block	literal		17	0	0	0
+firm	wide	block	literal		18	1	1	0
+firm	wide	block	literal		19	1	0	0
+firm	wide	block	literal		20	0	0	0
+firm	wide	block	literal		21	1	0	0
+firm	wide	block	literal		22	1	0	0
+firm	wide	block	literal		23	0	0	0
+firm	wide	block	literal		24	0	0	0
+firm	wide	block	literal		25	0	0	0
+firm	wide	block	literal		26	1	0	0
+firm	wide	block	literal		27	0	0	0
+firm	wide	block	literal		28	1	0	0
+firm	wide	block	literal		29	1	0	0
+firm	wide	block	literal		30	1	0	0
+firm	wide	block	literal		31	1	0	0
+firm	wide	block	literal		32	1	1	0
+firm	wide	block	fixed	G296 G64	0	0	0	0
+firm	wide	block	fixed	G296 G64	1	0	0	0
+firm	wide	block	fixed	G296 G64	2	0	0	0
+firm	wide	block	fixed	G296 G64	3	0	0	0
+firm	wide	block	fixed	G296 G64	4	0	0	0
+firm	wide	block	fixed	G296 G64	5	0	0	0
+firm	wide	block	fixed	G296 G64	6	0	0	0
+firm	wide	block	fixed	G296 G64	7	0	0	0
+firm	wide	block	fixed	G296 G64	8	0	0	0
+firm	wide	block	fixed	G296 G64	9	0	0	0
+firm	wide	block	fixed	G296 G64	10	0	0	0
+firm	wide	block	fixed	G296 G64	11	0	0	0
+firm	wide	block	fixed	G296 G64	12	0	0	0
+firm	wide	block	fixed	G296 G64	13	0	0	0
+firm	wide	block	fixed	G296 G64	14	0	0	0
+firm	wide	block	fixed	G296 G64	15	0	0	0
+firm	wide	block	fixed	G296 G64	16	0	0	0
+firm	wide	block	fixed	G296 G64	17	0	0	0
+firm	wide	block	fixed	G296 G64	18	0	0	0
+firm	wide	block	fixed	G296 G64	19	0	0	0
+firm	wide	block	fixed	G296 G64	20	0	0	0
+firm	wide	block	fixed	G296 G64	21	0	0	0
+firm	wide	block	fixed	G296 G64	22	0	0	0
+firm	wide	block	fixed	G296 G64	23	0	0	0
+firm	wide	block	fixed	G296 G64	24	0	0	0
+firm	wide	block	fixed	G296 G64	25	0	0	0
+firm	wide	block	fixed	G296 G64	26	0	0	0
+firm	wide	block	fixed	G296 G64	27	0	0	0
+firm	wide	block	fixed	G296 G64	28	0	0	0
+firm	wide	block	fixed	G296 G64	29	0	0	0
+firm	wide	block	fixed	G296 G64	30	0	0	0
+firm	wide	block	fixed	G296 G64	31	0	0	0
+firm	wide	block	fixed	G296 G64	32	0	0	0
+firm	wide	adjacent_forward	literal		0	0	0	0
+firm	wide	adjacent_forward	literal		1	0	0	0
+firm	wide	adjacent_forward	literal		2	0	0	0
+firm	wide	adjacent_forward	literal		3	0	0	0
+firm	wide	adjacent_forward	literal		4	0	0	0
+firm	wide	adjacent_forward	literal		5	0	0	0
+firm	wide	adjacent_forward	literal		6	0	0	0
+firm	wide	adjacent_forward	literal		7	0	0	0
+firm	wide	adjacent_forward	literal		8	0	0	0
+firm	wide	adjacent_forward	literal		9	0	0	0
+firm	wide	adjacent_forward	literal		10	0	0	0
+firm	wide	adjacent_forward	literal		11	0	0	0
+firm	wide	adjacent_forward	literal		12	0	0	0
+firm	wide	adjacent_forward	literal		13	0	0	0
+firm	wide	adjacent_forward	literal		14	0	0	0
+firm	wide	adjacent_forward	literal		15	0	0	0
+firm	wide	adjacent_forward	literal		16	0	0	0
+firm	wide	adjacent_forward	literal		17	0	0	0
+firm	wide	adjacent_forward	literal		18	0	0	0
+firm	wide	adjacent_forward	literal		19	0	0	0
+firm	wide	adjacent_forward	literal		20	0	0	0
+firm	wide	adjacent_forward	literal		21	0	0	0
+firm	wide	adjacent_forward	literal		22	0	0	0
+firm	wide	adjacent_forward	literal		23	0	0	0
+firm	wide	adjacent_forward	literal		24	0	0	0
+firm	wide	adjacent_forward	literal		25	0	0	0
+firm	wide	adjacent_forward	literal		26	0	0	0
+firm	wide	adjacent_forward	literal		27	0	0	0
+firm	wide	adjacent_forward	literal		28	0	0	0
+firm	wide	adjacent_forward	literal		29	0	0	0
+firm	wide	adjacent_forward	literal		30	0	0	0
+firm	wide	adjacent_forward	literal		31	0	0	0
+firm	wide	adjacent_forward	literal		32	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	0	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	1	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	2	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	3	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	4	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	5	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	6	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	7	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	8	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	9	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	10	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	11	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	12	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	13	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	14	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	15	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	16	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	17	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	18	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	19	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	20	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	21	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	22	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	23	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	24	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	25	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	26	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	27	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	28	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	29	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	30	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	31	0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	32	0	0	0
+firm	wide	adjacent_reverse	literal		0	0	0	0
+firm	wide	adjacent_reverse	literal		1	0	0	0
+firm	wide	adjacent_reverse	literal		2	0	0	0
+firm	wide	adjacent_reverse	literal		3	0	0	0
+firm	wide	adjacent_reverse	literal		4	0	0	0
+firm	wide	adjacent_reverse	literal		5	0	0	0
+firm	wide	adjacent_reverse	literal		6	0	0	0
+firm	wide	adjacent_reverse	literal		7	0	0	0
+firm	wide	adjacent_reverse	literal		8	0	0	0
+firm	wide	adjacent_reverse	literal		9	0	0	0
+firm	wide	adjacent_reverse	literal		10	0	0	0
+firm	wide	adjacent_reverse	literal		11	0	0	0
+firm	wide	adjacent_reverse	literal		12	0	0	0
+firm	wide	adjacent_reverse	literal		13	0	0	0
+firm	wide	adjacent_reverse	literal		14	0	0	0
+firm	wide	adjacent_reverse	literal		15	0	0	0
+firm	wide	adjacent_reverse	literal		16	0	0	0
+firm	wide	adjacent_reverse	literal		17	0	0	0
+firm	wide	adjacent_reverse	literal		18	0	0	0
+firm	wide	adjacent_reverse	literal		19	0	0	0
+firm	wide	adjacent_reverse	literal		20	0	0	0
+firm	wide	adjacent_reverse	literal		21	0	0	0
+firm	wide	adjacent_reverse	literal		22	0	0	0
+firm	wide	adjacent_reverse	literal		23	0	0	0
+firm	wide	adjacent_reverse	literal		24	0	0	0
+firm	wide	adjacent_reverse	literal		25	0	0	0
+firm	wide	adjacent_reverse	literal		26	0	0	0
+firm	wide	adjacent_reverse	literal		27	0	0	0
+firm	wide	adjacent_reverse	literal		28	0	0	0
+firm	wide	adjacent_reverse	literal		29	0	0	0
+firm	wide	adjacent_reverse	literal		30	0	0	0
+firm	wide	adjacent_reverse	literal		31	0	0	0
+firm	wide	adjacent_reverse	literal		32	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	0	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	1	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	2	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	3	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	4	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	5	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	6	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	7	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	8	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	9	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	10	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	11	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	12	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	13	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	14	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	15	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	16	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	17	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	18	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	19	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	20	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	21	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	22	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	23	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	24	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	25	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	26	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	27	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	28	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	29	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	30	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	31	0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	32	0	0	0
+firm	wide	adjacent_both	literal		0	0	0	0
+firm	wide	adjacent_both	literal		1	0	0	0
+firm	wide	adjacent_both	literal		2	0	0	0
+firm	wide	adjacent_both	literal		3	0	0	0
+firm	wide	adjacent_both	literal		4	0	0	0
+firm	wide	adjacent_both	literal		5	0	0	0
+firm	wide	adjacent_both	literal		6	0	0	0
+firm	wide	adjacent_both	literal		7	0	0	0
+firm	wide	adjacent_both	literal		8	0	0	0
+firm	wide	adjacent_both	literal		9	0	0	0
+firm	wide	adjacent_both	literal		10	0	0	0
+firm	wide	adjacent_both	literal		11	0	0	0
+firm	wide	adjacent_both	literal		12	0	0	0
+firm	wide	adjacent_both	literal		13	0	0	0
+firm	wide	adjacent_both	literal		14	0	0	0
+firm	wide	adjacent_both	literal		15	0	0	0
+firm	wide	adjacent_both	literal		16	0	0	0
+firm	wide	adjacent_both	literal		17	0	0	0
+firm	wide	adjacent_both	literal		18	0	0	0
+firm	wide	adjacent_both	literal		19	0	0	0
+firm	wide	adjacent_both	literal		20	0	0	0
+firm	wide	adjacent_both	literal		21	0	0	0
+firm	wide	adjacent_both	literal		22	0	0	0
+firm	wide	adjacent_both	literal		23	0	0	0
+firm	wide	adjacent_both	literal		24	0	0	0
+firm	wide	adjacent_both	literal		25	0	0	0
+firm	wide	adjacent_both	literal		26	0	0	0
+firm	wide	adjacent_both	literal		27	0	0	0
+firm	wide	adjacent_both	literal		28	0	0	0
+firm	wide	adjacent_both	literal		29	0	0	0
+firm	wide	adjacent_both	literal		30	0	0	0
+firm	wide	adjacent_both	literal		31	0	0	0
+firm	wide	adjacent_both	literal		32	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	0	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	1	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	2	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	3	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	4	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	5	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	6	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	7	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	8	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	9	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	10	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	11	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	12	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	13	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	14	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	15	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	16	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	17	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	18	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	19	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	20	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	21	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	22	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	23	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	24	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	25	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	26	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	27	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	28	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	29	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	30	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	31	0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	32	0	0	0
+firm	wide	band_forward	literal		0	0	0	0
+firm	wide	band_forward	literal		1	0	0	0
+firm	wide	band_forward	literal		2	0	0	0
+firm	wide	band_forward	literal		3	0	0	0
+firm	wide	band_forward	literal		4	0	0	0
+firm	wide	band_forward	literal		5	0	0	0
+firm	wide	band_forward	literal		6	0	0	0
+firm	wide	band_forward	literal		7	0	0	0
+firm	wide	band_forward	literal		8	0	0	0
+firm	wide	band_forward	literal		9	0	0	0
+firm	wide	band_forward	literal		10	0	0	0
+firm	wide	band_forward	literal		11	0	0	0
+firm	wide	band_forward	literal		12	0	0	0
+firm	wide	band_forward	literal		13	0	0	0
+firm	wide	band_forward	literal		14	0	0	0
+firm	wide	band_forward	literal		15	0	0	0
+firm	wide	band_forward	literal		16	0	0	0
+firm	wide	band_forward	literal		17	0	0	0
+firm	wide	band_forward	literal		18	0	0	0
+firm	wide	band_forward	literal		19	0	0	0
+firm	wide	band_forward	literal		20	0	0	0
+firm	wide	band_forward	literal		21	0	0	0
+firm	wide	band_forward	literal		22	0	0	0
+firm	wide	band_forward	literal		23	0	0	0
+firm	wide	band_forward	literal		24	0	0	0
+firm	wide	band_forward	literal		25	0	0	0
+firm	wide	band_forward	literal		26	0	0	0
+firm	wide	band_forward	literal		27	0	0	0
+firm	wide	band_forward	literal		28	0	0	0
+firm	wide	band_forward	literal		29	0	0	0
+firm	wide	band_forward	literal		30	0	0	0
+firm	wide	band_forward	literal		31	0	0	0
+firm	wide	band_forward	literal		32	0	0	0
+firm	wide	band_forward	fixed	G296 G64	0	0	0	0
+firm	wide	band_forward	fixed	G296 G64	1	0	0	0
+firm	wide	band_forward	fixed	G296 G64	2	0	0	0
+firm	wide	band_forward	fixed	G296 G64	3	0	0	0
+firm	wide	band_forward	fixed	G296 G64	4	0	0	0
+firm	wide	band_forward	fixed	G296 G64	5	0	0	0
+firm	wide	band_forward	fixed	G296 G64	6	0	0	0
+firm	wide	band_forward	fixed	G296 G64	7	0	0	0
+firm	wide	band_forward	fixed	G296 G64	8	0	0	0
+firm	wide	band_forward	fixed	G296 G64	9	0	0	0
+firm	wide	band_forward	fixed	G296 G64	10	0	0	0
+firm	wide	band_forward	fixed	G296 G64	11	0	0	0
+firm	wide	band_forward	fixed	G296 G64	12	0	0	0
+firm	wide	band_forward	fixed	G296 G64	13	0	0	0
+firm	wide	band_forward	fixed	G296 G64	14	0	0	0
+firm	wide	band_forward	fixed	G296 G64	15	0	0	0
+firm	wide	band_forward	fixed	G296 G64	16	0	0	0
+firm	wide	band_forward	fixed	G296 G64	17	0	0	0
+firm	wide	band_forward	fixed	G296 G64	18	0	0	0
+firm	wide	band_forward	fixed	G296 G64	19	0	0	0
+firm	wide	band_forward	fixed	G296 G64	20	0	0	0
+firm	wide	band_forward	fixed	G296 G64	21	0	0	0
+firm	wide	band_forward	fixed	G296 G64	22	0	0	0
+firm	wide	band_forward	fixed	G296 G64	23	0	0	0
+firm	wide	band_forward	fixed	G296 G64	24	0	0	0
+firm	wide	band_forward	fixed	G296 G64	25	0	0	0
+firm	wide	band_forward	fixed	G296 G64	26	0	0	0
+firm	wide	band_forward	fixed	G296 G64	27	0	0	0
+firm	wide	band_forward	fixed	G296 G64	28	0	0	0
+firm	wide	band_forward	fixed	G296 G64	29	0	0	0
+firm	wide	band_forward	fixed	G296 G64	30	0	0	0
+firm	wide	band_forward	fixed	G296 G64	31	0	0	0
+firm	wide	band_forward	fixed	G296 G64	32	0	0	0
+firm	wide	band_reverse	literal		0	0	0	0
+firm	wide	band_reverse	literal		1	0	0	0
+firm	wide	band_reverse	literal		2	0	0	0
+firm	wide	band_reverse	literal		3	0	0	0
+firm	wide	band_reverse	literal		4	0	0	0
+firm	wide	band_reverse	literal		5	0	0	0
+firm	wide	band_reverse	literal		6	0	0	0
+firm	wide	band_reverse	literal		7	0	0	0
+firm	wide	band_reverse	literal		8	0	0	0
+firm	wide	band_reverse	literal		9	0	0	0
+firm	wide	band_reverse	literal		10	0	0	0
+firm	wide	band_reverse	literal		11	0	0	0
+firm	wide	band_reverse	literal		12	0	0	0
+firm	wide	band_reverse	literal		13	0	0	0
+firm	wide	band_reverse	literal		14	0	0	0
+firm	wide	band_reverse	literal		15	0	0	0
+firm	wide	band_reverse	literal		16	0	0	0
+firm	wide	band_reverse	literal		17	0	0	0
+firm	wide	band_reverse	literal		18	0	0	0
+firm	wide	band_reverse	literal		19	0	0	0
+firm	wide	band_reverse	literal		20	0	0	0
+firm	wide	band_reverse	literal		21	0	0	0
+firm	wide	band_reverse	literal		22	0	0	0
+firm	wide	band_reverse	literal		23	0	0	0
+firm	wide	band_reverse	literal		24	0	0	0
+firm	wide	band_reverse	literal		25	0	0	0
+firm	wide	band_reverse	literal		26	0	0	0
+firm	wide	band_reverse	literal		27	0	0	0
+firm	wide	band_reverse	literal		28	0	0	0
+firm	wide	band_reverse	literal		29	0	0	0
+firm	wide	band_reverse	literal		30	0	0	0
+firm	wide	band_reverse	literal		31	0	0	0
+firm	wide	band_reverse	literal		32	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	0	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	1	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	2	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	3	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	4	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	5	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	6	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	7	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	8	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	9	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	10	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	11	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	12	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	13	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	14	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	15	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	16	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	17	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	18	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	19	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	20	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	21	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	22	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	23	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	24	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	25	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	26	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	27	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	28	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	29	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	30	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	31	0	0	0
+firm	wide	band_reverse	fixed	G296 G64	32	0	0	0
+firm	wide	band_both	literal		0	0	0	0
+firm	wide	band_both	literal		1	0	0	0
+firm	wide	band_both	literal		2	0	0	0
+firm	wide	band_both	literal		3	0	0	0
+firm	wide	band_both	literal		4	0	0	0
+firm	wide	band_both	literal		5	0	0	0
+firm	wide	band_both	literal		6	0	0	0
+firm	wide	band_both	literal		7	0	0	0
+firm	wide	band_both	literal		8	0	0	0
+firm	wide	band_both	literal		9	0	0	0
+firm	wide	band_both	literal		10	0	0	0
+firm	wide	band_both	literal		11	0	0	0
+firm	wide	band_both	literal		12	0	0	0
+firm	wide	band_both	literal		13	0	0	0
+firm	wide	band_both	literal		14	0	0	0
+firm	wide	band_both	literal		15	0	0	0
+firm	wide	band_both	literal		16	0	0	0
+firm	wide	band_both	literal		17	0	0	0
+firm	wide	band_both	literal		18	0	0	0
+firm	wide	band_both	literal		19	0	0	0
+firm	wide	band_both	literal		20	0	0	0
+firm	wide	band_both	literal		21	0	0	0
+firm	wide	band_both	literal		22	0	0	0
+firm	wide	band_both	literal		23	0	0	0
+firm	wide	band_both	literal		24	0	0	0
+firm	wide	band_both	literal		25	0	0	0
+firm	wide	band_both	literal		26	0	0	0
+firm	wide	band_both	literal		27	0	0	0
+firm	wide	band_both	literal		28	0	0	0
+firm	wide	band_both	literal		29	0	0	0
+firm	wide	band_both	literal		30	0	0	0
+firm	wide	band_both	literal		31	0	0	0
+firm	wide	band_both	literal		32	0	0	0
+firm	wide	band_both	fixed	G296 G64	0	0	0	0
+firm	wide	band_both	fixed	G296 G64	1	0	0	0
+firm	wide	band_both	fixed	G296 G64	2	0	0	0
+firm	wide	band_both	fixed	G296 G64	3	0	0	0
+firm	wide	band_both	fixed	G296 G64	4	0	0	0
+firm	wide	band_both	fixed	G296 G64	5	0	0	0
+firm	wide	band_both	fixed	G296 G64	6	0	0	0
+firm	wide	band_both	fixed	G296 G64	7	0	0	0
+firm	wide	band_both	fixed	G296 G64	8	0	0	0
+firm	wide	band_both	fixed	G296 G64	9	0	0	0
+firm	wide	band_both	fixed	G296 G64	10	0	0	0
+firm	wide	band_both	fixed	G296 G64	11	0	0	0
+firm	wide	band_both	fixed	G296 G64	12	0	0	0
+firm	wide	band_both	fixed	G296 G64	13	0	0	0
+firm	wide	band_both	fixed	G296 G64	14	0	0	0
+firm	wide	band_both	fixed	G296 G64	15	0	0	0
+firm	wide	band_both	fixed	G296 G64	16	0	0	0
+firm	wide	band_both	fixed	G296 G64	17	0	0	0
+firm	wide	band_both	fixed	G296 G64	18	0	0	0
+firm	wide	band_both	fixed	G296 G64	19	0	0	0
+firm	wide	band_both	fixed	G296 G64	20	0	0	0
+firm	wide	band_both	fixed	G296 G64	21	0	0	0
+firm	wide	band_both	fixed	G296 G64	22	0	0	0
+firm	wide	band_both	fixed	G296 G64	23	0	0	0
+firm	wide	band_both	fixed	G296 G64	24	0	0	0
+firm	wide	band_both	fixed	G296 G64	25	0	0	0
+firm	wide	band_both	fixed	G296 G64	26	0	0	0
+firm	wide	band_both	fixed	G296 G64	27	0	0	0
+firm	wide	band_both	fixed	G296 G64	28	0	0	0
+firm	wide	band_both	fixed	G296 G64	29	0	0	0
+firm	wide	band_both	fixed	G296 G64	30	0	0	0
+firm	wide	band_both	fixed	G296 G64	31	0	0	0
+firm	wide	band_both	fixed	G296 G64	32	0	0	0
+firm	wide	plant	literal		0	0	0	0
+firm	wide	plant	literal		1	0	0	0
+firm	wide	plant	literal		2	0	0	0
+firm	wide	plant	literal		3	0	0	0
+firm	wide	plant	literal		4	0	0	0
+firm	wide	plant	literal		5	0	0	0
+firm	wide	plant	literal		6	0	0	0
+firm	wide	plant	literal		7	0	0	0
+firm	wide	plant	literal		8	1	0	0
+firm	wide	plant	literal		9	0	0	0
+firm	wide	plant	literal		10	0	0	0
+firm	wide	plant	literal		11	0	0	0
+firm	wide	plant	literal		12	0	0	0
+firm	wide	plant	literal		13	0	0	0
+firm	wide	plant	literal		14	0	0	0
+firm	wide	plant	literal		15	0	0	0
+firm	wide	plant	literal		16	0	0	0
+firm	wide	plant	literal		17	0	0	0
+firm	wide	plant	literal		18	1	0	0
+firm	wide	plant	literal		19	0	0	0
+firm	wide	plant	literal		20	0	0	0
+firm	wide	plant	literal		21	0	0	0
+firm	wide	plant	literal		22	0	0	0
+firm	wide	plant	literal		23	0	0	0
+firm	wide	plant	literal		24	0	0	0
+firm	wide	plant	literal		25	0	0	0
+firm	wide	plant	literal		26	0	0	0
+firm	wide	plant	literal		27	0	0	0
+firm	wide	plant	literal		28	1	1	0
+firm	wide	plant	literal		29	0	0	0
+firm	wide	plant	literal		30	0	0	0
+firm	wide	plant	literal		31	0	0	0
+firm	wide	plant	literal		32	0	0	0
+firm	wide	plant	literal		33	0	0	0
+firm	wide	plant	literal		34	0	0	0
+firm	wide	plant	literal		35	0	0	0
+firm	wide	plant	literal		36	0	0	0
+firm	wide	plant	literal		37	0	0	0
+firm	wide	plant	literal		38	0	0	0
+firm	wide	plant	literal		39	0	0	0
+firm	wide	plant	literal		40	0	0	0
+firm	wide	plant	literal		41	0	0	0
+firm	wide	plant	literal		42	0	0	0
+firm	wide	plant	literal		43	0	0	0
+firm	wide	plant	literal		44	0	0	0
+firm	wide	plant	literal		45	0	0	0
+firm	wide	plant	literal		46	0	0	0
+firm	wide	plant	fixed	G296 G64	0	0	0	0
+firm	wide	plant	fixed	G296 G64	1	0	0	0
+firm	wide	plant	fixed	G296 G64	2	0	0	0
+firm	wide	plant	fixed	G296 G64	3	0	0	0
+firm	wide	plant	fixed	G296 G64	4	0	0	0
+firm	wide	plant	fixed	G296 G64	5	0	0	0
+firm	wide	plant	fixed	G296 G64	6	0	0	0
+firm	wide	plant	fixed	G296 G64	7	0	0	0
+firm	wide	plant	fixed	G296 G64	8	0	0	0
+firm	wide	plant	fixed	G296 G64	9	0	0	0
+firm	wide	plant	fixed	G296 G64	10	0	0	0
+firm	wide	plant	fixed	G296 G64	11	0	0	0
+firm	wide	plant	fixed	G296 G64	12	0	0	0
+firm	wide	plant	fixed	G296 G64	13	0	0	0
+firm	wide	plant	fixed	G296 G64	14	0	0	0
+firm	wide	plant	fixed	G296 G64	15	0	0	0
+firm	wide	plant	fixed	G296 G64	16	0	0	0
+firm	wide	plant	fixed	G296 G64	17	0	0	0
+firm	wide	plant	fixed	G296 G64	18	0	0	0
+firm	wide	plant	fixed	G296 G64	19	0	0	0
+firm	wide	plant	fixed	G296 G64	20	0	0	0
+firm	wide	plant	fixed	G296 G64	21	0	0	0
+firm	wide	plant	fixed	G296 G64	22	0	0	0
+firm	wide	plant	fixed	G296 G64	23	0	0	0
+firm	wide	plant	fixed	G296 G64	24	0	0	0
+firm	wide	plant	fixed	G296 G64	25	0	0	0
+firm	wide	plant	fixed	G296 G64	26	0	0	0
+firm	wide	plant	fixed	G296 G64	27	0	0	0
+firm	wide	plant	fixed	G296 G64	28	0	0	0
+firm	wide	plant	fixed	G296 G64	29	0	0	0
+firm	wide	plant	fixed	G296 G64	30	0	0	0
+firm	wide	plant	fixed	G296 G64	31	0	0	0
+firm	wide	plant	fixed	G296 G64	32	0	0	0
+firm	wide	plant	fixed	G296 G64	33	0	0	0
+firm	wide	plant	fixed	G296 G64	34	0	0	0
+firm	wide	plant	fixed	G296 G64	35	1	1	1
+firm	wide	plant	fixed	G296 G64	36	0	0	0
+firm	wide	plant	fixed	G296 G64	37	0	0	0
+firm	wide	plant	fixed	G296 G64	38	0	0	0
+firm	wide	plant	fixed	G296 G64	39	0	0	0
+firm	wide	plant	fixed	G296 G64	40	0	0	0
+firm	wide	plant	fixed	G296 G64	41	0	0	0
+firm	wide	plant	fixed	G296 G64	42	0	0	0
+firm	wide	plant	fixed	G296 G64	43	0	0	0
+firm	wide	plant	fixed	G296 G64	44	0	0	0
+firm	wide	plant	fixed	G296 G64	45	0	0	0
+firm	wide	plant	fixed	G296 G64	46	0	0	0

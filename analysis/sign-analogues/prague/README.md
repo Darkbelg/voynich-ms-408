@@ -1,0 +1,42 @@
+# A short and a full spelling on the same line
+
+23 December 2026. Can a resemblance to a medieval abbreviation help us find where a sign replaces several letters? **The most useful comparison is the same Latin word written two ways on one line.** The abbreviation, the joined letters before it and the final letter when written out all have visual parallels in MS 408. The way the endings alternate does not carry over to the passages tested.
+
+## Latin with Czech glosses, 1419
+
+[Havel and Krmíčková, *Paleografická čítanka*, pp. 38–39](https://digilib.phil.muni.cz/sites/default/files/pdf/131269.pdf#page=22) ([offline plate and transcription](originals/plates.pdf#page=22), [upright photograph](details/plate-11.png)). Sample 11 is Brno, Moravian Library, Mk 102, f51r, *Puncta* of Jakoubek of Stříbro. The [index, p. 15](https://digilib.phil.muni.cz/sites/default/files/pdf/131268.pdf#page=4) ([offline](originals/index.pdf#page=4)) and [description, p. 77](https://digilib.phil.muni.cz/sites/default/files/pdf/131270.pdf#page=5) ([offline](originals/citanka.pdf#page=5)) date this Gothic cursive to 1419. The editors identify abbreviations, frequent connections between letters and spiral final *s*. Notes 17–19 on p. 39 transcribe Czech words above lines 7 and 11. These establish Czech use. Neither the city of copying nor the date of the glosses follows from that. The work's author need not have written the page.
+
+I compared the openings of samples [3](details/plate-03.png), [8](details/plate-08.png) and [11](details/plate-11.png) with their facing transcriptions, selecting sample 11 for its short and long spellings. This was an informed search. I used lines 1–8 continuously. Parentheses below give the editors’ expansions of the Latin. Coordinates are upper-left pixels in the upright 662 × 532 photograph, the complete PDF image object 141 turned clockwise as on the printed page. To recover the unrotated pixel from upright (x,y), use (y,661−x).
+
+![The Latin page, including a line with both spellings](details/plate-11.png)
+
+| Where to look | What survives comparison |
+|---|---|
+| Line 8, *null(us)* x132–190 y175–204 and *sex(us)* x193–246 y173–203. Compare *fili(us)* at the right of line 2, x565–607 y51–78. | A little pocket on the left has a longer right edge trailing down and back left. This is the closest analogue to G75. The end of the tail is much fainter in the first example. The *x* of *sex(us)* spreads sideways before the mark. |
+| Line 1, x337–355 y33–54, start of *(con)(mun)ione*. | A similar low pocket and descent occur at the front. A separate bar extends over the following strokes. The editors supply a different expansion here. A contour alone cannot select one value. |
+| Line 8, full *nullus* x466–537 y170–198, followed by *status* x539–605 y177–201. | The two *l* shafts have separate feet and a high connection. The little return above the right shaft resembles G3, though close to ink from the line above. In the first *null(us)* at x164–179 the bridge is more like a simple arch. In full *nullus* two short strokes intervene before the double-lobed final *s*, which also ends *status*. The lower lobe sits left of the upper one as in G64. |
+| Line 3, *dei* x182–215 y72–94, and line 2, *Deo* x458–497 y48–74. | A similar pair of offset loops occurs in *d* followed closely by *e*. The small lower pocket is more angular. That makes even a real G64 likeness ambiguous between ordinary letters. |
+| Line 8, x132–190 y175–204. | The short linked strokes of *nu* lead into two tall stems. There is no low bowl turning back over the last two slants as in the two f37v groups. A zigzag alone is a poor match. |
+
+## Bohemian documentary check
+
+The [Czech National Archives, *Stížný list*, p. 1](https://test.nacr.cz/wp-content/uploads/2021/01/labyrint-1415-Stizny-list.pdf#page=1) ([offline](originals/nacr.pdf#page=1)) dates the Latin protest to Prague, 2 September 1415. This is a photograph of a facsimile of copy II, preserved in Edinburgh. The archive places its probable sealing at Lipnice. The document's dateline does not locate the copying desk.
+
+![Right-hand column of names](details/names.png)
+
+In the right column, [ten successive names and part of another](details/names.png), the recurrent little word I read as *de* between names has two lobes and a rightward extension. Compare x1597–1615 y442–458 and x1598–1616 y471–489 in page 1 photograph object 116 (2067 × 1433 pixels). Both follow what appears to be *Johannes*. The preceding final letter can itself resemble stacked lobes, e.g. x1587–1598 y478–489. The first pair is weaker than the *s* in *nullus*. Blur makes it hard to separate the rightward extension from the next letter. I would not use this facsimile to resolve pen lifts or to read the much smaller central prose.
+
+## Check against the ordinary Yale images
+
+The targets came from [earlier work](../../germanic/README.md#what-a-spelling-has-to-explain). I used the [definitions](../../dictionary/10-review/visual/reader-guide/definitions.tsv), [key](../../dictionary/10-review/visual/reader-guide/key.png), [variants](../../dictionary/10-review/visual/reader-guide/variants.png) and [current locations](../../dictionary/10-review/visual/symbols/current/locations.tsv). Run divisions follow the [book](../../dictionary/10-review/visual/symbols/current/words.tsv), including possible gaps. I expanded G13 to check its free slants.
+
+* [f103r](https://collections.library.yale.edu/download/tiff/1006254) ([Yale colour scan](../../../images/183_103r_1006254.tif)), row 4, inks 183004006–027, x542–1113 y381–454. Four high pairs have two separate feet. The high right eye is clear at 008 and 013, darker at 019 and wedge-like at 024. The first two runs have a low cup, then two offset lobes, then a descending pocket. The high pair in full *nullus* looks similar, but the two low strokes after it are different and the Latin final lobes **replace** the abbreviation together with the preceding *u*. Here G64 and G75 stand **side by side**, especially at 015–016, x780–834 y391–447. The last two runs still show a descending outline, though the cups and last pocket are less certain, especially at 026–027. Neither opening pair shows a clear exchange between the two Latin endings.
+* [f37v](https://collections.library.yale.edu/download/tiff/1006147) ([Yale colour scan](../../../images/074_37v_1006147.tif)), segment 18. At inks 74018007–010, x1014–1363 y1959–2034, each pair of lobes precedes a low pocket, two extra short slants and a bowl whose right edge sweeps up and left. The first lobes have a small trailing stroke. A long descent from above meets the second pocket. The top of the second return is flatter. Neither is the final *s* of the Latin example in position. The gap between runs is marked possible. The adjacent 011–013 extend to x1459 y2079 and include another lobed form against a descending pocket. Segment 18 ends at 013.
+
+The [earlier Cappelli comparison](../../cappelli/README.md#L98) already considered a context-dependent reading of G75 and [looked for an expanded partner](../../cappelli/README.md#L126). This page illustrates the missing evidence. Find the same preceding group with a short ending and a consistent longer one in equivalent contexts, then predict the exchange in fresh passages. One hand can supply parallels for several shapes without supplying a single Voynich reading. No new evidence here decides vowel omission (D3), Romance shorthand (D5), or the conditional slant pattern (D8).
+
+## Archive
+
+[Ledger](sources.tsv) gives original links and hashes. The three Brno chapters include all 28 published specimens with transcriptions and the complete index and descriptions. These are sample leaves, not full digital copies of the 28 source manuscripts. The Czech archive PDF includes both pages. The [Edinburgh thumbnail](originals/flickr.jpg) and [conservator photo](originals/conservator.jpg) were too small for the comparison. The Edinburgh LUNA record and university catalogue timed out. The university course file and the older CEU thesis link returned HTML instead of PDFs. Those responses are logged but supply no readings. The [Yale ledger](../../dictionary/10-review/corpus/sources.csv) records the source scans.
+
+To reproduce the details, use `pdfimages -j` on each PDF. Rotate images 003, 008 and 011 of the plates 90° clockwise. For the names, invert each CMYK channel of image 000 of nacr.pdf as specified by its PDF colour decoding, convert to RGB and crop (1520,260,1700,545). No sharpening or retracing.

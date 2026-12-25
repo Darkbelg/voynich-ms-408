@@ -1,0 +1,9 @@
+mode	section	hook_long	hook_short	other_long	other_short	correct	common	eligible	better	tied	worse	first_long	first_short	excluded
+index	plant_A	51	19	249	10	268	300	329	11	41	30	35	0	35
+index	plant_B	4	36	39	3	75	43	82	15	6	2	15	1	7
+index	pools	2	19	55	14	74	57	90	9	9	0	16	0	3
+index	stars	1	100	72	57	172	157	230	13	2	8	49	0	6
+trial	plant_A	50	19	241	9	260	291	319	11	41	30	35	0	33
+trial	plant_B	4	36	39	2	75	43	81	14	6	2	15	1	6
+trial	pools	2	20	55	14	75	57	91	10	8	0	16	0	3
+trial	stars	1	102	71	56	173	158	230	13	2	8	49	0	5

@@ -1,0 +1,853 @@
+mode	direction	area	caption	returns
+strict	add	ingredients	F005	
+strict	add	ingredients	F006	
+strict	add	ingredients	F009	
+strict	add	ingredients	F010	
+strict	add	ingredients	F011	
+strict	add	ingredients	F015	
+strict	add	ingredients	F016	
+strict	add	ingredients	F019	bare
+strict	add	ingredients	F022	
+strict	add	ingredients	F023	bare
+strict	add	ingredients	F026	
+strict	add	ingredients	F029	
+strict	add	ingredients	F032	
+strict	add	ingredients	F034	
+strict	add	ingredients	F035	
+strict	add	ingredients	F036	bare
+strict	add	ingredients	F038	
+strict	add	ingredients	F049	
+strict	add	ingredients	F052	
+strict	add	ingredients	F053	G63 bare
+strict	add	ingredients	F055	
+strict	add	ingredients	F056	
+strict	add	ingredients	F057	
+strict	add	ingredients	F058	
+strict	add	ingredients	F062	
+strict	add	ingredients	F063	
+strict	add	ingredients	F064	
+strict	add	ingredients	F066	
+strict	add	ingredients	F067	
+strict	add	ingredients	F068	
+strict	add	ingredients	F076	
+strict	add	ingredients	F069	bare
+strict	add	ingredients	F070	
+strict	add	ingredients	F073	
+strict	add	ingredients	F074	
+strict	add	ingredients	F075	
+strict	add	ingredients	F077	
+strict	add	ingredients	F080	
+strict	add	ingredients	F081	
+strict	add	ingredients	F082	
+strict	add	ingredients	F083	
+strict	add	ingredients	F084	
+strict	add	ingredients	F086	
+strict	add	ingredients	F087	bare
+strict	add	ingredients	F094	
+strict	add	ingredients	F095	
+strict	add	ingredients	F096	
+strict	add	ingredients	F097	bare
+strict	add	ingredients	F098	
+strict	add	ingredients	F100	
+strict	add	ingredients	F101	
+strict	add	ingredients	F102	
+strict	add	ingredients	F103	
+strict	add	ingredients	F104	
+strict	add	ingredients	F105	bare
+strict	add	ingredients	F106	
+strict	add	ingredients	F108	
+strict	add	ingredients	F109	
+strict	add	ingredients	F113	bare
+strict	add	ingredients	F115	
+strict	add	ingredients	F116	
+strict	add	ingredients	F117	bare
+strict	add	ingredients	F118	
+strict	add	ingredients	F119	
+strict	add	ingredients	F121	
+strict	add	ingredients	F122	
+strict	add	ingredients	F125	
+strict	add	ingredients	F131	
+strict	add	ingredients	F132	
+strict	add	ingredients	F133	
+strict	add	ingredients	F135	
+strict	add	ingredients	F136	
+strict	add	ingredients	F137	bare
+strict	add	ingredients	F138	
+strict	add	ingredients	F139	
+strict	add	ingredients	F140	
+strict	add	ingredients	F141	
+strict	add	ingredients	F142	
+strict	add	ingredients	F143	
+strict	add	ingredients	F173	
+strict	add	ingredients	F177	bare
+strict	add	ingredients	F178	
+strict	add	ingredients	F179	
+strict	add	ingredients	F186	
+strict	add	ingredients	F187	G87 bare
+strict	add	ingredients	F190	
+strict	add	ingredients	F191	
+strict	add	ingredients	F192	
+strict	add	ingredients	F193	
+strict	add	ingredients	F195	
+strict	add	ingredients	F201	
+strict	add	ingredients	F212	
+strict	add	ingredients	F214	
+strict	add	ingredients	F222	G13.2 bare
+strict	add	ingredients	F223	
+strict	add	ingredients	F224	
+strict	add	ingredients	F225	bare
+strict	add	ingredients	F231	
+strict	add	ingredients	F232	
+strict	add	ingredients	F234	bare
+strict	add	ingredients	F238	
+strict	add	stars	F005	G63 bare
+strict	add	stars	F006	bare
+strict	add	stars	F009	
+strict	add	stars	F010	
+strict	add	stars	F011	
+strict	add	stars	F015	
+strict	add	stars	F016	
+strict	add	stars	F019	G13.2 bare
+strict	add	stars	F022	
+strict	add	stars	F023	
+strict	add	stars	F026	
+strict	add	stars	F029	
+strict	add	stars	F032	
+strict	add	stars	F034	
+strict	add	stars	F035	
+strict	add	stars	F036	
+strict	add	stars	F038	
+strict	add	stars	F049	
+strict	add	stars	F052	
+strict	add	stars	F053	bare
+strict	add	stars	F055	
+strict	add	stars	F056	
+strict	add	stars	F057	
+strict	add	stars	F058	bare
+strict	add	stars	F062	
+strict	add	stars	F063	G13.1 bare
+strict	add	stars	F064	
+strict	add	stars	F066	
+strict	add	stars	F067	
+strict	add	stars	F068	
+strict	add	stars	F076	
+strict	add	stars	F069	
+strict	add	stars	F070	bare
+strict	add	stars	F073	G75 bare
+strict	add	stars	F074	
+strict	add	stars	F075	
+strict	add	stars	F077	
+strict	add	stars	F080	G63
+strict	add	stars	F081	
+strict	add	stars	F082	bare
+strict	add	stars	F083	bare
+strict	add	stars	F084	
+strict	add	stars	F086	
+strict	add	stars	F087	
+strict	add	stars	F094	
+strict	add	stars	F095	
+strict	add	stars	F096	
+strict	add	stars	F097	bare
+strict	add	stars	F098	
+strict	add	stars	F100	
+strict	add	stars	F101	bare
+strict	add	stars	F102	
+strict	add	stars	F103	
+strict	add	stars	F104	
+strict	add	stars	F105	bare
+strict	add	stars	F106	
+strict	add	stars	F108	
+strict	add	stars	F109	
+strict	add	stars	F113	
+strict	add	stars	F115	
+strict	add	stars	F116	
+strict	add	stars	F117	G13.2 G54 bare
+strict	add	stars	F118	
+strict	add	stars	F119	
+strict	add	stars	F121	
+strict	add	stars	F122	
+strict	add	stars	F125	
+strict	add	stars	F131	
+strict	add	stars	F132	bare
+strict	add	stars	F133	bare
+strict	add	stars	F135	
+strict	add	stars	F136	
+strict	add	stars	F137	bare
+strict	add	stars	F138	
+strict	add	stars	F139	
+strict	add	stars	F140	bare
+strict	add	stars	F141	
+strict	add	stars	F142	
+strict	add	stars	F143	
+strict	add	stars	F173	
+strict	add	stars	F177	bare
+strict	add	stars	F178	
+strict	add	stars	F179	
+strict	add	stars	F186	
+strict	add	stars	F187	G87 bare
+strict	add	stars	F190	
+strict	add	stars	F191	
+strict	add	stars	F192	
+strict	add	stars	F193	
+strict	add	stars	F195	
+strict	add	stars	F201	
+strict	add	stars	F212	
+strict	add	stars	F214	
+strict	add	stars	F222	
+strict	add	stars	F223	
+strict	add	stars	F224	
+strict	add	stars	F225	bare
+strict	add	stars	F231	
+strict	add	stars	F232	
+strict	add	stars	F234	bare
+strict	add	stars	F238	
+strict	add	either	F005	G63 bare
+strict	add	either	F006	bare
+strict	add	either	F009	
+strict	add	either	F010	
+strict	add	either	F011	
+strict	add	either	F015	
+strict	add	either	F016	
+strict	add	either	F019	G13.2 bare
+strict	add	either	F022	
+strict	add	either	F023	bare
+strict	add	either	F026	
+strict	add	either	F029	
+strict	add	either	F032	
+strict	add	either	F034	
+strict	add	either	F035	
+strict	add	either	F036	bare
+strict	add	either	F038	
+strict	add	either	F049	
+strict	add	either	F052	
+strict	add	either	F053	G63 bare
+strict	add	either	F055	
+strict	add	either	F056	
+strict	add	either	F057	
+strict	add	either	F058	bare
+strict	add	either	F062	
+strict	add	either	F063	G13.1 bare
+strict	add	either	F064	
+strict	add	either	F066	
+strict	add	either	F067	
+strict	add	either	F068	
+strict	add	either	F076	
+strict	add	either	F069	bare
+strict	add	either	F070	bare
+strict	add	either	F073	G75 bare
+strict	add	either	F074	
+strict	add	either	F075	
+strict	add	either	F077	
+strict	add	either	F080	G63
+strict	add	either	F081	
+strict	add	either	F082	bare
+strict	add	either	F083	bare
+strict	add	either	F084	
+strict	add	either	F086	
+strict	add	either	F087	bare
+strict	add	either	F094	
+strict	add	either	F095	
+strict	add	either	F096	
+strict	add	either	F097	bare
+strict	add	either	F098	
+strict	add	either	F100	
+strict	add	either	F101	bare
+strict	add	either	F102	
+strict	add	either	F103	
+strict	add	either	F104	
+strict	add	either	F105	bare
+strict	add	either	F106	
+strict	add	either	F108	
+strict	add	either	F109	
+strict	add	either	F113	bare
+strict	add	either	F115	
+strict	add	either	F116	
+strict	add	either	F117	G13.2 G54 bare
+strict	add	either	F118	
+strict	add	either	F119	
+strict	add	either	F121	
+strict	add	either	F122	
+strict	add	either	F125	
+strict	add	either	F131	
+strict	add	either	F132	bare
+strict	add	either	F133	bare
+strict	add	either	F135	
+strict	add	either	F136	
+strict	add	either	F137	bare
+strict	add	either	F138	
+strict	add	either	F139	
+strict	add	either	F140	bare
+strict	add	either	F141	
+strict	add	either	F142	
+strict	add	either	F143	
+strict	add	either	F173	
+strict	add	either	F177	bare
+strict	add	either	F178	
+strict	add	either	F179	
+strict	add	either	F186	
+strict	add	either	F187	G87 bare
+strict	add	either	F190	
+strict	add	either	F191	
+strict	add	either	F192	
+strict	add	either	F193	
+strict	add	either	F195	
+strict	add	either	F201	
+strict	add	either	F212	
+strict	add	either	F214	
+strict	add	either	F222	G13.2 bare
+strict	add	either	F223	
+strict	add	either	F224	
+strict	add	either	F225	bare
+strict	add	either	F231	
+strict	add	either	F232	
+strict	add	either	F234	bare
+strict	add	either	F238	
+strict	remove	ingredients	F005	bare
+strict	remove	ingredients	F015	
+strict	remove	ingredients	F032	
+strict	remove	ingredients	F055	
+strict	remove	ingredients	F057	
+strict	remove	ingredients	F062	
+strict	remove	ingredients	F064	
+strict	remove	ingredients	F068	
+strict	remove	ingredients	F076	
+strict	remove	ingredients	F070	G13.2 bare
+strict	remove	ingredients	F081	
+strict	remove	ingredients	F083	
+strict	remove	ingredients	F084	G13.2
+strict	remove	ingredients	F086	
+strict	remove	ingredients	F094	
+strict	remove	ingredients	F095	
+strict	remove	ingredients	F096	
+strict	remove	ingredients	F097	G13.2 G75
+strict	remove	ingredients	F098	
+strict	remove	ingredients	F100	G13.3 bare
+strict	remove	ingredients	F102	
+strict	remove	ingredients	F103	
+strict	remove	ingredients	F105	G57 G75 bare
+strict	remove	ingredients	F108	G87 bare
+strict	remove	ingredients	F109	
+strict	remove	ingredients	F116	
+strict	remove	ingredients	F118	bare
+strict	remove	ingredients	F119	
+strict	remove	ingredients	F122	
+strict	remove	ingredients	F136	
+strict	remove	ingredients	F137	G75
+strict	remove	ingredients	F138	
+strict	remove	ingredients	F139	
+strict	remove	ingredients	F190	
+strict	remove	ingredients	F191	
+strict	remove	ingredients	F193	
+strict	remove	ingredients	F223	
+strict	remove	ingredients	F224	
+strict	remove	ingredients	F232	
+strict	remove	ingredients	F234	G75 bare
+strict	remove	ingredients	F238	
+strict	remove	stars	F005	G13.2 G63 G75 bare
+strict	remove	stars	F015	
+strict	remove	stars	F032	
+strict	remove	stars	F055	
+strict	remove	stars	F057	
+strict	remove	stars	F062	
+strict	remove	stars	F064	
+strict	remove	stars	F068	G75 bare
+strict	remove	stars	F076	G75 bare
+strict	remove	stars	F070	G13.1 G13.2 G75
+strict	remove	stars	F081	bare
+strict	remove	stars	F083	G13.2 G13.3 G75
+strict	remove	stars	F084	G13.2
+strict	remove	stars	F086	
+strict	remove	stars	F094	
+strict	remove	stars	F095	G13.1
+strict	remove	stars	F096	
+strict	remove	stars	F097	G75 bare
+strict	remove	stars	F098	bare
+strict	remove	stars	F100	G13.2 G13.3 bare
+strict	remove	stars	F102	
+strict	remove	stars	F103	
+strict	remove	stars	F105	G13.1 G13.2 G13.2G9b G75 bare
+strict	remove	stars	F108	G87 bare
+strict	remove	stars	F109	
+strict	remove	stars	F116	
+strict	remove	stars	F118	bare
+strict	remove	stars	F119	
+strict	remove	stars	F122	
+strict	remove	stars	F136	
+strict	remove	stars	F137	G75
+strict	remove	stars	F138	
+strict	remove	stars	F139	
+strict	remove	stars	F190	
+strict	remove	stars	F191	
+strict	remove	stars	F193	bare
+strict	remove	stars	F223	
+strict	remove	stars	F224	
+strict	remove	stars	F232	
+strict	remove	stars	F234	G13.2 G13.3 G54 G75
+strict	remove	stars	F238	
+strict	remove	either	F005	G13.2 G63 G75 bare
+strict	remove	either	F015	
+strict	remove	either	F032	
+strict	remove	either	F055	
+strict	remove	either	F057	
+strict	remove	either	F062	
+strict	remove	either	F064	
+strict	remove	either	F068	G75 bare
+strict	remove	either	F076	G75 bare
+strict	remove	either	F070	G13.1 G13.2 G75 bare
+strict	remove	either	F081	bare
+strict	remove	either	F083	G13.2 G13.3 G75
+strict	remove	either	F084	G13.2
+strict	remove	either	F086	
+strict	remove	either	F094	
+strict	remove	either	F095	G13.1
+strict	remove	either	F096	
+strict	remove	either	F097	G13.2 G75 bare
+strict	remove	either	F098	bare
+strict	remove	either	F100	G13.2 G13.3 bare
+strict	remove	either	F102	
+strict	remove	either	F103	
+strict	remove	either	F105	G13.1 G13.2 G13.2G9b G57 G75 bare
+strict	remove	either	F108	G87 bare
+strict	remove	either	F109	
+strict	remove	either	F116	
+strict	remove	either	F118	bare
+strict	remove	either	F119	
+strict	remove	either	F122	
+strict	remove	either	F136	
+strict	remove	either	F137	G75
+strict	remove	either	F138	
+strict	remove	either	F139	
+strict	remove	either	F190	
+strict	remove	either	F191	
+strict	remove	either	F193	bare
+strict	remove	either	F223	
+strict	remove	either	F224	
+strict	remove	either	F232	
+strict	remove	either	F234	G13.2 G13.3 G54 G75 bare
+strict	remove	either	F238	
+pool	add	ingredients	F005	
+pool	add	ingredients	F006	
+pool	add	ingredients	F009	
+pool	add	ingredients	F010	
+pool	add	ingredients	F011	
+pool	add	ingredients	F015	
+pool	add	ingredients	F016	
+pool	add	ingredients	F019	bare
+pool	add	ingredients	F022	
+pool	add	ingredients	F023	bare
+pool	add	ingredients	F026	
+pool	add	ingredients	F029	
+pool	add	ingredients	F032	
+pool	add	ingredients	F034	
+pool	add	ingredients	F035	
+pool	add	ingredients	F036	bare
+pool	add	ingredients	F038	
+pool	add	ingredients	F049	
+pool	add	ingredients	F052	
+pool	add	ingredients	F053	G63 bare
+pool	add	ingredients	F055	
+pool	add	ingredients	F056	
+pool	add	ingredients	F057	
+pool	add	ingredients	F058	
+pool	add	ingredients	F062	
+pool	add	ingredients	F063	
+pool	add	ingredients	F064	
+pool	add	ingredients	F066	
+pool	add	ingredients	F067	
+pool	add	ingredients	F068	
+pool	add	ingredients	F076	
+pool	add	ingredients	F069	bare
+pool	add	ingredients	F070	bare
+pool	add	ingredients	F084	bare
+pool	add	ingredients	F073	G13.2 bare
+pool	add	ingredients	F074	
+pool	add	ingredients	F075	
+pool	add	ingredients	F077	
+pool	add	ingredients	F080	
+pool	add	ingredients	F081	
+pool	add	ingredients	F082	
+pool	add	ingredients	F083	bare
+pool	add	ingredients	F086	
+pool	add	ingredients	F087	G13.2 bare
+pool	add	ingredients	F094	
+pool	add	ingredients	F095	bare
+pool	add	ingredients	F096	
+pool	add	ingredients	F097	bare
+pool	add	ingredients	F098	
+pool	add	ingredients	F100	
+pool	add	ingredients	F101	
+pool	add	ingredients	F102	
+pool	add	ingredients	F103	
+pool	add	ingredients	F104	
+pool	add	ingredients	F105	bare
+pool	add	ingredients	F106	
+pool	add	ingredients	F108	
+pool	add	ingredients	F109	
+pool	add	ingredients	F113	bare
+pool	add	ingredients	F115	
+pool	add	ingredients	F116	
+pool	add	ingredients	F117	bare
+pool	add	ingredients	F118	
+pool	add	ingredients	F119	
+pool	add	ingredients	F121	
+pool	add	ingredients	F122	
+pool	add	ingredients	F125	
+pool	add	ingredients	F131	
+pool	add	ingredients	F132	
+pool	add	ingredients	F133	
+pool	add	ingredients	F135	
+pool	add	ingredients	F136	
+pool	add	ingredients	F137	bare
+pool	add	ingredients	F138	
+pool	add	ingredients	F139	
+pool	add	ingredients	F140	
+pool	add	ingredients	F141	
+pool	add	ingredients	F142	
+pool	add	ingredients	F143	
+pool	add	ingredients	F173	
+pool	add	ingredients	F177	G13.2 G75 bare
+pool	add	ingredients	F178	
+pool	add	ingredients	F179	
+pool	add	ingredients	F186	
+pool	add	ingredients	F187	G87 bare
+pool	add	ingredients	F190	
+pool	add	ingredients	F191	
+pool	add	ingredients	F192	
+pool	add	ingredients	F193	
+pool	add	ingredients	F195	
+pool	add	ingredients	F201	
+pool	add	ingredients	F212	
+pool	add	ingredients	F214	
+pool	add	ingredients	F222	G13.2 bare
+pool	add	ingredients	F223	
+pool	add	ingredients	F224	
+pool	add	ingredients	F225	bare
+pool	add	ingredients	F231	
+pool	add	ingredients	F232	
+pool	add	ingredients	F234	bare
+pool	add	ingredients	F238	
+pool	add	stars	F005	G63 bare
+pool	add	stars	F006	bare
+pool	add	stars	F009	
+pool	add	stars	F010	
+pool	add	stars	F011	
+pool	add	stars	F015	
+pool	add	stars	F016	
+pool	add	stars	F019	G13.2 G63 bare
+pool	add	stars	F022	
+pool	add	stars	F023	
+pool	add	stars	F026	
+pool	add	stars	F029	
+pool	add	stars	F032	
+pool	add	stars	F034	
+pool	add	stars	F035	
+pool	add	stars	F036	
+pool	add	stars	F038	
+pool	add	stars	F049	
+pool	add	stars	F052	
+pool	add	stars	F053	bare
+pool	add	stars	F055	
+pool	add	stars	F056	
+pool	add	stars	F057	
+pool	add	stars	F058	bare
+pool	add	stars	F062	
+pool	add	stars	F063	G13.1 G13.2 bare
+pool	add	stars	F064	
+pool	add	stars	F066	
+pool	add	stars	F067	
+pool	add	stars	F068	bare
+pool	add	stars	F076	bare
+pool	add	stars	F069	
+pool	add	stars	F070	G64 bare
+pool	add	stars	F084	G64 bare
+pool	add	stars	F073	G13.1 G13.2 G13.3 G75 bare
+pool	add	stars	F074	
+pool	add	stars	F075	
+pool	add	stars	F077	G64
+pool	add	stars	F080	G63
+pool	add	stars	F081	
+pool	add	stars	F082	bare
+pool	add	stars	F083	bare
+pool	add	stars	F086	bare
+pool	add	stars	F087	bare
+pool	add	stars	F094	
+pool	add	stars	F095	
+pool	add	stars	F096	
+pool	add	stars	F097	bare
+pool	add	stars	F098	
+pool	add	stars	F100	
+pool	add	stars	F101	bare
+pool	add	stars	F102	
+pool	add	stars	F103	
+pool	add	stars	F104	
+pool	add	stars	F105	bare
+pool	add	stars	F106	
+pool	add	stars	F108	
+pool	add	stars	F109	bare
+pool	add	stars	F113	
+pool	add	stars	F115	
+pool	add	stars	F116	
+pool	add	stars	F117	G13.2 G54 bare
+pool	add	stars	F118	
+pool	add	stars	F119	
+pool	add	stars	F121	
+pool	add	stars	F122	
+pool	add	stars	F125	
+pool	add	stars	F131	
+pool	add	stars	F132	bare
+pool	add	stars	F133	bare
+pool	add	stars	F135	
+pool	add	stars	F136	
+pool	add	stars	F137	bare
+pool	add	stars	F138	
+pool	add	stars	F139	
+pool	add	stars	F140	bare
+pool	add	stars	F141	
+pool	add	stars	F142	
+pool	add	stars	F143	
+pool	add	stars	F173	
+pool	add	stars	F177	bare
+pool	add	stars	F178	
+pool	add	stars	F179	
+pool	add	stars	F186	
+pool	add	stars	F187	G87 bare
+pool	add	stars	F190	
+pool	add	stars	F191	
+pool	add	stars	F192	
+pool	add	stars	F193	
+pool	add	stars	F195	
+pool	add	stars	F201	
+pool	add	stars	F212	
+pool	add	stars	F214	
+pool	add	stars	F222	
+pool	add	stars	F223	
+pool	add	stars	F224	
+pool	add	stars	F225	bare
+pool	add	stars	F231	
+pool	add	stars	F232	
+pool	add	stars	F234	bare
+pool	add	stars	F238	
+pool	add	either	F005	G63 bare
+pool	add	either	F006	bare
+pool	add	either	F009	
+pool	add	either	F010	
+pool	add	either	F011	
+pool	add	either	F015	
+pool	add	either	F016	
+pool	add	either	F019	G13.2 G63 bare
+pool	add	either	F022	
+pool	add	either	F023	bare
+pool	add	either	F026	
+pool	add	either	F029	
+pool	add	either	F032	
+pool	add	either	F034	
+pool	add	either	F035	
+pool	add	either	F036	bare
+pool	add	either	F038	
+pool	add	either	F049	
+pool	add	either	F052	
+pool	add	either	F053	G63 bare
+pool	add	either	F055	
+pool	add	either	F056	
+pool	add	either	F057	
+pool	add	either	F058	bare
+pool	add	either	F062	
+pool	add	either	F063	G13.1 G13.2 bare
+pool	add	either	F064	
+pool	add	either	F066	
+pool	add	either	F067	
+pool	add	either	F068	bare
+pool	add	either	F076	bare
+pool	add	either	F069	bare
+pool	add	either	F070	G64 bare
+pool	add	either	F084	G64 bare
+pool	add	either	F073	G13.1 G13.2 G13.3 G75 bare
+pool	add	either	F074	
+pool	add	either	F075	
+pool	add	either	F077	G64
+pool	add	either	F080	G63
+pool	add	either	F081	
+pool	add	either	F082	bare
+pool	add	either	F083	bare
+pool	add	either	F086	bare
+pool	add	either	F087	G13.2 bare
+pool	add	either	F094	
+pool	add	either	F095	bare
+pool	add	either	F096	
+pool	add	either	F097	bare
+pool	add	either	F098	
+pool	add	either	F100	
+pool	add	either	F101	bare
+pool	add	either	F102	
+pool	add	either	F103	
+pool	add	either	F104	
+pool	add	either	F105	bare
+pool	add	either	F106	
+pool	add	either	F108	
+pool	add	either	F109	bare
+pool	add	either	F113	bare
+pool	add	either	F115	
+pool	add	either	F116	
+pool	add	either	F117	G13.2 G54 bare
+pool	add	either	F118	
+pool	add	either	F119	
+pool	add	either	F121	
+pool	add	either	F122	
+pool	add	either	F125	
+pool	add	either	F131	
+pool	add	either	F132	bare
+pool	add	either	F133	bare
+pool	add	either	F135	
+pool	add	either	F136	
+pool	add	either	F137	bare
+pool	add	either	F138	
+pool	add	either	F139	
+pool	add	either	F140	bare
+pool	add	either	F141	
+pool	add	either	F142	
+pool	add	either	F143	
+pool	add	either	F173	
+pool	add	either	F177	G13.2 G75 bare
+pool	add	either	F178	
+pool	add	either	F179	
+pool	add	either	F186	
+pool	add	either	F187	G87 bare
+pool	add	either	F190	
+pool	add	either	F191	
+pool	add	either	F192	
+pool	add	either	F193	
+pool	add	either	F195	
+pool	add	either	F201	
+pool	add	either	F212	
+pool	add	either	F214	
+pool	add	either	F222	G13.2 bare
+pool	add	either	F223	
+pool	add	either	F224	
+pool	add	either	F225	bare
+pool	add	either	F231	
+pool	add	either	F232	
+pool	add	either	F234	bare
+pool	add	either	F238	
+pool	remove	ingredients	F005	G13.2 bare
+pool	remove	ingredients	F015	
+pool	remove	ingredients	F032	
+pool	remove	ingredients	F055	
+pool	remove	ingredients	F057	
+pool	remove	ingredients	F062	
+pool	remove	ingredients	F064	
+pool	remove	ingredients	F068	G13.2 bare
+pool	remove	ingredients	F076	G13.2 bare
+pool	remove	ingredients	F070	G13.2 G57 G75 G87 bare
+pool	remove	ingredients	F084	G13.2 G57 G75 G87 bare
+pool	remove	ingredients	F081	
+pool	remove	ingredients	F083	G13.2 G57 G75
+pool	remove	ingredients	F086	
+pool	remove	ingredients	F094	
+pool	remove	ingredients	F095	G75
+pool	remove	ingredients	F096	
+pool	remove	ingredients	F097	G13.2 G75
+pool	remove	ingredients	F098	
+pool	remove	ingredients	F100	G13.3 bare
+pool	remove	ingredients	F102	
+pool	remove	ingredients	F103	
+pool	remove	ingredients	F105	G57 G75 bare
+pool	remove	ingredients	F108	G87 bare
+pool	remove	ingredients	F109	
+pool	remove	ingredients	F116	
+pool	remove	ingredients	F118	bare
+pool	remove	ingredients	F119	
+pool	remove	ingredients	F122	
+pool	remove	ingredients	F136	
+pool	remove	ingredients	F137	G75
+pool	remove	ingredients	F138	
+pool	remove	ingredients	F139	
+pool	remove	ingredients	F190	
+pool	remove	ingredients	F191	
+pool	remove	ingredients	F193	
+pool	remove	ingredients	F223	
+pool	remove	ingredients	F224	
+pool	remove	ingredients	F232	
+pool	remove	ingredients	F234	G75 bare
+pool	remove	ingredients	F238	
+pool	remove	stars	F005	G13.2 G63 G75 bare
+pool	remove	stars	F015	
+pool	remove	stars	F032	
+pool	remove	stars	F055	
+pool	remove	stars	F057	
+pool	remove	stars	F062	
+pool	remove	stars	F064	
+pool	remove	stars	F068	G13.1 G13.2 G13.3 G75 bare
+pool	remove	stars	F076	G13.1 G13.2 G13.3 G75 bare
+pool	remove	stars	F070	G13.1 G13.2 G13.3 G54 G63 G75 G87 bare
+pool	remove	stars	F084	G13.1 G13.2 G13.3 G54 G63 G75 G87 bare
+pool	remove	stars	F081	bare
+pool	remove	stars	F083	G13.1 G13.2 G13.3 G5 G75 G87 bare
+pool	remove	stars	F086	G75
+pool	remove	stars	F094	
+pool	remove	stars	F095	G13.1
+pool	remove	stars	F096	
+pool	remove	stars	F097	G75 bare
+pool	remove	stars	F098	bare
+pool	remove	stars	F100	G13.2 G13.3 bare
+pool	remove	stars	F102	
+pool	remove	stars	F103	
+pool	remove	stars	F105	G13.1 G13.2 G75 bare
+pool	remove	stars	F108	G87 bare
+pool	remove	stars	F109	G75
+pool	remove	stars	F116	
+pool	remove	stars	F118	bare
+pool	remove	stars	F119	
+pool	remove	stars	F122	
+pool	remove	stars	F136	
+pool	remove	stars	F137	G75
+pool	remove	stars	F138	
+pool	remove	stars	F139	
+pool	remove	stars	F190	
+pool	remove	stars	F191	
+pool	remove	stars	F193	bare
+pool	remove	stars	F223	
+pool	remove	stars	F224	
+pool	remove	stars	F232	
+pool	remove	stars	F234	G13.2 G13.3 G54 G75
+pool	remove	stars	F238	
+pool	remove	either	F005	G13.2 G63 G75 bare
+pool	remove	either	F015	
+pool	remove	either	F032	
+pool	remove	either	F055	
+pool	remove	either	F057	
+pool	remove	either	F062	
+pool	remove	either	F064	
+pool	remove	either	F068	G13.1 G13.2 G13.3 G75 bare
+pool	remove	either	F076	G13.1 G13.2 G13.3 G75 bare
+pool	remove	either	F070	G13.1 G13.2 G13.3 G54 G57 G63 G75 G87 bare
+pool	remove	either	F084	G13.1 G13.2 G13.3 G54 G57 G63 G75 G87 bare
+pool	remove	either	F081	bare
+pool	remove	either	F083	G13.1 G13.2 G13.3 G5 G57 G75 G87 bare
+pool	remove	either	F086	G75
+pool	remove	either	F094	
+pool	remove	either	F095	G13.1 G75
+pool	remove	either	F096	
+pool	remove	either	F097	G13.2 G75 bare
+pool	remove	either	F098	bare
+pool	remove	either	F100	G13.2 G13.3 bare
+pool	remove	either	F102	
+pool	remove	either	F103	
+pool	remove	either	F105	G13.1 G13.2 G57 G75 bare
+pool	remove	either	F108	G87 bare
+pool	remove	either	F109	G75
+pool	remove	either	F116	
+pool	remove	either	F118	bare
+pool	remove	either	F119	
+pool	remove	either	F122	
+pool	remove	either	F136	
+pool	remove	either	F137	G75
+pool	remove	either	F138	
+pool	remove	either	F139	
+pool	remove	either	F190	
+pool	remove	either	F191	
+pool	remove	either	F193	bare
+pool	remove	either	F223	
+pool	remove	either	F224	
+pool	remove	either	F232	
+pool	remove	either	F234	G13.2 G13.3 G54 G75 bare
+pool	remove	either	F238	

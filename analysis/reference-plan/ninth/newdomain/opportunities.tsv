@@ -1,0 +1,64 @@
+id	status	home	source_length	expected_length	eligible_endings	same_length	words	lengths
+F004	uncertain	V01	5	7	0	0		
+F005	clear	V01	5	7	0	0		
+F008	uncertain	V02	6	8	0	0		
+F013	uncertain	V04	6	8	0	0		
+F015	clear	V04	9	11	0	0		
+F017	uncertain	V05	5	7	1	0	16200807	5
+F018	uncertain	V05	6	8	1	0	16200807	5
+F020	uncertain	V06	7	9	1	0	16201503	5
+F021	uncertain	V06	7	9	1	0	16201503	5
+F025	uncertain	V07	6	8	1	0	16201905	5
+F031	uncertain	V09	8	10	1	0	16203003	7
+F032	clear	V09	6	8	1	0	16203003	7
+F033	uncertain	V10	4	6	4	2	16203201 16203205 16203206 16203312	8 6 6 5
+F037	possible continuation	V11	9	11	0	0		
+F042	uncertain	V12	5	7	0	0		
+F055	clear	V15	9	11	0	0		
+F057	clear	V15	8	10	0	0		
+F062	clear	V17	5	7	0	0		
+F064	clear	V17	7	9	0	0		
+F068	clear	V19	5	7	0	0		
+F070	clear	V19	3	5	0	0		
+F076	clear	V19	5	7	0	0		
+F079	uncertain	V19	6	8	0	0		
+F081	clear	V20	5	7	0	0		
+F083	clear	V20	4	6	0	0		
+F084	clear	V20	3	5	0	0		
+F085	uncertain	V20	6	8	0	0		
+F086	clear	V20	6	8	0	0		
+F089	uncertain	V21	4	6	0	0		
+F091	uncertain	V21	3	5	0	0		
+F092	uncertain	V21	4	6	0	0		
+F094	clear	V22	7	9	0	0		
+F095	clear	V23	6	8	0	0		
+F096	clear	V23	6	8	0	0		
+F097	clear	V23	4	6	0	0		
+F098	clear	V23	6	8	0	0		
+F099	uncertain	V23	6	8	0	0		
+F100	clear	V23	4	6	0	0		
+F102	clear	V23	5	7	0	0		
+F103	clear	V24	8	10	0	0		
+F105	clear	V24	4	6	0	0		
+F108	clear	V24	5	7	0	0		
+F109	clear	V25	5	7	1	0	17602908	6
+F112	uncertain	V25	4	6	1	1	17602908	6
+F116	clear	V27	7	9	0	0		
+F118	clear	V27	6	8	0	0		
+F119	clear	V27	10	12	0	0		
+F122	clear	V27	5	7	0	0		
+F127	uncertain	V28	5	7	0	0		
+F134	uncertain	V29	5	7	0	0		
+F136	clear	V29	7	9	0	0		
+F137	clear	V29	5	7	0	0		
+F138	clear	V29	4	6	0	0		
+F139	clear	V29	5	7	0	0		
+F216	uncertain	V42	4	6	0	0		
+F219	uncertain	V42	5	7	0	0		
+F223	clear	V42	8	10	0	0		
+F224	clear	V42	5	7	0	0		
+F234	clear	V44	6	8	0	0		
+F235	uncertain	V44	6	8	0	0		
+F236	uncertain	V44	5	7	0	0		
+F237	uncertain	V44	5	7	0	0		
+F238	clear	V44	7	9	0	0		

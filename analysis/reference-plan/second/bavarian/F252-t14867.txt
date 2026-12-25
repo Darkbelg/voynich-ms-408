@@ -1,0 +1,14 @@
+  <token id="t14867" trans="ephie\-">
+    <tok_dipl id="t14867_d1" trans="ephie\-" utf="ephiē"/>
+    <tok_anno id="t14867_m1" trans="ephie\-" utf="ephiē" ascii="ephien">
+      <annoType tag="auto"/>
+    </tok_anno>
+  </token>
+  <token id="t14868" trans="dm\-">
+    <tok_dipl id="t14868_d1" trans="dm\-" utf="dm̄"/>
+    <tok_anno id="t14868_m1" trans="dm\-" utf="dm̄" ascii="dem">
+      <annoType tag="auto"/>
+      <punc tag="(,)"/>
+      <cora-flag name="punc"/>
+    </tok_anno>
+  </token>

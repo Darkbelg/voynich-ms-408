@@ -1,0 +1,79 @@
+mode	tail	all	break	initial	inside	label	last	ring	turned
+index	-	319	5	49	190	4	42	20	9
+index	G75	21	1	1	6	2	10	0	1
+index	G87 G799	5	0	0	1	0	4	0	0
+index	G57 G63	5	0	3	1	1	0	0	0
+index	G57 G799	4	0	0	0	0	3	1	0
+index	G57 G54	3	0	0	1	0	2	0	0
+index	G87 G64 G75	2	0	0	2	0	0	0	0
+index	G87 G63	2	0	0	1	0	1	0	0
+index	G13.2	2	0	1	0	0	1	0	0
+index	G87 G54	2	0	0	0	1	0	0	1
+index	G2 G296 G64 G75	2	0	1	1	0	0	0	0
+index	G87 G64 G7	1	0	0	1	0	0	0	0
+index	G64 G75	1	0	0	0	0	1	0	0
+index	G57 G8 G799	1	0	0	0	0	1	0	0
+index	G8 G87	1	0	0	1	0	0	0	0
+index	G87	1	0	0	0	0	0	1	0
+index	G64	1	0	0	0	0	1	0	0
+index	G57 G54 G75	1	0	0	0	0	0	1	0
+index	G57 G64 G75	1	0	1	0	0	0	0	0
+index	G2 G296 G75	1	0	1	0	0	0	0	0
+index	G2 G64 G57 G63	1	0	1	0	0	0	0	0
+index	G57 G54 G87 G6 G75	1	0	0	0	1	0	0	0
+index	G5 G296 G75	1	0	0	0	0	1	0	0
+index	G57 G63 G75	1	0	0	0	1	0	0	0
+index	G75 G64 G75	1	0	0	0	0	1	0	0
+index	G87 G54 G63 G75	1	0	0	0	1	0	0	0
+index	G296 G296 G64 G75	1	0	1	0	0	0	0	0
+index	G57 G54 G64 G75	1	0	0	0	0	0	0	1
+index	G2 G64 G75	1	0	0	0	0	0	0	1
+index	G5 G296 G87 G75	1	0	1	0	0	0	0	0
+index	G87 G54 G799	1	0	0	0	0	1	0	0
+index	G57 G63 G64 G57 G63	1	0	0	0	1	0	0	0
+index	G57 G8 G63 G63	1	0	0	0	0	1	0	0
+index	G57 G54 G57	1	0	0	0	0	1	0	0
+index	G13.3	1	0	0	1	0	0	0	0
+index	G87 G57 G54	1	0	1	0	0	0	0	0
+index	G3 G2 G296 G3 G75	1	0	1	0	0	0	0	0
+index	G64 G75 G63	1	0	0	0	0	1	0	0
+index	G57 G8 G54	1	0	0	1	0	0	0	0
+trial	-	315	4	47	190	4	42	19	9
+trial	G75	21	1	1	6	2	10	0	1
+trial	G87 G799	5	0	0	1	0	4	0	0
+trial	G57 G63	4	0	3	0	1	0	0	0
+trial	G57 G799	4	0	0	0	0	3	1	0
+trial	G57 G54	3	0	0	1	0	2	0	0
+trial	G87 G64 G75	2	0	0	2	0	0	0	0
+trial	G87 G63	2	0	0	1	0	1	0	0
+trial	G13.2	2	0	1	0	0	1	0	0
+trial	G87 G54	2	0	0	0	1	0	0	1
+trial	G2 G296 G64 G75	2	0	1	1	0	0	0	0
+trial	G87 G64 G7	1	0	0	1	0	0	0	0
+trial	G64 G75	1	0	0	0	0	1	0	0
+trial	G57 G8 G799	1	0	0	0	0	1	0	0
+trial	G8 G87	1	0	0	1	0	0	0	0
+trial	G87	1	0	0	0	0	0	1	0
+trial	G64	1	0	0	0	0	1	0	0
+trial	G57 G54 G75	1	0	0	0	0	0	1	0
+trial	G57 G64 G75	1	0	1	0	0	0	0	0
+trial	G2 G296 G75	1	0	1	0	0	0	0	0
+trial	G2 G64 G57 G63	1	0	1	0	0	0	0	0
+trial	G57 G54 G87 G6 G75	1	0	0	0	1	0	0	0
+trial	G5 G296 G75	1	0	0	0	0	1	0	0
+trial	G57 G63 G75	1	0	0	0	1	0	0	0
+trial	G75 G64 G75	1	0	0	0	0	1	0	0
+trial	G87 G54 G63 G75	1	0	0	0	1	0	0	0
+trial	G296 G296 G64 G75	1	0	1	0	0	0	0	0
+trial	G57 G54 G64 G75	1	0	0	0	0	0	0	1
+trial	G2 G64 G75	1	0	0	0	0	0	0	1
+trial	G5 G296 G87 G75	1	0	1	0	0	0	0	0
+trial	G87 G54 G799	1	0	0	0	0	1	0	0
+trial	G57 G63 G64 G57 G63	1	0	0	0	1	0	0	0
+trial	G57 G8 G63 G63	1	0	0	0	0	1	0	0
+trial	G57 G54 G57	1	0	0	0	0	1	0	0
+trial	G13.3	1	0	0	1	0	0	0	0
+trial	G87 G57 G54	1	0	1	0	0	0	0	0
+trial	G3 G2 G296 G3 G75	1	0	1	0	0	0	0	0
+trial	G64 G75 G63	1	0	0	0	0	1	0	0
+trial	G57 G8 G54	1	0	0	1	0	0	0	0

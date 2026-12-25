@@ -1,0 +1,11 @@
+mode	form	n	correct	positions	peak	at_peak	all	other_openings
+index	book	4	4	8 10 12 14	4	1	24	- / - / 8 16 / 6
+index	book	5	5	5 8 10 12 14	5	1	120	- / - / - / 8 16 / 6
+trial	book	4	3	10 12 14	3	1	24	- / - / 8 16 / 6
+trial	book	5	3	10 12 14	3	4	120	- / - / - / 8 16 / 6
+index	broad	4	4	8 10 12 14	4	1	24	- / - / 8 16 / 6
+index	broad	5	5	5 8 10 12 14	5	1	120	- / - / - / 8 16 / 6
+index	expanded	4	4	8 10 12 14	4	1	24	- / - / 8 16 / 6
+index	expanded	5	5	5 8 10 12 14	5	1	120	8 13 / - / - / 8 16 / 6
+index	edge	4	4	8 10 12 14	4	2	24	12 14 / 8 9 12 13 14 18 / 8 9 15 16 18 / 6 8 13 18
+index	edge	5	5	5 8 10 12 14	5	2	120	- / 12 14 / 8 9 12 13 14 18 / 8 9 15 16 18 / 6 8 13 18

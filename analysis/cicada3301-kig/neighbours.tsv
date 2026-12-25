@@ -1,0 +1,33 @@
+sample	side	tested	eligible	top_one	top_five	fixed_choices	hits
+Konrad_10	left	even	91	24	52	in / an / mit / von / zuo	24 14 5 7 2
+Konrad_10	left	odd	86	36	55	in / an / von / auz / mit	36 6 6 1 6
+Konrad_10	right	even	98	7	28	magen / leib / menschen / kraut / feur	7 13 4 4 0
+Konrad_10	right	odd	95	13	40	leib / magen / kraut / menschen / andern	13 15 5 6 1
+Konrad_whole	left	even	106	32	63	in / an / von / mit / ist	32 14 8 6 3
+Konrad_whole	left	odd	98	41	62	in / an / von / auz / mit	41 7 7 1 6
+Konrad_whole	right	even	106	7	31	magen / leib / menschen / kraut / feur	7 14 4 6 0
+Konrad_whole	right	odd	98	14	41	leib / magen / kraut / menschen / andern	14 15 5 6 1
+plants_index	left	even	173	12	26	G2 G87 G54 / G64 G13.2 / G2 G87 G63 / G1 G87 G3 G87 G54 / G2 G75	12 5 4 2 3
+plants_index	left	odd	189	14	30	G2 G87 G54 / G64 G13.2 / G2 G87 G63 / G4 G87 / G5 G87 G54	14 7 6 0 3
+plants_index	right	even	160	4	19	G4 G75 / G64 G13.2 / G4 G87 G63 / G64 G13.1 / G2 G4 G75	4 5 4 3 3
+plants_index	right	odd	156	1	24	G1 G87 G3 G2 G75 / G64 G13.2 / G4 G75 / G4 G87 G54 / G4 G87 G63	1 7 10 2 4
+plants_index_A	left	even	151	12	25	G2 G87 G54 / G64 G13.2 / G2 G87 G63 / G1 G87 G3 G87 G54 / G2 G75	12 5 4 2 2
+plants_index_A	left	odd	165	14	30	G2 G87 G54 / G64 G13.2 / G2 G87 G63 / G4 G87 / G5 G87 G54	14 7 6 0 3
+plants_index_A	right	even	137	4	19	G4 G75 / G64 G13.2 / G4 G87 G63 / G64 G13.1 / G2 G4 G75	4 5 4 3 3
+plants_index_A	right	odd	129	1	24	G1 G87 G3 G2 G75 / G64 G13.2 / G4 G75 / G4 G87 G54 / G4 G87 G63	1 7 10 2 4
+plants_index_B	left	even	22	0	0	G3 G2 G87 / G1 G87 G3 G296 G64 G75 / G2 G296 G3 G75 / G2 G296 G75 / G2 G87 G64 G75	0 0 0 0 0
+plants_index_B	left	odd	24	0	0	G2 G296 G64 G75 / G1 G87 G3 G296 G87 G54 / G2 G296 G4 G75 / G2 G296 G7 G57 G54 / G2 G4 G75	0 0 0 0 0
+plants_index_B	right	even	23	1	2	G2 G296 G64 G75 / G57 G63 / G1 G87 G3 G296 G296 G75 / G1 G87 G3 G296 G64 G75 / G2 G296 G296 G87	1 0 0 1 0
+plants_index_B	right	odd	27	1	3	G1 G87 G3 G296 G64 G75 / G1 G87 G3 G75 / G2 G296 G3 G75 / G2 G296 G64 G75 / G2 G296 G75	1 0 0 2 0
+plants_trial	left	even	168	12	25	G2 G87 G54 / G2 G87 G63 / G64 G13.2 / G1 G87 G3 G87 G54 / G2 G75	12 3 5 2 3
+plants_trial	left	odd	184	14	25	G2 G87 G54 / G64 G13.2 / G5 G87 G54 / G87 G3 G87 G54 / G1 G87 G3 G2 G75	14 5 3 1 2
+plants_trial	right	even	156	4	18	G4 G75 / G64 G13.2 / G4 G87 G63 / G2 G4 G75 / G2 G87 G63	4 5 4 3 2
+plants_trial	right	odd	151	0	21	G1 G87 G3 G2 G75 / G64 G13.2 / G4 G75 / G4 G87 G54 / G4 G87 G63	0 5 10 2 4
+plants_trial_A	left	even	146	12	24	G2 G87 G54 / G2 G87 G63 / G64 G13.2 / G1 G87 G3 G87 G54 / G2 G75	12 3 5 2 2
+plants_trial_A	left	odd	160	14	25	G2 G87 G54 / G64 G13.2 / G5 G87 G54 / G87 G3 G87 G54 / G1 G87 G3 G2 G75	14 5 3 1 2
+plants_trial_A	right	even	134	4	18	G4 G75 / G64 G13.2 / G4 G87 G63 / G2 G4 G75 / G63	4 5 4 3 2
+plants_trial_A	right	odd	124	0	21	G1 G87 G3 G2 G75 / G64 G13.2 / G4 G75 / G4 G87 G54 / G4 G87 G63	0 5 10 2 4
+plants_trial_B	left	even	22	0	0	G1 G87 G3 G2 G87 / G1 G87 G3 G296 G64 G75 / G2 G296 G3 G75 / G2 G296 G75 / G2 G87 G64 G75	0 0 0 0 0
+plants_trial_B	left	odd	24	0	0	G2 G296 G64 G75 / G1 G87 G3 G296 G87 G54 / G2 G296 G4 G75 / G2 G296 G7 G57 G54 / G2 G4 G75	0 0 0 0 0
+plants_trial_B	right	even	22	1	2	G2 G296 G64 G75 / G57 G63 / G1 G87 G3 G296 G296 G75 / G1 G87 G3 G296 G64 G75 / G2 G296 G296 G87	1 0 0 1 0
+plants_trial_B	right	odd	27	1	3	G1 G87 G3 G296 G64 G75 / G1 G87 G3 G75 / G2 G296 G64 G75 / G2 G296 G75 / G2 G64 G75	1 0 2 0 0

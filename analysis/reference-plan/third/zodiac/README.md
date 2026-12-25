@@ -1,0 +1,37 @@
+# Do neighbouring zodiac inscriptions recur together in a passage?
+
+24 December 2026 · [Exact locations](bull.tsv) · [Counts](opportunity.tsv) · [Compared pairs which recur close together](close.tsv) · [Manuscript questions](../../../section-questions/zodiac.md)
+
+A reader citing two successive positions might quote their inscriptions together. If the order on a wheel matters, adjacent inscriptions should recur close together more often than other pairs on the same ring. If similar openings or ordinary phrasing drive the matches, other pairs should do as well. This tests one possible use of the wheels. Days and degrees could both be cited this way. An isolated match cannot choose between them.
+
+## The pale bull and the plant on f95v
+
+The best candidate appeared while looking across all the wheels. Follow the [pale bull's inner circle](../../../grounding/zodiac130/index.html#p1-1) clockwise from the top. Compare the right ends of rows 3 and 4 on the plant page. These are **book assignments**, pending separate review of the photographs.
+
+| Position on f71v | Passage on f95v | What the index preserves |
+|---|---|---|
+| 1 · 130027001–007 | 171003028–034, x2136–2366 y639–723 | Seven positions through the end of row 3. A possible division after four. |
+| 2 · 130028001–005 | 171004030–034, x2058–2301 y702–772 | Five positions including the two-slant return. A possible division after four. An extra hook, 171004035, follows another possible gap. |
+| 3 · 130029001–007 | 171005013–019, x1235–1502 y782–850 | Only the first four match. The fifth differs. The first four already occur earlier on row 3 at 171003011–014. |
+
+[f71v at Yale](https://collections.library.yale.edu/download/tiff/1006203) · [Local spread](../../../../images/130_71v_and_72r_1006203.tif) · [f95v at Yale](https://collections.library.yale.edu/download/tiff/1006242) · [Local plant](../../../../images/171_95v_part_1006242.tif) · [URLs, dates, source institution and checksums](../../../dictionary/10-review/corpus/sources.csv)
+
+The first inscription has only one match in the sampled horizontal writing when variants and the two outside run boundaries count. The second has three. Of all same-ring pairs that recur close together by this rule, this pair gives the smallest product of individual counts. **This ranking was chosen after the search.** The third comparison is a follow-up on the same page. Its failure weakens a running list. The [dark ram](https://collections.library.yale.edu/download/tiff/1006201) ([offline](../../../../images/128_70v_part_1006201.tif), 128020001–005) also has that second inscription at inner position 2. A reference specific to Taurus is hard to defend.
+
+The two captions begin with the same four groups. With matching named variants that [opening](prefix.tsv) occurs 205 times at an indexed run start, including [31 combinations on consecutive rows](prefixes-linked.tsv). Three such combinations have at most three positions left in both writing segments. Scans 108, 116 and 171 supply one each. Several segments can occupy one line. This allows a local tendency to repeat an opening with changing endings.
+
+## Comparison with other pairs
+
+Of 140 adjacent pairs meeting the length and completeness rules, only 30 have both inscriptions available somewhere in horizontal writing under the detailed, bounded test. **Five of those 30** recur on the same or consecutive rows, against **23 of 133** for non-neighbours. With possible gaps rejected at the two outside edges of each match, the counts fall to **0/18** and **8/82**. The first comparison does little to distinguish neighbouring positions. The stricter comparison loses the pale bull example. No independent calendar value follows.
+
+## The original f58r lead
+
+[Z9 and Z10](../../../grounding/zodiac-ending/README.md) already connect the red bull's outer position 5 and Gemini middle 15 with f58r row 10. Gemini middle 14 also occurs at red bull outer 2. Both wheel comparisons were [already indexed](../../../grounding/zodiac130/README.md#are-the-labels-unique). I looked for the neighbours of the known f58r passage. On [f58r](https://collections.library.yale.edu/download/tiff/1006188) ([local](../../../../images/115_58r_1006188.tif)), 115011008–013 on row 11 repeats the six broad groups of middle 14, **after** the proposed match to 15. The order reverses. This starts inside a longer run after 115011007, and the tall forms on rows 10 and 11 differ from those indexed on the wheels. [All three sequences shared by these two wheels](shared.tsv) give just three location hits in this sample altogether. The third shared sequence, red bull inner 3 and Gemini middle 4, has none. The six-position one also occurs on Pisces and in [f76r](https://collections.library.yale.edu/download/tiff/1006210) ([local](../../../../images/137_76r_1006210.tif), 137033037–042). The f58r resemblance remains inconclusive.
+
+## Reproduction and limits
+
+Run `python3 -B analysis/reference-plan/third/zodiac/check.py` from the repository root. [Code](check.py) uses the [book collector](../../../handmer/book.py) to compare the live inventory against [current tables](../../../dictionary/10-review/visual/symbols/current/), retain split parts and count joined locations once. No alternative transcription supplies a sign value. G13 stays whole. The pooled search ignores named variants, slant counts and return variants. Detailed matching restores all three, leaving contact and spacing for visual assessment. Unknown runs stop a match. The bounded rule starts and ends at indexed run edges, including possible divisions. Internal gaps are recorded, even clear gaps. Firm refers to the two outside edges alone.
+
+The [earlier list](../../../grounding/lunar-actions/label_test.md) supplies **location IDs only**. The [scan 130 map](../../../grounding/zodiac130/spaces.tsv) records intervals. Elsewhere the ring breaks use the earlier segment order and [layout](../../../grounding/centres/layout.md), approximating clockwise order without assuming a day 1. Closed rings wrap. Top arcs do not. Of [300 slots](labels.tsv) including the Gemini blank, 228 have comparable writing under the current rules. The earlier 230 included runs 13001602 and 13215601, now outside the comparable set. Compare pairs of distinct pooled inscriptions each at least five positions long on the same ring. Find [horizontal matches](matches.tsv) within a segment on 2,971 scan and row combinations with comparable writing on scans 4–178 excluding 127–134. This leaves the f102 and late starred tests untouched. A pair may recur in either order. The matches cannot overlap, but its two members may occupy different segments of the same or adjacent rows on one scan, even across panels. Repeated captions give dependent comparisons. These are descriptive controls.
+
+The [earlier plant search](../../../grounding/zodiac130/outside.py) confined its whole-run comparison to scans 4–113. The [session audit](../../../session-audit/context.md#L33) explains why repeated labels leave their function open. Bouchard's [study 110](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-14-degres-et-astres/RAPPORT.md) ([offline repository archive](../../../bouchard-overlap/source.tar.gz), [member and checksum](../../../bouchard-overlap/sources.csv#L5635)) used transcriptions for a different bull and Gemini comparison. No claim of priority is intended.

@@ -1,0 +1,17 @@
+mode	within_scan	omit	observed	mean	maximum	at_least_observed	permutations
+base	0	none	2	0.5	3	60	720
+base	0	F212	1	0.3333	2	216	720
+base	0	F094	1	0.3333	2	216	720
+base	0	F212 F094	0	0.1667	1	720	720
+base	1	none	2	1.3333	2	4	12
+base	1	F212	1	1.0	1	12	12
+base	1	F094	1	0.3333	1	4	12
+base	1	F212 F094	0	0.0	0	12	12
+detail	0	none	2	0.5	3	60	720
+detail	0	F212	1	0.3333	2	216	720
+detail	0	F094	1	0.3333	2	216	720
+detail	0	F212 F094	0	0.1667	1	720	720
+detail	1	none	2	1.3333	2	4	12
+detail	1	F212	1	1.0	1	12	12
+detail	1	F094	1	0.3333	1	4	12
+detail	1	F212 F094	0	0.0	0	12	12

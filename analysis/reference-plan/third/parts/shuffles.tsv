@@ -1,0 +1,13 @@
+sample	reader	minimum	style	observed	geq	trials	distribution
+clear	agreed	3	group	0	1999	1999	{0: 1999}
+clear	agreed	2	group	0	1999	1999	{0: 1999}
+clear	first	3	group	1	988	1999	{0: 1011, 1: 988}
+clear	first	2	group	1	988	1999	{0: 1011, 1: 988}
+clear	second	3	group	0	1999	1999	{0: 1999}
+clear	second	2	group	0	1999	1999	{0: 1999}
+inclusive	agreed	3	group	0	1999	1999	{0: 1999}
+inclusive	agreed	3	tags	0	1999	1999	{0: 1999}
+inclusive	agreed	3	cuts	0	1999	1999	{0: 1999}
+inclusive	agreed	2	group	0	1999	1999	{0: 1999}
+inclusive	agreed	2	tags	0	1999	1999	{0: 1999}
+inclusive	agreed	2	cuts	0	1999	1999	{0: 1999}

@@ -1,0 +1,97 @@
+mode	within_scan	omit	metric	observed	mean	maximum	at_least_observed	permutations
+base	0	none	total	57	51.8333	62	49	720
+base	0	none	7	5	3.1667	6	84	720
+base	0	none	8	2	1.6667	5	388	720
+base	0	none	9	2	1.0	4	174	720
+base	0	none	10	1	0.1667	1	120	720
+base	0	none	11	1	0.1667	1	120	720
+base	0	F212	total	46	44.5	51	271	720
+base	0	F212	7	4	2.6667	5	156	720
+base	0	F212	8	1	1.3333	4	582	720
+base	0	F212	9	1	0.8333	3	468	720
+base	0	F212	10	0	0.0	0	720	720
+base	0	F212	11	0	0.0	0	720	720
+base	0	F094	total	48	45.0	53	123	720
+base	0	F094	7	4	2.6667	5	154	720
+base	0	F094	8	1	1.5	4	612	720
+base	0	F094	9	1	0.8333	3	468	720
+base	0	F094	10	1	0.1667	1	120	720
+base	0	F094	11	1	0.1667	1	120	720
+base	0	F212 F094	total	37	37.6667	42	496	720
+base	0	F212 F094	7	3	2.1667	4	270	720
+base	0	F212 F094	8	0	1.1667	3	720	720
+base	0	F212 F094	9	0	0.6667	2	720	720
+base	0	F212 F094	10	0	0.0	0	720	720
+base	0	F212 F094	11	0	0.0	0	720	720
+base	1	none	total	57	52.3333	57	1	12
+base	1	none	7	5	3.3333	5	4	12
+base	1	none	8	2	1.3333	2	4	12
+base	1	none	9	2	1.3333	2	4	12
+base	1	none	10	1	0.3333	1	4	12
+base	1	none	11	1	0.3333	1	4	12
+base	1	F212	total	46	44.6667	47	3	12
+base	1	F212	7	4	3.0	5	4	12
+base	1	F212	8	1	1.0	1	12	12
+base	1	F212	9	1	1.0	1	12	12
+base	1	F212	10	0	0.0	0	12	12
+base	1	F212	11	0	0.0	0	12	12
+base	1	F094	total	48	43.3333	48	1	12
+base	1	F094	7	4	2.3333	4	4	12
+base	1	F094	8	1	0.3333	1	4	12
+base	1	F094	9	1	0.3333	1	4	12
+base	1	F094	10	1	0.3333	1	4	12
+base	1	F094	11	1	0.3333	1	4	12
+base	1	F212 F094	total	37	35.6667	38	3	12
+base	1	F212 F094	7	3	2.0	4	4	12
+base	1	F212 F094	8	0	0.0	0	12	12
+base	1	F212 F094	9	0	0.0	0	12	12
+base	1	F212 F094	10	0	0.0	0	12	12
+base	1	F212 F094	11	0	0.0	0	12	12
+detail	0	none	total	54	49.8333	61	94	720
+detail	0	none	7	4	2.6667	5	154	720
+detail	0	none	8	2	1.3333	5	292	720
+detail	0	none	9	1	0.6667	3	390	720
+detail	0	none	10	1	0.1667	1	120	720
+detail	0	none	11	1	0.1667	1	120	720
+detail	0	F212	total	43	43.0	50	392	720
+detail	0	F212	7	3	2.3333	4	312	720
+detail	0	F212	8	1	1.1667	4	528	720
+detail	0	F212	9	0	0.5	2	720	720
+detail	0	F212	10	0	0.0	0	720	720
+detail	0	F212	11	0	0.0	0	720	720
+detail	0	F094	total	46	43.1667	53	158	720
+detail	0	F094	7	3	2.1667	4	270	720
+detail	0	F094	8	1	1.1667	4	536	720
+detail	0	F094	9	1	0.6667	3	390	720
+detail	0	F094	10	1	0.1667	1	120	720
+detail	0	F094	11	1	0.1667	1	120	720
+detail	0	F212 F094	total	35	36.3333	42	536	720
+detail	0	F212 F094	7	2	1.8333	3	492	720
+detail	0	F212 F094	8	0	1.0	3	720	720
+detail	0	F212 F094	9	0	0.5	2	720	720
+detail	0	F212 F094	10	0	0.0	0	720	720
+detail	0	F212 F094	11	0	0.0	0	720	720
+detail	1	none	total	54	50.3333	54	2	12
+detail	1	none	7	4	2.8333	4	4	12
+detail	1	none	8	2	1.3333	2	4	12
+detail	1	none	9	1	0.3333	1	4	12
+detail	1	none	10	1	0.3333	1	4	12
+detail	1	none	11	1	0.3333	1	4	12
+detail	1	F212	total	43	42.6667	44	6	12
+detail	1	F212	7	3	2.5	4	6	12
+detail	1	F212	8	1	1.0	1	12	12
+detail	1	F212	9	0	0.0	0	12	12
+detail	1	F212	10	0	0.0	0	12	12
+detail	1	F212	11	0	0.0	0	12	12
+detail	1	F094	total	46	42.3333	46	2	12
+detail	1	F094	7	3	1.8333	3	4	12
+detail	1	F094	8	1	0.3333	1	4	12
+detail	1	F094	9	1	0.3333	1	4	12
+detail	1	F094	10	1	0.3333	1	4	12
+detail	1	F094	11	1	0.3333	1	4	12
+detail	1	F212 F094	total	35	34.6667	36	6	12
+detail	1	F212 F094	7	2	1.5	3	6	12
+detail	1	F212 F094	8	0	0.0	0	12	12
+detail	1	F212 F094	9	0	0.0	0	12	12
+detail	1	F212 F094	10	0	0.0	0	12	12
+detail	1	F212 F094	11	0	0.0	0	12	12

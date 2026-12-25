@@ -1,0 +1,7 @@
+rule	against	panels	min	median	max	types	repeat_panels	repeat_types	firm_panels	firm_repeat_panels
+family	plants	128	0	13	41	1828	12	13	117	4
+family	book	128	0	8	36	1247	5	6	109	1
+base	plants	128	0	13	41	1789	12	13	116	4
+base	book	128	0	8	36	1219	5	6	107	1
+detail	plants	128	0	14	41	1993	15	18	117	4
+detail	book	128	0	9	37	1377	6	7	110	1

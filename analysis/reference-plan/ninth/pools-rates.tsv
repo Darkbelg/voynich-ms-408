@@ -1,0 +1,167 @@
+zone	mode	form	before	place	n	G799	G54	G63	G75	G9	G87	G296	G64	G13.1	G13.2	rest
+pools	index	whole	*	break	9	0	2	4	2	0	0	0	0	0	1	
+pools	index	whole	*	inner	4602	10	913	479	2493	71	28	3	43	262	264	G13.3 11 / G3 6 / G7 4 / G13.0 4 / G5 4 / G57 3 / G8 2 / G4 1 / G2 1
+pools	index	whole	*	last	658	49	126	68	346	12	8	0	9	19	18	G57 2 / G13.3 1
+pools	index	whole	G1	inner	13	0	0	0	2	0	11	0	0	0	0	
+pools	index	whole	G13.2	last	6	0	0	0	5	0	0	0	1	0	0	
+pools	index	whole	G2	inner	57	0	8	7	39	0	0	0	2	0	0	G4 1
+pools	index	whole	G2	last	15	0	2	0	13	0	0	0	0	0	0	
+pools	index	whole	G296	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	index	whole	G296	inner	700	1	3	33	608	1	8	2	36	0	1	G3 4 / G7 2 / G5 1
+pools	index	whole	G296	last	47	1	0	1	39	0	0	0	6	0	0	
+pools	index	whole	G3	break	1	0	0	0	0	0	0	0	0	0	1	
+pools	index	whole	G3	inner	543	0	6	1	163	0	0	0	0	212	152	G13.3 5 / G13.0 2 / G2 1 / G57 1
+pools	index	whole	G3	last	54	0	1	0	39	0	0	0	0	10	4	
+pools	index	whole	G4	inner	177	0	0	1	174	0	0	0	1	1	0	
+pools	index	whole	G4	last	5	0	0	0	5	0	0	0	0	0	0	
+pools	index	whole	G5	inner	26	0	3	1	18	0	0	1	2	1	0	
+pools	index	whole	G5	last	3	0	0	0	3	0	0	0	0	0	0	
+pools	index	whole	G54	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	whole	G54	inner	59	0	0	11	24	0	2	0	1	8	9	G5 3 / G7 1
+pools	index	whole	G54	last	73	0	1	8	54	0	7	0	1	1	1	
+pools	index	whole	G57	break	4	0	2	2	0	0	0	0	0	0	0	
+pools	index	whole	G57	inner	616	4	342	255	13	0	0	0	0	0	0	G13.0 1 / G8 1
+pools	index	whole	G57	last	120	40	51	28	1	0	0	0	0	0	0	
+pools	index	whole	G6	inner	5	0	0	0	4	0	0	0	1	0	0	
+pools	index	whole	G63	inner	67	0	2	0	6	0	0	0	0	19	37	G13.3 3
+pools	index	whole	G63	last	47	0	0	0	33	0	1	0	0	6	6	G57 1
+pools	index	whole	G64	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	whole	G64	inner	1530	0	5	1	1435	0	0	0	0	21	63	G13.3 3 / G57 2
+pools	index	whole	G64	last	162	0	2	0	149	0	0	0	0	2	7	G57 1 / G13.3 1
+pools	index	whole	G7	inner	5	0	0	0	3	0	0	0	0	0	2	
+pools	index	whole	G7	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	whole	G75	inner	4	0	1	3	0	0	0	0	0	0	0	
+pools	index	whole	G75	last	9	0	4	4	0	0	0	0	1	0	0	
+pools	index	whole	G799	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	whole	G8	inner	119	1	8	31	1	70	7	0	0	0	0	G8 1
+pools	index	whole	G8	last	18	2	1	3	0	12	0	0	0	0	0	
+pools	index	whole	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	index	whole	G87	inner	681	4	535	135	3	0	0	0	0	0	0	G3 2 / G13.0 1 / G7 1
+pools	index	whole	G87	last	95	6	64	24	1	0	0	0	0	0	0	
+pools	index	whole	G9	last	2	0	0	0	2	0	0	0	0	0	0	
+pools	index	expanded	*	break	9	0	2	4	2	1	0	0	0	0	0	
+pools	index	expanded	*	inner	4647	10	913	479	2493	657	28	3	43	0	0	G3 6 / G7 4 / G5 4 / G57 3 / G8 2 / G4 1 / G2 1
+pools	index	expanded	*	last	660	49	126	68	346	52	8	0	9	0	0	G57 2
+pools	index	expanded	G1	inner	13	0	0	0	2	0	11	0	0	0	0	
+pools	index	expanded	G2	inner	57	0	8	7	39	0	0	0	2	0	0	G4 1
+pools	index	expanded	G2	last	15	0	2	0	13	0	0	0	0	0	0	
+pools	index	expanded	G296	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	index	expanded	G296	inner	699	1	3	33	608	1	8	2	36	0	0	G3 4 / G7 2 / G5 1
+pools	index	expanded	G296	last	47	1	0	1	39	0	0	0	6	0	0	
+pools	index	expanded	G3	inner	172	0	6	1	163	0	0	0	0	0	0	G2 1 / G57 1
+pools	index	expanded	G3	last	40	0	1	0	39	0	0	0	0	0	0	
+pools	index	expanded	G4	inner	176	0	0	1	174	0	0	0	1	0	0	
+pools	index	expanded	G4	last	5	0	0	0	5	0	0	0	0	0	0	
+pools	index	expanded	G5	inner	25	0	3	1	18	0	0	1	2	0	0	
+pools	index	expanded	G5	last	3	0	0	0	3	0	0	0	0	0	0	
+pools	index	expanded	G54	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	expanded	G54	inner	42	0	0	11	24	0	2	0	1	0	0	G5 3 / G7 1
+pools	index	expanded	G54	last	71	0	1	8	54	0	7	0	1	0	0	
+pools	index	expanded	G57	break	4	0	2	2	0	0	0	0	0	0	0	
+pools	index	expanded	G57	inner	620	4	342	255	13	5	0	0	0	0	0	G8 1
+pools	index	expanded	G57	last	120	40	51	28	1	0	0	0	0	0	0	
+pools	index	expanded	G6	inner	5	0	0	0	4	0	0	0	1	0	0	
+pools	index	expanded	G63	inner	8	0	2	0	6	0	0	0	0	0	0	
+pools	index	expanded	G63	last	35	0	0	0	33	0	1	0	0	0	0	G57 1
+pools	index	expanded	G64	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	expanded	G64	inner	1443	0	5	1	1435	0	0	0	0	0	0	G57 2
+pools	index	expanded	G64	last	152	0	2	0	149	0	0	0	0	0	0	G57 1
+pools	index	expanded	G7	inner	3	0	0	0	3	0	0	0	0	0	0	
+pools	index	expanded	G7	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	expanded	G75	inner	4	0	1	3	0	0	0	0	0	0	0	
+pools	index	expanded	G75	last	9	0	4	4	0	0	0	0	1	0	0	
+pools	index	expanded	G799	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	expanded	G8	break	1	0	0	0	0	1	0	0	0	0	0	
+pools	index	expanded	G8	inner	700	1	8	31	1	651	7	0	0	0	0	G8 1
+pools	index	expanded	G8	last	58	2	1	3	0	52	0	0	0	0	0	
+pools	index	expanded	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	index	expanded	G87	inner	680	4	535	135	3	0	0	0	0	0	0	G3 2 / G7 1
+pools	index	expanded	G87	last	95	6	64	24	1	0	0	0	0	0	0	
+pools	index	expanded	G9	last	8	0	0	0	7	0	0	0	1	0	0	
+pools	trial	whole	*	break	9	0	2	4	2	0	0	0	0	0	1	
+pools	trial	whole	*	inner	4603	10	915	481	2497	71	25	3	42	262	264	G13.3 11 / G7 5 / G3 5 / G13.0 4 / G57 3 / G5 2 / G8 2 / G4 1
+pools	trial	whole	*	last	657	49	126	68	346	12	8	0	8	19	18	G57 2 / G13.3 1
+pools	trial	whole	G1	inner	11	0	0	0	2	0	9	0	0	0	0	
+pools	trial	whole	G13.2	last	5	0	0	0	5	0	0	0	0	0	0	
+pools	trial	whole	G2	inner	59	0	8	7	40	0	0	0	2	0	0	G4 1 / G7 1
+pools	trial	whole	G2	last	15	0	2	0	13	0	0	0	0	0	0	
+pools	trial	whole	G296	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	trial	whole	G296	inner	701	1	3	34	610	1	7	2	35	0	1	G3 4 / G7 2 / G5 1
+pools	trial	whole	G296	last	47	1	0	1	39	0	0	0	6	0	0	
+pools	trial	whole	G3	break	1	0	0	0	0	0	0	0	0	0	1	
+pools	trial	whole	G3	inner	542	0	6	1	163	0	0	0	0	212	152	G13.3 5 / G13.0 2 / G57 1
+pools	trial	whole	G3	last	54	0	1	0	39	0	0	0	0	10	4	
+pools	trial	whole	G4	inner	177	0	0	1	174	0	0	0	1	1	0	
+pools	trial	whole	G4	last	5	0	0	0	5	0	0	0	0	0	0	
+pools	trial	whole	G5	inner	25	0	3	1	17	0	0	1	2	1	0	
+pools	trial	whole	G5	last	3	0	0	0	3	0	0	0	0	0	0	
+pools	trial	whole	G54	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	trial	whole	G54	inner	57	0	0	11	24	0	2	0	1	8	9	G7 1 / G5 1
+pools	trial	whole	G54	last	73	0	1	8	54	0	7	0	1	1	1	
+pools	trial	whole	G57	break	4	0	2	2	0	0	0	0	0	0	0	
+pools	trial	whole	G57	inner	618	4	343	256	13	0	0	0	0	0	0	G13.0 1 / G8 1
+pools	trial	whole	G57	last	120	40	51	28	1	0	0	0	0	0	0	
+pools	trial	whole	G6	inner	5	0	0	0	4	0	0	0	1	0	0	
+pools	trial	whole	G63	inner	67	0	2	0	6	0	0	0	0	19	37	G13.3 3
+pools	trial	whole	G63	last	47	0	0	0	33	0	1	0	0	6	6	G57 1
+pools	trial	whole	G64	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	trial	whole	G64	inner	1532	0	5	1	1437	0	0	0	0	21	63	G13.3 3 / G57 2
+pools	trial	whole	G64	last	162	0	2	0	149	0	0	0	0	2	7	G57 1 / G13.3 1
+pools	trial	whole	G7	inner	5	0	0	0	3	0	0	0	0	0	2	
+pools	trial	whole	G7	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	trial	whole	G75	inner	4	0	1	3	0	0	0	0	0	0	0	
+pools	trial	whole	G75	last	9	0	4	4	0	0	0	0	1	0	0	
+pools	trial	whole	G799	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	trial	whole	G8	inner	120	1	9	31	1	70	7	0	0	0	0	G8 1
+pools	trial	whole	G8	last	18	2	1	3	0	12	0	0	0	0	0	
+pools	trial	whole	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	trial	whole	G87	inner	680	4	535	135	3	0	0	0	0	0	0	G3 1 / G13.0 1 / G7 1
+pools	trial	whole	G87	last	95	6	64	24	1	0	0	0	0	0	0	
+pools	trial	whole	G9	last	2	0	0	0	2	0	0	0	0	0	0	
+pools	index	tagged	*	break	9	0	2	4	2	0	0	0	0	0	1	
+pools	index	tagged	*	inner	4602	10	913	479	2493	71	28	3	43	262	264	G13.3 11 / G3 6 / G7a 4 / G13.0 4 / G5 4 / G57 3 / G8 2 / G4 1 / G2 1
+pools	index	tagged	*	last	658	49	126	68	346	12	8	0	9	19	18	G57 2 / G13.3 1
+pools	index	tagged	G1	inner	13	0	0	0	2	0	11	0	0	0	0	
+pools	index	tagged	G13.2	last	6	0	0	0	5	0	0	0	1	0	0	
+pools	index	tagged	G2	inner	57	0	8	7	39	0	0	0	2	0	0	G4 1
+pools	index	tagged	G2	last	15	0	2	0	13	0	0	0	0	0	0	
+pools	index	tagged	G296	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	index	tagged	G296	inner	700	1	3	33	608	1	8	2	36	0	1	G3 4 / G7a 2 / G5 1
+pools	index	tagged	G296	last	47	1	0	1	39	0	0	0	6	0	0	
+pools	index	tagged	G3	inner	400	0	6	1	154	0	0	0	0	200	30	G13.3 5 / G13.0 2 / G2 1 / G57 1
+pools	index	tagged	G3	last	46	0	1	0	36	0	0	0	0	8	1	
+pools	index	tagged	G3a	break	1	0	0	0	0	0	0	0	0	0	1	
+pools	index	tagged	G3a	inner	114	0	0	0	7	0	0	0	0	12	95	
+pools	index	tagged	G3a	last	7	0	0	0	3	0	0	0	0	2	2	
+pools	index	tagged	G3b	inner	20	0	0	0	2	0	0	0	0	0	18	
+pools	index	tagged	G3b	last	1	0	0	0	0	0	0	0	0	0	1	
+pools	index	tagged	G3u	inner	9	0	0	0	0	0	0	0	0	0	9	
+pools	index	tagged	G4	inner	177	0	0	1	174	0	0	0	1	1	0	
+pools	index	tagged	G4	last	5	0	0	0	5	0	0	0	0	0	0	
+pools	index	tagged	G5	inner	26	0	3	1	18	0	0	1	2	1	0	
+pools	index	tagged	G5	last	3	0	0	0	3	0	0	0	0	0	0	
+pools	index	tagged	G54	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	tagged	G54	inner	59	0	0	11	24	0	2	0	1	8	9	G5 3 / G7a 1
+pools	index	tagged	G54	last	73	0	1	8	54	0	7	0	1	1	1	
+pools	index	tagged	G57	break	4	0	2	2	0	0	0	0	0	0	0	
+pools	index	tagged	G57	inner	616	4	342	255	13	0	0	0	0	0	0	G13.0 1 / G8 1
+pools	index	tagged	G57	last	120	40	51	28	1	0	0	0	0	0	0	
+pools	index	tagged	G6	inner	5	0	0	0	4	0	0	0	1	0	0	
+pools	index	tagged	G63	inner	67	0	2	0	6	0	0	0	0	19	37	G13.3 3
+pools	index	tagged	G63	last	46	0	0	0	33	0	1	0	0	6	5	G57 1
+pools	index	tagged	G63a	last	1	0	0	0	0	0	0	0	0	0	1	
+pools	index	tagged	G64	break	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	tagged	G64	inner	1530	0	5	1	1435	0	0	0	0	21	63	G13.3 3 / G57 2
+pools	index	tagged	G64	last	162	0	2	0	149	0	0	0	0	2	7	G57 1 / G13.3 1
+pools	index	tagged	G75	inner	4	0	1	3	0	0	0	0	0	0	0	
+pools	index	tagged	G75	last	9	0	4	4	0	0	0	0	1	0	0	
+pools	index	tagged	G799	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	tagged	G7a	inner	4	0	0	0	2	0	0	0	0	0	2	
+pools	index	tagged	G7a	last	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	tagged	G7m	inner	1	0	0	0	1	0	0	0	0	0	0	
+pools	index	tagged	G8	inner	119	1	8	31	1	70	7	0	0	0	0	G8 1
+pools	index	tagged	G8	last	18	2	1	3	0	12	0	0	0	0	0	
+pools	index	tagged	G87	break	1	0	0	1	0	0	0	0	0	0	0	
+pools	index	tagged	G87	inner	681	4	535	135	3	0	0	0	0	0	0	G3 2 / G13.0 1 / G7a 1
+pools	index	tagged	G87	last	95	6	64	24	1	0	0	0	0	0	0	
+pools	index	tagged	G9	last	2	0	0	0	2	0	0	0	0	0	0	

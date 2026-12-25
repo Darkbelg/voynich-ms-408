@@ -1,0 +1,481 @@
+sample	short	other	scan	pairs	less	equal	bases	positive_median_bases	short_sites	other_sites	same_left	median_step_difference
+edge	G75	long	same	30	25	0	11	9	19	26	1	2.001
+edge	G75	long	cross	422	361	0	24	21	45	99	5	2.064
+edge	G75	different	same	16	12	0	7	6	13	13	1	1.654
+edge	G75	different	cross	276	239	0	21	19	41	62	1	2.106
+edge	G75	three_plus	same	4	3	0	2	2	4	4	0	1.343
+edge	G75	three_plus	cross	134	126	0	12	12	22	30	0	2.902
+edge	G75	single_excluding_G13	same	1	0	0	1	0	1	1	0	-0.344
+edge	G75	single_excluding_G13	cross	5	3	0	4	2	5	4	0	0.094
+edge	G75	G57 G799	same	7	5	0	3	3	7	5	1	1.637
+edge	G75	G57 G799	cross	102	79	0	8	7	25	21	1	1.145
+edge	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+edge	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+edge	G799	long	same	14	11	0	5	4	12	14	0	1.569
+edge	G799	long	cross	279	220	0	26	17	59	69	4	1.5
+edge	G799	different	same	10	8	0	3	3	8	10	0	2.099
+edge	G799	different	cross	177	141	0	19	14	50	45	2	1.481
+edge	G799	three_plus	same	6	6	0	3	3	5	6	0	2.968
+edge	G799	three_plus	cross	77	68	0	9	8	23	15	0	2.558
+edge	G799	single_excluding_G13	same	7	4	0	5	3	7	6	0	0.497
+edge	G799	single_excluding_G13	cross	109	72	0	21	12	49	29	2	0.833
+edge	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+edge	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+edge	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+edge	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+edge	G54	long	same	3	3	0	1	1	1	3	0	1.701
+edge	G54	long	cross	44	32	0	9	8	14	26	3	1.125
+edge	G54	different	same	2	2	0	1	1	1	2	0	1.199
+edge	G54	different	cross	38	27	0	7	6	10	23	3	0.987
+edge	G54	three_plus	same	2	2	0	1	1	1	2	0	1.199
+edge	G54	three_plus	cross	18	16	0	6	6	9	12	2	2.641
+edge	G54	single_excluding_G13	same	5	3	0	4	2	4	5	0	0.271
+edge	G54	single_excluding_G13	cross	75	31	0	10	6	15	35	1	-0.49
+edge	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+edge	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+edge	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+edge	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+edge	G63	long	same	1	1	0	1	1	1	1	0	1.955
+edge	G63	long	cross	25	10	0	6	4	7	19	2	-0.468
+edge	G63	different	same	0	0	0	0	0	0	0	0	
+edge	G63	different	cross	19	7	0	5	3	6	14	1	-0.719
+edge	G63	three_plus	same	0	0	0	0	0	0	0	0	
+edge	G63	three_plus	cross	6	2	0	2	1	2	5	0	-0.719
+edge	G63	single_excluding_G13	same	2	0	0	2	0	2	2	0	-2.298
+edge	G63	single_excluding_G13	cross	42	11	0	12	5	13	39	1	-1.767
+edge	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+edge	G63	G57 G799	cross	1	1	0	1	1	1	1	0	0.93
+edge	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+edge	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+edge	G13	long	same	10	3	0	2	1	4	10	0	-1.599
+edge	G13	long	cross	137	50	0	6	3	9	56	4	-0.658
+edge	G13	different	same	10	3	0	2	1	4	10	0	-1.599
+edge	G13	different	cross	137	50	0	6	3	9	56	4	-0.658
+edge	G13	three_plus	same	7	3	0	2	1	4	7	0	-0.93
+edge	G13	three_plus	cross	86	39	0	4	3	6	36	3	-0.188
+edge	G13	single_excluding_G13	same	2	0	0	1	0	2	2	0	-2.875
+edge	G13	single_excluding_G13	cross	23	1	0	5	0	7	11	0	-2.471
+edge	G13	G57 G799	same	2	0	0	1	0	2	2	0	-2.241
+edge	G13	G57 G799	cross	33	3	0	2	0	5	12	1	-1.661
+edge	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+edge	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+firm	G75	long	same	7	5	0	4	3	6	6	0	0.516
+firm	G75	long	cross	79	67	0	10	9	16	27	0	1.523
+firm	G75	different	same	4	3	0	3	2	4	3	0	1.705
+firm	G75	different	cross	56	46	0	10	10	16	20	0	1.243
+firm	G75	three_plus	same	1	0	0	1	0	1	1	0	-1.836
+firm	G75	three_plus	cross	21	20	0	6	6	10	8	0	2.65
+firm	G75	single_excluding_G13	same	0	0	0	0	0	0	0	0	
+firm	G75	single_excluding_G13	cross	0	0	0	0	0	0	0	0	
+firm	G75	G57 G799	same	2	2	0	1	1	2	1	0	3.57
+firm	G75	G57 G799	cross	25	17	0	4	4	10	7	0	0.552
+firm	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+firm	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+firm	G799	long	same	3	2	0	2	2	3	3	0	1.3
+firm	G799	long	cross	39	30	0	10	7	17	18	1	1.267
+firm	G799	different	same	3	2	0	2	2	3	3	0	1.3
+firm	G799	different	cross	22	16	0	6	4	12	10	0	1.297
+firm	G799	three_plus	same	2	2	0	2	2	2	2	0	2.646
+firm	G799	three_plus	cross	11	8	0	3	2	6	5	0	1.912
+firm	G799	single_excluding_G13	same	2	1	0	1	1	2	1	0	0.222
+firm	G799	single_excluding_G13	cross	18	12	0	6	5	11	9	0	1.13
+firm	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+firm	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+firm	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+firm	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+firm	G54	long	same	3	3	0	1	1	1	3	0	1.701
+firm	G54	long	cross	9	8	0	3	3	4	8	1	1.327
+firm	G54	different	same	2	2	0	1	1	1	2	0	1.199
+firm	G54	different	cross	8	7	0	3	3	4	7	1	1.175
+firm	G54	three_plus	same	2	2	0	1	1	1	2	0	1.199
+firm	G54	three_plus	cross	5	5	0	3	3	3	5	1	2.031
+firm	G54	single_excluding_G13	same	2	1	0	1	0	1	2	0	-0.222
+firm	G54	single_excluding_G13	cross	12	7	0	4	2	6	7	0	0.545
+firm	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+firm	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+firm	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+firm	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+firm	G63	long	same	0	0	0	0	0	0	0	0	
+firm	G63	long	cross	6	1	0	2	0	2	6	0	-1.637
+firm	G63	different	same	0	0	0	0	0	0	0	0	
+firm	G63	different	cross	6	1	0	2	0	2	6	0	-1.637
+firm	G63	three_plus	same	0	0	0	0	0	0	0	0	
+firm	G63	three_plus	cross	2	1	0	1	0	1	2	0	-1.3
+firm	G63	single_excluding_G13	same	0	0	0	0	0	0	0	0	
+firm	G63	single_excluding_G13	cross	10	1	0	3	0	3	10	0	-2.235
+firm	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+firm	G63	G57 G799	cross	0	0	0	0	0	0	0	0	
+firm	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+firm	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+firm	G13	long	same	6	2	0	2	1	4	6	0	-1.398
+firm	G13	long	cross	35	10	0	4	1	7	15	1	-0.955
+firm	G13	different	same	6	2	0	2	1	4	6	0	-1.398
+firm	G13	different	cross	35	10	0	4	1	7	15	1	-0.955
+firm	G13	three_plus	same	4	2	0	2	1	4	4	0	-0.258
+firm	G13	three_plus	cross	16	7	0	2	1	4	7	1	-0.388
+firm	G13	single_excluding_G13	same	1	0	0	1	0	1	1	0	-3.756
+firm	G13	single_excluding_G13	cross	14	1	0	1	0	3	5	0	-2.54
+firm	G13	G57 G799	same	1	0	0	1	0	1	1	0	-2.328
+firm	G13	G57 G799	cross	13	1	0	2	0	5	5	0	-2.615
+firm	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+firm	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+near	G75	long	same	74	57	0	19	13	37	63	4	1.894
+near	G75	long	cross	1084	827	0	46	33	116	213	18	2.169
+near	G75	different	same	37	27	0	12	8	23	31	2	1.786
+near	G75	different	cross	669	509	0	39	28	107	123	9	2.032
+near	G75	three_plus	same	14	10	0	7	6	11	14	0	0.573
+near	G75	three_plus	cross	313	263	0	21	19	62	60	3	2.701
+near	G75	single_excluding_G13	same	8	4	0	2	1	3	7	0	-0.12
+near	G75	single_excluding_G13	cross	39	17	0	8	2	14	33	0	-0.392
+near	G75	G57 G799	same	9	5	0	4	3	9	6	1	0.5
+near	G75	G57 G799	cross	163	93	0	15	6	57	32	3	0.367
+near	G75	G87 G63	same	1	1	0	1	1	1	1	0	5.657
+near	G75	G87 G63	cross	9	9	0	1	1	9	1	0	2.392
+near	G799	long	same	23	18	0	8	6	21	20	1	2.688
+near	G799	long	cross	387	305	0	30	21	70	89	4	1.845
+near	G799	different	same	17	14	0	5	5	15	14	1	2.899
+near	G799	different	cross	277	223	0	22	16	60	63	2	2.089
+near	G799	three_plus	same	6	6	0	3	3	5	6	0	2.968
+near	G799	three_plus	cross	91	74	0	10	10	29	18	0	2.41
+near	G799	single_excluding_G13	same	27	20	0	7	5	18	20	0	1.812
+near	G799	single_excluding_G13	cross	406	345	0	30	23	65	79	6	3.402
+near	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+near	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+near	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+near	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+near	G54	long	same	22	6	0	6	1	11	13	0	-1.785
+near	G54	long	cross	170	76	0	19	12	40	52	3	-0.393
+near	G54	different	same	19	5	0	6	1	11	12	0	-1.672
+near	G54	different	cross	153	65	0	17	10	35	48	3	-0.517
+near	G54	three_plus	same	8	2	0	3	0	5	4	0	-2.482
+near	G54	three_plus	cross	57	28	0	13	7	29	23	2	-0.07
+near	G54	single_excluding_G13	same	17	11	0	6	3	11	16	0	0.819
+near	G54	single_excluding_G13	cross	331	117	0	19	8	37	68	4	-1.23
+near	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+near	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+near	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+near	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+near	G63	long	same	16	2	0	8	1	14	14	0	-3.258
+near	G63	long	cross	173	46	0	18	6	34	53	2	-1.88
+near	G63	different	same	11	1	0	6	0	10	9	0	-3.885
+near	G63	different	cross	123	30	0	14	5	30	41	1	-2.667
+near	G63	three_plus	same	3	0	0	3	0	3	3	0	-4.344
+near	G63	three_plus	cross	59	13	0	11	6	20	21	0	-2.719
+near	G63	single_excluding_G13	same	26	3	0	5	1	15	17	0	-3.039
+near	G63	single_excluding_G13	cross	311	61	0	29	7	49	87	2	-3.124
+near	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+near	G63	G57 G799	cross	1	1	0	1	1	1	1	0	0.93
+near	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+near	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+near	G13	long	same	35	8	0	4	1	10	35	1	-1.942
+near	G13	long	cross	624	213	0	10	3	23	130	9	-1.064
+near	G13	different	same	35	8	0	4	1	10	35	1	-1.942
+near	G13	different	cross	624	213	0	10	3	23	130	9	-1.064
+near	G13	three_plus	same	22	6	0	2	1	8	22	0	-1.878
+near	G13	three_plus	cross	384	148	0	8	3	18	76	6	-0.654
+near	G13	single_excluding_G13	same	5	0	0	2	0	5	5	0	-3.756
+near	G13	single_excluding_G13	cross	88	9	0	9	3	17	34	1	-4.165
+near	G13	G57 G799	same	5	0	0	2	0	4	5	0	-3.831
+near	G13	G57 G799	cross	92	3	0	4	0	15	15	1	-3.776
+near	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+near	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+all_last	G75	long	same	45	39	0	15	13	25	37	1	2.109
+all_last	G75	long	cross	560	473	0	28	24	55	115	7	1.932
+all_last	G75	different	same	23	18	0	9	8	17	19	1	1.672
+all_last	G75	different	cross	350	301	0	24	22	50	69	2	2.056
+all_last	G75	three_plus	same	7	6	0	4	4	7	6	0	4.345
+all_last	G75	three_plus	cross	171	163	0	13	13	25	33	1	2.924
+all_last	G75	single_excluding_G13	same	1	0	0	1	0	1	1	0	-0.344
+all_last	G75	single_excluding_G13	cross	6	4	0	4	2	5	5	0	0.391
+all_last	G75	G57 G799	same	11	8	0	4	4	9	9	1	1.424
+all_last	G75	G57 G799	cross	128	96	0	10	9	28	25	1	1.012
+all_last	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+all_last	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+all_last	G799	long	same	20	14	0	7	5	16	19	0	0.899
+all_last	G799	long	cross	355	273	0	32	20	70	81	6	1.481
+all_last	G799	different	same	15	11	0	5	4	12	15	0	0.765
+all_last	G799	different	cross	222	171	0	24	18	60	52	3	1.474
+all_last	G799	three_plus	same	10	9	0	4	4	8	10	0	1.874
+all_last	G799	three_plus	cross	108	90	0	12	10	27	20	0	2.027
+all_last	G799	single_excluding_G13	same	8	5	0	6	4	8	7	0	0.452
+all_last	G799	single_excluding_G13	cross	144	89	0	24	12	58	35	2	0.527
+all_last	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+all_last	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+all_last	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+all_last	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+all_last	G54	long	same	7	7	0	2	2	3	4	0	1.983
+all_last	G54	long	cross	61	49	0	13	12	19	36	3	1.245
+all_last	G54	different	same	5	5	0	2	2	3	3	0	1.701
+all_last	G54	different	cross	55	44	0	11	10	15	33	3	1.207
+all_last	G54	three_plus	same	4	4	0	1	1	2	2	0	1.583
+all_last	G54	three_plus	cross	26	24	0	8	8	12	16	2	2.637
+all_last	G54	single_excluding_G13	same	5	3	0	4	2	4	5	0	0.271
+all_last	G54	single_excluding_G13	cross	103	48	0	13	9	19	46	1	-0.23
+all_last	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+all_last	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+all_last	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+all_last	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+all_last	G63	long	same	1	1	0	1	1	1	1	0	1.955
+all_last	G63	long	cross	29	11	0	6	4	7	22	2	-0.468
+all_last	G63	different	same	0	0	0	0	0	0	0	0	
+all_last	G63	different	cross	21	8	0	5	3	6	16	1	-0.719
+all_last	G63	three_plus	same	0	0	0	0	0	0	0	0	
+all_last	G63	three_plus	cross	8	3	0	3	2	3	7	0	-0.694
+all_last	G63	single_excluding_G13	same	2	0	0	2	0	2	2	0	-2.298
+all_last	G63	single_excluding_G13	cross	54	15	0	13	5	14	49	1	-1.347
+all_last	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+all_last	G63	G57 G799	cross	1	1	0	1	1	1	1	0	0.93
+all_last	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+all_last	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+all_last	G13	long	same	12	3	0	2	1	4	12	0	-1.595
+all_last	G13	long	cross	178	64	0	7	2	12	73	5	-0.674
+all_last	G13	different	same	12	3	0	2	1	4	12	0	-1.595
+all_last	G13	different	cross	178	64	0	7	2	12	73	5	-0.674
+all_last	G13	three_plus	same	8	3	0	2	1	4	8	0	-1.157
+all_last	G13	three_plus	cross	109	51	0	6	3	11	44	4	-0.146
+all_last	G13	single_excluding_G13	same	4	0	0	2	0	3	4	0	-3.417
+all_last	G13	single_excluding_G13	cross	32	1	0	6	0	9	17	1	-2.676
+all_last	G13	G57 G799	same	3	0	0	1	0	2	3	0	-2.155
+all_last	G13	G57 G799	cross	43	4	0	4	0	8	18	1	-1.99
+all_last	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+all_last	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+two	G75	long	same	69	62	0	17	15	36	51	1	2.531
+two	G75	long	cross	1089	946	0	38	34	82	234	8	2.224
+two	G75	different	same	41	36	0	12	11	25	29	1	2.548
+two	G75	different	cross	760	664	0	34	31	77	152	3	2.272
+two	G75	three_plus	same	21	20	0	5	5	13	14	0	3.282
+two	G75	three_plus	cross	417	392	0	23	22	52	82	2	3.195
+two	G75	single_excluding_G13	same	5	4	0	3	2	5	3	0	1.439
+two	G75	single_excluding_G13	cross	33	19	0	9	4	19	13	0	0.085
+two	G75	G57 G799	same	15	12	0	6	6	15	11	1	1.429
+two	G75	G57 G799	cross	218	170	0	16	14	50	46	1	1.212
+two	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+two	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+two	G799	long	same	19	14	0	8	5	17	19	0	1.3
+two	G799	long	cross	437	353	0	32	21	77	101	4	1.65
+two	G799	different	same	11	8	0	4	3	9	11	0	1.3
+two	G799	different	cross	261	210	0	25	18	68	64	2	1.561
+two	G799	three_plus	same	6	6	0	3	3	5	6	0	2.968
+two	G799	three_plus	cross	135	122	0	13	11	36	27	0	2.508
+two	G799	single_excluding_G13	same	11	6	0	7	4	11	9	0	0.497
+two	G799	single_excluding_G13	cross	159	96	0	27	15	63	46	2	0.525
+two	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+two	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+two	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+two	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+two	G54	long	same	10	10	0	6	6	8	10	0	1.842
+two	G54	long	cross	145	116	0	18	16	29	75	3	1.742
+two	G54	different	same	8	8	0	6	6	7	8	0	1.637
+two	G54	different	cross	130	103	0	15	13	24	65	3	1.63
+two	G54	three_plus	same	5	5	0	4	4	4	5	0	2.062
+two	G54	three_plus	cross	75	69	0	13	13	22	39	2	2.435
+two	G54	single_excluding_G13	same	10	4	0	7	3	7	10	0	-0.419
+two	G54	single_excluding_G13	cross	126	55	0	18	11	28	61	1	-0.463
+two	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+two	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+two	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+two	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+two	G63	long	same	5	5	0	4	4	4	5	0	3.723
+two	G63	long	cross	83	58	0	16	14	19	65	2	0.93
+two	G63	different	same	4	4	0	3	3	3	4	0	3.958
+two	G63	different	cross	71	49	0	15	13	18	56	1	0.93
+two	G63	three_plus	same	3	3	0	2	2	2	3	0	4.194
+two	G63	three_plus	cross	38	29	0	10	8	11	31	0	1.983
+two	G63	single_excluding_G13	same	5	2	0	4	2	4	5	0	-0.497
+two	G63	single_excluding_G13	cross	75	29	0	20	10	24	60	1	-0.81
+two	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+two	G63	G57 G799	cross	4	3	0	3	3	3	4	0	0.856
+two	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+two	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+two	G13	long	same	24	10	0	4	2	7	24	0	-0.665
+two	G13	long	cross	283	113	0	11	4	16	155	4	-0.473
+two	G13	different	same	24	10	0	4	2	7	24	0	-0.665
+two	G13	different	cross	283	113	0	11	4	16	155	4	-0.473
+two	G13	three_plus	same	19	10	0	4	2	7	19	0	0.134
+two	G13	three_plus	cross	186	95	0	9	6	13	104	3	0.063
+two	G13	single_excluding_G13	same	2	0	0	1	0	2	2	0	-2.875
+two	G13	single_excluding_G13	cross	50	2	0	11	0	15	29	0	-3.063
+two	G13	G57 G799	same	2	0	0	1	0	2	2	0	-2.241
+two	G13	G57 G799	cross	61	5	0	6	0	10	29	1	-1.728
+two	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+two	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+tight	G75	long	same	24	19	0	9	6	15	22	1	1.654
+tight	G75	long	cross	366	305	0	23	20	43	87	5	1.669
+tight	G75	different	same	13	9	0	7	5	10	11	1	0.61
+tight	G75	different	cross	231	194	0	21	19	40	53	1	1.565
+tight	G75	three_plus	same	3	2	0	2	1	3	3	0	0.61
+tight	G75	three_plus	cross	101	93	0	11	11	20	22	0	2.364
+tight	G75	single_excluding_G13	same	1	0	0	1	0	1	1	0	-0.344
+tight	G75	single_excluding_G13	cross	5	3	0	4	2	5	4	0	0.094
+tight	G75	G57 G799	same	5	3	0	3	2	5	4	1	0.5
+tight	G75	G57 G799	cross	98	75	0	8	7	25	20	1	1.1
+tight	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+tight	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+tight	G799	long	same	12	9	0	5	4	11	12	0	1.167
+tight	G799	long	cross	252	193	0	25	16	57	62	3	1.271
+tight	G799	different	same	9	7	0	3	3	8	9	0	1.3
+tight	G799	different	cross	166	130	0	19	14	50	44	2	1.413
+tight	G799	three_plus	same	5	5	0	3	3	5	5	0	2.899
+tight	G799	three_plus	cross	66	57	0	9	8	23	14	0	2.178
+tight	G799	single_excluding_G13	same	7	4	0	5	3	7	6	0	0.497
+tight	G799	single_excluding_G13	cross	98	61	0	21	12	49	28	2	0.527
+tight	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+tight	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+tight	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+tight	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+tight	G54	long	same	3	3	0	1	1	1	3	0	1.701
+tight	G54	long	cross	32	25	0	8	7	12	21	2	1.072
+tight	G54	different	same	2	2	0	1	1	1	2	0	1.199
+tight	G54	different	cross	27	21	0	7	6	9	19	2	0.951
+tight	G54	three_plus	same	2	2	0	1	1	1	2	0	1.199
+tight	G54	three_plus	cross	10	10	0	6	6	7	8	1	2.183
+tight	G54	single_excluding_G13	same	5	3	0	4	2	4	5	0	0.271
+tight	G54	single_excluding_G13	cross	63	31	0	10	6	14	34	1	-0.081
+tight	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+tight	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+tight	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+tight	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+tight	G63	long	same	1	1	0	1	1	1	1	0	1.955
+tight	G63	long	cross	25	10	0	6	4	7	19	2	-0.468
+tight	G63	different	same	0	0	0	0	0	0	0	0	
+tight	G63	different	cross	19	7	0	5	3	6	14	1	-0.719
+tight	G63	three_plus	same	0	0	0	0	0	0	0	0	
+tight	G63	three_plus	cross	6	2	0	2	1	2	5	0	-0.719
+tight	G63	single_excluding_G13	same	2	0	0	2	0	2	2	0	-2.298
+tight	G63	single_excluding_G13	cross	41	10	0	12	5	13	38	1	-1.921
+tight	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+tight	G63	G57 G799	cross	1	1	0	1	1	1	1	0	0.93
+tight	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+tight	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+tight	G13	long	same	7	3	0	2	1	3	7	0	-1.385
+tight	G13	long	cross	82	31	0	6	1	8	48	2	-0.398
+tight	G13	different	same	7	3	0	2	1	3	7	0	-1.385
+tight	G13	different	cross	82	31	0	6	1	8	48	2	-0.398
+tight	G13	three_plus	same	6	3	0	2	1	3	6	0	-0.485
+tight	G13	three_plus	cross	49	25	0	4	2	5	30	1	0.063
+tight	G13	single_excluding_G13	same	2	0	0	1	0	2	2	0	-2.875
+tight	G13	single_excluding_G13	cross	16	1	0	5	0	6	11	0	-2.273
+tight	G13	G57 G799	same	1	0	0	1	0	1	1	0	-2.328
+tight	G13	G57 G799	cross	23	3	0	2	0	4	12	1	-1.446
+tight	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+tight	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+median	G75	long	same	30	23	0	11	10	19	26	1	1.904
+median	G75	long	cross	422	375	0	24	23	45	99	5	2.17
+median	G75	different	same	16	10	0	7	5	13	13	1	1.353
+median	G75	different	cross	276	250	0	21	20	41	62	1	2.252
+median	G75	three_plus	same	4	2	0	2	1	4	4	0	0.592
+median	G75	three_plus	cross	134	129	0	12	12	22	30	0	2.943
+median	G75	single_excluding_G13	same	1	0	0	1	0	1	1	0	-0.953
+median	G75	single_excluding_G13	cross	5	3	0	4	2	5	4	0	0.005
+median	G75	G57 G799	same	7	5	0	3	3	7	5	1	1.296
+median	G75	G57 G799	cross	102	84	0	8	8	25	21	1	1.373
+median	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+median	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+median	G799	long	same	14	10	0	5	4	12	14	0	1.276
+median	G799	long	cross	279	205	0	26	16	59	69	4	1.457
+median	G799	different	same	10	7	0	3	3	8	10	0	1.616
+median	G799	different	cross	177	129	0	19	13	50	45	2	1.354
+median	G799	three_plus	same	6	6	0	3	3	5	6	0	2.714
+median	G799	three_plus	cross	77	65	0	9	8	23	15	0	2.435
+median	G799	single_excluding_G13	same	7	4	0	5	3	7	6	0	0.429
+median	G799	single_excluding_G13	cross	109	73	0	21	12	49	29	2	1.003
+median	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+median	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+median	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+median	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+median	G54	long	same	3	3	0	1	1	1	3	0	1.793
+median	G54	long	cross	44	32	0	9	9	14	26	3	1.04
+median	G54	different	same	2	2	0	1	1	1	2	0	1.358
+median	G54	different	cross	38	27	0	7	7	10	23	3	0.899
+median	G54	three_plus	same	2	2	0	1	1	1	2	0	1.358
+median	G54	three_plus	cross	18	18	0	6	6	9	12	2	2.525
+median	G54	single_excluding_G13	same	5	3	0	4	2	4	5	0	0.423
+median	G54	single_excluding_G13	cross	75	28	0	10	5	15	35	1	-0.619
+median	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+median	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+median	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+median	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+median	G63	long	same	1	1	0	1	1	1	1	0	2.049
+median	G63	long	cross	25	10	0	6	4	7	19	2	-0.21
+median	G63	different	same	0	0	0	0	0	0	0	0	
+median	G63	different	cross	19	7	0	5	3	6	14	1	-0.701
+median	G63	three_plus	same	0	0	0	0	0	0	0	0	
+median	G63	three_plus	cross	6	2	0	2	1	2	5	0	-0.373
+median	G63	single_excluding_G13	same	2	0	0	2	0	2	2	0	-2.959
+median	G63	single_excluding_G13	cross	42	12	0	12	5	13	39	1	-1.601
+median	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+median	G63	G57 G799	cross	1	1	0	1	1	1	1	0	1.526
+median	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+median	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+median	G13	long	same	10	3	0	2	1	4	10	0	-1.666
+median	G13	long	cross	137	69	0	6	3	9	56	4	0.038
+median	G13	different	same	10	3	0	2	1	4	10	0	-1.666
+median	G13	different	cross	137	69	0	6	3	9	56	4	0.038
+median	G13	three_plus	same	7	3	0	2	1	4	7	0	-0.211
+median	G13	three_plus	cross	86	51	0	4	4	6	36	3	0.462
+median	G13	single_excluding_G13	same	2	0	0	1	0	2	2	0	-1.476
+median	G13	single_excluding_G13	cross	23	1	0	5	0	7	11	0	-2.137
+median	G13	G57 G799	same	2	0	0	1	0	2	2	0	-2.432
+median	G13	G57 G799	cross	33	8	0	2	0	5	12	1	-0.911
+median	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+median	G13	G87 G63	cross	0	0	0	0	0	0	0	0	
+start	G75	long	same	30	24	1	11	9	19	26	1	2.189
+start	G75	long	cross	422	357	0	24	22	45	99	5	2.066
+start	G75	different	same	16	12	0	7	6	13	13	1	1.407
+start	G75	different	cross	276	237	0	21	21	41	62	1	1.969
+start	G75	three_plus	same	4	3	0	2	2	4	4	0	1.795
+start	G75	three_plus	cross	134	123	0	12	12	22	30	0	2.726
+start	G75	single_excluding_G13	same	1	0	0	1	0	1	1	0	-0.719
+start	G75	single_excluding_G13	cross	5	3	0	4	2	5	4	0	0.25
+start	G75	G57 G799	same	7	5	0	3	3	7	5	1	1.076
+start	G75	G57 G799	cross	102	78	0	8	7	25	21	1	0.866
+start	G75	G87 G63	same	0	0	0	0	0	0	0	0	
+start	G75	G87 G63	cross	0	0	0	0	0	0	0	0	
+start	G799	long	same	14	12	0	5	4	12	14	0	1.955
+start	G799	long	cross	279	224	0	26	17	59	69	4	1.635
+start	G799	different	same	10	9	0	3	3	8	10	0	2.391
+start	G799	different	cross	177	144	0	19	14	50	45	2	1.664
+start	G799	three_plus	same	6	6	0	3	3	5	6	0	3.429
+start	G799	three_plus	cross	77	68	0	9	8	23	15	0	2.903
+start	G799	single_excluding_G13	same	7	5	0	5	3	7	6	0	0.585
+start	G799	single_excluding_G13	cross	109	79	0	21	12	49	29	2	0.962
+start	G799	G57 G799	same	0	0	0	0	0	0	0	0	
+start	G799	G57 G799	cross	0	0	0	0	0	0	0	0	
+start	G799	G87 G63	same	0	0	0	0	0	0	0	0	
+start	G799	G87 G63	cross	0	0	0	0	0	0	0	0	
+start	G54	long	same	3	3	0	1	1	1	3	0	1.362
+start	G54	long	cross	44	31	0	9	7	14	26	3	1.003
+start	G54	different	same	2	2	0	1	1	1	2	0	0.834
+start	G54	different	cross	38	26	0	7	5	10	23	3	0.876
+start	G54	three_plus	same	2	2	0	1	1	1	2	0	0.834
+start	G54	three_plus	cross	18	16	0	6	6	9	12	2	2.562
+start	G54	single_excluding_G13	same	5	2	0	4	2	4	5	0	-0.585
+start	G54	single_excluding_G13	cross	75	24	0	10	5	15	35	1	-0.611
+start	G54	G57 G799	same	0	0	0	0	0	0	0	0	
+start	G54	G57 G799	cross	0	0	0	0	0	0	0	0	
+start	G54	G87 G63	same	0	0	0	0	0	0	0	0	
+start	G54	G87 G63	cross	0	0	0	0	0	0	0	0	
+start	G63	long	same	1	1	0	1	1	1	1	0	2.263
+start	G63	long	cross	25	14	0	6	4	7	19	2	0.216
+start	G63	different	same	0	0	0	0	0	0	0	0	
+start	G63	different	cross	19	11	0	5	3	6	14	1	0.216
+start	G63	three_plus	same	0	0	0	0	0	0	0	0	
+start	G63	three_plus	cross	6	4	0	2	2	2	5	0	0.382
+start	G63	single_excluding_G13	same	2	0	0	2	0	2	2	0	-1.93
+start	G63	single_excluding_G13	cross	42	11	0	12	5	13	39	1	-1.53
+start	G63	G57 G799	same	0	0	0	0	0	0	0	0	
+start	G63	G57 G799	cross	1	1	0	1	1	1	1	0	1.064
+start	G63	G87 G63	same	0	0	0	0	0	0	0	0	
+start	G63	G87 G63	cross	0	0	0	0	0	0	0	0	
+start	G13	long	same	10	3	0	2	1	4	10	0	-1.589
+start	G13	long	cross	137	40	0	6	2	9	56	4	-0.783
+start	G13	different	same	10	3	0	2	1	4	10	0	-1.589
+start	G13	different	cross	137	40	0	6	2	9	56	4	-0.783
+start	G13	three_plus	same	7	3	0	2	1	4	7	0	-1.385
+start	G13	three_plus	cross	86	33	0	4	2	6	36	3	-0.564
+start	G13	single_excluding_G13	same	2	0	0	1	0	2	2	0	-2.976
+start	G13	single_excluding_G13	cross	23	0	0	5	0	7	11	0	-3.068
+start	G13	G57 G799	same	2	0	0	1	0	2	2	0	-2.836
+start	G13	G57 G799	cross	33	2	0	2	0	5	12	1	-2.416
+start	G13	G87 G63	same	0	0	0	0	0	0	0	0	
+start	G13	G87 G63	cross	0	0	0	0	0	0	0	0	

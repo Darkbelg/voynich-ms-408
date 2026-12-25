@@ -1,0 +1,9 @@
+# f103r, line 46, ink 183046008–017
+
+Independent reader text_a. I used the definitions and both illustrated sheets with [Yale 1006254](https://collections.library.yale.edu/download/tiff/1006254) ([local colour scan](../../../../images/183_103r_1006254.tif)). Original pixels from top left, approximate. Gaps follow the low bodies.
+
+- **008–010, x721–829.** G1 G87 G3a. A triangular head links to a separate dark ring with a narrow pale centre. The vertical from the head drops to (739,2765). About 5 px after the ring, two shafts near x790 and 805 reach y2734 separately. The left tip at (792,2688) is free. The raised right eye turns back around a light centre, with a possible small break on its lower right. The right foot flicks right.
+- **011–013, x815–878.** G296 G296 G75. About 4 px after the shaft foot, two open cups at x815–831 and x837–854 have distinct top edges separated by about 6 px. No shared bar. The second foot meets the low pocket of G75. Its right edge drops and bends left to (864,2760). A separate curve approaching from above near (860,2717) belongs to the preceding row.
+- **014–017, x915–1046.** G2 G296 G87 G54. About 37 px after G75 there are two feet under one bar at x915–966. A pale vertical band continues up through the row above. I see no distinct raised curl on this bar. About 9 px beyond its second foot there is **one** further open cup at x975–993, linked low to the closed oval at x994–1020. About 4 px farther right the upright eye crosses into a short spur close to the next row's shaft tip at (1039,2749). Its fine diagonal runs separately down-left towards (1012,2766).
+
+Immediately left at x588–681 I see G3a G296 G296 G75, the right eye dark and nearly filled. The thin line at x711 drops from above. Immediately right after about 36 px at x1082–1253 I see G2 G87 G63 G87 G54. The first pair there also has a shared bar, followed directly by an oval without a third cup.

@@ -1,0 +1,13 @@
+mode	source	predicted_scans	ranks_by_wheel	average_rank	equal_or_better	comparisons
+whole	Pisces_Gemini	144	2.0 10.0	6.0	7	20
+whole	pale	144 146 149	2.0 18.0 3.0	7.667	237	1140
+whole	red	144 146 149	17.0 12.5 3.0	10.833	622	1140
+whole	both_bulls	144 146 149	2.0 18.0 3.0 17.0 12.5 3.0	9.25	378	1140
+firm	Pisces_Gemini	144	5.0 4.0	4.5	4	20
+firm	pale	144 146 149	6.0 15.0 2.0	7.667	215	1140
+firm	red	144 146 149	11.5 11.5 1.0	8.0	171	1140
+firm	both_bulls	144 146 149	6.0 15.0 2.0 11.5 11.5 1.0	7.833	111	1140
+details	Pisces_Gemini	144	2.0 11.0	6.5	7	20
+details	pale	144 146 149	2.0 16.0 3.0	7.0	174	1140
+details	red	144 146 149	17.0 11.0 3.0	10.333	570	1140
+details	both_bulls	144 146 149	2.0 16.0 3.0 17.0 11.0 3.0	8.667	312	1140

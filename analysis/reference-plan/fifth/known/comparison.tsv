@@ -1,0 +1,6 @@
+set	consecutive	gapped	matches	either_flank	both_flanks	both_available
+F007	1	2	1	1	1	1
+F007-literal	1	2	0	0	0	0
+index-strict	2515	8747	47	4	0	45
+index-pooled	2500	8691	97	5	0	93
+trial-strict	2512	8713	47	4	0	44

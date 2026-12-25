@@ -4,6 +4,8 @@ This repository records an attempt to read Beinecke MS 408. **We have no indepen
 
 Start with the [research conclusions and corrections](analysis/session-audit/README.md#3-what-to-carry-forward), the [ranked hypotheses](HYPOTHESES.md) or the [illustrated sign guide](analysis/dictionary/10-review/visual/reader-guide/README.md). The [plant label study](analysis/translation/labels/README.md) shows why even a convincing identification of a drawing can leave the adjacent writing unread.
 
+**[Plant references and abbreviations so far](analysis/ingredient-readings/record.md)** · [27 known occurrences](analysis/ingredient-readings/next/sites.tsv) · [Five investigations](analysis/ingredient-readings/README.md) · [13 photographic details to compare locally](analysis/ingredient-readings/index.html) · [Next test with independent AI readers](analysis/ingredient-readings/next/README.md). The five proposed plant links let us trace possible references under an assumption. No ingredient has been independently verified.
+
 ## Using this snapshot
 
 Read the Markdown reports on GitHub. To use the interactive tools, clone or download the repository and open [Reading Book.html](Reading%20Book.html) locally. The sign data and font are included. For the photographs, see [Restore selected scans](#restore-selected-scans).
@@ -55,6 +57,8 @@ For the historic [dictionary family index](analysis/dictionary/04-families/relea
 The [archive index](archive-index.tsv) and [checksums](SHA256SUMS) describe a retired private release. They preserve the file inventory only.
 
 ## Verification
+
+For the [plant and ingredient studies](analysis/ingredient-readings/record.md), run `python3 -B analysis/ingredient-readings/check.py --snapshot` and `python3 -B analysis/ingredient-readings/next/roster.py --check`. The first reports any archived sources omitted from the checkout. Drop `--snapshot` for full source verification with the local archives restored.
 
 Run `python3 analysis/section-questions/refresh.py --check` and `node analysis/parallel/inventory.test.cjs` directly from a fresh checkout. The full book and dictionary checks compare the data against the photographs. Run `python3 restore.py --all` before using those checks.
 

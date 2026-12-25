@@ -1,0 +1,49 @@
+label	mode	probe	slots	eligible	attempts	complete	allfour	cw	ccw	counts
+57v-inner	second	quarter	4	1	1	0	0	0	0	- - 1 -
+57v-inner	second	adjacent	4	1	1	0	0	0	0	- - 1 -
+57v-inner	first	quarter	4	3	1	0	0	0	0	0 - 1 1
+57v-inner	first	adjacent	4	3	1	0	0	0	0	0 - 1 1
+57v-arcs	second	quarter	4	2	1	0	0	0	0	0 - - 0
+57v-arcs	second	adjacent	4	2	1	0	0	0	0	0 - - 0
+57v-arcs	first	quarter	4	3	1	0	0	0	0	0 - 2 0
+57v-arcs	first	adjacent	4	3	1	0	0	0	0	0 - 2 0
+67r1	second	quarter	12	8	3	1	0	0	0	0 0 - 1 - 2 1 - 2 1 2 -
+67r1	second	adjacent	12	8	12	0	0	0	0	0 0 - 1 - 2 1 - 2 1 2 -
+67r1	second	filtered	12	8	8	8	0	0	0	0 0 - 1 - 2 1 - 2 1 2 -
+67r1	first	quarter	12	8	3	1	0	0	0	0 0 - 1 - 2 1 - 2 1 2 -
+67r1	first	adjacent	12	8	12	0	0	0	0	0 0 - 1 - 2 1 - 2 1 2 -
+67r1	first	filtered	12	8	8	8	0	0	0	0 0 - 1 - 2 1 - 2 1 2 -
+67r2-inner-ends	second	quarter	12	6	3	0	0	0	0	- 1 - 0 - 0 - 0 0 0 - -
+67r2-inner-ends	second	adjacent	12	6	12	0	0	0	0	- 1 - 0 - 0 - 0 0 0 - -
+67r2-inner-ends	second	filtered	12	6	6	6	0	0	0	- 1 - 0 - 0 - 0 0 0 - -
+67r2-inner-ends	first	quarter	12	8	3	0	0	0	0	- 1 0 0 - 0 - 0 0 0 0 -
+67r2-inner-ends	first	adjacent	12	8	12	1	0	0	0	- 1 0 0 - 0 - 0 0 0 0 -
+67r2-inner-ends	first	filtered	12	8	8	8	0	0	0	- 1 0 0 - 0 - 0 0 0 0 -
+67r2-hub	second	quarter	8	1	2	0	0	0	0	- - 0 - - - - -
+67r2-hub	second	adjacent	8	1	8	0	0	0	0	- - 0 - - - - -
+67r2-hub	first	quarter	8	2	2	0	0	0	0	- - 0 - 0 - - -
+67r2-hub	first	adjacent	8	2	8	0	0	0	0	- - 0 - 0 - - -
+67v2	second	quarter	4	1	1	0	0	0	0	- - 0 -
+67v2	second	adjacent	4	1	1	0	0	0	0	- - 0 -
+67v2	first	quarter	4	2	1	0	0	0	0	- 0 0 -
+67v2	first	adjacent	4	2	1	0	0	0	0	- 0 0 -
+73r-top	second	quarter	4	3	1	0	0	0	0	0 - 1 2
+73r-top	second	adjacent	4	3	1	0	0	0	0	0 - 1 2
+73r-top	first	quarter	4	3	1	0	0	0	0	0 - 1 2
+73r-top	first	adjacent	4	3	1	0	0	0	0	0 - 1 2
+73v-top	second	quarter	4	2	1	0	0	0	0	- 1 1 -
+73v-top	second	adjacent	4	2	1	0	0	0	0	- 1 1 -
+73v-top	first	quarter	4	2	1	0	0	0	0	- 1 1 -
+73v-top	first	adjacent	4	2	1	0	0	0	0	- 1 1 -
+69v	second	quarter	28	22	7	3	0	0	0	- 0 0 0 1 2 2 1 1 1 - - 0 1 - 0 2 1 2 0 1 0 - 2 1 - 2 0
+69v	second	adjacent	28	22	28	10	0	0	0	- 0 0 0 1 2 2 1 1 1 - - 0 1 - 0 2 1 2 0 1 0 - 2 1 - 2 0
+69v	second	filtered	28	22	22	22	0	0	0	- 0 0 0 1 2 2 1 1 1 - - 0 1 - 0 2 1 2 0 1 0 - 2 1 - 2 0
+69v	first	quarter	28	23	7	3	0	0	0	- 0 0 0 1 2 2 1 1 1 - - 0 1 - 0 2 1 2 0 1 0 - 2 1 0 2 0
+69v	first	adjacent	28	23	28	12	0	0	0	- 0 0 0 1 2 2 1 1 1 - - 0 1 - 0 2 1 2 0 1 0 - 2 1 0 2 0
+69v	first	filtered	28	23	23	23	0	0	0	- 0 0 0 1 2 2 1 1 1 - - 0 1 - 0 2 1 2 0 1 0 - 2 1 0 2 0
+70r1	second	adjacent	9	5	9	0	0	0	0	0 - - 0 - 1 0 - 0
+70r1	second	filtered	9	5	5	5	0	0	0	0 - - 0 - 1 0 - 0
+70r1	first	adjacent	9	7	9	2	0	0	0	0 0 0 0 - 1 0 - 0
+70r1	first	filtered	9	7	7	7	0	0	0	0 0 0 0 - 1 0 - 0
+69r	second	adjacent	6	0	6	0	0	0	0	- - - - - -
+69r	first	adjacent	6	0	6	0	0	0	0	- - - - - -

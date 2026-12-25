@@ -1,0 +1,13 @@
+division	strict	test	source_agreements	hits	exclusive	learnable	different	different_prior	triples_with_hit	with_exclusive	with_prior	with_different	with_different_prior
+index	1	exact1	3	0	0	0	0	0	4	1	4	4	4
+index	1	exact2	0	0	0	0	0	0	0	0	0	0	0
+index	1	curl1	7	0	0	0	0	0	4	1	2	4	2
+index	1	curl2	13	1	0	0	1	0	7	1	5	4	2
+index	0	exact1	3	0	0	0	0	0	23	4	23	23	23
+index	0	exact2	0	0	0	0	0	0	0	0	0	0	0
+index	0	curl1	8	4	0	4	4	4	35	4	27	35	27
+index	0	curl2	14	4	0	1	4	1	30	7	20	29	19
+trial	1	exact1	3	0	0	0	0	0	4	1	4	4	4
+trial	1	exact2	0	0	0	0	0	0	0	0	0	0	0
+trial	1	curl1	7	0	0	0	0	0	4	1	2	4	2
+trial	1	curl2	13	1	0	0	1	0	7	1	5	4	2

@@ -1,0 +1,73 @@
+mode	spacing	area	matching	selection	eligible	observed	paired	controls	bare	prefixed	control_bare	control_prefixed	mean_rate	mean_control	matched_captions
+pool	indexed	ingredients	bare	V44	1	1	0	0	0	0	0	0			
+pool	indexed	ingredients	bare	other_captions	39	9	4	27	12	2	44	24	0.0455	0.1505	F073 F095 F117 F187
+pool	indexed	ingredients	bare	all_captions	40	10	4	27	12	2	44	24	0.0455	0.1505	F073 F095 F117 F187
+pool	indexed	ingredients	total	V44	1	1	0	0	0	0	0	0			
+pool	indexed	ingredients	total	other_captions	39	9	5	29	19	5	32	10	0.0964	0.1901	F073 F087 F095 F117 F187
+pool	indexed	ingredients	total	all_captions	40	10	5	29	19	5	32	10	0.0964	0.1901	F073 F087 F095 F117 F187
+pool	indexed	ingredients	all	V44	1	1	1	20	8	10	30	15	0.5556	0.255	F234
+pool	indexed	ingredients	all	other_captions	39	9	9	60	52	33	154	96	0.1952	0.2249	F019 F070 F084 F073 F087 F095 F097 F117 F177 F187
+pool	indexed	ingredients	all	all_captions	40	10	10	60	60	43	154	96	0.2312	0.2279	F019 F070 F084 F073 F087 F095 F097 F117 F177 F187 F234
+pool	indexed	starred	bare	V44	1	1	1	1	13	10	15	20	0.4348	0.5714	F234
+pool	indexed	starred	bare	other_captions	39	20	14	103	130	96	272	146	0.2615	0.224	F005 F006 F058 F063 F068 F076 F073 F082 F087 F097 F109 F117 F133 F140 F187
+pool	indexed	starred	bare	all_captions	40	21	15	104	143	106	287	166	0.2731	0.2472	F005 F006 F058 F063 F068 F076 F073 F082 F087 F097 F109 F117 F133 F140 F187 F234
+pool	indexed	starred	total	V44	1	1	0	0	0	0	0	0			
+pool	indexed	starred	total	other_captions	39	20	17	166	141	105	323	218	0.3797	0.306	F005 F006 F036 F058 F063 F068 F076 F073 F082 F095 F097 F102 F109 F117 F133 F140 F177 F187
+pool	indexed	starred	total	all_captions	40	21	17	166	141	105	323	218	0.3797	0.306	F005 F006 F036 F058 F063 F068 F076 F073 F082 F095 F097 F102 F109 F117 F133 F140 F177 F187
+pool	indexed	starred	all	V44	1	1	1	99	13	10	293	345	0.4348	0.3685	F234
+pool	indexed	starred	all	other_captions	39	20	20	264	321	296	1157	1122	0.4142	0.3628	F005 F006 F019 F036 F058 F063 F068 F076 F070 F084 F073 F082 F087 F095 F097 F102 F109 F117 F133 F140 F177 F187
+pool	indexed	starred	all	all_captions	40	21	21	264	334	306	1157	1122	0.4151	0.3631	F005 F006 F019 F036 F058 F063 F068 F076 F070 F084 F073 F082 F087 F095 F097 F102 F109 F117 F133 F140 F177 F187 F234
+pool	firm	ingredients	bare	V44	1	1	1	1	3	8	3	1	0.7273	0.25	F234
+pool	firm	ingredients	bare	other_captions	39	7	4	11	11	13	20	12	0.2548	0.2232	F073 F097 F117 F177
+pool	firm	ingredients	bare	all_captions	40	8	5	12	14	21	23	13	0.3493	0.2286	F073 F097 F117 F177 F234
+pool	firm	ingredients	total	V44	1	1	1	1	3	8	4	4	0.7273	0.5	F234
+pool	firm	ingredients	total	other_captions	39	7	5	10	14	15	18	9	0.2838	0.2024	F073 F087 F097 F117 F177
+pool	firm	ingredients	total	all_captions	40	8	6	11	17	23	22	13	0.3577	0.252	F073 F087 F097 F117 F177 F234
+pool	firm	ingredients	all	V44	1	1	1	15	3	8	20	8	0.7273	0.25	F234
+pool	firm	ingredients	all	other_captions	39	7	5	26	14	15	70	44	0.2838	0.1655	F073 F087 F097 F117 F177
+pool	firm	ingredients	all	all_captions	40	8	6	41	17	23	90	52	0.3577	0.1796	F073 F087 F097 F117 F177 F234
+pool	firm	starred	bare	V44	1	1	0	0	0	0	0	0			
+pool	firm	starred	bare	other_captions	39	15	10	50	54	30	128	74	0.2094	0.2465	F005 F006 F058 F063 F073 F082 F087 F117 F133 F177
+pool	firm	starred	bare	all_captions	40	16	10	50	54	30	128	74	0.2094	0.2465	F005 F006 F058 F063 F073 F082 F087 F117 F133 F177
+pool	firm	starred	total	V44	1	1	1	3	5	0	3	12	0.0	0.7778	F234
+pool	firm	starred	total	other_captions	39	15	12	59	54	33	112	66	0.3411	0.3461	F005 F006 F058 F063 F073 F082 F087 F102 F109 F117 F133 F177
+pool	firm	starred	total	all_captions	40	16	13	62	59	33	115	78	0.3149	0.3793	F005 F006 F058 F063 F073 F082 F087 F102 F109 F117 F133 F177 F234
+pool	firm	starred	all	V44	1	1	1	52	5	0	116	120	0.0	0.3325	F234
+pool	firm	starred	all	other_captions	39	15	15	133	119	110	392	360	0.3697	0.3433	F005 F006 F019 F058 F063 F070 F084 F073 F082 F087 F102 F109 F117 F133 F177 F187
+pool	firm	starred	all	all_captions	40	16	16	133	124	110	392	360	0.3466	0.3426	F005 F006 F019 F058 F063 F070 F084 F073 F082 F087 F102 F109 F117 F133 F177 F187 F234
+detail	indexed	ingredients	bare	V44	1	1	1	1	7	10	6	0	0.5882	0.0	F234
+detail	indexed	ingredients	bare	other_captions	40	7	4	14	13	14	30	11	0.2663	0.15	F087 F117 F177 F187
+detail	indexed	ingredients	bare	all_captions	41	8	5	15	20	24	36	11	0.3307	0.12	F087 F117 F177 F187 F234
+detail	indexed	ingredients	total	V44	1	1	0	0	0	0	0	0			
+detail	indexed	ingredients	total	other_captions	40	7	3	13	3	1	9	7	0.1667	0.35	F087 F117 F187
+detail	indexed	ingredients	total	all_captions	41	8	3	13	3	1	9	7	0.1667	0.35	F087 F117 F187
+detail	indexed	ingredients	all	V44	1	1	1	14	7	10	19	8	0.5882	0.2857	F234
+detail	indexed	ingredients	all	other_captions	40	7	5	38	17	14	113	76	0.213	0.229	F087 F097 F117 F177 F187
+detail	indexed	ingredients	all	all_captions	41	8	6	52	24	24	132	84	0.2756	0.2385	F087 F097 F117 F177 F187 F234
+detail	indexed	starred	bare	V44	1	1	1	1	13	10	12	13	0.4348	0.52	F234
+detail	indexed	starred	bare	other_captions	40	17	12	99	43	36	183	115	0.2324	0.2278	F005 F006 F058 F063 F073 F082 F097 F117 F133 F140 F177 F187
+detail	indexed	starred	bare	all_captions	41	18	13	100	56	46	195	128	0.248	0.2503	F005 F006 F058 F063 F073 F082 F097 F117 F133 F140 F177 F187 F234
+detail	indexed	starred	total	V44	1	1	1	1	13	10	12	13	0.4348	0.52	F234
+detail	indexed	starred	total	other_captions	40	17	15	136	43	39	184	126	0.386	0.2976	F005 F006 F036 F058 F063 F073 F082 F087 F097 F102 F117 F133 F140 F177 F187
+detail	indexed	starred	total	all_captions	41	18	16	137	56	49	196	139	0.389	0.3115	F005 F006 F036 F058 F063 F073 F082 F087 F097 F102 F117 F133 F140 F177 F187 F234
+detail	indexed	starred	all	V44	1	1	1	92	13	10	263	294	0.4348	0.3729	F234
+detail	indexed	starred	all	other_captions	40	17	17	268	119	128	1122	1028	0.3725	0.343	F005 F006 F019 F036 F058 F063 F070 F073 F082 F087 F097 F102 F117 F133 F140 F177 F187
+detail	indexed	starred	all	all_captions	41	18	18	268	132	138	1122	1028	0.3759	0.3447	F005 F006 F019 F036 F058 F063 F070 F073 F082 F087 F097 F102 F117 F133 F140 F177 F187 F234
+detail	firm	ingredients	bare	V44	1	1	1	2	3	8	5	4	0.7273	0.425	F234
+detail	firm	ingredients	bare	other_captions	40	4	3	12	6	9	25	11	0.2308	0.136	F097 F117 F177
+detail	firm	ingredients	bare	all_captions	41	5	4	14	9	17	30	15	0.3549	0.2083	F097 F117 F177 F234
+detail	firm	ingredients	total	V44	1	1	0	0	0	0	0	0			
+detail	firm	ingredients	total	other_captions	40	4	3	10	6	9	13	7	0.2308	0.2235	F097 F117 F177
+detail	firm	ingredients	total	all_captions	41	5	3	10	6	9	13	7	0.2308	0.2235	F097 F117 F177
+detail	firm	ingredients	all	V44	1	1	1	13	3	8	16	7	0.7273	0.2962	F234
+detail	firm	ingredients	all	other_captions	40	4	3	27	6	9	70	44	0.2308	0.1481	F097 F117 F177
+detail	firm	ingredients	all	all_captions	41	5	4	40	9	17	86	51	0.3549	0.1851	F097 F117 F177 F234
+detail	firm	starred	bare	V44	1	1	1	2	5	0	13	23	0.0	0.6375	F234
+detail	firm	starred	bare	other_captions	40	12	7	34	16	6	80	55	0.1476	0.2263	F005 F006 F058 F082 F117 F133 F177
+detail	firm	starred	bare	all_captions	41	13	8	36	21	6	93	78	0.1292	0.2777	F005 F006 F058 F082 F117 F133 F177 F234
+detail	firm	starred	total	V44	1	1	1	3	5	0	3	10	0.0	0.7667	F234
+detail	firm	starred	total	other_captions	40	12	9	38	16	8	44	31	0.337	0.4013	F005 F006 F058 F082 F087 F102 F117 F133 F177
+detail	firm	starred	total	all_captions	41	13	10	41	21	8	47	41	0.3033	0.4378	F005 F006 F058 F082 F087 F102 F117 F133 F177 F234
+detail	firm	starred	all	V44	1	1	1	47	5	0	101	98	0.0	0.3207	F234
+detail	firm	starred	all	other_captions	40	12	12	135	44	50	373	322	0.3262	0.3359	F005 F006 F019 F058 F070 F082 F087 F102 F117 F133 F177 F187
+detail	firm	starred	all	all_captions	41	13	13	135	49	50	373	322	0.3011	0.3347	F005 F006 F019 F058 F070 F082 F087 F102 F117 F133 F177 F187 F234

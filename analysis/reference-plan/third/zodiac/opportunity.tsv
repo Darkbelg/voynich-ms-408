@@ -1,0 +1,15 @@
+test	adjacent	pairs	both_elsewhere	both_close	passages
+any	1	140	49	15	195
+any	0	605	208	67	293
+bounded	1	140	33	6	21
+bounded	0	605	139	26	50
+detailed	1	140	44	13	156
+detailed	0	605	196	63	263
+bounded_detailed	1	140	30	5	20
+bounded_detailed	0	605	133	23	45
+firm	1	140	18	0	0
+firm	0	605	82	8	10
+no_internal_gap	1	140	22	4	19
+no_internal_gap	0	605	103	21	42
+firm_and_no_internal_gap	1	140	12	0	0
+firm_and_no_internal_gap	0	605	70	8	10

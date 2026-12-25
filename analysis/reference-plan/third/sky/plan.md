@@ -1,0 +1,11 @@
+# Which star inscriptions travel together?
+
+I read the [sky comparison](../../../sky/README.md), [S33 comparison](../../../grounding/frequency/README.md), [star search](../../../grounding/star-search/README.md) including the V40 combination, and [section questions](../../../section-questions/wheels.md) before running this check. Earlier work reports where individual field inscriptions recur and tests four radial pairs in another diagram. I have seen those counts, these locations and Bouchard’s earlier results. Many sites have therefore already been examined.
+
+Here I test whether nearby inscriptions **within one field** on f68r1 or f68r2 form a pair reproduced together outside f68r. This could support a common reference if two independent contexts give the same distinctive pair. A formula, very common endings or a repeated layout may explain a match.
+
+1. Choose all 53 field inscriptions in the previous search. Use the book's complete segments, preserving all internal runs and requiring assigned non-tentative locations. Pool variants first and separately report exact variants. Locate each inscription by the centre of its bounding box. Keep each location's nearest other inscription on its panel including unresolved ones. Collapse reciprocal pairs and exclude pairs with identical writing. This is proximity of **inscriptions**, no identification of individual stars.
+2. Seek both adjacent, either order, in one segment on another scan as two whole inscriptions with preserved divisions. Secondary tests allow any intervening runs in the same segment and remove internal run divisions in both inscriptions. Check both panels and also retain non-nearest pairs as controls. Check if a pair recurs on more than one other scan. In particular ask if the already known S33 sites on f22v and f23v also bring a common companion from the left field.
+3. Shuffle complete inscriptions on each field to assess the contribution of proximity. Keep their wording, frequencies and destination hits intact. A match involving only uncertain divisions or two common groups need not favour a name. The absence of a match would weigh against joint quotation for this sample and rule, with no implication that a single inscription could not name a star.
+
+Restrict the separate destinations to scans 3–178, omitting 123. This leaves f102 and the late starred test area out.

@@ -1,0 +1,17 @@
+kind	test	count	prediction	opening	echo_else_opening
+two	all	138	61	48	44
+two	copy	33	16	12	18
+two	not_copy	105	45	36	26
+two	other_openings	105	48	48	40
+more	all	114	5	10	11
+more	copy	19	1	1	1
+more	not_copy	95	4	9	10
+more	other_openings	61	1	1	3
+both	all	252	66	58	55
+both	copy	52	17	13	19
+both	not_copy	200	49	45	36
+both	other_openings	166	49	49	43
+short	all	36			
+short	copy	7			
+short	not_copy	29			
+short	other_openings	35			

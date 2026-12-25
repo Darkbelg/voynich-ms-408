@@ -1,0 +1,10 @@
+# Independent visual reading of 149028009–018
+
+Reader bull_b. I used the definitions and both illustrated sheets with [Yale 1006222, f82r](../../../../images/149_82r_1006222.tif), including the rows above and below. Positions and gaps are approximate original pixels.
+
+G2 G296 G87 G54   G1 G87 G3b G296 G296 G75
+
+- At x709–761, y2378–2399 two separate right-opening feet have what looks like a shared bare top. It is light and broken for about 3–4 px near x737. Two independent G296 remain possible. The descent from the row above stops near (732,2367), clear of the bar. I see no raised mark on this pair. One further cup at x765–783 has its own top. A fine low dash leads toward a separate closed ring at x791–816. After about 6 px the eye at (836,2381) has a heavy lower spur and a broken fine diagonal to (803,2417).
+- After about 28 px at body height a triangular head at (888,2386) links to a separate dark ring with a narrow light centre (926,2394). The head's shaft drops to (889,2436), just clear of the bar below. About 10 px beyond the ring two shafts reach separate feet at (952,2402) and (966,2402). A triangular return encloses a light centre at (949,2367). The diagonal above belongs to the preceding row. The right tip at (984,2364) is a filled paddle with a lighter interior, no secure open eye.
+- About 8 px after the right foot there are **two** open cups at x985–1004 and x1006–1023, y2387–2404, with separate top edges and about 2 px between bodies. The second runs into a triangular pocket at x1023–1045. Its right edge drops and fades down-left toward (1010,2434) by the next row. No extra upper eye.
+- Immediately before the span is G57 G8 G8 G9a at x577–681, with the return touching a descent from above near (675,2357), then roughly 28 px of space. After the span, roughly 29 px to the right, G5 has two feet at x1074–1119 and a hook at (1102,2349) passing through its bar. A separate descent from above curves down to its left. Only one additional G296 follows before G64 G75.

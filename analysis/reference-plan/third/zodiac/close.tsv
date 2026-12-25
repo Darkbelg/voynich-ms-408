@@ -1,0 +1,1044 @@
+test	first	second	adjacent	hits_first	hits_second	same_order	folio	row_first	row_second	start_first	start_second	before_first	after_first	before_second	after_second
+any	70v2-outer-3	70v2-outer-5	0	1	20	0	f94v and 95r	11	10	170022006	170021001	internal	possible	start	possible
+any	70v2-outer-3	70v2-outer-8	0	1	20	0	f94v and 95r	11	10	170022006	170021001	internal	possible	start	possible
+any	70v2-outer-5	70v2-outer-11	0	20	49	0	f43r	5	4	85005016	85004037	internal	possible	internal	possible
+any	70v2-outer-5	70v2-outer-11	0	20	49	1	f78r	29	30	141035014	141036033	internal	clear	clear	possible
+any	70v2-outer-6	70v2-outer-7	1	76	17	0	f77v	28	28	140028027	140028018	internal	internal	internal	possible
+any	70v2-outer-6	70v2-outer-11	0	76	49	1	f41v	2	3	82003021	82004023	internal	internal	possible	end
+any	70v2-outer-6	70v2-outer-11	0	76	49	0	f48v	9	8	96020006	96017001	possible	internal	start	possible
+any	70v2-outer-6	70v2-outer-11	0	76	49	0	f58r	32	32	115032034	115032003	internal	internal	internal	clear
+any	70v2-outer-6	70v2-outer-11	0	76	49	1	f58r	32	33	115032034	115033033	internal	internal	internal	clear
+any	70v2-outer-6	70v2-outer-11	0	76	49	1	f58v	24	25	116024002	116025023	internal	internal	internal	clear
+any	70v2-outer-6	70v2-outer-11	0	76	49	0	f58v	28	28	116028020	116028015	clear	internal	clear	clear
+any	70v2-outer-6	70v2-outer-11	0	76	49	1	f75v	7	8	136007011	136008021	internal	internal	internal	end
+any	70v2-outer-6	70v2-outer-13	0	76	30	1	f33r	2	2	65002016	65002023	clear	internal	internal	clear
+any	70v2-outer-6	70v2-outer-13	0	76	30	0	f33r	2	2	65002023	65002016	internal	internal	clear	possible
+any	70v2-outer-6	70v2-outer-13	0	76	30	0	f54v	10	9	108010013	108009018	internal	internal	clear	end
+any	70v2-outer-6	70v2-outer-13	0	76	30	0	f89v (part) and 90r	12	12	164012021	164012015	clear	internal	clear	clear
+any	70v2-outer-6	70v2-outer-14	0	76	9	0	f43r	2	2	85002031	85002007	clear	internal	possible	internal
+any	70v2-outer-6	70v2-outer-15	0	76	14	1	f43r	2	3	85002031	85003033	clear	internal	internal	clear
+any	70v2-outer-6	70v2-outer-15	0	76	14	0	f80v	9	8	146009023	146008037	internal	internal	internal	end
+any	70v2-outer-6	70v2-outer-16	0	76	19	0	f47v	13	12	94023006	94020004	clear	end	internal	internal
+any	70v2-outer-6	70v2-outer-16	0	76	19	1	f66r	20	20	119020007	119020032	internal	internal	clear	clear
+any	70v2-outer-6	70v2-outer-19	0	76	19	0	f47v	13	12	94023006	94020004	clear	end	internal	internal
+any	70v2-outer-6	70v2-outer-19	0	76	19	1	f66r	20	20	119020007	119020032	internal	internal	clear	clear
+any	70v2-outer-7	70v2-outer-11	0	17	49	1	f41v	2	3	82003021	82004023	internal	end	possible	end
+any	70v2-outer-8	70v2-outer-11	0	20	49	0	f43r	5	4	85005016	85004037	internal	possible	internal	possible
+any	70v2-outer-8	70v2-outer-11	0	20	49	1	f78r	29	30	141035014	141036033	internal	clear	clear	possible
+any	70v2-outer-11	70v2-outer-13	0	49	30	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+any	70v2-outer-11	70v2-outer-13	0	49	30	1	f58r	32	32	115032003	115032034	internal	clear	internal	end
+any	70v2-outer-11	70v2-outer-13	0	49	30	0	f58r	33	32	115033033	115032034	internal	clear	internal	end
+any	70v2-outer-11	70v2-outer-13	0	49	30	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+any	70v2-outer-11	70v2-outer-15	0	49	14	0	f43r	4	3	85004037	85003033	internal	possible	internal	clear
+any	70v2-outer-11	70v2-outer-16	0	49	19	1	f86v (part) (part of 85-86 foldout)	20	21	157020019	157021022	possible	internal	internal	possible
+any	70v2-outer-11	70v2-outer-18	0	49	2	1	f50v	2	3	100002020	100003008	internal	clear	internal	possible
+any	70v2-outer-11	70v2-outer-19	0	49	19	1	f86v (part) (part of 85-86 foldout)	20	21	157020019	157021022	possible	internal	internal	possible
+any	70v2-outer-13	70v2-outer-14	1	30	9	0	f43r	2	2	85002031	85002007	clear	clear	possible	internal
+any	70v2-outer-13	70v2-outer-15	0	30	14	1	f43r	2	3	85002031	85003033	clear	clear	internal	clear
+any	70v2-outer-13	70v2-outer-16	0	30	19	1	f66r	20	20	119020007	119020032	internal	clear	clear	clear
+any	70v2-outer-13	70v2-outer-19	0	30	19	1	f66r	20	20	119020007	119020032	internal	clear	clear	clear
+any	70v2-outer-14	70v2-outer-15	1	9	14	1	f43r	2	3	85002007	85003033	possible	internal	internal	clear
+any	70v2-outer-15	70v2-outer-16	1	14	19	0	f84v	13	12	154013045	154012002	internal	end	internal	possible
+any	70v2-outer-15	70v2-outer-19	0	14	19	0	f84v	13	12	154013045	154012002	internal	end	internal	possible
+any	70v1-outer-3	70v1-outer-4	1	4	49	1	f58r	11	12	115011025	115012028	clear	clear	clear	possible
+any	71v-inner-1	71v-inner-2	1	4	5	1	f95v (part)	3	4	171003028	171004030	clear	end	clear	possible
+any	71v-outer-2	71v-outer-5	0	20	6	0	f99v	5	4	176019006	176016001	possible	possible	start	possible
+any	72r1-outer-2	72r1-outer-5	0	2	1	0	f58r	11	10	115011008	115010017	internal	clear	clear	clear
+any	72r2-inner-1	72r2-inner-4	0	2	30	1	f58v	9	10	116009001	116010036	start	possible	clear	possible
+any	72r2-middle-2	72r2-middle-6	0	49	7	0	f82r	3	2	149003015	149002014	internal	possible	internal	possible
+any	72r2-middle-2	72r2-middle-8	0	49	10	1	f58r	1	2	115001032	115002035	clear	clear	internal	end
+any	72r2-middle-2	72r2-middle-8	0	49	10	0	f58r	3	2	115003028	115002035	clear	clear	internal	end
+any	72r2-middle-2	72r2-middle-8	0	49	10	1	f58v	16	17	116016010	116017026	clear	clear	internal	clear
+any	72r2-middle-2	72r2-middle-11	0	49	4	1	f34r	14	15	67036001	67037001	start	possible	start	possible
+any	72r2-middle-2	72r2-middle-14	0	49	2	0	f58r	12	11	115012028	115011008	clear	possible	internal	clear
+any	72r2-middle-2	72r2-middle-16	0	49	6	0	f58v	16	15	116016010	116015008	clear	clear	possible	internal
+any	72r2-middle-2	72r2-middle-16	0	49	6	1	f58v	25	26	116025023	116026021	internal	clear	possible	possible
+any	72r2-middle-8	72r2-middle-16	0	10	6	1	f58r	23	24	115023015	115024021	clear	clear	clear	clear
+any	72r2-middle-8	72r2-middle-16	0	10	6	1	f58r	24	24	115024014	115024021	clear	possible	clear	clear
+any	72r2-middle-14	72r2-middle-15	1	2	1	0	f58r	11	10	115011008	115010017	internal	clear	clear	clear
+any	72v3-outer-5	72v3-outer-15	0	49	30	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+any	72v3-outer-5	72v3-outer-15	0	49	30	1	f58r	32	32	115032003	115032034	internal	clear	internal	end
+any	72v3-outer-5	72v3-outer-15	0	49	30	0	f58r	33	32	115033033	115032034	internal	clear	internal	end
+any	72v3-outer-5	72v3-outer-15	0	49	30	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+any	72v2-outer-11	72v2-outer-12	1	12	52	1	f87r	8	9	159008018	159009009	internal	end	clear	clear
+any	72v2-outer-11	72v2-outer-14	0	12	86	1	f53r	7	8	105010001	105011002	start	possible	internal	clear
+any	72v2-outer-11	72v2-outer-14	0	12	86	1	f56r	6	7	111007001	111008002	start	clear	internal	possible
+any	72v2-outer-12	72v2-outer-14	0	52	86	1	f88r	5	6	161005002	161006020	possible	clear	clear	clear
+any	72v2-inner-2	72v2-inner-9	0	10	24	1	f26v	6	6	52006002	52006046	internal	clear	possible	end
+any	72v2-inner-2	72v2-inner-9	0	10	24	1	f50v	10	11	100011017	100013011	internal	end	internal	end
+any	72v2-inner-3	72v2-inner-8	0	1	21	0	f48r	1	1	95001046	95001014	possible	end	possible^	possible
+any	72v1-outer-1	72v1-outer-10	0	10	20	1	f89v (part)	8	9	163008032	163009006	internal	clear	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	0	f41v	4	3	82006013	82005008	internal	internal	possible	possible
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f57r	3	4	113003016	113004018	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f57r	3	4	113003016	113004030	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	0	f66r	5	5	119005010	119005002	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f66r	5	5	119005010	119005033	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	0	f66r	5	5	119005017	119005002	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f66r	5	5	119005017	119005033	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	0	f66r	6	5	119006015	119005002	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	0	f66r	6	5	119006015	119005033	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	0	f67r	10	10	121065031	121065005	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f88v and 89r	11	12	162011002	162012008	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f96r	2	2	173002021	173002028	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f99v	8	9	176022024	176029014	possible	internal	internal	possible
+any	72v1-outer-8	72v1-outer-10	0	69	20	1	f100r	3	4	177003016	177004023	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-12	0	69	49	0	f41v	4	3	82006013	82004023	internal	internal	possible	end
+any	72v1-outer-8	72v1-outer-12	0	69	49	1	f48v	8	8	96015001	96017001	start	internal	start	possible
+any	72v1-outer-8	72v1-outer-12	0	69	49	1	f66r	26	27	119026011	119027024	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-12	0	69	49	1	f100r	3	3	177003016	177003040	internal	internal	clear	internal
+any	72v1-outer-8	72v1-outer-16	0	69	67	1	f57r	7	7	113008001	113008011	start	clear	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f41v	5	4	82009013	82006013	possible	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f41v	5	6	82009013	82011013	possible	internal	possible	end
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f41v	6	7	82011013	82013006	possible	internal	clear	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f41v	7	6	82013006	82011013	clear	internal	possible	end
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f65v	5	5	118009006	118010013	clear	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f65v	5	5	118010013	118009006	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f66r	5	5	119005010	119005017	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f66r	5	6	119005010	119006015	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f66r	5	5	119005017	119005010	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f66r	5	6	119005017	119006015	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f66r	6	5	119006015	119005010	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f66r	6	5	119006015	119005017	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	6	6	162006009	162006026	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	6	7	162006009	162007015	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	6	7	162006009	162007035	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	6	6	162006026	162006009	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	6	7	162006026	162007015	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	6	7	162006026	162007035	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	7	6	162007015	162006009	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	7	6	162007015	162006026	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	7	162007015	162007035	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	8	162007015	162008008	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	8	162007015	162008017	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	8	162007015	162008038	internal	internal	internal	end
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	7	6	162007035	162006009	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	7	6	162007035	162006026	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	7	7	162007035	162007015	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	8	162007035	162008008	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	8	162007035	162008017	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	7	8	162007035	162008038	internal	internal	internal	end
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	7	162008008	162007015	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	7	162008008	162007035	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	8	8	162008008	162008017	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	8	8	162008008	162008038	internal	internal	internal	end
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	7	162008017	162007015	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	7	162008017	162007035	clear	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	8	162008017	162008008	clear	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	1	f88v and 89r	8	8	162008017	162008038	clear	internal	internal	end
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	7	162008038	162007015	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	7	162008038	162007035	internal	internal	internal	possible
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	8	162008038	162008008	internal	internal	internal	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	8	8	162008038	162008017	internal	internal	clear	clear
+any	72v1-outer-8	72v1-outer-20	0	69	52	0	f88v and 89r	11	10	162011002	162010029	internal	internal	clear	possible
+any	72v1-outer-10	72v1-outer-12	0	20	49	0	f41v	3	3	82005008	82004023	possible	possible	possible	end
+any	72v1-outer-10	72v1-outer-12	0	20	49	0	f100r	4	3	177004023	177003040	internal	clear	clear	internal
+any	72v1-outer-10	72v1-outer-20	0	20	52	1	f41v	3	4	82005008	82006013	possible	possible	internal	possible
+any	72v1-outer-10	72v1-outer-20	0	20	52	0	f57r	4	3	113004018	113003016	internal	possible	internal	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	0	f57r	4	3	113004030	113003016	clear	clear	internal	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	1	f66r	5	5	119005002	119005010	internal	clear	internal	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	1	f66r	5	5	119005002	119005017	internal	clear	internal	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	1	f66r	5	6	119005002	119006015	internal	clear	clear	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	0	f66r	5	5	119005033	119005010	internal	clear	internal	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	0	f66r	5	5	119005033	119005017	internal	clear	internal	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	1	f66r	5	6	119005033	119006015	internal	clear	clear	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	1	f67r	10	10	121065005	121065031	internal	clear	clear	clear
+any	72v1-outer-10	72v1-outer-20	0	20	52	0	f96r	2	2	173002028	173002021	internal	possible	internal	possible
+any	72v1-outer-10	72v1-outer-20	0	20	52	0	f100r	4	3	177004023	177003016	internal	clear	internal	possible
+any	72v1-outer-12	72v1-outer-16	0	49	67	0	f43r	4	4	85004037	85004009	internal	possible	internal	possible
+any	72v1-outer-12	72v1-outer-16	0	49	67	1	f78r	30	31	141036033	141037001	clear	possible	start	clear
+any	72v1-outer-12	72v1-outer-16	0	49	67	1	f78r	30	31	141036033	141037008	clear	possible	clear	clear
+any	72v1-outer-12	72v1-outer-16	0	49	67	0	f78r	32	31	141038021	141037001	internal	clear	start	clear
+any	72v1-outer-12	72v1-outer-16	0	49	67	0	f78r	32	31	141038021	141037008	internal	clear	clear	clear
+any	72v1-outer-12	72v1-outer-16	0	49	67	1	f95v	2	3	172002030	172003028	possible	internal	internal	possible
+any	72v1-outer-12	72v1-outer-20	0	49	52	1	f41v	3	4	82004023	82006013	possible	end	internal	possible
+any	72v1-outer-12	72v1-outer-20	0	49	52	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+any	72v1-outer-12	72v1-outer-20	0	49	52	0	f66r	27	26	119027024	119026011	internal	clear	clear	clear
+any	72v1-outer-12	72v1-outer-20	0	49	52	0	f100r	3	3	177003040	177003016	clear	internal	internal	possible
+any	72v1-outer-16	72v1-outer-19	0	67	9	1	f43r	1	2	85001007	85002007	possible	possible	possible	internal
+any	72v1-outer-16	72v1-outer-19	0	67	9	1	f66r	30	31	119030025	119031007	internal	clear	internal	clear
+any	73r-top-1	73r-top-3	0	49	423	0	f41v	3	3	82004023	82004018	possible	end	possible	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f41v	3	3	82004023	82005003	possible	end	clear	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f43r	4	5	85004037	85005026	internal	possible	possible	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f48v	8	7	96017001	96013008	start	possible	clear	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f48v	8	7	96017001	96014005	start	possible	possible	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f48v	8	8	96017001	96016001	start	possible	start	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f48v	8	8	96017001	96016011	start	possible	possible	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f48v	8	9	96017001	96020016	start	possible	possible	end
+any	73r-top-1	73r-top-3	0	49	423	1	f50v	2	3	100002020	100003033	internal	clear	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f66r	27	27	119027024	119027014	internal	clear	internal	clear
+any	73r-top-1	73r-top-3	0	49	423	0	f75v	8	8	136008021	136008009	internal	end	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f75v	8	8	136008021	136008015	internal	end	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f76r	16	17	137016030	137017007	internal	possible	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f77r	27	26	139029028	139028001	internal	end	start	clear
+any	73r-top-1	73r-top-3	0	49	423	1	f77r	27	28	139029028	139030027	internal	end	internal	end
+any	73r-top-1	73r-top-3	0	49	423	0	f78r	30	30	141036033	141036002	clear	possible	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f78v	12	13	142012014	142013012	clear	possible	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f84r	9	8	153009012	153008020	clear	possible	internal	clear
+any	73r-top-1	73r-top-3	0	49	423	1	f84r	9	10	153009012	153010026	clear	possible	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f84v	2	3	154002015	154003008	possible	end	possible	possible
+any	73r-top-1	73r-top-3	0	49	423	1	f84v	2	3	154002015	154003014	possible	end	internal	possible
+any	73r-top-1	73r-top-3	0	49	423	0	f95v	2	2	172002030	172002025	possible	internal	internal	possible
+any	73r-top-1	73r-top-4	0	49	11	1	f58v	28	29	116028015	116029022	clear	clear	clear	clear
+any	73r-top-3	73r-top-4	1	423	11	0	f48r	2	1	95002023	95001037	internal	possible	possible	possible
+any	73r-top-3	73r-top-4	1	423	11	1	f66r	5	6	119005040	119006001	clear	possible	start	clear
+any	73r-inner-10	73r-inner-1	1	47	16	1	f85r (part) 86v (part) (part of 85-86 foldout)	11	12	156011016	156012014	internal	possible	clear	internal
+any	73r-middle-1	73r-middle-4	0	52	265	1	f41v	4	4	82006013	82007015	internal	possible	clear	possible
+any	73r-middle-1	73r-middle-4	0	52	265	1	f41v	7	8	82013006	82014017	clear	possible	possible	end
+any	73r-middle-1	73r-middle-4	0	52	265	0	f65v	5	4	118009006	118008001	clear	clear	start	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f65v	5	4	118010013	118008001	internal	possible	start	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f66r	5	6	119005010	119006029	internal	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f66r	5	6	119005017	119006029	internal	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f66r	6	6	119006015	119006029	clear	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f66r	8	9	119008017	119009035	internal	clear	possible	possible
+any	73r-middle-1	73r-middle-4	0	52	265	1	f66r	22	23	119022031	119023035	internal	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f67r	2	2	121002003	121002027	clear	clear	clear	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f88v and 89r	2	2	162002009	162002030	internal	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f88v and 89r	7	8	162007015	162008002	internal	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	1	f88v and 89r	7	8	162007035	162008002	internal	possible	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f88v and 89r	8	8	162008008	162008002	internal	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f88v and 89r	8	8	162008017	162008002	clear	clear	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f88v and 89r	8	8	162008038	162008002	internal	end	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f88v and 89r	10	10	162010029	162010010	clear	possible	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f96r	2	2	173002021	173002015	internal	possible	possible	possible
+any	73r-middle-1	73r-middle-4	0	52	265	0	f100r	3	2	177003016	177002010	internal	possible	internal	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f100r	3	2	177003016	177002015	internal	possible	clear	clear
+any	73r-middle-1	73r-middle-4	0	52	265	0	f100r	3	3	177003016	177003010	internal	possible	internal	possible
+any	73r-middle-1	73r-middle-4	0	52	265	1	f100v and 101r	1	1	178001009	178001024	internal	clear	clear	clear
+any	73r-middle-1	73r-middle-5	0	52	306	1	f31v	4	4	62004014	62004038	clear	possible	possible	possible
+any	73r-middle-1	73r-middle-5	0	52	306	1	f41v	4	4	82006013	82007009	internal	possible	internal	clear
+any	73r-middle-1	73r-middle-5	0	52	306	1	f41v	4	5	82006013	82009001	internal	possible	start	clear
+any	73r-middle-1	73r-middle-5	0	52	306	0	f41v	6	5	82011013	82009001	possible	end	start	clear
+any	73r-middle-1	73r-middle-5	0	52	306	1	f66r	22	23	119022031	119023006	internal	clear	clear	clear
+any	73r-middle-1	73r-middle-10	0	52	7	0	f66r	5	4	119005010	119004018	internal	clear	internal	possible
+any	73r-middle-1	73r-middle-10	0	52	7	0	f66r	5	4	119005017	119004018	internal	clear	internal	possible
+any	73r-middle-16	73r-middle-1	1	49	52	1	f41v	3	4	82004023	82006013	possible	end	internal	possible
+any	73r-middle-16	73r-middle-1	1	49	52	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+any	73r-middle-16	73r-middle-1	1	49	52	0	f66r	27	26	119027024	119026011	internal	clear	clear	clear
+any	73r-middle-16	73r-middle-1	1	49	52	0	f100r	3	3	177003040	177003016	clear	internal	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f27v	5	6	54007002	54008009	internal	possible	possible	end
+any	73r-middle-4	73r-middle-5	1	265	306	0	f31r	3	2	61003002	61002008	internal	possible	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f31r	3	2	61003013	61002008	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f31v	1	1	62001036	62001017	possible	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f34v	9	10	68009010	68010016	internal	clear	clear	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f41v	4	4	82007015	82007009	clear	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f41v	4	5	82007015	82009001	clear	possible	start	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f43v	15	14	86015027	86014015	internal	clear	clear	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f48v	4	4	96006017	96007007	possible	possible	possible	internal
+any	73r-middle-4	73r-middle-5	1	265	306	0	f66r	23	23	119023035	119023006	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f75r	38	39	135040016	135041016	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f75r	61	61	135067012	135068007	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f75r	61	62	135067012	135069016	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f75r	61	62	135067012	135069032	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f75v	28	28	136048024	136048005	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f75v	30	30	136050036	136050023	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f75v	30	30	136050042	136050023	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f75v	46	45	136068001	136067008	start	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f75v	49	49	136071018	136071011	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	4	5	137004008	137005010	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76r	6	5	137006020	137005010	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	7	8	137007028	137008014	possible	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	12	12	137012015	137012032	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	12	13	137012015	137013025	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	12	12	137012020	137012032	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	12	13	137012020	137013025	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76r	14	13	137014014	137013025	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76r	14	13	137014020	137013025	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76r	29	30	137029001	137030033	start	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76r	47	46	137047012	137046019	internal	clear	possible	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76v	7	6	138013002	138011013	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	7	7	138013002	138013012	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	7	7	138013002	138013030	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	7	8	138013002	138014002	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	7	8	138013002	138014024	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	7	8	138013002	138014030	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	7	8	138013002	138014040	internal	clear	clear	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	11	11	138017020	138017031	internal	possible	clear	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	11	12	138017020	138018019	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76v	24	23	138030002	138029008	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f76v	26	27	138032026	138033008	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f76v	36	35	138042016	138041012	clear	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	19	19	139021037	139021002	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	19	19	139021037	139021018	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	19	19	139021037	139021025	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f77r	19	20	139021037	139022010	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	20	19	139022017	139021002	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	20	19	139022017	139021018	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	20	19	139022017	139021025	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	20	20	139022017	139022010	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f77r	20	21	139022017	139023010	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	21	20	139023023	139022010	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	21	21	139023023	139023010	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f77r	21	22	139023023	139024002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	43	43	139045029	139045002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	43	43	139045029	139045015	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f77r	43	43	139045029	139045022	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f77v	35	35	140035002	140035029	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f78r	22	21	141026013	141025018	internal	clear	clear	end
+any	73r-middle-4	73r-middle-5	1	265	306	0	f78r	22	22	141026013	141026002	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f78r	22	23	141026013	141027002	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f78v	6	7	142006004	142007020	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79r	2	2	143002036	143002002	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79r	2	3	143002036	143003014	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79r	3	2	143003035	143002002	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79r	3	3	143003035	143003014	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79r	4	3	143004025	143003014	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79r	31	32	143031024	143032010	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	8	7	144008029	144007008	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	8	7	144008029	144007022	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	8	8	144008029	144008035	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	8	9	144008029	144009011	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	10	9	144010014	144009011	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	14	13	144014002	144013022	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	14	13	144014002	144013029	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	14	14	144014002	144014029	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	14	14	144014002	144014042	internal	possible	internal	end
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	14	15	144014002	144015008	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	14	13	144014013	144013022	possible	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	14	13	144014013	144013029	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	14	14	144014013	144014029	possible	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	14	14	144014013	144014042	possible	possible	internal	end
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	14	15	144014013	144015008	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	24	23	144024024	144023031	internal	clear	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	24	25	144024024	144025018	internal	clear	possible	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	24	23	144024029	144023031	clear	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	24	25	144024029	144025018	clear	possible	possible	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	24	23	144024035	144023031	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	24	25	144024035	144025018	internal	possible	possible	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	25	25	144025002	144025018	internal	possible	possible	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	29	28	144029026	144028036	clear	possible	possible	end
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	29	30	144029026	144030030	clear	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	29	28	144029036	144028036	possible	possible	possible	end
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	29	30	144029036	144030030	possible	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	34	35	144034008	144035028	internal	clear	possible	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	37	38	144037011	144038014	clear	clear	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	38	38	144038009	144038014	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	38	39	144038009	144039002	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	38	38	144038025	144038014	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f79v	38	39	144038025	144039002	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f79v	41	40	144041007	144040023	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f80r	39	39	145029014	145029002	clear	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f80v	33	33	146033029	146033002	internal	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f81r	8	9	147008007	147009015	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f81r	8	9	147008020	147009015	clear	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f81v	9	10	148009011	148010017	possible	possible	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f81v	11	10	148011006	148010017	internal	possible	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f81v	11	10	148011011	148010017	possible	possible	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	3	2	149003002	149002020	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	4	5	149004018	149005011	clear	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	4	5	149004018	149005030	clear	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	13	12	149013024	149012013	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	13	14	149013024	149014017	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	16	15	149016007	149015002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	16	15	149016007	149015014	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	16	16	149016007	149016036	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	17	16	149017031	149016036	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	17	18	149017031	149117014	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	22	23	149021010	149022002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	23	23	149022015	149022002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	23	23	149022026	149022002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	23	23	149022037	149022002	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	25	25	149024026	149024006	clear	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	25	26	149024026	149025017	clear	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	25	26	149024026	149025029	clear	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	25	26	149024026	149025036	clear	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	29	28	149028002	149027012	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	29	29	149028002	149028035	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	29	28	149028014	149027012	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	29	29	149028014	149028035	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82r	29	28	149028024	149027012	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82r	29	29	149028024	149028035	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82v	14	13	150014023	150013020	possible	possible	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f82v	14	14	150014023	150014008	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82v	14	14	150014023	150014046	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82v	31	31	150031012	150031031	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f82v	31	32	150031012	150032007	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f83r	5	5	151005026	151005037	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f83r	5	6	151005026	151006034	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f83r	20	20	151020017	151020010	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f83r	25	25	151025015	151025002	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f83r	26	25	151026007	151025002	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f83r	26	27	151026007	151027008	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f83v	3	4	152003040	152004030	possible	end	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f83v	7	7	152007002	152007041	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f83v	7	7	152007007	152007041	possible	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84r	1	1	153001009	153001025	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84r	2	1	153002043	153001025	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84r	2	3	153002043	153003021	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84r	3	3	153003002	153003021	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84r	5	5	153005033	153005026	internal	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84r	11	10	153011034	153010032	possible	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84r	11	10	153011034	153010039	possible	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84r	17	17	153017008	153017002	clear	clear	internal	clear
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84r	30	30	153030023	153030008	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	4	5	154004001	154005007	start	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	4	5	154004001	154005025	start	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	4	5	154004007	154005007	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	4	5	154004007	154005025	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	5	5	154005002	154005007	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	5	5	154005002	154005025	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84v	6	5	154006024	154005007	internal	end	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84v	6	5	154006024	154005025	internal	end	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	17	18	154017002	154018007	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	23	24	154023002	154024006	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f84v	36	35	154036033	154035022	internal	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f84v	37	38	154037014	154038008	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f86v (part) (part of 85-86 foldout)	39	40	157039012	157040007	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-5	1	265	306	1	f94v and 95r	8	9	170019001	170009010	start	possible	possible	possible
+any	73r-middle-4	73r-middle-5	1	265	306	0	f95v	9	8	172009027	172008035	internal	possible	possible	end
+any	73r-middle-4	73r-middle-5	1	265	306	0	f99v	10	9	176030004	176029039	possible	internal	possible	possible
+any	73r-middle-4	73r-middle-10	0	265	7	0	f76r	47	46	137047012	137046033	internal	clear	clear	internal
+any	73r-middle-4	73r-middle-12	0	265	3	1	f76r	19	20	137019009	137020003	internal	possible	internal	possible
+any	73r-middle-4	73r-middle-16	0	265	49	0	f41v	4	3	82007015	82004023	clear	possible	possible	end
+any	73r-middle-4	73r-middle-16	0	265	49	0	f58v	7	6	116007005	116006033	internal	clear	clear	clear
+any	73r-middle-4	73r-middle-16	0	265	49	0	f58v	35	34	116035012	116034037	clear	clear	clear	end
+any	73r-middle-4	73r-middle-16	0	265	49	1	f76r	16	16	137016008	137016030	clear	possible	internal	possible
+any	73r-middle-4	73r-middle-16	0	265	49	1	f82r	3	3	149003002	149003015	internal	clear	internal	possible
+any	73r-middle-4	73r-middle-16	0	265	49	0	f82r	4	3	149004018	149003015	clear	clear	internal	possible
+any	73r-middle-4	73r-middle-16	0	265	49	1	f82v	27	27	150027002	150027020	internal	clear	possible	possible
+any	73r-middle-4	73r-middle-16	0	265	49	1	f100r	2	3	177002010	177003040	internal	clear	clear	internal
+any	73r-middle-4	73r-middle-16	0	265	49	1	f100r	2	3	177002015	177003040	clear	clear	clear	internal
+any	73r-middle-4	73r-middle-16	0	265	49	1	f100r	3	3	177003010	177003040	internal	possible	clear	internal
+any	73r-middle-5	73r-middle-10	0	306	7	1	f66r	1	1	119001004	119001039	clear	clear	clear	internal
+any	73r-middle-5	73r-middle-10	0	306	7	0	f66r	2	1	119002029	119001039	internal	clear	clear	internal
+any	73r-middle-5	73r-middle-10	0	306	7	1	f76r	44	45	137044024	137045014	internal	clear	clear	clear
+any	73r-middle-5	73r-middle-10	0	306	7	0	f76r	46	45	137046019	137045014	possible	clear	clear	clear
+any	73r-middle-5	73r-middle-10	0	306	7	1	f76r	46	46	137046019	137046033	possible	clear	clear	internal
+any	73r-middle-5	73r-middle-10	0	306	7	1	f82v	1	1	150001014	150001021	internal	clear	internal	possible
+any	73r-middle-5	73r-middle-16	0	306	49	1	f33v	10	10	66010018	66010024	possible	clear	clear	end
+any	73r-middle-5	73r-middle-16	0	306	49	0	f41v	4	3	82007009	82004023	internal	clear	possible	end
+any	73r-middle-5	73r-middle-16	0	306	49	1	f50v	1	2	100001018	100002020	internal	clear	internal	clear
+any	73r-middle-5	73r-middle-16	0	306	49	1	f77r	27	27	139029002	139029028	internal	possible	internal	end
+any	73r-middle-5	73r-middle-16	0	306	49	1	f77r	27	27	139029009	139029028	internal	possible	internal	end
+any	73r-middle-5	73r-middle-16	0	306	49	0	f77r	28	27	139030020	139029028	internal	possible	internal	end
+any	73r-middle-5	73r-middle-16	0	306	49	1	f78r	32	32	141038007	141038021	internal	possible	internal	clear
+any	73r-middle-5	73r-middle-16	0	306	49	0	f80r	31	31	145021028	145021022	internal	possible	possible	possible
+any	73r-middle-5	73r-middle-16	0	306	49	1	f82r	2	3	149002020	149003015	internal	clear	internal	possible
+any	73r-middle-5	73r-middle-16	0	306	49	1	f84r	8	9	153008011	153009012	internal	clear	clear	possible
+any	73r-middle-5	73r-middle-16	0	306	49	0	f84r	10	9	153010032	153009012	internal	clear	clear	possible
+any	73r-middle-5	73r-middle-16	0	306	49	0	f84r	10	9	153010039	153009012	internal	clear	clear	possible
+any	73r-middle-5	73r-middle-16	0	306	49	1	f94r	5	6	169005030	169006014	clear	clear	clear	clear
+any	73v-top-2	73v-top-4	0	52	8	1	f57r	3	3	113003016	113003039	internal	clear	internal	clear
+any	73v-top-2	73v-top-4	0	52	8	1	f85r (part) (part of 85-86 foldout)	12	13	155012004	155013020	possible	possible	internal	possible
+any	73v-top-2	73v-top-4	0	52	8	0	f85r (part) (part of 85-86 foldout)	14	13	155014016	155013020	clear	clear	internal	possible
+any	73v-top-3	73v-top-4	1	52	8	1	f57r	3	3	113003016	113003039	internal	clear	internal	clear
+any	73v-top-3	73v-top-4	1	52	8	1	f85r (part) (part of 85-86 foldout)	12	13	155012004	155013020	possible	possible	internal	possible
+any	73v-top-3	73v-top-4	1	52	8	0	f85r (part) (part of 85-86 foldout)	14	13	155014016	155013020	clear	clear	internal	possible
+any	73v-inner-6	73v-inner-7	1	17	104	0	f100r	3	3	177003044	177003031	clear	internal	internal	possible
+any	73v-inner-6	73v-inner-10	0	17	423	1	f41v	3	3	82004005	82004018	internal	internal	possible	possible
+any	73v-inner-6	73v-inner-10	0	17	423	1	f41v	3	3	82004005	82005003	internal	internal	clear	possible
+any	73v-inner-6	73v-inner-10	0	17	423	0	f43r	8	7	85008001	85007025	start	internal	possible	clear
+any	73v-inner-6	73v-inner-10	0	17	423	1	f43r	8	9	85008001	85009007	start	internal	internal	possible
+any	73v-inner-6	73v-inner-10	0	17	423	1	f48v	1	2	96001025	96002028	clear	internal	internal	possible
+any	73v-inner-6	73v-inner-10	0	17	423	1	f50v	3	3	100003026	100003033	clear	internal	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f41v	6	7	82011001	82012014	start	possible	clear	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f43v	12	13	86012031	86013032	possible	clear	clear	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f46r	1	1	91001037	91001009	internal	possible	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f46r	2	1	91002017	91001009	internal	internal	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f48r	1	2	95001032	95002023	internal	possible	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f48r	3	2	95003025	95002023	internal	possible	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f48r	7	6	95007006	95006022	internal	clear	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f48r	7	7	95007006	95007045	internal	clear	clear	clear
+any	73v-inner-7	73v-inner-10	0	104	423	0	f48r	8	7	95008009	95007045	possible	clear	clear	clear
+any	73v-inner-7	73v-inner-10	0	104	423	0	f48r	8	7	95008014	95007045	clear	internal	clear	clear
+any	73v-inner-7	73v-inner-10	0	104	423	1	f66r	26	27	119026032	119027014	possible	internal	internal	clear
+any	73v-inner-7	73v-inner-10	0	104	423	0	f76v	21	20	138027005	138026011	clear	clear	internal	clear
+any	73v-inner-7	73v-inner-10	0	104	423	1	f76v	21	22	138027005	138028008	clear	clear	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f76v	21	22	138027005	138028031	clear	clear	internal	clear
+any	73v-inner-7	73v-inner-10	0	104	423	0	f76v	26	25	138032018	138031024	clear	internal	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f81v	26	25	148026040	148025007	possible	end	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f81v	26	26	148026040	148026016	possible	end	clear	clear
+any	73v-inner-7	73v-inner-10	0	104	423	0	f83r	12	11	151012015	151011020	internal	possible	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f83r	12	12	151012015	151012029	internal	possible	possible	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f83r	12	12	151012015	151012035	internal	possible	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	1	f83r	12	13	151012015	151013027	internal	possible	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f84v	30	29	154030024	154029017	internal	internal	possible	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f84v	30	30	154030024	154030013	internal	internal	internal	possible
+any	73v-inner-7	73v-inner-10	0	104	423	0	f84v	38	38	154038030	154038014	possible	possible	possible	possible
+any	73v-middle-3	73v-middle-5	0	17	26	1	f31v	2	3	62002001	62003021	start	clear	internal	possible
+any	73v-middle-3	73v-middle-5	0	17	26	0	f89v (part)	7	6	163007045	163006023	clear	clear	possible	clear
+any	73v-middle-3	73v-middle-6	0	17	52	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+any	73v-middle-3	73v-middle-6	0	17	52	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+any	73v-middle-3	73v-middle-12	0	17	47	1	f30v	2	3	60002018	60003020	internal	possible	internal	possible
+any	73v-middle-3	73v-middle-12	0	17	47	0	f89v (part)	7	6	163007045	163006011	clear	clear	clear	clear
+any	73v-middle-3	73v-middle-12	0	17	47	0	f89v (part) and 90r	11	11	164011027	164011019	internal	clear	clear	possible
+any	73v-middle-3	73v-middle-12	0	17	47	1	f96v	2	3	174002006	174003004	clear	clear	internal	clear
+any	73v-middle-3	73v-middle-12	0	17	47	1	f100v and 101r	18	19	178018015	178019066	clear	clear	clear	internal
+any	73v-middle-3	73v-middle-12	0	17	47	1	f100v and 101r	18	19	178018031	178019066	clear	clear	clear	internal
+any	73v-middle-3	73v-middle-15	0	17	52	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+any	73v-middle-3	73v-middle-15	0	17	52	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+any	73v-middle-3	73v-middle-16	0	17	11	1	f100v and 101r	18	18	178018015	178018043	clear	clear	clear	clear
+any	73v-middle-3	73v-middle-16	0	17	11	1	f100v and 101r	18	18	178018031	178018043	clear	clear	clear	clear
+any	73v-middle-5	73v-middle-6	1	26	52	1	f31v	3	4	62003021	62004014	internal	possible	clear	possible
+any	73v-middle-5	73v-middle-6	1	26	52	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+any	73v-middle-5	73v-middle-6	1	26	52	1	f66r	21	22	119021007	119022031	internal	clear	internal	clear
+any	73v-middle-5	73v-middle-6	1	26	52	1	f86v (part) (part of 85-86 foldout)	28	29	157028025	157029008	internal	possible	internal	possible
+any	73v-middle-5	73v-middle-6	1	26	52	0	f96r	3	2	173003017	173002021	internal	possible	internal	possible
+any	73v-middle-5	73v-middle-12	0	26	47	0	f89v (part)	6	6	163006023	163006011	possible	clear	clear	clear
+any	73v-middle-5	73v-middle-12	0	26	47	0	f89v (part) and 90r	23	22	164023033	164022017	clear	clear	internal	clear
+any	73v-middle-5	73v-middle-12	0	26	47	0	f89v (part) and 90r	23	22	164023033	164022022	clear	clear	clear	possible
+any	73v-middle-5	73v-middle-12	0	26	47	0	f89v (part) and 90r	23	22	164023033	164022038	clear	clear	internal	clear
+any	73v-middle-5	73v-middle-15	0	26	52	1	f31v	3	4	62003021	62004014	internal	possible	clear	possible
+any	73v-middle-5	73v-middle-15	0	26	52	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+any	73v-middle-5	73v-middle-15	0	26	52	1	f66r	21	22	119021007	119022031	internal	clear	internal	clear
+any	73v-middle-5	73v-middle-15	0	26	52	1	f86v (part) (part of 85-86 foldout)	28	29	157028025	157029008	internal	possible	internal	possible
+any	73v-middle-5	73v-middle-15	0	26	52	0	f96r	3	2	173003017	173002021	internal	possible	internal	possible
+any	73v-middle-6	73v-middle-12	0	52	47	0	f31r	6	5	61006003	61005009	internal	clear	internal	end
+any	73v-middle-6	73v-middle-12	0	52	47	1	f100v and 101r	1	2	178001009	178002034	internal	clear	internal	clear
+any	73v-middle-12	73v-middle-15	0	47	52	1	f31r	5	6	61005009	61006003	internal	end	internal	clear
+any	73v-middle-12	73v-middle-15	0	47	52	0	f100v and 101r	2	1	178002034	178001009	internal	clear	internal	clear
+any	73v-middle-12	73v-middle-16	0	47	11	0	f100v and 101r	19	18	178019066	178018043	clear	internal	clear	clear
+bounded	70v2-outer-11	70v2-outer-13	0	25	17	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+bounded	70v2-outer-11	70v2-outer-13	0	25	17	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+bounded	70v1-outer-3	70v1-outer-4	1	4	25	1	f58r	11	12	115011025	115012028	clear	clear	clear	possible
+bounded	71v-inner-1	71v-inner-2	1	2	4	1	f95v (part)	3	4	171003028	171004030	clear	end	clear	possible
+bounded	71v-outer-2	71v-outer-5	0	6	3	0	f99v	5	4	176019006	176016001	possible	possible	start	possible
+bounded	72r2-inner-1	72r2-inner-4	0	1	17	1	f58v	9	10	116009001	116010036	start	possible	clear	possible
+bounded	72r2-middle-2	72r2-middle-11	0	25	1	1	f34r	14	15	67036001	67037001	start	possible	start	possible
+bounded	72r2-middle-8	72r2-middle-16	0	4	4	1	f58r	23	24	115023015	115024021	clear	clear	clear	clear
+bounded	72r2-middle-8	72r2-middle-16	0	4	4	1	f58r	24	24	115024014	115024021	clear	possible	clear	clear
+bounded	72v3-outer-5	72v3-outer-15	0	25	17	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+bounded	72v3-outer-5	72v3-outer-15	0	25	17	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+bounded	72v2-outer-12	72v2-outer-14	0	23	36	1	f88r	5	6	161005002	161006020	possible	clear	clear	clear
+bounded	72v2-inner-3	72v2-inner-8	0	1	13	0	f48r	1	1	95001046	95001014	possible	end	possible^	possible
+bounded	72v1-outer-10	72v1-outer-12	0	6	25	0	f41v	3	3	82005008	82004023	possible	possible	possible	end
+bounded	72v1-outer-12	72v1-outer-16	0	25	34	1	f78r	30	31	141036033	141037001	clear	possible	start	clear
+bounded	72v1-outer-12	72v1-outer-16	0	25	34	1	f78r	30	31	141036033	141037008	clear	possible	clear	clear
+bounded	72v1-outer-12	72v1-outer-20	0	25	23	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+bounded	73r-top-1	73r-top-3	0	25	158	0	f41v	3	3	82004023	82004018	possible	end	possible	possible
+bounded	73r-top-1	73r-top-3	0	25	158	1	f41v	3	3	82004023	82005003	possible	end	clear	possible
+bounded	73r-top-1	73r-top-3	0	25	158	0	f48v	8	7	96017001	96013008	start	possible	clear	possible
+bounded	73r-top-1	73r-top-3	0	25	158	0	f48v	8	7	96017001	96014005	start	possible	possible	possible
+bounded	73r-top-1	73r-top-3	0	25	158	0	f48v	8	8	96017001	96016001	start	possible	start	possible
+bounded	73r-top-1	73r-top-3	0	25	158	0	f48v	8	8	96017001	96016011	start	possible	possible	possible
+bounded	73r-top-1	73r-top-3	0	25	158	1	f48v	8	9	96017001	96020016	start	possible	possible	end
+bounded	73r-top-1	73r-top-3	0	25	158	1	f84v	2	3	154002015	154003008	possible	end	possible	possible
+bounded	73r-top-1	73r-top-4	0	25	8	1	f58v	28	29	116028015	116029022	clear	clear	clear	clear
+bounded	73r-top-3	73r-top-4	1	158	8	1	f66r	5	6	119005040	119006001	clear	possible	start	clear
+bounded	73r-middle-1	73r-middle-4	0	23	84	1	f41v	7	8	82013006	82014017	clear	possible	possible	end
+bounded	73r-middle-1	73r-middle-4	0	23	84	0	f65v	5	4	118009006	118008001	clear	clear	start	clear
+bounded	73r-middle-1	73r-middle-4	0	23	84	1	f67r	2	2	121002003	121002027	clear	clear	clear	clear
+bounded	73r-middle-1	73r-middle-5	0	23	85	1	f31v	4	4	62004014	62004038	clear	possible	possible	possible
+bounded	73r-middle-1	73r-middle-5	0	23	85	0	f41v	6	5	82011013	82009001	possible	end	start	clear
+bounded	73r-middle-16	73r-middle-1	1	25	23	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	0	f31v	1	1	62001036	62001017	possible	clear	clear	clear
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f41v	4	5	82007015	82009001	clear	possible	start	clear
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f76r	7	8	137007028	137008014	possible	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	0	f79v	14	13	144014013	144013022	possible	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	0	f79v	24	23	144024029	144023031	clear	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f79v	24	25	144024029	144025018	clear	possible	possible	clear
+bounded	73r-middle-4	73r-middle-5	1	84	85	0	f79v	29	28	144029026	144028036	clear	possible	possible	end
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f79v	29	30	144029026	144030030	clear	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	0	f79v	29	28	144029036	144028036	possible	possible	possible	end
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f79v	29	30	144029036	144030030	possible	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f79v	37	38	144037011	144038014	clear	clear	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f81v	9	10	148009011	148010017	possible	possible	clear	clear
+bounded	73r-middle-4	73r-middle-5	1	84	85	0	f81v	11	10	148011011	148010017	possible	possible	clear	clear
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f84v	4	5	154004001	154005007	start	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f84v	4	5	154004001	154005025	start	possible	possible	possible
+bounded	73r-middle-4	73r-middle-5	1	84	85	1	f94v and 95r	8	9	170019001	170009010	start	possible	possible	possible
+bounded	73r-middle-4	73r-middle-16	0	84	25	0	f41v	4	3	82007015	82004023	clear	possible	possible	end
+bounded	73r-middle-4	73r-middle-16	0	84	25	0	f58v	35	34	116035012	116034037	clear	clear	clear	end
+bounded	73r-middle-5	73r-middle-10	0	85	2	0	f76r	46	45	137046019	137045014	possible	clear	clear	clear
+bounded	73r-middle-5	73r-middle-16	0	85	25	1	f33v	10	10	66010018	66010024	possible	clear	clear	end
+bounded	73r-middle-5	73r-middle-16	0	85	25	1	f94r	5	6	169005030	169006014	clear	clear	clear	clear
+bounded	73v-inner-7	73v-inner-10	0	47	158	1	f41v	6	7	82011001	82012014	start	possible	clear	possible
+bounded	73v-inner-7	73v-inner-10	0	47	158	1	f43v	12	13	86012031	86013032	possible	clear	clear	possible
+bounded	73v-inner-7	73v-inner-10	0	47	158	0	f48r	8	7	95008009	95007045	possible	clear	clear	clear
+bounded	73v-inner-7	73v-inner-10	0	47	158	0	f81v	26	26	148026040	148026016	possible	end	clear	clear
+bounded	73v-inner-7	73v-inner-10	0	47	158	0	f84v	38	38	154038030	154038014	possible	possible	possible	possible
+bounded	73v-middle-3	73v-middle-5	0	11	14	0	f89v (part)	7	6	163007045	163006023	clear	clear	possible	clear
+bounded	73v-middle-3	73v-middle-6	0	11	23	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+bounded	73v-middle-3	73v-middle-6	0	11	23	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+bounded	73v-middle-3	73v-middle-12	0	11	25	0	f89v (part)	7	6	163007045	163006011	clear	clear	clear	clear
+bounded	73v-middle-3	73v-middle-15	0	11	23	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+bounded	73v-middle-3	73v-middle-15	0	11	23	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+bounded	73v-middle-3	73v-middle-16	0	11	6	1	f100v and 101r	18	18	178018015	178018043	clear	clear	clear	clear
+bounded	73v-middle-3	73v-middle-16	0	11	6	1	f100v and 101r	18	18	178018031	178018043	clear	clear	clear	clear
+bounded	73v-middle-5	73v-middle-6	1	14	23	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+bounded	73v-middle-5	73v-middle-12	0	14	25	0	f89v (part)	6	6	163006023	163006011	possible	clear	clear	clear
+bounded	73v-middle-5	73v-middle-12	0	14	25	0	f89v (part) and 90r	23	22	164023033	164022022	clear	clear	clear	possible
+bounded	73v-middle-5	73v-middle-15	0	14	23	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+detailed	70v2-outer-3	70v2-outer-5	0	1	18	0	f94v and 95r	11	10	170022006	170021001	internal	possible	start	possible
+detailed	70v2-outer-3	70v2-outer-8	0	1	18	0	f94v and 95r	11	10	170022006	170021001	internal	possible	start	possible
+detailed	70v2-outer-5	70v2-outer-11	0	18	36	0	f43r	5	4	85005016	85004037	internal	possible	internal	possible
+detailed	70v2-outer-6	70v2-outer-7	1	71	17	0	f77v	28	28	140028027	140028018	internal	internal	internal	possible
+detailed	70v2-outer-6	70v2-outer-11	0	71	36	1	f41v	2	3	82003021	82004023	internal	internal	possible	end
+detailed	70v2-outer-6	70v2-outer-11	0	71	36	0	f48v	9	8	96020006	96017001	possible	internal	start	possible
+detailed	70v2-outer-6	70v2-outer-11	0	71	36	1	f58v	24	25	116024002	116025023	internal	internal	internal	clear
+detailed	70v2-outer-6	70v2-outer-11	0	71	36	0	f58v	28	28	116028020	116028015	clear	internal	clear	clear
+detailed	70v2-outer-6	70v2-outer-11	0	71	36	1	f75v	7	8	136007011	136008021	internal	internal	internal	end
+detailed	70v2-outer-6	70v2-outer-13	0	71	27	1	f33r	2	2	65002016	65002023	clear	internal	internal	clear
+detailed	70v2-outer-6	70v2-outer-13	0	71	27	0	f33r	2	2	65002023	65002016	internal	internal	clear	possible
+detailed	70v2-outer-6	70v2-outer-13	0	71	27	0	f54v	10	9	108010013	108009018	internal	internal	clear	end
+detailed	70v2-outer-6	70v2-outer-13	0	71	27	0	f89v (part) and 90r	12	12	164012021	164012015	clear	internal	clear	clear
+detailed	70v2-outer-6	70v2-outer-14	0	71	7	0	f43r	2	2	85002031	85002007	clear	internal	possible	internal
+detailed	70v2-outer-6	70v2-outer-15	0	71	14	1	f43r	2	3	85002031	85003033	clear	internal	internal	clear
+detailed	70v2-outer-6	70v2-outer-15	0	71	14	0	f80v	9	8	146009023	146008037	internal	internal	internal	end
+detailed	70v2-outer-6	70v2-outer-16	0	71	19	0	f47v	13	12	94023006	94020004	clear	end	internal	internal
+detailed	70v2-outer-6	70v2-outer-16	0	71	19	1	f66r	20	20	119020007	119020032	internal	internal	clear	clear
+detailed	70v2-outer-6	70v2-outer-19	0	71	19	0	f47v	13	12	94023006	94020004	clear	end	internal	internal
+detailed	70v2-outer-6	70v2-outer-19	0	71	19	1	f66r	20	20	119020007	119020032	internal	internal	clear	clear
+detailed	70v2-outer-7	70v2-outer-11	0	17	36	1	f41v	2	3	82003021	82004023	internal	end	possible	end
+detailed	70v2-outer-8	70v2-outer-11	0	18	36	0	f43r	5	4	85005016	85004037	internal	possible	internal	possible
+detailed	70v2-outer-11	70v2-outer-13	0	36	27	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+detailed	70v2-outer-11	70v2-outer-13	0	36	27	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+detailed	70v2-outer-11	70v2-outer-15	0	36	14	0	f43r	4	3	85004037	85003033	internal	possible	internal	clear
+detailed	70v2-outer-11	70v2-outer-16	0	36	19	1	f86v (part) (part of 85-86 foldout)	20	21	157020019	157021022	possible	internal	internal	possible
+detailed	70v2-outer-11	70v2-outer-18	0	36	2	1	f50v	2	3	100002020	100003008	internal	clear	internal	possible
+detailed	70v2-outer-11	70v2-outer-19	0	36	19	1	f86v (part) (part of 85-86 foldout)	20	21	157020019	157021022	possible	internal	internal	possible
+detailed	70v2-outer-13	70v2-outer-14	1	27	7	0	f43r	2	2	85002031	85002007	clear	clear	possible	internal
+detailed	70v2-outer-13	70v2-outer-15	0	27	14	1	f43r	2	3	85002031	85003033	clear	clear	internal	clear
+detailed	70v2-outer-13	70v2-outer-16	0	27	19	1	f66r	20	20	119020007	119020032	internal	clear	clear	clear
+detailed	70v2-outer-13	70v2-outer-19	0	27	19	1	f66r	20	20	119020007	119020032	internal	clear	clear	clear
+detailed	70v2-outer-14	70v2-outer-15	1	7	14	1	f43r	2	3	85002007	85003033	possible	internal	internal	clear
+detailed	70v2-outer-15	70v2-outer-16	1	14	19	0	f84v	13	12	154013045	154012002	internal	end	internal	possible
+detailed	70v2-outer-15	70v2-outer-19	0	14	19	0	f84v	13	12	154013045	154012002	internal	end	internal	possible
+detailed	71v-inner-1	71v-inner-2	1	3	4	1	f95v (part)	3	4	171003028	171004030	clear	end	clear	possible
+detailed	72r2-inner-1	72r2-inner-4	0	2	27	1	f58v	9	10	116009001	116010036	start	possible	clear	possible
+detailed	72r2-middle-2	72r2-middle-6	0	36	3	0	f82r	3	2	149003015	149002014	internal	possible	internal	possible
+detailed	72r2-middle-2	72r2-middle-8	0	36	6	1	f58v	16	17	116016010	116017026	clear	clear	internal	clear
+detailed	72r2-middle-2	72r2-middle-11	0	36	4	1	f34r	14	15	67036001	67037001	start	possible	start	possible
+detailed	72r2-middle-2	72r2-middle-16	0	36	4	0	f58v	16	15	116016010	116015008	clear	clear	possible	internal
+detailed	72r2-middle-2	72r2-middle-16	0	36	4	1	f58v	25	26	116025023	116026021	internal	clear	possible	possible
+detailed	72v3-outer-5	72v3-outer-15	0	36	27	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+detailed	72v3-outer-5	72v3-outer-15	0	36	27	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+detailed	72v2-outer-11	72v2-outer-12	1	11	50	1	f87r	8	9	159008018	159009009	internal	end	clear	clear
+detailed	72v2-outer-11	72v2-outer-14	0	11	82	1	f53r	7	8	105010001	105011002	start	possible	internal	clear
+detailed	72v2-outer-11	72v2-outer-14	0	11	82	1	f56r	6	7	111007001	111008002	start	clear	internal	possible
+detailed	72v2-outer-12	72v2-outer-14	0	50	82	1	f88r	5	6	161005002	161006020	possible	clear	clear	clear
+detailed	72v2-inner-2	72v2-inner-9	0	10	23	1	f26v	6	6	52006002	52006046	internal	clear	possible	end
+detailed	72v2-inner-2	72v2-inner-9	0	10	23	1	f50v	10	11	100011017	100013011	internal	end	internal	end
+detailed	72v2-inner-3	72v2-inner-8	0	1	18	0	f48r	1	1	95001046	95001014	possible	end	possible^	possible
+detailed	72v1-outer-1	72v1-outer-10	0	10	18	1	f89v (part)	8	9	163008032	163009006	internal	clear	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	0	f41v	4	3	82006013	82005008	internal	internal	possible	possible
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f57r	3	4	113003016	113004018	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f57r	3	4	113003016	113004030	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	0	f66r	5	5	119005010	119005002	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f66r	5	5	119005010	119005033	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	0	f66r	5	5	119005017	119005002	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f66r	5	5	119005017	119005033	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	0	f66r	6	5	119006015	119005002	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	0	f66r	6	5	119006015	119005033	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	0	f67r	10	10	121065031	121065005	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f88v and 89r	11	12	162011002	162012008	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f96r	2	2	173002021	173002028	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-10	0	65	18	1	f100r	3	4	177003016	177004023	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-12	0	65	36	0	f41v	4	3	82006013	82004023	internal	internal	possible	end
+detailed	72v1-outer-8	72v1-outer-12	0	65	36	1	f48v	8	8	96015001	96017001	start	internal	start	possible
+detailed	72v1-outer-8	72v1-outer-12	0	65	36	1	f66r	26	27	119026011	119027024	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-12	0	65	36	1	f100r	3	3	177003016	177003040	internal	internal	clear	internal
+detailed	72v1-outer-8	72v1-outer-16	0	65	60	1	f57r	7	7	113008001	113008011	start	clear	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f41v	5	4	82009013	82006013	possible	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f41v	5	6	82009013	82011013	possible	internal	possible	end
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f41v	6	7	82011013	82013006	possible	internal	clear	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f41v	7	6	82013006	82011013	clear	internal	possible	end
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f65v	5	5	118009006	118010013	clear	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f65v	5	5	118010013	118009006	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f66r	5	5	119005010	119005017	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f66r	5	6	119005010	119006015	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f66r	5	5	119005017	119005010	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f66r	5	6	119005017	119006015	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f66r	6	5	119006015	119005010	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f66r	6	5	119006015	119005017	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	6	6	162006009	162006026	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	6	7	162006009	162007015	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	6	7	162006009	162007035	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	6	6	162006026	162006009	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	6	7	162006026	162007015	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	6	7	162006026	162007035	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	7	6	162007015	162006009	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	7	6	162007015	162006026	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	7	162007015	162007035	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	8	162007015	162008008	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	8	162007015	162008017	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	8	162007015	162008038	internal	internal	internal	end
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	7	6	162007035	162006009	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	7	6	162007035	162006026	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	7	7	162007035	162007015	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	8	162007035	162008008	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	8	162007035	162008017	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	7	8	162007035	162008038	internal	internal	internal	end
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	7	162008008	162007015	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	7	162008008	162007035	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	8	8	162008008	162008017	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	8	8	162008008	162008038	internal	internal	internal	end
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	7	162008017	162007015	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	7	162008017	162007035	clear	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	8	162008017	162008008	clear	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	1	f88v and 89r	8	8	162008017	162008038	clear	internal	internal	end
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	7	162008038	162007015	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	7	162008038	162007035	internal	internal	internal	possible
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	8	162008038	162008008	internal	internal	internal	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	8	8	162008038	162008017	internal	internal	clear	clear
+detailed	72v1-outer-8	72v1-outer-20	0	65	50	0	f88v and 89r	11	10	162011002	162010029	internal	internal	clear	possible
+detailed	72v1-outer-10	72v1-outer-12	0	18	36	0	f41v	3	3	82005008	82004023	possible	possible	possible	end
+detailed	72v1-outer-10	72v1-outer-12	0	18	36	0	f100r	4	3	177004023	177003040	internal	clear	clear	internal
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	1	f41v	3	4	82005008	82006013	possible	possible	internal	possible
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	0	f57r	4	3	113004018	113003016	internal	possible	internal	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	0	f57r	4	3	113004030	113003016	clear	clear	internal	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	1	f66r	5	5	119005002	119005010	internal	clear	internal	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	1	f66r	5	5	119005002	119005017	internal	clear	internal	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	1	f66r	5	6	119005002	119006015	internal	clear	clear	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	0	f66r	5	5	119005033	119005010	internal	clear	internal	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	0	f66r	5	5	119005033	119005017	internal	clear	internal	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	1	f66r	5	6	119005033	119006015	internal	clear	clear	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	1	f67r	10	10	121065005	121065031	internal	clear	clear	clear
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	0	f96r	2	2	173002028	173002021	internal	possible	internal	possible
+detailed	72v1-outer-10	72v1-outer-20	0	18	50	0	f100r	4	3	177004023	177003016	internal	clear	internal	possible
+detailed	72v1-outer-12	72v1-outer-16	0	36	60	0	f43r	4	4	85004037	85004009	internal	possible	internal	possible
+detailed	72v1-outer-12	72v1-outer-16	0	36	60	1	f95v	2	3	172002030	172003028	possible	internal	internal	possible
+detailed	72v1-outer-12	72v1-outer-20	0	36	50	1	f41v	3	4	82004023	82006013	possible	end	internal	possible
+detailed	72v1-outer-12	72v1-outer-20	0	36	50	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+detailed	72v1-outer-12	72v1-outer-20	0	36	50	0	f66r	27	26	119027024	119026011	internal	clear	clear	clear
+detailed	72v1-outer-12	72v1-outer-20	0	36	50	0	f100r	3	3	177003040	177003016	clear	internal	internal	possible
+detailed	72v1-outer-16	72v1-outer-19	0	60	7	1	f43r	1	2	85001007	85002007	possible	possible	possible	internal
+detailed	72v1-outer-16	72v1-outer-19	0	60	7	1	f66r	30	31	119030025	119031007	internal	clear	internal	clear
+detailed	73r-top-1	73r-top-3	0	36	345	0	f41v	3	3	82004023	82004018	possible	end	possible	possible
+detailed	73r-top-1	73r-top-3	0	36	345	1	f41v	3	3	82004023	82005003	possible	end	clear	possible
+detailed	73r-top-1	73r-top-3	0	36	345	1	f43r	4	5	85004037	85005026	internal	possible	possible	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f48v	8	7	96017001	96013008	start	possible	clear	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f48v	8	7	96017001	96014005	start	possible	possible	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f48v	8	8	96017001	96016001	start	possible	start	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f48v	8	8	96017001	96016011	start	possible	possible	possible
+detailed	73r-top-1	73r-top-3	0	36	345	1	f48v	8	9	96017001	96020016	start	possible	possible	end
+detailed	73r-top-1	73r-top-3	0	36	345	1	f50v	2	3	100002020	100003033	internal	clear	internal	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f66r	27	27	119027024	119027014	internal	clear	internal	clear
+detailed	73r-top-1	73r-top-3	0	36	345	0	f75v	8	8	136008021	136008009	internal	end	internal	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f75v	8	8	136008021	136008015	internal	end	internal	possible
+detailed	73r-top-1	73r-top-3	0	36	345	1	f76r	16	17	137016030	137017007	internal	possible	internal	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f77r	27	26	139029028	139028001	internal	end	start	clear
+detailed	73r-top-1	73r-top-3	0	36	345	1	f78v	12	13	142012014	142013012	clear	possible	internal	possible
+detailed	73r-top-1	73r-top-3	0	36	345	1	f84v	2	3	154002015	154003008	possible	end	possible	possible
+detailed	73r-top-1	73r-top-3	0	36	345	1	f84v	2	3	154002015	154003014	possible	end	internal	possible
+detailed	73r-top-1	73r-top-3	0	36	345	0	f95v	2	2	172002030	172002025	possible	internal	internal	possible
+detailed	73r-top-1	73r-top-4	0	36	11	1	f58v	28	29	116028015	116029022	clear	clear	clear	clear
+detailed	73r-top-3	73r-top-4	1	345	11	0	f48r	2	1	95002023	95001037	internal	possible	possible	possible
+detailed	73r-top-3	73r-top-4	1	345	11	1	f66r	5	6	119005040	119006001	clear	possible	start	clear
+detailed	73r-inner-10	73r-inner-1	1	43	15	1	f85r (part) 86v (part) (part of 85-86 foldout)	11	12	156011016	156012014	internal	possible	clear	internal
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f41v	4	4	82006013	82007015	internal	possible	clear	possible
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f41v	7	8	82013006	82014017	clear	possible	possible	end
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f65v	5	4	118009006	118008001	clear	clear	start	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f65v	5	4	118010013	118008001	internal	possible	start	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f66r	5	6	119005010	119006029	internal	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f66r	5	6	119005017	119006029	internal	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f66r	6	6	119006015	119006029	clear	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f66r	8	9	119008017	119009035	internal	clear	possible	possible
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f66r	22	23	119022031	119023035	internal	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f67r	2	2	121002003	121002027	clear	clear	clear	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f88v and 89r	2	2	162002009	162002030	internal	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f88v and 89r	7	8	162007015	162008002	internal	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f88v and 89r	7	8	162007035	162008002	internal	possible	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f88v and 89r	8	8	162008008	162008002	internal	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f88v and 89r	8	8	162008017	162008002	clear	clear	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f88v and 89r	8	8	162008038	162008002	internal	end	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f88v and 89r	10	10	162010029	162010010	clear	possible	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f96r	2	2	173002021	173002015	internal	possible	possible	possible
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f100r	3	2	177003016	177002010	internal	possible	internal	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f100r	3	2	177003016	177002015	internal	possible	clear	clear
+detailed	73r-middle-1	73r-middle-4	0	50	252	0	f100r	3	3	177003016	177003010	internal	possible	internal	possible
+detailed	73r-middle-1	73r-middle-4	0	50	252	1	f100v and 101r	1	1	178001009	178001024	internal	clear	clear	clear
+detailed	73r-middle-1	73r-middle-5	0	50	234	1	f31v	4	4	62004014	62004038	clear	possible	possible	possible
+detailed	73r-middle-1	73r-middle-5	0	50	234	1	f41v	4	4	82006013	82007009	internal	possible	internal	clear
+detailed	73r-middle-1	73r-middle-5	0	50	234	1	f41v	4	5	82006013	82009001	internal	possible	start	clear
+detailed	73r-middle-1	73r-middle-5	0	50	234	0	f41v	6	5	82011013	82009001	possible	end	start	clear
+detailed	73r-middle-1	73r-middle-5	0	50	234	1	f66r	22	23	119022031	119023006	internal	clear	clear	clear
+detailed	73r-middle-1	73r-middle-10	0	50	7	0	f66r	5	4	119005010	119004018	internal	clear	internal	possible
+detailed	73r-middle-1	73r-middle-10	0	50	7	0	f66r	5	4	119005017	119004018	internal	clear	internal	possible
+detailed	73r-middle-16	73r-middle-1	1	36	50	1	f41v	3	4	82004023	82006013	possible	end	internal	possible
+detailed	73r-middle-16	73r-middle-1	1	36	50	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+detailed	73r-middle-16	73r-middle-1	1	36	50	0	f66r	27	26	119027024	119026011	internal	clear	clear	clear
+detailed	73r-middle-16	73r-middle-1	1	36	50	0	f100r	3	3	177003040	177003016	clear	internal	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f27v	5	6	54007002	54008009	internal	possible	possible	end
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f31r	3	2	61003002	61002008	internal	possible	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f31r	3	2	61003013	61002008	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f31v	1	1	62001036	62001017	possible	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f34v	9	10	68009010	68010016	internal	clear	clear	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f41v	4	4	82007015	82007009	clear	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f41v	4	5	82007015	82009001	clear	possible	start	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f43v	15	14	86015027	86014015	internal	clear	clear	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f48v	4	4	96006017	96007007	possible	possible	possible	internal
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f66r	23	23	119023035	119023006	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f75r	38	39	135040016	135041016	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f75r	61	61	135067012	135068007	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f75r	61	62	135067012	135069016	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f75r	61	62	135067012	135069032	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f75v	28	28	136048024	136048005	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f75v	30	30	136050036	136050023	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f75v	30	30	136050042	136050023	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f75v	46	45	136068001	136067008	start	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f75v	49	49	136071018	136071011	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76r	7	8	137007028	137008014	possible	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76r	12	12	137012015	137012032	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76r	12	13	137012015	137013025	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76r	12	12	137012020	137012032	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76r	12	13	137012020	137013025	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f76r	14	13	137014014	137013025	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f76r	14	13	137014020	137013025	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76r	29	30	137029001	137030033	start	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f76r	47	46	137047012	137046019	internal	clear	possible	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f76v	7	6	138013002	138011013	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	7	7	138013002	138013012	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	7	7	138013002	138013030	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	7	8	138013002	138014002	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	7	8	138013002	138014024	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	7	8	138013002	138014030	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	7	8	138013002	138014040	internal	clear	clear	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	11	11	138017020	138017031	internal	possible	clear	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	11	12	138017020	138018019	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f76v	24	23	138030002	138029008	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f76v	26	27	138032026	138033008	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f76v	36	35	138042016	138041012	clear	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	19	19	139021037	139021002	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	19	19	139021037	139021018	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	19	19	139021037	139021025	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	20	19	139022017	139021002	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	20	19	139022017	139021018	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	20	19	139022017	139021025	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f77r	21	22	139023023	139024002	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f77r	43	43	139045029	139045015	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f77v	35	35	140035002	140035029	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79r	2	2	143002036	143002002	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79r	2	3	143002036	143003014	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79r	3	2	143003035	143002002	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79r	3	3	143003035	143003014	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79r	4	3	143004025	143003014	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79r	31	32	143031024	143032010	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	8	7	144008029	144007008	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	8	7	144008029	144007022	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	8	8	144008029	144008035	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	8	9	144008029	144009011	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	10	9	144010014	144009011	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	14	13	144014002	144013022	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	14	13	144014002	144013029	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	14	15	144014002	144015008	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	14	13	144014013	144013022	possible	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	14	13	144014013	144013029	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	14	15	144014013	144015008	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	24	23	144024024	144023031	internal	clear	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	24	25	144024024	144025018	internal	clear	possible	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	24	23	144024029	144023031	clear	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	24	25	144024029	144025018	clear	possible	possible	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	24	23	144024035	144023031	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	24	25	144024035	144025018	internal	possible	possible	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	25	25	144025002	144025018	internal	possible	possible	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	29	28	144029026	144028036	clear	possible	possible	end
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	29	30	144029026	144030030	clear	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	29	28	144029036	144028036	possible	possible	possible	end
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	29	30	144029036	144030030	possible	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	34	35	144034008	144035028	internal	clear	possible	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	37	38	144037011	144038014	clear	clear	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	38	38	144038009	144038014	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	38	39	144038009	144039002	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	38	38	144038025	144038014	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f79v	38	39	144038025	144039002	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f79v	41	40	144041007	144040023	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f80r	39	39	145029014	145029002	clear	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f80v	33	33	146033029	146033002	internal	possible	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f81v	9	10	148009011	148010017	possible	possible	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f81v	11	10	148011006	148010017	internal	possible	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f81v	11	10	148011011	148010017	possible	possible	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	3	2	149003002	149002020	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	4	5	149004018	149005011	clear	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	4	5	149004018	149005030	clear	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	16	15	149016007	149015002	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	16	15	149016007	149015014	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	17	18	149017031	149117014	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	22	23	149021010	149022002	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	23	23	149022015	149022002	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	23	23	149022026	149022002	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	23	23	149022037	149022002	internal	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82r	25	25	149024026	149024006	clear	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	25	26	149024026	149025017	clear	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	25	26	149024026	149025029	clear	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	25	26	149024026	149025036	clear	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	29	29	149028002	149028035	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	29	29	149028014	149028035	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82r	29	29	149028024	149028035	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f82v	14	14	150014023	150014008	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82v	14	14	150014023	150014046	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82v	31	31	150031012	150031031	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f82v	31	32	150031012	150032007	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f83r	5	5	151005026	151005037	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f83r	5	6	151005026	151006034	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f83r	26	27	151026007	151027008	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f83v	7	7	152007002	152007041	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f83v	7	7	152007007	152007041	possible	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84r	1	1	153001009	153001025	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f84r	2	1	153002043	153001025	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f84r	17	17	153017008	153017002	clear	clear	internal	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f84r	30	30	153030023	153030008	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	4	5	154004001	154005007	start	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	4	5	154004001	154005025	start	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	4	5	154004007	154005007	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	4	5	154004007	154005025	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	5	5	154005002	154005007	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	5	5	154005002	154005025	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f84v	6	5	154006024	154005007	internal	end	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f84v	6	5	154006024	154005025	internal	end	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	17	18	154017002	154018007	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	23	24	154023002	154024006	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f84v	36	35	154036033	154035022	internal	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f84v	37	38	154037014	154038008	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f86v (part) (part of 85-86 foldout)	39	40	157039012	157040007	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	1	f94v and 95r	8	9	170019001	170009010	start	possible	possible	possible
+detailed	73r-middle-4	73r-middle-5	1	252	234	0	f95v	9	8	172009027	172008035	internal	possible	possible	end
+detailed	73r-middle-4	73r-middle-10	0	252	7	0	f76r	47	46	137047012	137046033	internal	clear	clear	internal
+detailed	73r-middle-4	73r-middle-12	0	252	3	1	f76r	19	20	137019009	137020003	internal	possible	internal	possible
+detailed	73r-middle-4	73r-middle-16	0	252	36	0	f41v	4	3	82007015	82004023	clear	possible	possible	end
+detailed	73r-middle-4	73r-middle-16	0	252	36	0	f58v	7	6	116007005	116006033	internal	clear	clear	clear
+detailed	73r-middle-4	73r-middle-16	0	252	36	0	f58v	35	34	116035012	116034037	clear	clear	clear	end
+detailed	73r-middle-4	73r-middle-16	0	252	36	1	f76r	16	16	137016008	137016030	clear	possible	internal	possible
+detailed	73r-middle-4	73r-middle-16	0	252	36	1	f82r	3	3	149003002	149003015	internal	clear	internal	possible
+detailed	73r-middle-4	73r-middle-16	0	252	36	0	f82r	4	3	149004018	149003015	clear	clear	internal	possible
+detailed	73r-middle-4	73r-middle-16	0	252	36	1	f82v	27	27	150027002	150027020	internal	clear	possible	possible
+detailed	73r-middle-4	73r-middle-16	0	252	36	1	f100r	2	3	177002010	177003040	internal	clear	clear	internal
+detailed	73r-middle-4	73r-middle-16	0	252	36	1	f100r	2	3	177002015	177003040	clear	clear	clear	internal
+detailed	73r-middle-4	73r-middle-16	0	252	36	1	f100r	3	3	177003010	177003040	internal	possible	clear	internal
+detailed	73r-middle-5	73r-middle-10	0	234	7	1	f66r	1	1	119001004	119001039	clear	clear	clear	internal
+detailed	73r-middle-5	73r-middle-10	0	234	7	0	f66r	2	1	119002029	119001039	internal	clear	clear	internal
+detailed	73r-middle-5	73r-middle-10	0	234	7	1	f76r	44	45	137044024	137045014	internal	clear	clear	clear
+detailed	73r-middle-5	73r-middle-10	0	234	7	0	f76r	46	45	137046019	137045014	possible	clear	clear	clear
+detailed	73r-middle-5	73r-middle-10	0	234	7	1	f76r	46	46	137046019	137046033	possible	clear	clear	internal
+detailed	73r-middle-5	73r-middle-10	0	234	7	1	f82v	1	1	150001014	150001021	internal	clear	internal	possible
+detailed	73r-middle-5	73r-middle-16	0	234	36	1	f33v	10	10	66010018	66010024	possible	clear	clear	end
+detailed	73r-middle-5	73r-middle-16	0	234	36	0	f41v	4	3	82007009	82004023	internal	clear	possible	end
+detailed	73r-middle-5	73r-middle-16	0	234	36	1	f50v	1	2	100001018	100002020	internal	clear	internal	clear
+detailed	73r-middle-5	73r-middle-16	0	234	36	1	f77r	27	27	139029002	139029028	internal	possible	internal	end
+detailed	73r-middle-5	73r-middle-16	0	234	36	1	f77r	27	27	139029009	139029028	internal	possible	internal	end
+detailed	73r-middle-5	73r-middle-16	0	234	36	0	f80r	31	31	145021028	145021022	internal	possible	possible	possible
+detailed	73r-middle-5	73r-middle-16	0	234	36	1	f82r	2	3	149002020	149003015	internal	clear	internal	possible
+detailed	73r-middle-5	73r-middle-16	0	234	36	1	f94r	5	6	169005030	169006014	clear	clear	clear	clear
+detailed	73v-top-2	73v-top-4	0	50	8	1	f57r	3	3	113003016	113003039	internal	clear	internal	clear
+detailed	73v-top-2	73v-top-4	0	50	8	1	f85r (part) (part of 85-86 foldout)	12	13	155012004	155013020	possible	possible	internal	possible
+detailed	73v-top-2	73v-top-4	0	50	8	0	f85r (part) (part of 85-86 foldout)	14	13	155014016	155013020	clear	clear	internal	possible
+detailed	73v-top-3	73v-top-4	1	50	8	1	f57r	3	3	113003016	113003039	internal	clear	internal	clear
+detailed	73v-top-3	73v-top-4	1	50	8	1	f85r (part) (part of 85-86 foldout)	12	13	155012004	155013020	possible	possible	internal	possible
+detailed	73v-top-3	73v-top-4	1	50	8	0	f85r (part) (part of 85-86 foldout)	14	13	155014016	155013020	clear	clear	internal	possible
+detailed	73v-inner-6	73v-inner-7	1	16	81	0	f100r	3	3	177003044	177003031	clear	internal	internal	possible
+detailed	73v-inner-6	73v-inner-10	0	16	345	1	f41v	3	3	82004005	82004018	internal	internal	possible	possible
+detailed	73v-inner-6	73v-inner-10	0	16	345	1	f41v	3	3	82004005	82005003	internal	internal	clear	possible
+detailed	73v-inner-6	73v-inner-10	0	16	345	0	f43r	8	7	85008001	85007025	start	internal	possible	clear
+detailed	73v-inner-6	73v-inner-10	0	16	345	1	f43r	8	9	85008001	85009007	start	internal	internal	possible
+detailed	73v-inner-6	73v-inner-10	0	16	345	1	f48v	1	2	96001025	96002028	clear	internal	internal	possible
+detailed	73v-inner-6	73v-inner-10	0	16	345	1	f50v	3	3	100003026	100003033	clear	internal	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f41v	6	7	82011001	82012014	start	possible	clear	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f43v	12	13	86012031	86013032	possible	clear	clear	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f46r	1	1	91001037	91001009	internal	possible	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f46r	2	1	91002017	91001009	internal	internal	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f48r	1	2	95001032	95002023	internal	possible	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f48r	3	2	95003025	95002023	internal	possible	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f48r	7	6	95007006	95006022	internal	clear	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f48r	7	7	95007006	95007045	internal	clear	clear	clear
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f48r	8	7	95008009	95007045	possible	clear	clear	clear
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f48r	8	7	95008014	95007045	clear	internal	clear	clear
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f66r	26	27	119026032	119027014	possible	internal	internal	clear
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f76v	21	22	138027005	138028008	clear	clear	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f76v	21	22	138027005	138028031	clear	clear	internal	clear
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f76v	26	25	138032018	138031024	clear	internal	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f81v	26	25	148026040	148025007	possible	end	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f81v	26	26	148026040	148026016	possible	end	clear	clear
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f83r	12	11	151012015	151011020	internal	possible	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f83r	12	12	151012015	151012029	internal	possible	possible	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f83r	12	12	151012015	151012035	internal	possible	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	1	f83r	12	13	151012015	151013027	internal	possible	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f84v	30	29	154030024	154029017	internal	internal	possible	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f84v	30	30	154030024	154030013	internal	internal	internal	possible
+detailed	73v-inner-7	73v-inner-10	0	81	345	0	f84v	38	38	154038030	154038014	possible	possible	possible	possible
+detailed	73v-middle-3	73v-middle-5	0	16	25	1	f31v	2	3	62002001	62003021	start	clear	internal	possible
+detailed	73v-middle-3	73v-middle-5	0	16	25	0	f89v (part)	7	6	163007045	163006023	clear	clear	possible	clear
+detailed	73v-middle-3	73v-middle-6	0	16	50	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+detailed	73v-middle-3	73v-middle-6	0	16	50	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+detailed	73v-middle-3	73v-middle-12	0	16	43	1	f30v	2	3	60002018	60003020	internal	possible	internal	possible
+detailed	73v-middle-3	73v-middle-12	0	16	43	0	f89v (part)	7	6	163007045	163006011	clear	clear	clear	clear
+detailed	73v-middle-3	73v-middle-12	0	16	43	0	f89v (part) and 90r	11	11	164011027	164011019	internal	clear	clear	possible
+detailed	73v-middle-3	73v-middle-12	0	16	43	1	f96v	2	3	174002006	174003004	clear	clear	internal	clear
+detailed	73v-middle-3	73v-middle-12	0	16	43	1	f100v and 101r	18	19	178018015	178019066	clear	clear	clear	internal
+detailed	73v-middle-3	73v-middle-12	0	16	43	1	f100v and 101r	18	19	178018031	178019066	clear	clear	clear	internal
+detailed	73v-middle-3	73v-middle-15	0	16	50	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+detailed	73v-middle-3	73v-middle-15	0	16	50	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+detailed	73v-middle-3	73v-middle-16	0	16	11	1	f100v and 101r	18	18	178018015	178018043	clear	clear	clear	clear
+detailed	73v-middle-3	73v-middle-16	0	16	11	1	f100v and 101r	18	18	178018031	178018043	clear	clear	clear	clear
+detailed	73v-middle-5	73v-middle-6	1	25	50	1	f31v	3	4	62003021	62004014	internal	possible	clear	possible
+detailed	73v-middle-5	73v-middle-6	1	25	50	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+detailed	73v-middle-5	73v-middle-6	1	25	50	1	f66r	21	22	119021007	119022031	internal	clear	internal	clear
+detailed	73v-middle-5	73v-middle-6	1	25	50	1	f86v (part) (part of 85-86 foldout)	28	29	157028025	157029008	internal	possible	internal	possible
+detailed	73v-middle-5	73v-middle-6	1	25	50	0	f96r	3	2	173003017	173002021	internal	possible	internal	possible
+detailed	73v-middle-5	73v-middle-12	0	25	43	0	f89v (part)	6	6	163006023	163006011	possible	clear	clear	clear
+detailed	73v-middle-5	73v-middle-12	0	25	43	0	f89v (part) and 90r	23	22	164023033	164022017	clear	clear	internal	clear
+detailed	73v-middle-5	73v-middle-12	0	25	43	0	f89v (part) and 90r	23	22	164023033	164022022	clear	clear	clear	possible
+detailed	73v-middle-5	73v-middle-12	0	25	43	0	f89v (part) and 90r	23	22	164023033	164022038	clear	clear	internal	clear
+detailed	73v-middle-5	73v-middle-15	0	25	50	1	f31v	3	4	62003021	62004014	internal	possible	clear	possible
+detailed	73v-middle-5	73v-middle-15	0	25	50	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+detailed	73v-middle-5	73v-middle-15	0	25	50	1	f66r	21	22	119021007	119022031	internal	clear	internal	clear
+detailed	73v-middle-5	73v-middle-15	0	25	50	1	f86v (part) (part of 85-86 foldout)	28	29	157028025	157029008	internal	possible	internal	possible
+detailed	73v-middle-5	73v-middle-15	0	25	50	0	f96r	3	2	173003017	173002021	internal	possible	internal	possible
+detailed	73v-middle-6	73v-middle-12	0	50	43	0	f31r	6	5	61006003	61005009	internal	clear	internal	end
+detailed	73v-middle-6	73v-middle-12	0	50	43	1	f100v and 101r	1	2	178001009	178002034	internal	clear	internal	clear
+detailed	73v-middle-12	73v-middle-15	0	43	50	1	f31r	5	6	61005009	61006003	internal	end	internal	clear
+detailed	73v-middle-12	73v-middle-15	0	43	50	0	f100v and 101r	2	1	178002034	178001009	internal	clear	internal	clear
+detailed	73v-middle-12	73v-middle-16	0	43	11	0	f100v and 101r	19	18	178019066	178018043	clear	internal	clear	clear
+bounded_detailed	70v2-outer-11	70v2-outer-13	0	19	16	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+bounded_detailed	70v2-outer-11	70v2-outer-13	0	19	16	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+bounded_detailed	71v-inner-1	71v-inner-2	1	1	3	1	f95v (part)	3	4	171003028	171004030	clear	end	clear	possible
+bounded_detailed	72r2-inner-1	72r2-inner-4	0	1	16	1	f58v	9	10	116009001	116010036	start	possible	clear	possible
+bounded_detailed	72r2-middle-2	72r2-middle-11	0	19	1	1	f34r	14	15	67036001	67037001	start	possible	start	possible
+bounded_detailed	72v3-outer-5	72v3-outer-15	0	19	16	1	f48v	8	9	96017001	96020006	start	possible	possible	possible
+bounded_detailed	72v3-outer-5	72v3-outer-15	0	19	16	1	f58v	28	28	116028015	116028020	clear	clear	clear	clear
+bounded_detailed	72v2-outer-12	72v2-outer-14	0	22	33	1	f88r	5	6	161005002	161006020	possible	clear	clear	clear
+bounded_detailed	72v2-inner-3	72v2-inner-8	0	1	10	0	f48r	1	1	95001046	95001014	possible	end	possible^	possible
+bounded_detailed	72v1-outer-10	72v1-outer-12	0	5	19	0	f41v	3	3	82005008	82004023	possible	possible	possible	end
+bounded_detailed	72v1-outer-12	72v1-outer-20	0	19	22	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	0	f41v	3	3	82004023	82004018	possible	end	possible	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	1	f41v	3	3	82004023	82005003	possible	end	clear	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	0	f48v	8	7	96017001	96013008	start	possible	clear	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	0	f48v	8	7	96017001	96014005	start	possible	possible	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	0	f48v	8	8	96017001	96016001	start	possible	start	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	0	f48v	8	8	96017001	96016011	start	possible	possible	possible
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	1	f48v	8	9	96017001	96020016	start	possible	possible	end
+bounded_detailed	73r-top-1	73r-top-3	0	19	149	1	f84v	2	3	154002015	154003008	possible	end	possible	possible
+bounded_detailed	73r-top-1	73r-top-4	0	19	8	1	f58v	28	29	116028015	116029022	clear	clear	clear	clear
+bounded_detailed	73r-top-3	73r-top-4	1	149	8	1	f66r	5	6	119005040	119006001	clear	possible	start	clear
+bounded_detailed	73r-middle-1	73r-middle-4	0	22	78	1	f41v	7	8	82013006	82014017	clear	possible	possible	end
+bounded_detailed	73r-middle-1	73r-middle-4	0	22	78	0	f65v	5	4	118009006	118008001	clear	clear	start	clear
+bounded_detailed	73r-middle-1	73r-middle-4	0	22	78	1	f67r	2	2	121002003	121002027	clear	clear	clear	clear
+bounded_detailed	73r-middle-1	73r-middle-5	0	22	80	1	f31v	4	4	62004014	62004038	clear	possible	possible	possible
+bounded_detailed	73r-middle-1	73r-middle-5	0	22	80	0	f41v	6	5	82011013	82009001	possible	end	start	clear
+bounded_detailed	73r-middle-16	73r-middle-1	1	19	22	0	f48v	8	8	96017001	96015001	start	possible	start	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	0	f31v	1	1	62001036	62001017	possible	clear	clear	clear
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f41v	4	5	82007015	82009001	clear	possible	start	clear
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f76r	7	8	137007028	137008014	possible	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	0	f79v	14	13	144014013	144013022	possible	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	0	f79v	24	23	144024029	144023031	clear	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f79v	24	25	144024029	144025018	clear	possible	possible	clear
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	0	f79v	29	28	144029026	144028036	clear	possible	possible	end
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f79v	29	30	144029026	144030030	clear	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	0	f79v	29	28	144029036	144028036	possible	possible	possible	end
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f79v	29	30	144029036	144030030	possible	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f79v	37	38	144037011	144038014	clear	clear	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f81v	9	10	148009011	148010017	possible	possible	clear	clear
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	0	f81v	11	10	148011011	148010017	possible	possible	clear	clear
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f84v	4	5	154004001	154005007	start	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f84v	4	5	154004001	154005025	start	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-5	1	78	80	1	f94v and 95r	8	9	170019001	170009010	start	possible	possible	possible
+bounded_detailed	73r-middle-4	73r-middle-16	0	78	19	0	f41v	4	3	82007015	82004023	clear	possible	possible	end
+bounded_detailed	73r-middle-4	73r-middle-16	0	78	19	0	f58v	35	34	116035012	116034037	clear	clear	clear	end
+bounded_detailed	73r-middle-5	73r-middle-10	0	80	2	0	f76r	46	45	137046019	137045014	possible	clear	clear	clear
+bounded_detailed	73r-middle-5	73r-middle-16	0	80	19	1	f33v	10	10	66010018	66010024	possible	clear	clear	end
+bounded_detailed	73r-middle-5	73r-middle-16	0	80	19	1	f94r	5	6	169005030	169006014	clear	clear	clear	clear
+bounded_detailed	73v-inner-7	73v-inner-10	0	35	149	1	f41v	6	7	82011001	82012014	start	possible	clear	possible
+bounded_detailed	73v-inner-7	73v-inner-10	0	35	149	1	f43v	12	13	86012031	86013032	possible	clear	clear	possible
+bounded_detailed	73v-inner-7	73v-inner-10	0	35	149	0	f48r	8	7	95008009	95007045	possible	clear	clear	clear
+bounded_detailed	73v-inner-7	73v-inner-10	0	35	149	0	f81v	26	26	148026040	148026016	possible	end	clear	clear
+bounded_detailed	73v-inner-7	73v-inner-10	0	35	149	0	f84v	38	38	154038030	154038014	possible	possible	possible	possible
+bounded_detailed	73v-middle-3	73v-middle-5	0	10	14	0	f89v (part)	7	6	163007045	163006023	clear	clear	possible	clear
+bounded_detailed	73v-middle-3	73v-middle-6	0	10	22	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+bounded_detailed	73v-middle-3	73v-middle-6	0	10	22	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+bounded_detailed	73v-middle-3	73v-middle-12	0	10	22	0	f89v (part)	7	6	163007045	163006011	clear	clear	clear	clear
+bounded_detailed	73v-middle-3	73v-middle-15	0	10	22	0	f31v	5	4	62005001	62004014	start	possible	clear	possible
+bounded_detailed	73v-middle-3	73v-middle-15	0	10	22	0	f88r	5	5	161005020	161005002	clear	clear	possible	clear
+bounded_detailed	73v-middle-3	73v-middle-16	0	10	6	1	f100v and 101r	18	18	178018015	178018043	clear	clear	clear	clear
+bounded_detailed	73v-middle-3	73v-middle-16	0	10	6	1	f100v and 101r	18	18	178018031	178018043	clear	clear	clear	clear
+bounded_detailed	73v-middle-5	73v-middle-6	1	14	22	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible
+bounded_detailed	73v-middle-5	73v-middle-12	0	14	22	0	f89v (part)	6	6	163006023	163006011	possible	clear	clear	clear
+bounded_detailed	73v-middle-5	73v-middle-12	0	14	22	0	f89v (part) and 90r	23	22	164023033	164022022	clear	clear	clear	possible
+bounded_detailed	73v-middle-5	73v-middle-15	0	14	22	1	f43v	7	8	86007007	86008016	clear	possible	clear	possible

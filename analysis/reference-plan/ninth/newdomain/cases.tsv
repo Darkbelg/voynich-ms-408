@@ -1,0 +1,3459 @@
+mode	placement	test	rule	insert	ids	home	locations	count	local	sole
+base	clear	block	literal		F005	V01		0	0	0
+base	clear	block	literal		F015	V04		0	0	0
+base	clear	block	literal		F032	V09		0	0	0
+base	clear	block	literal		F055	V15		0	0	0
+base	clear	block	literal		F057	V15		0	0	0
+base	clear	block	literal		F062	V17		0	0	0
+base	clear	block	literal		F064	V17		0	0	0
+base	clear	block	literal		F068	V19		0	0	0
+base	clear	block	literal		F070	V19	V01 V10 V23 V41	4	0	0
+base	clear	block	literal		F076	V19		0	0	0
+base	clear	block	literal		F081	V20		0	0	0
+base	clear	block	literal		F083	V20	V06 V17 V23 V44	4	0	0
+base	clear	block	literal		F084	V20	V01 V10 V23 V41	4	0	0
+base	clear	block	literal		F086	V20		0	0	0
+base	clear	block	literal		F094	V22		0	0	0
+base	clear	block	literal		F095	V23	V23	1	1	1
+base	clear	block	literal		F096	V23		0	0	0
+base	clear	block	literal		F097	V23	V02 V12 V21 V24	4	0	0
+base	clear	block	literal		F098	V23		0	0	0
+base	clear	block	literal		F100	V23		0	0	0
+base	clear	block	literal		F102	V23		0	0	0
+base	clear	block	literal		F103	V24		0	0	0
+base	clear	block	literal		F105	V24	V15	1	0	0
+base	clear	block	literal		F108	V24		0	0	0
+base	clear	block	literal		F109	V25		0	0	0
+base	clear	block	literal		F116	V27		0	0	0
+base	clear	block	literal		F118	V27		0	0	0
+base	clear	block	literal		F119	V27		0	0	0
+base	clear	block	literal		F122	V27		0	0	0
+base	clear	block	literal		F136	V29		0	0	0
+base	clear	block	literal		F137	V29	V09	1	0	0
+base	clear	block	literal		F138	V29		0	0	0
+base	clear	block	literal		F139	V29		0	0	0
+base	clear	block	literal		F223	V42		0	0	0
+base	clear	block	literal		F224	V42		0	0	0
+base	clear	block	literal		F234	V44	V01 V05 V19 V42	4	0	0
+base	clear	block	literal		F238	V44		0	0	0
+base	clear	block	fixed	G296 G64	F005	V01		0	0	0
+base	clear	block	fixed	G296 G64	F015	V04		0	0	0
+base	clear	block	fixed	G296 G64	F032	V09		0	0	0
+base	clear	block	fixed	G296 G64	F055	V15		0	0	0
+base	clear	block	fixed	G296 G64	F057	V15		0	0	0
+base	clear	block	fixed	G296 G64	F062	V17		0	0	0
+base	clear	block	fixed	G296 G64	F064	V17		0	0	0
+base	clear	block	fixed	G296 G64	F068	V19		0	0	0
+base	clear	block	fixed	G296 G64	F070	V19		0	0	0
+base	clear	block	fixed	G296 G64	F076	V19		0	0	0
+base	clear	block	fixed	G296 G64	F081	V20		0	0	0
+base	clear	block	fixed	G296 G64	F083	V20		0	0	0
+base	clear	block	fixed	G296 G64	F084	V20		0	0	0
+base	clear	block	fixed	G296 G64	F086	V20		0	0	0
+base	clear	block	fixed	G296 G64	F094	V22		0	0	0
+base	clear	block	fixed	G296 G64	F095	V23		0	0	0
+base	clear	block	fixed	G296 G64	F096	V23		0	0	0
+base	clear	block	fixed	G296 G64	F097	V23		0	0	0
+base	clear	block	fixed	G296 G64	F098	V23		0	0	0
+base	clear	block	fixed	G296 G64	F100	V23		0	0	0
+base	clear	block	fixed	G296 G64	F102	V23		0	0	0
+base	clear	block	fixed	G296 G64	F103	V24		0	0	0
+base	clear	block	fixed	G296 G64	F105	V24		0	0	0
+base	clear	block	fixed	G296 G64	F108	V24		0	0	0
+base	clear	block	fixed	G296 G64	F109	V25		0	0	0
+base	clear	block	fixed	G296 G64	F116	V27		0	0	0
+base	clear	block	fixed	G296 G64	F118	V27		0	0	0
+base	clear	block	fixed	G296 G64	F119	V27		0	0	0
+base	clear	block	fixed	G296 G64	F122	V27		0	0	0
+base	clear	block	fixed	G296 G64	F136	V29		0	0	0
+base	clear	block	fixed	G296 G64	F137	V29		0	0	0
+base	clear	block	fixed	G296 G64	F138	V29		0	0	0
+base	clear	block	fixed	G296 G64	F139	V29		0	0	0
+base	clear	block	fixed	G296 G64	F223	V42		0	0	0
+base	clear	block	fixed	G296 G64	F224	V42		0	0	0
+base	clear	block	fixed	G296 G64	F234	V44		0	0	0
+base	clear	block	fixed	G296 G64	F238	V44		0	0	0
+base	clear	adjacent_forward	literal		F083 F084	V20		0	0	0
+base	clear	adjacent_forward	literal		F095 F096	V23		0	0	0
+base	clear	adjacent_forward	literal		F096 F097	V23		0	0	0
+base	clear	adjacent_forward	literal		F097 F098	V23		0	0	0
+base	clear	adjacent_forward	literal		F118 F119	V27		0	0	0
+base	clear	adjacent_forward	literal		F136 F137	V29		0	0	0
+base	clear	adjacent_forward	literal		F137 F138	V29		0	0	0
+base	clear	adjacent_forward	literal		F138 F139	V29		0	0	0
+base	clear	adjacent_forward	literal		F223 F224	V42		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+base	clear	adjacent_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+base	clear	adjacent_reverse	literal		F083 F084	V20		0	0	0
+base	clear	adjacent_reverse	literal		F095 F096	V23		0	0	0
+base	clear	adjacent_reverse	literal		F096 F097	V23		0	0	0
+base	clear	adjacent_reverse	literal		F097 F098	V23		0	0	0
+base	clear	adjacent_reverse	literal		F118 F119	V27		0	0	0
+base	clear	adjacent_reverse	literal		F136 F137	V29		0	0	0
+base	clear	adjacent_reverse	literal		F137 F138	V29		0	0	0
+base	clear	adjacent_reverse	literal		F138 F139	V29		0	0	0
+base	clear	adjacent_reverse	literal		F223 F224	V42		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+base	clear	adjacent_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+base	clear	adjacent_both	literal		F083 F084	V20	V23	1	0	0
+base	clear	adjacent_both	literal		F095 F096	V23		0	0	0
+base	clear	adjacent_both	literal		F096 F097	V23		0	0	0
+base	clear	adjacent_both	literal		F097 F098	V23		0	0	0
+base	clear	adjacent_both	literal		F118 F119	V27		0	0	0
+base	clear	adjacent_both	literal		F136 F137	V29		0	0	0
+base	clear	adjacent_both	literal		F137 F138	V29		0	0	0
+base	clear	adjacent_both	literal		F138 F139	V29		0	0	0
+base	clear	adjacent_both	literal		F223 F224	V42		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F083 F084	V20		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F095 F096	V23		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F096 F097	V23		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F097 F098	V23		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F118 F119	V27		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F136 F137	V29		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F137 F138	V29		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F138 F139	V29		0	0	0
+base	clear	adjacent_both	fixed	G296 G64	F223 F224	V42		0	0	0
+base	clear	band_forward	literal		F055 F057	V15		0	0	0
+base	clear	band_forward	literal		F062 F064	V17		0	0	0
+base	clear	band_forward	literal		F068 F070	V19		0	0	0
+base	clear	band_forward	literal		F070 F076	V19		0	0	0
+base	clear	band_forward	literal		F081 F083	V20		0	0	0
+base	clear	band_forward	literal		F081 F084	V20		0	0	0
+base	clear	band_forward	literal		F081 F086	V20		0	0	0
+base	clear	band_forward	literal		F083 F084	V20		0	0	0
+base	clear	band_forward	literal		F083 F086	V20		0	0	0
+base	clear	band_forward	literal		F084 F086	V20		0	0	0
+base	clear	band_forward	literal		F095 F096	V23		0	0	0
+base	clear	band_forward	literal		F095 F097	V23		0	0	0
+base	clear	band_forward	literal		F095 F098	V23		0	0	0
+base	clear	band_forward	literal		F095 F100	V23		0	0	0
+base	clear	band_forward	literal		F095 F102	V23		0	0	0
+base	clear	band_forward	literal		F096 F097	V23		0	0	0
+base	clear	band_forward	literal		F096 F098	V23		0	0	0
+base	clear	band_forward	literal		F096 F100	V23		0	0	0
+base	clear	band_forward	literal		F096 F102	V23		0	0	0
+base	clear	band_forward	literal		F097 F098	V23		0	0	0
+base	clear	band_forward	literal		F097 F100	V23		0	0	0
+base	clear	band_forward	literal		F097 F102	V23		0	0	0
+base	clear	band_forward	literal		F098 F100	V23		0	0	0
+base	clear	band_forward	literal		F098 F102	V23		0	0	0
+base	clear	band_forward	literal		F100 F102	V23		0	0	0
+base	clear	band_forward	literal		F103 F105	V24		0	0	0
+base	clear	band_forward	literal		F103 F108	V24		0	0	0
+base	clear	band_forward	literal		F105 F108	V24		0	0	0
+base	clear	band_forward	literal		F116 F118	V27		0	0	0
+base	clear	band_forward	literal		F116 F119	V27		0	0	0
+base	clear	band_forward	literal		F118 F119	V27		0	0	0
+base	clear	band_forward	literal		F136 F137	V29		0	0	0
+base	clear	band_forward	literal		F136 F138	V29		0	0	0
+base	clear	band_forward	literal		F136 F139	V29		0	0	0
+base	clear	band_forward	literal		F137 F138	V29		0	0	0
+base	clear	band_forward	literal		F137 F139	V29		0	0	0
+base	clear	band_forward	literal		F138 F139	V29		0	0	0
+base	clear	band_forward	literal		F223 F224	V42		0	0	0
+base	clear	band_forward	literal		F234 F238	V44		0	0	0
+base	clear	band_forward	fixed	G296 G64	F055 F057	V15		0	0	0
+base	clear	band_forward	fixed	G296 G64	F062 F064	V17		0	0	0
+base	clear	band_forward	fixed	G296 G64	F068 F070	V19		0	0	0
+base	clear	band_forward	fixed	G296 G64	F070 F076	V19		0	0	0
+base	clear	band_forward	fixed	G296 G64	F081 F083	V20		0	0	0
+base	clear	band_forward	fixed	G296 G64	F081 F084	V20		0	0	0
+base	clear	band_forward	fixed	G296 G64	F081 F086	V20		0	0	0
+base	clear	band_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+base	clear	band_forward	fixed	G296 G64	F083 F086	V20		0	0	0
+base	clear	band_forward	fixed	G296 G64	F084 F086	V20		0	0	0
+base	clear	band_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F095 F097	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F095 F098	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F095 F100	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F095 F102	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F096 F098	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F096 F100	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F096 F102	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F097 F100	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F097 F102	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F098 F100	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F098 F102	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F100 F102	V23		0	0	0
+base	clear	band_forward	fixed	G296 G64	F103 F105	V24		0	0	0
+base	clear	band_forward	fixed	G296 G64	F103 F108	V24		0	0	0
+base	clear	band_forward	fixed	G296 G64	F105 F108	V24		0	0	0
+base	clear	band_forward	fixed	G296 G64	F116 F118	V27		0	0	0
+base	clear	band_forward	fixed	G296 G64	F116 F119	V27		0	0	0
+base	clear	band_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+base	clear	band_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+base	clear	band_forward	fixed	G296 G64	F136 F138	V29		0	0	0
+base	clear	band_forward	fixed	G296 G64	F136 F139	V29		0	0	0
+base	clear	band_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+base	clear	band_forward	fixed	G296 G64	F137 F139	V29		0	0	0
+base	clear	band_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+base	clear	band_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+base	clear	band_forward	fixed	G296 G64	F234 F238	V44		0	0	0
+base	clear	band_reverse	literal		F055 F057	V15		0	0	0
+base	clear	band_reverse	literal		F062 F064	V17		0	0	0
+base	clear	band_reverse	literal		F068 F070	V19		0	0	0
+base	clear	band_reverse	literal		F070 F076	V19		0	0	0
+base	clear	band_reverse	literal		F081 F083	V20		0	0	0
+base	clear	band_reverse	literal		F081 F084	V20		0	0	0
+base	clear	band_reverse	literal		F081 F086	V20		0	0	0
+base	clear	band_reverse	literal		F083 F084	V20		0	0	0
+base	clear	band_reverse	literal		F083 F086	V20		0	0	0
+base	clear	band_reverse	literal		F084 F086	V20		0	0	0
+base	clear	band_reverse	literal		F095 F096	V23		0	0	0
+base	clear	band_reverse	literal		F095 F097	V23		0	0	0
+base	clear	band_reverse	literal		F095 F098	V23		0	0	0
+base	clear	band_reverse	literal		F095 F100	V23		0	0	0
+base	clear	band_reverse	literal		F095 F102	V23		0	0	0
+base	clear	band_reverse	literal		F096 F097	V23		0	0	0
+base	clear	band_reverse	literal		F096 F098	V23		0	0	0
+base	clear	band_reverse	literal		F096 F100	V23		0	0	0
+base	clear	band_reverse	literal		F096 F102	V23		0	0	0
+base	clear	band_reverse	literal		F097 F098	V23		0	0	0
+base	clear	band_reverse	literal		F097 F100	V23		0	0	0
+base	clear	band_reverse	literal		F097 F102	V23		0	0	0
+base	clear	band_reverse	literal		F098 F100	V23		0	0	0
+base	clear	band_reverse	literal		F098 F102	V23		0	0	0
+base	clear	band_reverse	literal		F100 F102	V23		0	0	0
+base	clear	band_reverse	literal		F103 F105	V24		0	0	0
+base	clear	band_reverse	literal		F103 F108	V24		0	0	0
+base	clear	band_reverse	literal		F105 F108	V24		0	0	0
+base	clear	band_reverse	literal		F116 F118	V27		0	0	0
+base	clear	band_reverse	literal		F116 F119	V27		0	0	0
+base	clear	band_reverse	literal		F118 F119	V27		0	0	0
+base	clear	band_reverse	literal		F136 F137	V29		0	0	0
+base	clear	band_reverse	literal		F136 F138	V29		0	0	0
+base	clear	band_reverse	literal		F136 F139	V29		0	0	0
+base	clear	band_reverse	literal		F137 F138	V29		0	0	0
+base	clear	band_reverse	literal		F137 F139	V29		0	0	0
+base	clear	band_reverse	literal		F138 F139	V29		0	0	0
+base	clear	band_reverse	literal		F223 F224	V42		0	0	0
+base	clear	band_reverse	literal		F234 F238	V44		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F055 F057	V15		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F062 F064	V17		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F068 F070	V19		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F070 F076	V19		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F081 F083	V20		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F081 F084	V20		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F081 F086	V20		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F083 F086	V20		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F084 F086	V20		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F095 F097	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F095 F098	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F095 F100	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F095 F102	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F096 F098	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F096 F100	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F096 F102	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F097 F100	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F097 F102	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F098 F100	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F098 F102	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F100 F102	V23		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F103 F105	V24		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F103 F108	V24		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F105 F108	V24		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F116 F118	V27		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F116 F119	V27		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F136 F138	V29		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F136 F139	V29		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F137 F139	V29		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+base	clear	band_reverse	fixed	G296 G64	F234 F238	V44		0	0	0
+base	clear	band_both	literal		F055 F057	V15		0	0	0
+base	clear	band_both	literal		F062 F064	V17		0	0	0
+base	clear	band_both	literal		F068 F070	V19		0	0	0
+base	clear	band_both	literal		F070 F076	V19		0	0	0
+base	clear	band_both	literal		F081 F083	V20		0	0	0
+base	clear	band_both	literal		F081 F084	V20		0	0	0
+base	clear	band_both	literal		F081 F086	V20		0	0	0
+base	clear	band_both	literal		F083 F084	V20	V23	1	0	0
+base	clear	band_both	literal		F083 F086	V20		0	0	0
+base	clear	band_both	literal		F084 F086	V20		0	0	0
+base	clear	band_both	literal		F095 F096	V23		0	0	0
+base	clear	band_both	literal		F095 F097	V23		0	0	0
+base	clear	band_both	literal		F095 F098	V23		0	0	0
+base	clear	band_both	literal		F095 F100	V23		0	0	0
+base	clear	band_both	literal		F095 F102	V23		0	0	0
+base	clear	band_both	literal		F096 F097	V23		0	0	0
+base	clear	band_both	literal		F096 F098	V23		0	0	0
+base	clear	band_both	literal		F096 F100	V23		0	0	0
+base	clear	band_both	literal		F096 F102	V23		0	0	0
+base	clear	band_both	literal		F097 F098	V23		0	0	0
+base	clear	band_both	literal		F097 F100	V23		0	0	0
+base	clear	band_both	literal		F097 F102	V23		0	0	0
+base	clear	band_both	literal		F098 F100	V23		0	0	0
+base	clear	band_both	literal		F098 F102	V23		0	0	0
+base	clear	band_both	literal		F100 F102	V23		0	0	0
+base	clear	band_both	literal		F103 F105	V24		0	0	0
+base	clear	band_both	literal		F103 F108	V24		0	0	0
+base	clear	band_both	literal		F105 F108	V24		0	0	0
+base	clear	band_both	literal		F116 F118	V27		0	0	0
+base	clear	band_both	literal		F116 F119	V27		0	0	0
+base	clear	band_both	literal		F118 F119	V27		0	0	0
+base	clear	band_both	literal		F136 F137	V29		0	0	0
+base	clear	band_both	literal		F136 F138	V29		0	0	0
+base	clear	band_both	literal		F136 F139	V29		0	0	0
+base	clear	band_both	literal		F137 F138	V29		0	0	0
+base	clear	band_both	literal		F137 F139	V29		0	0	0
+base	clear	band_both	literal		F138 F139	V29		0	0	0
+base	clear	band_both	literal		F223 F224	V42		0	0	0
+base	clear	band_both	literal		F234 F238	V44		0	0	0
+base	clear	band_both	fixed	G296 G64	F055 F057	V15		0	0	0
+base	clear	band_both	fixed	G296 G64	F062 F064	V17		0	0	0
+base	clear	band_both	fixed	G296 G64	F068 F070	V19		0	0	0
+base	clear	band_both	fixed	G296 G64	F070 F076	V19		0	0	0
+base	clear	band_both	fixed	G296 G64	F081 F083	V20		0	0	0
+base	clear	band_both	fixed	G296 G64	F081 F084	V20		0	0	0
+base	clear	band_both	fixed	G296 G64	F081 F086	V20		0	0	0
+base	clear	band_both	fixed	G296 G64	F083 F084	V20		0	0	0
+base	clear	band_both	fixed	G296 G64	F083 F086	V20		0	0	0
+base	clear	band_both	fixed	G296 G64	F084 F086	V20		0	0	0
+base	clear	band_both	fixed	G296 G64	F095 F096	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F095 F097	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F095 F098	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F095 F100	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F095 F102	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F096 F097	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F096 F098	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F096 F100	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F096 F102	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F097 F098	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F097 F100	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F097 F102	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F098 F100	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F098 F102	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F100 F102	V23		0	0	0
+base	clear	band_both	fixed	G296 G64	F103 F105	V24		0	0	0
+base	clear	band_both	fixed	G296 G64	F103 F108	V24		0	0	0
+base	clear	band_both	fixed	G296 G64	F105 F108	V24		0	0	0
+base	clear	band_both	fixed	G296 G64	F116 F118	V27		0	0	0
+base	clear	band_both	fixed	G296 G64	F116 F119	V27		0	0	0
+base	clear	band_both	fixed	G296 G64	F118 F119	V27		0	0	0
+base	clear	band_both	fixed	G296 G64	F136 F137	V29		0	0	0
+base	clear	band_both	fixed	G296 G64	F136 F138	V29		0	0	0
+base	clear	band_both	fixed	G296 G64	F136 F139	V29		0	0	0
+base	clear	band_both	fixed	G296 G64	F137 F138	V29		0	0	0
+base	clear	band_both	fixed	G296 G64	F137 F139	V29		0	0	0
+base	clear	band_both	fixed	G296 G64	F138 F139	V29		0	0	0
+base	clear	band_both	fixed	G296 G64	F223 F224	V42		0	0	0
+base	clear	band_both	fixed	G296 G64	F234 F238	V44		0	0	0
+base	clear	plant	literal		F005	13	66 67 73 82 96 169	6	0	0
+base	clear	plant	literal		F015	14		0	0	0
+base	clear	plant	literal		F032	169		0	0	0
+base	clear	plant	literal		F055	48		0	0	0
+base	clear	plant	literal		F057	19		0	0	0
+base	clear	plant	literal		F062	36		0	0	0
+base	clear	plant	literal		F064	95		0	0	0
+base	clear	plant	literal		F068	104	8 66 85 110	4	0	0
+base	clear	plant	literal		F076	78	8 66 85 110	4	0	0
+base	clear	plant	literal		F081	81	88	1	0	0
+base	clear	plant	literal		F083	173	13 15 23 26 28 30 31 33 39 42 55 57 60 69 70 87 88 91 98 100 111 112 169	23	0	0
+base	clear	plant	literal		F084	92	7 14 18 20 21 22 24 28 30 32 37 38 40 41 43 44 45 47 57 62 66 72 73 74 75 76 77 79 84 85 87 88 89 90 92 96 99 100 101 103 104 105 106 107 108 110 111 168 169 172 173	51	1	0
+base	clear	plant	literal		F086	79		0	0	0
+base	clear	plant	literal		F094	174		0	0	0
+base	clear	plant	literal		F095	36	55 71 79 88	4	0	0
+base	clear	plant	literal		F096	172		0	0	0
+base	clear	plant	literal		F097	109	25 51 66 92 96 110	6	0	0
+base	clear	plant	literal		F098	107		0	0	0
+base	clear	plant	literal		F100	74		0	0	0
+base	clear	plant	literal		F103	72		0	0	0
+base	clear	plant	literal		F105	38	19 84 94	3	0	0
+base	clear	plant	literal		F108	165		0	0	0
+base	clear	plant	literal		F109	38		0	0	0
+base	clear	plant	literal		F116	174		0	0	0
+base	clear	plant	literal		F118	12		0	0	0
+base	clear	plant	literal		F136	165		0	0	0
+base	clear	plant	literal		F137	101	52 67 90 91 99 105	6	0	0
+base	clear	plant	literal		F138	93	77 172	2	0	0
+base	clear	plant	literal		F223	37		0	0	0
+base	clear	plant	literal		F224	20	113	1	0	0
+base	clear	plant	literal		F234	51	62 82 95 96 99 118 159	7	0	0
+base	clear	plant	fixed	G296 G64	F005	13		0	0	0
+base	clear	plant	fixed	G296 G64	F015	14		0	0	0
+base	clear	plant	fixed	G296 G64	F032	169		0	0	0
+base	clear	plant	fixed	G296 G64	F055	48		0	0	0
+base	clear	plant	fixed	G296 G64	F057	19		0	0	0
+base	clear	plant	fixed	G296 G64	F062	36		0	0	0
+base	clear	plant	fixed	G296 G64	F064	95		0	0	0
+base	clear	plant	fixed	G296 G64	F068	104		0	0	0
+base	clear	plant	fixed	G296 G64	F076	78		0	0	0
+base	clear	plant	fixed	G296 G64	F081	81		0	0	0
+base	clear	plant	fixed	G296 G64	F083	173		0	0	0
+base	clear	plant	fixed	G296 G64	F084	92	51 52 58 61 62 66 67 68 77 78 79 81 82 85 91 92 95 96 100 120 171 172	22	1	0
+base	clear	plant	fixed	G296 G64	F086	79		0	0	0
+base	clear	plant	fixed	G296 G64	F094	174		0	0	0
+base	clear	plant	fixed	G296 G64	F095	36		0	0	0
+base	clear	plant	fixed	G296 G64	F096	172		0	0	0
+base	clear	plant	fixed	G296 G64	F097	109		0	0	0
+base	clear	plant	fixed	G296 G64	F098	107		0	0	0
+base	clear	plant	fixed	G296 G64	F100	74		0	0	0
+base	clear	plant	fixed	G296 G64	F103	72		0	0	0
+base	clear	plant	fixed	G296 G64	F105	38		0	0	0
+base	clear	plant	fixed	G296 G64	F108	165		0	0	0
+base	clear	plant	fixed	G296 G64	F109	38		0	0	0
+base	clear	plant	fixed	G296 G64	F116	174		0	0	0
+base	clear	plant	fixed	G296 G64	F118	12		0	0	0
+base	clear	plant	fixed	G296 G64	F136	165		0	0	0
+base	clear	plant	fixed	G296 G64	F137	101		0	0	0
+base	clear	plant	fixed	G296 G64	F138	93		0	0	0
+base	clear	plant	fixed	G296 G64	F223	37		0	0	0
+base	clear	plant	fixed	G296 G64	F224	20		0	0	0
+base	clear	plant	fixed	G296 G64	F234	51		0	0	0
+base	wide	block	literal		F004	V01		0	0	0
+base	wide	block	literal		F005	V01		0	0	0
+base	wide	block	literal		F008	V02		0	0	0
+base	wide	block	literal		F013	V04		0	0	0
+base	wide	block	literal		F015	V04		0	0	0
+base	wide	block	literal		F017	V05		0	0	0
+base	wide	block	literal		F018	V05		0	0	0
+base	wide	block	literal		F020	V06		0	0	0
+base	wide	block	literal		F021	V06		0	0	0
+base	wide	block	literal		F025	V07	V23	1	0	0
+base	wide	block	literal		F031	V09		0	0	0
+base	wide	block	literal		F032	V09		0	0	0
+base	wide	block	literal		F033	V10		0	0	0
+base	wide	block	literal		F037	V11		0	0	0
+base	wide	block	literal		F042	V12	V01 V04 V05 V06 V07 V08 V09 V10 V18 V20 V25 V41 V44	13	0	0
+base	wide	block	literal		F055	V15		0	0	0
+base	wide	block	literal		F057	V15		0	0	0
+base	wide	block	literal		F062	V17		0	0	0
+base	wide	block	literal		F064	V17		0	0	0
+base	wide	block	literal		F068	V19		0	0	0
+base	wide	block	literal		F070	V19	V01 V10 V23 V41	4	0	0
+base	wide	block	literal		F076	V19		0	0	0
+base	wide	block	literal		F079	V19	V23	1	0	0
+base	wide	block	literal		F081	V20		0	0	0
+base	wide	block	literal		F083	V20	V06 V17 V23 V44	4	0	0
+base	wide	block	literal		F084	V20	V01 V10 V23 V41	4	0	0
+base	wide	block	literal		F085	V20	V19 V26	2	0	0
+base	wide	block	literal		F086	V20		0	0	0
+base	wide	block	literal		F089	V21	V05 V23 V29 V38	4	0	0
+base	wide	block	literal		F091	V21		0	0	0
+base	wide	block	literal		F092	V21		0	0	0
+base	wide	block	literal		F094	V22		0	0	0
+base	wide	block	literal		F095	V23	V23	1	1	1
+base	wide	block	literal		F096	V23		0	0	0
+base	wide	block	literal		F097	V23	V02 V12 V21 V24	4	0	0
+base	wide	block	literal		F098	V23		0	0	0
+base	wide	block	literal		F099	V23		0	0	0
+base	wide	block	literal		F100	V23		0	0	0
+base	wide	block	literal		F102	V23		0	0	0
+base	wide	block	literal		F103	V24		0	0	0
+base	wide	block	literal		F105	V24	V15	1	0	0
+base	wide	block	literal		F108	V24		0	0	0
+base	wide	block	literal		F109	V25		0	0	0
+base	wide	block	literal		F112	V25		0	0	0
+base	wide	block	literal		F116	V27		0	0	0
+base	wide	block	literal		F118	V27		0	0	0
+base	wide	block	literal		F119	V27		0	0	0
+base	wide	block	literal		F122	V27		0	0	0
+base	wide	block	literal		F127	V28		0	0	0
+base	wide	block	literal		F134	V29		0	0	0
+base	wide	block	literal		F136	V29		0	0	0
+base	wide	block	literal		F137	V29	V09	1	0	0
+base	wide	block	literal		F138	V29		0	0	0
+base	wide	block	literal		F139	V29		0	0	0
+base	wide	block	literal		F216	V42		0	0	0
+base	wide	block	literal		F219	V42		0	0	0
+base	wide	block	literal		F223	V42		0	0	0
+base	wide	block	literal		F224	V42		0	0	0
+base	wide	block	literal		F234	V44	V01 V05 V19 V42	4	0	0
+base	wide	block	literal		F235	V44	V01 V05 V19 V42	4	0	0
+base	wide	block	literal		F236	V44		0	0	0
+base	wide	block	literal		F237	V44		0	0	0
+base	wide	block	literal		F238	V44		0	0	0
+base	wide	block	fixed	G296 G64	F004	V01		0	0	0
+base	wide	block	fixed	G296 G64	F005	V01		0	0	0
+base	wide	block	fixed	G296 G64	F008	V02		0	0	0
+base	wide	block	fixed	G296 G64	F013	V04		0	0	0
+base	wide	block	fixed	G296 G64	F015	V04		0	0	0
+base	wide	block	fixed	G296 G64	F017	V05		0	0	0
+base	wide	block	fixed	G296 G64	F018	V05		0	0	0
+base	wide	block	fixed	G296 G64	F020	V06		0	0	0
+base	wide	block	fixed	G296 G64	F021	V06		0	0	0
+base	wide	block	fixed	G296 G64	F025	V07		0	0	0
+base	wide	block	fixed	G296 G64	F031	V09		0	0	0
+base	wide	block	fixed	G296 G64	F032	V09		0	0	0
+base	wide	block	fixed	G296 G64	F033	V10		0	0	0
+base	wide	block	fixed	G296 G64	F037	V11		0	0	0
+base	wide	block	fixed	G296 G64	F042	V12		0	0	0
+base	wide	block	fixed	G296 G64	F055	V15		0	0	0
+base	wide	block	fixed	G296 G64	F057	V15		0	0	0
+base	wide	block	fixed	G296 G64	F062	V17		0	0	0
+base	wide	block	fixed	G296 G64	F064	V17		0	0	0
+base	wide	block	fixed	G296 G64	F068	V19		0	0	0
+base	wide	block	fixed	G296 G64	F070	V19		0	0	0
+base	wide	block	fixed	G296 G64	F076	V19		0	0	0
+base	wide	block	fixed	G296 G64	F079	V19		0	0	0
+base	wide	block	fixed	G296 G64	F081	V20		0	0	0
+base	wide	block	fixed	G296 G64	F083	V20		0	0	0
+base	wide	block	fixed	G296 G64	F084	V20		0	0	0
+base	wide	block	fixed	G296 G64	F085	V20		0	0	0
+base	wide	block	fixed	G296 G64	F086	V20		0	0	0
+base	wide	block	fixed	G296 G64	F089	V21		0	0	0
+base	wide	block	fixed	G296 G64	F091	V21		0	0	0
+base	wide	block	fixed	G296 G64	F092	V21		0	0	0
+base	wide	block	fixed	G296 G64	F094	V22		0	0	0
+base	wide	block	fixed	G296 G64	F095	V23		0	0	0
+base	wide	block	fixed	G296 G64	F096	V23		0	0	0
+base	wide	block	fixed	G296 G64	F097	V23		0	0	0
+base	wide	block	fixed	G296 G64	F098	V23		0	0	0
+base	wide	block	fixed	G296 G64	F099	V23		0	0	0
+base	wide	block	fixed	G296 G64	F100	V23		0	0	0
+base	wide	block	fixed	G296 G64	F102	V23		0	0	0
+base	wide	block	fixed	G296 G64	F103	V24		0	0	0
+base	wide	block	fixed	G296 G64	F105	V24		0	0	0
+base	wide	block	fixed	G296 G64	F108	V24		0	0	0
+base	wide	block	fixed	G296 G64	F109	V25		0	0	0
+base	wide	block	fixed	G296 G64	F112	V25		0	0	0
+base	wide	block	fixed	G296 G64	F116	V27		0	0	0
+base	wide	block	fixed	G296 G64	F118	V27		0	0	0
+base	wide	block	fixed	G296 G64	F119	V27		0	0	0
+base	wide	block	fixed	G296 G64	F122	V27		0	0	0
+base	wide	block	fixed	G296 G64	F127	V28		0	0	0
+base	wide	block	fixed	G296 G64	F134	V29		0	0	0
+base	wide	block	fixed	G296 G64	F136	V29		0	0	0
+base	wide	block	fixed	G296 G64	F137	V29		0	0	0
+base	wide	block	fixed	G296 G64	F138	V29		0	0	0
+base	wide	block	fixed	G296 G64	F139	V29		0	0	0
+base	wide	block	fixed	G296 G64	F216	V42		0	0	0
+base	wide	block	fixed	G296 G64	F219	V42		0	0	0
+base	wide	block	fixed	G296 G64	F223	V42		0	0	0
+base	wide	block	fixed	G296 G64	F224	V42		0	0	0
+base	wide	block	fixed	G296 G64	F234	V44		0	0	0
+base	wide	block	fixed	G296 G64	F235	V44		0	0	0
+base	wide	block	fixed	G296 G64	F236	V44		0	0	0
+base	wide	block	fixed	G296 G64	F237	V44		0	0	0
+base	wide	block	fixed	G296 G64	F238	V44		0	0	0
+base	wide	adjacent_forward	literal		F004 F005	V01		0	0	0
+base	wide	adjacent_forward	literal		F017 F018	V05		0	0	0
+base	wide	adjacent_forward	literal		F020 F021	V06		0	0	0
+base	wide	adjacent_forward	literal		F031 F032	V09		0	0	0
+base	wide	adjacent_forward	literal		F083 F084	V20		0	0	0
+base	wide	adjacent_forward	literal		F084 F085	V20		0	0	0
+base	wide	adjacent_forward	literal		F085 F086	V20		0	0	0
+base	wide	adjacent_forward	literal		F091 F092	V21		0	0	0
+base	wide	adjacent_forward	literal		F095 F096	V23		0	0	0
+base	wide	adjacent_forward	literal		F096 F097	V23		0	0	0
+base	wide	adjacent_forward	literal		F097 F098	V23		0	0	0
+base	wide	adjacent_forward	literal		F098 F099	V23		0	0	0
+base	wide	adjacent_forward	literal		F099 F100	V23		0	0	0
+base	wide	adjacent_forward	literal		F118 F119	V27		0	0	0
+base	wide	adjacent_forward	literal		F136 F137	V29		0	0	0
+base	wide	adjacent_forward	literal		F137 F138	V29		0	0	0
+base	wide	adjacent_forward	literal		F138 F139	V29		0	0	0
+base	wide	adjacent_forward	literal		F223 F224	V42		0	0	0
+base	wide	adjacent_forward	literal		F235 F236	V44		0	0	0
+base	wide	adjacent_forward	literal		F236 F237	V44		0	0	0
+base	wide	adjacent_forward	literal		F237 F238	V44		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F004 F005	V01		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F017 F018	V05		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F020 F021	V06		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F031 F032	V09		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F084 F085	V20		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F085 F086	V20		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F091 F092	V21		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F098 F099	V23		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F099 F100	V23		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F235 F236	V44		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F236 F237	V44		0	0	0
+base	wide	adjacent_forward	fixed	G296 G64	F237 F238	V44		0	0	0
+base	wide	adjacent_reverse	literal		F004 F005	V01		0	0	0
+base	wide	adjacent_reverse	literal		F017 F018	V05		0	0	0
+base	wide	adjacent_reverse	literal		F020 F021	V06		0	0	0
+base	wide	adjacent_reverse	literal		F031 F032	V09		0	0	0
+base	wide	adjacent_reverse	literal		F083 F084	V20		0	0	0
+base	wide	adjacent_reverse	literal		F084 F085	V20		0	0	0
+base	wide	adjacent_reverse	literal		F085 F086	V20		0	0	0
+base	wide	adjacent_reverse	literal		F091 F092	V21		0	0	0
+base	wide	adjacent_reverse	literal		F095 F096	V23		0	0	0
+base	wide	adjacent_reverse	literal		F096 F097	V23		0	0	0
+base	wide	adjacent_reverse	literal		F097 F098	V23		0	0	0
+base	wide	adjacent_reverse	literal		F098 F099	V23		0	0	0
+base	wide	adjacent_reverse	literal		F099 F100	V23		0	0	0
+base	wide	adjacent_reverse	literal		F118 F119	V27		0	0	0
+base	wide	adjacent_reverse	literal		F136 F137	V29		0	0	0
+base	wide	adjacent_reverse	literal		F137 F138	V29		0	0	0
+base	wide	adjacent_reverse	literal		F138 F139	V29		0	0	0
+base	wide	adjacent_reverse	literal		F223 F224	V42		0	0	0
+base	wide	adjacent_reverse	literal		F235 F236	V44		0	0	0
+base	wide	adjacent_reverse	literal		F236 F237	V44		0	0	0
+base	wide	adjacent_reverse	literal		F237 F238	V44		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F004 F005	V01		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F017 F018	V05		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F020 F021	V06		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F031 F032	V09		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F084 F085	V20		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F085 F086	V20		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F091 F092	V21		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F098 F099	V23		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F099 F100	V23		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F235 F236	V44		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F236 F237	V44		0	0	0
+base	wide	adjacent_reverse	fixed	G296 G64	F237 F238	V44		0	0	0
+base	wide	adjacent_both	literal		F004 F005	V01		0	0	0
+base	wide	adjacent_both	literal		F017 F018	V05		0	0	0
+base	wide	adjacent_both	literal		F020 F021	V06		0	0	0
+base	wide	adjacent_both	literal		F031 F032	V09		0	0	0
+base	wide	adjacent_both	literal		F083 F084	V20	V23	1	0	0
+base	wide	adjacent_both	literal		F084 F085	V20		0	0	0
+base	wide	adjacent_both	literal		F085 F086	V20		0	0	0
+base	wide	adjacent_both	literal		F091 F092	V21		0	0	0
+base	wide	adjacent_both	literal		F095 F096	V23		0	0	0
+base	wide	adjacent_both	literal		F096 F097	V23		0	0	0
+base	wide	adjacent_both	literal		F097 F098	V23		0	0	0
+base	wide	adjacent_both	literal		F098 F099	V23		0	0	0
+base	wide	adjacent_both	literal		F099 F100	V23		0	0	0
+base	wide	adjacent_both	literal		F118 F119	V27		0	0	0
+base	wide	adjacent_both	literal		F136 F137	V29		0	0	0
+base	wide	adjacent_both	literal		F137 F138	V29		0	0	0
+base	wide	adjacent_both	literal		F138 F139	V29		0	0	0
+base	wide	adjacent_both	literal		F223 F224	V42		0	0	0
+base	wide	adjacent_both	literal		F235 F236	V44		0	0	0
+base	wide	adjacent_both	literal		F236 F237	V44		0	0	0
+base	wide	adjacent_both	literal		F237 F238	V44		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F004 F005	V01		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F017 F018	V05		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F020 F021	V06		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F031 F032	V09		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F083 F084	V20		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F084 F085	V20		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F085 F086	V20		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F091 F092	V21		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F095 F096	V23		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F096 F097	V23		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F097 F098	V23		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F098 F099	V23		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F099 F100	V23		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F118 F119	V27		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F136 F137	V29		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F137 F138	V29		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F138 F139	V29		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F223 F224	V42		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F235 F236	V44		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F236 F237	V44		0	0	0
+base	wide	adjacent_both	fixed	G296 G64	F237 F238	V44		0	0	0
+base	wide	band_forward	literal		F004 F005	V01		0	0	0
+base	wide	band_forward	literal		F013 F015	V04		0	0	0
+base	wide	band_forward	literal		F017 F018	V05		0	0	0
+base	wide	band_forward	literal		F020 F021	V06		0	0	0
+base	wide	band_forward	literal		F031 F032	V09		0	0	0
+base	wide	band_forward	literal		F055 F057	V15		0	0	0
+base	wide	band_forward	literal		F062 F064	V17		0	0	0
+base	wide	band_forward	literal		F068 F070	V19		0	0	0
+base	wide	band_forward	literal		F070 F076	V19		0	0	0
+base	wide	band_forward	literal		F081 F083	V20		0	0	0
+base	wide	band_forward	literal		F081 F084	V20		0	0	0
+base	wide	band_forward	literal		F081 F085	V20		0	0	0
+base	wide	band_forward	literal		F081 F086	V20		0	0	0
+base	wide	band_forward	literal		F083 F084	V20		0	0	0
+base	wide	band_forward	literal		F083 F085	V20		0	0	0
+base	wide	band_forward	literal		F083 F086	V20		0	0	0
+base	wide	band_forward	literal		F084 F085	V20		0	0	0
+base	wide	band_forward	literal		F084 F086	V20		0	0	0
+base	wide	band_forward	literal		F085 F086	V20		0	0	0
+base	wide	band_forward	literal		F089 F091	V21		0	0	0
+base	wide	band_forward	literal		F089 F092	V21		0	0	0
+base	wide	band_forward	literal		F091 F092	V21		0	0	0
+base	wide	band_forward	literal		F095 F096	V23		0	0	0
+base	wide	band_forward	literal		F095 F097	V23		0	0	0
+base	wide	band_forward	literal		F095 F098	V23		0	0	0
+base	wide	band_forward	literal		F095 F099	V23		0	0	0
+base	wide	band_forward	literal		F095 F100	V23		0	0	0
+base	wide	band_forward	literal		F095 F102	V23		0	0	0
+base	wide	band_forward	literal		F096 F097	V23		0	0	0
+base	wide	band_forward	literal		F096 F098	V23		0	0	0
+base	wide	band_forward	literal		F096 F099	V23		0	0	0
+base	wide	band_forward	literal		F096 F100	V23		0	0	0
+base	wide	band_forward	literal		F096 F102	V23		0	0	0
+base	wide	band_forward	literal		F097 F098	V23		0	0	0
+base	wide	band_forward	literal		F097 F099	V23		0	0	0
+base	wide	band_forward	literal		F097 F100	V23		0	0	0
+base	wide	band_forward	literal		F097 F102	V23		0	0	0
+base	wide	band_forward	literal		F098 F099	V23		0	0	0
+base	wide	band_forward	literal		F098 F100	V23		0	0	0
+base	wide	band_forward	literal		F098 F102	V23		0	0	0
+base	wide	band_forward	literal		F099 F100	V23		0	0	0
+base	wide	band_forward	literal		F099 F102	V23		0	0	0
+base	wide	band_forward	literal		F100 F102	V23		0	0	0
+base	wide	band_forward	literal		F103 F105	V24		0	0	0
+base	wide	band_forward	literal		F103 F108	V24		0	0	0
+base	wide	band_forward	literal		F105 F108	V24		0	0	0
+base	wide	band_forward	literal		F109 F112	V25		0	0	0
+base	wide	band_forward	literal		F116 F118	V27		0	0	0
+base	wide	band_forward	literal		F116 F119	V27		0	0	0
+base	wide	band_forward	literal		F118 F119	V27		0	0	0
+base	wide	band_forward	literal		F136 F137	V29		0	0	0
+base	wide	band_forward	literal		F136 F138	V29		0	0	0
+base	wide	band_forward	literal		F136 F139	V29		0	0	0
+base	wide	band_forward	literal		F137 F138	V29		0	0	0
+base	wide	band_forward	literal		F137 F139	V29		0	0	0
+base	wide	band_forward	literal		F138 F139	V29		0	0	0
+base	wide	band_forward	literal		F223 F224	V42		0	0	0
+base	wide	band_forward	literal		F234 F236	V44		0	0	0
+base	wide	band_forward	literal		F234 F237	V44		0	0	0
+base	wide	band_forward	literal		F234 F238	V44		0	0	0
+base	wide	band_forward	literal		F235 F236	V44		0	0	0
+base	wide	band_forward	literal		F235 F237	V44		0	0	0
+base	wide	band_forward	literal		F235 F238	V44		0	0	0
+base	wide	band_forward	literal		F236 F237	V44		0	0	0
+base	wide	band_forward	literal		F236 F238	V44		0	0	0
+base	wide	band_forward	literal		F237 F238	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F004 F005	V01		0	0	0
+base	wide	band_forward	fixed	G296 G64	F013 F015	V04		0	0	0
+base	wide	band_forward	fixed	G296 G64	F017 F018	V05		0	0	0
+base	wide	band_forward	fixed	G296 G64	F020 F021	V06		0	0	0
+base	wide	band_forward	fixed	G296 G64	F031 F032	V09		0	0	0
+base	wide	band_forward	fixed	G296 G64	F055 F057	V15		0	0	0
+base	wide	band_forward	fixed	G296 G64	F062 F064	V17		0	0	0
+base	wide	band_forward	fixed	G296 G64	F068 F070	V19		0	0	0
+base	wide	band_forward	fixed	G296 G64	F070 F076	V19		0	0	0
+base	wide	band_forward	fixed	G296 G64	F081 F083	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F081 F084	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F081 F085	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F081 F086	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F083 F085	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F083 F086	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F084 F085	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F084 F086	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F085 F086	V20		0	0	0
+base	wide	band_forward	fixed	G296 G64	F089 F091	V21		0	0	0
+base	wide	band_forward	fixed	G296 G64	F089 F092	V21		0	0	0
+base	wide	band_forward	fixed	G296 G64	F091 F092	V21		0	0	0
+base	wide	band_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F095 F097	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F095 F098	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F095 F099	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F095 F100	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F095 F102	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F096 F098	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F096 F099	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F096 F100	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F096 F102	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F097 F099	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F097 F100	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F097 F102	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F098 F099	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F098 F100	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F098 F102	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F099 F100	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F099 F102	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F100 F102	V23		0	0	0
+base	wide	band_forward	fixed	G296 G64	F103 F105	V24		0	0	0
+base	wide	band_forward	fixed	G296 G64	F103 F108	V24		0	0	0
+base	wide	band_forward	fixed	G296 G64	F105 F108	V24		0	0	0
+base	wide	band_forward	fixed	G296 G64	F109 F112	V25		0	0	0
+base	wide	band_forward	fixed	G296 G64	F116 F118	V27		0	0	0
+base	wide	band_forward	fixed	G296 G64	F116 F119	V27		0	0	0
+base	wide	band_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+base	wide	band_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+base	wide	band_forward	fixed	G296 G64	F136 F138	V29		0	0	0
+base	wide	band_forward	fixed	G296 G64	F136 F139	V29		0	0	0
+base	wide	band_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+base	wide	band_forward	fixed	G296 G64	F137 F139	V29		0	0	0
+base	wide	band_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+base	wide	band_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+base	wide	band_forward	fixed	G296 G64	F234 F236	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F234 F237	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F234 F238	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F235 F236	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F235 F237	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F235 F238	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F236 F237	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F236 F238	V44		0	0	0
+base	wide	band_forward	fixed	G296 G64	F237 F238	V44		0	0	0
+base	wide	band_reverse	literal		F004 F005	V01		0	0	0
+base	wide	band_reverse	literal		F013 F015	V04		0	0	0
+base	wide	band_reverse	literal		F017 F018	V05		0	0	0
+base	wide	band_reverse	literal		F020 F021	V06		0	0	0
+base	wide	band_reverse	literal		F031 F032	V09		0	0	0
+base	wide	band_reverse	literal		F055 F057	V15		0	0	0
+base	wide	band_reverse	literal		F062 F064	V17		0	0	0
+base	wide	band_reverse	literal		F068 F070	V19		0	0	0
+base	wide	band_reverse	literal		F070 F076	V19		0	0	0
+base	wide	band_reverse	literal		F081 F083	V20		0	0	0
+base	wide	band_reverse	literal		F081 F084	V20		0	0	0
+base	wide	band_reverse	literal		F081 F085	V20		0	0	0
+base	wide	band_reverse	literal		F081 F086	V20		0	0	0
+base	wide	band_reverse	literal		F083 F084	V20		0	0	0
+base	wide	band_reverse	literal		F083 F085	V20		0	0	0
+base	wide	band_reverse	literal		F083 F086	V20		0	0	0
+base	wide	band_reverse	literal		F084 F085	V20		0	0	0
+base	wide	band_reverse	literal		F084 F086	V20		0	0	0
+base	wide	band_reverse	literal		F085 F086	V20		0	0	0
+base	wide	band_reverse	literal		F089 F091	V21		0	0	0
+base	wide	band_reverse	literal		F089 F092	V21		0	0	0
+base	wide	band_reverse	literal		F091 F092	V21		0	0	0
+base	wide	band_reverse	literal		F095 F096	V23		0	0	0
+base	wide	band_reverse	literal		F095 F097	V23		0	0	0
+base	wide	band_reverse	literal		F095 F098	V23		0	0	0
+base	wide	band_reverse	literal		F095 F099	V23		0	0	0
+base	wide	band_reverse	literal		F095 F100	V23		0	0	0
+base	wide	band_reverse	literal		F095 F102	V23		0	0	0
+base	wide	band_reverse	literal		F096 F097	V23		0	0	0
+base	wide	band_reverse	literal		F096 F098	V23		0	0	0
+base	wide	band_reverse	literal		F096 F099	V23		0	0	0
+base	wide	band_reverse	literal		F096 F100	V23		0	0	0
+base	wide	band_reverse	literal		F096 F102	V23		0	0	0
+base	wide	band_reverse	literal		F097 F098	V23		0	0	0
+base	wide	band_reverse	literal		F097 F099	V23		0	0	0
+base	wide	band_reverse	literal		F097 F100	V23		0	0	0
+base	wide	band_reverse	literal		F097 F102	V23		0	0	0
+base	wide	band_reverse	literal		F098 F099	V23		0	0	0
+base	wide	band_reverse	literal		F098 F100	V23		0	0	0
+base	wide	band_reverse	literal		F098 F102	V23		0	0	0
+base	wide	band_reverse	literal		F099 F100	V23		0	0	0
+base	wide	band_reverse	literal		F099 F102	V23		0	0	0
+base	wide	band_reverse	literal		F100 F102	V23		0	0	0
+base	wide	band_reverse	literal		F103 F105	V24		0	0	0
+base	wide	band_reverse	literal		F103 F108	V24		0	0	0
+base	wide	band_reverse	literal		F105 F108	V24		0	0	0
+base	wide	band_reverse	literal		F109 F112	V25		0	0	0
+base	wide	band_reverse	literal		F116 F118	V27		0	0	0
+base	wide	band_reverse	literal		F116 F119	V27		0	0	0
+base	wide	band_reverse	literal		F118 F119	V27		0	0	0
+base	wide	band_reverse	literal		F136 F137	V29		0	0	0
+base	wide	band_reverse	literal		F136 F138	V29		0	0	0
+base	wide	band_reverse	literal		F136 F139	V29		0	0	0
+base	wide	band_reverse	literal		F137 F138	V29		0	0	0
+base	wide	band_reverse	literal		F137 F139	V29		0	0	0
+base	wide	band_reverse	literal		F138 F139	V29		0	0	0
+base	wide	band_reverse	literal		F223 F224	V42		0	0	0
+base	wide	band_reverse	literal		F234 F236	V44		0	0	0
+base	wide	band_reverse	literal		F234 F237	V44		0	0	0
+base	wide	band_reverse	literal		F234 F238	V44		0	0	0
+base	wide	band_reverse	literal		F235 F236	V44		0	0	0
+base	wide	band_reverse	literal		F235 F237	V44		0	0	0
+base	wide	band_reverse	literal		F235 F238	V44		0	0	0
+base	wide	band_reverse	literal		F236 F237	V44		0	0	0
+base	wide	band_reverse	literal		F236 F238	V44		0	0	0
+base	wide	band_reverse	literal		F237 F238	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F004 F005	V01		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F013 F015	V04		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F017 F018	V05		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F020 F021	V06		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F031 F032	V09		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F055 F057	V15		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F062 F064	V17		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F068 F070	V19		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F070 F076	V19		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F081 F083	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F081 F084	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F081 F085	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F081 F086	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F083 F085	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F083 F086	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F084 F085	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F084 F086	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F085 F086	V20		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F089 F091	V21		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F089 F092	V21		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F091 F092	V21		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F095 F097	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F095 F098	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F095 F099	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F095 F100	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F095 F102	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F096 F098	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F096 F099	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F096 F100	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F096 F102	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F097 F099	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F097 F100	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F097 F102	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F098 F099	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F098 F100	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F098 F102	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F099 F100	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F099 F102	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F100 F102	V23		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F103 F105	V24		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F103 F108	V24		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F105 F108	V24		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F109 F112	V25		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F116 F118	V27		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F116 F119	V27		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F136 F138	V29		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F136 F139	V29		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F137 F139	V29		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F234 F236	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F234 F237	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F234 F238	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F235 F236	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F235 F237	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F235 F238	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F236 F237	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F236 F238	V44		0	0	0
+base	wide	band_reverse	fixed	G296 G64	F237 F238	V44		0	0	0
+base	wide	band_both	literal		F004 F005	V01		0	0	0
+base	wide	band_both	literal		F013 F015	V04		0	0	0
+base	wide	band_both	literal		F017 F018	V05		0	0	0
+base	wide	band_both	literal		F020 F021	V06		0	0	0
+base	wide	band_both	literal		F031 F032	V09		0	0	0
+base	wide	band_both	literal		F055 F057	V15		0	0	0
+base	wide	band_both	literal		F062 F064	V17		0	0	0
+base	wide	band_both	literal		F068 F070	V19		0	0	0
+base	wide	band_both	literal		F070 F076	V19		0	0	0
+base	wide	band_both	literal		F081 F083	V20		0	0	0
+base	wide	band_both	literal		F081 F084	V20		0	0	0
+base	wide	band_both	literal		F081 F085	V20		0	0	0
+base	wide	band_both	literal		F081 F086	V20		0	0	0
+base	wide	band_both	literal		F083 F084	V20	V23	1	0	0
+base	wide	band_both	literal		F083 F085	V20		0	0	0
+base	wide	band_both	literal		F083 F086	V20		0	0	0
+base	wide	band_both	literal		F084 F085	V20		0	0	0
+base	wide	band_both	literal		F084 F086	V20		0	0	0
+base	wide	band_both	literal		F085 F086	V20		0	0	0
+base	wide	band_both	literal		F089 F091	V21		0	0	0
+base	wide	band_both	literal		F089 F092	V21		0	0	0
+base	wide	band_both	literal		F091 F092	V21		0	0	0
+base	wide	band_both	literal		F095 F096	V23		0	0	0
+base	wide	band_both	literal		F095 F097	V23		0	0	0
+base	wide	band_both	literal		F095 F098	V23		0	0	0
+base	wide	band_both	literal		F095 F099	V23		0	0	0
+base	wide	band_both	literal		F095 F100	V23		0	0	0
+base	wide	band_both	literal		F095 F102	V23		0	0	0
+base	wide	band_both	literal		F096 F097	V23		0	0	0
+base	wide	band_both	literal		F096 F098	V23		0	0	0
+base	wide	band_both	literal		F096 F099	V23		0	0	0
+base	wide	band_both	literal		F096 F100	V23		0	0	0
+base	wide	band_both	literal		F096 F102	V23		0	0	0
+base	wide	band_both	literal		F097 F098	V23		0	0	0
+base	wide	band_both	literal		F097 F099	V23		0	0	0
+base	wide	band_both	literal		F097 F100	V23		0	0	0
+base	wide	band_both	literal		F097 F102	V23		0	0	0
+base	wide	band_both	literal		F098 F099	V23		0	0	0
+base	wide	band_both	literal		F098 F100	V23		0	0	0
+base	wide	band_both	literal		F098 F102	V23		0	0	0
+base	wide	band_both	literal		F099 F100	V23		0	0	0
+base	wide	band_both	literal		F099 F102	V23		0	0	0
+base	wide	band_both	literal		F100 F102	V23		0	0	0
+base	wide	band_both	literal		F103 F105	V24		0	0	0
+base	wide	band_both	literal		F103 F108	V24		0	0	0
+base	wide	band_both	literal		F105 F108	V24		0	0	0
+base	wide	band_both	literal		F109 F112	V25		0	0	0
+base	wide	band_both	literal		F116 F118	V27		0	0	0
+base	wide	band_both	literal		F116 F119	V27		0	0	0
+base	wide	band_both	literal		F118 F119	V27		0	0	0
+base	wide	band_both	literal		F136 F137	V29		0	0	0
+base	wide	band_both	literal		F136 F138	V29		0	0	0
+base	wide	band_both	literal		F136 F139	V29		0	0	0
+base	wide	band_both	literal		F137 F138	V29		0	0	0
+base	wide	band_both	literal		F137 F139	V29		0	0	0
+base	wide	band_both	literal		F138 F139	V29		0	0	0
+base	wide	band_both	literal		F223 F224	V42		0	0	0
+base	wide	band_both	literal		F234 F236	V44		0	0	0
+base	wide	band_both	literal		F234 F237	V44		0	0	0
+base	wide	band_both	literal		F234 F238	V44		0	0	0
+base	wide	band_both	literal		F235 F236	V44		0	0	0
+base	wide	band_both	literal		F235 F237	V44		0	0	0
+base	wide	band_both	literal		F235 F238	V44		0	0	0
+base	wide	band_both	literal		F236 F237	V44		0	0	0
+base	wide	band_both	literal		F236 F238	V44		0	0	0
+base	wide	band_both	literal		F237 F238	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F004 F005	V01		0	0	0
+base	wide	band_both	fixed	G296 G64	F013 F015	V04		0	0	0
+base	wide	band_both	fixed	G296 G64	F017 F018	V05		0	0	0
+base	wide	band_both	fixed	G296 G64	F020 F021	V06		0	0	0
+base	wide	band_both	fixed	G296 G64	F031 F032	V09		0	0	0
+base	wide	band_both	fixed	G296 G64	F055 F057	V15		0	0	0
+base	wide	band_both	fixed	G296 G64	F062 F064	V17		0	0	0
+base	wide	band_both	fixed	G296 G64	F068 F070	V19		0	0	0
+base	wide	band_both	fixed	G296 G64	F070 F076	V19		0	0	0
+base	wide	band_both	fixed	G296 G64	F081 F083	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F081 F084	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F081 F085	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F081 F086	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F083 F084	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F083 F085	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F083 F086	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F084 F085	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F084 F086	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F085 F086	V20		0	0	0
+base	wide	band_both	fixed	G296 G64	F089 F091	V21		0	0	0
+base	wide	band_both	fixed	G296 G64	F089 F092	V21		0	0	0
+base	wide	band_both	fixed	G296 G64	F091 F092	V21		0	0	0
+base	wide	band_both	fixed	G296 G64	F095 F096	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F095 F097	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F095 F098	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F095 F099	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F095 F100	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F095 F102	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F096 F097	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F096 F098	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F096 F099	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F096 F100	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F096 F102	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F097 F098	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F097 F099	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F097 F100	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F097 F102	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F098 F099	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F098 F100	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F098 F102	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F099 F100	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F099 F102	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F100 F102	V23		0	0	0
+base	wide	band_both	fixed	G296 G64	F103 F105	V24		0	0	0
+base	wide	band_both	fixed	G296 G64	F103 F108	V24		0	0	0
+base	wide	band_both	fixed	G296 G64	F105 F108	V24		0	0	0
+base	wide	band_both	fixed	G296 G64	F109 F112	V25		0	0	0
+base	wide	band_both	fixed	G296 G64	F116 F118	V27		0	0	0
+base	wide	band_both	fixed	G296 G64	F116 F119	V27		0	0	0
+base	wide	band_both	fixed	G296 G64	F118 F119	V27		0	0	0
+base	wide	band_both	fixed	G296 G64	F136 F137	V29		0	0	0
+base	wide	band_both	fixed	G296 G64	F136 F138	V29		0	0	0
+base	wide	band_both	fixed	G296 G64	F136 F139	V29		0	0	0
+base	wide	band_both	fixed	G296 G64	F137 F138	V29		0	0	0
+base	wide	band_both	fixed	G296 G64	F137 F139	V29		0	0	0
+base	wide	band_both	fixed	G296 G64	F138 F139	V29		0	0	0
+base	wide	band_both	fixed	G296 G64	F223 F224	V42		0	0	0
+base	wide	band_both	fixed	G296 G64	F234 F236	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F234 F237	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F234 F238	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F235 F236	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F235 F237	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F235 F238	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F236 F237	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F236 F238	V44		0	0	0
+base	wide	band_both	fixed	G296 G64	F237 F238	V44		0	0	0
+base	wide	plant	literal		F004	93		0	0	0
+base	wide	plant	literal		F005	13	66 67 73 82 96 169	6	0	0
+base	wide	plant	literal		F008	71		0	0	0
+base	wide	plant	literal		F015	14		0	0	0
+base	wide	plant	literal		F017	54		0	0	0
+base	wide	plant	literal		F018	31		0	0	0
+base	wide	plant	literal		F020	89		0	0	0
+base	wide	plant	literal		F021	108		0	0	0
+base	wide	plant	literal		F031	51		0	0	0
+base	wide	plant	literal		F032	169		0	0	0
+base	wide	plant	literal		F033	71		0	0	0
+base	wide	plant	literal		F037	109		0	0	0
+base	wide	plant	literal		F055	48		0	0	0
+base	wide	plant	literal		F057	19		0	0	0
+base	wide	plant	literal		F062	36		0	0	0
+base	wide	plant	literal		F064	95		0	0	0
+base	wide	plant	literal		F068	104	8 66 85 110	4	0	0
+base	wide	plant	literal		F076	78	8 66 85 110	4	0	0
+base	wide	plant	literal		F079	61	55 71 79 88	4	0	0
+base	wide	plant	literal		F081	81	88	1	0	0
+base	wide	plant	literal		F083	173	13 15 23 26 28 30 31 33 39 42 55 57 60 69 70 87 88 91 98 100 111 112 169	23	0	0
+base	wide	plant	literal		F084	92	7 14 18 20 21 22 24 28 30 32 37 38 40 41 43 44 45 47 57 62 66 72 73 74 75 76 77 79 84 85 87 88 89 90 92 96 99 100 101 103 104 105 106 107 108 110 111 168 169 172 173	51	1	0
+base	wide	plant	literal		F086	79		0	0	0
+base	wide	plant	literal		F091	87		0	0	0
+base	wide	plant	literal		F092	173		0	0	0
+base	wide	plant	literal		F094	174		0	0	0
+base	wide	plant	literal		F095	36	55 71 79 88	4	0	0
+base	wide	plant	literal		F096	172		0	0	0
+base	wide	plant	literal		F097	109	25 51 66 92 96 110	6	0	0
+base	wide	plant	literal		F098	107		0	0	0
+base	wide	plant	literal		F099	77		0	0	0
+base	wide	plant	literal		F100	74		0	0	0
+base	wide	plant	literal		F103	72		0	0	0
+base	wide	plant	literal		F105	38	19 84 94	3	0	0
+base	wide	plant	literal		F108	165		0	0	0
+base	wide	plant	literal		F109	38		0	0	0
+base	wide	plant	literal		F112	74	78 85	2	0	0
+base	wide	plant	literal		F116	174		0	0	0
+base	wide	plant	literal		F118	12		0	0	0
+base	wide	plant	literal		F134	107		0	0	0
+base	wide	plant	literal		F136	165		0	0	0
+base	wide	plant	literal		F137	101	52 67 90 91 99 105	6	0	0
+base	wide	plant	literal		F138	93	77 172	2	0	0
+base	wide	plant	literal		F216	58		0	0	0
+base	wide	plant	literal		F223	37		0	0	0
+base	wide	plant	literal		F224	20	113	1	0	0
+base	wide	plant	literal		F234	51	62 82 95 96 99 118 159	7	0	0
+base	wide	plant	literal		F236	10		0	0	0
+base	wide	plant	literal		F237	168		0	0	0
+base	wide	plant	fixed	G296 G64	F004	93		0	0	0
+base	wide	plant	fixed	G296 G64	F005	13		0	0	0
+base	wide	plant	fixed	G296 G64	F008	71		0	0	0
+base	wide	plant	fixed	G296 G64	F015	14		0	0	0
+base	wide	plant	fixed	G296 G64	F017	54		0	0	0
+base	wide	plant	fixed	G296 G64	F018	31		0	0	0
+base	wide	plant	fixed	G296 G64	F020	89		0	0	0
+base	wide	plant	fixed	G296 G64	F021	108		0	0	0
+base	wide	plant	fixed	G296 G64	F031	51		0	0	0
+base	wide	plant	fixed	G296 G64	F032	169		0	0	0
+base	wide	plant	fixed	G296 G64	F033	71		0	0	0
+base	wide	plant	fixed	G296 G64	F037	109		0	0	0
+base	wide	plant	fixed	G296 G64	F055	48		0	0	0
+base	wide	plant	fixed	G296 G64	F057	19		0	0	0
+base	wide	plant	fixed	G296 G64	F062	36		0	0	0
+base	wide	plant	fixed	G296 G64	F064	95		0	0	0
+base	wide	plant	fixed	G296 G64	F068	104		0	0	0
+base	wide	plant	fixed	G296 G64	F076	78		0	0	0
+base	wide	plant	fixed	G296 G64	F079	61		0	0	0
+base	wide	plant	fixed	G296 G64	F081	81		0	0	0
+base	wide	plant	fixed	G296 G64	F083	173		0	0	0
+base	wide	plant	fixed	G296 G64	F084	92	51 52 58 61 62 66 67 68 77 78 79 81 82 85 91 92 95 96 100 120 171 172	22	1	0
+base	wide	plant	fixed	G296 G64	F086	79		0	0	0
+base	wide	plant	fixed	G296 G64	F091	87		0	0	0
+base	wide	plant	fixed	G296 G64	F092	173		0	0	0
+base	wide	plant	fixed	G296 G64	F094	174		0	0	0
+base	wide	plant	fixed	G296 G64	F095	36		0	0	0
+base	wide	plant	fixed	G296 G64	F096	172		0	0	0
+base	wide	plant	fixed	G296 G64	F097	109		0	0	0
+base	wide	plant	fixed	G296 G64	F098	107		0	0	0
+base	wide	plant	fixed	G296 G64	F099	77		0	0	0
+base	wide	plant	fixed	G296 G64	F100	74		0	0	0
+base	wide	plant	fixed	G296 G64	F103	72		0	0	0
+base	wide	plant	fixed	G296 G64	F105	38		0	0	0
+base	wide	plant	fixed	G296 G64	F108	165		0	0	0
+base	wide	plant	fixed	G296 G64	F109	38		0	0	0
+base	wide	plant	fixed	G296 G64	F112	74	66 79	2	0	0
+base	wide	plant	fixed	G296 G64	F116	174		0	0	0
+base	wide	plant	fixed	G296 G64	F118	12		0	0	0
+base	wide	plant	fixed	G296 G64	F134	107		0	0	0
+base	wide	plant	fixed	G296 G64	F136	165		0	0	0
+base	wide	plant	fixed	G296 G64	F137	101		0	0	0
+base	wide	plant	fixed	G296 G64	F138	93		0	0	0
+base	wide	plant	fixed	G296 G64	F216	58		0	0	0
+base	wide	plant	fixed	G296 G64	F223	37		0	0	0
+base	wide	plant	fixed	G296 G64	F224	20		0	0	0
+base	wide	plant	fixed	G296 G64	F234	51		0	0	0
+base	wide	plant	fixed	G296 G64	F236	10		0	0	0
+base	wide	plant	fixed	G296 G64	F237	168		0	0	0
+tagged	clear	block	literal		F005	V01		0	0	0
+tagged	clear	block	literal		F015	V04		0	0	0
+tagged	clear	block	literal		F032	V09		0	0	0
+tagged	clear	block	literal		F055	V15		0	0	0
+tagged	clear	block	literal		F057	V15		0	0	0
+tagged	clear	block	literal		F062	V17		0	0	0
+tagged	clear	block	literal		F064	V17		0	0	0
+tagged	clear	block	literal		F068	V19		0	0	0
+tagged	clear	block	literal		F070	V19		0	0	0
+tagged	clear	block	literal		F076	V19		0	0	0
+tagged	clear	block	literal		F081	V20		0	0	0
+tagged	clear	block	literal		F083	V20		0	0	0
+tagged	clear	block	literal		F084	V20		0	0	0
+tagged	clear	block	literal		F086	V20		0	0	0
+tagged	clear	block	literal		F094	V22		0	0	0
+tagged	clear	block	literal		F095	V23		0	0	0
+tagged	clear	block	literal		F096	V23		0	0	0
+tagged	clear	block	literal		F097	V23	V02 V12 V21 V24	4	0	0
+tagged	clear	block	literal		F098	V23		0	0	0
+tagged	clear	block	literal		F100	V23		0	0	0
+tagged	clear	block	literal		F102	V23		0	0	0
+tagged	clear	block	literal		F103	V24		0	0	0
+tagged	clear	block	literal		F105	V24	V15	1	0	0
+tagged	clear	block	literal		F108	V24		0	0	0
+tagged	clear	block	literal		F109	V25		0	0	0
+tagged	clear	block	literal		F116	V27		0	0	0
+tagged	clear	block	literal		F118	V27		0	0	0
+tagged	clear	block	literal		F119	V27		0	0	0
+tagged	clear	block	literal		F122	V27		0	0	0
+tagged	clear	block	literal		F136	V29		0	0	0
+tagged	clear	block	literal		F137	V29	V09	1	0	0
+tagged	clear	block	literal		F138	V29		0	0	0
+tagged	clear	block	literal		F139	V29		0	0	0
+tagged	clear	block	literal		F223	V42		0	0	0
+tagged	clear	block	literal		F224	V42		0	0	0
+tagged	clear	block	literal		F234	V44	V01 V05 V42	3	0	0
+tagged	clear	block	literal		F238	V44		0	0	0
+tagged	clear	block	fixed	G296 G64	F005	V01		0	0	0
+tagged	clear	block	fixed	G296 G64	F015	V04		0	0	0
+tagged	clear	block	fixed	G296 G64	F032	V09		0	0	0
+tagged	clear	block	fixed	G296 G64	F055	V15		0	0	0
+tagged	clear	block	fixed	G296 G64	F057	V15		0	0	0
+tagged	clear	block	fixed	G296 G64	F062	V17		0	0	0
+tagged	clear	block	fixed	G296 G64	F064	V17		0	0	0
+tagged	clear	block	fixed	G296 G64	F068	V19		0	0	0
+tagged	clear	block	fixed	G296 G64	F070	V19		0	0	0
+tagged	clear	block	fixed	G296 G64	F076	V19		0	0	0
+tagged	clear	block	fixed	G296 G64	F081	V20		0	0	0
+tagged	clear	block	fixed	G296 G64	F083	V20		0	0	0
+tagged	clear	block	fixed	G296 G64	F084	V20		0	0	0
+tagged	clear	block	fixed	G296 G64	F086	V20		0	0	0
+tagged	clear	block	fixed	G296 G64	F094	V22		0	0	0
+tagged	clear	block	fixed	G296 G64	F095	V23		0	0	0
+tagged	clear	block	fixed	G296 G64	F096	V23		0	0	0
+tagged	clear	block	fixed	G296 G64	F097	V23		0	0	0
+tagged	clear	block	fixed	G296 G64	F098	V23		0	0	0
+tagged	clear	block	fixed	G296 G64	F100	V23		0	0	0
+tagged	clear	block	fixed	G296 G64	F102	V23		0	0	0
+tagged	clear	block	fixed	G296 G64	F103	V24		0	0	0
+tagged	clear	block	fixed	G296 G64	F105	V24		0	0	0
+tagged	clear	block	fixed	G296 G64	F108	V24		0	0	0
+tagged	clear	block	fixed	G296 G64	F109	V25		0	0	0
+tagged	clear	block	fixed	G296 G64	F116	V27		0	0	0
+tagged	clear	block	fixed	G296 G64	F118	V27		0	0	0
+tagged	clear	block	fixed	G296 G64	F119	V27		0	0	0
+tagged	clear	block	fixed	G296 G64	F122	V27		0	0	0
+tagged	clear	block	fixed	G296 G64	F136	V29		0	0	0
+tagged	clear	block	fixed	G296 G64	F137	V29		0	0	0
+tagged	clear	block	fixed	G296 G64	F138	V29		0	0	0
+tagged	clear	block	fixed	G296 G64	F139	V29		0	0	0
+tagged	clear	block	fixed	G296 G64	F223	V42		0	0	0
+tagged	clear	block	fixed	G296 G64	F224	V42		0	0	0
+tagged	clear	block	fixed	G296 G64	F234	V44		0	0	0
+tagged	clear	block	fixed	G296 G64	F238	V44		0	0	0
+tagged	clear	adjacent_forward	literal		F083 F084	V20		0	0	0
+tagged	clear	adjacent_forward	literal		F095 F096	V23		0	0	0
+tagged	clear	adjacent_forward	literal		F096 F097	V23		0	0	0
+tagged	clear	adjacent_forward	literal		F097 F098	V23		0	0	0
+tagged	clear	adjacent_forward	literal		F118 F119	V27		0	0	0
+tagged	clear	adjacent_forward	literal		F136 F137	V29		0	0	0
+tagged	clear	adjacent_forward	literal		F137 F138	V29		0	0	0
+tagged	clear	adjacent_forward	literal		F138 F139	V29		0	0	0
+tagged	clear	adjacent_forward	literal		F223 F224	V42		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	clear	adjacent_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	clear	adjacent_reverse	literal		F083 F084	V20		0	0	0
+tagged	clear	adjacent_reverse	literal		F095 F096	V23		0	0	0
+tagged	clear	adjacent_reverse	literal		F096 F097	V23		0	0	0
+tagged	clear	adjacent_reverse	literal		F097 F098	V23		0	0	0
+tagged	clear	adjacent_reverse	literal		F118 F119	V27		0	0	0
+tagged	clear	adjacent_reverse	literal		F136 F137	V29		0	0	0
+tagged	clear	adjacent_reverse	literal		F137 F138	V29		0	0	0
+tagged	clear	adjacent_reverse	literal		F138 F139	V29		0	0	0
+tagged	clear	adjacent_reverse	literal		F223 F224	V42		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	clear	adjacent_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	clear	adjacent_both	literal		F083 F084	V20		0	0	0
+tagged	clear	adjacent_both	literal		F095 F096	V23		0	0	0
+tagged	clear	adjacent_both	literal		F096 F097	V23		0	0	0
+tagged	clear	adjacent_both	literal		F097 F098	V23		0	0	0
+tagged	clear	adjacent_both	literal		F118 F119	V27		0	0	0
+tagged	clear	adjacent_both	literal		F136 F137	V29		0	0	0
+tagged	clear	adjacent_both	literal		F137 F138	V29		0	0	0
+tagged	clear	adjacent_both	literal		F138 F139	V29		0	0	0
+tagged	clear	adjacent_both	literal		F223 F224	V42		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	clear	adjacent_both	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	clear	band_forward	literal		F055 F057	V15		0	0	0
+tagged	clear	band_forward	literal		F062 F064	V17		0	0	0
+tagged	clear	band_forward	literal		F068 F070	V19		0	0	0
+tagged	clear	band_forward	literal		F070 F076	V19		0	0	0
+tagged	clear	band_forward	literal		F081 F083	V20		0	0	0
+tagged	clear	band_forward	literal		F081 F084	V20		0	0	0
+tagged	clear	band_forward	literal		F081 F086	V20		0	0	0
+tagged	clear	band_forward	literal		F083 F084	V20		0	0	0
+tagged	clear	band_forward	literal		F083 F086	V20		0	0	0
+tagged	clear	band_forward	literal		F084 F086	V20		0	0	0
+tagged	clear	band_forward	literal		F095 F096	V23		0	0	0
+tagged	clear	band_forward	literal		F095 F097	V23		0	0	0
+tagged	clear	band_forward	literal		F095 F098	V23		0	0	0
+tagged	clear	band_forward	literal		F095 F100	V23		0	0	0
+tagged	clear	band_forward	literal		F095 F102	V23		0	0	0
+tagged	clear	band_forward	literal		F096 F097	V23		0	0	0
+tagged	clear	band_forward	literal		F096 F098	V23		0	0	0
+tagged	clear	band_forward	literal		F096 F100	V23		0	0	0
+tagged	clear	band_forward	literal		F096 F102	V23		0	0	0
+tagged	clear	band_forward	literal		F097 F098	V23		0	0	0
+tagged	clear	band_forward	literal		F097 F100	V23		0	0	0
+tagged	clear	band_forward	literal		F097 F102	V23		0	0	0
+tagged	clear	band_forward	literal		F098 F100	V23		0	0	0
+tagged	clear	band_forward	literal		F098 F102	V23		0	0	0
+tagged	clear	band_forward	literal		F100 F102	V23		0	0	0
+tagged	clear	band_forward	literal		F103 F105	V24		0	0	0
+tagged	clear	band_forward	literal		F103 F108	V24		0	0	0
+tagged	clear	band_forward	literal		F105 F108	V24		0	0	0
+tagged	clear	band_forward	literal		F116 F118	V27		0	0	0
+tagged	clear	band_forward	literal		F116 F119	V27		0	0	0
+tagged	clear	band_forward	literal		F118 F119	V27		0	0	0
+tagged	clear	band_forward	literal		F136 F137	V29		0	0	0
+tagged	clear	band_forward	literal		F136 F138	V29		0	0	0
+tagged	clear	band_forward	literal		F136 F139	V29		0	0	0
+tagged	clear	band_forward	literal		F137 F138	V29		0	0	0
+tagged	clear	band_forward	literal		F137 F139	V29		0	0	0
+tagged	clear	band_forward	literal		F138 F139	V29		0	0	0
+tagged	clear	band_forward	literal		F223 F224	V42		0	0	0
+tagged	clear	band_forward	literal		F234 F238	V44		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F055 F057	V15		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F062 F064	V17		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F068 F070	V19		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F070 F076	V19		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F081 F083	V20		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F081 F084	V20		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F081 F086	V20		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F083 F086	V20		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F084 F086	V20		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F095 F097	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F095 F098	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F095 F100	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F095 F102	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F096 F098	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F096 F100	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F096 F102	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F097 F100	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F097 F102	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F098 F100	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F098 F102	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F100 F102	V23		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F103 F105	V24		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F103 F108	V24		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F105 F108	V24		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F116 F118	V27		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F116 F119	V27		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F136 F138	V29		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F136 F139	V29		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F137 F139	V29		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	clear	band_forward	fixed	G296 G64	F234 F238	V44		0	0	0
+tagged	clear	band_reverse	literal		F055 F057	V15		0	0	0
+tagged	clear	band_reverse	literal		F062 F064	V17		0	0	0
+tagged	clear	band_reverse	literal		F068 F070	V19		0	0	0
+tagged	clear	band_reverse	literal		F070 F076	V19		0	0	0
+tagged	clear	band_reverse	literal		F081 F083	V20		0	0	0
+tagged	clear	band_reverse	literal		F081 F084	V20		0	0	0
+tagged	clear	band_reverse	literal		F081 F086	V20		0	0	0
+tagged	clear	band_reverse	literal		F083 F084	V20		0	0	0
+tagged	clear	band_reverse	literal		F083 F086	V20		0	0	0
+tagged	clear	band_reverse	literal		F084 F086	V20		0	0	0
+tagged	clear	band_reverse	literal		F095 F096	V23		0	0	0
+tagged	clear	band_reverse	literal		F095 F097	V23		0	0	0
+tagged	clear	band_reverse	literal		F095 F098	V23		0	0	0
+tagged	clear	band_reverse	literal		F095 F100	V23		0	0	0
+tagged	clear	band_reverse	literal		F095 F102	V23		0	0	0
+tagged	clear	band_reverse	literal		F096 F097	V23		0	0	0
+tagged	clear	band_reverse	literal		F096 F098	V23		0	0	0
+tagged	clear	band_reverse	literal		F096 F100	V23		0	0	0
+tagged	clear	band_reverse	literal		F096 F102	V23		0	0	0
+tagged	clear	band_reverse	literal		F097 F098	V23		0	0	0
+tagged	clear	band_reverse	literal		F097 F100	V23		0	0	0
+tagged	clear	band_reverse	literal		F097 F102	V23		0	0	0
+tagged	clear	band_reverse	literal		F098 F100	V23		0	0	0
+tagged	clear	band_reverse	literal		F098 F102	V23		0	0	0
+tagged	clear	band_reverse	literal		F100 F102	V23		0	0	0
+tagged	clear	band_reverse	literal		F103 F105	V24		0	0	0
+tagged	clear	band_reverse	literal		F103 F108	V24		0	0	0
+tagged	clear	band_reverse	literal		F105 F108	V24		0	0	0
+tagged	clear	band_reverse	literal		F116 F118	V27		0	0	0
+tagged	clear	band_reverse	literal		F116 F119	V27		0	0	0
+tagged	clear	band_reverse	literal		F118 F119	V27		0	0	0
+tagged	clear	band_reverse	literal		F136 F137	V29		0	0	0
+tagged	clear	band_reverse	literal		F136 F138	V29		0	0	0
+tagged	clear	band_reverse	literal		F136 F139	V29		0	0	0
+tagged	clear	band_reverse	literal		F137 F138	V29		0	0	0
+tagged	clear	band_reverse	literal		F137 F139	V29		0	0	0
+tagged	clear	band_reverse	literal		F138 F139	V29		0	0	0
+tagged	clear	band_reverse	literal		F223 F224	V42		0	0	0
+tagged	clear	band_reverse	literal		F234 F238	V44		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F055 F057	V15		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F062 F064	V17		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F068 F070	V19		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F070 F076	V19		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F081 F083	V20		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F081 F084	V20		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F081 F086	V20		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F083 F086	V20		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F084 F086	V20		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F095 F097	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F095 F098	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F095 F100	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F095 F102	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F096 F098	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F096 F100	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F096 F102	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F097 F100	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F097 F102	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F098 F100	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F098 F102	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F100 F102	V23		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F103 F105	V24		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F103 F108	V24		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F105 F108	V24		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F116 F118	V27		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F116 F119	V27		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F136 F138	V29		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F136 F139	V29		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F137 F139	V29		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	clear	band_reverse	fixed	G296 G64	F234 F238	V44		0	0	0
+tagged	clear	band_both	literal		F055 F057	V15		0	0	0
+tagged	clear	band_both	literal		F062 F064	V17		0	0	0
+tagged	clear	band_both	literal		F068 F070	V19		0	0	0
+tagged	clear	band_both	literal		F070 F076	V19		0	0	0
+tagged	clear	band_both	literal		F081 F083	V20		0	0	0
+tagged	clear	band_both	literal		F081 F084	V20		0	0	0
+tagged	clear	band_both	literal		F081 F086	V20		0	0	0
+tagged	clear	band_both	literal		F083 F084	V20		0	0	0
+tagged	clear	band_both	literal		F083 F086	V20		0	0	0
+tagged	clear	band_both	literal		F084 F086	V20		0	0	0
+tagged	clear	band_both	literal		F095 F096	V23		0	0	0
+tagged	clear	band_both	literal		F095 F097	V23		0	0	0
+tagged	clear	band_both	literal		F095 F098	V23		0	0	0
+tagged	clear	band_both	literal		F095 F100	V23		0	0	0
+tagged	clear	band_both	literal		F095 F102	V23		0	0	0
+tagged	clear	band_both	literal		F096 F097	V23		0	0	0
+tagged	clear	band_both	literal		F096 F098	V23		0	0	0
+tagged	clear	band_both	literal		F096 F100	V23		0	0	0
+tagged	clear	band_both	literal		F096 F102	V23		0	0	0
+tagged	clear	band_both	literal		F097 F098	V23		0	0	0
+tagged	clear	band_both	literal		F097 F100	V23		0	0	0
+tagged	clear	band_both	literal		F097 F102	V23		0	0	0
+tagged	clear	band_both	literal		F098 F100	V23		0	0	0
+tagged	clear	band_both	literal		F098 F102	V23		0	0	0
+tagged	clear	band_both	literal		F100 F102	V23		0	0	0
+tagged	clear	band_both	literal		F103 F105	V24		0	0	0
+tagged	clear	band_both	literal		F103 F108	V24		0	0	0
+tagged	clear	band_both	literal		F105 F108	V24		0	0	0
+tagged	clear	band_both	literal		F116 F118	V27		0	0	0
+tagged	clear	band_both	literal		F116 F119	V27		0	0	0
+tagged	clear	band_both	literal		F118 F119	V27		0	0	0
+tagged	clear	band_both	literal		F136 F137	V29		0	0	0
+tagged	clear	band_both	literal		F136 F138	V29		0	0	0
+tagged	clear	band_both	literal		F136 F139	V29		0	0	0
+tagged	clear	band_both	literal		F137 F138	V29		0	0	0
+tagged	clear	band_both	literal		F137 F139	V29		0	0	0
+tagged	clear	band_both	literal		F138 F139	V29		0	0	0
+tagged	clear	band_both	literal		F223 F224	V42		0	0	0
+tagged	clear	band_both	literal		F234 F238	V44		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F055 F057	V15		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F062 F064	V17		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F068 F070	V19		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F070 F076	V19		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F081 F083	V20		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F081 F084	V20		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F081 F086	V20		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F083 F086	V20		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F084 F086	V20		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F095 F097	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F095 F098	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F095 F100	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F095 F102	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F096 F098	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F096 F100	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F096 F102	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F097 F100	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F097 F102	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F098 F100	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F098 F102	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F100 F102	V23		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F103 F105	V24		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F103 F108	V24		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F105 F108	V24		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F116 F118	V27		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F116 F119	V27		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F136 F138	V29		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F136 F139	V29		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F137 F139	V29		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	clear	band_both	fixed	G296 G64	F234 F238	V44		0	0	0
+tagged	clear	plant	literal		F005	13	66 67 73 82 96 169	6	0	0
+tagged	clear	plant	literal		F015	14		0	0	0
+tagged	clear	plant	literal		F032	169		0	0	0
+tagged	clear	plant	literal		F055	48		0	0	0
+tagged	clear	plant	literal		F057	19		0	0	0
+tagged	clear	plant	literal		F062	36		0	0	0
+tagged	clear	plant	literal		F064	95		0	0	0
+tagged	clear	plant	literal		F068	104		0	0	0
+tagged	clear	plant	literal		F076	78		0	0	0
+tagged	clear	plant	literal		F081	81	88	1	0	0
+tagged	clear	plant	literal		F083	173	13	1	0	0
+tagged	clear	plant	literal		F084	92		0	0	0
+tagged	clear	plant	literal		F086	79		0	0	0
+tagged	clear	plant	literal		F094	174		0	0	0
+tagged	clear	plant	literal		F095	36		0	0	0
+tagged	clear	plant	literal		F096	172		0	0	0
+tagged	clear	plant	literal		F097	109	25 51 66 92 96 110	6	0	0
+tagged	clear	plant	literal		F098	107		0	0	0
+tagged	clear	plant	literal		F100	74		0	0	0
+tagged	clear	plant	literal		F103	72		0	0	0
+tagged	clear	plant	literal		F105	38	19 84 94	3	0	0
+tagged	clear	plant	literal		F108	165		0	0	0
+tagged	clear	plant	literal		F109	38		0	0	0
+tagged	clear	plant	literal		F116	174		0	0	0
+tagged	clear	plant	literal		F118	12		0	0	0
+tagged	clear	plant	literal		F136	165		0	0	0
+tagged	clear	plant	literal		F137	101	52 67 90 91 99 105	6	0	0
+tagged	clear	plant	literal		F138	93	77 172	2	0	0
+tagged	clear	plant	literal		F223	37		0	0	0
+tagged	clear	plant	literal		F224	20		0	0	0
+tagged	clear	plant	literal		F234	51	62 82 95 96 99 118 159	7	0	0
+tagged	clear	plant	fixed	G296 G64	F005	13		0	0	0
+tagged	clear	plant	fixed	G296 G64	F015	14		0	0	0
+tagged	clear	plant	fixed	G296 G64	F032	169		0	0	0
+tagged	clear	plant	fixed	G296 G64	F055	48		0	0	0
+tagged	clear	plant	fixed	G296 G64	F057	19		0	0	0
+tagged	clear	plant	fixed	G296 G64	F062	36		0	0	0
+tagged	clear	plant	fixed	G296 G64	F064	95		0	0	0
+tagged	clear	plant	fixed	G296 G64	F068	104		0	0	0
+tagged	clear	plant	fixed	G296 G64	F076	78		0	0	0
+tagged	clear	plant	fixed	G296 G64	F081	81		0	0	0
+tagged	clear	plant	fixed	G296 G64	F083	173		0	0	0
+tagged	clear	plant	fixed	G296 G64	F084	92		0	0	0
+tagged	clear	plant	fixed	G296 G64	F086	79		0	0	0
+tagged	clear	plant	fixed	G296 G64	F094	174		0	0	0
+tagged	clear	plant	fixed	G296 G64	F095	36		0	0	0
+tagged	clear	plant	fixed	G296 G64	F096	172		0	0	0
+tagged	clear	plant	fixed	G296 G64	F097	109		0	0	0
+tagged	clear	plant	fixed	G296 G64	F098	107		0	0	0
+tagged	clear	plant	fixed	G296 G64	F100	74		0	0	0
+tagged	clear	plant	fixed	G296 G64	F103	72		0	0	0
+tagged	clear	plant	fixed	G296 G64	F105	38		0	0	0
+tagged	clear	plant	fixed	G296 G64	F108	165		0	0	0
+tagged	clear	plant	fixed	G296 G64	F109	38		0	0	0
+tagged	clear	plant	fixed	G296 G64	F116	174		0	0	0
+tagged	clear	plant	fixed	G296 G64	F118	12		0	0	0
+tagged	clear	plant	fixed	G296 G64	F136	165		0	0	0
+tagged	clear	plant	fixed	G296 G64	F137	101		0	0	0
+tagged	clear	plant	fixed	G296 G64	F138	93		0	0	0
+tagged	clear	plant	fixed	G296 G64	F223	37		0	0	0
+tagged	clear	plant	fixed	G296 G64	F224	20		0	0	0
+tagged	clear	plant	fixed	G296 G64	F234	51		0	0	0
+tagged	wide	block	literal		F004	V01		0	0	0
+tagged	wide	block	literal		F005	V01		0	0	0
+tagged	wide	block	literal		F008	V02		0	0	0
+tagged	wide	block	literal		F013	V04		0	0	0
+tagged	wide	block	literal		F015	V04		0	0	0
+tagged	wide	block	literal		F017	V05		0	0	0
+tagged	wide	block	literal		F018	V05		0	0	0
+tagged	wide	block	literal		F020	V06		0	0	0
+tagged	wide	block	literal		F021	V06		0	0	0
+tagged	wide	block	literal		F025	V07		0	0	0
+tagged	wide	block	literal		F031	V09		0	0	0
+tagged	wide	block	literal		F032	V09		0	0	0
+tagged	wide	block	literal		F033	V10		0	0	0
+tagged	wide	block	literal		F037	V11		0	0	0
+tagged	wide	block	literal		F042	V12	V01 V04 V05 V06 V07 V08 V09 V10 V18 V20 V25 V41 V44	13	0	0
+tagged	wide	block	literal		F055	V15		0	0	0
+tagged	wide	block	literal		F057	V15		0	0	0
+tagged	wide	block	literal		F062	V17		0	0	0
+tagged	wide	block	literal		F064	V17		0	0	0
+tagged	wide	block	literal		F068	V19		0	0	0
+tagged	wide	block	literal		F070	V19		0	0	0
+tagged	wide	block	literal		F076	V19		0	0	0
+tagged	wide	block	literal		F079	V19		0	0	0
+tagged	wide	block	literal		F081	V20		0	0	0
+tagged	wide	block	literal		F083	V20		0	0	0
+tagged	wide	block	literal		F084	V20		0	0	0
+tagged	wide	block	literal		F085	V20	V19 V26	2	0	0
+tagged	wide	block	literal		F086	V20		0	0	0
+tagged	wide	block	literal		F089	V21	V05 V23 V29 V38	4	0	0
+tagged	wide	block	literal		F091	V21		0	0	0
+tagged	wide	block	literal		F092	V21		0	0	0
+tagged	wide	block	literal		F094	V22		0	0	0
+tagged	wide	block	literal		F095	V23		0	0	0
+tagged	wide	block	literal		F096	V23		0	0	0
+tagged	wide	block	literal		F097	V23	V02 V12 V21 V24	4	0	0
+tagged	wide	block	literal		F098	V23		0	0	0
+tagged	wide	block	literal		F099	V23		0	0	0
+tagged	wide	block	literal		F100	V23		0	0	0
+tagged	wide	block	literal		F102	V23		0	0	0
+tagged	wide	block	literal		F103	V24		0	0	0
+tagged	wide	block	literal		F105	V24	V15	1	0	0
+tagged	wide	block	literal		F108	V24		0	0	0
+tagged	wide	block	literal		F109	V25		0	0	0
+tagged	wide	block	literal		F112	V25		0	0	0
+tagged	wide	block	literal		F116	V27		0	0	0
+tagged	wide	block	literal		F118	V27		0	0	0
+tagged	wide	block	literal		F119	V27		0	0	0
+tagged	wide	block	literal		F122	V27		0	0	0
+tagged	wide	block	literal		F127	V28		0	0	0
+tagged	wide	block	literal		F134	V29		0	0	0
+tagged	wide	block	literal		F136	V29		0	0	0
+tagged	wide	block	literal		F137	V29	V09	1	0	0
+tagged	wide	block	literal		F138	V29		0	0	0
+tagged	wide	block	literal		F139	V29		0	0	0
+tagged	wide	block	literal		F216	V42		0	0	0
+tagged	wide	block	literal		F219	V42		0	0	0
+tagged	wide	block	literal		F223	V42		0	0	0
+tagged	wide	block	literal		F224	V42		0	0	0
+tagged	wide	block	literal		F234	V44	V01 V05 V42	3	0	0
+tagged	wide	block	literal		F235	V44	V01 V05 V42	3	0	0
+tagged	wide	block	literal		F236	V44		0	0	0
+tagged	wide	block	literal		F237	V44		0	0	0
+tagged	wide	block	literal		F238	V44		0	0	0
+tagged	wide	block	fixed	G296 G64	F004	V01		0	0	0
+tagged	wide	block	fixed	G296 G64	F005	V01		0	0	0
+tagged	wide	block	fixed	G296 G64	F008	V02		0	0	0
+tagged	wide	block	fixed	G296 G64	F013	V04		0	0	0
+tagged	wide	block	fixed	G296 G64	F015	V04		0	0	0
+tagged	wide	block	fixed	G296 G64	F017	V05		0	0	0
+tagged	wide	block	fixed	G296 G64	F018	V05		0	0	0
+tagged	wide	block	fixed	G296 G64	F020	V06		0	0	0
+tagged	wide	block	fixed	G296 G64	F021	V06		0	0	0
+tagged	wide	block	fixed	G296 G64	F025	V07		0	0	0
+tagged	wide	block	fixed	G296 G64	F031	V09		0	0	0
+tagged	wide	block	fixed	G296 G64	F032	V09		0	0	0
+tagged	wide	block	fixed	G296 G64	F033	V10		0	0	0
+tagged	wide	block	fixed	G296 G64	F037	V11		0	0	0
+tagged	wide	block	fixed	G296 G64	F042	V12		0	0	0
+tagged	wide	block	fixed	G296 G64	F055	V15		0	0	0
+tagged	wide	block	fixed	G296 G64	F057	V15		0	0	0
+tagged	wide	block	fixed	G296 G64	F062	V17		0	0	0
+tagged	wide	block	fixed	G296 G64	F064	V17		0	0	0
+tagged	wide	block	fixed	G296 G64	F068	V19		0	0	0
+tagged	wide	block	fixed	G296 G64	F070	V19		0	0	0
+tagged	wide	block	fixed	G296 G64	F076	V19		0	0	0
+tagged	wide	block	fixed	G296 G64	F079	V19		0	0	0
+tagged	wide	block	fixed	G296 G64	F081	V20		0	0	0
+tagged	wide	block	fixed	G296 G64	F083	V20		0	0	0
+tagged	wide	block	fixed	G296 G64	F084	V20		0	0	0
+tagged	wide	block	fixed	G296 G64	F085	V20		0	0	0
+tagged	wide	block	fixed	G296 G64	F086	V20		0	0	0
+tagged	wide	block	fixed	G296 G64	F089	V21		0	0	0
+tagged	wide	block	fixed	G296 G64	F091	V21		0	0	0
+tagged	wide	block	fixed	G296 G64	F092	V21		0	0	0
+tagged	wide	block	fixed	G296 G64	F094	V22		0	0	0
+tagged	wide	block	fixed	G296 G64	F095	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F096	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F097	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F098	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F099	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F100	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F102	V23		0	0	0
+tagged	wide	block	fixed	G296 G64	F103	V24		0	0	0
+tagged	wide	block	fixed	G296 G64	F105	V24		0	0	0
+tagged	wide	block	fixed	G296 G64	F108	V24		0	0	0
+tagged	wide	block	fixed	G296 G64	F109	V25		0	0	0
+tagged	wide	block	fixed	G296 G64	F112	V25		0	0	0
+tagged	wide	block	fixed	G296 G64	F116	V27		0	0	0
+tagged	wide	block	fixed	G296 G64	F118	V27		0	0	0
+tagged	wide	block	fixed	G296 G64	F119	V27		0	0	0
+tagged	wide	block	fixed	G296 G64	F122	V27		0	0	0
+tagged	wide	block	fixed	G296 G64	F127	V28		0	0	0
+tagged	wide	block	fixed	G296 G64	F134	V29		0	0	0
+tagged	wide	block	fixed	G296 G64	F136	V29		0	0	0
+tagged	wide	block	fixed	G296 G64	F137	V29		0	0	0
+tagged	wide	block	fixed	G296 G64	F138	V29		0	0	0
+tagged	wide	block	fixed	G296 G64	F139	V29		0	0	0
+tagged	wide	block	fixed	G296 G64	F216	V42		0	0	0
+tagged	wide	block	fixed	G296 G64	F219	V42		0	0	0
+tagged	wide	block	fixed	G296 G64	F223	V42		0	0	0
+tagged	wide	block	fixed	G296 G64	F224	V42		0	0	0
+tagged	wide	block	fixed	G296 G64	F234	V44		0	0	0
+tagged	wide	block	fixed	G296 G64	F235	V44		0	0	0
+tagged	wide	block	fixed	G296 G64	F236	V44		0	0	0
+tagged	wide	block	fixed	G296 G64	F237	V44		0	0	0
+tagged	wide	block	fixed	G296 G64	F238	V44		0	0	0
+tagged	wide	adjacent_forward	literal		F004 F005	V01		0	0	0
+tagged	wide	adjacent_forward	literal		F017 F018	V05		0	0	0
+tagged	wide	adjacent_forward	literal		F020 F021	V06		0	0	0
+tagged	wide	adjacent_forward	literal		F031 F032	V09		0	0	0
+tagged	wide	adjacent_forward	literal		F083 F084	V20		0	0	0
+tagged	wide	adjacent_forward	literal		F084 F085	V20		0	0	0
+tagged	wide	adjacent_forward	literal		F085 F086	V20		0	0	0
+tagged	wide	adjacent_forward	literal		F091 F092	V21		0	0	0
+tagged	wide	adjacent_forward	literal		F095 F096	V23		0	0	0
+tagged	wide	adjacent_forward	literal		F096 F097	V23		0	0	0
+tagged	wide	adjacent_forward	literal		F097 F098	V23		0	0	0
+tagged	wide	adjacent_forward	literal		F098 F099	V23		0	0	0
+tagged	wide	adjacent_forward	literal		F099 F100	V23		0	0	0
+tagged	wide	adjacent_forward	literal		F118 F119	V27		0	0	0
+tagged	wide	adjacent_forward	literal		F136 F137	V29		0	0	0
+tagged	wide	adjacent_forward	literal		F137 F138	V29		0	0	0
+tagged	wide	adjacent_forward	literal		F138 F139	V29		0	0	0
+tagged	wide	adjacent_forward	literal		F223 F224	V42		0	0	0
+tagged	wide	adjacent_forward	literal		F235 F236	V44		0	0	0
+tagged	wide	adjacent_forward	literal		F236 F237	V44		0	0	0
+tagged	wide	adjacent_forward	literal		F237 F238	V44		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F004 F005	V01		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F017 F018	V05		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F020 F021	V06		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F031 F032	V09		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F084 F085	V20		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F085 F086	V20		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F091 F092	V21		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F098 F099	V23		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F099 F100	V23		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F235 F236	V44		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F236 F237	V44		0	0	0
+tagged	wide	adjacent_forward	fixed	G296 G64	F237 F238	V44		0	0	0
+tagged	wide	adjacent_reverse	literal		F004 F005	V01		0	0	0
+tagged	wide	adjacent_reverse	literal		F017 F018	V05		0	0	0
+tagged	wide	adjacent_reverse	literal		F020 F021	V06		0	0	0
+tagged	wide	adjacent_reverse	literal		F031 F032	V09		0	0	0
+tagged	wide	adjacent_reverse	literal		F083 F084	V20		0	0	0
+tagged	wide	adjacent_reverse	literal		F084 F085	V20		0	0	0
+tagged	wide	adjacent_reverse	literal		F085 F086	V20		0	0	0
+tagged	wide	adjacent_reverse	literal		F091 F092	V21		0	0	0
+tagged	wide	adjacent_reverse	literal		F095 F096	V23		0	0	0
+tagged	wide	adjacent_reverse	literal		F096 F097	V23		0	0	0
+tagged	wide	adjacent_reverse	literal		F097 F098	V23		0	0	0
+tagged	wide	adjacent_reverse	literal		F098 F099	V23		0	0	0
+tagged	wide	adjacent_reverse	literal		F099 F100	V23		0	0	0
+tagged	wide	adjacent_reverse	literal		F118 F119	V27		0	0	0
+tagged	wide	adjacent_reverse	literal		F136 F137	V29		0	0	0
+tagged	wide	adjacent_reverse	literal		F137 F138	V29		0	0	0
+tagged	wide	adjacent_reverse	literal		F138 F139	V29		0	0	0
+tagged	wide	adjacent_reverse	literal		F223 F224	V42		0	0	0
+tagged	wide	adjacent_reverse	literal		F235 F236	V44		0	0	0
+tagged	wide	adjacent_reverse	literal		F236 F237	V44		0	0	0
+tagged	wide	adjacent_reverse	literal		F237 F238	V44		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F004 F005	V01		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F017 F018	V05		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F020 F021	V06		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F031 F032	V09		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F084 F085	V20		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F085 F086	V20		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F091 F092	V21		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F098 F099	V23		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F099 F100	V23		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F235 F236	V44		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F236 F237	V44		0	0	0
+tagged	wide	adjacent_reverse	fixed	G296 G64	F237 F238	V44		0	0	0
+tagged	wide	adjacent_both	literal		F004 F005	V01		0	0	0
+tagged	wide	adjacent_both	literal		F017 F018	V05		0	0	0
+tagged	wide	adjacent_both	literal		F020 F021	V06		0	0	0
+tagged	wide	adjacent_both	literal		F031 F032	V09		0	0	0
+tagged	wide	adjacent_both	literal		F083 F084	V20		0	0	0
+tagged	wide	adjacent_both	literal		F084 F085	V20		0	0	0
+tagged	wide	adjacent_both	literal		F085 F086	V20		0	0	0
+tagged	wide	adjacent_both	literal		F091 F092	V21		0	0	0
+tagged	wide	adjacent_both	literal		F095 F096	V23		0	0	0
+tagged	wide	adjacent_both	literal		F096 F097	V23		0	0	0
+tagged	wide	adjacent_both	literal		F097 F098	V23		0	0	0
+tagged	wide	adjacent_both	literal		F098 F099	V23		0	0	0
+tagged	wide	adjacent_both	literal		F099 F100	V23		0	0	0
+tagged	wide	adjacent_both	literal		F118 F119	V27		0	0	0
+tagged	wide	adjacent_both	literal		F136 F137	V29		0	0	0
+tagged	wide	adjacent_both	literal		F137 F138	V29		0	0	0
+tagged	wide	adjacent_both	literal		F138 F139	V29		0	0	0
+tagged	wide	adjacent_both	literal		F223 F224	V42		0	0	0
+tagged	wide	adjacent_both	literal		F235 F236	V44		0	0	0
+tagged	wide	adjacent_both	literal		F236 F237	V44		0	0	0
+tagged	wide	adjacent_both	literal		F237 F238	V44		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F004 F005	V01		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F017 F018	V05		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F020 F021	V06		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F031 F032	V09		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F084 F085	V20		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F085 F086	V20		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F091 F092	V21		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F098 F099	V23		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F099 F100	V23		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F235 F236	V44		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F236 F237	V44		0	0	0
+tagged	wide	adjacent_both	fixed	G296 G64	F237 F238	V44		0	0	0
+tagged	wide	band_forward	literal		F004 F005	V01		0	0	0
+tagged	wide	band_forward	literal		F013 F015	V04		0	0	0
+tagged	wide	band_forward	literal		F017 F018	V05		0	0	0
+tagged	wide	band_forward	literal		F020 F021	V06		0	0	0
+tagged	wide	band_forward	literal		F031 F032	V09		0	0	0
+tagged	wide	band_forward	literal		F055 F057	V15		0	0	0
+tagged	wide	band_forward	literal		F062 F064	V17		0	0	0
+tagged	wide	band_forward	literal		F068 F070	V19		0	0	0
+tagged	wide	band_forward	literal		F070 F076	V19		0	0	0
+tagged	wide	band_forward	literal		F081 F083	V20		0	0	0
+tagged	wide	band_forward	literal		F081 F084	V20		0	0	0
+tagged	wide	band_forward	literal		F081 F085	V20		0	0	0
+tagged	wide	band_forward	literal		F081 F086	V20		0	0	0
+tagged	wide	band_forward	literal		F083 F084	V20		0	0	0
+tagged	wide	band_forward	literal		F083 F085	V20		0	0	0
+tagged	wide	band_forward	literal		F083 F086	V20		0	0	0
+tagged	wide	band_forward	literal		F084 F085	V20		0	0	0
+tagged	wide	band_forward	literal		F084 F086	V20		0	0	0
+tagged	wide	band_forward	literal		F085 F086	V20		0	0	0
+tagged	wide	band_forward	literal		F089 F091	V21		0	0	0
+tagged	wide	band_forward	literal		F089 F092	V21		0	0	0
+tagged	wide	band_forward	literal		F091 F092	V21		0	0	0
+tagged	wide	band_forward	literal		F095 F096	V23		0	0	0
+tagged	wide	band_forward	literal		F095 F097	V23		0	0	0
+tagged	wide	band_forward	literal		F095 F098	V23		0	0	0
+tagged	wide	band_forward	literal		F095 F099	V23		0	0	0
+tagged	wide	band_forward	literal		F095 F100	V23		0	0	0
+tagged	wide	band_forward	literal		F095 F102	V23		0	0	0
+tagged	wide	band_forward	literal		F096 F097	V23		0	0	0
+tagged	wide	band_forward	literal		F096 F098	V23		0	0	0
+tagged	wide	band_forward	literal		F096 F099	V23		0	0	0
+tagged	wide	band_forward	literal		F096 F100	V23		0	0	0
+tagged	wide	band_forward	literal		F096 F102	V23		0	0	0
+tagged	wide	band_forward	literal		F097 F098	V23		0	0	0
+tagged	wide	band_forward	literal		F097 F099	V23		0	0	0
+tagged	wide	band_forward	literal		F097 F100	V23		0	0	0
+tagged	wide	band_forward	literal		F097 F102	V23		0	0	0
+tagged	wide	band_forward	literal		F098 F099	V23		0	0	0
+tagged	wide	band_forward	literal		F098 F100	V23		0	0	0
+tagged	wide	band_forward	literal		F098 F102	V23		0	0	0
+tagged	wide	band_forward	literal		F099 F100	V23		0	0	0
+tagged	wide	band_forward	literal		F099 F102	V23		0	0	0
+tagged	wide	band_forward	literal		F100 F102	V23		0	0	0
+tagged	wide	band_forward	literal		F103 F105	V24		0	0	0
+tagged	wide	band_forward	literal		F103 F108	V24		0	0	0
+tagged	wide	band_forward	literal		F105 F108	V24		0	0	0
+tagged	wide	band_forward	literal		F109 F112	V25		0	0	0
+tagged	wide	band_forward	literal		F116 F118	V27		0	0	0
+tagged	wide	band_forward	literal		F116 F119	V27		0	0	0
+tagged	wide	band_forward	literal		F118 F119	V27		0	0	0
+tagged	wide	band_forward	literal		F136 F137	V29		0	0	0
+tagged	wide	band_forward	literal		F136 F138	V29		0	0	0
+tagged	wide	band_forward	literal		F136 F139	V29		0	0	0
+tagged	wide	band_forward	literal		F137 F138	V29		0	0	0
+tagged	wide	band_forward	literal		F137 F139	V29		0	0	0
+tagged	wide	band_forward	literal		F138 F139	V29		0	0	0
+tagged	wide	band_forward	literal		F223 F224	V42		0	0	0
+tagged	wide	band_forward	literal		F234 F236	V44		0	0	0
+tagged	wide	band_forward	literal		F234 F237	V44		0	0	0
+tagged	wide	band_forward	literal		F234 F238	V44		0	0	0
+tagged	wide	band_forward	literal		F235 F236	V44		0	0	0
+tagged	wide	band_forward	literal		F235 F237	V44		0	0	0
+tagged	wide	band_forward	literal		F235 F238	V44		0	0	0
+tagged	wide	band_forward	literal		F236 F237	V44		0	0	0
+tagged	wide	band_forward	literal		F236 F238	V44		0	0	0
+tagged	wide	band_forward	literal		F237 F238	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F004 F005	V01		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F013 F015	V04		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F017 F018	V05		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F020 F021	V06		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F031 F032	V09		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F055 F057	V15		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F062 F064	V17		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F068 F070	V19		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F070 F076	V19		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F081 F083	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F081 F084	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F081 F085	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F081 F086	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F083 F085	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F083 F086	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F084 F085	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F084 F086	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F085 F086	V20		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F089 F091	V21		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F089 F092	V21		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F091 F092	V21		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F095 F097	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F095 F098	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F095 F099	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F095 F100	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F095 F102	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F096 F098	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F096 F099	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F096 F100	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F096 F102	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F097 F099	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F097 F100	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F097 F102	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F098 F099	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F098 F100	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F098 F102	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F099 F100	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F099 F102	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F100 F102	V23		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F103 F105	V24		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F103 F108	V24		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F105 F108	V24		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F109 F112	V25		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F116 F118	V27		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F116 F119	V27		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F136 F138	V29		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F136 F139	V29		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F137 F139	V29		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F234 F236	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F234 F237	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F234 F238	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F235 F236	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F235 F237	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F235 F238	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F236 F237	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F236 F238	V44		0	0	0
+tagged	wide	band_forward	fixed	G296 G64	F237 F238	V44		0	0	0
+tagged	wide	band_reverse	literal		F004 F005	V01		0	0	0
+tagged	wide	band_reverse	literal		F013 F015	V04		0	0	0
+tagged	wide	band_reverse	literal		F017 F018	V05		0	0	0
+tagged	wide	band_reverse	literal		F020 F021	V06		0	0	0
+tagged	wide	band_reverse	literal		F031 F032	V09		0	0	0
+tagged	wide	band_reverse	literal		F055 F057	V15		0	0	0
+tagged	wide	band_reverse	literal		F062 F064	V17		0	0	0
+tagged	wide	band_reverse	literal		F068 F070	V19		0	0	0
+tagged	wide	band_reverse	literal		F070 F076	V19		0	0	0
+tagged	wide	band_reverse	literal		F081 F083	V20		0	0	0
+tagged	wide	band_reverse	literal		F081 F084	V20		0	0	0
+tagged	wide	band_reverse	literal		F081 F085	V20		0	0	0
+tagged	wide	band_reverse	literal		F081 F086	V20		0	0	0
+tagged	wide	band_reverse	literal		F083 F084	V20		0	0	0
+tagged	wide	band_reverse	literal		F083 F085	V20		0	0	0
+tagged	wide	band_reverse	literal		F083 F086	V20		0	0	0
+tagged	wide	band_reverse	literal		F084 F085	V20		0	0	0
+tagged	wide	band_reverse	literal		F084 F086	V20		0	0	0
+tagged	wide	band_reverse	literal		F085 F086	V20		0	0	0
+tagged	wide	band_reverse	literal		F089 F091	V21		0	0	0
+tagged	wide	band_reverse	literal		F089 F092	V21		0	0	0
+tagged	wide	band_reverse	literal		F091 F092	V21		0	0	0
+tagged	wide	band_reverse	literal		F095 F096	V23		0	0	0
+tagged	wide	band_reverse	literal		F095 F097	V23		0	0	0
+tagged	wide	band_reverse	literal		F095 F098	V23		0	0	0
+tagged	wide	band_reverse	literal		F095 F099	V23		0	0	0
+tagged	wide	band_reverse	literal		F095 F100	V23		0	0	0
+tagged	wide	band_reverse	literal		F095 F102	V23		0	0	0
+tagged	wide	band_reverse	literal		F096 F097	V23		0	0	0
+tagged	wide	band_reverse	literal		F096 F098	V23		0	0	0
+tagged	wide	band_reverse	literal		F096 F099	V23		0	0	0
+tagged	wide	band_reverse	literal		F096 F100	V23		0	0	0
+tagged	wide	band_reverse	literal		F096 F102	V23		0	0	0
+tagged	wide	band_reverse	literal		F097 F098	V23		0	0	0
+tagged	wide	band_reverse	literal		F097 F099	V23		0	0	0
+tagged	wide	band_reverse	literal		F097 F100	V23		0	0	0
+tagged	wide	band_reverse	literal		F097 F102	V23		0	0	0
+tagged	wide	band_reverse	literal		F098 F099	V23		0	0	0
+tagged	wide	band_reverse	literal		F098 F100	V23		0	0	0
+tagged	wide	band_reverse	literal		F098 F102	V23		0	0	0
+tagged	wide	band_reverse	literal		F099 F100	V23		0	0	0
+tagged	wide	band_reverse	literal		F099 F102	V23		0	0	0
+tagged	wide	band_reverse	literal		F100 F102	V23		0	0	0
+tagged	wide	band_reverse	literal		F103 F105	V24		0	0	0
+tagged	wide	band_reverse	literal		F103 F108	V24		0	0	0
+tagged	wide	band_reverse	literal		F105 F108	V24		0	0	0
+tagged	wide	band_reverse	literal		F109 F112	V25		0	0	0
+tagged	wide	band_reverse	literal		F116 F118	V27		0	0	0
+tagged	wide	band_reverse	literal		F116 F119	V27		0	0	0
+tagged	wide	band_reverse	literal		F118 F119	V27		0	0	0
+tagged	wide	band_reverse	literal		F136 F137	V29		0	0	0
+tagged	wide	band_reverse	literal		F136 F138	V29		0	0	0
+tagged	wide	band_reverse	literal		F136 F139	V29		0	0	0
+tagged	wide	band_reverse	literal		F137 F138	V29		0	0	0
+tagged	wide	band_reverse	literal		F137 F139	V29		0	0	0
+tagged	wide	band_reverse	literal		F138 F139	V29		0	0	0
+tagged	wide	band_reverse	literal		F223 F224	V42		0	0	0
+tagged	wide	band_reverse	literal		F234 F236	V44		0	0	0
+tagged	wide	band_reverse	literal		F234 F237	V44		0	0	0
+tagged	wide	band_reverse	literal		F234 F238	V44		0	0	0
+tagged	wide	band_reverse	literal		F235 F236	V44		0	0	0
+tagged	wide	band_reverse	literal		F235 F237	V44		0	0	0
+tagged	wide	band_reverse	literal		F235 F238	V44		0	0	0
+tagged	wide	band_reverse	literal		F236 F237	V44		0	0	0
+tagged	wide	band_reverse	literal		F236 F238	V44		0	0	0
+tagged	wide	band_reverse	literal		F237 F238	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F004 F005	V01		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F013 F015	V04		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F017 F018	V05		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F020 F021	V06		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F031 F032	V09		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F055 F057	V15		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F062 F064	V17		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F068 F070	V19		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F070 F076	V19		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F081 F083	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F081 F084	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F081 F085	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F081 F086	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F083 F085	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F083 F086	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F084 F085	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F084 F086	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F085 F086	V20		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F089 F091	V21		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F089 F092	V21		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F091 F092	V21		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F095 F097	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F095 F098	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F095 F099	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F095 F100	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F095 F102	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F096 F098	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F096 F099	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F096 F100	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F096 F102	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F097 F099	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F097 F100	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F097 F102	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F098 F099	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F098 F100	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F098 F102	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F099 F100	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F099 F102	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F100 F102	V23		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F103 F105	V24		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F103 F108	V24		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F105 F108	V24		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F109 F112	V25		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F116 F118	V27		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F116 F119	V27		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F136 F138	V29		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F136 F139	V29		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F137 F139	V29		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F234 F236	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F234 F237	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F234 F238	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F235 F236	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F235 F237	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F235 F238	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F236 F237	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F236 F238	V44		0	0	0
+tagged	wide	band_reverse	fixed	G296 G64	F237 F238	V44		0	0	0
+tagged	wide	band_both	literal		F004 F005	V01		0	0	0
+tagged	wide	band_both	literal		F013 F015	V04		0	0	0
+tagged	wide	band_both	literal		F017 F018	V05		0	0	0
+tagged	wide	band_both	literal		F020 F021	V06		0	0	0
+tagged	wide	band_both	literal		F031 F032	V09		0	0	0
+tagged	wide	band_both	literal		F055 F057	V15		0	0	0
+tagged	wide	band_both	literal		F062 F064	V17		0	0	0
+tagged	wide	band_both	literal		F068 F070	V19		0	0	0
+tagged	wide	band_both	literal		F070 F076	V19		0	0	0
+tagged	wide	band_both	literal		F081 F083	V20		0	0	0
+tagged	wide	band_both	literal		F081 F084	V20		0	0	0
+tagged	wide	band_both	literal		F081 F085	V20		0	0	0
+tagged	wide	band_both	literal		F081 F086	V20		0	0	0
+tagged	wide	band_both	literal		F083 F084	V20		0	0	0
+tagged	wide	band_both	literal		F083 F085	V20		0	0	0
+tagged	wide	band_both	literal		F083 F086	V20		0	0	0
+tagged	wide	band_both	literal		F084 F085	V20		0	0	0
+tagged	wide	band_both	literal		F084 F086	V20		0	0	0
+tagged	wide	band_both	literal		F085 F086	V20		0	0	0
+tagged	wide	band_both	literal		F089 F091	V21		0	0	0
+tagged	wide	band_both	literal		F089 F092	V21		0	0	0
+tagged	wide	band_both	literal		F091 F092	V21		0	0	0
+tagged	wide	band_both	literal		F095 F096	V23		0	0	0
+tagged	wide	band_both	literal		F095 F097	V23		0	0	0
+tagged	wide	band_both	literal		F095 F098	V23		0	0	0
+tagged	wide	band_both	literal		F095 F099	V23		0	0	0
+tagged	wide	band_both	literal		F095 F100	V23		0	0	0
+tagged	wide	band_both	literal		F095 F102	V23		0	0	0
+tagged	wide	band_both	literal		F096 F097	V23		0	0	0
+tagged	wide	band_both	literal		F096 F098	V23		0	0	0
+tagged	wide	band_both	literal		F096 F099	V23		0	0	0
+tagged	wide	band_both	literal		F096 F100	V23		0	0	0
+tagged	wide	band_both	literal		F096 F102	V23		0	0	0
+tagged	wide	band_both	literal		F097 F098	V23		0	0	0
+tagged	wide	band_both	literal		F097 F099	V23		0	0	0
+tagged	wide	band_both	literal		F097 F100	V23		0	0	0
+tagged	wide	band_both	literal		F097 F102	V23		0	0	0
+tagged	wide	band_both	literal		F098 F099	V23		0	0	0
+tagged	wide	band_both	literal		F098 F100	V23		0	0	0
+tagged	wide	band_both	literal		F098 F102	V23		0	0	0
+tagged	wide	band_both	literal		F099 F100	V23		0	0	0
+tagged	wide	band_both	literal		F099 F102	V23		0	0	0
+tagged	wide	band_both	literal		F100 F102	V23		0	0	0
+tagged	wide	band_both	literal		F103 F105	V24		0	0	0
+tagged	wide	band_both	literal		F103 F108	V24		0	0	0
+tagged	wide	band_both	literal		F105 F108	V24		0	0	0
+tagged	wide	band_both	literal		F109 F112	V25		0	0	0
+tagged	wide	band_both	literal		F116 F118	V27		0	0	0
+tagged	wide	band_both	literal		F116 F119	V27		0	0	0
+tagged	wide	band_both	literal		F118 F119	V27		0	0	0
+tagged	wide	band_both	literal		F136 F137	V29		0	0	0
+tagged	wide	band_both	literal		F136 F138	V29		0	0	0
+tagged	wide	band_both	literal		F136 F139	V29		0	0	0
+tagged	wide	band_both	literal		F137 F138	V29		0	0	0
+tagged	wide	band_both	literal		F137 F139	V29		0	0	0
+tagged	wide	band_both	literal		F138 F139	V29		0	0	0
+tagged	wide	band_both	literal		F223 F224	V42		0	0	0
+tagged	wide	band_both	literal		F234 F236	V44		0	0	0
+tagged	wide	band_both	literal		F234 F237	V44		0	0	0
+tagged	wide	band_both	literal		F234 F238	V44		0	0	0
+tagged	wide	band_both	literal		F235 F236	V44		0	0	0
+tagged	wide	band_both	literal		F235 F237	V44		0	0	0
+tagged	wide	band_both	literal		F235 F238	V44		0	0	0
+tagged	wide	band_both	literal		F236 F237	V44		0	0	0
+tagged	wide	band_both	literal		F236 F238	V44		0	0	0
+tagged	wide	band_both	literal		F237 F238	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F004 F005	V01		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F013 F015	V04		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F017 F018	V05		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F020 F021	V06		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F031 F032	V09		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F055 F057	V15		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F062 F064	V17		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F068 F070	V19		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F070 F076	V19		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F081 F083	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F081 F084	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F081 F085	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F081 F086	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F083 F084	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F083 F085	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F083 F086	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F084 F085	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F084 F086	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F085 F086	V20		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F089 F091	V21		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F089 F092	V21		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F091 F092	V21		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F095 F096	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F095 F097	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F095 F098	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F095 F099	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F095 F100	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F095 F102	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F096 F097	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F096 F098	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F096 F099	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F096 F100	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F096 F102	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F097 F098	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F097 F099	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F097 F100	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F097 F102	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F098 F099	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F098 F100	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F098 F102	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F099 F100	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F099 F102	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F100 F102	V23		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F103 F105	V24		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F103 F108	V24		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F105 F108	V24		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F109 F112	V25		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F116 F118	V27		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F116 F119	V27		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F118 F119	V27		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F136 F137	V29		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F136 F138	V29		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F136 F139	V29		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F137 F138	V29		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F137 F139	V29		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F138 F139	V29		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F223 F224	V42		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F234 F236	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F234 F237	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F234 F238	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F235 F236	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F235 F237	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F235 F238	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F236 F237	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F236 F238	V44		0	0	0
+tagged	wide	band_both	fixed	G296 G64	F237 F238	V44		0	0	0
+tagged	wide	plant	literal		F004	93		0	0	0
+tagged	wide	plant	literal		F005	13	66 67 73 82 96 169	6	0	0
+tagged	wide	plant	literal		F008	71		0	0	0
+tagged	wide	plant	literal		F015	14		0	0	0
+tagged	wide	plant	literal		F017	54		0	0	0
+tagged	wide	plant	literal		F018	31		0	0	0
+tagged	wide	plant	literal		F020	89		0	0	0
+tagged	wide	plant	literal		F021	108		0	0	0
+tagged	wide	plant	literal		F031	51		0	0	0
+tagged	wide	plant	literal		F032	169		0	0	0
+tagged	wide	plant	literal		F033	71		0	0	0
+tagged	wide	plant	literal		F037	109		0	0	0
+tagged	wide	plant	literal		F055	48		0	0	0
+tagged	wide	plant	literal		F057	19		0	0	0
+tagged	wide	plant	literal		F062	36		0	0	0
+tagged	wide	plant	literal		F064	95		0	0	0
+tagged	wide	plant	literal		F068	104		0	0	0
+tagged	wide	plant	literal		F076	78		0	0	0
+tagged	wide	plant	literal		F079	61		0	0	0
+tagged	wide	plant	literal		F081	81	88	1	0	0
+tagged	wide	plant	literal		F083	173	13	1	0	0
+tagged	wide	plant	literal		F084	92		0	0	0
+tagged	wide	plant	literal		F086	79		0	0	0
+tagged	wide	plant	literal		F091	87		0	0	0
+tagged	wide	plant	literal		F092	173		0	0	0
+tagged	wide	plant	literal		F094	174		0	0	0
+tagged	wide	plant	literal		F095	36		0	0	0
+tagged	wide	plant	literal		F096	172		0	0	0
+tagged	wide	plant	literal		F097	109	25 51 66 92 96 110	6	0	0
+tagged	wide	plant	literal		F098	107		0	0	0
+tagged	wide	plant	literal		F099	77		0	0	0
+tagged	wide	plant	literal		F100	74		0	0	0
+tagged	wide	plant	literal		F103	72		0	0	0
+tagged	wide	plant	literal		F105	38	19 84 94	3	0	0
+tagged	wide	plant	literal		F108	165		0	0	0
+tagged	wide	plant	literal		F109	38		0	0	0
+tagged	wide	plant	literal		F112	74	78	1	0	0
+tagged	wide	plant	literal		F116	174		0	0	0
+tagged	wide	plant	literal		F118	12		0	0	0
+tagged	wide	plant	literal		F134	107		0	0	0
+tagged	wide	plant	literal		F136	165		0	0	0
+tagged	wide	plant	literal		F137	101	52 67 90 91 99 105	6	0	0
+tagged	wide	plant	literal		F138	93	77 172	2	0	0
+tagged	wide	plant	literal		F216	58		0	0	0
+tagged	wide	plant	literal		F223	37		0	0	0
+tagged	wide	plant	literal		F224	20		0	0	0
+tagged	wide	plant	literal		F234	51	62 82 95 96 99 118 159	7	0	0
+tagged	wide	plant	literal		F236	10		0	0	0
+tagged	wide	plant	literal		F237	168		0	0	0
+tagged	wide	plant	fixed	G296 G64	F004	93		0	0	0
+tagged	wide	plant	fixed	G296 G64	F005	13		0	0	0
+tagged	wide	plant	fixed	G296 G64	F008	71		0	0	0
+tagged	wide	plant	fixed	G296 G64	F015	14		0	0	0
+tagged	wide	plant	fixed	G296 G64	F017	54		0	0	0
+tagged	wide	plant	fixed	G296 G64	F018	31		0	0	0
+tagged	wide	plant	fixed	G296 G64	F020	89		0	0	0
+tagged	wide	plant	fixed	G296 G64	F021	108		0	0	0
+tagged	wide	plant	fixed	G296 G64	F031	51		0	0	0
+tagged	wide	plant	fixed	G296 G64	F032	169		0	0	0
+tagged	wide	plant	fixed	G296 G64	F033	71		0	0	0
+tagged	wide	plant	fixed	G296 G64	F037	109		0	0	0
+tagged	wide	plant	fixed	G296 G64	F055	48		0	0	0
+tagged	wide	plant	fixed	G296 G64	F057	19		0	0	0
+tagged	wide	plant	fixed	G296 G64	F062	36		0	0	0
+tagged	wide	plant	fixed	G296 G64	F064	95		0	0	0
+tagged	wide	plant	fixed	G296 G64	F068	104		0	0	0
+tagged	wide	plant	fixed	G296 G64	F076	78		0	0	0
+tagged	wide	plant	fixed	G296 G64	F079	61		0	0	0
+tagged	wide	plant	fixed	G296 G64	F081	81		0	0	0
+tagged	wide	plant	fixed	G296 G64	F083	173		0	0	0
+tagged	wide	plant	fixed	G296 G64	F084	92		0	0	0
+tagged	wide	plant	fixed	G296 G64	F086	79		0	0	0
+tagged	wide	plant	fixed	G296 G64	F091	87		0	0	0
+tagged	wide	plant	fixed	G296 G64	F092	173		0	0	0
+tagged	wide	plant	fixed	G296 G64	F094	174		0	0	0
+tagged	wide	plant	fixed	G296 G64	F095	36		0	0	0
+tagged	wide	plant	fixed	G296 G64	F096	172		0	0	0
+tagged	wide	plant	fixed	G296 G64	F097	109		0	0	0
+tagged	wide	plant	fixed	G296 G64	F098	107		0	0	0
+tagged	wide	plant	fixed	G296 G64	F099	77		0	0	0
+tagged	wide	plant	fixed	G296 G64	F100	74		0	0	0
+tagged	wide	plant	fixed	G296 G64	F103	72		0	0	0
+tagged	wide	plant	fixed	G296 G64	F105	38		0	0	0
+tagged	wide	plant	fixed	G296 G64	F108	165		0	0	0
+tagged	wide	plant	fixed	G296 G64	F109	38		0	0	0
+tagged	wide	plant	fixed	G296 G64	F112	74	79	1	0	0
+tagged	wide	plant	fixed	G296 G64	F116	174		0	0	0
+tagged	wide	plant	fixed	G296 G64	F118	12		0	0	0
+tagged	wide	plant	fixed	G296 G64	F134	107		0	0	0
+tagged	wide	plant	fixed	G296 G64	F136	165		0	0	0
+tagged	wide	plant	fixed	G296 G64	F137	101		0	0	0
+tagged	wide	plant	fixed	G296 G64	F138	93		0	0	0
+tagged	wide	plant	fixed	G296 G64	F216	58		0	0	0
+tagged	wide	plant	fixed	G296 G64	F223	37		0	0	0
+tagged	wide	plant	fixed	G296 G64	F224	20		0	0	0
+tagged	wide	plant	fixed	G296 G64	F234	51		0	0	0
+tagged	wide	plant	fixed	G296 G64	F236	10		0	0	0
+tagged	wide	plant	fixed	G296 G64	F237	168		0	0	0
+firm	clear	block	literal		F005	V01		0	0	0
+firm	clear	block	literal		F015	V04		0	0	0
+firm	clear	block	literal		F032	V09		0	0	0
+firm	clear	block	literal		F055	V15		0	0	0
+firm	clear	block	literal		F057	V15		0	0	0
+firm	clear	block	literal		F062	V17		0	0	0
+firm	clear	block	literal		F064	V17		0	0	0
+firm	clear	block	literal		F068	V19		0	0	0
+firm	clear	block	literal		F070	V19		0	0	0
+firm	clear	block	literal		F076	V19		0	0	0
+firm	clear	block	literal		F081	V20		0	0	0
+firm	clear	block	literal		F083	V20		0	0	0
+firm	clear	block	literal		F084	V20		0	0	0
+firm	clear	block	literal		F086	V20		0	0	0
+firm	clear	block	literal		F094	V22		0	0	0
+firm	clear	block	literal		F095	V23		0	0	0
+firm	clear	block	literal		F096	V23		0	0	0
+firm	clear	block	literal		F097	V23	V02	1	0	0
+firm	clear	block	literal		F098	V23		0	0	0
+firm	clear	block	literal		F100	V23		0	0	0
+firm	clear	block	literal		F102	V23		0	0	0
+firm	clear	block	literal		F103	V24		0	0	0
+firm	clear	block	literal		F109	V25		0	0	0
+firm	clear	block	literal		F116	V27		0	0	0
+firm	clear	block	literal		F118	V27		0	0	0
+firm	clear	block	literal		F119	V27		0	0	0
+firm	clear	block	literal		F122	V27		0	0	0
+firm	clear	block	literal		F136	V29		0	0	0
+firm	clear	block	literal		F137	V29	V09	1	0	0
+firm	clear	block	literal		F138	V29		0	0	0
+firm	clear	block	literal		F139	V29		0	0	0
+firm	clear	block	literal		F223	V42		0	0	0
+firm	clear	block	literal		F224	V42		0	0	0
+firm	clear	block	literal		F234	V44	V05	1	0	0
+firm	clear	block	literal		F238	V44		0	0	0
+firm	clear	block	fixed	G296 G64	F005	V01		0	0	0
+firm	clear	block	fixed	G296 G64	F015	V04		0	0	0
+firm	clear	block	fixed	G296 G64	F032	V09		0	0	0
+firm	clear	block	fixed	G296 G64	F055	V15		0	0	0
+firm	clear	block	fixed	G296 G64	F057	V15		0	0	0
+firm	clear	block	fixed	G296 G64	F062	V17		0	0	0
+firm	clear	block	fixed	G296 G64	F064	V17		0	0	0
+firm	clear	block	fixed	G296 G64	F068	V19		0	0	0
+firm	clear	block	fixed	G296 G64	F070	V19		0	0	0
+firm	clear	block	fixed	G296 G64	F076	V19		0	0	0
+firm	clear	block	fixed	G296 G64	F081	V20		0	0	0
+firm	clear	block	fixed	G296 G64	F083	V20		0	0	0
+firm	clear	block	fixed	G296 G64	F084	V20		0	0	0
+firm	clear	block	fixed	G296 G64	F086	V20		0	0	0
+firm	clear	block	fixed	G296 G64	F094	V22		0	0	0
+firm	clear	block	fixed	G296 G64	F095	V23		0	0	0
+firm	clear	block	fixed	G296 G64	F096	V23		0	0	0
+firm	clear	block	fixed	G296 G64	F097	V23		0	0	0
+firm	clear	block	fixed	G296 G64	F098	V23		0	0	0
+firm	clear	block	fixed	G296 G64	F100	V23		0	0	0
+firm	clear	block	fixed	G296 G64	F102	V23		0	0	0
+firm	clear	block	fixed	G296 G64	F103	V24		0	0	0
+firm	clear	block	fixed	G296 G64	F109	V25		0	0	0
+firm	clear	block	fixed	G296 G64	F116	V27		0	0	0
+firm	clear	block	fixed	G296 G64	F118	V27		0	0	0
+firm	clear	block	fixed	G296 G64	F119	V27		0	0	0
+firm	clear	block	fixed	G296 G64	F122	V27		0	0	0
+firm	clear	block	fixed	G296 G64	F136	V29		0	0	0
+firm	clear	block	fixed	G296 G64	F137	V29		0	0	0
+firm	clear	block	fixed	G296 G64	F138	V29		0	0	0
+firm	clear	block	fixed	G296 G64	F139	V29		0	0	0
+firm	clear	block	fixed	G296 G64	F223	V42		0	0	0
+firm	clear	block	fixed	G296 G64	F224	V42		0	0	0
+firm	clear	block	fixed	G296 G64	F234	V44		0	0	0
+firm	clear	block	fixed	G296 G64	F238	V44		0	0	0
+firm	clear	adjacent_forward	literal		F083 F084	V20		0	0	0
+firm	clear	adjacent_forward	literal		F095 F096	V23		0	0	0
+firm	clear	adjacent_forward	literal		F096 F097	V23		0	0	0
+firm	clear	adjacent_forward	literal		F097 F098	V23		0	0	0
+firm	clear	adjacent_forward	literal		F118 F119	V27		0	0	0
+firm	clear	adjacent_forward	literal		F136 F137	V29		0	0	0
+firm	clear	adjacent_forward	literal		F137 F138	V29		0	0	0
+firm	clear	adjacent_forward	literal		F138 F139	V29		0	0	0
+firm	clear	adjacent_forward	literal		F223 F224	V42		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	clear	adjacent_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	clear	adjacent_reverse	literal		F083 F084	V20		0	0	0
+firm	clear	adjacent_reverse	literal		F095 F096	V23		0	0	0
+firm	clear	adjacent_reverse	literal		F096 F097	V23		0	0	0
+firm	clear	adjacent_reverse	literal		F097 F098	V23		0	0	0
+firm	clear	adjacent_reverse	literal		F118 F119	V27		0	0	0
+firm	clear	adjacent_reverse	literal		F136 F137	V29		0	0	0
+firm	clear	adjacent_reverse	literal		F137 F138	V29		0	0	0
+firm	clear	adjacent_reverse	literal		F138 F139	V29		0	0	0
+firm	clear	adjacent_reverse	literal		F223 F224	V42		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	clear	adjacent_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	clear	adjacent_both	literal		F083 F084	V20		0	0	0
+firm	clear	adjacent_both	literal		F095 F096	V23		0	0	0
+firm	clear	adjacent_both	literal		F096 F097	V23		0	0	0
+firm	clear	adjacent_both	literal		F097 F098	V23		0	0	0
+firm	clear	adjacent_both	literal		F118 F119	V27		0	0	0
+firm	clear	adjacent_both	literal		F136 F137	V29		0	0	0
+firm	clear	adjacent_both	literal		F137 F138	V29		0	0	0
+firm	clear	adjacent_both	literal		F138 F139	V29		0	0	0
+firm	clear	adjacent_both	literal		F223 F224	V42		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	clear	adjacent_both	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	clear	band_forward	literal		F055 F057	V15		0	0	0
+firm	clear	band_forward	literal		F062 F064	V17		0	0	0
+firm	clear	band_forward	literal		F068 F070	V19		0	0	0
+firm	clear	band_forward	literal		F070 F076	V19		0	0	0
+firm	clear	band_forward	literal		F081 F083	V20		0	0	0
+firm	clear	band_forward	literal		F081 F084	V20		0	0	0
+firm	clear	band_forward	literal		F081 F086	V20		0	0	0
+firm	clear	band_forward	literal		F083 F084	V20		0	0	0
+firm	clear	band_forward	literal		F083 F086	V20		0	0	0
+firm	clear	band_forward	literal		F084 F086	V20		0	0	0
+firm	clear	band_forward	literal		F095 F096	V23		0	0	0
+firm	clear	band_forward	literal		F095 F097	V23		0	0	0
+firm	clear	band_forward	literal		F095 F098	V23		0	0	0
+firm	clear	band_forward	literal		F095 F100	V23		0	0	0
+firm	clear	band_forward	literal		F095 F102	V23		0	0	0
+firm	clear	band_forward	literal		F096 F097	V23		0	0	0
+firm	clear	band_forward	literal		F096 F098	V23		0	0	0
+firm	clear	band_forward	literal		F096 F100	V23		0	0	0
+firm	clear	band_forward	literal		F096 F102	V23		0	0	0
+firm	clear	band_forward	literal		F097 F098	V23		0	0	0
+firm	clear	band_forward	literal		F097 F100	V23		0	0	0
+firm	clear	band_forward	literal		F097 F102	V23		0	0	0
+firm	clear	band_forward	literal		F098 F100	V23		0	0	0
+firm	clear	band_forward	literal		F098 F102	V23		0	0	0
+firm	clear	band_forward	literal		F100 F102	V23		0	0	0
+firm	clear	band_forward	literal		F116 F118	V27		0	0	0
+firm	clear	band_forward	literal		F116 F119	V27		0	0	0
+firm	clear	band_forward	literal		F118 F119	V27		0	0	0
+firm	clear	band_forward	literal		F136 F137	V29		0	0	0
+firm	clear	band_forward	literal		F136 F138	V29		0	0	0
+firm	clear	band_forward	literal		F136 F139	V29		0	0	0
+firm	clear	band_forward	literal		F137 F138	V29		0	0	0
+firm	clear	band_forward	literal		F137 F139	V29		0	0	0
+firm	clear	band_forward	literal		F138 F139	V29		0	0	0
+firm	clear	band_forward	literal		F223 F224	V42		0	0	0
+firm	clear	band_forward	literal		F234 F238	V44		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F055 F057	V15		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F062 F064	V17		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F068 F070	V19		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F070 F076	V19		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F081 F083	V20		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F081 F084	V20		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F081 F086	V20		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F083 F086	V20		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F084 F086	V20		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F095 F097	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F095 F098	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F095 F100	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F095 F102	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F096 F098	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F096 F100	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F096 F102	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F097 F100	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F097 F102	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F098 F100	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F098 F102	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F100 F102	V23		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F116 F118	V27		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F116 F119	V27		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F136 F138	V29		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F136 F139	V29		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F137 F139	V29		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	clear	band_forward	fixed	G296 G64	F234 F238	V44		0	0	0
+firm	clear	band_reverse	literal		F055 F057	V15		0	0	0
+firm	clear	band_reverse	literal		F062 F064	V17		0	0	0
+firm	clear	band_reverse	literal		F068 F070	V19		0	0	0
+firm	clear	band_reverse	literal		F070 F076	V19		0	0	0
+firm	clear	band_reverse	literal		F081 F083	V20		0	0	0
+firm	clear	band_reverse	literal		F081 F084	V20		0	0	0
+firm	clear	band_reverse	literal		F081 F086	V20		0	0	0
+firm	clear	band_reverse	literal		F083 F084	V20		0	0	0
+firm	clear	band_reverse	literal		F083 F086	V20		0	0	0
+firm	clear	band_reverse	literal		F084 F086	V20		0	0	0
+firm	clear	band_reverse	literal		F095 F096	V23		0	0	0
+firm	clear	band_reverse	literal		F095 F097	V23		0	0	0
+firm	clear	band_reverse	literal		F095 F098	V23		0	0	0
+firm	clear	band_reverse	literal		F095 F100	V23		0	0	0
+firm	clear	band_reverse	literal		F095 F102	V23		0	0	0
+firm	clear	band_reverse	literal		F096 F097	V23		0	0	0
+firm	clear	band_reverse	literal		F096 F098	V23		0	0	0
+firm	clear	band_reverse	literal		F096 F100	V23		0	0	0
+firm	clear	band_reverse	literal		F096 F102	V23		0	0	0
+firm	clear	band_reverse	literal		F097 F098	V23		0	0	0
+firm	clear	band_reverse	literal		F097 F100	V23		0	0	0
+firm	clear	band_reverse	literal		F097 F102	V23		0	0	0
+firm	clear	band_reverse	literal		F098 F100	V23		0	0	0
+firm	clear	band_reverse	literal		F098 F102	V23		0	0	0
+firm	clear	band_reverse	literal		F100 F102	V23		0	0	0
+firm	clear	band_reverse	literal		F116 F118	V27		0	0	0
+firm	clear	band_reverse	literal		F116 F119	V27		0	0	0
+firm	clear	band_reverse	literal		F118 F119	V27		0	0	0
+firm	clear	band_reverse	literal		F136 F137	V29		0	0	0
+firm	clear	band_reverse	literal		F136 F138	V29		0	0	0
+firm	clear	band_reverse	literal		F136 F139	V29		0	0	0
+firm	clear	band_reverse	literal		F137 F138	V29		0	0	0
+firm	clear	band_reverse	literal		F137 F139	V29		0	0	0
+firm	clear	band_reverse	literal		F138 F139	V29		0	0	0
+firm	clear	band_reverse	literal		F223 F224	V42		0	0	0
+firm	clear	band_reverse	literal		F234 F238	V44		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F055 F057	V15		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F062 F064	V17		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F068 F070	V19		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F070 F076	V19		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F081 F083	V20		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F081 F084	V20		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F081 F086	V20		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F083 F086	V20		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F084 F086	V20		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F095 F097	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F095 F098	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F095 F100	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F095 F102	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F096 F098	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F096 F100	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F096 F102	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F097 F100	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F097 F102	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F098 F100	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F098 F102	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F100 F102	V23		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F116 F118	V27		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F116 F119	V27		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F136 F138	V29		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F136 F139	V29		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F137 F139	V29		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	clear	band_reverse	fixed	G296 G64	F234 F238	V44		0	0	0
+firm	clear	band_both	literal		F055 F057	V15		0	0	0
+firm	clear	band_both	literal		F062 F064	V17		0	0	0
+firm	clear	band_both	literal		F068 F070	V19		0	0	0
+firm	clear	band_both	literal		F070 F076	V19		0	0	0
+firm	clear	band_both	literal		F081 F083	V20		0	0	0
+firm	clear	band_both	literal		F081 F084	V20		0	0	0
+firm	clear	band_both	literal		F081 F086	V20		0	0	0
+firm	clear	band_both	literal		F083 F084	V20		0	0	0
+firm	clear	band_both	literal		F083 F086	V20		0	0	0
+firm	clear	band_both	literal		F084 F086	V20		0	0	0
+firm	clear	band_both	literal		F095 F096	V23		0	0	0
+firm	clear	band_both	literal		F095 F097	V23		0	0	0
+firm	clear	band_both	literal		F095 F098	V23		0	0	0
+firm	clear	band_both	literal		F095 F100	V23		0	0	0
+firm	clear	band_both	literal		F095 F102	V23		0	0	0
+firm	clear	band_both	literal		F096 F097	V23		0	0	0
+firm	clear	band_both	literal		F096 F098	V23		0	0	0
+firm	clear	band_both	literal		F096 F100	V23		0	0	0
+firm	clear	band_both	literal		F096 F102	V23		0	0	0
+firm	clear	band_both	literal		F097 F098	V23		0	0	0
+firm	clear	band_both	literal		F097 F100	V23		0	0	0
+firm	clear	band_both	literal		F097 F102	V23		0	0	0
+firm	clear	band_both	literal		F098 F100	V23		0	0	0
+firm	clear	band_both	literal		F098 F102	V23		0	0	0
+firm	clear	band_both	literal		F100 F102	V23		0	0	0
+firm	clear	band_both	literal		F116 F118	V27		0	0	0
+firm	clear	band_both	literal		F116 F119	V27		0	0	0
+firm	clear	band_both	literal		F118 F119	V27		0	0	0
+firm	clear	band_both	literal		F136 F137	V29		0	0	0
+firm	clear	band_both	literal		F136 F138	V29		0	0	0
+firm	clear	band_both	literal		F136 F139	V29		0	0	0
+firm	clear	band_both	literal		F137 F138	V29		0	0	0
+firm	clear	band_both	literal		F137 F139	V29		0	0	0
+firm	clear	band_both	literal		F138 F139	V29		0	0	0
+firm	clear	band_both	literal		F223 F224	V42		0	0	0
+firm	clear	band_both	literal		F234 F238	V44		0	0	0
+firm	clear	band_both	fixed	G296 G64	F055 F057	V15		0	0	0
+firm	clear	band_both	fixed	G296 G64	F062 F064	V17		0	0	0
+firm	clear	band_both	fixed	G296 G64	F068 F070	V19		0	0	0
+firm	clear	band_both	fixed	G296 G64	F070 F076	V19		0	0	0
+firm	clear	band_both	fixed	G296 G64	F081 F083	V20		0	0	0
+firm	clear	band_both	fixed	G296 G64	F081 F084	V20		0	0	0
+firm	clear	band_both	fixed	G296 G64	F081 F086	V20		0	0	0
+firm	clear	band_both	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	clear	band_both	fixed	G296 G64	F083 F086	V20		0	0	0
+firm	clear	band_both	fixed	G296 G64	F084 F086	V20		0	0	0
+firm	clear	band_both	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F095 F097	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F095 F098	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F095 F100	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F095 F102	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F096 F098	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F096 F100	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F096 F102	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F097 F100	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F097 F102	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F098 F100	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F098 F102	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F100 F102	V23		0	0	0
+firm	clear	band_both	fixed	G296 G64	F116 F118	V27		0	0	0
+firm	clear	band_both	fixed	G296 G64	F116 F119	V27		0	0	0
+firm	clear	band_both	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	clear	band_both	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	clear	band_both	fixed	G296 G64	F136 F138	V29		0	0	0
+firm	clear	band_both	fixed	G296 G64	F136 F139	V29		0	0	0
+firm	clear	band_both	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	clear	band_both	fixed	G296 G64	F137 F139	V29		0	0	0
+firm	clear	band_both	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	clear	band_both	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	clear	band_both	fixed	G296 G64	F234 F238	V44		0	0	0
+firm	clear	plant	literal		F005	13	66 169	2	0	0
+firm	clear	plant	literal		F015	14		0	0	0
+firm	clear	plant	literal		F032	169		0	0	0
+firm	clear	plant	literal		F055	48		0	0	0
+firm	clear	plant	literal		F057	19		0	0	0
+firm	clear	plant	literal		F062	36		0	0	0
+firm	clear	plant	literal		F064	95		0	0	0
+firm	clear	plant	literal		F068	104		0	0	0
+firm	clear	plant	literal		F076	78		0	0	0
+firm	clear	plant	literal		F081	81		0	0	0
+firm	clear	plant	literal		F083	173	13	1	0	0
+firm	clear	plant	literal		F084	92		0	0	0
+firm	clear	plant	literal		F086	79		0	0	0
+firm	clear	plant	literal		F094	174		0	0	0
+firm	clear	plant	literal		F095	36		0	0	0
+firm	clear	plant	literal		F096	172		0	0	0
+firm	clear	plant	literal		F097	109	110	1	0	0
+firm	clear	plant	literal		F098	107		0	0	0
+firm	clear	plant	literal		F100	74		0	0	0
+firm	clear	plant	literal		F103	72		0	0	0
+firm	clear	plant	literal		F109	38		0	0	0
+firm	clear	plant	literal		F116	174		0	0	0
+firm	clear	plant	literal		F118	12		0	0	0
+firm	clear	plant	literal		F136	165		0	0	0
+firm	clear	plant	literal		F137	101	105	1	0	0
+firm	clear	plant	literal		F138	93		0	0	0
+firm	clear	plant	literal		F223	37		0	0	0
+firm	clear	plant	literal		F224	20		0	0	0
+firm	clear	plant	literal		F234	51	95 118 159	3	0	0
+firm	clear	plant	fixed	G296 G64	F005	13		0	0	0
+firm	clear	plant	fixed	G296 G64	F015	14		0	0	0
+firm	clear	plant	fixed	G296 G64	F032	169		0	0	0
+firm	clear	plant	fixed	G296 G64	F055	48		0	0	0
+firm	clear	plant	fixed	G296 G64	F057	19		0	0	0
+firm	clear	plant	fixed	G296 G64	F062	36		0	0	0
+firm	clear	plant	fixed	G296 G64	F064	95		0	0	0
+firm	clear	plant	fixed	G296 G64	F068	104		0	0	0
+firm	clear	plant	fixed	G296 G64	F076	78		0	0	0
+firm	clear	plant	fixed	G296 G64	F081	81		0	0	0
+firm	clear	plant	fixed	G296 G64	F083	173		0	0	0
+firm	clear	plant	fixed	G296 G64	F084	92		0	0	0
+firm	clear	plant	fixed	G296 G64	F086	79		0	0	0
+firm	clear	plant	fixed	G296 G64	F094	174		0	0	0
+firm	clear	plant	fixed	G296 G64	F095	36		0	0	0
+firm	clear	plant	fixed	G296 G64	F096	172		0	0	0
+firm	clear	plant	fixed	G296 G64	F097	109		0	0	0
+firm	clear	plant	fixed	G296 G64	F098	107		0	0	0
+firm	clear	plant	fixed	G296 G64	F100	74		0	0	0
+firm	clear	plant	fixed	G296 G64	F103	72		0	0	0
+firm	clear	plant	fixed	G296 G64	F109	38		0	0	0
+firm	clear	plant	fixed	G296 G64	F116	174		0	0	0
+firm	clear	plant	fixed	G296 G64	F118	12		0	0	0
+firm	clear	plant	fixed	G296 G64	F136	165		0	0	0
+firm	clear	plant	fixed	G296 G64	F137	101		0	0	0
+firm	clear	plant	fixed	G296 G64	F138	93		0	0	0
+firm	clear	plant	fixed	G296 G64	F223	37		0	0	0
+firm	clear	plant	fixed	G296 G64	F224	20		0	0	0
+firm	clear	plant	fixed	G296 G64	F234	51		0	0	0
+firm	wide	block	literal		F004	V01		0	0	0
+firm	wide	block	literal		F005	V01		0	0	0
+firm	wide	block	literal		F008	V02		0	0	0
+firm	wide	block	literal		F013	V04		0	0	0
+firm	wide	block	literal		F015	V04		0	0	0
+firm	wide	block	literal		F017	V05		0	0	0
+firm	wide	block	literal		F018	V05		0	0	0
+firm	wide	block	literal		F020	V06		0	0	0
+firm	wide	block	literal		F021	V06		0	0	0
+firm	wide	block	literal		F025	V07		0	0	0
+firm	wide	block	literal		F031	V09		0	0	0
+firm	wide	block	literal		F032	V09		0	0	0
+firm	wide	block	literal		F033	V10		0	0	0
+firm	wide	block	literal		F037	V11		0	0	0
+firm	wide	block	literal		F042	V12	V01 V05 V07 V08 V09 V10 V18 V41 V44	9	0	0
+firm	wide	block	literal		F055	V15		0	0	0
+firm	wide	block	literal		F057	V15		0	0	0
+firm	wide	block	literal		F062	V17		0	0	0
+firm	wide	block	literal		F064	V17		0	0	0
+firm	wide	block	literal		F068	V19		0	0	0
+firm	wide	block	literal		F070	V19		0	0	0
+firm	wide	block	literal		F076	V19		0	0	0
+firm	wide	block	literal		F079	V19		0	0	0
+firm	wide	block	literal		F081	V20		0	0	0
+firm	wide	block	literal		F083	V20		0	0	0
+firm	wide	block	literal		F084	V20		0	0	0
+firm	wide	block	literal		F085	V20	V19	1	0	0
+firm	wide	block	literal		F086	V20		0	0	0
+firm	wide	block	literal		F089	V21	V05	1	0	0
+firm	wide	block	literal		F091	V21		0	0	0
+firm	wide	block	literal		F092	V21		0	0	0
+firm	wide	block	literal		F094	V22		0	0	0
+firm	wide	block	literal		F095	V23		0	0	0
+firm	wide	block	literal		F096	V23		0	0	0
+firm	wide	block	literal		F097	V23	V02	1	0	0
+firm	wide	block	literal		F098	V23		0	0	0
+firm	wide	block	literal		F099	V23		0	0	0
+firm	wide	block	literal		F100	V23		0	0	0
+firm	wide	block	literal		F102	V23		0	0	0
+firm	wide	block	literal		F103	V24		0	0	0
+firm	wide	block	literal		F109	V25		0	0	0
+firm	wide	block	literal		F112	V25		0	0	0
+firm	wide	block	literal		F116	V27		0	0	0
+firm	wide	block	literal		F118	V27		0	0	0
+firm	wide	block	literal		F119	V27		0	0	0
+firm	wide	block	literal		F122	V27		0	0	0
+firm	wide	block	literal		F127	V28		0	0	0
+firm	wide	block	literal		F134	V29		0	0	0
+firm	wide	block	literal		F136	V29		0	0	0
+firm	wide	block	literal		F137	V29	V09	1	0	0
+firm	wide	block	literal		F138	V29		0	0	0
+firm	wide	block	literal		F139	V29		0	0	0
+firm	wide	block	literal		F216	V42		0	0	0
+firm	wide	block	literal		F219	V42		0	0	0
+firm	wide	block	literal		F223	V42		0	0	0
+firm	wide	block	literal		F224	V42		0	0	0
+firm	wide	block	literal		F234	V44	V05	1	0	0
+firm	wide	block	literal		F235	V44	V05	1	0	0
+firm	wide	block	literal		F236	V44		0	0	0
+firm	wide	block	literal		F237	V44		0	0	0
+firm	wide	block	literal		F238	V44		0	0	0
+firm	wide	block	fixed	G296 G64	F004	V01		0	0	0
+firm	wide	block	fixed	G296 G64	F005	V01		0	0	0
+firm	wide	block	fixed	G296 G64	F008	V02		0	0	0
+firm	wide	block	fixed	G296 G64	F013	V04		0	0	0
+firm	wide	block	fixed	G296 G64	F015	V04		0	0	0
+firm	wide	block	fixed	G296 G64	F017	V05		0	0	0
+firm	wide	block	fixed	G296 G64	F018	V05		0	0	0
+firm	wide	block	fixed	G296 G64	F020	V06		0	0	0
+firm	wide	block	fixed	G296 G64	F021	V06		0	0	0
+firm	wide	block	fixed	G296 G64	F025	V07		0	0	0
+firm	wide	block	fixed	G296 G64	F031	V09		0	0	0
+firm	wide	block	fixed	G296 G64	F032	V09		0	0	0
+firm	wide	block	fixed	G296 G64	F033	V10		0	0	0
+firm	wide	block	fixed	G296 G64	F037	V11		0	0	0
+firm	wide	block	fixed	G296 G64	F042	V12		0	0	0
+firm	wide	block	fixed	G296 G64	F055	V15		0	0	0
+firm	wide	block	fixed	G296 G64	F057	V15		0	0	0
+firm	wide	block	fixed	G296 G64	F062	V17		0	0	0
+firm	wide	block	fixed	G296 G64	F064	V17		0	0	0
+firm	wide	block	fixed	G296 G64	F068	V19		0	0	0
+firm	wide	block	fixed	G296 G64	F070	V19		0	0	0
+firm	wide	block	fixed	G296 G64	F076	V19		0	0	0
+firm	wide	block	fixed	G296 G64	F079	V19		0	0	0
+firm	wide	block	fixed	G296 G64	F081	V20		0	0	0
+firm	wide	block	fixed	G296 G64	F083	V20		0	0	0
+firm	wide	block	fixed	G296 G64	F084	V20		0	0	0
+firm	wide	block	fixed	G296 G64	F085	V20		0	0	0
+firm	wide	block	fixed	G296 G64	F086	V20		0	0	0
+firm	wide	block	fixed	G296 G64	F089	V21		0	0	0
+firm	wide	block	fixed	G296 G64	F091	V21		0	0	0
+firm	wide	block	fixed	G296 G64	F092	V21		0	0	0
+firm	wide	block	fixed	G296 G64	F094	V22		0	0	0
+firm	wide	block	fixed	G296 G64	F095	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F096	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F097	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F098	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F099	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F100	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F102	V23		0	0	0
+firm	wide	block	fixed	G296 G64	F103	V24		0	0	0
+firm	wide	block	fixed	G296 G64	F109	V25		0	0	0
+firm	wide	block	fixed	G296 G64	F112	V25		0	0	0
+firm	wide	block	fixed	G296 G64	F116	V27		0	0	0
+firm	wide	block	fixed	G296 G64	F118	V27		0	0	0
+firm	wide	block	fixed	G296 G64	F119	V27		0	0	0
+firm	wide	block	fixed	G296 G64	F122	V27		0	0	0
+firm	wide	block	fixed	G296 G64	F127	V28		0	0	0
+firm	wide	block	fixed	G296 G64	F134	V29		0	0	0
+firm	wide	block	fixed	G296 G64	F136	V29		0	0	0
+firm	wide	block	fixed	G296 G64	F137	V29		0	0	0
+firm	wide	block	fixed	G296 G64	F138	V29		0	0	0
+firm	wide	block	fixed	G296 G64	F139	V29		0	0	0
+firm	wide	block	fixed	G296 G64	F216	V42		0	0	0
+firm	wide	block	fixed	G296 G64	F219	V42		0	0	0
+firm	wide	block	fixed	G296 G64	F223	V42		0	0	0
+firm	wide	block	fixed	G296 G64	F224	V42		0	0	0
+firm	wide	block	fixed	G296 G64	F234	V44		0	0	0
+firm	wide	block	fixed	G296 G64	F235	V44		0	0	0
+firm	wide	block	fixed	G296 G64	F236	V44		0	0	0
+firm	wide	block	fixed	G296 G64	F237	V44		0	0	0
+firm	wide	block	fixed	G296 G64	F238	V44		0	0	0
+firm	wide	adjacent_forward	literal		F004 F005	V01		0	0	0
+firm	wide	adjacent_forward	literal		F017 F018	V05		0	0	0
+firm	wide	adjacent_forward	literal		F020 F021	V06		0	0	0
+firm	wide	adjacent_forward	literal		F031 F032	V09		0	0	0
+firm	wide	adjacent_forward	literal		F083 F084	V20		0	0	0
+firm	wide	adjacent_forward	literal		F084 F085	V20		0	0	0
+firm	wide	adjacent_forward	literal		F085 F086	V20		0	0	0
+firm	wide	adjacent_forward	literal		F091 F092	V21		0	0	0
+firm	wide	adjacent_forward	literal		F095 F096	V23		0	0	0
+firm	wide	adjacent_forward	literal		F096 F097	V23		0	0	0
+firm	wide	adjacent_forward	literal		F097 F098	V23		0	0	0
+firm	wide	adjacent_forward	literal		F098 F099	V23		0	0	0
+firm	wide	adjacent_forward	literal		F099 F100	V23		0	0	0
+firm	wide	adjacent_forward	literal		F118 F119	V27		0	0	0
+firm	wide	adjacent_forward	literal		F136 F137	V29		0	0	0
+firm	wide	adjacent_forward	literal		F137 F138	V29		0	0	0
+firm	wide	adjacent_forward	literal		F138 F139	V29		0	0	0
+firm	wide	adjacent_forward	literal		F223 F224	V42		0	0	0
+firm	wide	adjacent_forward	literal		F235 F236	V44		0	0	0
+firm	wide	adjacent_forward	literal		F236 F237	V44		0	0	0
+firm	wide	adjacent_forward	literal		F237 F238	V44		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F004 F005	V01		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F017 F018	V05		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F020 F021	V06		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F031 F032	V09		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F084 F085	V20		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F085 F086	V20		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F091 F092	V21		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F098 F099	V23		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F099 F100	V23		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F235 F236	V44		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F236 F237	V44		0	0	0
+firm	wide	adjacent_forward	fixed	G296 G64	F237 F238	V44		0	0	0
+firm	wide	adjacent_reverse	literal		F004 F005	V01		0	0	0
+firm	wide	adjacent_reverse	literal		F017 F018	V05		0	0	0
+firm	wide	adjacent_reverse	literal		F020 F021	V06		0	0	0
+firm	wide	adjacent_reverse	literal		F031 F032	V09		0	0	0
+firm	wide	adjacent_reverse	literal		F083 F084	V20		0	0	0
+firm	wide	adjacent_reverse	literal		F084 F085	V20		0	0	0
+firm	wide	adjacent_reverse	literal		F085 F086	V20		0	0	0
+firm	wide	adjacent_reverse	literal		F091 F092	V21		0	0	0
+firm	wide	adjacent_reverse	literal		F095 F096	V23		0	0	0
+firm	wide	adjacent_reverse	literal		F096 F097	V23		0	0	0
+firm	wide	adjacent_reverse	literal		F097 F098	V23		0	0	0
+firm	wide	adjacent_reverse	literal		F098 F099	V23		0	0	0
+firm	wide	adjacent_reverse	literal		F099 F100	V23		0	0	0
+firm	wide	adjacent_reverse	literal		F118 F119	V27		0	0	0
+firm	wide	adjacent_reverse	literal		F136 F137	V29		0	0	0
+firm	wide	adjacent_reverse	literal		F137 F138	V29		0	0	0
+firm	wide	adjacent_reverse	literal		F138 F139	V29		0	0	0
+firm	wide	adjacent_reverse	literal		F223 F224	V42		0	0	0
+firm	wide	adjacent_reverse	literal		F235 F236	V44		0	0	0
+firm	wide	adjacent_reverse	literal		F236 F237	V44		0	0	0
+firm	wide	adjacent_reverse	literal		F237 F238	V44		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F004 F005	V01		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F017 F018	V05		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F020 F021	V06		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F031 F032	V09		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F084 F085	V20		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F085 F086	V20		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F091 F092	V21		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F098 F099	V23		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F099 F100	V23		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F235 F236	V44		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F236 F237	V44		0	0	0
+firm	wide	adjacent_reverse	fixed	G296 G64	F237 F238	V44		0	0	0
+firm	wide	adjacent_both	literal		F004 F005	V01		0	0	0
+firm	wide	adjacent_both	literal		F017 F018	V05		0	0	0
+firm	wide	adjacent_both	literal		F020 F021	V06		0	0	0
+firm	wide	adjacent_both	literal		F031 F032	V09		0	0	0
+firm	wide	adjacent_both	literal		F083 F084	V20		0	0	0
+firm	wide	adjacent_both	literal		F084 F085	V20		0	0	0
+firm	wide	adjacent_both	literal		F085 F086	V20		0	0	0
+firm	wide	adjacent_both	literal		F091 F092	V21		0	0	0
+firm	wide	adjacent_both	literal		F095 F096	V23		0	0	0
+firm	wide	adjacent_both	literal		F096 F097	V23		0	0	0
+firm	wide	adjacent_both	literal		F097 F098	V23		0	0	0
+firm	wide	adjacent_both	literal		F098 F099	V23		0	0	0
+firm	wide	adjacent_both	literal		F099 F100	V23		0	0	0
+firm	wide	adjacent_both	literal		F118 F119	V27		0	0	0
+firm	wide	adjacent_both	literal		F136 F137	V29		0	0	0
+firm	wide	adjacent_both	literal		F137 F138	V29		0	0	0
+firm	wide	adjacent_both	literal		F138 F139	V29		0	0	0
+firm	wide	adjacent_both	literal		F223 F224	V42		0	0	0
+firm	wide	adjacent_both	literal		F235 F236	V44		0	0	0
+firm	wide	adjacent_both	literal		F236 F237	V44		0	0	0
+firm	wide	adjacent_both	literal		F237 F238	V44		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F004 F005	V01		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F017 F018	V05		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F020 F021	V06		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F031 F032	V09		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F084 F085	V20		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F085 F086	V20		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F091 F092	V21		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F098 F099	V23		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F099 F100	V23		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F235 F236	V44		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F236 F237	V44		0	0	0
+firm	wide	adjacent_both	fixed	G296 G64	F237 F238	V44		0	0	0
+firm	wide	band_forward	literal		F004 F005	V01		0	0	0
+firm	wide	band_forward	literal		F013 F015	V04		0	0	0
+firm	wide	band_forward	literal		F017 F018	V05		0	0	0
+firm	wide	band_forward	literal		F020 F021	V06		0	0	0
+firm	wide	band_forward	literal		F031 F032	V09		0	0	0
+firm	wide	band_forward	literal		F055 F057	V15		0	0	0
+firm	wide	band_forward	literal		F062 F064	V17		0	0	0
+firm	wide	band_forward	literal		F068 F070	V19		0	0	0
+firm	wide	band_forward	literal		F070 F076	V19		0	0	0
+firm	wide	band_forward	literal		F081 F083	V20		0	0	0
+firm	wide	band_forward	literal		F081 F084	V20		0	0	0
+firm	wide	band_forward	literal		F081 F085	V20		0	0	0
+firm	wide	band_forward	literal		F081 F086	V20		0	0	0
+firm	wide	band_forward	literal		F083 F084	V20		0	0	0
+firm	wide	band_forward	literal		F083 F085	V20		0	0	0
+firm	wide	band_forward	literal		F083 F086	V20		0	0	0
+firm	wide	band_forward	literal		F084 F085	V20		0	0	0
+firm	wide	band_forward	literal		F084 F086	V20		0	0	0
+firm	wide	band_forward	literal		F085 F086	V20		0	0	0
+firm	wide	band_forward	literal		F089 F091	V21		0	0	0
+firm	wide	band_forward	literal		F089 F092	V21		0	0	0
+firm	wide	band_forward	literal		F091 F092	V21		0	0	0
+firm	wide	band_forward	literal		F095 F096	V23		0	0	0
+firm	wide	band_forward	literal		F095 F097	V23		0	0	0
+firm	wide	band_forward	literal		F095 F098	V23		0	0	0
+firm	wide	band_forward	literal		F095 F099	V23		0	0	0
+firm	wide	band_forward	literal		F095 F100	V23		0	0	0
+firm	wide	band_forward	literal		F095 F102	V23		0	0	0
+firm	wide	band_forward	literal		F096 F097	V23		0	0	0
+firm	wide	band_forward	literal		F096 F098	V23		0	0	0
+firm	wide	band_forward	literal		F096 F099	V23		0	0	0
+firm	wide	band_forward	literal		F096 F100	V23		0	0	0
+firm	wide	band_forward	literal		F096 F102	V23		0	0	0
+firm	wide	band_forward	literal		F097 F098	V23		0	0	0
+firm	wide	band_forward	literal		F097 F099	V23		0	0	0
+firm	wide	band_forward	literal		F097 F100	V23		0	0	0
+firm	wide	band_forward	literal		F097 F102	V23		0	0	0
+firm	wide	band_forward	literal		F098 F099	V23		0	0	0
+firm	wide	band_forward	literal		F098 F100	V23		0	0	0
+firm	wide	band_forward	literal		F098 F102	V23		0	0	0
+firm	wide	band_forward	literal		F099 F100	V23		0	0	0
+firm	wide	band_forward	literal		F099 F102	V23		0	0	0
+firm	wide	band_forward	literal		F100 F102	V23		0	0	0
+firm	wide	band_forward	literal		F109 F112	V25		0	0	0
+firm	wide	band_forward	literal		F116 F118	V27		0	0	0
+firm	wide	band_forward	literal		F116 F119	V27		0	0	0
+firm	wide	band_forward	literal		F118 F119	V27		0	0	0
+firm	wide	band_forward	literal		F136 F137	V29		0	0	0
+firm	wide	band_forward	literal		F136 F138	V29		0	0	0
+firm	wide	band_forward	literal		F136 F139	V29		0	0	0
+firm	wide	band_forward	literal		F137 F138	V29		0	0	0
+firm	wide	band_forward	literal		F137 F139	V29		0	0	0
+firm	wide	band_forward	literal		F138 F139	V29		0	0	0
+firm	wide	band_forward	literal		F223 F224	V42		0	0	0
+firm	wide	band_forward	literal		F234 F236	V44		0	0	0
+firm	wide	band_forward	literal		F234 F237	V44		0	0	0
+firm	wide	band_forward	literal		F234 F238	V44		0	0	0
+firm	wide	band_forward	literal		F235 F236	V44		0	0	0
+firm	wide	band_forward	literal		F235 F237	V44		0	0	0
+firm	wide	band_forward	literal		F235 F238	V44		0	0	0
+firm	wide	band_forward	literal		F236 F237	V44		0	0	0
+firm	wide	band_forward	literal		F236 F238	V44		0	0	0
+firm	wide	band_forward	literal		F237 F238	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F004 F005	V01		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F013 F015	V04		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F017 F018	V05		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F020 F021	V06		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F031 F032	V09		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F055 F057	V15		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F062 F064	V17		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F068 F070	V19		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F070 F076	V19		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F081 F083	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F081 F084	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F081 F085	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F081 F086	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F083 F085	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F083 F086	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F084 F085	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F084 F086	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F085 F086	V20		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F089 F091	V21		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F089 F092	V21		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F091 F092	V21		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F095 F097	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F095 F098	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F095 F099	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F095 F100	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F095 F102	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F096 F098	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F096 F099	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F096 F100	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F096 F102	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F097 F099	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F097 F100	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F097 F102	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F098 F099	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F098 F100	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F098 F102	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F099 F100	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F099 F102	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F100 F102	V23		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F109 F112	V25		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F116 F118	V27		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F116 F119	V27		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F136 F138	V29		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F136 F139	V29		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F137 F139	V29		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F234 F236	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F234 F237	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F234 F238	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F235 F236	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F235 F237	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F235 F238	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F236 F237	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F236 F238	V44		0	0	0
+firm	wide	band_forward	fixed	G296 G64	F237 F238	V44		0	0	0
+firm	wide	band_reverse	literal		F004 F005	V01		0	0	0
+firm	wide	band_reverse	literal		F013 F015	V04		0	0	0
+firm	wide	band_reverse	literal		F017 F018	V05		0	0	0
+firm	wide	band_reverse	literal		F020 F021	V06		0	0	0
+firm	wide	band_reverse	literal		F031 F032	V09		0	0	0
+firm	wide	band_reverse	literal		F055 F057	V15		0	0	0
+firm	wide	band_reverse	literal		F062 F064	V17		0	0	0
+firm	wide	band_reverse	literal		F068 F070	V19		0	0	0
+firm	wide	band_reverse	literal		F070 F076	V19		0	0	0
+firm	wide	band_reverse	literal		F081 F083	V20		0	0	0
+firm	wide	band_reverse	literal		F081 F084	V20		0	0	0
+firm	wide	band_reverse	literal		F081 F085	V20		0	0	0
+firm	wide	band_reverse	literal		F081 F086	V20		0	0	0
+firm	wide	band_reverse	literal		F083 F084	V20		0	0	0
+firm	wide	band_reverse	literal		F083 F085	V20		0	0	0
+firm	wide	band_reverse	literal		F083 F086	V20		0	0	0
+firm	wide	band_reverse	literal		F084 F085	V20		0	0	0
+firm	wide	band_reverse	literal		F084 F086	V20		0	0	0
+firm	wide	band_reverse	literal		F085 F086	V20		0	0	0
+firm	wide	band_reverse	literal		F089 F091	V21		0	0	0
+firm	wide	band_reverse	literal		F089 F092	V21		0	0	0
+firm	wide	band_reverse	literal		F091 F092	V21		0	0	0
+firm	wide	band_reverse	literal		F095 F096	V23		0	0	0
+firm	wide	band_reverse	literal		F095 F097	V23		0	0	0
+firm	wide	band_reverse	literal		F095 F098	V23		0	0	0
+firm	wide	band_reverse	literal		F095 F099	V23		0	0	0
+firm	wide	band_reverse	literal		F095 F100	V23		0	0	0
+firm	wide	band_reverse	literal		F095 F102	V23		0	0	0
+firm	wide	band_reverse	literal		F096 F097	V23		0	0	0
+firm	wide	band_reverse	literal		F096 F098	V23		0	0	0
+firm	wide	band_reverse	literal		F096 F099	V23		0	0	0
+firm	wide	band_reverse	literal		F096 F100	V23		0	0	0
+firm	wide	band_reverse	literal		F096 F102	V23		0	0	0
+firm	wide	band_reverse	literal		F097 F098	V23		0	0	0
+firm	wide	band_reverse	literal		F097 F099	V23		0	0	0
+firm	wide	band_reverse	literal		F097 F100	V23		0	0	0
+firm	wide	band_reverse	literal		F097 F102	V23		0	0	0
+firm	wide	band_reverse	literal		F098 F099	V23		0	0	0
+firm	wide	band_reverse	literal		F098 F100	V23		0	0	0
+firm	wide	band_reverse	literal		F098 F102	V23		0	0	0
+firm	wide	band_reverse	literal		F099 F100	V23		0	0	0
+firm	wide	band_reverse	literal		F099 F102	V23		0	0	0
+firm	wide	band_reverse	literal		F100 F102	V23		0	0	0
+firm	wide	band_reverse	literal		F109 F112	V25		0	0	0
+firm	wide	band_reverse	literal		F116 F118	V27		0	0	0
+firm	wide	band_reverse	literal		F116 F119	V27		0	0	0
+firm	wide	band_reverse	literal		F118 F119	V27		0	0	0
+firm	wide	band_reverse	literal		F136 F137	V29		0	0	0
+firm	wide	band_reverse	literal		F136 F138	V29		0	0	0
+firm	wide	band_reverse	literal		F136 F139	V29		0	0	0
+firm	wide	band_reverse	literal		F137 F138	V29		0	0	0
+firm	wide	band_reverse	literal		F137 F139	V29		0	0	0
+firm	wide	band_reverse	literal		F138 F139	V29		0	0	0
+firm	wide	band_reverse	literal		F223 F224	V42		0	0	0
+firm	wide	band_reverse	literal		F234 F236	V44		0	0	0
+firm	wide	band_reverse	literal		F234 F237	V44		0	0	0
+firm	wide	band_reverse	literal		F234 F238	V44		0	0	0
+firm	wide	band_reverse	literal		F235 F236	V44		0	0	0
+firm	wide	band_reverse	literal		F235 F237	V44		0	0	0
+firm	wide	band_reverse	literal		F235 F238	V44		0	0	0
+firm	wide	band_reverse	literal		F236 F237	V44		0	0	0
+firm	wide	band_reverse	literal		F236 F238	V44		0	0	0
+firm	wide	band_reverse	literal		F237 F238	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F004 F005	V01		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F013 F015	V04		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F017 F018	V05		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F020 F021	V06		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F031 F032	V09		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F055 F057	V15		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F062 F064	V17		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F068 F070	V19		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F070 F076	V19		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F081 F083	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F081 F084	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F081 F085	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F081 F086	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F083 F085	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F083 F086	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F084 F085	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F084 F086	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F085 F086	V20		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F089 F091	V21		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F089 F092	V21		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F091 F092	V21		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F095 F097	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F095 F098	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F095 F099	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F095 F100	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F095 F102	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F096 F098	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F096 F099	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F096 F100	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F096 F102	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F097 F099	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F097 F100	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F097 F102	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F098 F099	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F098 F100	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F098 F102	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F099 F100	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F099 F102	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F100 F102	V23		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F109 F112	V25		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F116 F118	V27		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F116 F119	V27		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F136 F138	V29		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F136 F139	V29		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F137 F139	V29		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F234 F236	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F234 F237	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F234 F238	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F235 F236	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F235 F237	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F235 F238	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F236 F237	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F236 F238	V44		0	0	0
+firm	wide	band_reverse	fixed	G296 G64	F237 F238	V44		0	0	0
+firm	wide	band_both	literal		F004 F005	V01		0	0	0
+firm	wide	band_both	literal		F013 F015	V04		0	0	0
+firm	wide	band_both	literal		F017 F018	V05		0	0	0
+firm	wide	band_both	literal		F020 F021	V06		0	0	0
+firm	wide	band_both	literal		F031 F032	V09		0	0	0
+firm	wide	band_both	literal		F055 F057	V15		0	0	0
+firm	wide	band_both	literal		F062 F064	V17		0	0	0
+firm	wide	band_both	literal		F068 F070	V19		0	0	0
+firm	wide	band_both	literal		F070 F076	V19		0	0	0
+firm	wide	band_both	literal		F081 F083	V20		0	0	0
+firm	wide	band_both	literal		F081 F084	V20		0	0	0
+firm	wide	band_both	literal		F081 F085	V20		0	0	0
+firm	wide	band_both	literal		F081 F086	V20		0	0	0
+firm	wide	band_both	literal		F083 F084	V20		0	0	0
+firm	wide	band_both	literal		F083 F085	V20		0	0	0
+firm	wide	band_both	literal		F083 F086	V20		0	0	0
+firm	wide	band_both	literal		F084 F085	V20		0	0	0
+firm	wide	band_both	literal		F084 F086	V20		0	0	0
+firm	wide	band_both	literal		F085 F086	V20		0	0	0
+firm	wide	band_both	literal		F089 F091	V21		0	0	0
+firm	wide	band_both	literal		F089 F092	V21		0	0	0
+firm	wide	band_both	literal		F091 F092	V21		0	0	0
+firm	wide	band_both	literal		F095 F096	V23		0	0	0
+firm	wide	band_both	literal		F095 F097	V23		0	0	0
+firm	wide	band_both	literal		F095 F098	V23		0	0	0
+firm	wide	band_both	literal		F095 F099	V23		0	0	0
+firm	wide	band_both	literal		F095 F100	V23		0	0	0
+firm	wide	band_both	literal		F095 F102	V23		0	0	0
+firm	wide	band_both	literal		F096 F097	V23		0	0	0
+firm	wide	band_both	literal		F096 F098	V23		0	0	0
+firm	wide	band_both	literal		F096 F099	V23		0	0	0
+firm	wide	band_both	literal		F096 F100	V23		0	0	0
+firm	wide	band_both	literal		F096 F102	V23		0	0	0
+firm	wide	band_both	literal		F097 F098	V23		0	0	0
+firm	wide	band_both	literal		F097 F099	V23		0	0	0
+firm	wide	band_both	literal		F097 F100	V23		0	0	0
+firm	wide	band_both	literal		F097 F102	V23		0	0	0
+firm	wide	band_both	literal		F098 F099	V23		0	0	0
+firm	wide	band_both	literal		F098 F100	V23		0	0	0
+firm	wide	band_both	literal		F098 F102	V23		0	0	0
+firm	wide	band_both	literal		F099 F100	V23		0	0	0
+firm	wide	band_both	literal		F099 F102	V23		0	0	0
+firm	wide	band_both	literal		F100 F102	V23		0	0	0
+firm	wide	band_both	literal		F109 F112	V25		0	0	0
+firm	wide	band_both	literal		F116 F118	V27		0	0	0
+firm	wide	band_both	literal		F116 F119	V27		0	0	0
+firm	wide	band_both	literal		F118 F119	V27		0	0	0
+firm	wide	band_both	literal		F136 F137	V29		0	0	0
+firm	wide	band_both	literal		F136 F138	V29		0	0	0
+firm	wide	band_both	literal		F136 F139	V29		0	0	0
+firm	wide	band_both	literal		F137 F138	V29		0	0	0
+firm	wide	band_both	literal		F137 F139	V29		0	0	0
+firm	wide	band_both	literal		F138 F139	V29		0	0	0
+firm	wide	band_both	literal		F223 F224	V42		0	0	0
+firm	wide	band_both	literal		F234 F236	V44		0	0	0
+firm	wide	band_both	literal		F234 F237	V44		0	0	0
+firm	wide	band_both	literal		F234 F238	V44		0	0	0
+firm	wide	band_both	literal		F235 F236	V44		0	0	0
+firm	wide	band_both	literal		F235 F237	V44		0	0	0
+firm	wide	band_both	literal		F235 F238	V44		0	0	0
+firm	wide	band_both	literal		F236 F237	V44		0	0	0
+firm	wide	band_both	literal		F236 F238	V44		0	0	0
+firm	wide	band_both	literal		F237 F238	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F004 F005	V01		0	0	0
+firm	wide	band_both	fixed	G296 G64	F013 F015	V04		0	0	0
+firm	wide	band_both	fixed	G296 G64	F017 F018	V05		0	0	0
+firm	wide	band_both	fixed	G296 G64	F020 F021	V06		0	0	0
+firm	wide	band_both	fixed	G296 G64	F031 F032	V09		0	0	0
+firm	wide	band_both	fixed	G296 G64	F055 F057	V15		0	0	0
+firm	wide	band_both	fixed	G296 G64	F062 F064	V17		0	0	0
+firm	wide	band_both	fixed	G296 G64	F068 F070	V19		0	0	0
+firm	wide	band_both	fixed	G296 G64	F070 F076	V19		0	0	0
+firm	wide	band_both	fixed	G296 G64	F081 F083	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F081 F084	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F081 F085	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F081 F086	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F083 F084	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F083 F085	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F083 F086	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F084 F085	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F084 F086	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F085 F086	V20		0	0	0
+firm	wide	band_both	fixed	G296 G64	F089 F091	V21		0	0	0
+firm	wide	band_both	fixed	G296 G64	F089 F092	V21		0	0	0
+firm	wide	band_both	fixed	G296 G64	F091 F092	V21		0	0	0
+firm	wide	band_both	fixed	G296 G64	F095 F096	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F095 F097	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F095 F098	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F095 F099	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F095 F100	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F095 F102	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F096 F097	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F096 F098	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F096 F099	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F096 F100	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F096 F102	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F097 F098	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F097 F099	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F097 F100	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F097 F102	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F098 F099	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F098 F100	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F098 F102	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F099 F100	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F099 F102	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F100 F102	V23		0	0	0
+firm	wide	band_both	fixed	G296 G64	F109 F112	V25		0	0	0
+firm	wide	band_both	fixed	G296 G64	F116 F118	V27		0	0	0
+firm	wide	band_both	fixed	G296 G64	F116 F119	V27		0	0	0
+firm	wide	band_both	fixed	G296 G64	F118 F119	V27		0	0	0
+firm	wide	band_both	fixed	G296 G64	F136 F137	V29		0	0	0
+firm	wide	band_both	fixed	G296 G64	F136 F138	V29		0	0	0
+firm	wide	band_both	fixed	G296 G64	F136 F139	V29		0	0	0
+firm	wide	band_both	fixed	G296 G64	F137 F138	V29		0	0	0
+firm	wide	band_both	fixed	G296 G64	F137 F139	V29		0	0	0
+firm	wide	band_both	fixed	G296 G64	F138 F139	V29		0	0	0
+firm	wide	band_both	fixed	G296 G64	F223 F224	V42		0	0	0
+firm	wide	band_both	fixed	G296 G64	F234 F236	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F234 F237	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F234 F238	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F235 F236	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F235 F237	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F235 F238	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F236 F237	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F236 F238	V44		0	0	0
+firm	wide	band_both	fixed	G296 G64	F237 F238	V44		0	0	0
+firm	wide	plant	literal		F004	93		0	0	0
+firm	wide	plant	literal		F005	13	66 169	2	0	0
+firm	wide	plant	literal		F008	71		0	0	0
+firm	wide	plant	literal		F015	14		0	0	0
+firm	wide	plant	literal		F017	54		0	0	0
+firm	wide	plant	literal		F018	31		0	0	0
+firm	wide	plant	literal		F020	89		0	0	0
+firm	wide	plant	literal		F021	108		0	0	0
+firm	wide	plant	literal		F031	51		0	0	0
+firm	wide	plant	literal		F032	169		0	0	0
+firm	wide	plant	literal		F033	71		0	0	0
+firm	wide	plant	literal		F037	109		0	0	0
+firm	wide	plant	literal		F055	48		0	0	0
+firm	wide	plant	literal		F057	19		0	0	0
+firm	wide	plant	literal		F062	36		0	0	0
+firm	wide	plant	literal		F064	95		0	0	0
+firm	wide	plant	literal		F068	104		0	0	0
+firm	wide	plant	literal		F076	78		0	0	0
+firm	wide	plant	literal		F079	61		0	0	0
+firm	wide	plant	literal		F081	81		0	0	0
+firm	wide	plant	literal		F083	173	13	1	0	0
+firm	wide	plant	literal		F084	92		0	0	0
+firm	wide	plant	literal		F086	79		0	0	0
+firm	wide	plant	literal		F091	87		0	0	0
+firm	wide	plant	literal		F092	173		0	0	0
+firm	wide	plant	literal		F094	174		0	0	0
+firm	wide	plant	literal		F095	36		0	0	0
+firm	wide	plant	literal		F096	172		0	0	0
+firm	wide	plant	literal		F097	109	110	1	0	0
+firm	wide	plant	literal		F098	107		0	0	0
+firm	wide	plant	literal		F099	77		0	0	0
+firm	wide	plant	literal		F100	74		0	0	0
+firm	wide	plant	literal		F103	72		0	0	0
+firm	wide	plant	literal		F109	38		0	0	0
+firm	wide	plant	literal		F112	74		0	0	0
+firm	wide	plant	literal		F116	174		0	0	0
+firm	wide	plant	literal		F118	12		0	0	0
+firm	wide	plant	literal		F134	107		0	0	0
+firm	wide	plant	literal		F136	165		0	0	0
+firm	wide	plant	literal		F137	101	105	1	0	0
+firm	wide	plant	literal		F138	93		0	0	0
+firm	wide	plant	literal		F216	58		0	0	0
+firm	wide	plant	literal		F223	37		0	0	0
+firm	wide	plant	literal		F224	20		0	0	0
+firm	wide	plant	literal		F234	51	95 118 159	3	0	0
+firm	wide	plant	literal		F236	10		0	0	0
+firm	wide	plant	literal		F237	168		0	0	0
+firm	wide	plant	fixed	G296 G64	F004	93		0	0	0
+firm	wide	plant	fixed	G296 G64	F005	13		0	0	0
+firm	wide	plant	fixed	G296 G64	F008	71		0	0	0
+firm	wide	plant	fixed	G296 G64	F015	14		0	0	0
+firm	wide	plant	fixed	G296 G64	F017	54		0	0	0
+firm	wide	plant	fixed	G296 G64	F018	31		0	0	0
+firm	wide	plant	fixed	G296 G64	F020	89		0	0	0
+firm	wide	plant	fixed	G296 G64	F021	108		0	0	0
+firm	wide	plant	fixed	G296 G64	F031	51		0	0	0
+firm	wide	plant	fixed	G296 G64	F032	169		0	0	0
+firm	wide	plant	fixed	G296 G64	F033	71		0	0	0
+firm	wide	plant	fixed	G296 G64	F037	109		0	0	0
+firm	wide	plant	fixed	G296 G64	F055	48		0	0	0
+firm	wide	plant	fixed	G296 G64	F057	19		0	0	0
+firm	wide	plant	fixed	G296 G64	F062	36		0	0	0
+firm	wide	plant	fixed	G296 G64	F064	95		0	0	0
+firm	wide	plant	fixed	G296 G64	F068	104		0	0	0
+firm	wide	plant	fixed	G296 G64	F076	78		0	0	0
+firm	wide	plant	fixed	G296 G64	F079	61		0	0	0
+firm	wide	plant	fixed	G296 G64	F081	81		0	0	0
+firm	wide	plant	fixed	G296 G64	F083	173		0	0	0
+firm	wide	plant	fixed	G296 G64	F084	92		0	0	0
+firm	wide	plant	fixed	G296 G64	F086	79		0	0	0
+firm	wide	plant	fixed	G296 G64	F091	87		0	0	0
+firm	wide	plant	fixed	G296 G64	F092	173		0	0	0
+firm	wide	plant	fixed	G296 G64	F094	174		0	0	0
+firm	wide	plant	fixed	G296 G64	F095	36		0	0	0
+firm	wide	plant	fixed	G296 G64	F096	172		0	0	0
+firm	wide	plant	fixed	G296 G64	F097	109		0	0	0
+firm	wide	plant	fixed	G296 G64	F098	107		0	0	0
+firm	wide	plant	fixed	G296 G64	F099	77		0	0	0
+firm	wide	plant	fixed	G296 G64	F100	74		0	0	0
+firm	wide	plant	fixed	G296 G64	F103	72		0	0	0
+firm	wide	plant	fixed	G296 G64	F109	38		0	0	0
+firm	wide	plant	fixed	G296 G64	F112	74	79	1	0	0
+firm	wide	plant	fixed	G296 G64	F116	174		0	0	0
+firm	wide	plant	fixed	G296 G64	F118	12		0	0	0
+firm	wide	plant	fixed	G296 G64	F134	107		0	0	0
+firm	wide	plant	fixed	G296 G64	F136	165		0	0	0
+firm	wide	plant	fixed	G296 G64	F137	101		0	0	0
+firm	wide	plant	fixed	G296 G64	F138	93		0	0	0
+firm	wide	plant	fixed	G296 G64	F216	58		0	0	0
+firm	wide	plant	fixed	G296 G64	F223	37		0	0	0
+firm	wide	plant	fixed	G296 G64	F224	20		0	0	0
+firm	wide	plant	fixed	G296 G64	F234	51		0	0	0
+firm	wide	plant	fixed	G296 G64	F236	10		0	0	0
+firm	wide	plant	fixed	G296 G64	F237	168		0	0	0

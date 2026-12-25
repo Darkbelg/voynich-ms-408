@@ -1,0 +1,972 @@
+mode	sample	scan	opening	long_inside	long_end	short_inside	short_end
+exact	fit	183	G5 G296	19	1	15	0
+exact	fit	183	G87 G3 G296 G296	8	0	16	2
+exact	fit	183	G1 G87 G3 G296	4	0	6	0
+exact	fit	183	G87 G3 G296	3	1	6	0
+exact	fit	183	G2 G296	8	1	7	0
+exact	fit	183	G1 G87 G3 G296 G296	10	0	20	1
+exact	fit	183	G3 G296 G296 G296	1	0	2	0
+exact	fit	183	G3 G296 G296	2	0	1	0
+exact	fit	183	G54 G5 G296	2	0	1	0
+exact	fit	183	G54 G2 G296	1	0	1	0
+exact	fit	183	G3 G2	1	0	1	0
+exact	fit	183	G1 G87 G3 G2	1	0	1	0
+exact	fit	184	G1 G87 G3 G5	1	0	1	0
+exact	fit	184	G1 G87 G3 G296	1	0	1	1
+exact	fit	184	G5 G296	11	0	10	0
+exact	fit	184	G1 G87 G3 G296 G296	4	0	4	1
+exact	fit	184	G2 G296	6	0	8	0
+exact	fit	184	G87 G3 G296 G296	7	0	10	1
+exact	fit	184	G87 G3 G296	4	0	4	0
+exact	fit	184	G5 G296 G296	1	0	3	0
+exact	fit	184	G87 G54 G5 G296	1	1	2	1
+exact	fit	184	G1 G87 G3 G5 G296	1	0	1	0
+exact	fit	184	G87 G5 G296	1	0	1	0
+exact	fit	184	G87 G54 G296 G296 G296	1	0	1	0
+exact	fit	184	G54 G2 G296	5	1	1	0
+exact	fit	184	G54 G3 G296 G296	1	0	2	0
+exact	fit	184	G54 G5 G296	1	0	3	0
+exact	fit	184	G87 G7a G2 G296	1	0	1	0
+exact	fit	185	G2 G296	3	0	3	0
+exact	fit	185	G87 G3 G296 G296	1	0	1	0
+exact	fit	185	G5 G296 G296	1	0	2	0
+exact	fit	185	G1 G87 G3 G296 G296	2	0	1	0
+exact	fit	185	G2 G296 G87	2	0	1	0
+exact	fit	185	G1 G87 G3 G296	1	0	1	0
+exact	fit	187	G75 G3 G296 G296	1	0	1	0
+exact	fit	187	G87 G3 G296 G296	6	0	2	0
+exact	fit	187	G87 G3 G296	2	0	0	1
+exact	fit	187	G5 G296	0	1	1	0
+exact	fit	187	G1 G87 G3 G296 G296	2	0	1	0
+exact	fit	187	G2 G296	5	0	1	0
+exact	fit	187	G54 G3 G296 G296	2	0	1	1
+exact	fit	188	G2 G296	2	0	1	0
+exact	fit	188	G87 G7a G2 G296	2	0	1	0
+exact	fit	188	G87 G3 G2 G296	1	0	1	0
+exact	fit	188	G57 G8 G8	1	0	1	0
+exact	fit	189	G1 G87 G7a G2	1	0	1	0
+exact	fit	189	G54 G2 G296	3	1	1	0
+exact	fit	189	G87 G54 G2 G296	1	0	1	0
+exact	fit	189	G1 G87 G3a G296	3	0	0	1
+exact	fit	189	G1 G87 G2 G296	1	0	1	0
+exact	fit	189	G2 G296	1	0	1	0
+exact	fit	189	G1 G87 G3a G296 G296	3	0	1	0
+exact	fit	189	G87 G7a G2	1	0	1	0
+exact	fit	189	G5 G296 G296	1	0	1	0
+exact	fit	190	G87 G296 G296	1	0	1	0
+exact	fit	190	G63 G87	1	0	1	0
+exact	fit	190	G1 G87 G7a G2	2	0	1	0
+exact	fit	190	G87 G3 G296 G296	2	0	3	0
+exact	fit	190	G57 G63 G5 G296	1	0	1	0
+exact	fit	190	G1 G87 G3 G2	5	0	1	0
+exact	fit	190	G5 G296	4	0	2	0
+exact	fit	190	G87 G7a G2	1	1	1	0
+exact	fit	190	G54 G2 G296	1	0	1	0
+exact	fit	190	G2 G296	6	0	2	0
+exact	fit	190	G1 G87 G3 G5	2	0	1	0
+exact	fit	190	G1 G87 G3 G296 G296	2	0	4	0
+exact	fit	191	G1 G87 G3 G296 G296	4	0	2	0
+exact	fit	191	G87 G3 G2 G296	1	1	1	0
+exact	fit	191	G2 G296	6	0	9	2
+exact	fit	191	G87 G3 G296 G296	2	0	5	0
+exact	fit	191	G5 G296	2	0	4	0
+exact	fit	191	G57 G54	0	1	0	1
+exact	fit	191	G87 G7a G2 G296	1	0	1	0
+exact	fit	191	G75 G3 G2 G296	1	0	1	0
+exact	fit	192	G87 G7a G2 G296	1	0	2	0
+exact	fit	192	G87 G54 G3 G296 G296	2	0	2	0
+exact	fit	192	G1 G87 G3 G296 G296	3	0	6	1
+exact	fit	192	G1 G87 G3 G296	2	0	1	0
+exact	fit	192	G54 G3 G296	1	0	1	0
+exact	fit	192	G5 G296	3	1	2	0
+exact	fit	192	G1 G87 G3 G2 G296	1	0	3	0
+exact	fit	192	G2 G296	3	0	5	0
+exact	fit	192	G54 G2 G296 G296	1	0	1	0
+exact	fit	192	G54 G3 G296 G296	1	0	2	0
+exact	fit	193	G87 G3 G2 G296	1	0	3	0
+exact	fit	193	G87 G3 G296 G296	7	0	10	0
+exact	fit	193	G1 G87 G3 G296	15	0	9	0
+exact	fit	193	G1 G87 G3 G296 G296	5	0	7	0
+exact	fit	193	G87 G3 G296	19	2	2	0
+exact	fit	193	G2 G296	13	1	6	1
+exact	fit	193	G3 G296	3	0	1	0
+exact	fit	193	G75 G3 G296 G296	2	0	1	0
+exact	fit	193	G2 G296 G296	2	0	2	1
+exact	fit	193	G3 G296 G296	3	1	2	0
+exact	fit	193	G87 G7a G2 G296	1	0	1	0
+exact	fit	193	G54 G3 G296 G296	1	0	1	0
+exact	fit	194	G5 G296	10	0	3	0
+exact	fit	194	G1 G87 G3 G296 G296	18	1	18	0
+exact	fit	194	G87 G3 G296 G296	9	1	11	0
+exact	fit	194	G2 G296	6	1	9	0
+exact	fit	194	G54 G2 G296	5	1	1	0
+exact	fit	194	G87 G3 G296	6	0	3	0
+exact	fit	194	G54 G3 G296 G296	4	1	2	0
+exact	fit	194	G2 G296 G296	1	0	4	0
+exact	fit	194	G1 G87 G3 G296	4	0	6	0
+exact	fit	194	G87 G54 G3 G296 G296 G296	1	0	1	0
+exact	fit	194	G2 G296 G4 G296	1	0	2	0
+exact	fit	194	G54 G3 G296 G296 G296	1	0	1	0
+exact	check	195	G5 G296	3	0	4	0
+exact	check	195	G2 G296	13	2	8	0
+exact	check	195	G1 G87 G3 G296 G296	16	0	18	0
+exact	check	195	G3 G296 G296	8	1	7	0
+exact	check	195	G1 G87 G3 G2 G296	1	0	1	0
+exact	check	195	G87 G3 G296 G296	7	0	13	0
+exact	check	195	G54 G2 G296	6	1	3	0
+exact	check	195	G87 G3 G296	3	0	2	0
+exact	check	195	G1 G87 G3 G296	2	0	0	1
+exact	check	195	G54 G3 G296 G296	10	0	8	0
+exact	check	195	G5 G296 G296	4	0	2	0
+exact	check	195	G54 G5 G296	2	0	1	0
+exact	check	195	G3 G296	1	0	2	0
+exact	check	195	G1 G87 G2 G296	1	0	1	0
+exact	check	195	G2 G296 G4	1	0	0	1
+exact	check	195	G54 G3 G296 G2 G296	1	0	1	0
+exact	check	195	G54 G3 G296 G296 G296	2	0	2	0
+exact	check	195	G1 G87 G3 G296 G2	1	0	1	1
+exact	check	195	G54 G3 G296	2	1	1	0
+exact	check	195	G1 G87 G7a G2 G296	1	0	1	0
+exact	check	196	G3 G296 G296	5	0	1	0
+exact	check	196	G1 G87 G3 G296	2	0	2	0
+exact	check	196	G2 G296	16	0	14	0
+exact	check	196	G1 G87 G3 G296 G296	3	0	9	0
+exact	check	196	G5 G296	7	0	7	0
+exact	check	196	G87 G3 G296 G296	4	0	4	0
+exact	check	196	G296 G296 G296	1	0	1	0
+exact	check	196	G54 G3 G296 G296	1	0	7	0
+exact	check	196	G54 G2 G296 G296	1	0	1	0
+exact	check	196	G2 G4 G296	1	0	3	0
+exact	check	196	G87 G3 G296 G296 G296	1	0	1	0
+exact	check	196	G2 G296 G296	1	0	1	0
+exact	check	196	G1 G87 G7a G2 G296	1	0	1	0
+exact	check	196	G87 G7a G2 G296	1	0	1	0
+exact	check	197	G87 G3 G296 G296	7	2	9	1
+exact	check	197	G1 G87 G3 G296 G296	4	0	8	0
+exact	check	197	G3 G296 G296	4	0	1	0
+exact	check	197	G2 G296	6	0	3	0
+exact	check	197	G1 G87 G3 G2	1	0	2	1
+exact	check	197	G87 G3 G296	7	0	1	0
+exact	check	197	G1 G87 G3 G296	4	0	3	0
+exact	check	197	G87 G3 G2 G296	1	0	1	0
+exact	check	197	G87 G4	1	0	1	0
+exact	check	197	G3 G296	1	0	2	0
+exact	check	198	G87 G3 G296 G296 G296	2	0	2	0
+exact	check	198	G1 G87 G3 G296 G296 G64	1	0	9	0
+exact	check	198	G1 G87 G3 G296 G296	9	0	4	0
+exact	check	198	G87 G3 G2 G296	4	0	1	0
+exact	check	198	G5 G296 G296	2	0	4	0
+exact	check	198	G1 G87 G3 G296	1	2	2	0
+exact	check	198	G87 G3 G296 G296	4	0	3	0
+exact	check	198	G2 G296	8	0	1	0
+exact	check	198	G2 G296 G296	2	1	1	0
+exact	check	198	G1 G87 G296 G296	1	0	2	0
+exact	check	198	G5 G296	3	0	1	0
+exact	check	198	G75 G3 G296 G296	1	0	1	0
+exact	check	199	G1 G87 G3 G2 G296	2	0	2	0
+exact	check	199	G2 G296	5	1	1	0
+exact	check	199	G87 G3 G296 G296	1	1	1	0
+exact	check	199	G1 G87 G3 G296 G296	2	0	2	0
+exact	check	199	G54 G3 G2 G296	4	0	3	0
+exact	check	199	G5 G296	2	0	1	0
+exact	check	199	G87 G3 G2	2	1	1	0
+exact	check	199	G87 G7a G2 G296	1	0	1	0
+exact	check	200	G87 G3 G296 G296	4	0	5	0
+exact	check	200	G87 G3 G296	2	0	2	0
+exact	check	200	G1 G87 G3 G296 G296	4	0	2	0
+exact	check	200	G87 G54 G3 G296 G296	0	1	2	0
+exact	check	200	G87 G54 G2 G296	2	0	1	0
+exact	check	200	G5 G296 G296	1	0	1	0
+exact	check	200	G54 G3 G296 G296	1	0	2	0
+exact	check	200	G2 G4 G296	1	0	1	0
+exact	check	200	G87 G3 G296 G296 G296	1	0	1	0
+exact	check	201	G2 G296	5	1	2	0
+exact	check	201	G1 G87 G296 G296	2	0	1	0
+exact	check	201	G7a G2 G296	1	0	1	0
+exact	check	201	G2 G296 G296	1	0	2	0
+exact	check	201	G87 G3a G296 G296	1	0	1	0
+exact	pilot	202	G1 G87 G3 G2 G296	4	0	1	0
+exact	pilot	202	G2 G296 G296	1	0	2	0
+exact	pilot	202	G1 G87 G3 G296	1	0	1	0
+exact	pilot	202	G5 G296 G296	2	0	1	0
+exact	pilot	202	G2 G296	2	1	1	0
+exact	pilot	202	G2 G4	0	1	2	0
+exact	pilot	202	G1 G87 G7a G2 G296	1	0	1	0
+exact	pilot	203	G1 G87 G3 G296 G296	4	0	1	0
+exact	pilot	203	G2 G296	10	1	3	1
+exact	pilot	203	G75 G2 G296 G296	1	0	1	0
+exact	pilot	203	G1 G87 G3 G2 G296	10	0	2	0
+exact	pilot	203	G1 G87 G3 G2	1	0	4	0
+exact	pilot	203	G5 G296	1	0	2	1
+exact	pilot	203	G1 G87 G3 G296 G296 G296	1	0	1	0
+exact	pilot	203	G2 G296 G87	3	1	1	0
+exact	pilot	203	G2 G296 G296	3	0	7	1
+exact	pilot	203	G87 G3 G2	1	0	1	0
+exact	pilot	203	G5 G296 G296	1	0	2	0
+exact	check	204	G1 G87 G3 G296 G296	3	0	5	0
+exact	check	204	G2 G4 G296	1	0	1	0
+exact	check	204	G54 G3 G2 G296	3	1	2	0
+exact	check	204	G1 G87 G3 G2	1	0	2	1
+exact	check	204	G54 G2 G296	1	2	1	0
+exact	check	204	G2 G296	3	1	1	0
+exact	check	204	G1 G87 G3 G2 G296	1	1	1	0
+exact	check	204	G5 G296 G296	2	0	2	0
+exact	check	204	G54 G3 G296 G296	0	1	2	0
+exact	check	204	G1 G87 G3 G296	1	0	1	0
+exact	check	204	G2 G64	1	0	1	1
+exact	check	205	G5 G296	5	0	1	0
+exact	check	205	G2 G296	9	1	3	0
+exact	check	205	G87 G3 G296 G296	3	0	3	1
+exact	check	205	G1 G87 G3 G2	3	0	3	0
+exact	check	205	G87 G3 G2	1	0	3	0
+exact	check	205	G54 G2 G296	2	1	1	0
+exact	check	205	G87 G3 G296	5	0	4	0
+exact	check	205	G1 G87 G3 G296 G296	5	0	4	0
+exact	check	205	G5 G296 G296	3	0	1	0
+exact	check	205	G3 G296	1	0	1	0
+exact	check	205	G1 G87 G3 G296	1	0	2	0
+exact	check	205	G2 G4	1	0	2	0
+inner	fit	183	G5 G296	19	0	15	0
+inner	fit	183	G87 G3 G296 G296	7	0	14	0
+inner	fit	183	G1 G87 G3 G296	3	0	6	0
+inner	fit	183	G87 G3 G296	3	0	6	0
+inner	fit	183	G2 G296	8	0	7	0
+inner	fit	183	G1 G87 G3 G296 G296	9	0	18	0
+inner	fit	183	G3 G296 G296 G296	1	0	2	0
+inner	fit	183	G3 G296 G296	2	0	1	0
+inner	fit	183	G54 G5 G296	2	0	1	0
+inner	fit	183	G54 G2 G296	1	0	1	0
+inner	fit	183	G3 G2	1	0	1	0
+inner	fit	183	G1 G87 G3 G2	1	0	1	0
+inner	fit	184	G1 G87 G3 G5	1	0	1	0
+inner	fit	184	G1 G87 G3 G296	1	0	1	0
+inner	fit	184	G5 G296	11	0	10	0
+inner	fit	184	G1 G87 G3 G296 G296	2	0	4	0
+inner	fit	184	G2 G296	6	0	8	0
+inner	fit	184	G87 G3 G296 G296	7	0	8	0
+inner	fit	184	G87 G3 G296	4	0	4	0
+inner	fit	184	G5 G296 G296	1	0	3	0
+inner	fit	184	G1 G87 G3 G5 G296	1	0	1	0
+inner	fit	184	G87 G5 G296	1	0	1	0
+inner	fit	184	G87 G54 G296 G296 G296	1	0	1	0
+inner	fit	184	G54 G2 G296	5	0	1	0
+inner	fit	184	G54 G3 G296 G296	1	0	2	0
+inner	fit	184	G54 G5 G296	1	0	3	0
+inner	fit	184	G87 G7a G2 G296	1	0	1	0
+inner	fit	185	G2 G296	3	0	3	0
+inner	fit	185	G87 G3 G296 G296	1	0	1	0
+inner	fit	185	G5 G296 G296	1	0	2	0
+inner	fit	185	G2 G296 G87	2	0	1	0
+inner	fit	185	G1 G87 G3 G296	1	0	1	0
+inner	fit	187	G75 G3 G296 G296	1	0	1	0
+inner	fit	187	G87 G3 G296 G296	6	0	2	0
+inner	fit	187	G1 G87 G3 G296 G296	2	0	1	0
+inner	fit	187	G2 G296	5	0	1	0
+inner	fit	187	G54 G3 G296 G296	1	0	1	0
+inner	fit	188	G2 G296	2	0	1	0
+inner	fit	188	G87 G7a G2 G296	2	0	1	0
+inner	fit	188	G87 G3 G2 G296	1	0	1	0
+inner	fit	188	G57 G8 G8	1	0	1	0
+inner	fit	189	G1 G87 G7a G2	1	0	1	0
+inner	fit	189	G54 G2 G296	3	0	1	0
+inner	fit	189	G87 G54 G2 G296	1	0	1	0
+inner	fit	189	G1 G87 G2 G296	1	0	1	0
+inner	fit	189	G2 G296	1	0	1	0
+inner	fit	189	G1 G87 G3a G296 G296	3	0	1	0
+inner	fit	189	G87 G7a G2	1	0	1	0
+inner	fit	189	G5 G296 G296	1	0	1	0
+inner	fit	190	G87 G296 G296	1	0	1	0
+inner	fit	190	G1 G87 G7a G2	2	0	1	0
+inner	fit	190	G87 G3 G296 G296	2	0	3	0
+inner	fit	190	G57 G63 G5 G296	1	0	1	0
+inner	fit	190	G1 G87 G3 G2	5	0	1	0
+inner	fit	190	G5 G296	4	0	2	0
+inner	fit	190	G87 G7a G2	1	0	1	0
+inner	fit	190	G54 G2 G296	1	0	1	0
+inner	fit	190	G2 G296	6	0	2	0
+inner	fit	190	G1 G87 G3 G5	2	0	1	0
+inner	fit	190	G1 G87 G3 G296 G296	2	0	4	0
+inner	fit	191	G1 G87 G3 G296 G296	4	0	2	0
+inner	fit	191	G87 G3 G2 G296	1	0	1	0
+inner	fit	191	G2 G296	6	0	9	0
+inner	fit	191	G87 G3 G296 G296	2	0	5	0
+inner	fit	191	G5 G296	2	0	4	0
+inner	fit	191	G87 G7a G2 G296	1	0	1	0
+inner	fit	191	G75 G3 G2 G296	1	0	1	0
+inner	fit	192	G87 G7a G2 G296	1	0	2	0
+inner	fit	192	G87 G54 G3 G296 G296	2	0	2	0
+inner	fit	192	G1 G87 G3 G296 G296	3	0	5	0
+inner	fit	192	G1 G87 G3 G296	2	0	1	0
+inner	fit	192	G54 G3 G296	1	0	1	0
+inner	fit	192	G5 G296	3	0	2	0
+inner	fit	192	G1 G87 G3 G2 G296	1	0	3	0
+inner	fit	192	G2 G296	3	0	5	0
+inner	fit	192	G54 G2 G296 G296	1	0	1	0
+inner	fit	192	G54 G3 G296 G296	1	0	2	0
+inner	fit	193	G87 G3 G2 G296	1	0	2	0
+inner	fit	193	G87 G3 G296 G296	6	0	9	0
+inner	fit	193	G1 G87 G3 G296	15	0	9	0
+inner	fit	193	G1 G87 G3 G296 G296	5	0	7	0
+inner	fit	193	G87 G3 G296	19	0	2	0
+inner	fit	193	G2 G296	13	0	6	0
+inner	fit	193	G3 G296	3	0	1	0
+inner	fit	193	G2 G296 G296	2	0	2	0
+inner	fit	193	G3 G296 G296	3	0	2	0
+inner	fit	193	G87 G7a G2 G296	1	0	1	0
+inner	fit	193	G54 G3 G296 G296	1	0	1	0
+inner	fit	194	G5 G296	10	0	3	0
+inner	fit	194	G1 G87 G3 G296 G296	18	0	16	0
+inner	fit	194	G87 G3 G296 G296	9	0	9	0
+inner	fit	194	G2 G296	6	0	9	0
+inner	fit	194	G54 G2 G296	5	0	1	0
+inner	fit	194	G87 G3 G296	6	0	3	0
+inner	fit	194	G54 G3 G296 G296	4	0	2	0
+inner	fit	194	G2 G296 G296	1	0	4	0
+inner	fit	194	G1 G87 G3 G296	4	0	6	0
+inner	fit	194	G87 G54 G3 G296 G296 G296	1	0	1	0
+inner	fit	194	G2 G296 G4 G296	1	0	2	0
+inner	fit	194	G54 G3 G296 G296 G296	1	0	1	0
+inner	check	195	G5 G296	3	0	4	0
+inner	check	195	G2 G296	13	0	8	0
+inner	check	195	G1 G87 G3 G296 G296	16	0	17	0
+inner	check	195	G3 G296 G296	8	0	7	0
+inner	check	195	G1 G87 G3 G2 G296	1	0	1	0
+inner	check	195	G87 G3 G296 G296	6	0	12	0
+inner	check	195	G54 G2 G296	6	0	3	0
+inner	check	195	G87 G3 G296	3	0	2	0
+inner	check	195	G54 G3 G296 G296	10	0	8	0
+inner	check	195	G5 G296 G296	3	0	2	0
+inner	check	195	G54 G5 G296	2	0	1	0
+inner	check	195	G3 G296	1	0	2	0
+inner	check	195	G1 G87 G2 G296	1	0	1	0
+inner	check	195	G54 G3 G296 G2 G296	1	0	1	0
+inner	check	195	G54 G3 G296 G296 G296	2	0	2	0
+inner	check	195	G54 G3 G296	2	0	1	0
+inner	check	195	G1 G87 G7a G2 G296	1	0	1	0
+inner	check	195	G1 G87 G3 G296 G2	1	0	1	0
+inner	check	196	G3 G296 G296	5	0	1	0
+inner	check	196	G1 G87 G3 G296	2	0	2	0
+inner	check	196	G2 G296	16	0	14	0
+inner	check	196	G1 G87 G3 G296 G296	3	0	9	0
+inner	check	196	G5 G296	7	0	7	0
+inner	check	196	G87 G3 G296 G296	4	0	3	0
+inner	check	196	G296 G296 G296	1	0	1	0
+inner	check	196	G54 G3 G296 G296	1	0	7	0
+inner	check	196	G54 G2 G296 G296	1	0	1	0
+inner	check	196	G2 G4 G296	1	0	3	0
+inner	check	196	G87 G3 G296 G296 G296	1	0	1	0
+inner	check	196	G2 G296 G296	1	0	1	0
+inner	check	196	G1 G87 G7a G2 G296	1	0	1	0
+inner	check	196	G87 G7a G2 G296	1	0	1	0
+inner	check	197	G87 G3 G296 G296	7	0	9	0
+inner	check	197	G1 G87 G3 G296 G296	4	0	8	0
+inner	check	197	G3 G296 G296	4	0	1	0
+inner	check	197	G2 G296	6	0	3	0
+inner	check	197	G1 G87 G3 G2	1	0	2	0
+inner	check	197	G87 G3 G296	7	0	1	0
+inner	check	197	G1 G87 G3 G296	4	0	3	0
+inner	check	197	G87 G3 G2 G296	1	0	1	0
+inner	check	197	G87 G4	1	0	1	0
+inner	check	197	G3 G296	1	0	2	0
+inner	check	198	G87 G3 G296 G296 G296	2	0	2	0
+inner	check	198	G1 G87 G3 G296 G296 G64	1	0	9	0
+inner	check	198	G1 G87 G3 G296 G296	9	0	4	0
+inner	check	198	G87 G3 G2 G296	4	0	1	0
+inner	check	198	G5 G296 G296	2	0	3	0
+inner	check	198	G1 G87 G3 G296	1	0	2	0
+inner	check	198	G87 G3 G296 G296	4	0	3	0
+inner	check	198	G2 G296	8	0	1	0
+inner	check	198	G2 G296 G296	2	0	1	0
+inner	check	198	G1 G87 G296 G296	1	0	2	0
+inner	check	198	G75 G3 G296 G296	1	0	1	0
+inner	check	199	G1 G87 G3 G2 G296	2	0	2	0
+inner	check	199	G2 G296	5	0	1	0
+inner	check	199	G87 G3 G296 G296	1	0	1	0
+inner	check	199	G1 G87 G3 G296 G296	2	0	2	0
+inner	check	199	G54 G3 G2 G296	4	0	3	0
+inner	check	199	G5 G296	2	0	1	0
+inner	check	199	G87 G3 G2	2	0	1	0
+inner	check	199	G87 G7a G2 G296	1	0	1	0
+inner	check	200	G87 G3 G296 G296	4	0	5	0
+inner	check	200	G87 G3 G296	2	0	2	0
+inner	check	200	G1 G87 G3 G296 G296	4	0	2	0
+inner	check	200	G87 G54 G2 G296	2	0	1	0
+inner	check	200	G5 G296 G296	1	0	1	0
+inner	check	200	G54 G3 G296 G296	1	0	2	0
+inner	check	200	G2 G4 G296	1	0	1	0
+inner	check	200	G87 G3 G296 G296 G296	1	0	1	0
+inner	check	201	G2 G296	5	0	2	0
+inner	check	201	G2 G296 G296	1	0	2	0
+inner	check	201	G87 G3a G296 G296	1	0	1	0
+inner	pilot	202	G1 G87 G3 G2 G296	4	0	1	0
+inner	pilot	202	G2 G296 G296	1	0	2	0
+inner	pilot	202	G1 G87 G3 G296	1	0	1	0
+inner	pilot	202	G5 G296 G296	1	0	1	0
+inner	pilot	202	G1 G87 G7a G2 G296	1	0	1	0
+inner	pilot	202	G2 G296	2	0	1	0
+inner	pilot	203	G1 G87 G3 G296 G296	4	0	1	0
+inner	pilot	203	G2 G296	10	0	3	0
+inner	pilot	203	G1 G87 G3 G2 G296	10	0	2	0
+inner	pilot	203	G1 G87 G3 G2	1	0	4	0
+inner	pilot	203	G5 G296	1	0	2	0
+inner	pilot	203	G1 G87 G3 G296 G296 G296	1	0	1	0
+inner	pilot	203	G2 G296 G296	3	0	7	0
+inner	pilot	203	G87 G3 G2	1	0	1	0
+inner	pilot	203	G2 G296 G87	3	0	1	0
+inner	pilot	203	G5 G296 G296	1	0	2	0
+inner	check	204	G1 G87 G3 G296 G296	3	0	5	0
+inner	check	204	G2 G4 G296	1	0	1	0
+inner	check	204	G54 G3 G2 G296	3	0	2	0
+inner	check	204	G1 G87 G3 G2	1	0	2	0
+inner	check	204	G54 G2 G296	1	0	1	0
+inner	check	204	G1 G87 G3 G2 G296	1	0	1	0
+inner	check	204	G5 G296 G296	2	0	2	0
+inner	check	204	G1 G87 G3 G296	1	0	1	0
+inner	check	204	G2 G296	3	0	1	0
+inner	check	204	G2 G64	1	0	1	0
+inner	check	205	G5 G296	5	0	1	0
+inner	check	205	G2 G296	9	0	3	0
+inner	check	205	G87 G3 G296 G296	3	0	3	0
+inner	check	205	G1 G87 G3 G2	3	0	2	0
+inner	check	205	G87 G3 G2	1	0	3	0
+inner	check	205	G54 G2 G296	2	0	1	0
+inner	check	205	G87 G3 G296	5	0	4	0
+inner	check	205	G1 G87 G3 G296 G296	5	0	4	0
+inner	check	205	G5 G296 G296	3	0	1	0
+inner	check	205	G3 G296	1	0	1	0
+inner	check	205	G2 G4	1	0	2	0
+firm	fit	183	G87 G3 G296 G296	5	0	8	1
+firm	fit	183	G87 G3 G296	1	1	2	0
+firm	fit	183	G5 G296	4	0	6	0
+firm	fit	183	G2 G296	2	0	1	0
+firm	fit	183	G1 G87 G3 G296 G296	7	0	10	0
+firm	fit	183	G1 G87 G3 G2	1	0	1	0
+firm	fit	184	G1 G87 G3 G296	1	0	1	1
+firm	fit	184	G1 G87 G3 G296 G296	3	0	3	1
+firm	fit	184	G5 G296	10	0	4	0
+firm	fit	184	G2 G296	4	0	7	0
+firm	fit	184	G87 G3 G296 G296	5	0	9	1
+firm	fit	184	G87 G3 G296	1	0	3	0
+firm	fit	184	G87 G54 G5 G296	1	0	1	1
+firm	fit	184	G1 G87 G3 G5 G296	1	0	1	0
+firm	fit	184	G87 G54 G296 G296 G296	1	0	1	0
+firm	fit	184	G54 G2 G296	3	1	1	0
+firm	fit	184	G54 G5 G296	1	0	1	0
+firm	fit	185	G2 G296	2	0	3	0
+firm	fit	185	G5 G296 G296	1	0	2	0
+firm	fit	185	G1 G87 G3 G296 G296	1	0	1	0
+firm	fit	185	G2 G296 G87	2	0	1	0
+firm	fit	185	G1 G87 G3 G296	1	0	1	0
+firm	fit	188	G2 G296	1	0	1	0
+firm	fit	188	G87 G7a G2 G296	2	0	1	0
+firm	fit	188	G87 G3 G2 G296	1	0	1	0
+firm	fit	188	G57 G8 G8	1	0	1	0
+firm	fit	189	G1 G87 G7a G2	1	0	1	0
+firm	fit	189	G54 G2 G296	3	1	1	0
+firm	fit	189	G87 G54 G2 G296	1	0	1	0
+firm	fit	189	G1 G87 G3a G296	3	0	0	1
+firm	fit	189	G1 G87 G2 G296	1	0	1	0
+firm	fit	189	G2 G296	1	0	1	0
+firm	fit	189	G1 G87 G3a G296 G296	3	0	1	0
+firm	fit	189	G87 G7a G2	1	0	1	0
+firm	fit	189	G5 G296 G296	1	0	1	0
+firm	fit	190	G87 G296 G296	1	0	1	0
+firm	fit	190	G63 G87	1	0	1	0
+firm	fit	190	G1 G87 G7a G2	2	0	1	0
+firm	fit	190	G87 G3 G296 G296	2	0	3	0
+firm	fit	190	G57 G63 G5 G296	1	0	1	0
+firm	fit	190	G1 G87 G3 G2	5	0	1	0
+firm	fit	190	G5 G296	4	0	2	0
+firm	fit	190	G87 G7a G2	1	1	1	0
+firm	fit	190	G54 G2 G296	1	0	1	0
+firm	fit	190	G2 G296	6	0	2	0
+firm	fit	190	G1 G87 G3 G5	2	0	1	0
+firm	fit	190	G1 G87 G3 G296 G296	2	0	4	0
+firm	fit	191	G1 G87 G3 G296 G296	4	0	2	0
+firm	fit	191	G87 G3 G2 G296	1	1	1	0
+firm	fit	191	G2 G296	6	0	9	2
+firm	fit	191	G87 G3 G296 G296	2	0	5	0
+firm	fit	191	G5 G296	2	0	4	0
+firm	fit	191	G57 G54	0	1	0	1
+firm	fit	191	G87 G7a G2 G296	1	0	1	0
+firm	fit	191	G75 G3 G2 G296	1	0	1	0
+firm	fit	193	G2 G296	2	0	1	0
+firm	fit	194	G87 G3 G296 G296	1	0	1	0
+firm	fit	194	G1 G87 G3 G296 G296	1	0	1	0
+firm	check	195	G1 G87 G7a G2 G296	1	0	1	0
+firm	check	195	G54 G3 G296 G296 G296	1	0	1	0
+firm	check	195	G87 G3 G296 G296	1	0	3	0
+firm	check	195	G1 G87 G3 G296 G296	1	0	1	0
+firm	check	196	G2 G296	1	0	1	0
+firm	check	197	G87 G3 G296 G296	7	1	2	0
+firm	check	197	G3 G296 G296	1	0	1	0
+firm	check	197	G1 G87 G3 G296 G296	2	0	3	0
+firm	check	197	G2 G296	3	0	1	0
+firm	check	198	G87 G3 G296 G296	1	0	2	0
+firm	check	198	G87 G3 G2 G296	2	0	1	0
+firm	check	198	G1 G87 G3 G296 G296 G64	1	0	4	0
+firm	check	198	G5 G296 G296	1	0	1	0
+firm	check	198	G2 G296 G296	2	1	1	0
+firm	check	198	G75 G3 G296 G296	1	0	1	0
+firm	check	199	G1 G87 G3 G296 G296	2	0	2	0
+firm	check	199	G54 G3 G2 G296	1	0	2	0
+firm	check	199	G87 G7a G2 G296	1	0	1	0
+firm	pilot	203	G2 G296	3	1	1	0
+firm	pilot	203	G1 G87 G3 G2 G296	4	0	1	0
+firm	check	205	G87 G3 G2	1	0	2	0
+firm	check	205	G2 G296	5	0	2	0
+firm	check	205	G87 G3 G296	2	0	2	0
+firm	check	205	G87 G3 G296 G296	2	0	0	1
+firm	check	205	G1 G87 G3 G296 G296	3	0	2	0
+firm	check	205	G1 G87 G3 G2	1	0	2	0
+pooled	fit	183	G5 G296	19	1	15	0
+pooled	fit	183	G87 G3 G296 G296	8	0	16	2
+pooled	fit	183	G1 G87 G3 G296	4	0	6	0
+pooled	fit	183	G87 G3 G296	3	1	6	0
+pooled	fit	183	G2 G296	8	1	7	0
+pooled	fit	183	G1 G87 G3 G296 G296	10	0	20	1
+pooled	fit	183	G3 G296 G296 G296	1	0	2	0
+pooled	fit	183	G3 G296 G296	2	0	1	0
+pooled	fit	183	G54 G5 G296	2	0	1	0
+pooled	fit	183	G54 G2 G296	1	0	1	0
+pooled	fit	183	G3 G2	1	0	1	0
+pooled	fit	183	G1 G87 G3 G2	1	0	1	0
+pooled	fit	184	G1 G87 G3 G5	1	0	1	0
+pooled	fit	184	G1 G87 G3 G296	1	0	1	1
+pooled	fit	184	G5 G296	11	0	10	0
+pooled	fit	184	G1 G87 G3 G296 G296	4	0	4	1
+pooled	fit	184	G2 G296	6	0	8	0
+pooled	fit	184	G87 G3 G296 G296	7	0	10	1
+pooled	fit	184	G87 G3 G296	4	0	4	0
+pooled	fit	184	G5 G296 G296	1	0	3	0
+pooled	fit	184	G87 G54 G5 G296	1	1	2	1
+pooled	fit	184	G1 G87 G3 G5 G296	1	0	1	0
+pooled	fit	184	G87 G5 G296	1	0	1	0
+pooled	fit	184	G87 G54 G296 G296 G296	1	0	1	0
+pooled	fit	184	G54 G2 G296	5	1	1	0
+pooled	fit	184	G54 G3 G296 G296	1	0	2	0
+pooled	fit	184	G54 G5 G296	1	0	3	0
+pooled	fit	184	G87 G7 G2 G296	1	0	1	0
+pooled	fit	185	G2 G296	3	0	3	0
+pooled	fit	185	G87 G3 G296 G296	1	0	1	0
+pooled	fit	185	G5 G296 G296	1	0	2	0
+pooled	fit	185	G1 G87 G3 G296 G296	2	0	1	0
+pooled	fit	185	G2 G296 G87	2	0	1	0
+pooled	fit	185	G1 G87 G3 G296	1	0	1	0
+pooled	fit	187	G75 G3 G296 G296	1	0	1	0
+pooled	fit	187	G87 G3 G296 G296	6	0	2	0
+pooled	fit	187	G87 G3 G296	2	0	0	1
+pooled	fit	187	G5 G296	0	1	1	0
+pooled	fit	187	G1 G87 G3 G296 G296	3	0	1	0
+pooled	fit	187	G2 G296	5	0	1	0
+pooled	fit	187	G54 G3 G296 G296	2	0	1	1
+pooled	fit	188	G2 G296	2	0	1	0
+pooled	fit	188	G87 G7 G2 G296	2	0	1	0
+pooled	fit	188	G87 G3 G2 G296	1	0	1	0
+pooled	fit	188	G57 G8 G8	1	0	1	0
+pooled	fit	189	G1 G87 G7 G2	1	0	1	0
+pooled	fit	189	G54 G2 G296	3	1	1	0
+pooled	fit	189	G87 G54 G2 G296	1	0	1	0
+pooled	fit	189	G1 G87 G3 G296	4	0	0	1
+pooled	fit	189	G87 G3 G296 G296	2	0	2	0
+pooled	fit	189	G1 G87 G2 G296	1	0	1	0
+pooled	fit	189	G87 G54 G3 G296 G296	1	0	1	0
+pooled	fit	189	G87 G3 G296 G296 G296	1	0	1	0
+pooled	fit	189	G2 G296	1	0	1	0
+pooled	fit	189	G1 G87 G3 G296 G296	3	0	1	0
+pooled	fit	189	G54 G3 G5 G296	1	0	1	0
+pooled	fit	189	G87 G7 G2	1	0	1	0
+pooled	fit	189	G5 G296 G296	1	0	1	0
+pooled	fit	190	G87 G296 G296	1	0	1	0
+pooled	fit	190	G63 G87	1	0	1	0
+pooled	fit	190	G1 G87 G7 G2	2	0	1	0
+pooled	fit	190	G87 G3 G296 G296	2	0	3	0
+pooled	fit	190	G57 G63 G5 G296	1	0	1	0
+pooled	fit	190	G1 G87 G3 G2	5	0	1	0
+pooled	fit	190	G5 G296	4	0	2	0
+pooled	fit	190	G87 G7 G2	1	1	1	0
+pooled	fit	190	G54 G2 G296	1	0	1	0
+pooled	fit	190	G2 G296	6	0	2	0
+pooled	fit	190	G1 G87 G3 G5	2	0	1	0
+pooled	fit	190	G1 G87 G3 G296 G296	2	0	4	0
+pooled	fit	191	G1 G87 G3 G296 G296	4	0	2	0
+pooled	fit	191	G87 G3 G2 G296	1	1	1	0
+pooled	fit	191	G2 G296	6	0	9	2
+pooled	fit	191	G87 G3 G296 G296	2	0	5	0
+pooled	fit	191	G5 G296	2	0	4	0
+pooled	fit	191	G57 G54	0	1	0	1
+pooled	fit	191	G87 G7 G2 G296	1	0	1	0
+pooled	fit	191	G75 G3 G2 G296	1	0	1	0
+pooled	fit	192	G87 G7 G2 G296	1	0	2	0
+pooled	fit	192	G87 G54 G3 G296 G296	2	0	2	0
+pooled	fit	192	G1 G87 G3 G296 G296	3	0	6	1
+pooled	fit	192	G1 G87 G3 G296	2	0	1	0
+pooled	fit	192	G54 G3 G296	1	0	1	0
+pooled	fit	192	G5 G296	3	1	2	0
+pooled	fit	192	G1 G87 G3 G2 G296	1	0	3	0
+pooled	fit	192	G2 G296	3	0	5	0
+pooled	fit	192	G54 G2 G296 G296	1	0	1	0
+pooled	fit	192	G54 G3 G296 G296	1	0	2	0
+pooled	fit	193	G87 G3 G2 G296	1	0	3	0
+pooled	fit	193	G87 G3 G296 G296	7	0	10	0
+pooled	fit	193	G1 G87 G3 G296	21	0	9	0
+pooled	fit	193	G1 G87 G3 G296 G296	7	0	7	0
+pooled	fit	193	G87 G3 G296	19	2	2	0
+pooled	fit	193	G2 G296	13	1	6	1
+pooled	fit	193	G3 G296	3	0	1	0
+pooled	fit	193	G75 G3 G296 G296	2	0	1	0
+pooled	fit	193	G2 G296 G296	2	0	2	1
+pooled	fit	193	G3 G296 G296	3	1	2	0
+pooled	fit	193	G87 G7 G2 G296	1	0	1	0
+pooled	fit	193	G54 G3 G296 G296	1	0	1	0
+pooled	fit	194	G5 G296	10	0	3	0
+pooled	fit	194	G1 G87 G3 G296	11	0	6	0
+pooled	fit	194	G1 G87 G3 G296 G296	28	1	18	0
+pooled	fit	194	G87 G3 G296 G296	9	1	11	0
+pooled	fit	194	G2 G296	6	1	9	0
+pooled	fit	194	G54 G2 G296	5	1	1	0
+pooled	fit	194	G87 G3 G296	6	0	3	0
+pooled	fit	194	G54 G3 G296 G296	4	1	2	0
+pooled	fit	194	G2 G296 G296	1	0	4	0
+pooled	fit	194	G87 G54 G3 G296 G296 G296	1	0	1	0
+pooled	fit	194	G2 G296 G4 G296	1	0	2	0
+pooled	fit	194	G54 G3 G296 G296 G296	1	0	1	0
+pooled	check	195	G5 G296	3	0	4	0
+pooled	check	195	G2 G296	13	2	8	0
+pooled	check	195	G1 G87 G3 G296 G296	18	0	18	0
+pooled	check	195	G3 G296 G296	8	1	7	0
+pooled	check	195	G1 G87 G3 G2 G296	1	0	1	0
+pooled	check	195	G87 G3 G296 G296	7	0	13	0
+pooled	check	195	G54 G2 G296	6	1	3	0
+pooled	check	195	G87 G3 G296	3	0	2	0
+pooled	check	195	G1 G87 G3 G296	3	0	0	1
+pooled	check	195	G54 G3 G296 G296	10	0	8	0
+pooled	check	195	G5 G296 G296	4	0	2	0
+pooled	check	195	G54 G5 G296	2	0	1	0
+pooled	check	195	G3 G296	1	0	2	0
+pooled	check	195	G1 G87 G2 G296	1	0	1	0
+pooled	check	195	G2 G296 G4	1	0	0	1
+pooled	check	195	G54 G3 G296 G2 G296	1	0	1	0
+pooled	check	195	G54 G3 G296 G296 G296	2	0	2	0
+pooled	check	195	G1 G87 G3 G296 G2	1	0	1	1
+pooled	check	195	G54 G3 G296	2	1	1	0
+pooled	check	195	G1 G87 G7 G2 G296	1	0	1	0
+pooled	check	196	G3 G296 G296	5	0	1	0
+pooled	check	196	G1 G87 G3 G296	2	0	2	0
+pooled	check	196	G2 G296	16	0	14	0
+pooled	check	196	G1 G87 G3 G296 G296	3	0	9	0
+pooled	check	196	G5 G296	7	0	7	0
+pooled	check	196	G87 G3 G296 G296	4	0	4	0
+pooled	check	196	G296 G296 G296	1	0	1	0
+pooled	check	196	G54 G3 G296 G296	1	0	7	0
+pooled	check	196	G54 G2 G296 G296	1	0	1	0
+pooled	check	196	G2 G4 G296	1	0	3	0
+pooled	check	196	G87 G3 G296 G296 G296	1	0	1	0
+pooled	check	196	G2 G296 G296	1	0	1	0
+pooled	check	196	G1 G87 G7 G2 G296	1	0	1	0
+pooled	check	196	G87 G7 G2 G296	1	0	1	0
+pooled	check	197	G87 G3 G296 G296	7	2	9	1
+pooled	check	197	G1 G87 G3 G296 G296	4	0	8	0
+pooled	check	197	G3 G296 G296	4	0	1	0
+pooled	check	197	G2 G296	6	0	3	0
+pooled	check	197	G1 G87 G3 G2	1	0	2	1
+pooled	check	197	G87 G3 G296	7	0	1	0
+pooled	check	197	G1 G87 G3 G296	4	0	3	0
+pooled	check	197	G87 G3 G2 G296	1	0	1	0
+pooled	check	197	G87 G4	1	0	1	0
+pooled	check	197	G3 G296	1	0	2	0
+pooled	check	198	G87 G3 G296 G296 G296	2	0	2	0
+pooled	check	198	G1 G87 G3 G296 G296 G64	1	0	11	0
+pooled	check	198	G1 G87 G3 G296 G296	11	0	4	0
+pooled	check	198	G87 G3 G2 G296	4	0	1	0
+pooled	check	198	G5 G296 G296	2	0	4	0
+pooled	check	198	G1 G87 G3 G296	3	2	2	0
+pooled	check	198	G87 G3 G296 G296	4	0	3	0
+pooled	check	198	G2 G296	8	0	1	0
+pooled	check	198	G2 G296 G296	2	1	1	0
+pooled	check	198	G1 G87 G296 G296	1	0	2	0
+pooled	check	198	G5 G296	3	0	1	0
+pooled	check	198	G75 G3 G296 G296	1	0	1	0
+pooled	check	199	G1 G87 G3 G2 G296	2	0	2	0
+pooled	check	199	G2 G296	5	1	1	0
+pooled	check	199	G87 G3 G296 G296	1	1	1	0
+pooled	check	199	G1 G87 G3 G296 G296	2	0	2	0
+pooled	check	199	G54 G3 G2 G296	4	0	3	0
+pooled	check	199	G5 G296	2	0	1	0
+pooled	check	199	G87 G3 G2	2	1	1	0
+pooled	check	199	G87 G7 G2 G296	1	0	1	0
+pooled	check	200	G87 G3 G296 G296	4	0	5	0
+pooled	check	200	G87 G3 G296	2	0	2	0
+pooled	check	200	G1 G87 G3 G296 G296	4	0	2	0
+pooled	check	200	G87 G54 G3 G296 G296	0	1	2	0
+pooled	check	200	G87 G54 G2 G296	2	0	1	0
+pooled	check	200	G5 G296 G296	1	0	1	0
+pooled	check	200	G54 G3 G296 G296	1	0	2	0
+pooled	check	200	G2 G4 G296	1	0	1	0
+pooled	check	200	G87 G3 G296 G296 G296	1	0	1	0
+pooled	check	201	G2 G296	5	1	2	0
+pooled	check	201	G1 G87 G296 G296	2	0	1	0
+pooled	check	201	G7 G2 G296	1	0	1	0
+pooled	check	201	G2 G296 G296	1	0	2	0
+pooled	check	201	G87 G3 G296 G296	2	0	1	0
+pooled	pilot	202	G1 G87 G3 G2 G296	4	0	1	0
+pooled	pilot	202	G2 G296 G296	1	0	2	0
+pooled	pilot	202	G1 G87 G3 G296 G296	1	0	2	0
+pooled	pilot	202	G1 G87 G3 G296	2	0	1	0
+pooled	pilot	202	G5 G296 G296	2	0	1	0
+pooled	pilot	202	G2 G296	2	1	1	0
+pooled	pilot	202	G2 G4	0	1	2	0
+pooled	pilot	202	G1 G87 G7 G2 G296	1	0	1	0
+pooled	pilot	203	G1 G87 G3 G296 G296	5	0	1	0
+pooled	pilot	203	G2 G296	10	1	3	1
+pooled	pilot	203	G75 G2 G296 G296	1	0	1	0
+pooled	pilot	203	G1 G87 G3 G2 G296	10	0	2	0
+pooled	pilot	203	G1 G87 G3 G2	1	0	4	0
+pooled	pilot	203	G5 G296	1	0	2	1
+pooled	pilot	203	G1 G87 G3 G296 G296 G296	1	0	1	0
+pooled	pilot	203	G2 G296 G87	3	1	1	0
+pooled	pilot	203	G2 G296 G296	3	0	7	1
+pooled	pilot	203	G87 G3 G2	1	0	1	0
+pooled	pilot	203	G5 G296 G296	1	0	2	0
+pooled	check	204	G1 G87 G3 G296 G296	6	0	5	0
+pooled	check	204	G2 G4 G296	1	0	1	0
+pooled	check	204	G54 G3 G2 G296	3	1	2	0
+pooled	check	204	G1 G87 G3 G2	1	0	2	1
+pooled	check	204	G54 G2 G296	1	2	1	0
+pooled	check	204	G2 G296	3	1	1	0
+pooled	check	204	G1 G87 G3 G2 G296	1	1	1	0
+pooled	check	204	G5 G296 G296	2	0	2	0
+pooled	check	204	G54 G3 G296 G296	0	1	2	0
+pooled	check	204	G1 G87 G3 G296	2	0	1	0
+pooled	check	204	G2 G64	1	0	1	1
+pooled	check	205	G5 G296	5	0	1	0
+pooled	check	205	G2 G296	9	1	3	0
+pooled	check	205	G87 G3 G296 G296	3	0	3	1
+pooled	check	205	G1 G87 G3 G2	3	0	3	0
+pooled	check	205	G87 G3 G2	1	0	3	0
+pooled	check	205	G54 G2 G296	2	1	1	0
+pooled	check	205	G87 G3 G296	5	0	4	0
+pooled	check	205	G1 G87 G3 G296 G296	5	0	4	0
+pooled	check	205	G5 G296 G296	3	0	1	0
+pooled	check	205	G3 G296	1	0	1	0
+pooled	check	205	G1 G87 G3 G296	1	0	2	0
+pooled	check	205	G2 G4	1	0	2	0
+no_start	fit	183	G5 G296	19	1	15	0
+no_start	fit	183	G87 G3 G296 G296	7	0	14	2
+no_start	fit	183	G1 G87 G3 G296	3	0	6	0
+no_start	fit	183	G87 G3 G296	3	1	6	0
+no_start	fit	183	G2 G296	8	1	7	0
+no_start	fit	183	G1 G87 G3 G296 G296	9	0	18	1
+no_start	fit	183	G3 G296 G296 G296	1	0	2	0
+no_start	fit	183	G3 G296 G296	2	0	1	0
+no_start	fit	183	G54 G5 G296	2	0	1	0
+no_start	fit	183	G54 G2 G296	1	0	1	0
+no_start	fit	183	G3 G2	1	0	1	0
+no_start	fit	183	G1 G87 G3 G2	1	0	1	0
+no_start	fit	184	G1 G87 G3 G5	1	0	1	0
+no_start	fit	184	G1 G87 G3 G296	1	0	1	1
+no_start	fit	184	G5 G296	11	0	10	0
+no_start	fit	184	G1 G87 G3 G296 G296	2	0	4	1
+no_start	fit	184	G2 G296	6	0	8	0
+no_start	fit	184	G87 G3 G296 G296	7	0	8	1
+no_start	fit	184	G87 G3 G296	4	0	4	0
+no_start	fit	184	G5 G296 G296	1	0	3	0
+no_start	fit	184	G87 G54 G5 G296	1	1	0	1
+no_start	fit	184	G1 G87 G3 G5 G296	1	0	1	0
+no_start	fit	184	G87 G5 G296	1	0	1	0
+no_start	fit	184	G87 G54 G296 G296 G296	1	0	1	0
+no_start	fit	184	G54 G2 G296	5	1	1	0
+no_start	fit	184	G54 G3 G296 G296	1	0	2	0
+no_start	fit	184	G54 G5 G296	1	0	3	0
+no_start	fit	184	G87 G7a G2 G296	1	0	1	0
+no_start	fit	185	G2 G296	3	0	3	0
+no_start	fit	185	G87 G3 G296 G296	1	0	1	0
+no_start	fit	185	G5 G296 G296	1	0	2	0
+no_start	fit	185	G2 G296 G87	2	0	1	0
+no_start	fit	185	G1 G87 G3 G296	1	0	1	0
+no_start	fit	187	G75 G3 G296 G296	1	0	1	0
+no_start	fit	187	G87 G3 G296 G296	6	0	2	0
+no_start	fit	187	G87 G3 G296	2	0	0	1
+no_start	fit	187	G5 G296	0	1	1	0
+no_start	fit	187	G1 G87 G3 G296 G296	2	0	1	0
+no_start	fit	187	G2 G296	5	0	1	0
+no_start	fit	187	G54 G3 G296 G296	1	0	1	1
+no_start	fit	188	G2 G296	2	0	1	0
+no_start	fit	188	G87 G7a G2 G296	2	0	1	0
+no_start	fit	188	G87 G3 G2 G296	1	0	1	0
+no_start	fit	188	G57 G8 G8	1	0	1	0
+no_start	fit	189	G1 G87 G7a G2	1	0	1	0
+no_start	fit	189	G54 G2 G296	3	1	1	0
+no_start	fit	189	G87 G54 G2 G296	1	0	1	0
+no_start	fit	189	G1 G87 G3a G296	3	0	0	1
+no_start	fit	189	G1 G87 G2 G296	1	0	1	0
+no_start	fit	189	G2 G296	1	0	1	0
+no_start	fit	189	G1 G87 G3a G296 G296	3	0	1	0
+no_start	fit	189	G87 G7a G2	1	0	1	0
+no_start	fit	189	G5 G296 G296	1	0	1	0
+no_start	fit	190	G87 G296 G296	1	0	1	0
+no_start	fit	190	G1 G87 G7a G2	2	0	1	0
+no_start	fit	190	G87 G3 G296 G296	2	0	3	0
+no_start	fit	190	G57 G63 G5 G296	1	0	1	0
+no_start	fit	190	G1 G87 G3 G2	5	0	1	0
+no_start	fit	190	G5 G296	4	0	2	0
+no_start	fit	190	G87 G7a G2	1	1	1	0
+no_start	fit	190	G54 G2 G296	1	0	1	0
+no_start	fit	190	G2 G296	6	0	2	0
+no_start	fit	190	G1 G87 G3 G5	2	0	1	0
+no_start	fit	190	G1 G87 G3 G296 G296	2	0	4	0
+no_start	fit	191	G1 G87 G3 G296 G296	4	0	2	0
+no_start	fit	191	G87 G3 G2 G296	1	1	1	0
+no_start	fit	191	G2 G296	6	0	9	2
+no_start	fit	191	G87 G3 G296 G296	2	0	5	0
+no_start	fit	191	G5 G296	2	0	4	0
+no_start	fit	191	G57 G54	0	1	0	1
+no_start	fit	191	G87 G7a G2 G296	1	0	1	0
+no_start	fit	191	G75 G3 G2 G296	1	0	1	0
+no_start	fit	192	G87 G7a G2 G296	1	0	2	0
+no_start	fit	192	G87 G54 G3 G296 G296	2	0	2	0
+no_start	fit	192	G1 G87 G3 G296 G296	3	0	5	1
+no_start	fit	192	G1 G87 G3 G296	2	0	1	0
+no_start	fit	192	G54 G3 G296	1	0	1	0
+no_start	fit	192	G5 G296	3	1	2	0
+no_start	fit	192	G1 G87 G3 G2 G296	1	0	3	0
+no_start	fit	192	G2 G296	3	0	5	0
+no_start	fit	192	G54 G2 G296 G296	1	0	1	0
+no_start	fit	192	G54 G3 G296 G296	1	0	2	0
+no_start	fit	193	G87 G3 G2 G296	1	0	2	0
+no_start	fit	193	G87 G3 G296 G296	6	0	9	0
+no_start	fit	193	G1 G87 G3 G296	15	0	9	0
+no_start	fit	193	G1 G87 G3 G296 G296	5	0	7	0
+no_start	fit	193	G87 G3 G296	19	2	2	0
+no_start	fit	193	G2 G296	13	1	6	1
+no_start	fit	193	G3 G296	3	0	1	0
+no_start	fit	193	G2 G296 G296	2	0	2	1
+no_start	fit	193	G3 G296 G296	3	1	2	0
+no_start	fit	193	G87 G7a G2 G296	1	0	1	0
+no_start	fit	193	G54 G3 G296 G296	1	0	1	0
+no_start	fit	194	G5 G296	10	0	3	0
+no_start	fit	194	G1 G87 G3 G296 G296	18	1	16	0
+no_start	fit	194	G87 G3 G296 G296	9	1	9	0
+no_start	fit	194	G2 G296	6	1	9	0
+no_start	fit	194	G54 G2 G296	5	1	1	0
+no_start	fit	194	G87 G3 G296	6	0	3	0
+no_start	fit	194	G54 G3 G296 G296	4	1	2	0
+no_start	fit	194	G2 G296 G296	1	0	4	0
+no_start	fit	194	G1 G87 G3 G296	4	0	6	0
+no_start	fit	194	G87 G54 G3 G296 G296 G296	1	0	1	0
+no_start	fit	194	G2 G296 G4 G296	1	0	2	0
+no_start	fit	194	G54 G3 G296 G296 G296	1	0	1	0
+no_start	check	195	G5 G296	3	0	4	0
+no_start	check	195	G2 G296	13	2	8	0
+no_start	check	195	G1 G87 G3 G296 G296	16	0	17	0
+no_start	check	195	G3 G296 G296	8	1	7	0
+no_start	check	195	G1 G87 G3 G2 G296	1	0	1	0
+no_start	check	195	G87 G3 G296 G296	6	0	12	0
+no_start	check	195	G54 G2 G296	6	1	3	0
+no_start	check	195	G87 G3 G296	3	0	2	0
+no_start	check	195	G1 G87 G3 G296	2	0	0	1
+no_start	check	195	G54 G3 G296 G296	10	0	8	0
+no_start	check	195	G5 G296 G296	3	0	2	0
+no_start	check	195	G54 G5 G296	2	0	1	0
+no_start	check	195	G3 G296	1	0	2	0
+no_start	check	195	G1 G87 G2 G296	1	0	1	0
+no_start	check	195	G2 G296 G4	1	0	0	1
+no_start	check	195	G54 G3 G296 G2 G296	1	0	1	0
+no_start	check	195	G54 G3 G296 G296 G296	2	0	2	0
+no_start	check	195	G1 G87 G3 G296 G2	1	0	1	1
+no_start	check	195	G54 G3 G296	2	1	1	0
+no_start	check	195	G1 G87 G7a G2 G296	1	0	1	0
+no_start	check	196	G3 G296 G296	5	0	1	0
+no_start	check	196	G1 G87 G3 G296	2	0	2	0
+no_start	check	196	G2 G296	16	0	14	0
+no_start	check	196	G1 G87 G3 G296 G296	3	0	9	0
+no_start	check	196	G5 G296	7	0	7	0
+no_start	check	196	G87 G3 G296 G296	4	0	3	0
+no_start	check	196	G296 G296 G296	1	0	1	0
+no_start	check	196	G54 G3 G296 G296	1	0	7	0
+no_start	check	196	G54 G2 G296 G296	1	0	1	0
+no_start	check	196	G2 G4 G296	1	0	3	0
+no_start	check	196	G87 G3 G296 G296 G296	1	0	1	0
+no_start	check	196	G2 G296 G296	1	0	1	0
+no_start	check	196	G1 G87 G7a G2 G296	1	0	1	0
+no_start	check	196	G87 G7a G2 G296	1	0	1	0
+no_start	check	197	G87 G3 G296 G296	7	2	9	1
+no_start	check	197	G1 G87 G3 G296 G296	4	0	8	0
+no_start	check	197	G3 G296 G296	4	0	1	0
+no_start	check	197	G2 G296	6	0	3	0
+no_start	check	197	G1 G87 G3 G2	1	0	2	1
+no_start	check	197	G87 G3 G296	7	0	1	0
+no_start	check	197	G1 G87 G3 G296	4	0	3	0
+no_start	check	197	G87 G3 G2 G296	1	0	1	0
+no_start	check	197	G87 G4	1	0	1	0
+no_start	check	197	G3 G296	1	0	2	0
+no_start	check	198	G87 G3 G296 G296 G296	2	0	2	0
+no_start	check	198	G1 G87 G3 G296 G296 G64	1	0	9	0
+no_start	check	198	G1 G87 G3 G296 G296	9	0	4	0
+no_start	check	198	G87 G3 G2 G296	4	0	1	0
+no_start	check	198	G5 G296 G296	2	0	3	0
+no_start	check	198	G1 G87 G3 G296	1	2	2	0
+no_start	check	198	G87 G3 G296 G296	4	0	3	0
+no_start	check	198	G2 G296	8	0	1	0
+no_start	check	198	G2 G296 G296	2	1	1	0
+no_start	check	198	G1 G87 G296 G296	1	0	2	0
+no_start	check	198	G75 G3 G296 G296	1	0	1	0
+no_start	check	199	G1 G87 G3 G2 G296	2	0	2	0
+no_start	check	199	G2 G296	5	1	1	0
+no_start	check	199	G87 G3 G296 G296	1	1	1	0
+no_start	check	199	G1 G87 G3 G296 G296	2	0	2	0
+no_start	check	199	G54 G3 G2 G296	4	0	3	0
+no_start	check	199	G5 G296	2	0	1	0
+no_start	check	199	G87 G3 G2	2	1	1	0
+no_start	check	199	G87 G7a G2 G296	1	0	1	0
+no_start	check	200	G87 G3 G296 G296	4	0	5	0
+no_start	check	200	G87 G3 G296	2	0	2	0
+no_start	check	200	G1 G87 G3 G296 G296	4	0	2	0
+no_start	check	200	G87 G54 G3 G296 G296	0	1	1	0
+no_start	check	200	G87 G54 G2 G296	2	0	1	0
+no_start	check	200	G5 G296 G296	1	0	1	0
+no_start	check	200	G54 G3 G296 G296	1	0	2	0
+no_start	check	200	G2 G4 G296	1	0	1	0
+no_start	check	200	G87 G3 G296 G296 G296	1	0	1	0
+no_start	check	201	G2 G296	5	1	2	0
+no_start	check	201	G2 G296 G296	1	0	2	0
+no_start	check	201	G87 G3a G296 G296	1	0	1	0
+no_start	pilot	202	G1 G87 G3 G2 G296	4	0	1	0
+no_start	pilot	202	G2 G296 G296	1	0	2	0
+no_start	pilot	202	G1 G87 G3 G296	1	0	1	0
+no_start	pilot	202	G5 G296 G296	1	0	1	0
+no_start	pilot	202	G2 G296	2	1	1	0
+no_start	pilot	202	G2 G4	0	1	2	0
+no_start	pilot	202	G1 G87 G7a G2 G296	1	0	1	0
+no_start	pilot	203	G1 G87 G3 G296 G296	4	0	1	0
+no_start	pilot	203	G2 G296	10	1	3	1
+no_start	pilot	203	G1 G87 G3 G2 G296	10	0	2	0
+no_start	pilot	203	G1 G87 G3 G2	1	0	4	0
+no_start	pilot	203	G5 G296	1	0	2	1
+no_start	pilot	203	G1 G87 G3 G296 G296 G296	1	0	1	0
+no_start	pilot	203	G2 G296 G87	3	1	1	0
+no_start	pilot	203	G2 G296 G296	3	0	7	1
+no_start	pilot	203	G87 G3 G2	1	0	1	0
+no_start	pilot	203	G5 G296 G296	1	0	2	0
+no_start	check	204	G1 G87 G3 G296 G296	3	0	5	0
+no_start	check	204	G2 G4 G296	1	0	1	0
+no_start	check	204	G54 G3 G2 G296	3	1	2	0
+no_start	check	204	G1 G87 G3 G2	1	0	2	1
+no_start	check	204	G54 G2 G296	1	2	1	0
+no_start	check	204	G2 G296	3	1	1	0
+no_start	check	204	G1 G87 G3 G2 G296	1	1	1	0
+no_start	check	204	G5 G296 G296	2	0	2	0
+no_start	check	204	G54 G3 G296 G296	0	1	2	0
+no_start	check	204	G1 G87 G3 G296	1	0	1	0
+no_start	check	204	G2 G64	1	0	1	1
+no_start	check	205	G5 G296	5	0	1	0
+no_start	check	205	G2 G296	9	1	3	0
+no_start	check	205	G87 G3 G296 G296	3	0	3	1
+no_start	check	205	G1 G87 G3 G2	3	0	2	0
+no_start	check	205	G87 G3 G2	1	0	3	0
+no_start	check	205	G54 G2 G296	2	1	1	0
+no_start	check	205	G87 G3 G296	5	0	4	0
+no_start	check	205	G1 G87 G3 G296 G296	5	0	4	0
+no_start	check	205	G5 G296 G296	3	0	1	0
+no_start	check	205	G3 G296	1	0	1	0
+no_start	check	205	G2 G4	1	0	2	0

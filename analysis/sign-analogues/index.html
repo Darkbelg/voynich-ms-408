@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS 408 · The shapes and the spaces</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:34px 5% 80px;max-width:1120px;background:#faf8f3;color:#202b31;font:16px/1.53 system-ui,sans-serif}
+a{color:#16566c;text-underline-offset:.2em}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.03em}
+h1{font-size:clamp(34px,6vw,58px);margin:14px 0}h2{font-size:clamp(27px,4vw,36px);margin:10px 0}
+p{max-width:79ch;margin:12px 0}nav,aside{display:flex;flex-wrap:wrap;gap:8px 19px;font-size:14px;margin:20px 0}
+section{padding:27px 0 30px;border-top:1px solid #bbb6a9;scroll-margin-top:12px}
+small,.k{color:#914221;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.photos{display:flex;gap:16px;margin:20px 0 10px;justify-content:center;flex-wrap:wrap}
+figure{margin:0;flex:1;min-width:0}figure img{display:block;width:100%;height:var(--h,195px);object-fit:contain;background:#f0ede6}
+figcaption{font-size:14px;color:#424d52;text-align:center;padding:8px 0;line-height:1.35}
+figcaption b{font-weight:620;display:block;color:#233c49}
+details{margin:16px 0 8px}summary{cursor:pointer;color:#14596c;font-weight:550}
+details .photos{--h:265px}
+.specimens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:21px 0}
+.specimens img{height:auto}.specimens figcaption{text-align:left;padding-top:0;font-size:14px}.specimens b{font-size:17px}
+.lead{font:21px/1.4 Georgia,serif;max-width:68ch}.rule{display:flex;background:#f0ede6;border-left:3px solid #a34a24;gap:20px;padding:13px 20px;align-items:center;margin-top:16px}
+strong.count{font:32px Georgia,serif;white-space:nowrap}footer{margin-top:24px;color:#576368;font-size:14px}
+@media(max-width:620px){body{padding-top:20px}.photos{gap:7px}.photos img{height:115px}figcaption{font-size:12px}.specimens{gap:15px 11px}.specimens figcaption,.specimens b{font-size:13px}.rule{display:block}.count{display:block;margin-bottom:8px}details .photos{display:block}details img{height:auto!important}}
+@media print{section{break-inside:avoid}nav{display:none}}
+</style>
+<header><div class=k>Beinecke MS 408 &nbsp; / &nbsp; Alps to Prague &nbsp; / &nbsp; c. 1400–1450</div>
+<h1>The shapes and the spaces</h1>
+<p class=lead>A Prague zodiac, a Vienna calendar and a Latin sentence give three very different reasons for a familiar outline. Start with the space around each mark.</p>
+<nav><a href="#spacing">Spacing</a><a href="#gallows">Prague wheel</a><a href="#vienna">Numbers</a><a href="#short">Abbreviations</a><a href="#cross">Letter pairs</a><a href="#leo">Leo</a><a href="#controls">Other systems</a><a href="README.md">Study notes</a></nav></header>
+<section id="spacing"><small>01 &nbsp; / &nbsp; Layout</small><h2>Why the lines look so different</h2>
+<p>Each panel spans 24 times the height of a small letter or loop. Follow the five rows from top to bottom. Look between the words, then between strokes inside a group.</p>
+<div class=specimens>
+<figure><figcaption><b>MS 408 · f37v</b>3.9 body heights per line · 13% dark area</figcaption><img src="details/space0.png" alt="Five slanting rows with open low curves"></figure>
+<figure><figcaption><b>Prague · German letter, 1437</b>2.3 body heights per line · 28% dark area</figcaption><img src="details/space2.png" alt="Dense lines, downstrokes reaching the row beneath"></figure>
+<figure><figcaption><b>MS 408 · f103r</b>3.4 body heights per line · 16% dark area</figcaption><img src="details/space1.png" alt="Prose with regular breaks between groups"></figure>
+<figure><figcaption><b>Buchau · German recipes, 1443</b>3.2 body heights per line · 19% dark area</figcaption><img src="details/space4.png" alt="Much more closely joined writing in a recipe"></figure>
+</div>
+<p>The bottom two have nearly the same line spacing. Across the middle of the low writing, gaps at least half a body height wide take up 23% of the width on f103r and 7% in the recipe. That includes spaces within groups. It tells us nothing certain about the amount of information on a page.</p>
+<details><summary>Two more samples and the measurement</summary>
+<div class=specimens><figure><figcaption><b>Graz · Latin letter, 1441</b>3.0 body heights per line · 22% dark area</figcaption><img src="details/space3.png" alt="Latin chancery script"></figure>
+<figure><figcaption><b>Mk 102 · Latin, 1419</b>2.1 body heights per line · 26% dark area</figcaption><img src="details/space5.png" alt="Small Latin cursive and writing above the line"></figure></div>
+<p>Each estimate uses the distance from the middle of the first row to the fifth, divided by four and by the estimated height of short forms. Dark area uses a local contrast threshold. Scan contrast, writing weight, reproduction and placement matter. See <a href="spacing.tsv">coordinates and three thresholds</a> and <a href="spacing.py">calculation</a>.</p></details>
+<aside><a href="imperial/README.md">Prague and Graz</a><a href="medical/README.md">Buchau</a><a href="prague/README.md">Mk 102</a><a href="sources.tsv">Yale sources</a></aside></section>
+<section id="gallows"><small>02 &nbsp; / &nbsp; Unusual parallel</small><h2>Two shafts, two eyes and an extra branch</h2>
+<div class=photos style="--h:226px"><figure><img src="details/pair.png" alt="Two joined shafts with a loop on each side"><figcaption><b>MS 408 · f37v, row 18</b>G3 · ink 74018003</figcaption></figure>
+<figure><img src="details/sigil.png" alt="Blue device on radial axis with a third loop on an elbow"><figcaption><b>Prague · Clm 826, f1v</b>Shortly after 1400</figcaption></figure></div>
+<p>The two feet point into the Prague wheel. Follow each up to the link and out towards a terminal ring. An elbow on the left carries a third ring. In MS 408 the eyes sit right on the uprights and the branch is absent. In Prague it occupies a single compartment between the archer and scorpion. On f37v similar forms recur in ordinary lines.</p>
+<details><summary>Compare the surrounding lines and the zodiac sector</summary><div class=photos><figure><img src="details/pairline.png" alt="Surrounding writing including the two-eyed pair at left centre"></figure><figure><img src="details/zodiac.png" alt="The blue sign between two pictorial signs on the wheel"></figure></div></details>
+<aside><a href="characters/README.md">Other marks on the wheel</a><a href="characters/originals/clm826/00006.jpg">Full wheel</a><a href="originals/saxl-826.pdf#page=6">Saxl Project, p. 6</a></aside></section>
+<section id="vienna"><small>03 &nbsp; / &nbsp; Two different manuscripts</small><h2>Voynich shapes beside Vienna numerals</h2>
+<p>Only the first detail comes from the Voynich manuscript. The middle and right details show the Vienna calendar, ÖNB Cod. 2440. <a href="../grounding/zodiac-ending/index.html">Compare the Voynich shapes within MS 408</a>.</p>
+<div class=photos><figure style="flex:1.45"><img src="details/trio.png" alt="Loop and diagonal, double lobe and long tail"><figcaption><b>MS 408 · f37v, row 1</b>Last three forms, G54 G64 G75</figcaption></figure><figure><img src="details/48.png" alt="Black pair of digits on a grid"><figcaption><b>Vienna · f2v</b>48 minutes · February</figcaption></figure><figure><img src="details/9.png" alt="Red ninth day"><figcaption><b>Vienna · f2r</b>9 January</figcaption></figure></div>
+<p>Follow the diagonal beneath the first loop, then the narrow waist of the next form. The last curl has a tail bending left. In Vienna the 48 ends a February new moon entry of 16 hours and 48 minutes. The red 9 is a January date on the other side of the leaf. The calendar was composed in 1439. Its copy is dated after 1440 and could be later than 1450.</p>
+<div class=rule><strong class=count>188 of 204</strong><span>In Voynich horizontal text, when all three groups occur once each side by side within a run, this order dominates. In 165 cases it closes a longer run. Just 21 are the whole run.</span></div>
+<details><summary>See 58 and 48, a second example and the reversed order</summary><div class=photos><figure><img src="details/row1.png" alt="The complete run and its neighbours"><figcaption>f37v · first line, centre</figcaption></figure><figure><img src="details/two.png" alt="The digit five has no returning loop, unlike four"><figcaption>Vienna · 58 above 48 at right</figcaption></figure></div><div class=photos><figure><img src="details/forward.png" alt="Central cluster"><figcaption>f43r · 85002034–36 at centre</figcaption></figure><figure><img src="details/reversed.png" alt="Reversed cluster between two gaps"><figcaption>f18v · 132021–23, middle row at right</figcaption></figure></div></details>
+<aside><a href="numbers/derived/day-six.png">February row 6</a><a href="numbers/derived/column-labels.png">Column labels</a><a href="numbers/README.md">Calendar and dating</a><a href="numbers/derived/january.png">January 1–10</a><a href="orders.tsv">Every order</a><a href="triples.tsv">All locations</a></aside></section>
+<section id="short"><small>04 &nbsp; / &nbsp; The closest abbreviation</small><h2>The same Latin word twice</h2>
+<div class=photos style="--h:120px"><figure><img src="details/short.png" alt="The abbreviated words nullus and sexus"><figcaption><b>1419 · Mk 102, f51r</b>Shortened null(us) and sex(us)</figcaption></figure><figure><img src="details/long.png" alt="Full spelling of nullus and status"><figcaption><b>Later on that line</b>Full nullus and status</figcaption></figure></div>
+<div class=photos style="--h:140px"><figure><img src="details/tails.png" alt="A tall pair before a low curve and two closing forms"><figcaption>f103r · 183004012–16</figcaption></figure><figure style="flex:2.5"><img src="details/four.png" alt="The four variants on the fourth row of f103r"><figcaption>f103r · compare the endings across the middle line</figcaption></figure></div>
+<p>Look at the descending curl after the tall letters in the short form. In the full one, the final s has two lobes. In MS 408 the lobes and descending curl often sit together. The Latin example lets us recognise how an abbreviation works, but the resemblance does not supply a Latin ending. This manuscript has Czech glosses. Its copying town is unknown.</p>
+<details><summary>Inspect the entire Latin line</summary><div class=photos><figure><img src="details/latin.png" alt="The examples on the line beneath red rubrication"></figure></div></details>
+<aside><a href="prague/README.md">Passage and transcription</a><a href="prague/originals/plates.pdf#page=22">Plate 11</a></aside></section>
+<section id="cross"><small>05 &nbsp; / &nbsp; Two letters doing the work of one shape</small><h2>Look below the crossing</h2>
+<div class=photos><figure><img src="details/cross.png" alt="Two shafts cross a low bar between cups"><figcaption><b>f37v · G4</b>74001008, before the descending curl</figcaption></figure><figure><img src="details/ff.png" alt="Double f with two descending feet"><figcaption><b>Innsbruck · 1443</b>Double f</figcaption></figure></div>
+<p>Both have two uprights joined high and a second bar through them. The double f descends below the bodies of the neighbouring letters. G4 ends at their level and the low bar has a cup on each side.</p>
+<details><summary>Three double letters in one line</summary><div class=photos><figure><img src="details/fff.png" alt="Three double f groups in a German charter"></figure></div></details>
+<aside><a href="imperial/README.md">Five plates</a><a href="charter/README.md">Vienna, 1435</a></aside></section>
+<section id="leo"><small>06 &nbsp; / &nbsp; A misleading resemblance</small><h2>A lion’s tail?</h2>
+<div class=photos><figure><img src="details/close.png" alt="Three pockets including the one at the top of a tail"><figcaption><b>f103r · G64 beside G75</b>183004015–16</figcaption></figure><figure><img src="details/leo.png" alt="Two Leo signs each with a tail leading directly from the waist"><figcaption><b>Regensburg · 1442/43–1458</b>Leo appears twice in red</figcaption></figure><figure><img src="details/astro.png" alt="A column with Gemini, Cancer, Leo and Virgo"><figcaption><b>Clm 14504, f102r</b>Column of signs</figcaption></figure></div>
+<p>Leo’s tail comes straight off the waist. The Voynich tail has its own little pocket. Even the longer sequence containing the two forms appears on the Voynich Pisces and Cancer wheels as well as Leo.</p>
+<aside><a href="astral/README.md">Five wheel examples and other planetary marks</a></aside></section>
+<section id="controls"><small>07 &nbsp; / &nbsp; Other systems</small><h2>Where the likeness breaks</h2>
+<div class=photos style="--h:146px"><figure><img src="details/g1.png" alt="Triangle linked to ring"><figcaption><b>f103r · G1</b>183004006–07</figcaption></figure><figure><img src="details/et.png" alt="A barred open mark"><figcaption><a href="shorthand/README.md">Tironian et</a><br>Open cap, short foot</figcaption></figure><figure><img src="details/signet.png" alt="A notary’s device"><figcaption><a href="signa/README.md">Konstanz, 1420</a><br>Initial beside a tree</figcaption></figure></div>
+<div class=photos style="--h:146px"><figure><img src="details/single.png" alt="A high link between stems"><figcaption><b>f103r · G3</b>183004013</figcaption></figure><figure><img src="details/music.png" alt="Two notes on a red staff"><figcaption><a href="music/README.md">Bohemia, c. 1430</a><br>The staff provides the link</figcaption></figure><figure><img src="details/czech.png" alt="An angular form at the centre"><figcaption><a href="other/README.md">Glagolitic, Prague 1416</a><br>Angular waist, compare G64</figcaption></figure></div>
+<div class=photos style="--h:146px"><figure><img src="details/stems.png" alt="Double loop standing upright"><figcaption><b>f37v · G64</b>74018009</figcaption></figure><figure><img src="details/slants.png" alt="Repeated double loops and low returns"><figcaption><b>f37v · G64 and G13</b>Two slants then a return</figcaption></figure><figure><img src="details/dose.png" alt="Numeral group before a measure"><figcaption><a href="medical/README.md">Buchau, 1443</a><br>Final stroke hangs down</figcaption></figure></div>
+<div class=photos style="--h:148px"><figure><img src="details/g1.png" alt="Triangle and linked ring"><figcaption><b>f103r · G1 and G87</b>183004006–07</figcaption></figure><figure><img src="details/monks.png" alt="Two ways to write forty in Normandy"><figcaption><a href="monastic/README.md">Outside the region and later</a><br>Norman table · far right</figcaption></figure></div>
+<p>In the Norman table, compare two ways to write forty. The Cistercian form is above. It is the ordinary 4 and 0 below that look like the pointed head and ring. I found no securely local Cistercian example for this period.</p>
+</section>
+<footer>Source photographs and printed plates, cropped without retouching. The spacing panels share a scale relative to low forms. Other details are independently enlarged for shape. G numbers identify working groups, without fixing how many characters they represent. <a href="excerpts.tsv">Every crop and its location</a> · <a href="README.md">Sources and limitations</a> · <a href="../dictionary/10-review/visual/reader-guide/key.png">Illustrated key</a>.</footer>
+</html>

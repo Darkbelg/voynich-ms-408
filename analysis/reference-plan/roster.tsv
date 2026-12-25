@@ -1,0 +1,46 @@
+vessel	role	packet	scan	panel	picture_count	first_line	last_line	first_ink	last_ink	layout
+V01	fit		161	f88r	5	1	5	161001001	161005029	below
+V02	contrast		161	f88r	4	6	10	161006001	161010025	below
+V03	uncertain		161	f88r	2	11	16	161011001	161016024	below, extra F012 beneath prose
+V04	contrast		162	f88v	4	1	5	162001001	162005020	below
+V05	fit		162	f88v	3	6	11	162006001	162011027	below
+V06	uncertain		162	f88v	3	12	17	162012001	162017012	above
+V07	contrast		162	f89r1	4	18	22	162018001	162022035	below
+V08	fit		162	f89r1	3	23	26	162023001	162026028	below
+V09	uncertain		162	f89r1	3	27	31	162027001	162031024	above
+V10	contrast		162	f89r2	4	32	34	162032001	162034050	below
+V11	uncertain		162	f89r2	2	36	39	162037001	162041038	row 35 looks like labels
+V12	contrast		162	f89r2	6	40	46	162042001	162048053	below
+V13	no_block		162	f89r2	4	0	0			no separate block
+V14	uncertain		163	f89v2	5	1	4	163001001	163004035	below
+V15	fit		163	f89v2	3	5	8	163005001	163008050	below
+V16	sensitivity		163	f89v2	4	9	12	163009001	163012042	above
+V17	fit		164	f89v1	3	1	8	164001001	164008008	below
+V18	uncertain		164	f89v1	3	9	16	164009001	164016026	above
+V19	sensitivity		175	f99r	12	1	4	175001001	175004036	two bands above
+V20	contrast		175	f99r	7	5	8	175005001	175008030	below
+V21	uncertain		175	f99r	7	9	12	175009001	175012040	below
+V22	fit		175	f99r	1	13	18	175013001	175018016	single drawing
+V23	contrast		176	f99v	8	1	4	176010001	176016025	below
+V24	contrast		176	f99v	6	5	8	176019001	176022034	below
+V25	fit		176	f99v	5	9	12	176029001	176032030	below
+V26	fit		176	f99v	1	13	19	176033002	176039014	single drawing, separate right column omitted
+V27	uncertain		177	f100r	11	1	4	177001001	177004035	two bands above
+V28	fit		177	f100r	5	5	10	177005001	177010022	below
+V29	uncertain		178	f100v	13	1	9	178001901	178009010	three bands above
+V30	no_block		178	f101r	10	0	0			ambiguous row ownership
+V31	no_block		178	f101r		0	0			ambiguous row ownership
+V32	no_block		178	f101r	9	0	0			ambiguous row ownership
+V33	no_block		179	f101v	9	0	0			three bands but only two secure prose blocks
+V34	no_block		179	f101v	9	0	0			three bands but only two secure prose blocks
+V35	no_block		179	f101v	10	0	0			three bands but only two secure prose blocks
+V36	check	D	180	f102r1	1	11	14	180011001	180014017	single drawing
+V37	check	A	180	f102r1	1	15	18	180015001	180018042	single drawing
+V38	uncertain		180	f102r1	2	19	23	180019001	180023024	above
+V39	uncertain		180	f102r2	2	24	28	180024001	180028035	below
+V40	check	E	180	f102r2	5	29	33	180029001	180033036	below
+V41	uncertain		180	f102r2	2	34	38	180034002	180038038	above
+V42	uncertain		181	f102v2	13	1	7	181001001	181007026	multiple bands above
+V43	check	B	181	f102v2	5	8	17	181008001	181017017	below
+V44	uncertain		182	f102v1	5	1	8	182001001	182008020	below
+V45	check	C	182	f102v1	3	9	14	182009001	182014017	below

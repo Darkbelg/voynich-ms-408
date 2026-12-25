@@ -1,0 +1,49 @@
+cuts	strict	kind	test	questions	answers	sites	base_count	different	different_correct	right	frequent
+index	1	two	agree	6681	141	141	19	4	3	62	48
+index	1	two	separate	6681	138	138	17	4	3	61	48
+index	1	two	firm	6681	26	26	9	3	1	8	8
+index	1	two	override	6681	48	48	8	2	2	20	7
+index	1	more	agree	5678	116	109	13	3	1	5	10
+index	1	more	separate	5678	114	107	11	3	1	5	10
+index	1	more	firm	5678	18	17	5	2	0	1	0
+index	1	more	override	5678	57	53	5	1	1	2	7
+index	1	both	agree	12359	257	233	25	5	3	67	58
+index	1	both	separate	12359	252	228	22	4	3	66	58
+index	1	both	firm	12359	44	38	10	4	2	9	8
+index	1	both	override	12359	105	97	10	2	2	22	14
+index	1	short	agree	9288	38	38	12	3			
+index	1	short	separate	9288	36	36	10	3			
+index	1	short	firm	9288	4	4	2	1			
+index	1	short	override	9288	9	9	4	1			
+index	0	two	agree	6681	271	271	27	6	3	175	175
+index	0	two	separate	6681	267	267	24	5	3	175	175
+index	0	two	firm	6681	50	50	14	4	1	25	26
+index	0	two	override	6681	38	38	10	4	2	13	13
+index	0	more	agree	5678	241	232	16	4	0	4	1
+index	0	more	separate	5678	239	230	14	4	0	4	1
+index	0	more	firm	5678	22	22	6	2	0	0	0
+index	0	more	override	5678	35	33	6	1	0	3	0
+index	0	both	agree	12359	512	485	32	10	4	179	176
+index	0	both	separate	12359	506	479	28	8	4	179	176
+index	0	both	firm	12359	72	69	15	5	1	25	26
+index	0	both	override	12359	73	70	13	4	2	16	13
+index	0	short	agree	9288	58	58	17	4			
+index	0	short	separate	9288	55	55	14	4			
+index	0	short	firm	9288	7	7	4	1			
+index	0	short	override	9288	11	11	4	1			
+trial	1	two	agree	6648	139	139	19	5	3	59	46
+trial	1	two	separate	6648	137	137	17	5	3	59	46
+trial	1	two	firm	6648	26	26	9	4	1	7	8
+trial	1	two	override	6648	50	50	9	2	2	20	7
+trial	1	more	agree	5788	114	109	13	3	1	5	10
+trial	1	more	separate	5788	112	107	11	3	1	5	10
+trial	1	more	firm	5788	16	16	5	2	0	1	0
+trial	1	more	override	5788	57	54	5	1	1	2	7
+trial	1	both	agree	12436	253	234	25	6	3	64	56
+trial	1	both	separate	12436	249	230	22	5	3	64	56
+trial	1	both	firm	12436	42	38	10	4	2	8	8
+trial	1	both	override	12436	107	101	11	2	2	22	14
+trial	1	short	agree	9249	37	37	10	3			
+trial	1	short	separate	9249	35	35	8	3			
+trial	1	short	firm	9249	4	4	2	1			
+trial	1	short	override	9249	9	9	4	1			

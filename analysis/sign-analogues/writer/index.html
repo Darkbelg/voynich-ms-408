@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What changes before the curl? · MS 408</title>
+<link rel="stylesheet" href="../../font/forms.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202b2e;background:#f8f6f0;font:17px/1.53 system-ui,sans-serif}
+main{width:min(920px,95vw);margin:40px auto 70px}
+h1,h2,h3{font:normal 37px/1.2 Georgia,serif;letter-spacing:-.02em;margin:8px 0 14px}h2{font-size:28px}h3{font-size:23px}
+p{margin:10px 0 18px;max-width:79ch}small,.sm{font:650 12px/1.5 system-ui;letter-spacing:.11em;text-transform:uppercase;color:#7a412c}
+b{font-weight:620}a{color:#145c58;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:12px;gap:7px}
+button{color:#215052;background:transparent;font:600 14px system-ui;border:1px solid #87a6a1;border-radius:20px;padding:8px 13px;cursor:pointer}
+button[aria-pressed=true]{background:#164f51;color:white}
+section{margin:20px 0 32px;padding-top:22px;border-top:1px solid #b1b8ab}
+#plate{background:#fffcf6;padding:16px 21px 13px}
+#plate h2{margin:0 0 10px}svg{width:100%;display:block}
+svg rect{fill:none;stroke-width:1.75;stroke:#05615f;filter:drop-shadow(0 0 1px #fff)}
+svg .lobes{stroke:#ad3512;stroke-width:2}
+.clean rect{display:none}
+.legend{display:flex;align-items:center;gap:17px;flex-wrap:wrap;margin:7px 0 3px;font-size:15px}
+.legend span:before{content:'';display:inline-block;width:11px;height:11px;border:2px solid #07615f;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.legend .rust:before{border-color:#ad3512}
+.row{display:flex;align-items:center;gap:14px;background:#fffcf6;padding:8px 0}
+.row div{width:125px;font:16px/1.5 system-ui;flex-shrink:0}
+.row span{display:block;color:#65695e;font-size:14px}
+.row svg{flex:1;min-width:0}
+#frame{margin-top:12px}#frame a{display:block;font:600 14px/1.7 system-ui;margin-top:8px}
+#frame svg{max-width:790px}
+details{margin:10px 0}summary{cursor:pointer;color:#145c58}details img{width:100%;display:block;margin:10px 0}
+blockquote{border-left:3px solid #ad6044;padding-left:17px;margin:12px 0;font:24px/1.45 Georgia,serif}
+@media(max-width:600px){main{margin-top:20px}#plate{padding:10px}.row{display:block}.row div{width:auto}.row span{display:inline;margin-left:12px}h1{font-size:30px}h2{font-size:23px}.legend{gap:6px;font-size:13px}}
+</style>
+<main>
+<nav><small>Beinecke MS 408 &nbsp; / &nbsp; Starred entries</small><button id="marks" aria-pressed="true">Hide outlines</button></nav>
+<h1>What changes before the curl?</h1>
+<p>On f103r two adjacent groups share five opening forms. Both end with the same descending curl. Look immediately to its left.</p>
+<div id="plate"><small>F103r &nbsp; · &nbsp; line 36 &nbsp; · &nbsp; adjacent groups</small>
+<h2>One extra sign before the same ending</h2>
+<svg viewBox="950 2096 463 113" role="img" aria-label="Two groups on line 36. Only the first has two lobes before the curl.">
+<image href="f103r.png" x="242" y="1950" width="2070" height="400"/>
+<rect class="lobes" x="1127" y="2124" width="32" height="40" rx="4"/>
+<rect x="1160" y="2137" width="30" height="61" rx="4"/>
+<rect x="1354" y="2142" width="28" height="60" rx="4"/>
+</svg>
+<div class="legend"><span class="rust">Extra double loop · G64</span><span>Final curl · G75</span></div></div>
+<section><h2>The next line reverses the order</h2>
+<p>On line 37 there are three groups between the two examples. These details keep their left-to-right order. Compare the full rows below to check the spaces.</p>
+<div id="order"></div>
+<details><summary>Open the continuous passage, including both stars</summary><a href="f103r.png"><img alt="f103r, rows 35–37 and surrounding marks" src="f103r.png"></a></details>
+<p>In 76 comparisons on the nine check pages, the longer form came first 37 times. The shorter one came first 39 times. We cannot routinely expand a group by looking back to its first appearance.</p></section>
+<section><small>One possible model &nbsp; / &nbsp; German medical prose</small><h2>Which letters could a reader restore?</h2>
+<blockquote>vnd thuͦ es ín díe &nbsp; oug<b>e</b>n<br>vnd thuͦ es ín díe &nbsp; oug<b>n̄</b></blockquote>
+<p>“And put it in the eyes.” Both passages break the line before the last word. The missing letter goes before the final <i>n</i>. Elsewhere the writer uses <i>ougē</i>, omitting the <i>n</i> itself. These are editorial records of a bar in German. Its shape supplies no reading of the Voynich curl.</p>
+<a href="../../germanic/ref/data/ref_F120_diplomatic.txt#L1583">Ulmer Wundarznei · ReF F120, lines 1583–84 and 1603–04</a></section>
+<section><small>Four leads from the visual book</small><h2>Can we match the groups on both sides?</h2>
+<p>The outline marks the middle group. Compare the tall strokes and count the cups to check the neighbours yourself. Longer examples are shown first here regardless of folio order.</p>
+<div id="buttons"></div><div id="frame" aria-live="polite"></div><p id="note"></p>
+<p>The index found four possible switches where 3.74 would be expected if each opening varied at its usual rate on that page. Uncertain strokes weaken the matches further.</p></section>
+<nav><a href="README.md">Study and evidence</a><a href="readers.md">Readings and disagreements</a><a href="sources.tsv">Sources</a><a href="../nine/index.html">Latin comparisons</a></nav>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+el('marks').onclick=()=>{let off=document.body.classList.toggle('clean'); el('marks').textContent=off?'Show outlines':'Hide outlines';el('marks').setAttribute('aria-pressed',String(!off))};
+for(const [line,x1,y1,x2,y2,l,s] of [[36,965,2098,1185,2106,1128,1355],[37,600,2138,1274,2178,1430,768]]){
+const pic=(x,y,long)=>'<svg viewBox="'+x+' '+y+' 235 105"><image href="f103r.png" x="242" y="1950" width="2070" height="400"/>'+(long?'<rect class="lobes" x="'+(l-2)+'" y="'+(line==36?2124:2196)+'" width="35" height="'+(line==36?40:53)+'" rx="4"/>':'<rect x="'+(s-2)+'" y="'+(line==36?2142:2188)+'" width="32" height="59" rx="4"/>')+'</svg>';
+el('order').insertAdjacentHTML('beforeend','<div class="row"><div>Line '+line+'<span>'+(line==36?'Long then short':'Short then long')+'</span></div><div style="width:auto;display:flex;flex:1;gap:9px">'+pic(x1,y1,line==36)+pic(x2,y2,line!=36)+'</div></div>')}
+const data=[
+[['108v',8,791,327,285,120,167,98],['112r',6,843,310,342,114,144,70],'The middle tall pair has a left loop on f108v and a free tip on f112r. The first pair may also differ.'],
+[['103r',45,836,330,267,125,231,96],['111v',38,763,310,279,109,172,73],'Two tall pairs have clear left eyes on f103r. Their counterparts on f111v are faint or crossed from above.'],
+[['111v',5,730,305,309,121,135,74],['108v',35,726,324,339,137,99,69],'The middle groups show the intended comparison. At left only one free cup is certain on f111v where the book has two.'],
+[['107r',9,694,308,285,109,156,80],['111r',47,708,309,289,109,131,91],'The group at right may lack a free cup on f107r. On f111r a fine trace may bridge two cups in the middle.']];
+function show(i){
+el('frame').innerHTML=data[i].slice(0,2).map(([f,r,w,h,x,y,b,c],j)=>{const src=(i+1)+(j?'short':'long')+'.png';return '<a href="'+src+'">f'+f+' · line '+r+' · open context</a><svg viewBox="61 '+(y-28)+' '+(w-122)+' '+(c+61)+'"><image href="'+src+'" width="'+w+'" height="'+h+'"/><rect x="'+(x-2)+'" y="'+(y-2)+'" width="'+(b+4)+'" height="'+(c+4)+'" rx="5"/></svg>'}).join('');
+el('note').textContent=data[i][2];[...el('buttons').children].forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))}
+data.forEach((v,i)=>{const b=document.createElement('button');b.textContent='Pair '+(i+1);b.onclick=()=>show(i);el('buttons').append(b)});show(2)
+</script></html>

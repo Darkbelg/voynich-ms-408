@@ -1,0 +1,2047 @@
+sample	reader	minimum	style	scope	edge	left	right	part_a	part_b	core	change_a	change_b
+clear	agreed	3	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	agreed	3	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	agreed	3	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+clear	agreed	3	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	agreed	3	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	agreed	3	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	agreed	3	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+clear	agreed	3	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+clear	agreed	3	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+clear	agreed	3	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	agreed	3	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+clear	agreed	3	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	agreed	3	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+clear	agreed	3	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	agreed	3	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	agreed	3	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	agreed	3	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	agreed	3	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	agreed	3	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	3	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	agreed	3	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	agreed	3	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	agreed	3	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	agreed	3	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	agreed	3	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	agreed	3	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	agreed	3	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+clear	agreed	3	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+clear	agreed	3	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	agreed	3	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	agreed	3	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	agreed	3	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	agreed	3	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	agreed	3	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	agreed	3	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+clear	agreed	3	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+clear	agreed	3	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+clear	agreed	3	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+clear	agreed	3	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+clear	agreed	3	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+clear	agreed	3	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+clear	agreed	3	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	agreed	3	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+clear	agreed	3	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+clear	agreed	3	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	agreed	3	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	agreed	3	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	agreed	3	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	agreed	3	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	agreed	3	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+clear	agreed	3	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	agreed	3	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	agreed	3	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	agreed	3	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	agreed	3	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	agreed	3	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	agreed	3	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	agreed	3	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+clear	agreed	3	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	agreed	3	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	3	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	agreed	3	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	agreed	3	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	agreed	3	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	agreed	3	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	agreed	3	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	agreed	3	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	agreed	3	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	agreed	3	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	agreed	3	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	agreed	3	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	3	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	3	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	3	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	3	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	agreed	3	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	agreed	3	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	agreed	3	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	agreed	3	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	agreed	3	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	3	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	3	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	3	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	agreed	3	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	agreed	3	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	agreed	3	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	agreed	3	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	agreed	3	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	agreed	3	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	agreed	3	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	agreed	3	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	agreed	3	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	agreed	3	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	agreed	3	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	agreed	3	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	agreed	3	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	agreed	3	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	agreed	3	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	agreed	3	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	3	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	agreed	3	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	agreed	3	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	agreed	3	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	agreed	3	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	agreed	3	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	agreed	3	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	agreed	3	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	agreed	3	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	agreed	3	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	agreed	3	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	3	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	3	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	3	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	3	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	agreed	3	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	agreed	3	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	agreed	3	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	agreed	3	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	3	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	3	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	3	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	agreed	3	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	agreed	3	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	agreed	3	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	agreed	3	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	agreed	3	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	agreed	3	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	agreed	3	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	agreed	3	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	agreed	3	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	agreed	3	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	agreed	3	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	agreed	3	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	agreed	3	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	3	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	agreed	3	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	agreed	2	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	agreed	2	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	agreed	2	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+clear	agreed	2	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	agreed	2	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	agreed	2	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	agreed	2	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+clear	agreed	2	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+clear	agreed	2	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+clear	agreed	2	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	agreed	2	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+clear	agreed	2	group	across	end	F019	F070	both	root	G87 G3	G13	G75
+clear	agreed	2	group	across	end	F019	F084	both	root	G87 G3	G13	G75
+clear	agreed	2	group	across	end	F019	F087	both	root	G87 G3	G13	G87 G63
+clear	agreed	2	group	across	end	F019	F177	both	blade	G87 G3	G13	G87 G54
+clear	agreed	2	group	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	agreed	2	group	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	agreed	2	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	agreed	2	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+clear	agreed	2	group	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	agreed	2	group	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	agreed	2	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	agreed	2	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	agreed	2	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	agreed	2	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	agreed	2	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	agreed	2	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	2	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	agreed	2	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	agreed	2	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	agreed	2	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	agreed	2	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	agreed	2	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	agreed	2	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	agreed	2	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+clear	agreed	2	group	local	end	F070	F087	root	root	G87 G3	G75	G87 G63
+clear	agreed	2	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+clear	agreed	2	group	across	end	F070	F177	root	blade	G87 G3	G75	G87 G54
+clear	agreed	2	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	agreed	2	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	agreed	2	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	agreed	2	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	agreed	2	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	agreed	2	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	agreed	2	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+clear	agreed	2	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+clear	agreed	2	group	across	end	F083	F132	root	both	G2 G87	G3 G75	G54 G63
+clear	agreed	2	group	local	end	F084	F087	root	root	G87 G3	G75	G87 G63
+clear	agreed	2	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+clear	agreed	2	group	across	end	F084	F177	root	blade	G87 G3	G75	G87 G54
+clear	agreed	2	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+clear	agreed	2	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+clear	agreed	2	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+clear	agreed	2	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+clear	agreed	2	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	agreed	2	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+clear	agreed	2	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+clear	agreed	2	group	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	agreed	2	group	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	agreed	2	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	agreed	2	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	agreed	2	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	agreed	2	group	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	agreed	2	group	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	agreed	2	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	agreed	2	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	agreed	2	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+clear	agreed	2	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	agreed	2	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	agreed	2	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	agreed	2	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	agreed	2	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	agreed	2	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	agreed	2	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	agreed	2	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+clear	agreed	2	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	agreed	2	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	2	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	agreed	2	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	agreed	2	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	agreed	2	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	agreed	2	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	agreed	2	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	agreed	2	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	agreed	2	tags	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+clear	agreed	2	tags	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+clear	agreed	2	tags	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	agreed	2	tags	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	agreed	2	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	agreed	2	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	agreed	2	tags	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	agreed	2	tags	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	agreed	2	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	agreed	2	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	2	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	2	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	2	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	2	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	agreed	2	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	agreed	2	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	agreed	2	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	agreed	2	tags	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+clear	agreed	2	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	agreed	2	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	2	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	2	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	2	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	agreed	2	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	agreed	2	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	agreed	2	tags	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+clear	agreed	2	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	agreed	2	tags	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	agreed	2	tags	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	agreed	2	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	agreed	2	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	agreed	2	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	agreed	2	tags	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	agreed	2	tags	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	agreed	2	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	agreed	2	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	agreed	2	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	agreed	2	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	agreed	2	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	agreed	2	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	agreed	2	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	agreed	2	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	agreed	2	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	agreed	2	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	2	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	agreed	2	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	agreed	2	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	agreed	2	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	agreed	2	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	agreed	2	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	agreed	2	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	agreed	2	cuts	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+clear	agreed	2	cuts	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+clear	agreed	2	cuts	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	agreed	2	cuts	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	agreed	2	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	agreed	2	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	agreed	2	cuts	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	agreed	2	cuts	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	agreed	2	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	agreed	2	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	2	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	2	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	2	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	2	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	agreed	2	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	agreed	2	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	agreed	2	cuts	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+clear	agreed	2	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	agreed	2	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	agreed	2	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	agreed	2	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	agreed	2	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	agreed	2	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	agreed	2	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	agreed	2	cuts	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+clear	agreed	2	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	agreed	2	cuts	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	agreed	2	cuts	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	agreed	2	cuts	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	agreed	2	cuts	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	agreed	2	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	agreed	2	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	agreed	2	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	agreed	2	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	agreed	2	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	agreed	2	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	agreed	2	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	agreed	2	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	agreed	2	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	agreed	2	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	agreed	2	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	agreed	2	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	first	3	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	first	3	group	across	end	F005	F073	both	root	G87 G3 G57	G54 G75	G63
+clear	first	3	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	first	3	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+clear	first	3	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	first	3	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	first	3	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	first	3	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+clear	first	3	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+clear	first	3	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+clear	first	3	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	first	3	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+clear	first	3	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	first	3	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+clear	first	3	group	across	start	F140	F036	blade	both	G2 G296 G87 G63	G87 G3	G87 G7
+clear	first	3	group	across	end	F118	F052	both	root	G2 G87 G3 G57 G63	G75	G87
+clear	first	3	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	first	3	group	across	end	F073	F058	root	both	G87 G3 G57 G63		G57 G799
+clear	first	3	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	first	3	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	first	3	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	first	3	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	first	3	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	3	group	local	end	F073	F068	root	root	G87 G3 G57 G63		G75
+clear	first	3	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	first	3	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	first	3	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	first	3	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	first	3	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	first	3	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	first	3	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	first	3	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+clear	first	3	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+clear	first	3	group	local	end	F073	F076	root	root	G87 G3 G57 G63		G75
+clear	first	3	group	local	end	F077	F073	root	root	G87 G3 G57	G54 G87	G63
+clear	first	3	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	first	3	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	first	3	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	first	3	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	first	3	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	first	3	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	first	3	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+clear	first	3	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+clear	first	3	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+clear	first	3	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+clear	first	3	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+clear	first	3	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+clear	first	3	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+clear	first	3	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	first	3	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+clear	first	3	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+clear	first	3	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	first	3	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	first	3	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	first	3	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	first	3	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	first	3	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+clear	first	3	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	first	3	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	first	3	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	first	3	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	first	3	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	first	3	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	first	3	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	first	3	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+clear	first	3	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	first	3	group	local	end	F137	F141	both	blade	G75 G3 G2	G64 G75	G87 G54
+clear	first	3	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	3	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	first	3	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	first	3	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	first	3	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	first	3	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	first	3	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	first	3	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	first	3	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	first	3	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	first	3	tags	across	start	F140	F036	blade	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	first	3	tags	across	end	F118	F052	both	root	G2 G87 G3 G57 G63	G75	G87
+clear	first	3	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	first	3	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	3	tags	local	end	F073	F068	root	root	G87 G3/G3a G57 G63		G75
+clear	first	3	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	3	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	3	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	3	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	first	3	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	first	3	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	first	3	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	first	3	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	first	3	tags	local	end	F073	F076	root	root	G87 G3/G3a G57 G63		G75
+clear	first	3	tags	local	end	F077	F073	root	root	G87 G3/G3a G57	G54 G87	G63
+clear	first	3	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	3	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	3	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	3	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	first	3	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	first	3	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	first	3	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	first	3	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	first	3	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	first	3	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	first	3	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	first	3	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	first	3	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	first	3	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	first	3	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	first	3	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	first	3	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	first	3	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	first	3	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	first	3	tags	local	end	F137	F141	both	blade	G75 G3 G2	G64 G75	G87 G54
+clear	first	3	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	3	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	first	3	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	first	3	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	first	3	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	first	3	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	first	3	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	first	3	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	first	3	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	first	3	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	first	3	cuts	across	start	F140	F036	blade	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	first	3	cuts	across	end	F118	F052	both	root	G2 G87 G3 G57 G63	G75	G87
+clear	first	3	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	first	3	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	3	cuts	local	end	F073	F068	root	root	G87 G3/G3a G57 G63		G75
+clear	first	3	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	3	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	3	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	3	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	first	3	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	first	3	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	first	3	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	first	3	cuts	local	end	F073	F076	root	root	G87 G3/G3a G57 G63		G75
+clear	first	3	cuts	local	end	F077	F073	root	root	G87 G3/G3a G57	G54 G87	G63
+clear	first	3	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	3	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	3	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	3	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	first	3	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	first	3	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	first	3	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	first	3	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	first	3	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	first	3	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	first	3	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	first	3	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	first	3	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	first	3	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	first	3	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	first	3	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	first	3	cuts	local	end	F137	F141	both	blade	G75 G3 G2	G64 G75	G87 G54
+clear	first	3	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	3	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	first	3	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	first	2	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	first	2	group	across	end	F005	F073	both	root	G87 G3 G57	G54 G75	G63
+clear	first	2	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	first	2	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+clear	first	2	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	first	2	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	first	2	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	first	2	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+clear	first	2	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+clear	first	2	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+clear	first	2	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	first	2	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+clear	first	2	group	across	end	F019	F070	both	root	G87 G3	G13	G75
+clear	first	2	group	across	end	F019	F073	both	root	G87 G3	G13	G57 G63
+clear	first	2	group	across	end	F019	F084	both	root	G87 G3	G13	G75
+clear	first	2	group	across	end	F019	F087	both	root	G87 G3	G13	G87 G63
+clear	first	2	group	across	end	F019	F177	both	blade	G87 G3	G13	G87 G54
+clear	first	2	group	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	first	2	group	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	first	2	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	first	2	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+clear	first	2	group	across	start	F140	F036	blade	both	G2 G296 G87 G63	G87 G3	G87 G7
+clear	first	2	group	across	end	F118	F052	both	root	G2 G87 G3 G57 G63	G75	G87
+clear	first	2	group	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	first	2	group	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	first	2	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	first	2	group	across	end	F073	F058	root	both	G87 G3 G57 G63		G57 G799
+clear	first	2	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	first	2	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	first	2	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	first	2	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	first	2	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	2	group	local	end	F073	F068	root	root	G87 G3 G57 G63		G75
+clear	first	2	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	first	2	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	first	2	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	first	2	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	first	2	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	first	2	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	first	2	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	first	2	group	local	end	F073	F070	root	root	G87 G3	G57 G63	G75
+clear	first	2	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+clear	first	2	group	local	end	F070	F087	root	root	G87 G3	G75	G87 G63
+clear	first	2	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+clear	first	2	group	across	end	F070	F177	root	blade	G87 G3	G75	G87 G54
+clear	first	2	group	local	end	F073	F076	root	root	G87 G3 G57 G63		G75
+clear	first	2	group	local	end	F077	F073	root	root	G87 G3 G57	G54 G87	G63
+clear	first	2	group	local	end	F073	F084	root	root	G87 G3	G57 G63	G75
+clear	first	2	group	local	end	F073	F087	root	root	G87 G3	G57 G63	G87 G63
+clear	first	2	group	across	end	F073	F177	root	blade	G87 G3	G57 G63	G87 G54
+clear	first	2	group	across	start	F073	F187	root	both	G57 G63	G87 G3	G87 G63
+clear	first	2	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	first	2	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	first	2	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	first	2	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	first	2	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	first	2	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	first	2	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+clear	first	2	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+clear	first	2	group	across	end	F083	F132	root	both	G2 G87	G3 G75	G54 G63
+clear	first	2	group	local	end	F084	F087	root	root	G87 G3	G75	G87 G63
+clear	first	2	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+clear	first	2	group	across	end	F084	F177	root	blade	G87 G3	G75	G87 G54
+clear	first	2	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+clear	first	2	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+clear	first	2	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+clear	first	2	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+clear	first	2	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	first	2	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+clear	first	2	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+clear	first	2	group	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	first	2	group	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	first	2	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	first	2	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	first	2	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	first	2	group	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	first	2	group	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	first	2	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	first	2	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	first	2	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+clear	first	2	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	first	2	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	first	2	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	first	2	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	first	2	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	first	2	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	first	2	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	first	2	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+clear	first	2	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	first	2	group	local	end	F137	F141	both	blade	G75 G3 G2	G64 G75	G87 G54
+clear	first	2	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	2	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	first	2	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	first	2	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	first	2	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	first	2	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	first	2	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	first	2	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	first	2	tags	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+clear	first	2	tags	across	end	F019	F073	both	root	G87 G3/G3a	G13//2	G57 G63
+clear	first	2	tags	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+clear	first	2	tags	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	first	2	tags	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	first	2	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	first	2	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	first	2	tags	across	start	F140	F036	blade	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	first	2	tags	across	end	F118	F052	both	root	G2 G87 G3 G57 G63	G75	G87
+clear	first	2	tags	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	first	2	tags	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	first	2	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	first	2	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	2	tags	local	end	F073	F068	root	root	G87 G3/G3a G57 G63		G75
+clear	first	2	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	2	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	2	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	2	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	first	2	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	first	2	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	first	2	tags	local	end	F073	F070	root	root	G87 G3/G3a	G57 G63	G75
+clear	first	2	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	first	2	tags	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+clear	first	2	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	first	2	tags	local	end	F073	F076	root	root	G87 G3/G3a G57 G63		G75
+clear	first	2	tags	local	end	F077	F073	root	root	G87 G3/G3a G57	G54 G87	G63
+clear	first	2	tags	local	end	F073	F087	root	root	G87 G3/G3a	G57 G63	G87 G63
+clear	first	2	tags	across	start	F073	F187	root	both	G57 G63	G87 G3/G3a	G87 G63
+clear	first	2	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	2	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	2	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	2	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	first	2	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	first	2	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	first	2	tags	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+clear	first	2	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	first	2	tags	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	first	2	tags	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	first	2	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	first	2	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	first	2	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	first	2	tags	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	first	2	tags	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	first	2	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	first	2	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	first	2	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	first	2	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	first	2	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	first	2	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	first	2	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	first	2	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	first	2	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	first	2	tags	local	end	F137	F141	both	blade	G75 G3 G2	G64 G75	G87 G54
+clear	first	2	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	2	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	first	2	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	first	2	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	first	2	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	first	2	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	first	2	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	first	2	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	first	2	cuts	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+clear	first	2	cuts	across	end	F019	F073	both	root	G87 G3/G3a	G13//2	G57 G63
+clear	first	2	cuts	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+clear	first	2	cuts	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	first	2	cuts	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	first	2	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	first	2	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	first	2	cuts	across	start	F140	F036	blade	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	first	2	cuts	across	end	F118	F052	both	root	G2 G87 G3 G57 G63	G75	G87
+clear	first	2	cuts	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	first	2	cuts	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	first	2	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	first	2	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	2	cuts	local	end	F073	F068	root	root	G87 G3/G3a G57 G63		G75
+clear	first	2	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	2	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	2	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	2	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	first	2	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	first	2	cuts	local	end	F073	F070	root	root	G87 G3/G3a	G57 G63	G75
+clear	first	2	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	first	2	cuts	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+clear	first	2	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	first	2	cuts	local	end	F073	F076	root	root	G87 G3/G3a G57 G63		G75
+clear	first	2	cuts	local	end	F077	F073	root	root	G87 G3/G3a G57	G54 G87	G63
+clear	first	2	cuts	local	end	F073	F087	root	root	G87 G3/G3a	G57 G63	G87 G63
+clear	first	2	cuts	across	start	F073	F187	root	both	G57 G63	G87 G3/G3a	G87 G63
+clear	first	2	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	first	2	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	first	2	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	first	2	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	first	2	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	first	2	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	first	2	cuts	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+clear	first	2	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	first	2	cuts	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	first	2	cuts	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	first	2	cuts	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	first	2	cuts	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	first	2	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	first	2	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	first	2	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	first	2	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	first	2	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	first	2	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	first	2	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	first	2	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	first	2	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	first	2	cuts	local	end	F137	F141	both	blade	G75 G3 G2	G64 G75	G87 G54
+clear	first	2	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	first	2	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	first	2	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	second	3	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	second	3	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	second	3	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+clear	second	3	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	second	3	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	second	3	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	second	3	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+clear	second	3	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+clear	second	3	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+clear	second	3	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	second	3	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+clear	second	3	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	second	3	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+clear	second	3	group	across	start	F140	F036	both	both	G2 G296 G87 G63	G87 G3	G87 G7
+clear	second	3	group	across	end	F118	F052	both	both	G2 G87 G3 G57 G63	G75	G87
+clear	second	3	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	second	3	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	second	3	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	second	3	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	second	3	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	second	3	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	3	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	second	3	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	second	3	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	second	3	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	second	3	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	second	3	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	second	3	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	second	3	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+clear	second	3	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+clear	second	3	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	second	3	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	second	3	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	second	3	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	second	3	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	second	3	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	second	3	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+clear	second	3	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+clear	second	3	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+clear	second	3	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+clear	second	3	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+clear	second	3	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+clear	second	3	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+clear	second	3	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	second	3	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+clear	second	3	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+clear	second	3	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	second	3	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	second	3	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	second	3	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	second	3	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	second	3	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+clear	second	3	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	second	3	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	second	3	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	second	3	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	second	3	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	second	3	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	second	3	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	second	3	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+clear	second	3	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	second	3	group	local	end	F137	F141	both	both	G75 G3 G2	G64 G75	G87 G54
+clear	second	3	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	3	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	second	3	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	second	3	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	second	3	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	second	3	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	second	3	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	second	3	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	second	3	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	second	3	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	second	3	tags	across	start	F140	F036	both	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	second	3	tags	across	end	F118	F052	both	both	G2 G87 G3 G57 G63	G75	G87
+clear	second	3	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	second	3	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	3	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	3	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	3	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	3	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	second	3	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	second	3	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	second	3	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	second	3	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	second	3	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	3	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	3	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	3	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	second	3	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	second	3	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	second	3	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	second	3	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	second	3	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	second	3	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	second	3	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	second	3	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	second	3	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	second	3	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	second	3	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	second	3	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	second	3	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	second	3	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	second	3	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	second	3	tags	local	end	F137	F141	both	both	G75 G3 G2	G64 G75	G87 G54
+clear	second	3	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	3	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	second	3	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	second	3	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	second	3	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	second	3	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	second	3	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	second	3	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	second	3	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	second	3	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	second	3	cuts	across	start	F140	F036	both	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	second	3	cuts	across	end	F118	F052	both	both	G2 G87 G3 G57 G63	G75	G87
+clear	second	3	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	second	3	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	3	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	3	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	3	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	3	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	second	3	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	second	3	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	second	3	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	second	3	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	3	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	3	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	3	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	second	3	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	second	3	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	second	3	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	second	3	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	second	3	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	second	3	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	second	3	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	second	3	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	second	3	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	second	3	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	second	3	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	second	3	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	second	3	cuts	local	end	F137	F141	both	both	G75 G3 G2	G64 G75	G87 G54
+clear	second	3	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	3	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	second	3	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	second	2	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	second	2	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+clear	second	2	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+clear	second	2	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	second	2	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	second	2	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	second	2	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+clear	second	2	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+clear	second	2	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+clear	second	2	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	second	2	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+clear	second	2	group	across	end	F019	F070	both	root	G87 G3	G13	G75
+clear	second	2	group	across	end	F019	F084	both	root	G87 G3	G13	G75
+clear	second	2	group	across	end	F019	F087	both	root	G87 G3	G13	G87 G63
+clear	second	2	group	across	end	F019	F177	both	blade	G87 G3	G13	G87 G54
+clear	second	2	group	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	second	2	group	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	second	2	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	second	2	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+clear	second	2	group	across	start	F140	F036	both	both	G2 G296 G87 G63	G87 G3	G87 G7
+clear	second	2	group	across	end	F118	F052	both	both	G2 G87 G3 G57 G63	G75	G87
+clear	second	2	group	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	second	2	group	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	second	2	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	second	2	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+clear	second	2	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	second	2	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	second	2	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	second	2	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	2	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	second	2	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	second	2	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	second	2	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	second	2	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	second	2	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	second	2	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	second	2	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+clear	second	2	group	local	end	F070	F087	root	root	G87 G3	G75	G87 G63
+clear	second	2	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+clear	second	2	group	across	end	F070	F177	root	blade	G87 G3	G75	G87 G54
+clear	second	2	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+clear	second	2	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+clear	second	2	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+clear	second	2	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+clear	second	2	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	second	2	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	second	2	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+clear	second	2	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+clear	second	2	group	across	end	F083	F132	root	both	G2 G87	G3 G75	G54 G63
+clear	second	2	group	local	end	F084	F087	root	root	G87 G3	G75	G87 G63
+clear	second	2	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+clear	second	2	group	across	end	F084	F177	root	blade	G87 G3	G75	G87 G54
+clear	second	2	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+clear	second	2	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+clear	second	2	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+clear	second	2	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+clear	second	2	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+clear	second	2	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+clear	second	2	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+clear	second	2	group	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	second	2	group	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	second	2	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	second	2	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	second	2	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	second	2	group	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	second	2	group	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	second	2	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	second	2	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	second	2	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+clear	second	2	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+clear	second	2	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	second	2	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	second	2	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	second	2	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	second	2	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	second	2	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	second	2	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+clear	second	2	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	second	2	group	local	end	F137	F141	both	both	G75 G3 G2	G64 G75	G87 G54
+clear	second	2	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	2	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	second	2	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	second	2	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	second	2	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	second	2	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	second	2	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	second	2	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	second	2	tags	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+clear	second	2	tags	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+clear	second	2	tags	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	second	2	tags	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	second	2	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	second	2	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	second	2	tags	across	start	F140	F036	both	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	second	2	tags	across	end	F118	F052	both	both	G2 G87 G3 G57 G63	G75	G87
+clear	second	2	tags	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	second	2	tags	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	second	2	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	second	2	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	2	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	2	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	2	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	2	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	second	2	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+clear	second	2	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	second	2	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	second	2	tags	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+clear	second	2	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	second	2	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	2	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	2	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	2	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	second	2	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	second	2	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	second	2	tags	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+clear	second	2	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	second	2	tags	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	second	2	tags	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	second	2	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+clear	second	2	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+clear	second	2	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+clear	second	2	tags	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	second	2	tags	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	second	2	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	second	2	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	second	2	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	second	2	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	second	2	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	second	2	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	second	2	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	second	2	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	second	2	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	second	2	tags	local	end	F137	F141	both	both	G75 G3 G2	G64 G75	G87 G54
+clear	second	2	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	2	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	second	2	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+clear	second	2	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+clear	second	2	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+clear	second	2	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+clear	second	2	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+clear	second	2	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+clear	second	2	cuts	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+clear	second	2	cuts	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+clear	second	2	cuts	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+clear	second	2	cuts	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+clear	second	2	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+clear	second	2	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+clear	second	2	cuts	across	start	F140	F036	both	both	G2 G296 G87 G63	G87 G3	G87 G7/G7a
+clear	second	2	cuts	across	end	F118	F052	both	both	G2 G87 G3 G57 G63	G75	G87
+clear	second	2	cuts	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+clear	second	2	cuts	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+clear	second	2	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+clear	second	2	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	2	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	2	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	2	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	2	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+clear	second	2	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+clear	second	2	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+clear	second	2	cuts	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+clear	second	2	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+clear	second	2	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+clear	second	2	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+clear	second	2	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+clear	second	2	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+clear	second	2	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+clear	second	2	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+clear	second	2	cuts	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+clear	second	2	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+clear	second	2	cuts	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+clear	second	2	cuts	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+clear	second	2	cuts	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+clear	second	2	cuts	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+clear	second	2	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+clear	second	2	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+clear	second	2	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+clear	second	2	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+clear	second	2	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+clear	second	2	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+clear	second	2	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+clear	second	2	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+clear	second	2	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+clear	second	2	cuts	local	end	F137	F141	both	both	G75 G3 G2	G64 G75	G87 G54
+clear	second	2	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+clear	second	2	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+clear	second	2	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	3	group	local	end	F001	F002	root	root	G87 G63 G57 G54		G64
+inclusive	agreed	3	group	local	end	F001	F006	root	both	G87 G63 G57	G54	G799
+inclusive	agreed	3	group	across	end	F001	F108	root	root	G87 G63 G57	G54	G63 G75
+inclusive	agreed	3	group	across	end	F001	F187	root	both	G87 G63 G57	G54	G63
+inclusive	agreed	3	group	local	end	F002	F006	root	both	G87 G63 G57	G54 G64	G799
+inclusive	agreed	3	group	across	end	F002	F108	root	root	G87 G63 G57	G54 G64	G63 G75
+inclusive	agreed	3	group	across	end	F002	F187	root	both	G87 G63 G57	G54 G64	G63
+inclusive	agreed	3	group	across	end	F003	F024	root	both	G87 G54 G64 G57	G63	G799
+inclusive	agreed	3	group	across	start	F003	F040	root	both	G64 G57 G63	G87 G54	G63 G87
+inclusive	agreed	3	group	across	start	F088	F003	root	root	G64 G57 G63		G87 G54
+inclusive	agreed	3	group	across	end	F003	F097	root	root	G87 G54 G64	G57 G63	G75
+inclusive	agreed	3	group	local	end	F004	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	group	across	end	F004	F028	root	root	G87 G3 G87	G3 G75	G63 G13
+inclusive	agreed	3	group	across	end	F004	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	group	across	start	F070	F004	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	3	group	across	start	F083	F004	root	root	G87 G3 G75	G2	G87 G3
+inclusive	agreed	3	group	across	start	F084	F004	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	3	group	across	end	F004	F087	root	root	G87 G3 G87	G3 G75	G63
+inclusive	agreed	3	group	across	end	F004	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	3	group	across	end	F004	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	group	across	end	F004	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	group	across	end	F004	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	group	across	end	F004	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	group	across	end	F004	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	group	across	end	F005	F050	both	both	G87 G3 G57	G54 G75	G799
+inclusive	agreed	3	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+inclusive	agreed	3	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+inclusive	agreed	3	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+inclusive	agreed	3	group	across	end	F078	F005	root	both	G87 G3 G57 G54	G57 G799	G75
+inclusive	agreed	3	group	across	end	F110	F005	root	both	G87 G3 G57 G54		G75
+inclusive	agreed	3	group	across	start	F236	F005	both	both	G57 G54 G75	G64 G13	G87 G3
+inclusive	agreed	3	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+inclusive	agreed	3	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+inclusive	agreed	3	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+inclusive	agreed	3	group	local	end	F009	F020	both	both	G87 G3 G75 G64 G57		G63 G75
+inclusive	agreed	3	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+inclusive	agreed	3	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+inclusive	agreed	3	group	local	end	F010	F017	both	both	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	3	group	across	end	F028	F010	root	both	G87 G3 G87 G63	G13	G57 G799
+inclusive	agreed	3	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+inclusive	agreed	3	group	across	end	F010	F219	both	blade	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	3	group	across	end	F013	F222	both	blade	G296 G296 G296 G87	G4 G75	G63
+inclusive	agreed	3	group	across	start	F222	F014	blade	both	G296 G87 G63	G296 G296	G6
+inclusive	agreed	3	group	across	start	F175	F016	both	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	group	across	start	F218	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	group	local	end	F028	F017	root	both	G87 G3 G87 G63	G13	G75
+inclusive	agreed	3	group	across	end	F062	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	group	across	end	F087	F017	root	both	G87 G3 G87 G63		G75
+inclusive	agreed	3	group	across	end	F102	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	group	across	end	F129	F017	both	both	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	3	group	across	end	F175	F017	both	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	group	across	end	F177	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	group	across	end	F218	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	group	across	end	F232	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+inclusive	agreed	3	group	across	start	F023	F175	both	both	G3 G87 G54	G1	G87
+inclusive	agreed	3	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	3	group	across	start	F023	F218	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	3	group	local	start	F030	F024	both	both	G54 G64 G57 G799	G63 G57	G87
+inclusive	agreed	3	group	across	end	F024	F097	both	root	G87 G54 G64	G57 G799	G75
+inclusive	agreed	3	group	across	start	F024	F113	both	root	G87 G54 G64 G57 G799		G64
+inclusive	agreed	3	group	across	start	F097	F025	root	both	G87 G54 G64 G75		G87 G3
+inclusive	agreed	3	group	across	end	F129	F025	both	both	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	3	group	across	end	F175	F025	both	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	across	end	F177	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	across	end	F218	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	local	start	F028	F043	root	both	G87 G63 G13	G87 G3	G87 G7
+inclusive	agreed	3	group	local	end	F062	F028	both	root	G87 G3 G87	G4 G75	G63 G13
+inclusive	agreed	3	group	across	end	F087	F028	root	root	G87 G3 G87 G63		G13
+inclusive	agreed	3	group	across	end	F102	F028	root	root	G87 G3 G87	G3 G75	G63 G13
+inclusive	agreed	3	group	across	end	F129	F028	both	root	G87 G3 G87	G54 G63	G63 G13
+inclusive	agreed	3	group	across	end	F175	F028	both	root	G87 G3 G87	G54	G63 G13
+inclusive	agreed	3	group	across	end	F177	F028	blade	root	G87 G3 G87	G54	G63 G13
+inclusive	agreed	3	group	across	end	F218	F028	blade	root	G87 G3 G87	G54	G63 G13
+inclusive	agreed	3	group	across	end	F028	F219	root	blade	G87 G3 G87 G63	G13	G75
+inclusive	agreed	3	group	across	end	F232	F028	both	root	G87 G3 G87	G4 G75	G63 G13
+inclusive	agreed	3	group	across	start	F030	F113	both	root	G54 G64 G57 G799	G63 G57	G64 G87
+inclusive	agreed	3	group	across	start	F081	F033	root	both	G87 G54 G75	G87 G54	G64
+inclusive	agreed	3	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+inclusive	agreed	3	group	across	start	F088	F040	root	both	G64 G57 G63		G63 G87
+inclusive	agreed	3	group	local	start	F050	F054	both	both	G87 G3 G57 G799		G296 G296
+inclusive	agreed	3	group	across	end	F068	F050	root	both	G87 G3 G57	G63 G75	G799
+inclusive	agreed	3	group	across	end	F076	F050	root	both	G87 G3 G57	G63 G75	G799
+inclusive	agreed	3	group	across	end	F077	F050	root	both	G87 G3 G57	G54 G87	G799
+inclusive	agreed	3	group	across	end	F110	F050	root	both	G87 G3 G57	G54	G799
+inclusive	agreed	3	group	across	start	F050	F125	both	both	G87 G3 G57 G799		G296
+inclusive	agreed	3	group	across	start	F130	F053	both	both	G296 G87 G54	G87 G3	G5
+inclusive	agreed	3	group	across	start	F125	F054	both	both	G296 G87 G3 G57 G799		G296
+inclusive	agreed	3	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+inclusive	agreed	3	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+inclusive	agreed	3	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+inclusive	agreed	3	group	across	end	F188	F058	both	both	G87 G3 G57 G63 G57	G63	G799
+inclusive	agreed	3	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+inclusive	agreed	3	group	across	start	F089	F062	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	3	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	group	across	end	F062	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	3	group	across	end	F062	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	group	across	end	F062	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	group	across	end	F062	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+inclusive	agreed	3	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+inclusive	agreed	3	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+inclusive	agreed	3	group	local	end	F110	F068	root	root	G87 G3 G57	G54	G63 G75
+inclusive	agreed	3	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+inclusive	agreed	3	group	across	end	F188	F068	both	root	G87 G3 G57 G63	G57 G63	G75
+inclusive	agreed	3	group	across	start	F068	F237	root	both	G57 G63 G75	G87 G3	G75 G7
+inclusive	agreed	3	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+inclusive	agreed	3	group	local	end	F088	F069	root	root	G64 G57 G63		G57 G63
+inclusive	agreed	3	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+inclusive	agreed	3	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+inclusive	agreed	3	group	across	start	F188	F069	both	root	G57 G63 G57 G63	G87 G3	G64
+inclusive	agreed	3	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+inclusive	agreed	3	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	3	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+inclusive	agreed	3	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+inclusive	agreed	3	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+inclusive	agreed	3	group	local	end	F110	F076	root	root	G87 G3 G57	G54	G63 G75
+inclusive	agreed	3	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+inclusive	agreed	3	group	across	end	F188	F076	both	root	G87 G3 G57 G63	G57 G63	G75
+inclusive	agreed	3	group	across	start	F076	F237	root	both	G57 G63 G75	G87 G3	G75 G7
+inclusive	agreed	3	group	local	end	F078	F077	root	root	G87 G3 G57 G54	G57 G799	G87
+inclusive	agreed	3	group	local	end	F110	F077	root	root	G87 G3 G57 G54		G87
+inclusive	agreed	3	group	local	end	F110	F078	root	root	G87 G3 G57 G54		G57 G799
+inclusive	agreed	3	group	local	start	F097	F079	root	root	G87 G54 G64 G75		G87 G3
+inclusive	agreed	3	group	across	end	F129	F079	both	root	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	3	group	across	end	F175	F079	both	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	across	end	F177	F079	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	across	end	F218	F079	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+inclusive	agreed	3	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+inclusive	agreed	3	group	across	start	F188	F082	both	root	G57 G63 G57 G63	G87 G3	G87
+inclusive	agreed	3	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+inclusive	agreed	3	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+inclusive	agreed	3	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	3	group	across	end	F130	F085	both	root	G87 G3 G296 G87 G54		G75
+inclusive	agreed	3	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+inclusive	agreed	3	group	across	end	F129	F087	both	root	G87 G3 G87	G54 G63	G63
+inclusive	agreed	3	group	across	end	F175	F087	both	root	G87 G3 G87	G54	G63
+inclusive	agreed	3	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+inclusive	agreed	3	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+inclusive	agreed	3	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+inclusive	agreed	3	group	across	end	F218	F087	blade	root	G87 G3 G87	G54	G63
+inclusive	agreed	3	group	across	end	F087	F219	root	blade	G87 G3 G87 G63		G75
+inclusive	agreed	3	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+inclusive	agreed	3	group	across	start	F089	F232	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	3	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+inclusive	agreed	3	group	across	end	F129	F095	both	root	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	3	group	across	end	F175	F095	both	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	across	end	F218	F095	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+inclusive	agreed	3	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+inclusive	agreed	3	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+inclusive	agreed	3	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+inclusive	agreed	3	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+inclusive	agreed	3	group	across	end	F102	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	3	group	across	end	F102	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	group	across	end	F102	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	group	across	end	F102	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+inclusive	agreed	3	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+inclusive	agreed	3	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+inclusive	agreed	3	group	across	start	F105	F237	root	both	G57 G63 G75	G63	G75 G7
+inclusive	agreed	3	group	across	end	F129	F107	both	root	G87 G3 G87 G54 G63		G57 G63
+inclusive	agreed	3	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+inclusive	agreed	3	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+inclusive	agreed	3	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+inclusive	agreed	3	group	across	start	F108	F237	root	both	G57 G63 G75	G87 G63	G75 G7
+inclusive	agreed	3	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+inclusive	agreed	3	group	across	end	F109	F130	root	both	G87 G3 G296	G2 G75	G87 G54
+inclusive	agreed	3	group	local	end	F117	F130	both	both	G87 G3 G296	G57 G63	G87 G54
+inclusive	agreed	3	group	across	end	F190	F123	both	both	G63 G87 G63 G57	G63 G75	G8 G799
+inclusive	agreed	3	group	across	end	F124	F186	both	both	G64 G57 G3 G87	G4	G63
+inclusive	agreed	3	group	across	start	F222	F126	blade	both	G296 G296 G87 G63	G296	G87 G3
+inclusive	agreed	3	group	across	end	F126	F231	both	both	G87 G3 G296 G296 G87 G63		G13
+inclusive	agreed	3	group	local	start	F132	F129	both	both	G87 G54 G63	G2	G87 G3
+inclusive	agreed	3	group	across	end	F175	F129	both	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	group	across	end	F177	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	group	across	end	F218	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	group	across	end	F129	F219	both	blade	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	3	group	across	end	F232	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	3	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+inclusive	agreed	3	group	across	end	F175	F219	both	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	group	across	end	F232	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	group	across	end	F177	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+inclusive	agreed	3	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	3	group	local	end	F218	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	group	local	end	F232	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	group	local	end	F232	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	tags	local	end	F001	F002	root	root	G87 G63 G57 G54		G64
+inclusive	agreed	3	tags	local	end	F001	F006	root	both	G87 G63 G57	G54	G799
+inclusive	agreed	3	tags	across	end	F001	F108	root	root	G87 G63 G57	G54	G63 G75
+inclusive	agreed	3	tags	across	end	F001	F187	root	both	G87 G63 G57	G54	G63
+inclusive	agreed	3	tags	local	end	F002	F006	root	both	G87 G63 G57	G54 G64	G799
+inclusive	agreed	3	tags	across	end	F002	F108	root	root	G87 G63 G57	G54 G64	G63 G75
+inclusive	agreed	3	tags	across	end	F002	F187	root	both	G87 G63 G57	G54 G64	G63
+inclusive	agreed	3	tags	across	end	F003	F024	root	both	G87 G54 G64 G57	G63	G799
+inclusive	agreed	3	tags	across	start	F003	F040	root	both	G64 G57 G63	G87 G54	G63 G87
+inclusive	agreed	3	tags	across	start	F088	F003	root	root	G64 G57 G63		G87 G54
+inclusive	agreed	3	tags	across	end	F003	F097	root	root	G87 G54 G64	G57 G63	G75
+inclusive	agreed	3	tags	local	end	F004	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	tags	across	end	F004	F028	root	root	G87 G3 G87	G3 G75	G63 G13//1
+inclusive	agreed	3	tags	across	end	F004	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	tags	across	end	F004	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	3	tags	across	end	F004	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	tags	across	end	F004	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	tags	across	end	F004	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	tags	across	end	F004	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	tags	across	end	F004	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	tags	across	end	F005	F050	both	both	G87 G3 G57	G54 G75	G799
+inclusive	agreed	3	tags	across	start	F236	F005	both	both	G57 G54 G75	G64 G13//2	G87 G3
+inclusive	agreed	3	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+inclusive	agreed	3	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+inclusive	agreed	3	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+inclusive	agreed	3	tags	local	end	F009	F020	both	both	G87 G3 G75 G64 G57		G63 G75
+inclusive	agreed	3	tags	local	end	F010	F017	both	both	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	3	tags	across	end	F028	F010	root	both	G87 G3 G87 G63	G13//1	G57 G799
+inclusive	agreed	3	tags	across	end	F010	F219	both	blade	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	3	tags	across	end	F013	F222	both	blade	G296 G296 G296 G87	G4 G75	G63
+inclusive	agreed	3	tags	across	start	F222	F014	blade	both	G296 G87 G63	G296 G296	G6
+inclusive	agreed	3	tags	across	start	F175	F016	both	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	tags	across	start	F218	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	tags	local	end	F028	F017	root	both	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	3	tags	across	end	F062	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	tags	across	end	F129	F017	both	both	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	3	tags	across	end	F175	F017	both	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	tags	across	end	F177	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	tags	across	end	F218	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	tags	across	end	F232	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+inclusive	agreed	3	tags	across	start	F023	F175	both	both	G3 G87 G54	G1	G87
+inclusive	agreed	3	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	3	tags	across	start	F023	F218	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	3	tags	local	start	F030	F024	both	both	G54 G64 G57 G799	G63 G57	G87
+inclusive	agreed	3	tags	across	end	F024	F097	both	root	G87 G54 G64	G57 G799	G75
+inclusive	agreed	3	tags	across	start	F024	F113	both	root	G87 G54 G64 G57 G799		G64
+inclusive	agreed	3	tags	across	start	F025	F079	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	3	tags	across	start	F025	F095	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	3	tags	across	start	F097	F025	root	both	G87 G54 G64 G75		G87 G3
+inclusive	agreed	3	tags	across	end	F129	F025	both	both	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	3	tags	across	end	F175	F025	both	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	tags	across	end	F177	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	tags	across	end	F218	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	tags	local	start	F028	F043	root	both	G87 G63 G13//1	G87 G3	G87 G7/G7a
+inclusive	agreed	3	tags	local	end	F062	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	3	tags	across	end	F129	F028	both	root	G87 G3 G87	G54 G63	G63 G13//1
+inclusive	agreed	3	tags	across	end	F175	F028	both	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	3	tags	across	end	F177	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	3	tags	across	end	F218	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	3	tags	across	end	F028	F219	root	blade	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	3	tags	across	end	F232	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	3	tags	across	start	F030	F113	both	root	G54 G64 G57 G799	G63 G57	G64 G87
+inclusive	agreed	3	tags	across	start	F081	F033	root	both	G87 G54 G75	G87 G54	G64
+inclusive	agreed	3	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+inclusive	agreed	3	tags	across	start	F088	F040	root	both	G64 G57 G63		G63 G87
+inclusive	agreed	3	tags	local	start	F050	F054	both	both	G87 G3 G57 G799		G296 G296
+inclusive	agreed	3	tags	across	start	F050	F125	both	both	G87 G3 G57 G799		G296
+inclusive	agreed	3	tags	across	start	F130	F053	both	both	G296 G87 G54	G87 G3	G5
+inclusive	agreed	3	tags	across	start	F125	F054	both	both	G296 G87 G3 G57 G799		G296
+inclusive	agreed	3	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+inclusive	agreed	3	tags	across	end	F188	F058	both	both	G87 G3 G57 G63 G57	G63	G799
+inclusive	agreed	3	tags	across	start	F089	F062	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	3	tags	across	end	F062	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	3	tags	across	end	F062	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	tags	across	end	F062	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	tags	across	end	F062	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	3	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	3	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	3	tags	across	start	F068	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	3	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+inclusive	agreed	3	tags	local	end	F088	F069	root	root	G64 G57 G63		G57 G63
+inclusive	agreed	3	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+inclusive	agreed	3	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+inclusive	agreed	3	tags	across	start	F188	F069	both	root	G57 G63 G57 G63	G87 G3	G64
+inclusive	agreed	3	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+inclusive	agreed	3	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+inclusive	agreed	3	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	3	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	3	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	3	tags	across	start	F076	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	3	tags	local	start	F097	F079	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	3	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+inclusive	agreed	3	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+inclusive	agreed	3	tags	across	start	F188	F082	both	root	G57 G63 G57 G63	G87 G3	G87
+inclusive	agreed	3	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+inclusive	agreed	3	tags	across	start	F089	F232	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	3	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	3	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+inclusive	agreed	3	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+inclusive	agreed	3	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+inclusive	agreed	3	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+inclusive	agreed	3	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+inclusive	agreed	3	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+inclusive	agreed	3	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+inclusive	agreed	3	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+inclusive	agreed	3	tags	across	start	F105	F237	root	both	G57 G63 G75	G63	G75 G7/G7a
+inclusive	agreed	3	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+inclusive	agreed	3	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+inclusive	agreed	3	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+inclusive	agreed	3	tags	across	start	F108	F237	root	both	G57 G63 G75	G87 G63	G75 G7/G7a
+inclusive	agreed	3	tags	local	end	F117	F130	both	both	G87 G3 G296	G57 G63	G87 G54
+inclusive	agreed	3	tags	across	end	F190	F123	both	both	G63 G87 G63 G57	G63 G75	G8 G799
+inclusive	agreed	3	tags	across	end	F124	F186	both	both	G64 G57 G3 G87	G4	G63
+inclusive	agreed	3	tags	across	start	F222	F126	blade	both	G296 G296 G87 G63	G296	G87 G3
+inclusive	agreed	3	tags	across	end	F126	F231	both	both	G87 G3 G296 G296 G87 G63		G13//2
+inclusive	agreed	3	tags	local	start	F132	F129	both	both	G87 G54 G63	G2	G87 G3
+inclusive	agreed	3	tags	across	end	F175	F129	both	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	tags	across	end	F177	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	tags	across	end	F218	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	tags	across	end	F129	F219	both	blade	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	3	tags	across	end	F232	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	3	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+inclusive	agreed	3	tags	across	end	F175	F219	both	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	tags	across	end	F232	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	tags	across	end	F177	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+inclusive	agreed	3	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	3	tags	local	end	F218	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	tags	local	end	F232	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	tags	local	end	F232	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	cuts	local	end	F001	F002	root	root	G87 G63 G57 G54		G64
+inclusive	agreed	3	cuts	local	end	F001	F006	root	both	G87 G63 G57	G54	G799
+inclusive	agreed	3	cuts	across	end	F001	F108	root	root	G87 G63 G57	G54	G63 G75
+inclusive	agreed	3	cuts	across	end	F001	F187	root	both	G87 G63 G57	G54	G63
+inclusive	agreed	3	cuts	local	end	F002	F006	root	both	G87 G63 G57	G54 G64	G799
+inclusive	agreed	3	cuts	across	end	F002	F108	root	root	G87 G63 G57	G54 G64	G63 G75
+inclusive	agreed	3	cuts	across	end	F002	F187	root	both	G87 G63 G57	G54 G64	G63
+inclusive	agreed	3	cuts	across	end	F003	F024	root	both	G87 G54 G64 G57	G63	G799
+inclusive	agreed	3	cuts	across	start	F003	F040	root	both	G64 G57 G63	G87 G54	G63 G87
+inclusive	agreed	3	cuts	across	start	F088	F003	root	root	G64 G57 G63		G87 G54
+inclusive	agreed	3	cuts	across	end	F003	F097	root	root	G87 G54 G64	G57 G63	G75
+inclusive	agreed	3	cuts	local	end	F004	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	cuts	across	end	F004	F028	root	root	G87 G3 G87	G3 G75	G63 G13//1
+inclusive	agreed	3	cuts	across	end	F004	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	cuts	across	end	F004	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	3	cuts	across	end	F004	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	cuts	across	end	F004	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	cuts	across	end	F004	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	3	cuts	across	end	F004	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	3	cuts	across	end	F004	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	3	cuts	across	end	F005	F050	both	both	G87 G3 G57	G54 G75	G799
+inclusive	agreed	3	cuts	across	start	F236	F005	both	both	G57 G54 G75	G64 G13//2	G87 G3
+inclusive	agreed	3	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+inclusive	agreed	3	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+inclusive	agreed	3	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+inclusive	agreed	3	cuts	local	end	F009	F020	both	both	G87 G3 G75 G64 G57		G63 G75
+inclusive	agreed	3	cuts	local	end	F010	F017	both	both	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	3	cuts	across	end	F028	F010	root	both	G87 G3 G87 G63	G13//1	G57 G799
+inclusive	agreed	3	cuts	across	end	F010	F219	both	blade	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	3	cuts	across	end	F013	F222	both	blade	G296 G296 G296 G87	G4 G75	G63
+inclusive	agreed	3	cuts	across	start	F222	F014	blade	both	G296 G87 G63	G296 G296	G6
+inclusive	agreed	3	cuts	across	start	F175	F016	both	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	cuts	across	start	F218	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	3	cuts	local	end	F028	F017	root	both	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	3	cuts	across	end	F062	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	cuts	across	end	F129	F017	both	both	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	3	cuts	across	end	F175	F017	both	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	cuts	across	end	F177	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	cuts	across	end	F218	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	cuts	across	end	F232	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+inclusive	agreed	3	cuts	across	start	F023	F175	both	both	G3 G87 G54	G1	G87
+inclusive	agreed	3	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	3	cuts	across	start	F023	F218	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	3	cuts	local	start	F030	F024	both	both	G54 G64 G57 G799	G63 G57	G87
+inclusive	agreed	3	cuts	across	end	F024	F097	both	root	G87 G54 G64	G57 G799	G75
+inclusive	agreed	3	cuts	across	start	F024	F113	both	root	G87 G54 G64 G57 G799		G64
+inclusive	agreed	3	cuts	across	start	F025	F079	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	3	cuts	across	start	F025	F095	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	3	cuts	across	start	F097	F025	root	both	G87 G54 G64 G75		G87 G3
+inclusive	agreed	3	cuts	across	end	F129	F025	both	both	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	3	cuts	across	end	F175	F025	both	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	cuts	across	end	F177	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	cuts	across	end	F218	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	3	cuts	local	start	F028	F043	root	both	G87 G63 G13//1	G87 G3	G87 G7/G7a
+inclusive	agreed	3	cuts	local	end	F062	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	3	cuts	across	end	F129	F028	both	root	G87 G3 G87	G54 G63	G63 G13//1
+inclusive	agreed	3	cuts	across	end	F175	F028	both	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	3	cuts	across	end	F177	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	3	cuts	across	end	F218	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	3	cuts	across	end	F028	F219	root	blade	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	3	cuts	across	end	F232	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	3	cuts	across	start	F030	F113	both	root	G54 G64 G57 G799	G63 G57	G64 G87
+inclusive	agreed	3	cuts	across	start	F081	F033	root	both	G87 G54 G75	G87 G54	G64
+inclusive	agreed	3	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+inclusive	agreed	3	cuts	across	start	F088	F040	root	both	G64 G57 G63		G63 G87
+inclusive	agreed	3	cuts	local	start	F050	F054	both	both	G87 G3 G57 G799		G296 G296
+inclusive	agreed	3	cuts	across	start	F050	F125	both	both	G87 G3 G57 G799		G296
+inclusive	agreed	3	cuts	across	start	F130	F053	both	both	G296 G87 G54	G87 G3	G5
+inclusive	agreed	3	cuts	across	start	F125	F054	both	both	G296 G87 G3 G57 G799		G296
+inclusive	agreed	3	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+inclusive	agreed	3	cuts	across	end	F188	F058	both	both	G87 G3 G57 G63 G57	G63	G799
+inclusive	agreed	3	cuts	across	end	F062	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	3	cuts	across	end	F062	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	cuts	across	end	F062	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	cuts	across	end	F062	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	3	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	3	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	3	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	3	cuts	across	start	F068	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	3	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+inclusive	agreed	3	cuts	local	end	F088	F069	root	root	G64 G57 G63		G57 G63
+inclusive	agreed	3	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+inclusive	agreed	3	cuts	across	start	F188	F069	both	root	G57 G63 G57 G63	G87 G3	G64
+inclusive	agreed	3	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+inclusive	agreed	3	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+inclusive	agreed	3	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	3	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	3	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	3	cuts	across	start	F076	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	3	cuts	local	start	F097	F079	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	3	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+inclusive	agreed	3	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+inclusive	agreed	3	cuts	across	start	F188	F082	both	root	G57 G63 G57 G63	G87 G3	G87
+inclusive	agreed	3	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+inclusive	agreed	3	cuts	across	start	F089	F232	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	3	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	3	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+inclusive	agreed	3	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+inclusive	agreed	3	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+inclusive	agreed	3	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+inclusive	agreed	3	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+inclusive	agreed	3	cuts	across	start	F105	F237	root	both	G57 G63 G75	G63	G75 G7/G7a
+inclusive	agreed	3	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+inclusive	agreed	3	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+inclusive	agreed	3	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+inclusive	agreed	3	cuts	across	start	F108	F237	root	both	G57 G63 G75	G87 G63	G75 G7/G7a
+inclusive	agreed	3	cuts	local	end	F117	F130	both	both	G87 G3 G296	G57 G63	G87 G54
+inclusive	agreed	3	cuts	across	end	F190	F123	both	both	G63 G87 G63 G57	G63 G75	G8 G799
+inclusive	agreed	3	cuts	across	end	F124	F186	both	both	G64 G57 G3 G87	G4	G63
+inclusive	agreed	3	cuts	across	start	F222	F126	blade	both	G296 G296 G87 G63	G296	G87 G3
+inclusive	agreed	3	cuts	across	end	F126	F231	both	both	G87 G3 G296 G296 G87 G63		G13//2
+inclusive	agreed	3	cuts	local	start	F132	F129	both	both	G87 G54 G63	G2	G87 G3
+inclusive	agreed	3	cuts	across	end	F175	F129	both	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	cuts	across	end	F177	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	cuts	across	end	F218	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	3	cuts	across	end	F129	F219	both	blade	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	3	cuts	across	end	F232	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	3	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+inclusive	agreed	3	cuts	across	end	F175	F219	both	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	cuts	across	end	F232	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	cuts	across	end	F177	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+inclusive	agreed	3	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	3	cuts	local	end	F218	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	3	cuts	local	end	F232	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	3	cuts	local	end	F232	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	group	local	end	F001	F002	root	root	G87 G63 G57 G54		G64
+inclusive	agreed	2	group	local	end	F001	F006	root	both	G87 G63 G57	G54	G799
+inclusive	agreed	2	group	across	end	F001	F108	root	root	G87 G63 G57	G54	G63 G75
+inclusive	agreed	2	group	across	start	F110	F001	root	root	G57 G54	G87 G3	G87 G63
+inclusive	agreed	2	group	across	end	F001	F187	root	both	G87 G63 G57	G54	G63
+inclusive	agreed	2	group	local	end	F002	F006	root	both	G87 G63 G57	G54 G64	G799
+inclusive	agreed	2	group	across	end	F002	F108	root	root	G87 G63 G57	G54 G64	G63 G75
+inclusive	agreed	2	group	across	end	F002	F187	root	both	G87 G63 G57	G54 G64	G63
+inclusive	agreed	2	group	across	end	F003	F024	root	both	G87 G54 G64 G57	G63	G799
+inclusive	agreed	2	group	across	start	F003	F040	root	both	G64 G57 G63	G87 G54	G63 G87
+inclusive	agreed	2	group	across	start	F088	F003	root	root	G64 G57 G63		G87 G54
+inclusive	agreed	2	group	across	end	F003	F097	root	root	G87 G54 G64	G57 G63	G75
+inclusive	agreed	2	group	local	end	F004	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	group	across	end	F004	F028	root	root	G87 G3 G87	G3 G75	G63 G13
+inclusive	agreed	2	group	across	end	F004	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	group	across	start	F070	F004	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	2	group	across	start	F083	F004	root	root	G87 G3 G75	G2	G87 G3
+inclusive	agreed	2	group	across	start	F084	F004	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	2	group	across	end	F004	F087	root	root	G87 G3 G87	G3 G75	G63
+inclusive	agreed	2	group	across	end	F004	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	2	group	across	end	F004	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	group	across	end	F004	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	group	across	end	F004	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	group	across	end	F004	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	group	across	end	F004	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	group	across	end	F005	F050	both	both	G87 G3 G57	G54 G75	G799
+inclusive	agreed	2	group	across	end	F005	F068	both	root	G87 G3 G57	G54 G75	G63 G75
+inclusive	agreed	2	group	across	end	F005	F076	both	root	G87 G3 G57	G54 G75	G63 G75
+inclusive	agreed	2	group	across	end	F005	F077	both	root	G87 G3 G57 G54	G75	G87
+inclusive	agreed	2	group	across	end	F078	F005	root	both	G87 G3 G57 G54	G57 G799	G75
+inclusive	agreed	2	group	across	end	F110	F005	root	both	G87 G3 G57 G54		G75
+inclusive	agreed	2	group	across	start	F236	F005	both	both	G57 G54 G75	G64 G13	G87 G3
+inclusive	agreed	2	group	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+inclusive	agreed	2	group	across	start	F050	F006	both	both	G57 G799	G87 G3	G87 G63
+inclusive	agreed	2	group	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+inclusive	agreed	2	group	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+inclusive	agreed	2	group	local	end	F009	F020	both	both	G87 G3 G75 G64 G57		G63 G75
+inclusive	agreed	2	group	across	end	F070	F009	root	both	G87 G3 G75		G64 G57
+inclusive	agreed	2	group	across	end	F084	F009	root	both	G87 G3 G75		G64 G57
+inclusive	agreed	2	group	local	end	F010	F017	both	both	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	2	group	across	end	F028	F010	root	both	G87 G3 G87 G63	G13	G57 G799
+inclusive	agreed	2	group	across	end	F087	F010	root	both	G87 G3 G87 G63		G57 G799
+inclusive	agreed	2	group	across	end	F010	F219	both	blade	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	2	group	across	end	F013	F222	both	blade	G296 G296 G296 G87	G4 G75	G63
+inclusive	agreed	2	group	across	start	F014	F087	both	root	G87 G63	G6 G296	G87 G3
+inclusive	agreed	2	group	across	start	F222	F014	blade	both	G296 G87 G63	G296 G296	G6
+inclusive	agreed	2	group	across	start	F175	F016	both	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	group	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	group	across	start	F218	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	group	local	end	F028	F017	root	both	G87 G3 G87 G63	G13	G75
+inclusive	agreed	2	group	across	end	F062	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	group	across	end	F087	F017	root	both	G87 G3 G87 G63		G75
+inclusive	agreed	2	group	across	end	F102	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	group	across	end	F129	F017	both	both	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	2	group	across	end	F175	F017	both	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	group	across	end	F177	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	group	across	end	F218	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	group	across	end	F232	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	group	local	end	F019	F029	both	both	G87 G3 G13		G64 G13
+inclusive	agreed	2	group	across	end	F019	F050	both	both	G87 G3	G13	G57 G799
+inclusive	agreed	2	group	across	end	F019	F070	both	root	G87 G3	G13	G75
+inclusive	agreed	2	group	across	end	F019	F084	both	root	G87 G3	G13	G75
+inclusive	agreed	2	group	across	end	F019	F087	both	root	G87 G3	G13	G87 G63
+inclusive	agreed	2	group	across	end	F019	F110	both	root	G87 G3	G13	G57 G54
+inclusive	agreed	2	group	across	end	F019	F175	both	both	G87 G3	G13	G87 G54
+inclusive	agreed	2	group	across	end	F019	F177	both	blade	G87 G3	G13	G87 G54
+inclusive	agreed	2	group	across	end	F019	F218	both	blade	G87 G3	G13	G87 G54
+inclusive	agreed	2	group	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+inclusive	agreed	2	group	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+inclusive	agreed	2	group	across	start	F023	F175	both	both	G3 G87 G54	G1	G87
+inclusive	agreed	2	group	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	2	group	across	start	F023	F218	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	2	group	local	start	F030	F024	both	both	G54 G64 G57 G799	G63 G57	G87
+inclusive	agreed	2	group	across	end	F024	F097	both	root	G87 G54 G64	G57 G799	G75
+inclusive	agreed	2	group	across	start	F024	F113	both	root	G87 G54 G64 G57 G799		G64
+inclusive	agreed	2	group	across	start	F097	F025	root	both	G87 G54 G64 G75		G87 G3
+inclusive	agreed	2	group	across	end	F129	F025	both	both	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	2	group	across	end	F175	F025	both	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	across	end	F177	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	across	end	F218	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	local	start	F028	F043	root	both	G87 G63 G13	G87 G3	G87 G7
+inclusive	agreed	2	group	local	end	F062	F028	both	root	G87 G3 G87	G4 G75	G63 G13
+inclusive	agreed	2	group	across	end	F087	F028	root	root	G87 G3 G87 G63		G13
+inclusive	agreed	2	group	across	end	F102	F028	root	root	G87 G3 G87	G3 G75	G63 G13
+inclusive	agreed	2	group	across	end	F129	F028	both	root	G87 G3 G87	G54 G63	G63 G13
+inclusive	agreed	2	group	across	end	F175	F028	both	root	G87 G3 G87	G54	G63 G13
+inclusive	agreed	2	group	across	end	F177	F028	blade	root	G87 G3 G87	G54	G63 G13
+inclusive	agreed	2	group	across	end	F218	F028	blade	root	G87 G3 G87	G54	G63 G13
+inclusive	agreed	2	group	across	end	F028	F219	root	blade	G87 G3 G87 G63	G13	G75
+inclusive	agreed	2	group	across	end	F232	F028	both	root	G87 G3 G87	G4 G75	G63 G13
+inclusive	agreed	2	group	across	start	F030	F113	both	root	G54 G64 G57 G799	G63 G57	G64 G87
+inclusive	agreed	2	group	across	start	F081	F033	root	both	G87 G54 G75	G87 G54	G64
+inclusive	agreed	2	group	across	end	F133	F034	both	both	G87 G7 G2 G87 G63		G57 G799
+inclusive	agreed	2	group	across	start	F088	F040	root	both	G64 G57 G63		G63 G87
+inclusive	agreed	2	group	local	start	F050	F054	both	both	G87 G3 G57 G799		G296 G296
+inclusive	agreed	2	group	across	end	F068	F050	root	both	G87 G3 G57	G63 G75	G799
+inclusive	agreed	2	group	across	end	F050	F070	both	root	G87 G3	G57 G799	G75
+inclusive	agreed	2	group	across	end	F076	F050	root	both	G87 G3 G57	G63 G75	G799
+inclusive	agreed	2	group	across	end	F077	F050	root	both	G87 G3 G57	G54 G87	G799
+inclusive	agreed	2	group	across	end	F050	F084	both	root	G87 G3	G57 G799	G75
+inclusive	agreed	2	group	across	end	F050	F087	both	root	G87 G3	G57 G799	G87 G63
+inclusive	agreed	2	group	across	end	F110	F050	root	both	G87 G3 G57	G54	G799
+inclusive	agreed	2	group	across	start	F050	F125	both	both	G87 G3 G57 G799		G296
+inclusive	agreed	2	group	across	end	F050	F175	both	both	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	group	across	end	F050	F177	both	blade	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	group	across	end	F050	F218	both	blade	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	group	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+inclusive	agreed	2	group	across	start	F130	F053	both	both	G296 G87 G54	G87 G3	G5
+inclusive	agreed	2	group	across	start	F053	F175	both	both	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	group	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	group	across	start	F053	F218	both	blade	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	group	across	start	F125	F054	both	both	G296 G87 G3 G57 G799		G296
+inclusive	agreed	2	group	across	end	F058	F068	both	root	G87 G3 G57 G63	G57 G799	G75
+inclusive	agreed	2	group	across	end	F058	F076	both	root	G87 G3 G57 G63	G57 G799	G75
+inclusive	agreed	2	group	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+inclusive	agreed	2	group	across	end	F188	F058	both	both	G87 G3 G57 G63 G57	G63	G799
+inclusive	agreed	2	group	across	end	F062	F087	both	root	G87 G3 G87	G4 G75	G63
+inclusive	agreed	2	group	across	start	F089	F062	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	2	group	across	end	F102	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	group	across	end	F062	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	2	group	across	end	F062	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	group	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	group	across	end	F062	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	group	across	end	F062	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	group	local	end	F077	F068	root	root	G87 G3 G57	G54 G87	G63 G75
+inclusive	agreed	2	group	local	start	F068	F105	root	root	G57 G63 G75	G87 G3	G63
+inclusive	agreed	2	group	local	start	F068	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+inclusive	agreed	2	group	local	end	F110	F068	root	root	G87 G3 G57	G54	G63 G75
+inclusive	agreed	2	group	across	start	F068	F118	root	both	G87 G3 G57 G63 G75		G2
+inclusive	agreed	2	group	across	end	F188	F068	both	root	G87 G3 G57 G63	G57 G63	G75
+inclusive	agreed	2	group	across	start	F068	F237	root	both	G57 G63 G75	G87 G3	G75 G7
+inclusive	agreed	2	group	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+inclusive	agreed	2	group	local	end	F088	F069	root	root	G64 G57 G63		G57 G63
+inclusive	agreed	2	group	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+inclusive	agreed	2	group	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+inclusive	agreed	2	group	across	start	F188	F069	both	root	G57 G63 G57 G63	G87 G3	G64
+inclusive	agreed	2	group	local	start	F070	F083	root	root	G87 G3 G75		G2
+inclusive	agreed	2	group	local	end	F070	F087	root	root	G87 G3	G75	G87 G63
+inclusive	agreed	2	group	local	start	F070	F102	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	2	group	local	end	F110	F070	root	root	G87 G3	G57 G54	G75
+inclusive	agreed	2	group	local	start	F112	F070	root	root	G3 G75	G87 G54	G87
+inclusive	agreed	2	group	across	end	F070	F175	root	both	G87 G3	G75	G87 G54
+inclusive	agreed	2	group	across	end	F070	F177	root	blade	G87 G3	G75	G87 G54
+inclusive	agreed	2	group	across	end	F070	F218	root	blade	G87 G3	G75	G87 G54
+inclusive	agreed	2	group	local	end	F077	F076	root	root	G87 G3 G57	G54 G87	G63 G75
+inclusive	agreed	2	group	local	start	F076	F105	root	root	G57 G63 G75	G87 G3	G63
+inclusive	agreed	2	group	local	start	F076	F108	root	root	G57 G63 G75	G87 G3	G87 G63
+inclusive	agreed	2	group	local	end	F110	F076	root	root	G87 G3 G57	G54	G63 G75
+inclusive	agreed	2	group	across	start	F076	F118	root	both	G87 G3 G57 G63 G75		G2
+inclusive	agreed	2	group	across	end	F188	F076	both	root	G87 G3 G57 G63	G57 G63	G75
+inclusive	agreed	2	group	across	start	F076	F237	root	both	G57 G63 G75	G87 G3	G75 G7
+inclusive	agreed	2	group	local	end	F078	F077	root	root	G87 G3 G57 G54	G57 G799	G87
+inclusive	agreed	2	group	local	end	F110	F077	root	root	G87 G3 G57 G54		G87
+inclusive	agreed	2	group	local	end	F110	F078	root	root	G87 G3 G57 G54		G57 G799
+inclusive	agreed	2	group	local	start	F097	F079	root	root	G87 G54 G64 G75		G87 G3
+inclusive	agreed	2	group	across	end	F129	F079	both	root	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	2	group	across	end	F175	F079	both	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	across	end	F177	F079	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	across	end	F218	F079	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+inclusive	agreed	2	group	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+inclusive	agreed	2	group	across	start	F188	F082	both	root	G57 G63 G57 G63	G87 G3	G87
+inclusive	agreed	2	group	local	start	F084	F083	root	root	G87 G3 G75		G2
+inclusive	agreed	2	group	local	end	F083	F089	root	root	G2 G87	G3 G75	G4 G75
+inclusive	agreed	2	group	local	start	F083	F102	root	root	G87 G3 G75	G2	G87 G3
+inclusive	agreed	2	group	local	start	F112	F083	root	root	G3 G75	G87 G54	G2 G87
+inclusive	agreed	2	group	across	end	F083	F132	root	both	G2 G87	G3 G75	G54 G63
+inclusive	agreed	2	group	local	end	F084	F087	root	root	G87 G3	G75	G87 G63
+inclusive	agreed	2	group	local	start	F084	F102	root	root	G87 G3 G75		G87 G3
+inclusive	agreed	2	group	local	end	F110	F084	root	root	G87 G3	G57 G54	G75
+inclusive	agreed	2	group	local	start	F112	F084	root	root	G3 G75	G87 G54	G87
+inclusive	agreed	2	group	across	end	F084	F175	root	both	G87 G3	G75	G87 G54
+inclusive	agreed	2	group	across	end	F084	F177	root	blade	G87 G3	G75	G87 G54
+inclusive	agreed	2	group	across	end	F084	F218	root	blade	G87 G3	G75	G87 G54
+inclusive	agreed	2	group	across	end	F130	F085	both	root	G87 G3 G296 G87 G54		G75
+inclusive	agreed	2	group	local	end	F102	F087	root	root	G87 G3 G87	G3 G75	G63
+inclusive	agreed	2	group	local	end	F110	F087	root	root	G87 G3	G57 G54	G87 G63
+inclusive	agreed	2	group	across	end	F129	F087	both	root	G87 G3 G87	G54 G63	G63
+inclusive	agreed	2	group	across	end	F175	F087	both	root	G87 G3 G87	G54	G63
+inclusive	agreed	2	group	across	end	F177	F087	blade	root	G87 G3 G87	G54	G63
+inclusive	agreed	2	group	across	start	F186	F087	both	root	G3 G87 G63	G64 G57	G87
+inclusive	agreed	2	group	across	start	F192	F087	blade	root	G3 G87 G63	G57 G54	G87
+inclusive	agreed	2	group	across	end	F218	F087	blade	root	G87 G3 G87	G54	G63
+inclusive	agreed	2	group	across	end	F087	F219	root	blade	G87 G3 G87 G63		G75
+inclusive	agreed	2	group	across	end	F232	F087	both	root	G87 G3 G87	G4 G75	G63
+inclusive	agreed	2	group	across	start	F187	F088	both	root	G57 G63	G87 G63	G64
+inclusive	agreed	2	group	across	end	F089	F132	root	both	G2 G87	G4 G75	G54 G63
+inclusive	agreed	2	group	across	start	F089	F232	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	2	group	local	end	F091	F106	root	root	G63 G13	G75	G87
+inclusive	agreed	2	group	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3
+inclusive	agreed	2	group	across	end	F129	F095	both	root	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	2	group	across	end	F175	F095	both	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	across	end	F177	F095	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	across	end	F218	F095	blade	root	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	group	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+inclusive	agreed	2	group	local	end	F112	F097	root	root	G87 G54	G3 G75	G64 G75
+inclusive	agreed	2	group	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+inclusive	agreed	2	group	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+inclusive	agreed	2	group	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+inclusive	agreed	2	group	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+inclusive	agreed	2	group	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+inclusive	agreed	2	group	local	end	F112	F100	root	root	G87 G54	G3 G75	G63 G75
+inclusive	agreed	2	group	across	start	F175	F101	both	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	group	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	group	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+inclusive	agreed	2	group	across	start	F218	F101	blade	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	group	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+inclusive	agreed	2	group	across	end	F102	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	2	group	across	end	F102	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	group	across	end	F102	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	group	across	end	F102	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	group	across	end	F102	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	group	across	end	F102	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	group	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+inclusive	agreed	2	group	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+inclusive	agreed	2	group	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+inclusive	agreed	2	group	across	start	F105	F237	root	both	G57 G63 G75	G63	G75 G7
+inclusive	agreed	2	group	across	end	F129	F107	both	root	G87 G3 G87 G54 G63		G57 G63
+inclusive	agreed	2	group	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+inclusive	agreed	2	group	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+inclusive	agreed	2	group	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+inclusive	agreed	2	group	across	start	F108	F237	root	both	G57 G63 G75	G87 G63	G75 G7
+inclusive	agreed	2	group	across	end	F109	F117	root	both	G87 G3 G296	G2 G75	G57 G63
+inclusive	agreed	2	group	across	end	F109	F130	root	both	G87 G3 G296	G2 G75	G87 G54
+inclusive	agreed	2	group	across	end	F110	F175	root	both	G87 G3	G57 G54	G87 G54
+inclusive	agreed	2	group	across	end	F110	F177	root	blade	G87 G3	G57 G54	G87 G54
+inclusive	agreed	2	group	across	end	F110	F218	root	blade	G87 G3	G57 G54	G87 G54
+inclusive	agreed	2	group	local	end	F117	F130	both	both	G87 G3 G296	G57 G63	G87 G54
+inclusive	agreed	2	group	across	end	F190	F123	both	both	G63 G87 G63 G57	G63 G75	G8 G799
+inclusive	agreed	2	group	across	end	F124	F186	both	both	G64 G57 G3 G87	G4	G63
+inclusive	agreed	2	group	across	start	F222	F126	blade	both	G296 G296 G87 G63	G296	G87 G3
+inclusive	agreed	2	group	across	end	F126	F231	both	both	G87 G3 G296 G296 G87 G63		G13
+inclusive	agreed	2	group	local	start	F132	F129	both	both	G87 G54 G63	G2	G87 G3
+inclusive	agreed	2	group	across	end	F175	F129	both	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	group	across	end	F177	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	group	across	end	F218	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	group	across	end	F129	F219	both	blade	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	2	group	across	end	F232	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	2	group	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+inclusive	agreed	2	group	across	end	F175	F219	both	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	group	across	end	F232	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	group	across	end	F177	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	group	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	group	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+inclusive	agreed	2	group	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	2	group	local	end	F218	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	group	local	end	F232	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	group	local	end	F232	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	tags	local	end	F001	F002	root	root	G87 G63 G57 G54		G64
+inclusive	agreed	2	tags	local	end	F001	F006	root	both	G87 G63 G57	G54	G799
+inclusive	agreed	2	tags	across	end	F001	F108	root	root	G87 G63 G57	G54	G63 G75
+inclusive	agreed	2	tags	across	start	F110	F001	root	root	G57 G54	G87 G3/G3u	G87 G63
+inclusive	agreed	2	tags	across	end	F001	F187	root	both	G87 G63 G57	G54	G63
+inclusive	agreed	2	tags	local	end	F002	F006	root	both	G87 G63 G57	G54 G64	G799
+inclusive	agreed	2	tags	across	end	F002	F108	root	root	G87 G63 G57	G54 G64	G63 G75
+inclusive	agreed	2	tags	across	end	F002	F187	root	both	G87 G63 G57	G54 G64	G63
+inclusive	agreed	2	tags	across	end	F003	F024	root	both	G87 G54 G64 G57	G63	G799
+inclusive	agreed	2	tags	across	start	F003	F040	root	both	G64 G57 G63	G87 G54	G63 G87
+inclusive	agreed	2	tags	across	start	F088	F003	root	root	G64 G57 G63		G87 G54
+inclusive	agreed	2	tags	across	end	F003	F097	root	root	G87 G54 G64	G57 G63	G75
+inclusive	agreed	2	tags	local	end	F004	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	tags	across	end	F004	F028	root	root	G87 G3 G87	G3 G75	G63 G13//1
+inclusive	agreed	2	tags	across	end	F004	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	tags	across	end	F004	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	2	tags	across	end	F004	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	tags	across	end	F004	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	tags	across	end	F004	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	tags	across	end	F004	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	tags	across	end	F004	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	tags	across	end	F005	F050	both	both	G87 G3 G57	G54 G75	G799
+inclusive	agreed	2	tags	across	start	F236	F005	both	both	G57 G54 G75	G64 G13//2	G87 G3
+inclusive	agreed	2	tags	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+inclusive	agreed	2	tags	across	start	F050	F006	both	both	G57 G799	G87 G3	G87 G63
+inclusive	agreed	2	tags	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+inclusive	agreed	2	tags	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+inclusive	agreed	2	tags	local	end	F009	F020	both	both	G87 G3 G75 G64 G57		G63 G75
+inclusive	agreed	2	tags	local	end	F010	F017	both	both	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	2	tags	across	end	F028	F010	root	both	G87 G3 G87 G63	G13//1	G57 G799
+inclusive	agreed	2	tags	across	end	F010	F219	both	blade	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	2	tags	across	end	F013	F222	both	blade	G296 G296 G296 G87	G4 G75	G63
+inclusive	agreed	2	tags	across	start	F014	F087	both	root	G87 G63	G6 G296	G87 G3/G3a
+inclusive	agreed	2	tags	across	start	F222	F014	blade	both	G296 G87 G63	G296 G296	G6
+inclusive	agreed	2	tags	across	start	F175	F016	both	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	tags	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	tags	across	start	F218	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	tags	local	end	F028	F017	root	both	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	2	tags	across	end	F062	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	tags	across	end	F129	F017	both	both	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	2	tags	across	end	F175	F017	both	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	tags	across	end	F177	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	tags	across	end	F218	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	tags	across	end	F232	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	tags	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+inclusive	agreed	2	tags	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+inclusive	agreed	2	tags	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+inclusive	agreed	2	tags	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+inclusive	agreed	2	tags	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+inclusive	agreed	2	tags	across	start	F023	F175	both	both	G3 G87 G54	G1	G87
+inclusive	agreed	2	tags	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	2	tags	across	start	F023	F218	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	2	tags	local	start	F030	F024	both	both	G54 G64 G57 G799	G63 G57	G87
+inclusive	agreed	2	tags	across	end	F024	F097	both	root	G87 G54 G64	G57 G799	G75
+inclusive	agreed	2	tags	across	start	F024	F113	both	root	G87 G54 G64 G57 G799		G64
+inclusive	agreed	2	tags	across	start	F025	F079	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	2	tags	across	start	F025	F095	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	2	tags	across	start	F097	F025	root	both	G87 G54 G64 G75		G87 G3
+inclusive	agreed	2	tags	across	end	F129	F025	both	both	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	2	tags	across	end	F175	F025	both	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	tags	across	end	F177	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	tags	across	end	F218	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	tags	local	start	F028	F043	root	both	G87 G63 G13//1	G87 G3	G87 G7/G7a
+inclusive	agreed	2	tags	local	end	F062	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	2	tags	across	end	F129	F028	both	root	G87 G3 G87	G54 G63	G63 G13//1
+inclusive	agreed	2	tags	across	end	F175	F028	both	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	2	tags	across	end	F177	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	2	tags	across	end	F218	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	2	tags	across	end	F028	F219	root	blade	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	2	tags	across	end	F232	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	2	tags	across	start	F030	F113	both	root	G54 G64 G57 G799	G63 G57	G64 G87
+inclusive	agreed	2	tags	across	start	F081	F033	root	both	G87 G54 G75	G87 G54	G64
+inclusive	agreed	2	tags	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+inclusive	agreed	2	tags	across	start	F088	F040	root	both	G64 G57 G63		G63 G87
+inclusive	agreed	2	tags	local	start	F050	F054	both	both	G87 G3 G57 G799		G296 G296
+inclusive	agreed	2	tags	across	start	F050	F125	both	both	G87 G3 G57 G799		G296
+inclusive	agreed	2	tags	across	end	F050	F175	both	both	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	tags	across	end	F050	F177	both	blade	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	tags	across	end	F050	F218	both	blade	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	tags	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+inclusive	agreed	2	tags	across	start	F130	F053	both	both	G296 G87 G54	G87 G3	G5
+inclusive	agreed	2	tags	across	start	F053	F175	both	both	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	tags	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	tags	across	start	F053	F218	both	blade	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	tags	across	start	F125	F054	both	both	G296 G87 G3 G57 G799		G296
+inclusive	agreed	2	tags	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+inclusive	agreed	2	tags	across	end	F188	F058	both	both	G87 G3 G57 G63 G57	G63	G799
+inclusive	agreed	2	tags	across	start	F089	F062	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	2	tags	across	end	F062	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	2	tags	across	end	F062	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	tags	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	tags	across	end	F062	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	tags	across	end	F062	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	tags	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	2	tags	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	2	tags	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	2	tags	across	start	F068	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	2	tags	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+inclusive	agreed	2	tags	local	end	F088	F069	root	root	G64 G57 G63		G57 G63
+inclusive	agreed	2	tags	local	end	F069	F098	root	both	G64 G57 G63 G57 G63		G75
+inclusive	agreed	2	tags	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+inclusive	agreed	2	tags	across	start	F188	F069	both	root	G57 G63 G57 G63	G87 G3	G64
+inclusive	agreed	2	tags	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+inclusive	agreed	2	tags	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+inclusive	agreed	2	tags	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+inclusive	agreed	2	tags	local	start	F112	F070	root	root	G3/G3a G75	G87 G54	G87
+inclusive	agreed	2	tags	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	2	tags	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	2	tags	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	2	tags	across	start	F076	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	2	tags	local	start	F097	F079	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	2	tags	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+inclusive	agreed	2	tags	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+inclusive	agreed	2	tags	across	start	F188	F082	both	root	G57 G63 G57 G63	G87 G3	G87
+inclusive	agreed	2	tags	local	end	F083	F089	root	root	G2 G87	G3/G3a G75	G4 G75
+inclusive	agreed	2	tags	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+inclusive	agreed	2	tags	local	start	F112	F083	root	root	G3/G3a G75	G87 G54	G2 G87
+inclusive	agreed	2	tags	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+inclusive	agreed	2	tags	local	end	F110	F084	root	root	G87 G3/G3u	G57 G54	G75
+inclusive	agreed	2	tags	across	start	F187	F088	both	root	G57 G63	G87 G63	G64
+inclusive	agreed	2	tags	across	end	F089	F132	root	both	G2 G87	G4 G75	G54 G63
+inclusive	agreed	2	tags	across	start	F089	F232	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	2	tags	local	end	F091	F106	root	root	G63 G13//2	G75	G87
+inclusive	agreed	2	tags	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	2	tags	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+inclusive	agreed	2	tags	local	end	F112	F097	root	root	G87 G54	G3/G3a G75	G64 G75
+inclusive	agreed	2	tags	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+inclusive	agreed	2	tags	local	start	F105	F098	root	both	G63 G57 G63 G75		G64 G57
+inclusive	agreed	2	tags	local	start	F098	F108	both	root	G63 G57 G63 G75	G64 G57	G87
+inclusive	agreed	2	tags	across	start	F098	F190	both	both	G63 G57 G63 G75	G64 G57	G63 G87
+inclusive	agreed	2	tags	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+inclusive	agreed	2	tags	local	end	F112	F100	root	root	G87 G54	G3/G3a G75	G63 G75
+inclusive	agreed	2	tags	across	start	F175	F101	both	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	tags	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	tags	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+inclusive	agreed	2	tags	across	start	F218	F101	blade	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	tags	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+inclusive	agreed	2	tags	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+inclusive	agreed	2	tags	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+inclusive	agreed	2	tags	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+inclusive	agreed	2	tags	across	start	F105	F237	root	both	G57 G63 G75	G63	G75 G7/G7a
+inclusive	agreed	2	tags	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+inclusive	agreed	2	tags	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+inclusive	agreed	2	tags	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+inclusive	agreed	2	tags	across	start	F108	F237	root	both	G57 G63 G75	G87 G63	G75 G7/G7a
+inclusive	agreed	2	tags	local	end	F117	F130	both	both	G87 G3 G296	G57 G63	G87 G54
+inclusive	agreed	2	tags	across	end	F190	F123	both	both	G63 G87 G63 G57	G63 G75	G8 G799
+inclusive	agreed	2	tags	across	end	F124	F186	both	both	G64 G57 G3 G87	G4	G63
+inclusive	agreed	2	tags	across	start	F222	F126	blade	both	G296 G296 G87 G63	G296	G87 G3
+inclusive	agreed	2	tags	across	end	F126	F231	both	both	G87 G3 G296 G296 G87 G63		G13//2
+inclusive	agreed	2	tags	local	start	F132	F129	both	both	G87 G54 G63	G2	G87 G3
+inclusive	agreed	2	tags	across	end	F175	F129	both	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	tags	across	end	F177	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	tags	across	end	F218	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	tags	across	end	F129	F219	both	blade	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	2	tags	across	end	F232	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	2	tags	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+inclusive	agreed	2	tags	across	end	F175	F219	both	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	tags	across	end	F232	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	tags	across	end	F177	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	tags	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	tags	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+inclusive	agreed	2	tags	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	2	tags	local	end	F218	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	tags	local	end	F232	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	tags	local	end	F232	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	cuts	local	end	F001	F002	root	root	G87 G63 G57 G54		G64
+inclusive	agreed	2	cuts	local	end	F001	F006	root	both	G87 G63 G57	G54	G799
+inclusive	agreed	2	cuts	across	end	F001	F108	root	root	G87 G63 G57	G54	G63 G75
+inclusive	agreed	2	cuts	across	start	F110	F001	root	root	G57 G54	G87 G3/G3u	G87 G63
+inclusive	agreed	2	cuts	across	end	F001	F187	root	both	G87 G63 G57	G54	G63
+inclusive	agreed	2	cuts	local	end	F002	F006	root	both	G87 G63 G57	G54 G64	G799
+inclusive	agreed	2	cuts	across	end	F002	F108	root	root	G87 G63 G57	G54 G64	G63 G75
+inclusive	agreed	2	cuts	across	end	F002	F187	root	both	G87 G63 G57	G54 G64	G63
+inclusive	agreed	2	cuts	across	end	F003	F024	root	both	G87 G54 G64 G57	G63	G799
+inclusive	agreed	2	cuts	across	start	F003	F040	root	both	G64 G57 G63	G87 G54	G63 G87
+inclusive	agreed	2	cuts	across	start	F088	F003	root	root	G64 G57 G63		G87 G54
+inclusive	agreed	2	cuts	across	end	F003	F097	root	root	G87 G54 G64	G57 G63	G75
+inclusive	agreed	2	cuts	local	end	F004	F017	root	both	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	cuts	across	end	F004	F028	root	root	G87 G3 G87	G3 G75	G63 G13//1
+inclusive	agreed	2	cuts	across	end	F004	F062	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	cuts	across	end	F004	F129	root	both	G87 G3 G87	G3 G75	G54 G63
+inclusive	agreed	2	cuts	across	end	F004	F175	root	both	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	cuts	across	end	F004	F177	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	cuts	across	end	F004	F218	root	blade	G87 G3 G87	G3 G75	G54
+inclusive	agreed	2	cuts	across	end	F004	F219	root	blade	G87 G3 G87	G3 G75	G63 G75
+inclusive	agreed	2	cuts	across	end	F004	F232	root	both	G87 G3 G87	G3 G75	G4 G75
+inclusive	agreed	2	cuts	across	end	F005	F050	both	both	G87 G3 G57	G54 G75	G799
+inclusive	agreed	2	cuts	across	start	F236	F005	both	both	G57 G54 G75	G64 G13//2	G87 G3
+inclusive	agreed	2	cuts	local	start	F006	F010	both	both	G87 G63 G57 G799		G87 G3
+inclusive	agreed	2	cuts	across	start	F050	F006	both	both	G57 G799	G87 G3	G87 G63
+inclusive	agreed	2	cuts	across	end	F108	F006	root	both	G87 G63 G57	G63 G75	G799
+inclusive	agreed	2	cuts	across	end	F187	F006	both	both	G87 G63 G57	G63	G799
+inclusive	agreed	2	cuts	local	end	F009	F020	both	both	G87 G3 G75 G64 G57		G63 G75
+inclusive	agreed	2	cuts	local	end	F010	F017	both	both	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	2	cuts	across	end	F028	F010	root	both	G87 G3 G87 G63	G13//1	G57 G799
+inclusive	agreed	2	cuts	across	end	F010	F219	both	blade	G87 G3 G87 G63	G57 G799	G75
+inclusive	agreed	2	cuts	across	end	F013	F222	both	blade	G296 G296 G296 G87	G4 G75	G63
+inclusive	agreed	2	cuts	across	start	F014	F087	both	root	G87 G63	G6 G296	G87 G3/G3a
+inclusive	agreed	2	cuts	across	start	F222	F014	blade	both	G296 G87 G63	G296 G296	G6
+inclusive	agreed	2	cuts	across	start	F175	F016	both	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	cuts	across	start	F177	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	cuts	across	start	F218	F016	blade	both	G87 G3 G87 G54		G296 G3
+inclusive	agreed	2	cuts	local	end	F028	F017	root	both	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	2	cuts	across	end	F062	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	cuts	across	end	F129	F017	both	both	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	2	cuts	across	end	F175	F017	both	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	cuts	across	end	F177	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	cuts	across	end	F218	F017	blade	both	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	cuts	across	end	F232	F017	both	both	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	cuts	local	end	F019	F029	both	both	G87 G3/G3a G13//2		G64 G13//1
+inclusive	agreed	2	cuts	across	end	F019	F070	both	root	G87 G3/G3a	G13//2	G75
+inclusive	agreed	2	cuts	across	end	F019	F087	both	root	G87 G3/G3a	G13//2	G87 G63
+inclusive	agreed	2	cuts	local	start	F053	F023	both	both	G87 G54	G5 G296	G1 G3
+inclusive	agreed	2	cuts	across	start	F023	F101	both	root	G87 G54	G1 G3	G57 G63
+inclusive	agreed	2	cuts	across	start	F023	F175	both	both	G3 G87 G54	G1	G87
+inclusive	agreed	2	cuts	across	start	F023	F177	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	2	cuts	across	start	F023	F218	both	blade	G3 G87 G54	G1	G87
+inclusive	agreed	2	cuts	local	start	F030	F024	both	both	G54 G64 G57 G799	G63 G57	G87
+inclusive	agreed	2	cuts	across	end	F024	F097	both	root	G87 G54 G64	G57 G799	G75
+inclusive	agreed	2	cuts	across	start	F024	F113	both	root	G87 G54 G64 G57 G799		G64
+inclusive	agreed	2	cuts	across	start	F025	F079	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	2	cuts	across	start	F025	F095	both	root	G87 G54 G64 G75	G87 G3	G87 G3/G3b
+inclusive	agreed	2	cuts	across	start	F097	F025	root	both	G87 G54 G64 G75		G87 G3
+inclusive	agreed	2	cuts	across	end	F129	F025	both	both	G87 G3 G87 G54	G63	G64 G75
+inclusive	agreed	2	cuts	across	end	F175	F025	both	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	cuts	across	end	F177	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	cuts	across	end	F218	F025	blade	both	G87 G3 G87 G54		G64 G75
+inclusive	agreed	2	cuts	local	start	F028	F043	root	both	G87 G63 G13//1	G87 G3	G87 G7/G7a
+inclusive	agreed	2	cuts	local	end	F062	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	2	cuts	across	end	F129	F028	both	root	G87 G3 G87	G54 G63	G63 G13//1
+inclusive	agreed	2	cuts	across	end	F175	F028	both	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	2	cuts	across	end	F177	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	2	cuts	across	end	F218	F028	blade	root	G87 G3 G87	G54	G63 G13//1
+inclusive	agreed	2	cuts	across	end	F028	F219	root	blade	G87 G3 G87 G63	G13//1	G75
+inclusive	agreed	2	cuts	across	end	F232	F028	both	root	G87 G3 G87	G4 G75	G63 G13//1
+inclusive	agreed	2	cuts	across	start	F030	F113	both	root	G54 G64 G57 G799	G63 G57	G64 G87
+inclusive	agreed	2	cuts	across	start	F081	F033	root	both	G87 G54 G75	G87 G54	G64
+inclusive	agreed	2	cuts	across	end	F133	F034	both	both	G87 G7/G7a G2 G87 G63		G57 G799
+inclusive	agreed	2	cuts	across	start	F088	F040	root	both	G64 G57 G63		G63 G87
+inclusive	agreed	2	cuts	local	start	F050	F054	both	both	G87 G3 G57 G799		G296 G296
+inclusive	agreed	2	cuts	across	start	F050	F125	both	both	G87 G3 G57 G799		G296
+inclusive	agreed	2	cuts	across	end	F050	F175	both	both	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	cuts	across	end	F050	F177	both	blade	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	cuts	across	end	F050	F218	both	blade	G87 G3	G57 G799	G87 G54
+inclusive	agreed	2	cuts	across	start	F053	F101	both	root	G87 G54	G5 G296	G57 G63
+inclusive	agreed	2	cuts	across	start	F130	F053	both	both	G296 G87 G54	G87 G3	G5
+inclusive	agreed	2	cuts	across	start	F053	F175	both	both	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	cuts	across	start	F053	F177	both	blade	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	cuts	across	start	F053	F218	both	blade	G87 G54	G5 G296	G87 G3
+inclusive	agreed	2	cuts	across	start	F125	F054	both	both	G296 G87 G3 G57 G799		G296
+inclusive	agreed	2	cuts	across	start	F058	F179	both	both	G57 G63 G57 G799	G87 G3	G87 G63
+inclusive	agreed	2	cuts	across	end	F188	F058	both	both	G87 G3 G57 G63 G57	G63	G799
+inclusive	agreed	2	cuts	across	end	F062	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	2	cuts	across	end	F062	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	cuts	across	end	F062	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	cuts	across	end	F062	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	cuts	across	end	F062	F219	both	blade	G87 G3 G87	G4 G75	G63 G75
+inclusive	agreed	2	cuts	local	end	F077	F068	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	2	cuts	local	start	F068	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	2	cuts	local	start	F068	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	2	cuts	across	start	F068	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	2	cuts	local	start	F069	F082	root	root	G57 G63 G57 G63	G64	G87
+inclusive	agreed	2	cuts	local	end	F088	F069	root	root	G64 G57 G63		G57 G63
+inclusive	agreed	2	cuts	across	start	F069	F187	root	both	G63 G57 G63	G64 G57	G87
+inclusive	agreed	2	cuts	across	start	F188	F069	both	root	G57 G63 G57 G63	G87 G3	G64
+inclusive	agreed	2	cuts	local	start	F070	F083	root	root	G87 G3/G3a G75		G2
+inclusive	agreed	2	cuts	local	end	F070	F087	root	root	G87 G3/G3a	G75	G87 G63
+inclusive	agreed	2	cuts	local	start	F070	F102	root	root	G87 G3/G3a G75		G87 G3/G3b
+inclusive	agreed	2	cuts	local	start	F112	F070	root	root	G3/G3a G75	G87 G54	G87
+inclusive	agreed	2	cuts	local	end	F077	F076	root	root	G87 G3/G3a G57	G54 G87	G63 G75
+inclusive	agreed	2	cuts	local	start	F076	F105	root	root	G57 G63 G75	G87 G3/G3a	G63
+inclusive	agreed	2	cuts	local	start	F076	F108	root	root	G57 G63 G75	G87 G3/G3a	G87 G63
+inclusive	agreed	2	cuts	across	start	F076	F237	root	both	G57 G63 G75	G87 G3/G3a	G75 G7/G7a
+inclusive	agreed	2	cuts	local	start	F097	F079	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	2	cuts	local	end	F082	F080	root	root	G87 G57 G63	G57 G63	G87
+inclusive	agreed	2	cuts	across	start	F082	F187	root	both	G63 G57 G63	G87 G57	G87
+inclusive	agreed	2	cuts	across	start	F188	F082	both	root	G57 G63 G57 G63	G87 G3	G87
+inclusive	agreed	2	cuts	local	end	F083	F089	root	root	G2 G87	G3/G3a G75	G4 G75
+inclusive	agreed	2	cuts	local	start	F083	F102	root	root	G87 G3/G3a G75	G2	G87 G3/G3b
+inclusive	agreed	2	cuts	local	start	F112	F083	root	root	G3/G3a G75	G87 G54	G2 G87
+inclusive	agreed	2	cuts	across	end	F083	F132	root	both	G2 G87	G3/G3a G75	G54 G63
+inclusive	agreed	2	cuts	local	end	F110	F084	root	root	G87 G3/G3u	G57 G54	G75
+inclusive	agreed	2	cuts	across	start	F187	F088	both	root	G57 G63	G87 G63	G64
+inclusive	agreed	2	cuts	across	end	F089	F132	root	both	G2 G87	G4 G75	G54 G63
+inclusive	agreed	2	cuts	across	start	F089	F232	root	both	G87 G4 G75	G2	G87 G3
+inclusive	agreed	2	cuts	local	end	F091	F106	root	root	G63 G13//2	G75	G87
+inclusive	agreed	2	cuts	local	start	F097	F095	root	root	G87 G54 G64 G75		G87 G3/G3b
+inclusive	agreed	2	cuts	local	end	F100	F097	root	root	G87 G54	G63 G75	G64 G75
+inclusive	agreed	2	cuts	local	end	F112	F097	root	root	G87 G54	G3/G3a G75	G64 G75
+inclusive	agreed	2	cuts	across	start	F138	F097	both	root	G64 G75	G64 G2	G87 G54
+inclusive	agreed	2	cuts	local	start	F100	F105	root	root	G63 G75	G87 G54	G63 G57
+inclusive	agreed	2	cuts	local	end	F112	F100	root	root	G87 G54	G3/G3a G75	G63 G75
+inclusive	agreed	2	cuts	across	start	F175	F101	both	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	cuts	across	start	F177	F101	blade	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	cuts	across	end	F101	F178	root	both	G57 G63 G87	G54	G799
+inclusive	agreed	2	cuts	across	start	F218	F101	blade	root	G87 G54	G87 G3	G57 G63
+inclusive	agreed	2	cuts	across	start	F101	F225	root	blade	G57 G63 G87 G54		G63
+inclusive	agreed	2	cuts	local	start	F105	F108	root	root	G63 G57 G63 G75		G87
+inclusive	agreed	2	cuts	across	start	F105	F190	root	both	G63 G57 G63 G75		G63 G87
+inclusive	agreed	2	cuts	across	end	F105	F225	root	blade	G63 G57 G63	G75	G87 G54
+inclusive	agreed	2	cuts	across	start	F105	F237	root	both	G57 G63 G75	G63	G75 G7/G7a
+inclusive	agreed	2	cuts	across	end	F179	F108	both	root	G87 G63 G57 G63	G57 G799	G75
+inclusive	agreed	2	cuts	across	end	F187	F108	both	root	G87 G63 G57 G63		G75
+inclusive	agreed	2	cuts	across	start	F108	F190	root	both	G87 G63 G57 G63 G75		G63
+inclusive	agreed	2	cuts	across	start	F108	F237	root	both	G57 G63 G75	G87 G63	G75 G7/G7a
+inclusive	agreed	2	cuts	local	end	F117	F130	both	both	G87 G3 G296	G57 G63	G87 G54
+inclusive	agreed	2	cuts	across	end	F190	F123	both	both	G63 G87 G63 G57	G63 G75	G8 G799
+inclusive	agreed	2	cuts	across	end	F124	F186	both	both	G64 G57 G3 G87	G4	G63
+inclusive	agreed	2	cuts	across	start	F222	F126	blade	both	G296 G296 G87 G63	G296	G87 G3
+inclusive	agreed	2	cuts	across	end	F126	F231	both	both	G87 G3 G296 G296 G87 G63		G13//2
+inclusive	agreed	2	cuts	local	start	F132	F129	both	both	G87 G54 G63	G2	G87 G3
+inclusive	agreed	2	cuts	across	end	F175	F129	both	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	cuts	across	end	F177	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	cuts	across	end	F218	F129	blade	both	G87 G3 G87 G54		G63
+inclusive	agreed	2	cuts	across	end	F129	F219	both	blade	G87 G3 G87	G54 G63	G63 G75
+inclusive	agreed	2	cuts	across	end	F232	F129	both	both	G87 G3 G87	G4 G75	G54 G63
+inclusive	agreed	2	cuts	local	start	F137	F138	both	both	G2 G64 G75	G75 G3	G64
+inclusive	agreed	2	cuts	across	end	F175	F219	both	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	cuts	across	end	F232	F175	both	both	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	cuts	across	end	F177	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	cuts	across	end	F232	F177	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	cuts	local	end	F187	F179	both	both	G87 G63 G57 G63		G57 G799
+inclusive	agreed	2	cuts	local	start	F192	F186	blade	both	G3 G87 G63	G57 G54	G64 G57
+inclusive	agreed	2	cuts	local	end	F218	F219	blade	blade	G87 G3 G87	G54	G63 G75
+inclusive	agreed	2	cuts	local	end	F232	F218	both	blade	G87 G3 G87	G4 G75	G54
+inclusive	agreed	2	cuts	local	end	F232	F219	both	blade	G87 G3 G87	G4 G75	G63 G75

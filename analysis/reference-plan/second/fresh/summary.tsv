@@ -1,0 +1,9 @@
+sample	comparison	boundaries	runs	split_sites	split_families	joined_sites	joined_families	pairs	families	two_sides	families_two_sides	exact	exact_families	previous_known	previous_match	next_known	next_match
+plant	fresh	all	1468	0	0	19	10	0	0	0	0	0	0	0	0	0	0
+plant	vs_early	all	1468	0	0	19	10	20	9	11	6	0	0	14	0	15	0
+plant	fresh	firm	1468	0	0	6	4	0	0	0	0	0	0	0	0	0	0
+plant	vs_early	firm	1468	0	0	6	4	2	2	1	1	0	0	2	0	1	0
+pool	fresh	all	6853	4	3	44	9	24	3	9	3	0	0	12	0	18	0
+pool	vs_early	all	6853	4	3	44	9	78	8	29	6	0	0	41	0	60	0
+pool	fresh	firm	6853	0	0	11	7	0	0	0	0	0	0	0	0	0	0
+pool	vs_early	firm	6853	0	0	11	7	4	3	2	1	0	0	4	0	2	0

@@ -1,0 +1,5 @@
+# Decision before scoring scans 55–112
+
+On the first 146 sites, G75 immediately after the drawing is the strongest lead relative to its baseline (20 against 4.49 from matched same-row gaps). Its appearance here is hard to explain by running out of room on the approach to a stem. It would make a useful check on treating every group beginning with the curl like an ordinary prefix. **Primary prediction** on withheld scans, G75 is more frequent just after a screened drawing than after ordinary 20–80 px gaps on the same row. Call it a clear transfer if the leaf-resampled 95% interval lies wholly above zero and the sign of the comparison survives all indexed gaps up to 80 px. Also compare the first position of the same line near the left margin, a stricter test of a special restart rather than a general preference for beginnings. If this fails, avoid claiming a specific marker.
+
+Secondary predictions from development. G75 before a drawing also exceeds ordinary and true right-edge rates. G799 occurs more at the outer right than before a drawing. Compare all these on the same rows. Do not select by abundance on the withheld pages or alter the geometry or screen.

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two groups in the same order · Beinecke MS 408</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:84px}body{margin:0;background:#f6f4eb;color:#203530;font:17px/1.49 system-ui,sans-serif}
+main,header,nav div,footer{max-width:1070px;margin:auto;padding:0 24px}header{padding-top:38px}a{color:#145853;text-underline-offset:3px}nav{background:#fffcf4;position:sticky;top:0;z-index:2;border-block:1px solid #ccc9ba}nav div{display:flex;align-items:center;gap:23px;padding-block:12px;overflow:auto;white-space:nowrap;font-size:15px}
+nav a{text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer;background:#23483f;color:#fff;border:0;border-radius:4px;padding:7px 12px;margin-left:auto}
+h1,h2{font:normal clamp(30px,5vw,52px)/1.07 Georgia,serif;margin:12px 0}h2{font-size:clamp(28px,4vw,36px)}h2 span,header small{font:600 13px/1.4 system-ui;letter-spacing:1.75px;color:#8e442e}h2 span{display:inline-block;margin-right:16px;vertical-align:middle}
+.lead,header p{max-width:850px;margin:12px 0 23px}section{padding:30px 0 38px;border-bottom:1px solid #c8caba}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}figure{padding:14px 16px 16px;margin:0;background:#fffdf6;border:1px solid #ddd6c9;border-radius:7px;min-width:0}figcaption{font-size:16px;font-weight:650;margin-bottom:10px}figure p{font-size:16px;margin:12px 0 8px}small{font-size:13px;color:#535d56;display:block}figure.wide{grid-column:1/-1}
+.view{display:block;width:100%;margin:0;padding:0;line-height:0;position:relative;cursor:zoom-in;background:transparent}img{width:100%;height:auto;border-radius:3px}b{position:absolute;height:4px;border-radius:2px;box-shadow:0 0 0 1px #fffbdf}.plain b{display:none}.four{background:#00645e}.tail{background:#5940ae}.name{background:#bd4816}.m{background:#33454a}em{font-style:normal;display:inline-block;color:white;border-radius:3px;padding:3px 8px;font-size:13px}header p:last-child{display:flex;flex-wrap:wrap;gap:6px}
+dialog{background:#fffcf4;border:none;width:min(1440px,97vw);border-radius:8px}dialog::backdrop{background:#0b211fdd}dialog div{display:flex;align-items:center;margin-bottom:12px}dialog img{max-height:76vh;object-fit:contain}footer{padding-block:26px;font-size:14px}
+@media(max-width:710px){.grid{grid-template-columns:1fr}nav div{gap:16px}main,header,nav div,footer{padding-inline:13px}figure{padding:10px}b{height:3px}h2 span{display:block;margin-bottom:6px}}
+@media print{nav,dialog{display:none}figure{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><small>BEINECKE MS 408 &nbsp; / &nbsp; PLANT PAGES &nbsp; / &nbsp; 25 DEC 2026</small>
+<h1>Two groups in the same order</h1>
+<p>Start with the captions on f99r and follow their shapes onto f33v. Coloured lines locate the ink being compared. They leave the readings and divisions open. Select a photograph to enlarge it without marks.</p>
+<p><em class="name">Red root · F069</em><em class="four">Four positions · F073 and variants</em><em class="tail">Three following positions</em><em class="m">Other comparisons</em></p></header>
+<nav><div><a href="#pair">Two captions</a><a href="#stem">Across the stem</a><a href="#other">Other plants</a><a href="#wheels">Two wheels</a><a href="#poppy">Poppy test</a><button type="button" id="toggle">Hide marks</button></div></nav>
+<main><!--evidence--></main>
+<footer>Ordinary colour photographs from Yale University Library. Coordinates use original pixels. <a href="README.md">Findings</a> · <a href="readers.md">Readings</a> · <a href="sources.tsv">Sources</a> · <a href="photos.tsv">Windows and checksums</a></footer>
+<dialog><div><strong></strong><button>Close</button></div><img alt=""></dialog>
+<script>
+const dialog=document.querySelector('dialog'),toggle=document.querySelector('#toggle');
+for(const photo of document.querySelectorAll('.view'))photo.onclick=()=>{
+const img=photo.querySelector('img');dialog.querySelector('img').src=img.src;dialog.querySelector('img').alt=img.alt;
+dialog.querySelector('strong').textContent=img.alt;dialog.showModal()};
+dialog.querySelector('button').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+toggle.onclick=()=>toggle.textContent=document.body.classList.toggle('plain')?'Show marks':'Hide marks'
+</script>
+</html>

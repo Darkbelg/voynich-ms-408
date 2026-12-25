@@ -1,0 +1,10 @@
+# A proposed phrase for dry in the second degree
+
+24 December 2026. H2. This changes the earlier [topic screen](../../../translation/README.md#L229) by predicting one complete run with a particular neighbour in the opening of a plant account. These four panels were already used in that study. This comparison is exploratory.
+
+Assume the plant identifications only for this check. Use the grades in the project’s record of Dorveaux's edition. Henbane and houseleek should agree on dryness but have differing degrees of cold. Peony should repeat the second quality in spite of its heat. Water lily should lack it despite its second-degree moisture. A shared degree marker alone would not have to distinguish these two. This assumes two written groups for two graded qualities, not that the source always spells out both grades separately.
+
+1. On scans 74 and 93 only, take physical rows 1–3 from the book. Look for each complete comparable run immediately after another comparable run in the same row and segment. No minimum number of positions. Keep uncertain spaces in the working divisions, count each joined location once, keep G13 whole and group variants for initial screening. Retain the locations and details.
+2. Keep every distinct second run shared across the two scans which has different immediate predecessors. Freeze the resulting list before consulting the comparison pages. If the list is empty stop. If several pass report all, without choosing by subsequent performance.
+3. On scan 168 expect each candidate as a second run following a predecessor different from both originals in the same opening window. On scan 6 expect no such second run even following a previously seen predecessor. Report occurrences regardless of predecessor as a diagnostic only. A candidate meeting both predictions would require direct inspection and independent comparisons before any translation.
+4. Record separately which candidates are supported on the two training pages with fully firm boundaries and finer variants, including G13 slants. No search elsewhere or adaptation of the window after a failure.

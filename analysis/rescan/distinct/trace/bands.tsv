@@ -1,0 +1,67 @@
+rule	block	scan	picture_panels	text_panels	intersection
+first	V01	161	f37v f47r f6r f95r2	f32r f93r	
+first	V02	161	f26v f27v f36r f95v2	f46r	
+first	V03	161	f39v f90r2	f46r f50v	
+first	V04	162	f10v f18v f6v	f27r f3r f42v f5r f87r	
+first	V05	162	f16r f27v f90r1		
+first	V06	162	f45r f54v f93v	f13v f23r f39v	
+first	V07	162	f17v f32v f66v	f11v f37v f51v f90r2	
+first	V08	162	f14r f41r f47v	f54v f90v2	
+first	V09	162	f26r f48v f94r	f8r	
+first	V10	162	f36r f47r f90v2	f34v f37v f43r f54v	
+first	V11	162	f55r	f39r f57r f90r2	
+first	V12	162	f27r f32v f51r f66v f90v2 f95v2	f30r f5r	
+first	V14	163	f18r f40v f55v	f55r f95r1 f96r	
+first	V15	163	f24v f26v f9r	f17r f39v f41r f7v	
+first	V16	163	f26r f33v f34r f48r	f26r f41r f93v	f26r
+first	V17	164	f18v f48r	f37v f54r	
+first	V18	164	f24r f4v f50r	f14r f1v f33v f37v f41v f5r f90v1 f90v2 f96r	
+first	V19	175	f28r f31r f36v f39v f41r f44r f45r f52v f96r	f21v f48r f96r	f96r
+first	V20	175	f40r f41r f46v f51r f96r	f22r f46r	
+first	V21	175	f44r f52v f54r f55v f87v f96r	f17v f43v f96r	f96r
+first	V22	175	f96v	f46r f93v	
+first	V23	176	f18v f37v f39r f54r f55r f7r f95v1	f15r	
+first	V24	176	f19v f27r f36v f41v f90v2	f45v	
+first	V25	176	f19v f37v f41r f55r f55v	f30v f43r f93v	
+first	V26	176	f5r	f48r	
+first	V27	177	f37r f37v f42v f5v f7v f8r f90r1 f90v1 f94r f96v		
+first	V28	177	f27r f30r f46v	f17v f20r f39r f93v f95r2	
+first	V29	178	f13v f14v f29v f46v f47r f49v f51r f54r f54v f90v2	f34r f49v f90r1 f90r2 f93r	f49v
+first	V38	180	f37v	f87r f94v	
+first	V39	180	f32v f47v	f48v	
+first	V41	180	f18v f23r	f24r f27r f33v f93v	
+first	V42	181	f18v f19r f29v f36r f48r f55r f87v f9v	f18v f55v f93v	f18v
+first	V44	182	f26r f40v f4v f93v	f17v f23r	
+five	V01	161		f32r f93r	
+five	V02	161		f46r	
+five	V03	161		f46r f50v	
+five	V04	162		f27r f3r f42v f5r f87r	
+five	V05	162			
+five	V06	162		f13v f23r f39v	
+five	V07	162		f11v f37v f51v f90r2	
+five	V08	162		f54v f90v2	
+five	V09	162		f8r	
+five	V10	162		f34v f37v f43r f54v	
+five	V11	162		f39r f57r f90r2	
+five	V12	162		f30r f5r	
+five	V14	163		f55r f95r1 f96r	
+five	V15	163		f17r f39v f41r f7v	
+five	V16	163		f26r f41r f93v	
+five	V17	164		f37v f54r	
+five	V18	164		f14r f1v f33v f37v f41v f5r f90v1 f90v2 f96r	
+five	V19	175	f10v f11v f13r f14r f14v f16v f18v f19r f19v f23r f25r f26r f27r f28r f28v f2r f31r f32v f35r f36v f37r f41r f43v f44r f45r f46v f47r f4v f52v f53v f5v f65v f6r f7v f96r f96v f9r f9v	f21v f48r f96r	f96r
+five	V20	175	f10v f13r f13v f14r f16v f18r f23r f27r f28r f31v f34r f35r f37v f3v f40r f41r f41v f43v f44v f47r f4r f51r f52v f53r f6r f7r f7v f87v f90r1 f90v2 f96v	f22r f46r	
+five	V21	175	f10r f10v f13r f13v f14r f16v f18v f19r f24r f24v f27r f28r f28v f32v f37r f37v f39v f43r f43v f44r f4v f51r f52v f65v f6r f87r f87v f90v2 f96v	f17v f43v f96r	f43v
+five	V22	175	f18v f23r f32v f44r f46r	f46r f93v	f46r
+five	V23	176	f10r f13r f18r f19v f23v f25r f26r f27r f30v f36v f37v f39r f3v f41v f42r f44v f46v f47r f4v f51v f54r f55r f65v f6r f7r f7v f87v f8v f90v2 f93r f95v1 f95v2 f96v f9v	f15r	
+five	V24	176	f19v f22r f25r f27r f28v f33r f35r f36v f38r f39v f3r f40v f41r f41v f47v f50r f51r f54r f65v f87r f90v2 f95v2 f9v	f45v	
+five	V25	176	f10v f19r f19v f28v f31v f34v f35r f35v f37v f40v f41r f41v f51r f52v f55r f55v f90v1 f90v2 f96r	f30v f43r f93v	
+five	V26	176	f22r f43v f49r f51v f5r	f48r	
+five	V27	177	f10r f15v f17r f17v f19r f1v f20r f22r f23r f24r f24v f25r f26r f26v f27r f27v f29r f30r f30v f32v f33r f34r f36r f37r f38r f40r f42v f44v f45r f47r f50r f53r f54v f55r f57r f5r f5v f65r f7v f90v1 f93r f95r1 f95v2 f96v f9v		
+five	V28	177	f11r f14v f25r f26r f26v f27r f27v f30r f30v f31r f35v f37v f43r f43v f46v f52r f5v f7v f90r2 f9v	f17v f20r f39r f93v f95r2	
+five	V29	178	f10r f11r f11v f13v f14v f17r f18r f19r f19v f20r f21r f21v f22r f23v f24r f25r f26r f26v f27r f27v f2v f30v f31r f34r f37r f38r f41v f42v f43r f43v f44v f45v f46v f4r f50v f51v f52v f53r f54r f5r f65r f87r f87v f90r2 f90v2 f94v f95r1 f95v2	f34r f49v f90r1 f90r2 f93r	f34r f90r2
+five	V38	180	f13v f19r f1v f24r f28v f33r f37r f37v f87v f96v	f87r f94v	
+five	V39	180	f10v f18r f23r f27r f32v f3r f47v f90v2 f9r	f48v	
+five	V41	180	f18v f22v f23r f39r f43r f45v f46r f95r2 f95v1	f24r f27r f33v f93v	
+five	V42	181	f14r f15r f15v f18r f18v f19v f20r f22r f24r f24v f29v f2r f2v f33v f34r f35v f36r f36v f37v f39r f39v f3v f40v f41r f43v f44r f44v f46r f47r f47v f48v f50r f52r f53r f55r f5v f65r f6r f87r f87v f8r f95v1 f96v f9v	f18v f55v f93v	f18v
+five	V44	182	f17v f20r f24v f26r f35r f38r f39v f40v f41r f43v f4v f50v f53v f54r f54v f55r f5v f6v f90r1 f90v2 f93r	f17v f23r	f17v

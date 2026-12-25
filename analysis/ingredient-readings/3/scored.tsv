@@ -1,0 +1,25 @@
+set	id	source	line	role	wording	first_role	first_guess	role1	words1	second_role	second_guess	role2	words2
+worked	W1	GOR	32227	material	çumo de virga pastoris	material	çumo de endiuia	hit	miss	material	çumo de yerua de huerto	hit	miss
+worked	W2	GOR	18470	prepare	sea fecho axarope	prepare	fagase axarope	hit	miss	prepare	sea fecho axarope	hit	hit
+worked	W3	GOR	19907	material	fojas de acipres	material	agallas	hit	miss	material	moscada	hit	miss
+worked	W4	GOR	28624	material	sus fojas	material	agallas	hit	miss	material	moscada	hit	miss
+worked	W5	F120	498	amount	j loͤffel uol	amount	j lot	hit	miss	amount	aín weníg	hit	miss
+worked	W6	F120	1265	material	výelblettˢ	material	Výel blettˢ	hit	miss	material	Výel blettˢ	hit	miss
+primary	A	GOR	28887	material	goma arauiga	material	goma arauiga	hit	hit	material	oroçus	hit	miss
+primary	B	GOR	28892	use	sea alimpiada la llaga	use	faganle clister	hit	miss	use	faganle vomitar	hit	miss
+related	C	GOR	28920	material	sus flores	material	balaustias	hit	miss	material	balaustias	hit	miss
+related	D	GOR	28938	prepare	asenlas	material	nuezes de acipres	miss	miss	material	nuez de acipres	miss	miss
+primary	E	GOR	28957	prepare	ingeniese como se faga duro	prepare	fagan vn supositorio	hit	miss	material	alquitira	miss	miss
+primary	F	GOR	28976	material	simientes de membrillos	material	arrayhan	hit	miss	material	arrayha<n>	hit	miss
+primary	G	GOR	28980	prepare	cozidas	prepare	cozidas	hit	hit	prepare	cozidas	hit	hit
+primary	H	GOR	28989	amount	an<<a>>. <onças> .ij.	amount	an<<a>>. <onça> .j.	hit	miss	amount	an<<a>>. <onça> .j.	hit	miss
+primary	I	GOR	28994	prepare	sea todo buelto	use	& tomelo con vino	miss	miss	prepare	sea todo buelto	hit	hit
+primary	J	GOR	29002	use	ponganle en la cabeça	use	pongan sobre la cabeça	hit	miss	use	ponganle talegas de	hit	miss
+primary	K	GOR	29009	amount	an<<a>>. <drama> .j.	amount	an<<a>>. <drama> .<media>.	hit	miss	amount	an<<a>>. <drama> .<media>.	hit	miss
+primary	L	GOR	29015	material	agua de garuanços	material	miel	hit	miss	material	de garuanços	hit	miss
+primary	M	GOR	29027	use	tomelo con caldo de garuanços	material	simiente de pepinos	miss	miss	material	de cohombros	miss	miss
+primary	N	GOR	29050	material	violado	material	azeyte de violetas	hit	miss	material	azeyte violado	hit	miss
+primary	O	GOR	29058	amount	an<<a>>. <onças> .iij.	amount	an<<a>>. <onça> .j.	hit	miss	amount	an<<a>>. <onça> .j.	hit	miss
+primary	P	GOR	29068	use	vntenlo	use	vntenle	hit	miss	use	vntenle	hit	miss
+primary	Q	GOR	29080	prepare	sea<n> bueltas	prepare	sean bueltas	hit	hit	prepare	sean bueltas	hit	hit
+primary	R	GOR	29084	material	simiente d<e> mastuerço	material	mijo	hit	miss	material	el mijo	hit	miss

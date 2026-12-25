@@ -1,0 +1,13 @@
+one_per_block	start	lengths	four	five	triples	repeated_order	repeated_445
+1	any	4 4 5	5	2	20	5	4
+1	any	all >= 3	5	2	120	21	4
+1	ring	4 4 5	3	1	3	2	2
+1	ring	all >= 3	3	1	10	3	2
+1	ring_and_shafts	4 4 5	1	1	0	0	0
+1	ring_and_shafts	all >= 3	1	1	0	0	0
+0	any	4 4 5	7	8	168	13	5
+0	any	all >= 3	7	8	1540	91	5
+0	ring	4 4 5	3	3	9	4	3
+0	ring	all >= 3	3	3	56	6	3
+0	ring_and_shafts	4 4 5	1	3	0	0	0
+0	ring_and_shafts	all >= 3	1	3	4	0	0

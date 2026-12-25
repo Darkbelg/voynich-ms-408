@@ -1,0 +1,17 @@
+# Independent visual observations · verso 1
+
+Reader verso_1. [Yale ordinary colour photograph of f102v (part)](../../../../images/181_102v_part_1006252.tif), [Yale 1006252](https://collections.library.yale.edu/download/tiff/1006252). Coordinates and approximate horizontal clearances are in original pixels. I used the definitions and both illustrated sheets from the start. Locations are supplied ranges. I count only the strokes visible in each row.
+
+## 181014019–026 · x1476–1816, y2770–2864
+
+- **019–022**. G296, G296, G296, probable G75. Three low right-open cups at x1480–1501, 1504–1530 and 1532–1555, nearly touching at the feet, no common bar. The loop just below the first belongs to two shafts in the next row. After roughly 8 px the last pocket at x1563–1597 has a sloping right edge extending past the feet. A pale diagonal surface line interrupts it at about y2828. A faint trace below looks continuous in direction, but I cannot verify its full length. G57 remains possible here.
+- **023–026**. G87, G3a, G296, G75. About 65 px separate the preceding pocket and the single oval at x1661–1695. The left shaft at x1713–1719 has a free upright tip near y2776. A high bridge joins it to the second shaft at x1734. The upper right swelling is dark, without a secure light centre. A thin descent from the row above meets its top. The two shafts have separate feet and the right foot turns right. About 6 px later there is one open cup at x1754–1777, then about 4 px to a low pocket at x1781–1814. Its thin right edge drops to about y2850, well below the cup. No extra upper eye.
+- To the left a G87 and angular-footed G63 end near x1439, leaving about 40 px. To the right a new G87, G3a, G296, G87 starts near x1875 after about 60 px. There the upper right loop is lighter and the last oval lacks the long descent.
+
+## 181007012–015 · x1071–1191, y1504–1587
+
+G87, probable G3a, G296, G75. The oval at x1072–1096 is about 10 px from a very pale left shaft at x1109. There is a faint straight rise with no visible return, but its tip and the high bridge are much less definite than at 181014024. Two separate feet reach the row. The right shaft at x1121 carries a loop with a clear light centre, meeting the hooked stroke from above near y1508. I count that upper hook with the preceding row. The right foot points toward an open cup about 5 px away at x1135–1158. Its fine lower extension nearly touches the last pocket at x1160–1188. This pocket looks nearly closed below, with no second eye. Its right edge drops to y1576 beside the leaf. The preceding G2, G296, G75 ends near x1015. The next G87 starts near x1233, about 45 px beyond the descent.
+
+## 181007023–026 · x1501–1598, y1553–1612
+
+I see **three groups** in this box. G296 at x1509–1528, G296 at x1531–1554 and G75 at x1558–1591. The light gaps are roughly 2–4 px. The first cup is faint. Neither shares a top bar with the next. The third low curl has its own arch over to a long right edge reaching the green leaf outline at about y1597. I cannot follow it into the drawing. A separate descent from above ends near y1552. I see neither a fourth independent cup nor a second upper lobe. I leave the individual number mapping open. Immediately left are G87 and G63 with a projecting foot and high free hook ending within x1494, about 15 px before the cups by horizontal extent. No further low group is visible on the same baseline above the leaf to the right.

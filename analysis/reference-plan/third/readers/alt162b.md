@@ -1,0 +1,10 @@
+# Scan 162, ink 162044008–017
+
+Independent reading signed by arc_read_2, 2026-12-23. I used the definitions and both illustrated sheets with [Yale 1006233, 88v and 89r](../../../../images/162_88v_and_89r_1006233.tif) ([original](https://collections.library.yale.edu/download/tiff/1006233)). Context x5830–6860, y2290–2790. Coordinates and intervening gaps are approximate original pixels.
+
+G2 G296 G87 G54 G1 G87 G3a G296 G296 G75
+
+- **008–011**. Two cup feet near (6142,2566) and (6172,2565) share a pale, uneven bar around y2552. Its middle is weak, so two unbridged cups remain possible. No raised curl evident. About 10 px later one additional open cup at (6206,2561) runs almost into a round enclosure (6236,2560) with a weak lower right rim. After about 11 px an upright eye at (6272,2550) has a heavy lower spur and a diagonal down left toward (6241,2585), clear of the arch below.
+- **012–014**. About 56 px after the eye a left-pointing triangle (6352,2563) links directly to the distinct ring (6393,2566). The triangle's narrow line at x6360 is dark to y2577, then too pale to follow securely toward the next row. After roughly 13 px two shafts at x6423 and x6440 reach separate feet at y2576. The left has a free tip at y2540. The right curves over at y2532 and fades to the right, with closure unclear. A faint high link joins them. No convincing low crossing with cups on both sides.
+- **015–017**. About 10 px beyond the right foot I see two independent open cups at (6466,2567) and (6492,2566), roughly 4–6 px apart without a clear common bar. Another 4–6 px leads to a third low curl (6516,2567) linked above to a descending edge at x6533. This fades around y2587, below both cup bottoms. I favour G75 over G57 but cannot follow a full return. No upper eye. I count the third curl only in this last group.
+- The previous eye with a diagonal tail is G54 near (6069,2548). The following triangle and ring are G1 and G87 near (6603,2564) and (6641,2564). The intervening spaces are about 50 px on either side of the requested stretch.

@@ -1,0 +1,109 @@
+source	tips	n	layout	orders	rule	matching_orders	targets	draws	hits	exact	fraction	real_strips	strip_hits
+captions	pooled	2	vertical	3	starts	1	1						
+captions	pooled	2	vertical	3	same_two	1	1						
+captions	pooled	2	vertical	3	cup_lobes	1	1						
+captions	pooled	2	consecutive	6	starts	2	2						
+captions	pooled	2	consecutive	6	same_two	1	1						
+captions	pooled	2	consecutive	6	cup_lobes	1	1						
+captions	pooled	2	free	110	starts	3	5						
+captions	pooled	2	free	110	same_two	1	1						
+captions	pooled	2	free	110	cup_lobes	1	1						
+prose	pooled	2	vertical	3	starts	298	54	100000	57863			2	1
+prose	pooled	2	vertical	3	same_two	0	0	100000	0			2	0
+prose	pooled	2	vertical	3	cup_lobes	0	0	100000	0			2	0
+prose	pooled	2	consecutive	6	starts	625	93	100000	74884			4	2
+prose	pooled	2	consecutive	6	same_two	0	0	100000	0			4	0
+prose	pooled	2	consecutive	6	cup_lobes	0	0	100000	0			4	0
+prose	pooled	2	free	110	starts	1232	134	100000	99057			13	3
+prose	pooled	2	free	110	same_two	32	2	100000	33252			13	0
+prose	pooled	2	free	110	cup_lobes	32	2	100000	33252	23672/71253	0.33222460808667703	13	0
+captions	named	2	vertical	3	starts	1	1						
+captions	named	2	vertical	3	same_two	1	1						
+captions	named	2	vertical	3	cup_lobes	1	1						
+captions	named	2	consecutive	6	starts	2	2						
+captions	named	2	consecutive	6	same_two	1	1						
+captions	named	2	consecutive	6	cup_lobes	1	1						
+captions	named	2	free	110	starts	3	5						
+captions	named	2	free	110	same_two	1	1						
+captions	named	2	free	110	cup_lobes	1	1						
+prose	named	2	vertical	3	starts	298	53	100000	57863			2	1
+prose	named	2	vertical	3	same_two	0	0	100000	0			2	0
+prose	named	2	vertical	3	cup_lobes	0	0	100000	0			2	0
+prose	named	2	consecutive	6	starts	625	91	100000	74884			4	2
+prose	named	2	consecutive	6	same_two	0	0	100000	0			4	0
+prose	named	2	consecutive	6	cup_lobes	0	0	100000	0			4	0
+prose	named	2	free	110	starts	1232	131	100000	99057			13	3
+prose	named	2	free	110	same_two	20	1	100000	32573			13	0
+prose	named	2	free	110	cup_lobes	20	1	100000	32573			13	0
+captions	pooled	3	vertical	2	starts	1	1						
+captions	pooled	3	vertical	2	same_two	1	1						
+captions	pooled	3	vertical	2	cup_lobes	1	1						
+captions	pooled	3	vertical	2	three_distinct	1	1						
+captions	pooled	3	vertical	2	three_distinct_initials	1	1						
+captions	pooled	3	vertical	2	third_exact	1	1						
+captions	pooled	3	consecutive	4	starts	1	1						
+captions	pooled	3	consecutive	4	same_two	1	1						
+captions	pooled	3	consecutive	4	cup_lobes	1	1						
+captions	pooled	3	consecutive	4	three_distinct	1	1						
+captions	pooled	3	consecutive	4	three_distinct_initials	1	1						
+captions	pooled	3	consecutive	4	third_exact	1	1						
+captions	pooled	3	free	990	starts	1	1						
+captions	pooled	3	free	990	same_two	1	1						
+captions	pooled	3	free	990	cup_lobes	1	1						
+captions	pooled	3	free	990	three_distinct	1	1						
+captions	pooled	3	free	990	three_distinct_initials	1	1						
+captions	pooled	3	free	990	third_exact	1	1						
+prose	pooled	3	vertical	2	starts	964	22	100000	3131			0	0
+prose	pooled	3	vertical	2	same_two	0	0	100000	0			0	0
+prose	pooled	3	vertical	2	cup_lobes	0	0	100000	0			0	0
+prose	pooled	3	vertical	2	three_distinct	0	0	100000	0			0	0
+prose	pooled	3	vertical	2	three_distinct_initials	0	0	100000	0			0	0
+prose	pooled	3	vertical	2	third_exact	0	0	100000	0			0	0
+prose	pooled	3	consecutive	4	starts	978	26	100000	4787			0	0
+prose	pooled	3	consecutive	4	same_two	0	0	100000	0			0	0
+prose	pooled	3	consecutive	4	cup_lobes	0	0	100000	0			0	0
+prose	pooled	3	consecutive	4	three_distinct	0	0	100000	0			0	0
+prose	pooled	3	consecutive	4	three_distinct_initials	0	0	100000	0			0	0
+prose	pooled	3	consecutive	4	third_exact	0	0	100000	0			0	0
+prose	pooled	3	free	990	starts	5543	75	100000	70255			0	0
+prose	pooled	3	free	990	same_two	140	1	100000	6515			0	0
+prose	pooled	3	free	990	cup_lobes	140	1	100000	6515	225250/3491397	0.06451572250305537	0	0
+prose	pooled	3	free	990	three_distinct	120	1	100000	3588	6625/190008	0.034866952970401245	0	0
+prose	pooled	3	free	990	three_distinct_initials	0	0	100000	0			0	0
+prose	pooled	3	free	990	third_exact	0	0	100000	0			0	0
+captions	named	3	vertical	2	starts	1	1						
+captions	named	3	vertical	2	same_two	1	1						
+captions	named	3	vertical	2	cup_lobes	1	1						
+captions	named	3	vertical	2	three_distinct	1	1						
+captions	named	3	vertical	2	three_distinct_initials	1	1						
+captions	named	3	vertical	2	third_exact	1	1						
+captions	named	3	consecutive	4	starts	1	1						
+captions	named	3	consecutive	4	same_two	1	1						
+captions	named	3	consecutive	4	cup_lobes	1	1						
+captions	named	3	consecutive	4	three_distinct	1	1						
+captions	named	3	consecutive	4	three_distinct_initials	1	1						
+captions	named	3	consecutive	4	third_exact	1	1						
+captions	named	3	free	990	starts	1	1						
+captions	named	3	free	990	same_two	1	1						
+captions	named	3	free	990	cup_lobes	1	1						
+captions	named	3	free	990	three_distinct	1	1						
+captions	named	3	free	990	three_distinct_initials	1	1						
+captions	named	3	free	990	third_exact	1	1						
+prose	named	3	vertical	2	starts	964	21	100000	3131			0	0
+prose	named	3	vertical	2	same_two	0	0	100000	0			0	0
+prose	named	3	vertical	2	cup_lobes	0	0	100000	0			0	0
+prose	named	3	vertical	2	three_distinct	0	0	100000	0			0	0
+prose	named	3	vertical	2	three_distinct_initials	0	0	100000	0			0	0
+prose	named	3	vertical	2	third_exact	0	0	100000	0			0	0
+prose	named	3	consecutive	4	starts	978	25	100000	4787			0	0
+prose	named	3	consecutive	4	same_two	0	0	100000	0			0	0
+prose	named	3	consecutive	4	cup_lobes	0	0	100000	0			0	0
+prose	named	3	consecutive	4	three_distinct	0	0	100000	0			0	0
+prose	named	3	consecutive	4	three_distinct_initials	0	0	100000	0			0	0
+prose	named	3	consecutive	4	third_exact	0	0	100000	0			0	0
+prose	named	3	free	990	starts	5531	71	100000	70251			0	0
+prose	named	3	free	990	same_two	140	1	100000	6515			0	0
+prose	named	3	free	990	cup_lobes	140	1	100000	6515			0	0
+prose	named	3	free	990	three_distinct	120	1	100000	3588			0	0
+prose	named	3	free	990	three_distinct_initials	0	0	100000	0			0	0
+prose	named	3	free	990	third_exact	0	0	100000	0			0	0

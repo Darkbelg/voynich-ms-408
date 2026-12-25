@@ -1,0 +1,16 @@
+# Independent reading of 12403003
+
+I used the [definitions](../../../dictionary/10-review/visual/reader-guide/definitions.tsv), [labelled examples](../../../dictionary/10-review/visual/reader-guide/key.png) and [close comparisons](../../../dictionary/10-review/visual/reader-guide/variants.png) with [Yale 1006197, f68v](../../../../images/124_68v_1006197.tif) ([original](https://collections.library.yale.edu/download/tiff/1006197), [index](../../../../index.csv)). Context crop x3310–4299, y830–1579 includes the adjacent arc, star and lower line. I examined the detail as photographed and turned it 47° clockwise. The two high hooks then rise above the low bodies and the two long tails go below them. I take the local order from lower left to upper right in the original, clockwise around the arc. This is an orientation estimate, independent of pen order.
+
+All boxes below are approximate original photograph pixels, x then y. Left and right in stroke descriptions refer to the turned view.
+
+| Position | x | y | Reading and visible evidence |
+|---|---|---|---|
+| Before | 3736–3777 | 1250–1273 | G75. Inward low curl, open towards the right, with a much longer right leg thinning and bending back at its end where it meets the faint arc. No separate eye resolved. |
+| 1 | 3747–3784 | 1193–1220 | G63 most likely. The high curve has a heavy free left tip near (3752,1206), bends over and meets the upper part of the angled foot near (3766,1204). The heavy foot continues below and right into the next low pocket. Its long low sweep makes a scoop conceivable, but the high curve appears to rise on the left of the sweep, not from its far right rim as in G9a. |
+| 2 | 3773–3793 | 1183–1204 | G57. One small inward curl beneath a pointed arch, with a narrow opening to the right. A thin short leg descends from the arch to about (3792,1194). I see a top join, so I would keep the leg with the curl. A G296 with a separate slant would require a break I cannot see. The dark contact below with 1 has no secure division. |
+| 3 | 3773–3805 | 1159–1185 | G63. Free tip near (3774,1169). The fine right curve joins the upper edge of a short oblique foot near (3791,1175), leaving a substantial projection to the right. No lower ring. |
+| 4 | 3797–3836 | 1145–1169 | G75. One open inward curl with a thick crown. The right edge continues below body height and fades in pieces towards (3835,1167). The crown is mottled, without a clear enclosed upper eye for G799. G57 would require treating the faint continuation as separate. |
+| After | 3881–3897 | 1057–1079 | G87. A dark low rim encloses a light centre. I see closure on the right, unlike an open cup. |
+
+I find **no independent short slants**, shared cup bar, extra low ring or closed upper hook in the four target forms. The two pockets belong to 2 and 4. A few isolated flecks above 1 and 3 have no clear link to either hook. Approximate clearances measured along the turned line are 25 pixels before 1, contact at 1–2, about 2 pixels at 2–3 and about 5 at 3–4. Nearly 100 pixels separate 4 and the next ring, interrupted by a faint transverse line near (3826,1096) to (3855,1124). It stands well clear of both bodies. These spaces do not establish word boundaries.

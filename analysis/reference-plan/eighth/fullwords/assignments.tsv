@@ -1,0 +1,17 @@
+mode	test	curl	prediction	actual	mean	at_least	total
+pooled	short_vessel	1	chosen	2	2.5	630	720
+pooled	short_vessel	1	free	6	6.0	498	720
+pooled	short_vessel	0	chosen	4	4.333	564	720
+pooled	short_vessel	0	free	7	7.833	720	720
+pooled	short_plant	1	chosen	1	1.167	612	720
+pooled	short_plant	1	free	7	7.0	552	720
+pooled	short_plant	0	chosen	3	4.333	684	720
+pooled	short_plant	0	free	8	8.0	720	720
+tagged	short_vessel	1	chosen	3	2.667	390	720
+tagged	short_vessel	1	free	6	5.5	366	720
+tagged	short_vessel	0	chosen	4	4.167	524	720
+tagged	short_vessel	0	free	7	7.833	720	720
+tagged	short_plant	1	chosen	2	1.0	192	720
+tagged	short_plant	1	free	7	6.667	432	720
+tagged	short_plant	0	chosen	3	4.167	683	720
+tagged	short_plant	0	free	8	8.0	720	720

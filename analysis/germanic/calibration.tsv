@@ -1,0 +1,33 @@
+id	language	nearest	other	same	distance
+ref_F001_diplomatic	Early New High German	ref_F073_diplomatic	Early New High German	1	1.6079
+ref_F007_diplomatic	Early New High German	ref_F096_diplomatic	Early New High German	1	2.9108
+ref_F073_diplomatic	Early New High German	ref_F292_diplomatic	Early New High German	1	1.3189
+ref_F088_diplomatic	Early New High German	swe_svm_HistCorp	Old Swedish	0	0.827
+ref_F091_diplomatic	Early New High German	swe_med2_HistCorp	Old Swedish	0	1.3762
+ref_F096_diplomatic	Early New High German	ref_F219_diplomatic	Early New High German	1	1.2319
+ref_F116_diplomatic	Early New High German	swe_med2_HistCorp	Old Swedish	0	1.3529
+ref_F120_diplomatic	Early New High German	ref_F116_diplomatic	Early New High German	1	1.6103
+ref_F137_diplomatic	Early New High German	ref_F091_diplomatic	Early New High German	1	1.4051
+ref_F205_diplomatic	Early New High German	ref_F073_diplomatic	Early New High German	1	1.7121
+ref_F219_diplomatic	Early New High German	ref_F292_diplomatic	Early New High German	1	1.1752
+ref_F292_diplomatic	Early New High German	ref_F219_diplomatic	Early New High German	1	1.1752
+west_herbarijs_DBNL	Middle Dutch	gccuoco	Venetian	0	1.9057
+west_yperman_DBNL	Middle Dutch	swe_svm_HistCorp	Old Swedish	0	1.7646
+west_bloeme_DBNL	Middle Dutch	ref_F088_diplomatic	Early New High German	0	2.1683
+west_abdinghof_expanded	Middle Low German	west_sudheim_expanded	Middle Low German	1	0.9849
+west_engelhus_expanded	Middle Low German	swe_svm_HistCorp	Old Swedish	0	1.2563
+west_sudheim_expanded	Middle Low German	west_abdinghof_expanded	Middle Low German	1	0.9849
+swe_med2_HistCorp	Old Swedish	ref_F116_diplomatic	Early New High German	0	1.3529
+swe_med3_HistCorp	Old Swedish	swe_svm_HistCorp	Old Swedish	1	2.5173
+swe_svm_HistCorp	Old Swedish	ref_F088_diplomatic	Early New High German	0	0.827
+dan_k48_expanded	Old Danish	swe_med2_HistCorp	Old Swedish	0	1.4375
+dan_d600_expanded	Old Danish	swe_med2_HistCorp	Old Swedish	0	1.3809
+dan_lov_expanded	Old Danish	ref_F219_diplomatic	Early New High German	0	2.268
+enm_cury	Middle English	enm_cookery	Middle English	1	2.219
+enm_cookery	Middle English	enm_cury	Middle English	1	2.219
+ang_beowulf	Old English	gcisidore	Latin	0	2.4717
+gcbergamo	Venetian	west_engelhus_expanded	Middle Low German	0	2.1934
+gccuoco	Venetian	west_herbarijs_DBNL	Middle Dutch	0	1.9057
+gccoquina	Latin	gcmenagier	Middle French	0	2.32
+gcmenagier	Middle French	swe_med2_HistCorp	Old Swedish	0	1.983
+gcisidore	Latin	ang_beowulf	Old English	0	2.4717

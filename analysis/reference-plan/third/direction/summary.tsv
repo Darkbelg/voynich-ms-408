@@ -1,0 +1,73 @@
+ending	variants	firm	sample	pairs	panels	heads	long_first	short_first	expected_long
+hook	1	0	all	130	72	49	58	72	51.13
+hook	1	0	once	58	47	29	28	30	29.0
+hook	1	0	near	44	35	27	16	28	
+hook	1	0	near_once	20	18	14	6	14	10.0
+hook	1	0	two_cups	8	8	1	2	6	2.0
+hook	1	0	other	122	70	48	56	66	49.13
+cross	1	0	all	202	109	55	79	123	83.31
+cross	1	0	once	81	66	40	34	47	40.5
+cross	1	0	near	72	57	28	33	39	
+cross	1	0	near_once	35	32	20	16	19	17.5
+cross	1	0	two_cups	9	9	1	2	7	2.79
+cross	1	0	other	193	108	54	77	116	80.53
+lobes	1	0	all	469	79	94	277	192	249.08
+lobes	1	0	once	158	69	74	89	69	79.0
+lobes	1	0	near	133	60	48	63	70	
+lobes	1	0	near_once	45	34	33	20	25	22.5
+lobes	1	0	two_cups	38	38	2	21	17	18.43
+lobes	1	0	other	431	79	92	256	175	230.65
+hook	1	1	all	31	24	17	14	17	13.63
+hook	1	1	once	20	16	14	10	10	10.0
+hook	1	1	near	12	10	9	3	9	
+hook	1	1	near_once	6	4	5	2	4	3.0
+hook	1	1	two_cups	0	0	0	0	0	0
+hook	1	1	other	31	24	17	14	17	13.63
+cross	1	1	all	45	32	20	18	27	21.6
+cross	1	1	once	27	21	14	14	13	13.5
+cross	1	1	near	21	15	13	5	16	
+cross	1	1	near_once	12	10	8	3	9	6.0
+cross	1	1	two_cups	3	3	1	0	3	0.79
+cross	1	1	other	42	31	19	18	24	20.81
+lobes	1	1	all	126	34	53	69	57	64.5
+lobes	1	1	once	56	27	39	29	27	28.0
+lobes	1	1	near	38	20	19	17	21	
+lobes	1	1	near_once	15	10	12	5	10	7.5
+lobes	1	1	two_cups	14	14	1	6	8	5.61
+lobes	1	1	other	112	33	52	63	49	58.89
+hook	0	0	all	154	86	44	71	83	61.58
+hook	0	0	once	70	56	29	34	36	35.0
+hook	0	0	near	55	42	25	25	30	
+hook	0	0	near_once	25	22	16	10	15	12.5
+hook	0	0	two_cups	8	8	1	2	6	2.0
+hook	0	0	other	146	84	43	69	77	59.58
+cross	0	0	all	208	110	53	81	127	86.74
+cross	0	0	once	83	68	40	35	48	41.5
+cross	0	0	near	74	58	27	33	41	
+cross	0	0	near_once	35	32	19	16	19	17.5
+cross	0	0	two_cups	9	9	1	2	7	2.79
+cross	0	0	other	199	109	52	79	120	83.95
+lobes	0	0	all	477	79	85	282	195	256.38
+lobes	0	0	once	158	67	70	88	70	79.0
+lobes	0	0	near	138	63	46	62	76	
+lobes	0	0	near_once	45	34	32	19	26	22.5
+lobes	0	0	two_cups	41	41	1	23	18	20.1
+lobes	0	0	other	436	79	84	259	177	236.28
+hook	0	1	all	34	26	14	16	18	15.05
+hook	0	1	once	22	19	13	11	11	11.0
+hook	0	1	near	14	12	8	4	10	
+hook	0	1	near_once	8	6	6	3	5	4.0
+hook	0	1	two_cups	0	0	0	0	0	0
+hook	0	1	other	34	26	14	16	18	15.05
+cross	0	1	all	45	32	18	18	27	21.35
+cross	0	1	once	26	20	13	13	13	13.0
+cross	0	1	near	21	15	13	5	16	
+cross	0	1	near_once	12	10	8	3	9	6.0
+cross	0	1	two_cups	3	3	1	0	3	0.79
+cross	0	1	other	42	31	17	18	24	20.56
+lobes	0	1	all	129	34	47	71	58	66.3
+lobes	0	1	once	57	27	38	30	27	28.5
+lobes	0	1	near	38	20	17	17	21	
+lobes	0	1	near_once	15	10	12	5	10	7.5
+lobes	0	1	two_cups	15	15	1	7	8	6.11
+lobes	0	1	other	114	33	46	64	50	60.19

@@ -1,0 +1,7 @@
+scope	rule	pair_sites	pair_types	pairs_with_flanks	equal_flank_combinations	equal_flanks_and_size	complete_match	central_matches	central_types	firm_types	firm_combinations	both_flanks_available	both_flanks_available_firm
+across	omit	2010	1594	1467	794	20	0	196	26	4	11	125	8
+local	omit	2010	1594	1467	69	0	0	17	6	2	5	16	5
+across	ordinary	2324	1747	1630	784	41	1	1548	63	1	1	889	1
+local	ordinary	2324	1747	1630	59	0	0	90	22	1	1	50	1
+across	retain	2010	1594	1467	794	6	0	0	0	0	0	0	0
+local	retain	2010	1594	1467	69	0	0	0	0	0	0	0	0

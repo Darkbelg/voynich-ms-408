@@ -1,0 +1,19 @@
+# D113 independent coverage check
+
+25 December 2026 · [Question](../../section-questions/pools.md#can-a-short-group-inside-a-longer-expression-be-expanded-independently) · [Prediction and exclusions](../../reference-plan/tenth/README.md#1-predict-the-next-group-with-its-length-hidden)
+
+**Three passages on two sheets qualify by their visible groups alone.** The first two occupy one side of the same sheet. All three closing divisions are tentative. I left the continuation and its length hidden, so readability and success remain to be checked.
+
+| Photograph and physical row | Ink numbers | Original pixels, x and y | Two shaft tips in the book | Before, between, after |
+|---|---|---|---|---|
+| [f33v](../../../images/066_33v_1006139.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006139)), 8 | 66008019–027 | 1396–1693, 1287–1398 | both unclassified | [clear, possible, possible](../../dictionary/10-review/visual/symbols/current/words.tsv#L5736) |
+| [f40r](../../../images/079_40r_1006152.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006152)), 2 | 79003006–014 | 505–829, 883–989 | both G3a | [clear, clear, possible](../../dictionary/10-review/visual/symbols/current/words.tsv#L6973) |
+| [f114r](../../../images/201_114r_1006272.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006272)), 20 | 201020043–051 | 1829–2101, 1329–1432 | both G3b | [possible, possible, possible](../../dictionary/10-review/visual/symbols/current/words.tsv#L39232) |
+
+Run `node analysis/ingredient-readings/2/independent.cjs` from the root. The [script](independent.cjs) scans the [shared inventory](../../parallel/inventory.cjs) in horizontal segments, counting joined ink once and retaining split parts, aliases and whole G13. It compares all nine positions of [135066004–012](../../dictionary/10-review/visual/symbols/current/words.tsv#L15835) before requiring two complete groups of four and five. Both source tips are unclassified. Requiring identical catalogue tags leaves f33v alone and cannot establish a shared tip.
+
+Of 105,315 windows, 11 match the broad forms. Of 1,263 pairs with the required boundaries, seven match. The [trial divisions](../../translation/corpus.py#L128) give the same seven among 1,256 pairs. Four are reserved at 135066004, 142007032, 154019036 and 155034015. The four additional windows starting at 85005022, 96008021, 155028013 and 193039016 all omit G1 from the start of the indexed group. Allowing every tentative or open position to stand for any one form adds [90–98 on f1r](../../dictionary/10-review/visual/symbols/current/held.tsv#L2) and [155004043–051 on f85r](../../dictionary/10-review/visual/symbols/current/held.tsv#L2058). Neither has the required boundaries.
+
+I excluded [rows 48 and 65–68](../../reference-plan/seventh/variant/whole.tsv#L48), the worked examples including f4v, and [both faces and overlapping panels](../../reference-plan/fourth/full/find.py#L24). With [early sheet pairs](../../claim-review/tools/order_ms408.py#L22), [pool sheets](../../translation/pose-audit/sides.tsv) and the other partners below, this reserves scans 9–12, 81–82, 95–96, 135–158, 175–184 and 205–206.
+
+I used only the page and sheet metadata in Bouchard’s [strict.csv](https://github.com/alxbouchard/voynich-research/blob/816e49d80f5451d258511b551060feb070ea9d41/research/2026-12-14-memoire-du-feuillet/resultats/04-possibles/strict.csv) ([local archive](../../bouchard-overlap/source.tar.gz), [member path and checksum](../../bouchard-overlap/sources.csv#L6033)). Rows 1661 and 1735 pair f33 with f40, 3856 and 4943 pair f105 with f114, and 3579 and 5267 pair f103 with f116. Pairing f99 with f102 (1512 and 1590) also excludes the overlapping f100–101 block without changing the count. These are working sheet assignments. No photograph was reread and no inference about abbreviation or meaning follows from coverage.

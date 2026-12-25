@@ -1,0 +1,7 @@
+# Archive notes
+
+24 December 2026 UTC · [Source checksums](sources.tsv)
+
+Sazonov’s three articles and [author index](http://voynich.naobum.de/index.htm) ([offline lines 14–33](originals/sazonov-index.html#L14)) were available at their public HTTP addresses. The HTTPS hostname failed certificate validation. [Prefix-Suffix correlations](http://voynich.naobum.de/presuff.htm) ([offline](originals/sazonov-presuff.html)) gives no publication date. Its [server response](originals/sazonov-presuff.headers#L6) records a last modification on 19 March 2003. The tables are included in the original HTML. Site decoration, avatars and counters carry no supporting evidence.
+
+I could not archive Jorge Stolfi’s [older f48r page](https://www.ic.unicamp.br/~stolfi/EXPORT/00-EXPORT/Notes/015/pages-html-old/f48r.html), [second copy](https://www.ic.unicamp.br/~stolfi/EXPORT/00-EXPORT/Notes/015/pages-html/f48r.html) or [shorter address](https://www.ic.unicamp.br/~stolfi/voynich/Notes/015/pages-html/f48r.html). All returned HTTP 403. No conclusion relies on those pages. The transcribed division on f48r line 8 can be checked in [Zandbergen and Landini 3b](https://www.voynich.nu/data/ZL3b-n.txt) ([offline line 2067](../../../../milezxbt/originals/data/ZL3b-n.txt#L2067)) and [Takahashi 2a](https://www.voynich.nu/data/IT2a-n.txt) ([offline line 1269](../../../../milezxbt/originals/data/IT2a-n.txt#L1269)). These are editorial decisions about the same manuscript. Both files match the [earlier checksums](../../../../milezxbt/sources.tsv#L9).

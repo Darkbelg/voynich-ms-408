@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five proposed plant names · MS 408</title>
+<style>
+@font-face{font-family:"MS 408 Forms";src:url(data:font/ttf;base64,FONTDATA) format("truetype")}
+*{box-sizing:border-box}html{background:#f6f5ee;color:#192f2d;font:16px/1.53 system-ui,sans-serif}
+body{max-width:1120px;padding:3rem 5%;margin:auto}h1,h2{font:normal clamp(2.2rem,5vw,4.2rem)/1.08 Georgia,serif;letter-spacing:-.04em;margin:.45em 0 .25em}
+h2{font-size:clamp(1.7rem,3vw,2.4rem)}p{max-width:74ch;margin:.7rem 0 1.4rem}small{font-size:.76rem;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:#935229}
+a{color:#145c56;text-underline-offset:3px}nav{display:flex;gap:.45rem;flex-wrap:wrap}
+nav a,button{padding:.42rem .7rem;border:1px solid #bdc9bc;text-decoration:none;background:#fffef9;border-radius:4px;color:#19483e;font:600 .85rem system-ui;cursor:pointer}
+nav a:hover,button:hover{background:#e2ede6}section{border-top:1px solid #bac7bf;margin-top:2rem;padding-top:1.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,262px),1fr));gap:1.4rem 1rem}
+figure{margin:0;min-width:0}figcaption{font-weight:620;font-size:.95rem;margin-bottom:.5rem}.small{color:#46615c;font:13px/1.6 system-ui;margin-top:.4rem}figure p{font-size:.95rem;margin:0}
+.plate{display:grid;place-items:center;overflow:hidden;background:#e6d5bd;aspect-ratio:1.57;position:relative}
+.focus{width:100%;aspect-ratio:var(--ratio);position:absolute;transform:rotate(var(--angle))}img{width:100%;display:block}
+i{position:absolute;left:var(--x);top:var(--y);height:var(--h);width:var(--w);outline:1.5px solid #0d5e60;outline-offset:4px}
+.hide i{display:none}.ink{font:normal 2.45rem/1.55 "MS 408 Forms";text-rendering:geometricPrecision;color:#272b23}
+@media print{figure{break-inside:avoid}nav{display:none}}@media(max-width:600px){body{padding:1.5rem 5%}}
+</style>
+<header><small>Beinecke MS 408 · Photograph comparison</small><h1>Five proposed plant names</h1>
+<p>Assume each small caption names the plant on the paired page. These 27 details show where the same group occurs in the working book. Read the photographs first. The type below follows the book, including readings the photographs leave in doubt.</p>
+<nav>BUTTONS<button onclick="document.body.classList.toggle('hide');this.textContent=document.body.classList.contains('hide')?'Show outlines':'Hide outlines'">Hide outlines</button></nav>
+</header>SECTIONS<footer><p>Ordinary colour photographs from Yale University Library. Rotated where needed. Each number identifies the first ink in the outlined area. G13 stays whole in the search. <a href="README.md">Study</a> · <a href="sources.tsv">Sources</a> · <a href="crops.tsv">Coordinates</a></p></footer></html>

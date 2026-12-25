@@ -1,0 +1,24 @@
+id	area	other	other_area	distance
+ref_F021_diplomatic	bavarian	ref_F024_diplomatic	bavarian	0.9488
+ref_F024_diplomatic	bavarian	ref_F021_diplomatic	bavarian	0.9488
+ref_F332_diplomatic	bohemian_moravian	ref_F025_diplomatic	bavarian	1.394
+ref_F045_diplomatic	bavarian	ref_F024_diplomatic	bavarian	1.2379
+ref_F048_diplomatic	bavarian	ref_F024_diplomatic	bavarian	1.1092
+ref_F046_diplomatic	bavarian	ref_F025_diplomatic	bavarian	1.6799
+ref_F027_diplomatic	bavarian	ref_F045_diplomatic	bavarian	1.4836
+ref_F025_diplomatic	bavarian	ref_F019_diplomatic	bavarian	1.1096
+ref_F329_diplomatic	bohemian_moravian	ref_F019_diplomatic	bavarian	0.8847
+ref_F022_diplomatic	bavarian	ref_F021_diplomatic	bavarian	1.7131
+ref_F019_diplomatic	bavarian	ref_F329_diplomatic	bohemian_moravian	0.8847
+ref_F001_diplomatic	bavarian	ref_F019_diplomatic	bavarian	1.5426
+ref_F007_diplomatic	bavarian	ref_F002_diplomatic	bavarian	2.4198
+ref_F008_diplomatic	bavarian	ref_F019_diplomatic	bavarian	1.4461
+ref_F002_diplomatic	bavarian	ref_F048_diplomatic	bavarian	1.9359
+ref_F040_diplomatic	bavarian	LekMuz_O_moci	Old Czech	2.1298
+LekMuz_O_moci	Old Czech	LekFrantMuz	Old Czech	1.6557
+latpiccolomini	Latin	ref_F045_diplomatic	bavarian	3.9854
+czech_prague1488_printed	Old Czech	ref_F008_diplomatic	bavarian	1.6892
+LekFrantMuz	Old Czech	LekZen	Old Czech	1.6179
+LekZen	Old Czech	LekFrantMuz	Old Czech	1.6179
+lathus	Latin	czech_prague1488_printed	Old Czech	2.909
+LekVodn	Old Czech	LekFrantMuz	Old Czech	1.8441

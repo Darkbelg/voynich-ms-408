@@ -1,0 +1,4 @@
+# The local offline extracts can be rebuilt from each source archive.
+**/data/*.txt
+west/*_dipl.tsv
+**/__pycache__/

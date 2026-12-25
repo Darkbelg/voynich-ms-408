@@ -1,0 +1,5 @@
+sample	rule	entries	with_hits	hits	types	possible_same_scan	pairs	adjacent	same_type	mean_shuffled	p95	at_least	trials	expected	grouped_mean	grouped_at_least
+fit	all	147	125	383	193	73	3	0	12	6.7194	11	9711	10000	6.75449	6.7129	9684
+check	all	108	103	295	162	62	8	2	15	4.9051	9	1156	10000	4.89274	5.149	1512
+fit	firm	147	36	58	38	0	0	0	3	0	0	10000	10000	0	0	10000
+check	firm	108	19	21	14	0	0	0	1	0	0	10000	10000	0	0	10000

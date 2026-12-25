@@ -1,0 +1,116 @@
+sample	signs	n	start_word	end_word	historical_count	text	name	genre	rank	distance
+ZL	edition	34863			113	extra:gml_reynke-wikisource	Middle Low German	verse	33	7.7301
+ZL	edition	34863			113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	59	7.9331
+ZL	edition	34863			113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	61	7.9407
+ZL	edition	34863			113	medieval:dum	Middle Dutch	literary	127	8.2875
+ZL	edition	34863			113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	130	8.2924
+Handmer OCR	edition	34863			113	extra:gml_reynke-wikisource	Middle Low German	verse	29	7.5707
+Handmer OCR	edition	34863			113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	46	7.7538
+Handmer OCR	edition	34863			113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	49	7.768
+Handmer OCR	edition	34863			113	medieval:dum	Middle Dutch	literary	114	8.1079
+Handmer OCR	edition	34863			113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	115	8.1192
+first	whole_tags	34863	300101	20001612	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	14	6.8338
+first	whole_tags	34863	300101	20001612	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	25	7.0051
+first	whole_tags	34863	300101	20001612	113	extra:gml_reynke-wikisource	Middle Low German	verse	39	7.2116
+first	whole_tags	34863	300101	20001612	113	extra:goh_titus-otfrid	Old High German	verse	85	7.6139
+first	whole_tags	34863	300101	20001612	113	medieval:dum	Middle Dutch	literary	86	7.6199
+first	expanded_tags	34863	300101	20001612	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	29	7.495
+first	expanded_tags	34863	300101	20001612	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	50	7.6735
+first	expanded_tags	34863	300101	20001612	113	extra:gml_reynke-wikisource	Middle Low German	verse	53	7.7226
+first	expanded_tags	34863	300101	20001612	113	medieval:dum	Middle Dutch	literary	128	8.1961
+first	expanded_tags	34863	300101	20001612	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	137	8.2342
+first	whole_pooled	34863	300101	20001612	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	25	7.1367
+first	whole_pooled	34863	300101	20001612	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	43	7.3305
+first	whole_pooled	34863	300101	20001612	113	extra:gml_reynke-wikisource	Middle Low German	verse	55	7.5206
+first	whole_pooled	34863	300101	20001612	113	extra:goh_titus-otfrid	Old High German	verse	121	7.9248
+first	whole_pooled	34863	300101	20001612	113	medieval:dum	Middle Dutch	literary	122	7.9268
+first	expanded_pooled	34863	300101	20001612	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	48	7.8193
+first	expanded_pooled	34863	300101	20001612	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	67	8.0174
+first	expanded_pooled	34863	300101	20001612	113	extra:gml_reynke-wikisource	Middle Low German	verse	70	8.0525
+first	expanded_pooled	34863	300101	20001612	113	medieval:dum	Middle Dutch	literary	168	8.5256
+first	expanded_pooled	34863	300101	20001612	113	extra:goh_titus-otfrid	Old High German	verse	185	8.5659
+last	whole_tags	34863	3300603	20505107	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	12	6.805
+last	whole_tags	34863	3300603	20505107	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	18	6.9567
+last	whole_tags	34863	3300603	20505107	113	extra:gml_reynke-wikisource	Middle Low German	verse	32	7.1352
+last	whole_tags	34863	3300603	20505107	113	medieval:dum	Middle Dutch	literary	74	7.551
+last	whole_tags	34863	3300603	20505107	113	extra:goh_titus-otfrid	Old High German	verse	76	7.5673
+last	expanded_tags	34863	3300603	20505107	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	24	7.4719
+last	expanded_tags	34863	3300603	20505107	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	37	7.6346
+last	expanded_tags	34863	3300603	20505107	113	extra:gml_reynke-wikisource	Middle Low German	verse	42	7.6618
+last	expanded_tags	34863	3300603	20505107	113	medieval:dum	Middle Dutch	literary	103	8.1381
+last	expanded_tags	34863	3300603	20505107	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	120	8.1871
+last	whole_pooled	34863	3300603	20505107	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	20	7.1164
+last	whole_pooled	34863	3300603	20505107	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	32	7.2979
+last	whole_pooled	34863	3300603	20505107	113	extra:gml_reynke-wikisource	Middle Low German	verse	48	7.4601
+last	whole_pooled	34863	3300603	20505107	113	medieval:dum	Middle Dutch	literary	96	7.8773
+last	whole_pooled	34863	3300603	20505107	113	extra:goh_titus-otfrid	Old High German	verse	102	7.894
+last	expanded_pooled	34863	3300603	20505107	113	ud:UD_Sanskrit-Vedic	Sanskrit	treebank	38	7.8065
+last	expanded_pooled	34863	3300603	20505107	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	56	7.9965
+last	expanded_pooled	34863	3300603	20505107	113	extra:gml_reynke-wikisource	Middle Low German	verse	57	8.0104
+last	expanded_pooled	34863	3300603	20505107	113	medieval:dum	Middle Dutch	literary	147	8.49
+last	expanded_pooled	34863	3300603	20505107	113	extra:goh_titus-otfrid	Old High German	verse	163	8.5464
+ZL	edition	5000			113	extra:gml_reynke-wikisource	Middle Low German	verse	26	7.6782
+ZL	edition	5000			113	extra:gml_ren	Middle Low German	other	81	8.1705
+ZL	edition	5000			113	medieval:dum	Middle Dutch	literary	82	8.1725
+ZL	edition	5000			113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	116	8.3273
+ZL	edition	5000			113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	134	8.4451
+lines_1	whole_tags	5000	300101	6602401	113	extra:gml_reynke-wikisource	Middle Low German	verse	57	6.3254
+lines_1	whole_tags	5000	300101	6602401	113	medieval:dum	Middle Dutch	literary	81	6.5424
+lines_1	whole_tags	5000	300101	6602401	113	extra:gml_ren	Middle Low German	other	91	6.6257
+lines_1	whole_tags	5000	300101	6602401	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	116	6.7333
+lines_1	whole_tags	5000	300101	6602401	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	119	6.738
+lines_1	expanded_tags	5000	300101	6602401	113	extra:gml_reynke-wikisource	Middle Low German	verse	72	7.049
+lines_1	expanded_tags	5000	300101	6602401	113	extra:gml_ren	Middle Low German	other	114	7.3065
+lines_1	expanded_tags	5000	300101	6602401	113	medieval:dum	Middle Dutch	literary	126	7.3688
+lines_1	expanded_tags	5000	300101	6602401	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	141	7.4294
+lines_1	expanded_tags	5000	300101	6602401	113	extra:c1400_gmh_ref_alemannic	Early New High German, Alemannic (Upper Rhine/Alsace + High Alemannic/Swiss)	religious	171	7.5378
+lines_2	whole_tags	5000	6602402	11602404	113	extra:gml_reynke-wikisource	Middle Low German	verse	24	6.2628
+lines_2	whole_tags	5000	6602402	11602404	113	medieval:dum	Middle Dutch	literary	45	6.4611
+lines_2	whole_tags	5000	6602402	11602404	113	extra:gml_ren	Middle Low German	other	52	6.5431
+lines_2	whole_tags	5000	6602402	11602404	113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	55	6.5755
+lines_2	whole_tags	5000	6602402	11602404	113	extra:goh_titus-notker	Old High German (Late, Alemannic)	religious	62	6.6223
+lines_2	expanded_tags	5000	6602402	11602404	113	extra:gml_reynke-wikisource	Middle Low German	verse	39	6.9171
+lines_2	expanded_tags	5000	6602402	11602404	113	extra:gml_ren	Middle Low German	other	67	7.1576
+lines_2	expanded_tags	5000	6602402	11602404	113	medieval:dum	Middle Dutch	literary	73	7.2061
+lines_2	expanded_tags	5000	6602402	11602404	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	102	7.3547
+lines_2	expanded_tags	5000	6602402	11602404	113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	111	7.3934
+lines_3	whole_tags	5000	11602405	14502803	113	extra:gml_reynke-wikisource	Middle Low German	verse	121	7.8272
+lines_3	whole_tags	5000	11602405	14502803	113	extra:gml_ren	Middle Low German	other	160	7.9762
+lines_3	whole_tags	5000	11602405	14502803	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	184	8.0621
+lines_3	whole_tags	5000	11602405	14502803	113	medieval:dum	Middle Dutch	literary	213	8.148
+lines_3	whole_tags	5000	11602405	14502803	113	extra:c1400_gmh_ref_alemannic	Early New High German, Alemannic (Upper Rhine/Alsace + High Alemannic/Swiss)	religious	231	8.227
+lines_3	expanded_tags	5000	11602405	14502803	113	extra:gml_reynke-wikisource	Middle Low German	verse	138	8.382
+lines_3	expanded_tags	5000	11602405	14502803	113	extra:gml_ren	Middle Low German	other	182	8.5114
+lines_3	expanded_tags	5000	11602405	14502803	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	205	8.6062
+lines_3	expanded_tags	5000	11602405	14502803	113	extra:c1400_gmh_ref_alemannic	Early New High German, Alemannic (Upper Rhine/Alsace + High Alemannic/Swiss)	religious	240	8.7342
+lines_3	expanded_tags	5000	11602405	14502803	113	medieval:dum	Middle Dutch	literary	242	8.7416
+lines_4	whole_tags	5000	14502804	16300110	113	extra:gml_reynke-wikisource	Middle Low German	verse	46	6.8947
+lines_4	whole_tags	5000	14502804	16300110	113	extra:gml_ren	Middle Low German	other	69	7.0647
+lines_4	whole_tags	5000	14502804	16300110	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	99	7.1925
+lines_4	whole_tags	5000	14502804	16300110	113	medieval:dum	Middle Dutch	literary	106	7.241
+lines_4	whole_tags	5000	14502804	16300110	113	extra:c1400_gmh_ref_alemannic	Early New High German, Alemannic (Upper Rhine/Alsace + High Alemannic/Swiss)	religious	141	7.4187
+lines_4	expanded_tags	5000	14502804	16300110	113	extra:gml_reynke-wikisource	Middle Low German	verse	65	7.5893
+lines_4	expanded_tags	5000	14502804	16300110	113	extra:gml_ren	Middle Low German	other	98	7.7383
+lines_4	expanded_tags	5000	14502804	16300110	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	126	7.8695
+lines_4	expanded_tags	5000	14502804	16300110	113	medieval:dum	Middle Dutch	literary	146	7.9828
+lines_4	expanded_tags	5000	14502804	16300110	113	extra:c1400_gmh_ref_alemannic	Early New High German, Alemannic (Upper Rhine/Alsace + High Alemannic/Swiss)	religious	166	8.0396
+lines_5	whole_tags	5000	16300111	18701903	113	extra:gml_reynke-wikisource	Middle Low German	verse	17	6.2274
+lines_5	whole_tags	5000	16300111	18701903	113	medieval:dum	Middle Dutch	literary	29	6.4498
+lines_5	whole_tags	5000	16300111	18701903	113	extra:gml_ren	Middle Low German	other	30	6.4647
+lines_5	whole_tags	5000	16300111	18701903	113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	55	6.6697
+lines_5	whole_tags	5000	16300111	18701903	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	56	6.6713
+lines_5	expanded_tags	5000	16300111	18701903	113	extra:gml_reynke-wikisource	Middle Low German	verse	24	6.8184
+lines_5	expanded_tags	5000	16300111	18701903	113	extra:gml_ren	Middle Low German	other	38	7.0197
+lines_5	expanded_tags	5000	16300111	18701903	113	medieval:dum	Middle Dutch	literary	49	7.1093
+lines_5	expanded_tags	5000	16300111	18701903	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	68	7.2256
+lines_5	expanded_tags	5000	16300111	18701903	113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	107	7.3747
+lines_6	whole_tags	5000	18701904	19800306	113	extra:gml_reynke-wikisource	Middle Low German	verse	19	6.9316
+lines_6	whole_tags	5000	18701904	19800306	113	extra:gml_ren	Middle Low German	other	39	7.1705
+lines_6	whole_tags	5000	18701904	19800306	113	medieval:dum	Middle Dutch	literary	46	7.2583
+lines_6	whole_tags	5000	18701904	19800306	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	58	7.3701
+lines_6	whole_tags	5000	18701904	19800306	113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	68	7.4166
+lines_6	expanded_tags	5000	18701904	19800306	113	extra:gml_reynke-wikisource	Middle Low German	verse	31	7.792
+lines_6	expanded_tags	5000	18701904	19800306	113	extra:gml_ren	Middle Low German	other	55	8.0029
+lines_6	expanded_tags	5000	18701904	19800306	113	medieval:dum	Middle Dutch	literary	82	8.1544
+lines_6	expanded_tags	5000	18701904	19800306	113	extra:c1400_gmh_ref_eastfranconian	Early New High German, East Franconian (Nuremberg, Bamberg)	religious	91	8.2005
+lines_6	expanded_tags	5000	18701904	19800306	113	extra:c1400_gmh_rem_14c_literary	Middle High German (late, 14th c.)	literary	137	8.3854

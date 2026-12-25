@@ -1,0 +1,45 @@
+# What can we read in the starred passages if the five captions are plant names?
+
+25 December 2026 · [Working premise and questions](plan.md) · [Positions](places.tsv) · [Companions in context](companions.tsv) · [All 255 intervals](bounded.tsv)
+
+**Two passages on f106r would mention the plant beside F101. Two on f107r would mention the plant beside F058. The index also puts F019 in all four, but two matches are doubtful in the photographs.** That gives a specific expression to interpret next. On f113v both further F101 passages lack it, so it cannot be required whenever that plant is mentioned. Neither the common word nor the plant identities follow from the matches alone.
+
+## A second expression to investigate
+
+F019 sits in the fork of a drawing on [f88v](../../../../../images/162_88v_and_89r_1006233.tif) ([Yale](https://collections.library.yale.edu/download/tiff/1006233)), ink 162109001–003 at x2501–2666 y1231–1304. It has a ring, a pair of tall shafts with a recorded free left tip and a low arch with two intervening slants and a return in the book. Its status as a name is **outside** the five-name premise.
+
+| Starred passage | What the five names let us supply | Other occurrences of clear captions |
+|---|---|---|
+| f106r rows 15–17, pale | F101 in row 16, group 5 of 12 | F019 in group 3 of that row, one group between |
+| f106r rows 27–31, pale | F101 in row 28, group 9 of 10 | F019 begins that row, seven groups between. F053 occurs two lines later |
+| f107r rows 8–12, red | F058 ends row 11 | F019 appears twice earlier on the same line, in groups 9 and 11 of 12 |
+| f107r rows 45–47, pale | F058 ends row 45 | F019 comes **later**, opening row 47 |
+| f113v rows 10–12 and 45–46, both pale | F101 in the first line of each, at groups 5 of 13 and 3 of 11 | Neither has another complete caption. Both F101 divisions are uncertain on each side |
+
+[The six entries, exact ink and coordinates](companions.tsv) · [f106r local](../../../../../images/189_106r_1006260.tif) and [Yale](https://collections.library.yale.edu/download/tiff/1006260) · [f107r local](../../../../../images/191_107r_1006262.tif) and [Yale](https://collections.library.yale.edu/download/tiff/1006262) · [f113v local](../../../../../images/200_113v_1006271.tif) and [Yale](https://collections.library.yale.edu/download/tiff/1006271).
+
+**The photographs weaken the four-way link.** Two independent readers saw two free slants at F019 (162109001–003) and at 189028001–003. At 189016006–008 both saw only one if the first arch owns its leg. The bridge at x706–725 y1230 is faint. A separate reader saw two at each of 191011030–032 and 191011037–039, but one fewer oblique at 191047001–003, where the arch leg is ambiguous. I would keep the f106r row 28 and f107r row 11 comparisons first. The other two remain open. The count below preserves the book as indexed.
+
+The best place to try a reading is **f107r, 191011030–045**. In the working divisions, F019 occurs, then another group, then F019 again, then the proposed f39v plant name. The last two together at x1888–2268 y730–814 already have an [important rival on f107v](../../../../reference-plan/fourth/space/README.md#two-page-comparisons), 192037040–047. The first seven positions recur and a shorter ending takes the place of the last two. The shorter reading has a doubtful gap. A shared opening and variable ending could reflect a related word or a habit at the edge of a line. No basis yet to translate the shorter form as the same name.
+
+F019 could be a very common ingredient, another word used in writing about plants or a formula. It occurs **69 times in 51 of the 255 entries**. On f106r it occurs in four of 14, on f107r five of 13, on f113v four of 13. Only [60 of 7,098 ways](checks.tsv) of taking two entries on each of f106r and f107r yield any one other full caption across all four entries. F019 is the only one. When taking one three-line and one five-line entry on each face, as observed, two of 42 selections do. We noticed this after examining matches. These counts describe the local opportunities. They do not account for choosing this particular subset of entries. A new search should predict a different plant or a different companion in a new passage before assigning a role to F019.
+
+## Position and colour
+
+All four F101 matches occur in entries with pale stars in the [earlier alignment](../../../../reading-book/evidence/succession/alignment.tsv). On f106r each follows a [previously selected expression](../../../../reference-plan/structure/fit.tsv) in the preceding line, 189015024–026 and 189027030–032. Both f113v entries lack that expression in the [later inventory](../../../../reference-plan/structure/entries.tsv). This cannot fix a boundary or put material on a particular side. The [earlier S8 coverage limit](../../../../reference-plan/structure/README.md#coverage-and-stopping-decision) still prevents the separate S9 test.
+
+For context, [other four-position groups](colour.tsv) on the same relative row with the same boundary quality give two pale stars in 82 of 543 pairs from distinct entries on f106r, and 116 of 402 on f113v. The colour was noticed after searching. One [split comparison](places.tsv) at 193028003–006 is also in a pale entry. Another, 196050025–028, follows a red star at row 48, outside the bounded intervals. These two both require joining two groups across a possible space. Colour alone is poor guidance for finding a name.
+
+## From Pisces to Gemini and the pools
+
+F058 coincides with **two complete isolated inscriptions** in the [zodiac register](../../../../reference-plan/third/zodiac/labels.tsv), Pisces f70v2 inner 5 at 127058001–006 and Gemini f72r2 top 3 at 130082001–006. In both, the recorded details agree with the **caption**. On f39v only, the left tip is explicitly tagged free. An empty field elsewhere does not show a different tip. In the [comparison of 87 single-run plant captions to 228 complete figure inscriptions](figures.tsv), F005 and F234 also recur across signs, seven matches apiece. F108 and F137 have one each. Earlier work [already located the Pisces repeat](../../../../grounding/star-search/summary.tsv#L129). These placements do not tell us whether a plant here would be associated with a day, a degree, a condition or another subject.
+
+F101 also recurs on scan 130 in [the pale bull’s running ring text](../../../../grounding/zodiac130/runs.tsv), 130007013–016. The two F058 inscriptions beside figures and this passage serve different physical roles. Both proposed plant names turn up at line ends on f79v, F058 in row 3 and F101 in row 33. Those occurrences lie thirty rows apart. F101 further occurs on f80v row 41 and f82r row 12, with uncertain spacing. F058 also closes both cited f107r lines. Of [18 other comparable groups ending in G799](ends.tsv) in non-isolated lines of f79v and f107r, 16 end the line. This agrees with the [existing edge study](../../../../sentences/README.md#L89). On f39v the group closes a segment but is only fourth of seven across row 12.
+
+[F70v2 local](../../../../../images/127_70v_part_1006200.tif) and [Yale](https://collections.library.yale.edu/download/tiff/1006200) · [f71v–72r local](../../../../../images/130_71v_and_72r_1006203.tif) and [Yale](https://collections.library.yale.edu/download/tiff/1006203) · [f79v local](../../../../../images/144_79v_1006217.tif) and [Yale](https://collections.library.yale.edu/download/tiff/1006217).
+
+Of the remaining names, F069 opens f58r line 18 and f85r line 14 as well as f33v line 8. Each has a possible division after the group. F081 gains no new whole run beyond f44v and its own caption. The f68v comparison for F224 is in a longer passage, with two uncertain boundaries and a variant difference. [All placements](places.tsv) separate one-run matches from earlier redivided comparisons.
+
+## Reproduce
+
+Run `python3 -B analysis/rescan/distinct/names/passages/check.py` from the root. [Code](check.py) uses the [shared book projection](../../../shared/inventory.cjs), [current runs](../../../../dictionary/10-review/visual/symbols/current/words.tsv), [physical rows](../../../../parallel/lines/map.js), [earlier complete matches](../../../../translation/labels/matches.tsv) and [ordinary Yale source register](../../../shared/sources.tsv). G13 is whole with its slant count. Count joins once and retain split parts. Name locations follow the [pooled trace](../../trace/occurrences.tsv) and compare full details against the small caption. Separate two-run alternatives require matching details in the earlier register. For the six bounded entries search all [101 clear complete inscriptions](../../../../translation/labels/queries.tsv) with details and run divisions preserved inside one segment and physical row. Include held groups in ordinal positions, never as positive matches. Entry intervals follow the [earlier 255-entry selection](../../trace/stars/README.md). The calculations preserve the indexed readings. The separate photographic caveats above are from the fresh readers in this investigation.

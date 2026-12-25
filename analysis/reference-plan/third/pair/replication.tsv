@@ -1,0 +1,10 @@
+mode	group	lines	F050	F053	both	expected	tail	rows
+details	plants	1435	30	14	1	0.4762	0.428571	104.3
+details	pools	844	11	39	0	0.6922	1.0	
+details	together	2279	41	53	1	1.1684	0.727831	104.3
+strict	plants	1435	20	8	1	0.3333	0.333333	104.3
+strict	pools	844	2	26	0	0.1667	1.0	
+strict	together	2279	22	34	1	0.5	0.444444	104.3
+firm	plants	1435	5	2	1	0.3333	0.333333	104.3
+firm	pools	844	0	2	0	0	1	
+firm	together	2279	5	4	1	0.3333	0.333333	104.3

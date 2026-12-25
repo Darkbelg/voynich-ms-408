@@ -1,0 +1,13 @@
+set	triangle	test	one_hits	one_total	two_hits	two_total	scans	two_higher	one_higher	tied
+all	0	whole	4	226	5	171	43	4	2	37
+all	0	suffix	8	226	6	171	43	5	2	36
+all	0	either	6	226	6	171	43	5	1	37
+all	1	whole	8	317	7	367	49	6	5	38
+all	1	suffix	10	317	10	367	49	8	6	35
+all	1	either	8	317	7	367	49	6	5	38
+outside	0	whole	0	146	2	130	37	2	0	35
+outside	0	suffix	2	146	2	130	37	2	1	34
+outside	0	either	0	146	2	130	37	2	0	35
+outside	1	whole	4	228	6	282	43	5	2	36
+outside	1	suffix	5	228	8	282	43	7	3	33
+outside	1	either	4	228	6	282	43	5	2	36

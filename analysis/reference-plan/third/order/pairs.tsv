@@ -1,0 +1,1385 @@
+mode	test	band	home	left	right	n_a	n_b	forward	reverse	own	back	other_same	other_options	wrong	wrong_reverse
+complete	window	2	V02	F006	F009	0	1			0	0	0	2	0	0
+complete	window	3	V03	F010	F011	0	0			0	0	0	2	0	0
+complete	window	5	V04	F015	F016	0	0			0	0	0	2	0	0
+complete	window	8	V07	F023	F026	2	0			0	0	0	2	0	0
+complete	window	11	V10	F034	F035	0	0			0	0	0	2	0	0
+complete	window	11	V10	F034	F036	0	1			0	0	0	2	0	0
+complete	window	11	V10	F035	F036	0	1			0	0	0	2	0	0
+complete	window	15	V14	F052	F053	0	20			0	0	0	2	0	0
+complete	window	16	V15	F055	F056	0	0			0	0	0	2	0	0
+complete	window	16	V15	F055	F057	0	0			0	0	0	2	0	0
+complete	window	16	V15	F056	F057	0	0			0	0	0	2	0	0
+complete	window	18	V17	F062	F063	0	0			0	0	0	1	0	0
+complete	window	18	V17	F062	F064	0	0			0	0	0	1	0	0
+complete	window	18	V17	F063	F064	0	0			0	0	0	1	0	0
+complete	window	19	V18	F066	F067	0	0			0	0	0	1	0	0
+complete	window	20	V19	F068	F069	0	1			0	0	0	3	0	0
+complete	window	20	V19	F068	F073	0	14			0	0	0	3	0	0
+complete	window	20	V19	F068	F074	0	0			0	0	0	3	0	0
+complete	window	20	V19	F068	F075	0	0			0	0	0	3	0	0
+complete	window	20	V19	F069	F073	1	14			0	0	0	3	0	0
+complete	window	20	V19	F069	F074	1	0			0	0	0	3	0	0
+complete	window	20	V19	F069	F075	1	0			0	0	0	3	0	0
+complete	window	20	V19	F069	F076	1	0			0	0	0	3	0	0
+complete	window	20	V19	F073	F074	14	0			0	0	0	3	0	0
+complete	window	20	V19	F073	F075	14	0			0	0	0	3	0	0
+complete	window	20	V19	F073	F076	14	0			0	0	0	3	0	0
+complete	window	20	V19	F074	F075	0	0			0	0	0	3	0	0
+complete	window	20	V19	F074	F076	0	0			0	0	0	3	0	0
+complete	window	20	V19	F075	F076	0	0			0	0	0	3	0	0
+complete	window	22	V20	F080	F081	0	1			0	0	0	3	0	0
+complete	window	22	V20	F080	F082	0	0			0	0	0	3	0	0
+complete	window	22	V20	F080	F083	0	4			0	0	0	3	0	0
+complete	window	22	V20	F080	F086	0	0			0	0	0	3	0	0
+complete	window	22	V20	F081	F082	1	0			0	0	0	3	0	0
+complete	window	22	V20	F081	F083	1	4			0	0	0	3	0	0
+complete	window	22	V20	F081	F086	1	0			0	0	0	3	0	0
+complete	window	22	V20	F082	F083	0	4			0	0	0	3	0	0
+complete	window	22	V20	F082	F086	0	0			0	0	0	3	0	0
+complete	window	22	V20	F083	F086	4	0			0	0	0	3	0	0
+complete	window	25	V23	F095	F096	2	0			0	0	0	3	0	0
+complete	window	25	V23	F095	F097	2	23	V23	V23	1	1	0	3	0	0
+complete	window	25	V23	F095	F098	2	0			0	0	0	3	0	0
+complete	window	25	V23	F095	F100	2	1			0	0	0	3	0	0
+complete	window	25	V23	F095	F101	2	4			0	0	0	3	0	0
+complete	window	25	V23	F095	F102	2	0			0	0	0	3	0	0
+complete	window	25	V23	F096	F097	0	23			0	0	0	3	0	0
+complete	window	25	V23	F096	F098	0	0			0	0	0	3	0	0
+complete	window	25	V23	F096	F100	0	1			0	0	0	3	0	0
+complete	window	25	V23	F096	F101	0	4			0	0	0	3	0	0
+complete	window	25	V23	F096	F102	0	0			0	0	0	3	0	0
+complete	window	25	V23	F097	F098	23	0			0	0	0	3	0	0
+complete	window	25	V23	F097	F100	23	1			0	0	0	3	0	0
+complete	window	25	V23	F097	F101	23	4			0	0	0	3	0	0
+complete	window	25	V23	F097	F102	23	0			0	0	0	3	0	0
+complete	window	25	V23	F098	F100	0	1			0	0	0	3	0	0
+complete	window	25	V23	F098	F101	0	4			0	0	0	3	0	0
+complete	window	25	V23	F098	F102	0	0			0	0	0	3	0	0
+complete	window	25	V23	F100	F101	1	4	V17		0	0	0	3	1	0
+complete	window	25	V23	F100	F102	1	0			0	0	0	3	0	0
+complete	window	25	V23	F101	F102	4	0			0	0	0	3	0	0
+complete	window	26	V24	F103	F105	0	2			0	0	0	3	0	0
+complete	window	26	V24	F103	F108	0	0			0	0	0	3	0	0
+complete	window	26	V24	F105	F108	2	0			0	0	0	3	0	0
+complete	window	27	V25	F109	F113	1	1			0	0	0	3	0	0
+complete	window	29	V27	F115	F116	0	0			0	0	0	1	0	0
+complete	window	29	V27	F115	F117	0	1			0	0	0	1	0	0
+complete	window	29	V27	F115	F118	0	0			0	0	0	1	0	0
+complete	window	29	V27	F115	F119	0	0			0	0	0	1	0	0
+complete	window	29	V27	F116	F117	0	1			0	0	0	1	0	0
+complete	window	29	V27	F116	F118	0	0			0	0	0	1	0	0
+complete	window	29	V27	F116	F119	0	0			0	0	0	1	0	0
+complete	window	29	V27	F117	F118	1	0			0	0	0	1	0	0
+complete	window	29	V27	F117	F119	1	0			0	0	0	1	0	0
+complete	window	29	V27	F118	F119	0	0			0	0	0	1	0	0
+complete	window	30	V27	F121	F122	1	0			0	0	0	1	0	0
+complete	window	30	V27	F121	F125	1	1			0	0	0	1	0	0
+complete	window	30	V27	F122	F125	0	1			0	0	0	1	0	0
+complete	window	32	V29	F131	F132	0	2			0	0	0	0	0	0
+complete	window	32	V29	F131	F133	0	0			0	0	0	0	0	0
+complete	window	32	V29	F132	F133	2	0			0	0	0	0	0	0
+complete	window	33	V29	F135	F136	0	0			0	0	0	0	0	0
+complete	window	33	V29	F135	F137	0	1			0	0	0	0	0	0
+complete	window	33	V29	F135	F138	0	0			0	0	0	0	0	0
+complete	window	33	V29	F135	F139	0	0			0	0	0	0	0	0
+complete	window	33	V29	F136	F137	0	1			0	0	0	0	0	0
+complete	window	33	V29	F136	F138	0	0			0	0	0	0	0	0
+complete	window	33	V29	F136	F139	0	0			0	0	0	0	0	0
+complete	window	33	V29	F137	F138	1	0			0	0	0	0	0	0
+complete	window	33	V29	F137	F139	1	0			0	0	0	0	0	0
+complete	window	33	V29	F138	F139	0	0			0	0	0	0	0	0
+complete	window	34	V29	F140	F141	0	0			0	0	0	0	0	0
+complete	window	34	V29	F140	F142	0	0			0	0	0	0	0	0
+complete	window	34	V29	F140	F143	0	0			0	0	0	0	0	0
+complete	window	34	V29	F141	F142	0	0			0	0	0	0	0	0
+complete	window	34	V29	F141	F143	0	0			0	0	0	0	0	0
+complete	window	34	V29	F142	F143	0	0			0	0	0	0	0	0
+complete	window	55	V42	F222	F223	2	0			0	0	0	1	0	0
+complete	window	55	V42	F222	F224	2	0			0	0	0	1	0	0
+complete	window	55	V42	F222	F225	2	2			0	0	0	1	0	0
+complete	window	55	V42	F223	F224	0	0			0	0	0	1	0	0
+complete	window	55	V42	F223	F225	0	2			0	0	0	1	0	0
+complete	window	55	V42	F224	F225	0	2			0	0	0	1	0	0
+complete	window	56	V43	F231	F232	0	0			0	0	0	1	0	0
+complete	window	57	V44	F234	F238	29	0			0	0	0	1	0	0
+complete	close	2	V02	F006	F009	0	0			0	0	0	2	0	0
+complete	close	3	V03	F010	F011	0	0			0	0	0	2	0	0
+complete	close	5	V04	F015	F016	0	0			0	0	0	2	0	0
+complete	close	8	V07	F023	F026	2	0			0	0	0	2	0	0
+complete	close	11	V10	F034	F035	0	0			0	0	0	2	0	0
+complete	close	11	V10	F034	F036	0	1			0	0	0	2	0	0
+complete	close	11	V10	F035	F036	0	1			0	0	0	2	0	0
+complete	close	15	V14	F052	F053	0	19			0	0	0	2	0	0
+complete	close	16	V15	F055	F056	0	0			0	0	0	2	0	0
+complete	close	16	V15	F055	F057	0	0			0	0	0	2	0	0
+complete	close	16	V15	F056	F057	0	0			0	0	0	2	0	0
+complete	close	18	V17	F062	F063	0	0			0	0	0	1	0	0
+complete	close	18	V17	F062	F064	0	0			0	0	0	1	0	0
+complete	close	18	V17	F063	F064	0	0			0	0	0	1	0	0
+complete	close	19	V18	F066	F067	0	0			0	0	0	1	0	0
+complete	close	20	V19	F068	F069	0	0			0	0	0	3	0	0
+complete	close	20	V19	F068	F073	0	12			0	0	0	3	0	0
+complete	close	20	V19	F068	F074	0	0			0	0	0	3	0	0
+complete	close	20	V19	F068	F075	0	0			0	0	0	3	0	0
+complete	close	20	V19	F069	F073	0	12			0	0	0	3	0	0
+complete	close	20	V19	F069	F074	0	0			0	0	0	3	0	0
+complete	close	20	V19	F069	F075	0	0			0	0	0	3	0	0
+complete	close	20	V19	F069	F076	0	0			0	0	0	3	0	0
+complete	close	20	V19	F073	F074	12	0			0	0	0	3	0	0
+complete	close	20	V19	F073	F075	12	0			0	0	0	3	0	0
+complete	close	20	V19	F073	F076	12	0			0	0	0	3	0	0
+complete	close	20	V19	F074	F075	0	0			0	0	0	3	0	0
+complete	close	20	V19	F074	F076	0	0			0	0	0	3	0	0
+complete	close	20	V19	F075	F076	0	0			0	0	0	3	0	0
+complete	close	22	V20	F080	F081	0	1			0	0	0	3	0	0
+complete	close	22	V20	F080	F082	0	0			0	0	0	3	0	0
+complete	close	22	V20	F080	F083	0	4			0	0	0	3	0	0
+complete	close	22	V20	F080	F086	0	0			0	0	0	3	0	0
+complete	close	22	V20	F081	F082	1	0			0	0	0	3	0	0
+complete	close	22	V20	F081	F083	1	4			0	0	0	3	0	0
+complete	close	22	V20	F081	F086	1	0			0	0	0	3	0	0
+complete	close	22	V20	F082	F083	0	4			0	0	0	3	0	0
+complete	close	22	V20	F082	F086	0	0			0	0	0	3	0	0
+complete	close	22	V20	F083	F086	4	0			0	0	0	3	0	0
+complete	close	25	V23	F095	F096	2	0			0	0	0	3	0	0
+complete	close	25	V23	F095	F097	2	18	V23	V23	1	1	0	3	0	0
+complete	close	25	V23	F095	F098	2	0			0	0	0	3	0	0
+complete	close	25	V23	F095	F100	2	1			0	0	0	3	0	0
+complete	close	25	V23	F095	F101	2	3			0	0	0	3	0	0
+complete	close	25	V23	F095	F102	2	0			0	0	0	3	0	0
+complete	close	25	V23	F096	F097	0	18			0	0	0	3	0	0
+complete	close	25	V23	F096	F098	0	0			0	0	0	3	0	0
+complete	close	25	V23	F096	F100	0	1			0	0	0	3	0	0
+complete	close	25	V23	F096	F101	0	3			0	0	0	3	0	0
+complete	close	25	V23	F096	F102	0	0			0	0	0	3	0	0
+complete	close	25	V23	F097	F098	18	0			0	0	0	3	0	0
+complete	close	25	V23	F097	F100	18	1			0	0	0	3	0	0
+complete	close	25	V23	F097	F101	18	3			0	0	0	3	0	0
+complete	close	25	V23	F097	F102	18	0			0	0	0	3	0	0
+complete	close	25	V23	F098	F100	0	1			0	0	0	3	0	0
+complete	close	25	V23	F098	F101	0	3			0	0	0	3	0	0
+complete	close	25	V23	F098	F102	0	0			0	0	0	3	0	0
+complete	close	25	V23	F100	F101	1	3			0	0	0	3	0	0
+complete	close	25	V23	F100	F102	1	0			0	0	0	3	0	0
+complete	close	25	V23	F101	F102	3	0			0	0	0	3	0	0
+complete	close	26	V24	F103	F105	0	1			0	0	0	3	0	0
+complete	close	26	V24	F103	F108	0	0			0	0	0	3	0	0
+complete	close	26	V24	F105	F108	1	0			0	0	0	3	0	0
+complete	close	27	V25	F109	F113	1	1			0	0	0	3	0	0
+complete	close	29	V27	F115	F116	0	0			0	0	0	1	0	0
+complete	close	29	V27	F115	F117	0	1			0	0	0	1	0	0
+complete	close	29	V27	F115	F118	0	0			0	0	0	1	0	0
+complete	close	29	V27	F115	F119	0	0			0	0	0	1	0	0
+complete	close	29	V27	F116	F117	0	1			0	0	0	1	0	0
+complete	close	29	V27	F116	F118	0	0			0	0	0	1	0	0
+complete	close	29	V27	F116	F119	0	0			0	0	0	1	0	0
+complete	close	29	V27	F117	F118	1	0			0	0	0	1	0	0
+complete	close	29	V27	F117	F119	1	0			0	0	0	1	0	0
+complete	close	29	V27	F118	F119	0	0			0	0	0	1	0	0
+complete	close	30	V27	F121	F122	0	0			0	0	0	1	0	0
+complete	close	30	V27	F121	F125	0	1			0	0	0	1	0	0
+complete	close	30	V27	F122	F125	0	1			0	0	0	1	0	0
+complete	close	32	V29	F131	F132	0	1			0	0	0	0	0	0
+complete	close	32	V29	F131	F133	0	0			0	0	0	0	0	0
+complete	close	32	V29	F132	F133	1	0			0	0	0	0	0	0
+complete	close	33	V29	F135	F136	0	0			0	0	0	0	0	0
+complete	close	33	V29	F135	F137	0	1			0	0	0	0	0	0
+complete	close	33	V29	F135	F138	0	0			0	0	0	0	0	0
+complete	close	33	V29	F135	F139	0	0			0	0	0	0	0	0
+complete	close	33	V29	F136	F137	0	1			0	0	0	0	0	0
+complete	close	33	V29	F136	F138	0	0			0	0	0	0	0	0
+complete	close	33	V29	F136	F139	0	0			0	0	0	0	0	0
+complete	close	33	V29	F137	F138	1	0			0	0	0	0	0	0
+complete	close	33	V29	F137	F139	1	0			0	0	0	0	0	0
+complete	close	33	V29	F138	F139	0	0			0	0	0	0	0	0
+complete	close	34	V29	F140	F141	0	0			0	0	0	0	0	0
+complete	close	34	V29	F140	F142	0	0			0	0	0	0	0	0
+complete	close	34	V29	F140	F143	0	0			0	0	0	0	0	0
+complete	close	34	V29	F141	F142	0	0			0	0	0	0	0	0
+complete	close	34	V29	F141	F143	0	0			0	0	0	0	0	0
+complete	close	34	V29	F142	F143	0	0			0	0	0	0	0	0
+complete	close	55	V42	F222	F223	2	0			0	0	0	1	0	0
+complete	close	55	V42	F222	F224	2	0			0	0	0	1	0	0
+complete	close	55	V42	F222	F225	2	0			0	0	0	1	0	0
+complete	close	55	V42	F223	F224	0	0			0	0	0	1	0	0
+complete	close	55	V42	F223	F225	0	0			0	0	0	1	0	0
+complete	close	55	V42	F224	F225	0	0			0	0	0	1	0	0
+complete	close	56	V43	F231	F232	0	0			0	0	0	1	0	0
+complete	close	57	V44	F234	F238	25	0			0	0	0	1	0	0
+complete	outer	2	V02	F006	F009	0	0			0	0	0	2	0	0
+complete	outer	3	V03	F010	F011	0	0			0	0	0	2	0	0
+complete	outer	5	V04	F015	F016	0	0			0	0	0	2	0	0
+complete	outer	8	V07	F023	F026	1	0			0	0	0	2	0	0
+complete	outer	11	V10	F034	F035	0	0			0	0	0	2	0	0
+complete	outer	11	V10	F034	F036	0	1			0	0	0	2	0	0
+complete	outer	11	V10	F035	F036	0	1			0	0	0	2	0	0
+complete	outer	15	V14	F052	F053	0	16			0	0	0	2	0	0
+complete	outer	16	V15	F055	F056	0	0			0	0	0	2	0	0
+complete	outer	16	V15	F055	F057	0	0			0	0	0	2	0	0
+complete	outer	16	V15	F056	F057	0	0			0	0	0	2	0	0
+complete	outer	18	V17	F062	F063	0	0			0	0	0	1	0	0
+complete	outer	18	V17	F062	F064	0	0			0	0	0	1	0	0
+complete	outer	18	V17	F063	F064	0	0			0	0	0	1	0	0
+complete	outer	19	V18	F066	F067	0	0			0	0	0	1	0	0
+complete	outer	20	V19	F068	F069	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F068	F073	0	9			0	0	0	3	0	0
+complete	outer	20	V19	F068	F074	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F068	F075	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F069	F073	0	9			0	0	0	3	0	0
+complete	outer	20	V19	F069	F074	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F069	F075	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F069	F076	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F073	F074	9	0			0	0	0	3	0	0
+complete	outer	20	V19	F073	F075	9	0			0	0	0	3	0	0
+complete	outer	20	V19	F073	F076	9	0			0	0	0	3	0	0
+complete	outer	20	V19	F074	F075	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F074	F076	0	0			0	0	0	3	0	0
+complete	outer	20	V19	F075	F076	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F080	F081	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F080	F082	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F080	F083	0	4			0	0	0	3	0	0
+complete	outer	22	V20	F080	F086	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F081	F082	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F081	F083	0	4			0	0	0	3	0	0
+complete	outer	22	V20	F081	F086	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F082	F083	0	4			0	0	0	3	0	0
+complete	outer	22	V20	F082	F086	0	0			0	0	0	3	0	0
+complete	outer	22	V20	F083	F086	4	0			0	0	0	3	0	0
+complete	outer	25	V23	F095	F096	2	0			0	0	0	3	0	0
+complete	outer	25	V23	F095	F097	2	5			0	0	0	3	0	0
+complete	outer	25	V23	F095	F098	2	0			0	0	0	3	0	0
+complete	outer	25	V23	F095	F100	2	0			0	0	0	3	0	0
+complete	outer	25	V23	F095	F101	2	1			0	0	0	3	0	0
+complete	outer	25	V23	F095	F102	2	0			0	0	0	3	0	0
+complete	outer	25	V23	F096	F097	0	5			0	0	0	3	0	0
+complete	outer	25	V23	F096	F098	0	0			0	0	0	3	0	0
+complete	outer	25	V23	F096	F100	0	0			0	0	0	3	0	0
+complete	outer	25	V23	F096	F101	0	1			0	0	0	3	0	0
+complete	outer	25	V23	F096	F102	0	0			0	0	0	3	0	0
+complete	outer	25	V23	F097	F098	5	0			0	0	0	3	0	0
+complete	outer	25	V23	F097	F100	5	0			0	0	0	3	0	0
+complete	outer	25	V23	F097	F101	5	1			0	0	0	3	0	0
+complete	outer	25	V23	F097	F102	5	0			0	0	0	3	0	0
+complete	outer	25	V23	F098	F100	0	0			0	0	0	3	0	0
+complete	outer	25	V23	F098	F101	0	1			0	0	0	3	0	0
+complete	outer	25	V23	F098	F102	0	0			0	0	0	3	0	0
+complete	outer	25	V23	F100	F101	0	1			0	0	0	3	0	0
+complete	outer	25	V23	F100	F102	0	0			0	0	0	3	0	0
+complete	outer	25	V23	F101	F102	1	0			0	0	0	3	0	0
+complete	outer	26	V24	F103	F105	0	1			0	0	0	3	0	0
+complete	outer	26	V24	F103	F108	0	0			0	0	0	3	0	0
+complete	outer	26	V24	F105	F108	1	0			0	0	0	3	0	0
+complete	outer	27	V25	F109	F113	0	1			0	0	0	3	0	0
+complete	outer	29	V27	F115	F116	0	0			0	0	0	1	0	0
+complete	outer	29	V27	F115	F117	0	1			0	0	0	1	0	0
+complete	outer	29	V27	F115	F118	0	0			0	0	0	1	0	0
+complete	outer	29	V27	F115	F119	0	0			0	0	0	1	0	0
+complete	outer	29	V27	F116	F117	0	1			0	0	0	1	0	0
+complete	outer	29	V27	F116	F118	0	0			0	0	0	1	0	0
+complete	outer	29	V27	F116	F119	0	0			0	0	0	1	0	0
+complete	outer	29	V27	F117	F118	1	0			0	0	0	1	0	0
+complete	outer	29	V27	F117	F119	1	0			0	0	0	1	0	0
+complete	outer	29	V27	F118	F119	0	0			0	0	0	1	0	0
+complete	outer	30	V27	F121	F122	0	0			0	0	0	1	0	0
+complete	outer	30	V27	F121	F125	0	0			0	0	0	1	0	0
+complete	outer	30	V27	F122	F125	0	0			0	0	0	1	0	0
+complete	outer	32	V29	F131	F132	0	0			0	0	0	0	0	0
+complete	outer	32	V29	F131	F133	0	0			0	0	0	0	0	0
+complete	outer	32	V29	F132	F133	0	0			0	0	0	0	0	0
+complete	outer	33	V29	F135	F136	0	0			0	0	0	0	0	0
+complete	outer	33	V29	F135	F137	0	1			0	0	0	0	0	0
+complete	outer	33	V29	F135	F138	0	0			0	0	0	0	0	0
+complete	outer	33	V29	F135	F139	0	0			0	0	0	0	0	0
+complete	outer	33	V29	F136	F137	0	1			0	0	0	0	0	0
+complete	outer	33	V29	F136	F138	0	0			0	0	0	0	0	0
+complete	outer	33	V29	F136	F139	0	0			0	0	0	0	0	0
+complete	outer	33	V29	F137	F138	1	0			0	0	0	0	0	0
+complete	outer	33	V29	F137	F139	1	0			0	0	0	0	0	0
+complete	outer	33	V29	F138	F139	0	0			0	0	0	0	0	0
+complete	outer	34	V29	F140	F141	0	0			0	0	0	0	0	0
+complete	outer	34	V29	F140	F142	0	0			0	0	0	0	0	0
+complete	outer	34	V29	F140	F143	0	0			0	0	0	0	0	0
+complete	outer	34	V29	F141	F142	0	0			0	0	0	0	0	0
+complete	outer	34	V29	F141	F143	0	0			0	0	0	0	0	0
+complete	outer	34	V29	F142	F143	0	0			0	0	0	0	0	0
+complete	outer	55	V42	F222	F223	1	0			0	0	0	1	0	0
+complete	outer	55	V42	F222	F224	1	0			0	0	0	1	0	0
+complete	outer	55	V42	F222	F225	1	1			0	0	0	1	0	0
+complete	outer	55	V42	F223	F224	0	0			0	0	0	1	0	0
+complete	outer	55	V42	F223	F225	0	1			0	0	0	1	0	0
+complete	outer	55	V42	F224	F225	0	1			0	0	0	1	0	0
+complete	outer	56	V43	F231	F232	0	0			0	0	0	1	0	0
+complete	outer	57	V44	F234	F238	10	0			0	0	0	1	0	0
+complete	wrap	2	V02	F006	F009	0	1			0	0	0	2	0	0
+complete	wrap	3	V03	F010	F011	0	0			0	0	0	2	0	0
+complete	wrap	5	V04	F015	F016	0	0			0	0	0	2	0	0
+complete	wrap	8	V07	F023	F026	2	0			0	0	0	2	0	0
+complete	wrap	11	V10	F034	F035	0	0			0	0	0	2	0	0
+complete	wrap	11	V10	F034	F036	0	1			0	0	0	2	0	0
+complete	wrap	11	V10	F035	F036	0	1			0	0	0	2	0	0
+complete	wrap	15	V14	F052	F053	0	20			0	0	0	2	0	0
+complete	wrap	16	V15	F055	F056	0	0			0	0	0	2	0	0
+complete	wrap	16	V15	F055	F057	0	0			0	0	0	2	0	0
+complete	wrap	16	V15	F056	F057	0	0			0	0	0	2	0	0
+complete	wrap	18	V17	F062	F063	0	0			0	0	0	1	0	0
+complete	wrap	18	V17	F062	F064	0	0			0	0	0	1	0	0
+complete	wrap	18	V17	F063	F064	0	0			0	0	0	1	0	0
+complete	wrap	19	V18	F066	F067	0	0			0	0	0	1	0	0
+complete	wrap	20	V19	F068	F069	0	1			0	0	0	3	0	0
+complete	wrap	20	V19	F068	F073	0	14			0	0	0	3	0	0
+complete	wrap	20	V19	F068	F074	0	0			0	0	0	3	0	0
+complete	wrap	20	V19	F068	F075	0	0			0	0	0	3	0	0
+complete	wrap	20	V19	F069	F073	1	14			0	0	0	3	0	0
+complete	wrap	20	V19	F069	F074	1	0			0	0	0	3	0	0
+complete	wrap	20	V19	F069	F075	1	0			0	0	0	3	0	0
+complete	wrap	20	V19	F069	F076	1	0			0	0	0	3	0	0
+complete	wrap	20	V19	F073	F074	14	0			0	0	0	3	0	0
+complete	wrap	20	V19	F073	F075	14	0			0	0	0	3	0	0
+complete	wrap	20	V19	F073	F076	14	0			0	0	0	3	0	0
+complete	wrap	20	V19	F074	F075	0	0			0	0	0	3	0	0
+complete	wrap	20	V19	F074	F076	0	0			0	0	0	3	0	0
+complete	wrap	20	V19	F075	F076	0	0			0	0	0	3	0	0
+complete	wrap	22	V20	F080	F081	0	1			0	0	0	3	0	0
+complete	wrap	22	V20	F080	F082	0	0			0	0	0	3	0	0
+complete	wrap	22	V20	F080	F083	0	4			0	0	0	3	0	0
+complete	wrap	22	V20	F080	F086	0	0			0	0	0	3	0	0
+complete	wrap	22	V20	F081	F082	1	0			0	0	0	3	0	0
+complete	wrap	22	V20	F081	F083	1	4			0	0	0	3	0	0
+complete	wrap	22	V20	F081	F086	1	0			0	0	0	3	0	0
+complete	wrap	22	V20	F082	F083	0	4			0	0	0	3	0	0
+complete	wrap	22	V20	F082	F086	0	0			0	0	0	3	0	0
+complete	wrap	22	V20	F083	F086	4	0			0	0	0	3	0	0
+complete	wrap	25	V23	F095	F096	2	0			0	0	0	3	0	0
+complete	wrap	25	V23	F095	F097	2	23	V23	V23	1	1	0	3	0	0
+complete	wrap	25	V23	F095	F098	2	0			0	0	0	3	0	0
+complete	wrap	25	V23	F095	F100	2	2			0	0	0	3	0	0
+complete	wrap	25	V23	F095	F101	2	4			0	0	0	3	0	0
+complete	wrap	25	V23	F095	F102	2	0			0	0	0	3	0	0
+complete	wrap	25	V23	F096	F097	0	23			0	0	0	3	0	0
+complete	wrap	25	V23	F096	F098	0	0			0	0	0	3	0	0
+complete	wrap	25	V23	F096	F100	0	2			0	0	0	3	0	0
+complete	wrap	25	V23	F096	F101	0	4			0	0	0	3	0	0
+complete	wrap	25	V23	F096	F102	0	0			0	0	0	3	0	0
+complete	wrap	25	V23	F097	F098	23	0			0	0	0	3	0	0
+complete	wrap	25	V23	F097	F100	23	2		V29	0	0	0	3	0	1
+complete	wrap	25	V23	F097	F101	23	4			0	0	0	3	0	0
+complete	wrap	25	V23	F097	F102	23	0			0	0	0	3	0	0
+complete	wrap	25	V23	F098	F100	0	2			0	0	0	3	0	0
+complete	wrap	25	V23	F098	F101	0	4			0	0	0	3	0	0
+complete	wrap	25	V23	F098	F102	0	0			0	0	0	3	0	0
+complete	wrap	25	V23	F100	F101	2	4	V17		0	0	0	3	1	0
+complete	wrap	25	V23	F100	F102	2	0			0	0	0	3	0	0
+complete	wrap	25	V23	F101	F102	4	0			0	0	0	3	0	0
+complete	wrap	26	V24	F103	F105	0	2			0	0	0	3	0	0
+complete	wrap	26	V24	F103	F108	0	0			0	0	0	3	0	0
+complete	wrap	26	V24	F105	F108	2	0			0	0	0	3	0	0
+complete	wrap	27	V25	F109	F113	1	1			0	0	0	3	0	0
+complete	wrap	29	V27	F115	F116	0	0			0	0	0	1	0	0
+complete	wrap	29	V27	F115	F117	0	1			0	0	0	1	0	0
+complete	wrap	29	V27	F115	F118	0	0			0	0	0	1	0	0
+complete	wrap	29	V27	F115	F119	0	0			0	0	0	1	0	0
+complete	wrap	29	V27	F116	F117	0	1			0	0	0	1	0	0
+complete	wrap	29	V27	F116	F118	0	0			0	0	0	1	0	0
+complete	wrap	29	V27	F116	F119	0	0			0	0	0	1	0	0
+complete	wrap	29	V27	F117	F118	1	0			0	0	0	1	0	0
+complete	wrap	29	V27	F117	F119	1	0			0	0	0	1	0	0
+complete	wrap	29	V27	F118	F119	0	0			0	0	0	1	0	0
+complete	wrap	30	V27	F121	F122	1	0			0	0	0	1	0	0
+complete	wrap	30	V27	F121	F125	1	1			0	0	0	1	0	0
+complete	wrap	30	V27	F122	F125	0	1			0	0	0	1	0	0
+complete	wrap	32	V29	F131	F132	0	2			0	0	0	0	0	0
+complete	wrap	32	V29	F131	F133	0	0			0	0	0	0	0	0
+complete	wrap	32	V29	F132	F133	2	0			0	0	0	0	0	0
+complete	wrap	33	V29	F135	F136	0	0			0	0	0	0	0	0
+complete	wrap	33	V29	F135	F137	0	1			0	0	0	0	0	0
+complete	wrap	33	V29	F135	F138	0	0			0	0	0	0	0	0
+complete	wrap	33	V29	F135	F139	0	0			0	0	0	0	0	0
+complete	wrap	33	V29	F136	F137	0	1			0	0	0	0	0	0
+complete	wrap	33	V29	F136	F138	0	0			0	0	0	0	0	0
+complete	wrap	33	V29	F136	F139	0	0			0	0	0	0	0	0
+complete	wrap	33	V29	F137	F138	1	0			0	0	0	0	0	0
+complete	wrap	33	V29	F137	F139	1	0			0	0	0	0	0	0
+complete	wrap	33	V29	F138	F139	0	0			0	0	0	0	0	0
+complete	wrap	34	V29	F140	F141	0	0			0	0	0	0	0	0
+complete	wrap	34	V29	F140	F142	0	0			0	0	0	0	0	0
+complete	wrap	34	V29	F140	F143	0	0			0	0	0	0	0	0
+complete	wrap	34	V29	F141	F142	0	0			0	0	0	0	0	0
+complete	wrap	34	V29	F141	F143	0	0			0	0	0	0	0	0
+complete	wrap	34	V29	F142	F143	0	0			0	0	0	0	0	0
+complete	wrap	55	V42	F222	F223	2	0			0	0	0	1	0	0
+complete	wrap	55	V42	F222	F224	2	0			0	0	0	1	0	0
+complete	wrap	55	V42	F222	F225	2	2			0	0	0	1	0	0
+complete	wrap	55	V42	F223	F224	0	0			0	0	0	1	0	0
+complete	wrap	55	V42	F223	F225	0	2			0	0	0	1	0	0
+complete	wrap	55	V42	F224	F225	0	2			0	0	0	1	0	0
+complete	wrap	56	V43	F231	F232	0	0			0	0	0	1	0	0
+complete	wrap	57	V44	F234	F238	29	0			0	0	0	1	0	0
+curl3	window	3	V03	F010	F011	0	0			0	0	0	2	0	0
+curl3	window	5	V04	F015	F016	0	0			0	0	0	2	0	0
+curl3	window	8	V07	F023	F026	0	0			0	0	0	2	0	0
+curl3	window	11	V10	F034	F035	0	2			0	0	0	2	0	0
+curl3	window	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl3	window	11	V10	F035	F036	2	1			0	0	0	2	0	0
+curl3	window	15	V14	F052	F053	4	2			0	0	0	2	0	0
+curl3	window	16	V15	F055	F056	0	0			0	0	0	2	0	0
+curl3	window	16	V15	F055	F057	0	0			0	0	0	2	0	0
+curl3	window	16	V15	F056	F057	0	0			0	0	0	2	0	0
+curl3	window	18	V17	F062	F063	0	4			0	0	0	1	0	0
+curl3	window	18	V17	F062	F064	0	1			0	0	0	1	0	0
+curl3	window	18	V17	F063	F064	4	1			0	0	0	1	0	0
+curl3	window	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl3	window	20	V19	F069	F074	1	2			0	0	0	3	0	0
+curl3	window	20	V19	F069	F075	1	0			0	0	0	3	0	0
+curl3	window	20	V19	F074	F075	2	0			0	0	0	3	0	0
+curl3	window	22	V20	F081	F082	0	0			0	0	0	3	0	0
+curl3	window	22	V20	F081	F086	0	1			0	0	0	3	0	0
+curl3	window	22	V20	F082	F086	0	1			0	0	0	3	0	0
+curl3	window	25	V23	F095	F096	3	0			0	0	0	3	0	0
+curl3	window	25	V23	F095	F098	3	1			0	0	0	3	0	0
+curl3	window	25	V23	F095	F101	3	1			0	0	0	3	0	0
+curl3	window	25	V23	F096	F098	0	1			0	0	0	3	0	0
+curl3	window	25	V23	F096	F101	0	1			0	0	0	3	0	0
+curl3	window	25	V23	F098	F101	1	1			0	0	0	3	0	0
+curl3	window	26	V24	F103	F108	6	0			0	0	0	3	0	0
+curl3	window	29	V27	F115	F116	3	0			0	0	0	1	0	0
+curl3	window	29	V27	F115	F117	3	22			0	0	0	1	0	0
+curl3	window	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl3	window	29	V27	F115	F119	3	2			0	0	0	1	0	0
+curl3	window	29	V27	F116	F117	0	22			0	0	0	1	0	0
+curl3	window	29	V27	F116	F118	0	4			0	0	0	1	0	0
+curl3	window	29	V27	F116	F119	0	2			0	0	0	1	0	0
+curl3	window	29	V27	F117	F118	22	4	V17 V44	V44	0	0	0	1	2	1
+curl3	window	29	V27	F117	F119	22	2			0	0	0	1	0	0
+curl3	window	29	V27	F118	F119	4	2			0	0	0	1	0	0
+curl3	window	30	V27	F121	F122	3	0			0	0	0	1	0	0
+curl3	window	30	V27	F121	F125	3	5			0	0	0	1	0	0
+curl3	window	30	V27	F122	F125	0	5			0	0	0	1	0	0
+curl3	window	32	V29	F131	F132	4	4			0	0	0	0	0	0
+curl3	window	32	V29	F131	F133	4	0			0	0	0	0	0	0
+curl3	window	32	V29	F132	F133	4	0			0	0	0	0	0	0
+curl3	window	33	V29	F135	F136	3	0			0	0	0	0	0	0
+curl3	window	33	V29	F135	F139	3	0			0	0	0	0	0	0
+curl3	window	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl3	window	34	V29	F140	F141	4	1			0	0	0	0	0	0
+curl3	window	34	V29	F140	F142	4	0			0	0	0	0	0	0
+curl3	window	34	V29	F140	F143	4	3			0	0	0	0	0	0
+curl3	window	34	V29	F141	F142	1	0			0	0	0	0	0	0
+curl3	window	34	V29	F141	F143	1	3			0	0	0	0	0	0
+curl3	window	34	V29	F142	F143	0	3			0	0	0	0	0	0
+curl3	window	55	V42	F222	F223	22	0			0	0	0	1	0	0
+curl3	window	55	V42	F222	F224	22	0			0	0	0	1	0	0
+curl3	window	55	V42	F222	F225	22	2		V15	0	0	0	1	0	1
+curl3	window	55	V42	F223	F224	0	0			0	0	0	1	0	0
+curl3	window	55	V42	F223	F225	0	2			0	0	0	1	0	0
+curl3	window	55	V42	F224	F225	0	2			0	0	0	1	0	0
+curl3	window	56	V43	F231	F232	22	0			0	0	0	1	0	0
+curl3	close	3	V03	F010	F011	0	0			0	0	0	2	0	0
+curl3	close	5	V04	F015	F016	0	0			0	0	0	2	0	0
+curl3	close	8	V07	F023	F026	0	0			0	0	0	2	0	0
+curl3	close	11	V10	F034	F035	0	1			0	0	0	2	0	0
+curl3	close	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl3	close	11	V10	F035	F036	1	1			0	0	0	2	0	0
+curl3	close	15	V14	F052	F053	4	2			0	0	0	2	0	0
+curl3	close	16	V15	F055	F056	0	0			0	0	0	2	0	0
+curl3	close	16	V15	F055	F057	0	0			0	0	0	2	0	0
+curl3	close	16	V15	F056	F057	0	0			0	0	0	2	0	0
+curl3	close	18	V17	F062	F063	0	4			0	0	0	1	0	0
+curl3	close	18	V17	F062	F064	0	1			0	0	0	1	0	0
+curl3	close	18	V17	F063	F064	4	1			0	0	0	1	0	0
+curl3	close	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl3	close	20	V19	F069	F074	1	1			0	0	0	3	0	0
+curl3	close	20	V19	F069	F075	1	0			0	0	0	3	0	0
+curl3	close	20	V19	F074	F075	1	0			0	0	0	3	0	0
+curl3	close	22	V20	F081	F082	0	0			0	0	0	3	0	0
+curl3	close	22	V20	F081	F086	0	0			0	0	0	3	0	0
+curl3	close	22	V20	F082	F086	0	0			0	0	0	3	0	0
+curl3	close	25	V23	F095	F096	2	0			0	0	0	3	0	0
+curl3	close	25	V23	F095	F098	2	1			0	0	0	3	0	0
+curl3	close	25	V23	F095	F101	2	1			0	0	0	3	0	0
+curl3	close	25	V23	F096	F098	0	1			0	0	0	3	0	0
+curl3	close	25	V23	F096	F101	0	1			0	0	0	3	0	0
+curl3	close	25	V23	F098	F101	1	1			0	0	0	3	0	0
+curl3	close	26	V24	F103	F108	6	0			0	0	0	3	0	0
+curl3	close	29	V27	F115	F116	3	0			0	0	0	1	0	0
+curl3	close	29	V27	F115	F117	3	18			0	0	0	1	0	0
+curl3	close	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl3	close	29	V27	F115	F119	3	1			0	0	0	1	0	0
+curl3	close	29	V27	F116	F117	0	18			0	0	0	1	0	0
+curl3	close	29	V27	F116	F118	0	4			0	0	0	1	0	0
+curl3	close	29	V27	F116	F119	0	1			0	0	0	1	0	0
+curl3	close	29	V27	F117	F118	18	4	V17		0	0	0	1	1	0
+curl3	close	29	V27	F117	F119	18	1			0	0	0	1	0	0
+curl3	close	29	V27	F118	F119	4	1			0	0	0	1	0	0
+curl3	close	30	V27	F121	F122	3	0			0	0	0	1	0	0
+curl3	close	30	V27	F121	F125	3	2			0	0	0	1	0	0
+curl3	close	30	V27	F122	F125	0	2			0	0	0	1	0	0
+curl3	close	32	V29	F131	F132	3	2			0	0	0	0	0	0
+curl3	close	32	V29	F131	F133	3	0			0	0	0	0	0	0
+curl3	close	32	V29	F132	F133	2	0			0	0	0	0	0	0
+curl3	close	33	V29	F135	F136	2	0			0	0	0	0	0	0
+curl3	close	33	V29	F135	F139	2	0			0	0	0	0	0	0
+curl3	close	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl3	close	34	V29	F140	F141	4	1			0	0	0	0	0	0
+curl3	close	34	V29	F140	F142	4	0			0	0	0	0	0	0
+curl3	close	34	V29	F140	F143	4	3			0	0	0	0	0	0
+curl3	close	34	V29	F141	F142	1	0			0	0	0	0	0	0
+curl3	close	34	V29	F141	F143	1	3			0	0	0	0	0	0
+curl3	close	34	V29	F142	F143	0	3			0	0	0	0	0	0
+curl3	close	55	V42	F222	F223	22	0			0	0	0	1	0	0
+curl3	close	55	V42	F222	F224	22	0			0	0	0	1	0	0
+curl3	close	55	V42	F222	F225	22	1		V15	0	0	0	1	0	1
+curl3	close	55	V42	F223	F224	0	0			0	0	0	1	0	0
+curl3	close	55	V42	F223	F225	0	1			0	0	0	1	0	0
+curl3	close	55	V42	F224	F225	0	1			0	0	0	1	0	0
+curl3	close	56	V43	F231	F232	18	0			0	0	0	1	0	0
+curl3	outer	3	V03	F010	F011	0	0			0	0	0	2	0	0
+curl3	outer	5	V04	F015	F016	0	0			0	0	0	2	0	0
+curl3	outer	8	V07	F023	F026	0	0			0	0	0	2	0	0
+curl3	outer	11	V10	F034	F035	0	1			0	0	0	2	0	0
+curl3	outer	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl3	outer	11	V10	F035	F036	1	1			0	0	0	2	0	0
+curl3	outer	15	V14	F052	F053	4	1			0	0	0	2	0	0
+curl3	outer	16	V15	F055	F056	0	0			0	0	0	2	0	0
+curl3	outer	16	V15	F055	F057	0	0			0	0	0	2	0	0
+curl3	outer	16	V15	F056	F057	0	0			0	0	0	2	0	0
+curl3	outer	18	V17	F062	F063	0	2			0	0	0	1	0	0
+curl3	outer	18	V17	F062	F064	0	1			0	0	0	1	0	0
+curl3	outer	18	V17	F063	F064	2	1			0	0	0	1	0	0
+curl3	outer	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl3	outer	20	V19	F069	F074	1	1			0	0	0	3	0	0
+curl3	outer	20	V19	F069	F075	1	0			0	0	0	3	0	0
+curl3	outer	20	V19	F074	F075	1	0			0	0	0	3	0	0
+curl3	outer	22	V20	F081	F082	0	0			0	0	0	3	0	0
+curl3	outer	22	V20	F081	F086	0	1			0	0	0	3	0	0
+curl3	outer	22	V20	F082	F086	0	1			0	0	0	3	0	0
+curl3	outer	25	V23	F095	F096	1	0			0	0	0	3	0	0
+curl3	outer	25	V23	F095	F098	1	1			0	0	0	3	0	0
+curl3	outer	25	V23	F095	F101	1	0			0	0	0	3	0	0
+curl3	outer	25	V23	F096	F098	0	1			0	0	0	3	0	0
+curl3	outer	25	V23	F096	F101	0	0			0	0	0	3	0	0
+curl3	outer	25	V23	F098	F101	1	0			0	0	0	3	0	0
+curl3	outer	26	V24	F103	F108	0	0			0	0	0	3	0	0
+curl3	outer	29	V27	F115	F116	3	0			0	0	0	1	0	0
+curl3	outer	29	V27	F115	F117	3	7			0	0	0	1	0	0
+curl3	outer	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl3	outer	29	V27	F115	F119	3	1			0	0	0	1	0	0
+curl3	outer	29	V27	F116	F117	0	7			0	0	0	1	0	0
+curl3	outer	29	V27	F116	F118	0	4			0	0	0	1	0	0
+curl3	outer	29	V27	F116	F119	0	1			0	0	0	1	0	0
+curl3	outer	29	V27	F117	F118	7	4			0	0	0	1	0	0
+curl3	outer	29	V27	F117	F119	7	1			0	0	0	1	0	0
+curl3	outer	29	V27	F118	F119	4	1			0	0	0	1	0	0
+curl3	outer	30	V27	F121	F122	0	0			0	0	0	1	0	0
+curl3	outer	30	V27	F121	F125	0	0			0	0	0	1	0	0
+curl3	outer	30	V27	F122	F125	0	0			0	0	0	1	0	0
+curl3	outer	32	V29	F131	F132	1	1			0	0	0	0	0	0
+curl3	outer	32	V29	F131	F133	1	0			0	0	0	0	0	0
+curl3	outer	32	V29	F132	F133	1	0			0	0	0	0	0	0
+curl3	outer	33	V29	F135	F136	0	0			0	0	0	0	0	0
+curl3	outer	33	V29	F135	F139	0	0			0	0	0	0	0	0
+curl3	outer	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl3	outer	34	V29	F140	F141	2	1			0	0	0	0	0	0
+curl3	outer	34	V29	F140	F142	2	0			0	0	0	0	0	0
+curl3	outer	34	V29	F140	F143	2	3			0	0	0	0	0	0
+curl3	outer	34	V29	F141	F142	1	0			0	0	0	0	0	0
+curl3	outer	34	V29	F141	F143	1	3			0	0	0	0	0	0
+curl3	outer	34	V29	F142	F143	0	3			0	0	0	0	0	0
+curl3	outer	55	V42	F222	F223	9	0			0	0	0	1	0	0
+curl3	outer	55	V42	F222	F224	9	0			0	0	0	1	0	0
+curl3	outer	55	V42	F222	F225	9	1		V15	0	0	0	1	0	1
+curl3	outer	55	V42	F223	F224	0	0			0	0	0	1	0	0
+curl3	outer	55	V42	F223	F225	0	1			0	0	0	1	0	0
+curl3	outer	55	V42	F224	F225	0	1			0	0	0	1	0	0
+curl3	outer	56	V43	F231	F232	7	0			0	0	0	1	0	0
+curl3	wrap	3	V03	F010	F011	0	0			0	0	0	2	0	0
+curl3	wrap	5	V04	F015	F016	0	0			0	0	0	2	0	0
+curl3	wrap	8	V07	F023	F026	0	0			0	0	0	2	0	0
+curl3	wrap	11	V10	F034	F035	0	3			0	0	0	2	0	0
+curl3	wrap	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl3	wrap	11	V10	F035	F036	3	1			0	0	0	2	0	0
+curl3	wrap	15	V14	F052	F053	4	2			0	0	0	2	0	0
+curl3	wrap	16	V15	F055	F056	0	0			0	0	0	2	0	0
+curl3	wrap	16	V15	F055	F057	0	0			0	0	0	2	0	0
+curl3	wrap	16	V15	F056	F057	0	0			0	0	0	2	0	0
+curl3	wrap	18	V17	F062	F063	0	4			0	0	0	1	0	0
+curl3	wrap	18	V17	F062	F064	0	3			0	0	0	1	0	0
+curl3	wrap	18	V17	F063	F064	4	3			0	0	0	1	0	0
+curl3	wrap	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl3	wrap	20	V19	F069	F074	3	3			0	0	0	3	0	0
+curl3	wrap	20	V19	F069	F075	3	0			0	0	0	3	0	0
+curl3	wrap	20	V19	F074	F075	3	0			0	0	0	3	0	0
+curl3	wrap	22	V20	F081	F082	0	0			0	0	0	3	0	0
+curl3	wrap	22	V20	F081	F086	0	1			0	0	0	3	0	0
+curl3	wrap	22	V20	F082	F086	0	1			0	0	0	3	0	0
+curl3	wrap	25	V23	F095	F096	3	0			0	0	0	3	0	0
+curl3	wrap	25	V23	F095	F098	3	3			0	0	0	3	0	0
+curl3	wrap	25	V23	F095	F101	3	1			0	0	0	3	0	0
+curl3	wrap	25	V23	F096	F098	0	3			0	0	0	3	0	0
+curl3	wrap	25	V23	F096	F101	0	1			0	0	0	3	0	0
+curl3	wrap	25	V23	F098	F101	3	1	V29		0	0	0	3	1	0
+curl3	wrap	26	V24	F103	F108	6	0			0	0	0	3	0	0
+curl3	wrap	29	V27	F115	F116	3	0			0	0	0	1	0	0
+curl3	wrap	29	V27	F115	F117	3	22			0	0	0	1	0	0
+curl3	wrap	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl3	wrap	29	V27	F115	F119	3	2			0	0	0	1	0	0
+curl3	wrap	29	V27	F116	F117	0	22			0	0	0	1	0	0
+curl3	wrap	29	V27	F116	F118	0	4			0	0	0	1	0	0
+curl3	wrap	29	V27	F116	F119	0	2			0	0	0	1	0	0
+curl3	wrap	29	V27	F117	F118	22	4	V17 V44	V44	0	0	0	1	2	1
+curl3	wrap	29	V27	F117	F119	22	2			0	0	0	1	0	0
+curl3	wrap	29	V27	F118	F119	4	2			0	0	0	1	0	0
+curl3	wrap	30	V27	F121	F122	3	0			0	0	0	1	0	0
+curl3	wrap	30	V27	F121	F125	3	5			0	0	0	1	0	0
+curl3	wrap	30	V27	F122	F125	0	5			0	0	0	1	0	0
+curl3	wrap	32	V29	F131	F132	4	4			0	0	0	0	0	0
+curl3	wrap	32	V29	F131	F133	4	0			0	0	0	0	0	0
+curl3	wrap	32	V29	F132	F133	4	0			0	0	0	0	0	0
+curl3	wrap	33	V29	F135	F136	4	0			0	0	0	0	0	0
+curl3	wrap	33	V29	F135	F139	4	0			0	0	0	0	0	0
+curl3	wrap	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl3	wrap	34	V29	F140	F141	4	1			0	0	0	0	0	0
+curl3	wrap	34	V29	F140	F142	4	0			0	0	0	0	0	0
+curl3	wrap	34	V29	F140	F143	4	3			0	0	0	0	0	0
+curl3	wrap	34	V29	F141	F142	1	0			0	0	0	0	0	0
+curl3	wrap	34	V29	F141	F143	1	3			0	0	0	0	0	0
+curl3	wrap	34	V29	F142	F143	0	3			0	0	0	0	0	0
+curl3	wrap	55	V42	F222	F223	22	0			0	0	0	1	0	0
+curl3	wrap	55	V42	F222	F224	22	0			0	0	0	1	0	0
+curl3	wrap	55	V42	F222	F225	22	2		V15	0	0	0	1	0	1
+curl3	wrap	55	V42	F223	F224	0	0			0	0	0	1	0	0
+curl3	wrap	55	V42	F223	F225	0	2			0	0	0	1	0	0
+curl3	wrap	55	V42	F224	F225	0	2			0	0	0	1	0	0
+curl3	wrap	56	V43	F231	F232	22	0			0	0	0	1	0	0
+bare3	window	3	V03	F010	F011	82	0			0	0	0	2	0	0
+bare3	window	5	V04	F015	F016	34	7	V04	V01 V14 V16	1	0	0	2	0	3
+bare3	window	8	V07	F023	F026	3	8			0	0	0	2	0	0
+bare3	window	11	V10	F034	F035	1	16			0	0	0	2	0	0
+bare3	window	11	V10	F034	F036	1	4			0	0	0	2	0	0
+bare3	window	11	V10	F035	F036	16	4		V18	0	0	0	2	0	1
+bare3	window	15	V14	F052	F053	14	58	V02 V06 V17 V26	V06 V14 V17 V18 V29 V39 V44	0	1	0	2	4	6
+bare3	window	16	V15	F055	F056	34	6		V06 V23	0	0	0	2	0	2
+bare3	window	16	V15	F055	F057	34	5		V07 V12 V17 V18 V20	0	0	0	2	0	5
+bare3	window	16	V15	F056	F057	6	5			0	0	0	2	0	0
+bare3	window	18	V17	F062	F063	82	14	V17 V18 V20 V23 V26	V02 V09 V17 V18 V20 V23 V26 V36 V41	1	1	1	1	4	8
+bare3	window	18	V17	F062	F064	82	27	V11 V12 V14 V15 V16 V17 V18 V26 V29 V38 V39	V07 V11 V12 V15 V16 V18 V20 V26 V29 V36 V39	1	0	1	1	10	11
+bare3	window	18	V17	F063	F064	14	27	V17	V18 V20 V26 V36	1	0	0	1	0	4
+bare3	window	19	V18	F066	F067	7	3		V40	0	0	0	1	0	1
+bare3	window	20	V19	F069	F074	27	16	V01 V08 V15 V18 V29	V01 V04 V15 V18 V29	0	0	0	3	5	5
+bare3	window	20	V19	F069	F075	27	1			0	0	0	3	0	0
+bare3	window	20	V19	F074	F075	16	1			0	0	0	3	0	0
+bare3	window	22	V20	F081	F082	71	0			0	0	0	3	0	0
+bare3	window	22	V20	F081	F086	71	148	V02 V05 V10 V11 V12 V14 V17 V19 V20 V22 V25 V26 V28 V29 V37 V38 V39 V40 V42 V45	V02 V05 V10 V11 V12 V14 V18 V19 V20 V23 V25 V28 V29 V36 V38 V39 V40 V42	1	1	2	3	19	17
+bare3	window	22	V20	F082	F086	0	148			0	0	0	3	0	0
+bare3	window	25	V23	F095	F096	56	4	V12 V17 V23 V25	V17 V23	1	1	1	3	3	1
+bare3	window	25	V23	F095	F098	56	27	V11 V12 V14 V16 V17 V26 V29 V38 V39	V11 V12 V18 V20 V26 V36	0	0	1	3	9	6
+bare3	window	25	V23	F095	F101	56	18	V17 V29 V38	V17 V18 V20 V24 V36	0	0	0	3	3	5
+bare3	window	25	V23	F096	F098	4	27	V17	V12	0	0	0	3	1	1
+bare3	window	25	V23	F096	F101	4	18	V17	V17	0	0	0	3	1	1
+bare3	window	25	V23	F098	F101	27	18	V01 V04 V15 V17 V29 V36 V38 V44	V15 V17 V18 V38	0	0	0	3	8	4
+bare3	window	26	V24	F103	F108	22	18	V11 V15 V42 V43	V15 V42	0	0	0	3	4	2
+bare3	window	29	V27	F115	F116	42	0			0	0	0	1	0	0
+bare3	window	29	V27	F115	F117	42	257	V01 V02 V03 V05 V10 V11 V14 V19 V20 V21 V27 V28 V29 V38 V43 V44	V02 V05 V07 V10 V11 V14 V15 V17 V19 V22 V23 V27 V28 V29 V38 V43 V44	1	1	1	1	15	16
+bare3	window	29	V27	F115	F118	42	14	V02 V17 V29	V02 V14 V23 V29 V44	0	0	0	1	3	5
+bare3	window	29	V27	F115	F119	42	22	V01 V17 V27 V29 V38 V43 V44	V03 V11 V14 V15 V19 V22 V27 V29 V43 V44	1	1	0	1	6	9
+bare3	window	29	V27	F116	F117	0	257			0	0	0	1	0	0
+bare3	window	29	V27	F116	F118	0	14			0	0	0	1	0	0
+bare3	window	29	V27	F116	F119	0	22			0	0	0	1	0	0
+bare3	window	29	V27	F117	F118	257	14	V06 V17 V18 V23 V25 V26 V29 V44	V02 V06 V14 V23 V25 V26 V29 V39 V44	0	0	0	1	8	9
+bare3	window	29	V27	F117	F119	257	22	V11 V15 V16 V17 V18 V19 V22 V27 V29 V36 V38 V43 V44	V01 V03 V11 V14 V15 V16 V19 V22 V27 V29 V37 V43 V44	1	1	0	1	12	12
+bare3	window	29	V27	F118	F119	14	22	V18 V29 V44	V14 V17	0	0	0	1	3	2
+bare3	window	30	V27	F121	F122	114	10	V11 V12 V21 V40 V42 V45	V11 V18 V28 V45	0	0	0	1	6	4
+bare3	window	30	V27	F121	F125	114	22	V03 V05 V07 V10 V11 V12 V21 V29 V41 V43	V04 V05 V11 V12 V15 V18 V29 V41 V43	0	0	0	1	10	9
+bare3	window	30	V27	F122	F125	10	22	V11 V18	V12 V21	0	0	0	1	2	2
+bare3	window	32	V29	F131	F132	75	51	V02 V03 V11 V18 V19 V20 V22 V23 V24 V29 V36 V38 V39	V02 V03 V11 V18 V19 V20 V23 V24 V28 V29 V36 V44	1	1	0	0	12	11
+bare3	window	32	V29	F131	F133	75	5	V12 V17	V12 V17 V18 V20	0	0	0	0	2	4
+bare3	window	32	V29	F132	F133	51	5		V07 V18 V20	0	0	0	0	0	3
+bare3	window	33	V29	F135	F136	37	1			0	0	0	0	0	0
+bare3	window	33	V29	F135	F139	37	0			0	0	0	0	0	0
+bare3	window	33	V29	F136	F139	1	0			0	0	0	0	0	0
+bare3	window	34	V29	F140	F141	14	5	V09 V10		0	0	0	0	2	0
+bare3	window	34	V29	F140	F142	14	6	V10 V23 V41		0	0	0	0	3	0
+bare3	window	34	V29	F140	F143	14	42	V02 V10 V23	V02 V17 V20	0	0	0	0	3	3
+bare3	window	34	V29	F141	F142	5	6	V06		0	0	0	0	1	0
+bare3	window	34	V29	F141	F143	5	42	V10	V10	0	0	0	0	1	1
+bare3	window	34	V29	F142	F143	6	42	V10 V23 V38	V10 V38	0	0	0	0	3	2
+bare3	window	55	V42	F222	F223	54	82	V09 V12 V14 V22 V23 V24 V25 V29 V40 V41	V03 V07 V09 V11 V12 V14 V15 V17 V21 V23 V24 V25 V27 V29 V40	0	0	0	1	10	15
+bare3	window	55	V42	F222	F224	54	1		V11	0	0	0	1	0	1
+bare3	window	55	V42	F222	F225	54	22	V22 V29 V43	V01 V03 V11 V14 V15 V17 V22 V27 V37	0	0	1	1	3	9
+bare3	window	55	V42	F223	F224	82	1	V11	V11	0	0	0	1	1	1
+bare3	window	55	V42	F223	F225	82	22	V03 V11 V16 V17 V18 V27 V29 V38	V03 V11 V14 V15 V16 V17 V18 V22 V36	0	0	0	1	8	9
+bare3	window	55	V42	F224	F225	1	22	V11		0	0	0	1	1	0
+bare3	window	56	V43	F231	F232	257	82	V05 V07 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V24 V25 V26 V28 V29 V36 V38 V39 V40 V41	V02 V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V21 V22 V23 V24 V25 V26 V27 V29 V38 V39 V40 V41	0	0	0	1	22	24
+bare3	close	3	V03	F010	F011	73	0			0	0	0	2	0	0
+bare3	close	5	V04	F015	F016	32	7	V04	V01 V14 V16	1	0	0	2	0	3
+bare3	close	8	V07	F023	F026	3	2			0	0	0	2	0	0
+bare3	close	11	V10	F034	F035	1	12			0	0	0	2	0	0
+bare3	close	11	V10	F034	F036	1	4			0	0	0	2	0	0
+bare3	close	11	V10	F035	F036	12	4		V18	0	0	0	2	0	1
+bare3	close	15	V14	F052	F053	14	57	V02 V06 V17 V26	V06 V14 V17 V18 V29 V39 V44	0	1	0	2	4	6
+bare3	close	16	V15	F055	F056	32	0			0	0	0	2	0	0
+bare3	close	16	V15	F055	F057	32	5		V07 V12 V17 V18 V20	0	0	0	2	0	5
+bare3	close	16	V15	F056	F057	0	5			0	0	0	2	0	0
+bare3	close	18	V17	F062	F063	73	12	V18 V20 V23 V26	V02 V09 V18 V20 V23 V26 V36 V41	0	0	1	1	4	8
+bare3	close	18	V17	F062	F064	73	27	V11 V12 V14 V16 V17 V18 V26 V29 V38 V39	V07 V11 V12 V16 V18 V20 V26 V36	1	0	1	1	9	8
+bare3	close	18	V17	F063	F064	12	27		V18 V20 V26 V36	0	0	0	1	0	4
+bare3	close	19	V18	F066	F067	7	3		V40	0	0	0	1	0	1
+bare3	close	20	V19	F069	F074	27	12	V01 V08 V15 V18 V29	V01 V04 V15 V18 V29	0	0	0	3	5	5
+bare3	close	20	V19	F069	F075	27	0			0	0	0	3	0	0
+bare3	close	20	V19	F074	F075	12	0			0	0	0	3	0	0
+bare3	close	22	V20	F081	F082	7	0			0	0	0	3	0	0
+bare3	close	22	V20	F081	F086	7	144	V25 V26 V28 V40	V23 V28	0	0	0	3	4	2
+bare3	close	22	V20	F082	F086	0	144			0	0	0	3	0	0
+bare3	close	25	V23	F095	F096	50	4	V12 V17 V25	V23	0	1	1	3	3	0
+bare3	close	25	V23	F095	F098	50	27	V11 V12 V14 V16 V17 V26 V29 V38 V39	V11 V12 V18 V20 V26 V36	0	0	1	3	9	6
+bare3	close	25	V23	F095	F101	50	7	V29 V38	V36	0	0	0	3	2	1
+bare3	close	25	V23	F096	F098	4	27	V17	V12	0	0	0	3	1	1
+bare3	close	25	V23	F096	F101	4	7			0	0	0	3	0	0
+bare3	close	25	V23	F098	F101	27	7	V04 V29 V36 V38	V38	0	0	0	3	4	1
+bare3	close	26	V24	F103	F108	18	8	V15	V15	0	0	0	3	1	1
+bare3	close	29	V27	F115	F116	36	0			0	0	0	1	0	0
+bare3	close	29	V27	F115	F117	36	216	V01 V02 V03 V10 V11 V14 V19 V20 V21 V27 V28 V29 V38 V43 V44	V02 V07 V10 V11 V14 V15 V17 V19 V22 V27 V28 V29 V38 V43 V44	1	1	1	1	14	14
+bare3	close	29	V27	F115	F118	36	14	V02 V17 V29	V02 V14 V29 V44	0	0	0	1	3	4
+bare3	close	29	V27	F115	F119	36	14	V01 V27 V43	V14 V15 V19 V22 V27	1	1	0	1	2	4
+bare3	close	29	V27	F116	F117	0	216			0	0	0	1	0	0
+bare3	close	29	V27	F116	F118	0	14			0	0	0	1	0	0
+bare3	close	29	V27	F116	F119	0	14			0	0	0	1	0	0
+bare3	close	29	V27	F117	F118	216	14	V06 V17 V18 V23 V25 V26 V29 V44	V02 V06 V14 V23 V25 V29 V39 V44	0	0	0	1	8	8
+bare3	close	29	V27	F117	F119	216	14	V15 V16 V18 V19 V22 V27 V36 V43	V01 V14 V15 V16 V19 V22 V27 V37 V43	1	1	0	1	7	8
+bare3	close	29	V27	F118	F119	14	14	V18	V14	0	0	0	1	1	1
+bare3	close	30	V27	F121	F122	109	3	V12 V45	V28 V45	0	0	0	1	2	2
+bare3	close	30	V27	F121	F125	109	14	V03 V05 V10 V11 V12 V21 V29 V41	V04 V05 V11 V12 V15 V29 V41	0	0	0	1	8	7
+bare3	close	30	V27	F122	F125	3	14		V12	0	0	0	1	0	1
+bare3	close	32	V29	F131	F132	73	50	V02 V03 V18 V19 V20 V22 V23 V24 V29 V36 V38 V39	V02 V03 V11 V18 V19 V20 V23 V24 V28 V29 V36 V44	1	1	0	0	11	11
+bare3	close	32	V29	F131	F133	73	5	V12 V17	V12 V17 V18 V20	0	0	0	0	2	4
+bare3	close	32	V29	F132	F133	50	5		V07 V18 V20	0	0	0	0	0	3
+bare3	close	33	V29	F135	F136	12	0			0	0	0	0	0	0
+bare3	close	33	V29	F135	F139	12	0			0	0	0	0	0	0
+bare3	close	33	V29	F136	F139	0	0			0	0	0	0	0	0
+bare3	close	34	V29	F140	F141	12	4	V09		0	0	0	0	1	0
+bare3	close	34	V29	F140	F142	12	0			0	0	0	0	0	0
+bare3	close	34	V29	F140	F143	12	36	V02 V10	V02 V20	0	0	0	0	2	2
+bare3	close	34	V29	F141	F142	4	0			0	0	0	0	0	0
+bare3	close	34	V29	F141	F143	4	36			0	0	0	0	0	0
+bare3	close	34	V29	F142	F143	0	36			0	0	0	0	0	0
+bare3	close	55	V42	F222	F223	50	73	V09 V12 V14 V22 V23 V24 V25 V40 V41	V03 V07 V09 V11 V12 V14 V17 V21 V24 V25 V27 V40	0	0	0	1	9	12
+bare3	close	55	V42	F222	F224	50	1		V11	0	0	0	1	0	1
+bare3	close	55	V42	F222	F225	50	14	V22 V43	V01 V14 V15 V22 V27 V37	0	0	1	1	2	6
+bare3	close	55	V42	F223	F224	73	1	V11	V11	0	0	0	1	1	1
+bare3	close	55	V42	F223	F225	73	14	V16 V18 V27	V14 V16 V18 V22 V36	0	0	0	1	3	5
+bare3	close	55	V42	F224	F225	1	14			0	0	0	1	0	0
+bare3	close	56	V43	F231	F232	216	73	V05 V07 V11 V12 V14 V16 V17 V18 V20 V22 V23 V24 V25 V26 V28 V29 V36 V38 V40 V41	V02 V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V21 V22 V23 V24 V25 V26 V27 V29 V38 V39 V40 V41	0	0	0	1	20	24
+bare3	outer	3	V03	F010	F011	1	0			0	0	0	2	0	0
+bare3	outer	5	V04	F015	F016	1	0			0	0	0	2	0	0
+bare3	outer	8	V07	F023	F026	0	0			0	0	0	2	0	0
+bare3	outer	11	V10	F034	F035	0	6			0	0	0	2	0	0
+bare3	outer	11	V10	F034	F036	0	0			0	0	0	2	0	0
+bare3	outer	11	V10	F035	F036	6	0			0	0	0	2	0	0
+bare3	outer	15	V14	F052	F053	0	5			0	0	0	2	0	0
+bare3	outer	16	V15	F055	F056	1	0			0	0	0	2	0	0
+bare3	outer	16	V15	F055	F057	1	0			0	0	0	2	0	0
+bare3	outer	16	V15	F056	F057	0	0			0	0	0	2	0	0
+bare3	outer	18	V17	F062	F063	1	0			0	0	0	1	0	0
+bare3	outer	18	V17	F062	F064	1	17			0	0	0	1	0	0
+bare3	outer	18	V17	F063	F064	0	17			0	0	0	1	0	0
+bare3	outer	19	V18	F066	F067	0	0			0	0	0	1	0	0
+bare3	outer	20	V19	F069	F074	17	6		V01 V04 V18 V29	0	0	0	3	0	4
+bare3	outer	20	V19	F069	F075	17	0			0	0	0	3	0	0
+bare3	outer	20	V19	F074	F075	6	0			0	0	0	3	0	0
+bare3	outer	22	V20	F081	F082	0	0			0	0	0	3	0	0
+bare3	outer	22	V20	F081	F086	0	9			0	0	0	3	0	0
+bare3	outer	22	V20	F082	F086	0	9			0	0	0	3	0	0
+bare3	outer	25	V23	F095	F096	20	0			0	0	0	3	0	0
+bare3	outer	25	V23	F095	F098	20	17	V11 V14 V16 V17	V18 V20 V26	0	0	0	3	4	3
+bare3	outer	25	V23	F095	F101	20	0			0	0	0	3	0	0
+bare3	outer	25	V23	F096	F098	0	17			0	0	0	3	0	0
+bare3	outer	25	V23	F096	F101	0	0			0	0	0	3	0	0
+bare3	outer	25	V23	F098	F101	17	0			0	0	0	3	0	0
+bare3	outer	26	V24	F103	F108	0	0			0	0	0	3	0	0
+bare3	outer	29	V27	F115	F116	29	0			0	0	0	1	0	0
+bare3	outer	29	V27	F115	F117	29	0			0	0	0	1	0	0
+bare3	outer	29	V27	F115	F118	29	0			0	0	0	1	0	0
+bare3	outer	29	V27	F115	F119	29	7	V43 V44	V19 V43 V44	0	0	0	1	2	3
+bare3	outer	29	V27	F116	F117	0	0			0	0	0	1	0	0
+bare3	outer	29	V27	F116	F118	0	0			0	0	0	1	0	0
+bare3	outer	29	V27	F116	F119	0	7			0	0	0	1	0	0
+bare3	outer	29	V27	F117	F118	0	0			0	0	0	1	0	0
+bare3	outer	29	V27	F117	F119	0	7			0	0	0	1	0	0
+bare3	outer	29	V27	F118	F119	0	7			0	0	0	1	0	0
+bare3	outer	30	V27	F121	F122	0	0			0	0	0	1	0	0
+bare3	outer	30	V27	F121	F125	0	0			0	0	0	1	0	0
+bare3	outer	30	V27	F122	F125	0	0			0	0	0	1	0	0
+bare3	outer	32	V29	F131	F132	8	35	V19 V22	V44	0	0	0	0	2	1
+bare3	outer	32	V29	F131	F133	8	0			0	0	0	0	0	0
+bare3	outer	32	V29	F132	F133	35	0			0	0	0	0	0	0
+bare3	outer	33	V29	F135	F136	8	0			0	0	0	0	0	0
+bare3	outer	33	V29	F135	F139	8	0			0	0	0	0	0	0
+bare3	outer	33	V29	F136	F139	0	0			0	0	0	0	0	0
+bare3	outer	34	V29	F140	F141	0	0			0	0	0	0	0	0
+bare3	outer	34	V29	F140	F142	0	0			0	0	0	0	0	0
+bare3	outer	34	V29	F140	F143	0	29			0	0	0	0	0	0
+bare3	outer	34	V29	F141	F142	0	0			0	0	0	0	0	0
+bare3	outer	34	V29	F141	F143	0	29			0	0	0	0	0	0
+bare3	outer	34	V29	F142	F143	0	29			0	0	0	0	0	0
+bare3	outer	55	V42	F222	F223	0	1			0	0	0	1	0	0
+bare3	outer	55	V42	F222	F224	0	0			0	0	0	1	0	0
+bare3	outer	55	V42	F222	F225	0	7			0	0	0	1	0	0
+bare3	outer	55	V42	F223	F224	1	0			0	0	0	1	0	0
+bare3	outer	55	V42	F223	F225	1	7			0	0	0	1	0	0
+bare3	outer	55	V42	F224	F225	0	7			0	0	0	1	0	0
+bare3	outer	56	V43	F231	F232	0	1			0	0	0	1	0	0
+bare3	wrap	3	V03	F010	F011	82	0			0	0	0	2	0	0
+bare3	wrap	5	V04	F015	F016	34	7	V04	V01 V14 V16	1	0	0	2	0	3
+bare3	wrap	8	V07	F023	F026	3	8			0	0	0	2	0	0
+bare3	wrap	11	V10	F034	F035	1	16			0	0	0	2	0	0
+bare3	wrap	11	V10	F034	F036	1	4			0	0	0	2	0	0
+bare3	wrap	11	V10	F035	F036	16	4		V18	0	0	0	2	0	1
+bare3	wrap	15	V14	F052	F053	14	58	V02 V06 V17 V26	V06 V14 V17 V18 V29 V39 V44	0	1	0	2	4	6
+bare3	wrap	16	V15	F055	F056	34	6		V06 V23	0	0	0	2	0	2
+bare3	wrap	16	V15	F055	F057	34	5		V07 V12 V17 V18 V20	0	0	0	2	0	5
+bare3	wrap	16	V15	F056	F057	6	5			0	0	0	2	0	0
+bare3	wrap	18	V17	F062	F063	82	14	V17 V18 V20 V23 V26	V02 V09 V17 V18 V20 V23 V26 V36 V41	1	1	1	1	4	8
+bare3	wrap	18	V17	F062	F064	82	27	V11 V12 V14 V15 V16 V17 V18 V26 V29 V38 V39	V07 V11 V12 V15 V16 V18 V20 V26 V29 V36 V39	1	0	1	1	10	11
+bare3	wrap	18	V17	F063	F064	14	27	V17	V18 V20 V26 V36	1	0	0	1	0	4
+bare3	wrap	19	V18	F066	F067	7	3		V40	0	0	0	1	0	1
+bare3	wrap	20	V19	F069	F074	27	16	V01 V08 V15 V18 V29	V01 V04 V15 V18 V29	0	0	0	3	5	5
+bare3	wrap	20	V19	F069	F075	27	2			0	0	0	3	0	0
+bare3	wrap	20	V19	F074	F075	16	2	V02	V02	0	0	0	3	1	1
+bare3	wrap	22	V20	F081	F082	71	0			0	0	0	3	0	0
+bare3	wrap	22	V20	F081	F086	71	148	V02 V05 V10 V11 V12 V14 V17 V19 V20 V22 V25 V26 V28 V29 V37 V38 V39 V40 V42 V45	V02 V05 V10 V11 V12 V14 V18 V19 V20 V23 V25 V28 V29 V36 V38 V39 V40 V42	1	1	2	3	19	17
+bare3	wrap	22	V20	F082	F086	0	148			0	0	0	3	0	0
+bare3	wrap	25	V23	F095	F096	56	4	V12 V17 V23 V25	V17 V23	1	1	1	3	3	1
+bare3	wrap	25	V23	F095	F098	56	27	V11 V12 V14 V16 V17 V26 V29 V38 V39	V11 V12 V18 V20 V26 V36	0	0	1	3	9	6
+bare3	wrap	25	V23	F095	F101	56	19	V17 V29 V38	V17 V18 V20 V24 V36	0	0	0	3	3	5
+bare3	wrap	25	V23	F096	F098	4	27	V17	V12	0	0	0	3	1	1
+bare3	wrap	25	V23	F096	F101	4	19	V17	V17	0	0	0	3	1	1
+bare3	wrap	25	V23	F098	F101	27	19	V01 V04 V15 V17 V29 V36 V38 V44	V15 V17 V18 V38	0	0	0	3	8	4
+bare3	wrap	26	V24	F103	F108	22	18	V11 V15 V42 V43	V15 V42	0	0	0	3	4	2
+bare3	wrap	29	V27	F115	F116	42	0			0	0	0	1	0	0
+bare3	wrap	29	V27	F115	F117	42	257	V01 V02 V03 V05 V10 V11 V14 V19 V20 V21 V27 V28 V29 V38 V43 V44	V02 V05 V07 V10 V11 V14 V15 V17 V19 V22 V23 V27 V28 V29 V38 V43 V44	1	1	1	1	15	16
+bare3	wrap	29	V27	F115	F118	42	14	V02 V17 V29	V02 V14 V23 V29 V44	0	0	0	1	3	5
+bare3	wrap	29	V27	F115	F119	42	22	V01 V17 V27 V29 V38 V43 V44	V03 V11 V14 V15 V19 V22 V27 V29 V43 V44	1	1	0	1	6	9
+bare3	wrap	29	V27	F116	F117	0	257			0	0	0	1	0	0
+bare3	wrap	29	V27	F116	F118	0	14			0	0	0	1	0	0
+bare3	wrap	29	V27	F116	F119	0	22			0	0	0	1	0	0
+bare3	wrap	29	V27	F117	F118	257	14	V06 V17 V18 V23 V25 V26 V29 V44	V02 V06 V14 V23 V25 V26 V29 V39 V44	0	0	0	1	8	9
+bare3	wrap	29	V27	F117	F119	257	22	V11 V15 V16 V17 V18 V19 V22 V27 V29 V36 V38 V43 V44	V01 V03 V11 V14 V15 V16 V19 V22 V27 V29 V37 V43 V44	1	1	0	1	12	12
+bare3	wrap	29	V27	F118	F119	14	22	V18 V29 V44	V14 V17	0	0	0	1	3	2
+bare3	wrap	30	V27	F121	F122	114	10	V11 V12 V21 V40 V42 V45	V11 V18 V28 V45	0	0	0	1	6	4
+bare3	wrap	30	V27	F121	F125	114	22	V03 V05 V07 V10 V11 V12 V21 V29 V41 V43	V04 V05 V11 V12 V15 V18 V29 V41 V43	0	0	0	1	10	9
+bare3	wrap	30	V27	F122	F125	10	22	V11 V18	V12 V21	0	0	0	1	2	2
+bare3	wrap	32	V29	F131	F132	75	51	V02 V03 V11 V18 V19 V20 V22 V23 V24 V29 V36 V38 V39	V02 V03 V11 V18 V19 V20 V23 V24 V28 V29 V36 V44	1	1	0	0	12	11
+bare3	wrap	32	V29	F131	F133	75	5	V12 V17	V12 V17 V18 V20	0	0	0	0	2	4
+bare3	wrap	32	V29	F132	F133	51	5		V07 V18 V20	0	0	0	0	0	3
+bare3	wrap	33	V29	F135	F136	37	1			0	0	0	0	0	0
+bare3	wrap	33	V29	F135	F139	37	0			0	0	0	0	0	0
+bare3	wrap	33	V29	F136	F139	1	0			0	0	0	0	0	0
+bare3	wrap	34	V29	F140	F141	14	6	V09 V10 V45	V45	0	0	0	0	3	1
+bare3	wrap	34	V29	F140	F142	14	6	V10 V23 V41		0	0	0	0	3	0
+bare3	wrap	34	V29	F140	F143	14	42	V02 V10 V23	V02 V17 V20	0	0	0	0	3	3
+bare3	wrap	34	V29	F141	F142	6	6	V06		0	0	0	0	1	0
+bare3	wrap	34	V29	F141	F143	6	42	V10	V10	0	0	0	0	1	1
+bare3	wrap	34	V29	F142	F143	6	42	V10 V23 V38	V10 V38	0	0	0	0	3	2
+bare3	wrap	55	V42	F222	F223	54	82	V09 V12 V14 V22 V23 V24 V25 V29 V40 V41	V03 V07 V09 V11 V12 V14 V15 V17 V21 V23 V24 V25 V27 V29 V40	0	0	0	1	10	15
+bare3	wrap	55	V42	F222	F224	54	1		V11	0	0	0	1	0	1
+bare3	wrap	55	V42	F222	F225	54	22	V22 V29 V43	V01 V03 V11 V14 V15 V17 V22 V27 V37	0	0	1	1	3	9
+bare3	wrap	55	V42	F223	F224	82	1	V11	V11	0	0	0	1	1	1
+bare3	wrap	55	V42	F223	F225	82	22	V03 V11 V16 V17 V18 V27 V29 V38	V03 V11 V14 V15 V16 V17 V18 V22 V36	0	0	0	1	8	9
+bare3	wrap	55	V42	F224	F225	1	22	V11		0	0	0	1	1	0
+bare3	wrap	56	V43	F231	F232	257	82	V05 V07 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V24 V25 V26 V28 V29 V36 V38 V39 V40 V41	V02 V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V21 V22 V23 V24 V25 V26 V27 V29 V38 V39 V40 V41	0	0	0	1	22	24
+curl2	window	3	V03	F010	F011	21	0			0	0	0	2	0	0
+curl2	window	5	V04	F015	F016	21	10	V29 V44		0	0	0	2	2	0
+curl2	window	8	V07	F023	F026	0	3			0	0	0	2	0	0
+curl2	window	11	V10	F034	F035	0	0			0	0	0	2	0	0
+curl2	window	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl2	window	11	V10	F035	F036	0	1			0	0	0	2	0	0
+curl2	window	15	V14	F052	F053	1	15			0	0	0	2	0	0
+curl2	window	16	V15	F055	F057	21	2		V05	0	0	0	2	0	1
+curl2	window	18	V17	F062	F063	0	4			0	0	0	1	0	0
+curl2	window	18	V17	F062	F064	0	0			0	0	0	1	0	0
+curl2	window	18	V17	F063	F064	4	0			0	0	0	1	0	0
+curl2	window	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl2	window	20	V19	F069	F074	0	0			0	0	0	3	0	0
+curl2	window	20	V19	F069	F075	0	0			0	0	0	3	0	0
+curl2	window	20	V19	F074	F075	0	0			0	0	0	3	0	0
+curl2	window	22	V20	F081	F082	22	0			0	0	0	3	0	0
+curl2	window	22	V20	F081	F083	22	1			0	0	0	3	0	0
+curl2	window	22	V20	F081	F086	22	34	V02 V12 V18 V21 V39 V41 V44	V04 V12 V18 V20 V26 V43 V44	0	1	1	3	7	6
+curl2	window	22	V20	F082	F083	0	1			0	0	0	3	0	0
+curl2	window	22	V20	F082	F086	0	34			0	0	0	3	0	0
+curl2	window	22	V20	F083	F086	1	34		V29	0	0	0	3	0	1
+curl2	window	25	V23	F095	F096	3	0			0	0	0	3	0	0
+curl2	window	25	V23	F095	F098	3	0			0	0	0	3	0	0
+curl2	window	25	V23	F095	F101	3	3			0	0	0	3	0	0
+curl2	window	25	V23	F096	F098	0	0			0	0	0	3	0	0
+curl2	window	25	V23	F096	F101	0	3			0	0	0	3	0	0
+curl2	window	25	V23	F098	F101	0	3			0	0	0	3	0	0
+curl2	window	26	V24	F103	F105	1	0			0	0	0	3	0	0
+curl2	window	26	V24	F103	F108	1	14	V18		0	0	0	3	1	0
+curl2	window	26	V24	F105	F108	0	14			0	0	0	3	0	0
+curl2	window	29	V27	F115	F116	3	1		V29	0	0	0	1	0	1
+curl2	window	29	V27	F115	F117	3	21		V29	0	0	0	1	0	1
+curl2	window	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl2	window	29	V27	F115	F119	3	0			0	0	0	1	0	0
+curl2	window	29	V27	F116	F117	1	21		V29	0	0	0	1	0	1
+curl2	window	29	V27	F116	F118	1	4			0	0	0	1	0	0
+curl2	window	29	V27	F116	F119	1	0			0	0	0	1	0	0
+curl2	window	29	V27	F117	F118	21	4	V06 V17	V23	0	0	0	1	2	1
+curl2	window	29	V27	F117	F119	21	0			0	0	0	1	0	0
+curl2	window	29	V27	F118	F119	4	0			0	0	0	1	0	0
+curl2	window	30	V27	F121	F122	140	0			0	0	0	1	0	0
+curl2	window	30	V27	F121	F125	140	7	V04 V16 V42	V01 V04 V16 V25 V40 V42	0	0	0	1	3	6
+curl2	window	30	V27	F122	F125	0	7			0	0	0	1	0	0
+curl2	window	32	V29	F131	F132	0	1			0	0	0	0	0	0
+curl2	window	32	V29	F131	F133	0	2			0	0	0	0	0	0
+curl2	window	32	V29	F132	F133	1	2			0	0	0	0	0	0
+curl2	window	33	V29	F135	F136	1	0			0	0	0	0	0	0
+curl2	window	33	V29	F135	F138	1	0			0	0	0	0	0	0
+curl2	window	33	V29	F135	F139	1	0			0	0	0	0	0	0
+curl2	window	33	V29	F136	F138	0	0			0	0	0	0	0	0
+curl2	window	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl2	window	33	V29	F138	F139	0	0			0	0	0	0	0	0
+curl2	window	34	V29	F140	F141	21	1			0	0	0	0	0	0
+curl2	window	34	V29	F140	F143	21	1	V29		1	0	0	0	0	0
+curl2	window	34	V29	F141	F143	1	1			0	0	0	0	0	0
+curl2	window	55	V42	F222	F223	140	21	V06 V07 V10 V17 V18 V23 V29 V41 V43	V01 V05 V06 V18 V20 V29 V41 V43 V44	0	0	1	1	9	9
+curl2	window	55	V42	F222	F224	140	2		V05 V37	0	0	0	1	0	2
+curl2	window	55	V42	F222	F225	140	0			0	0	0	1	0	0
+curl2	window	55	V42	F223	F224	21	2		V05	0	0	0	1	0	1
+curl2	window	55	V42	F223	F225	21	0			0	0	0	1	0	0
+curl2	window	55	V42	F224	F225	2	0			0	0	0	1	0	0
+curl2	window	56	V43	F231	F232	22	0			0	0	0	1	0	0
+curl2	close	3	V03	F010	F011	16	0			0	0	0	2	0	0
+curl2	close	5	V04	F015	F016	16	10	V44		0	0	0	2	1	0
+curl2	close	8	V07	F023	F026	0	3			0	0	0	2	0	0
+curl2	close	11	V10	F034	F035	0	0			0	0	0	2	0	0
+curl2	close	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl2	close	11	V10	F035	F036	0	1			0	0	0	2	0	0
+curl2	close	15	V14	F052	F053	1	14			0	0	0	2	0	0
+curl2	close	16	V15	F055	F057	16	2		V05	0	0	0	2	0	1
+curl2	close	18	V17	F062	F063	0	4			0	0	0	1	0	0
+curl2	close	18	V17	F062	F064	0	0			0	0	0	1	0	0
+curl2	close	18	V17	F063	F064	4	0			0	0	0	1	0	0
+curl2	close	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl2	close	20	V19	F069	F074	0	0			0	0	0	3	0	0
+curl2	close	20	V19	F069	F075	0	0			0	0	0	3	0	0
+curl2	close	20	V19	F074	F075	0	0			0	0	0	3	0	0
+curl2	close	22	V20	F081	F082	14	0			0	0	0	3	0	0
+curl2	close	22	V20	F081	F083	14	1			0	0	0	3	0	0
+curl2	close	22	V20	F081	F086	14	34	V02 V21	V04 V20 V26 V43	0	1	1	3	2	3
+curl2	close	22	V20	F082	F083	0	1			0	0	0	3	0	0
+curl2	close	22	V20	F082	F086	0	34			0	0	0	3	0	0
+curl2	close	22	V20	F083	F086	1	34		V29	0	0	0	3	0	1
+curl2	close	25	V23	F095	F096	2	0			0	0	0	3	0	0
+curl2	close	25	V23	F095	F098	2	0			0	0	0	3	0	0
+curl2	close	25	V23	F095	F101	2	3			0	0	0	3	0	0
+curl2	close	25	V23	F096	F098	0	0			0	0	0	3	0	0
+curl2	close	25	V23	F096	F101	0	3			0	0	0	3	0	0
+curl2	close	25	V23	F098	F101	0	3			0	0	0	3	0	0
+curl2	close	26	V24	F103	F105	0	0			0	0	0	3	0	0
+curl2	close	26	V24	F103	F108	0	6			0	0	0	3	0	0
+curl2	close	26	V24	F105	F108	0	6			0	0	0	3	0	0
+curl2	close	29	V27	F115	F116	3	1		V29	0	0	0	1	0	1
+curl2	close	29	V27	F115	F117	3	16			0	0	0	1	0	0
+curl2	close	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl2	close	29	V27	F115	F119	3	0			0	0	0	1	0	0
+curl2	close	29	V27	F116	F117	1	16			0	0	0	1	0	0
+curl2	close	29	V27	F116	F118	1	4			0	0	0	1	0	0
+curl2	close	29	V27	F116	F119	1	0			0	0	0	1	0	0
+curl2	close	29	V27	F117	F118	16	4	V06 V17	V23	0	0	0	1	2	1
+curl2	close	29	V27	F117	F119	16	0			0	0	0	1	0	0
+curl2	close	29	V27	F118	F119	4	0			0	0	0	1	0	0
+curl2	close	30	V27	F121	F122	136	0			0	0	0	1	0	0
+curl2	close	30	V27	F121	F125	136	6	V16 V42	V01 V16 V25 V40 V42	0	0	0	1	2	5
+curl2	close	30	V27	F122	F125	0	6			0	0	0	1	0	0
+curl2	close	32	V29	F131	F132	0	1			0	0	0	0	0	0
+curl2	close	32	V29	F131	F133	0	2			0	0	0	0	0	0
+curl2	close	32	V29	F132	F133	1	2			0	0	0	0	0	0
+curl2	close	33	V29	F135	F136	1	0			0	0	0	0	0	0
+curl2	close	33	V29	F135	F138	1	0			0	0	0	0	0	0
+curl2	close	33	V29	F135	F139	1	0			0	0	0	0	0	0
+curl2	close	33	V29	F136	F138	0	0			0	0	0	0	0	0
+curl2	close	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl2	close	33	V29	F138	F139	0	0			0	0	0	0	0	0
+curl2	close	34	V29	F140	F141	16	1			0	0	0	0	0	0
+curl2	close	34	V29	F140	F143	16	1			0	0	0	0	0	0
+curl2	close	34	V29	F141	F143	1	1			0	0	0	0	0	0
+curl2	close	55	V42	F222	F223	136	16	V06 V10 V17 V18 V23 V41 V43	V01 V05 V06 V18 V20 V41 V43 V44	0	0	1	1	7	8
+curl2	close	55	V42	F222	F224	136	2		V05 V37	0	0	0	1	0	2
+curl2	close	55	V42	F222	F225	136	0			0	0	0	1	0	0
+curl2	close	55	V42	F223	F224	16	2		V05	0	0	0	1	0	1
+curl2	close	55	V42	F223	F225	16	0			0	0	0	1	0	0
+curl2	close	55	V42	F224	F225	2	0			0	0	0	1	0	0
+curl2	close	56	V43	F231	F232	18	0			0	0	0	1	0	0
+curl2	outer	3	V03	F010	F011	6	0			0	0	0	2	0	0
+curl2	outer	5	V04	F015	F016	6	0			0	0	0	2	0	0
+curl2	outer	8	V07	F023	F026	0	0			0	0	0	2	0	0
+curl2	outer	11	V10	F034	F035	0	0			0	0	0	2	0	0
+curl2	outer	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl2	outer	11	V10	F035	F036	0	1			0	0	0	2	0	0
+curl2	outer	15	V14	F052	F053	1	12			0	0	0	2	0	0
+curl2	outer	16	V15	F055	F057	6	0			0	0	0	2	0	0
+curl2	outer	18	V17	F062	F063	0	2			0	0	0	1	0	0
+curl2	outer	18	V17	F062	F064	0	0			0	0	0	1	0	0
+curl2	outer	18	V17	F063	F064	2	0			0	0	0	1	0	0
+curl2	outer	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl2	outer	20	V19	F069	F074	0	0			0	0	0	3	0	0
+curl2	outer	20	V19	F069	F075	0	0			0	0	0	3	0	0
+curl2	outer	20	V19	F074	F075	0	0			0	0	0	3	0	0
+curl2	outer	22	V20	F081	F082	3	0			0	0	0	3	0	0
+curl2	outer	22	V20	F081	F083	3	1			0	0	0	3	0	0
+curl2	outer	22	V20	F081	F086	3	19		V43	0	0	0	3	0	1
+curl2	outer	22	V20	F082	F083	0	1			0	0	0	3	0	0
+curl2	outer	22	V20	F082	F086	0	19			0	0	0	3	0	0
+curl2	outer	22	V20	F083	F086	1	19		V29	0	0	0	3	0	1
+curl2	outer	25	V23	F095	F096	1	0			0	0	0	3	0	0
+curl2	outer	25	V23	F095	F098	1	0			0	0	0	3	0	0
+curl2	outer	25	V23	F095	F101	1	0			0	0	0	3	0	0
+curl2	outer	25	V23	F096	F098	0	0			0	0	0	3	0	0
+curl2	outer	25	V23	F096	F101	0	0			0	0	0	3	0	0
+curl2	outer	25	V23	F098	F101	0	0			0	0	0	3	0	0
+curl2	outer	26	V24	F103	F105	0	0			0	0	0	3	0	0
+curl2	outer	26	V24	F103	F108	0	1			0	0	0	3	0	0
+curl2	outer	26	V24	F105	F108	0	1			0	0	0	3	0	0
+curl2	outer	29	V27	F115	F116	3	0			0	0	0	1	0	0
+curl2	outer	29	V27	F115	F117	3	6			0	0	0	1	0	0
+curl2	outer	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl2	outer	29	V27	F115	F119	3	0			0	0	0	1	0	0
+curl2	outer	29	V27	F116	F117	0	6			0	0	0	1	0	0
+curl2	outer	29	V27	F116	F118	0	4			0	0	0	1	0	0
+curl2	outer	29	V27	F116	F119	0	0			0	0	0	1	0	0
+curl2	outer	29	V27	F117	F118	6	4		V23	0	0	0	1	0	1
+curl2	outer	29	V27	F117	F119	6	0			0	0	0	1	0	0
+curl2	outer	29	V27	F118	F119	4	0			0	0	0	1	0	0
+curl2	outer	30	V27	F121	F122	0	0			0	0	0	1	0	0
+curl2	outer	30	V27	F121	F125	0	0			0	0	0	1	0	0
+curl2	outer	30	V27	F122	F125	0	0			0	0	0	1	0	0
+curl2	outer	32	V29	F131	F132	0	1			0	0	0	0	0	0
+curl2	outer	32	V29	F131	F133	0	0			0	0	0	0	0	0
+curl2	outer	32	V29	F132	F133	1	0			0	0	0	0	0	0
+curl2	outer	33	V29	F135	F136	0	0			0	0	0	0	0	0
+curl2	outer	33	V29	F135	F138	0	0			0	0	0	0	0	0
+curl2	outer	33	V29	F135	F139	0	0			0	0	0	0	0	0
+curl2	outer	33	V29	F136	F138	0	0			0	0	0	0	0	0
+curl2	outer	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl2	outer	33	V29	F138	F139	0	0			0	0	0	0	0	0
+curl2	outer	34	V29	F140	F141	6	1			0	0	0	0	0	0
+curl2	outer	34	V29	F140	F143	6	1			0	0	0	0	0	0
+curl2	outer	34	V29	F141	F143	1	1			0	0	0	0	0	0
+curl2	outer	55	V42	F222	F223	0	6			0	0	0	1	0	0
+curl2	outer	55	V42	F222	F224	0	0			0	0	0	1	0	0
+curl2	outer	55	V42	F222	F225	0	0			0	0	0	1	0	0
+curl2	outer	55	V42	F223	F224	6	0			0	0	0	1	0	0
+curl2	outer	55	V42	F223	F225	6	0			0	0	0	1	0	0
+curl2	outer	55	V42	F224	F225	0	0			0	0	0	1	0	0
+curl2	outer	56	V43	F231	F232	7	0			0	0	0	1	0	0
+curl2	wrap	3	V03	F010	F011	21	0			0	0	0	2	0	0
+curl2	wrap	5	V04	F015	F016	21	10	V29 V44		0	0	0	2	2	0
+curl2	wrap	8	V07	F023	F026	0	5			0	0	0	2	0	0
+curl2	wrap	11	V10	F034	F035	0	0			0	0	0	2	0	0
+curl2	wrap	11	V10	F034	F036	0	1			0	0	0	2	0	0
+curl2	wrap	11	V10	F035	F036	0	1			0	0	0	2	0	0
+curl2	wrap	15	V14	F052	F053	1	15			0	0	0	2	0	0
+curl2	wrap	16	V15	F055	F057	21	2		V05	0	0	0	2	0	1
+curl2	wrap	18	V17	F062	F063	0	4			0	0	0	1	0	0
+curl2	wrap	18	V17	F062	F064	0	0			0	0	0	1	0	0
+curl2	wrap	18	V17	F063	F064	4	0			0	0	0	1	0	0
+curl2	wrap	19	V18	F066	F067	0	0			0	0	0	1	0	0
+curl2	wrap	20	V19	F069	F074	0	0			0	0	0	3	0	0
+curl2	wrap	20	V19	F069	F075	0	0			0	0	0	3	0	0
+curl2	wrap	20	V19	F074	F075	0	0			0	0	0	3	0	0
+curl2	wrap	22	V20	F081	F082	24	0			0	0	0	3	0	0
+curl2	wrap	22	V20	F081	F083	24	1			0	0	0	3	0	0
+curl2	wrap	22	V20	F081	F086	24	34	V02 V12 V18 V21 V28 V39 V41 V43 V44	V04 V12 V18 V20 V26 V43 V44	0	1	1	3	9	6
+curl2	wrap	22	V20	F082	F083	0	1			0	0	0	3	0	0
+curl2	wrap	22	V20	F082	F086	0	34			0	0	0	3	0	0
+curl2	wrap	22	V20	F083	F086	1	34		V29	0	0	0	3	0	1
+curl2	wrap	25	V23	F095	F096	3	0			0	0	0	3	0	0
+curl2	wrap	25	V23	F095	F098	3	0			0	0	0	3	0	0
+curl2	wrap	25	V23	F095	F101	3	5			0	0	0	3	0	0
+curl2	wrap	25	V23	F096	F098	0	0			0	0	0	3	0	0
+curl2	wrap	25	V23	F096	F101	0	5			0	0	0	3	0	0
+curl2	wrap	25	V23	F098	F101	0	5			0	0	0	3	0	0
+curl2	wrap	26	V24	F103	F105	1	0			0	0	0	3	0	0
+curl2	wrap	26	V24	F103	F108	1	15	V18		0	0	0	3	1	0
+curl2	wrap	26	V24	F105	F108	0	15			0	0	0	3	0	0
+curl2	wrap	29	V27	F115	F116	3	2		V29	0	0	0	1	0	1
+curl2	wrap	29	V27	F115	F117	3	21		V29	0	0	0	1	0	1
+curl2	wrap	29	V27	F115	F118	3	4			0	0	0	1	0	0
+curl2	wrap	29	V27	F115	F119	3	0			0	0	0	1	0	0
+curl2	wrap	29	V27	F116	F117	2	21	V43	V29	0	0	0	1	1	1
+curl2	wrap	29	V27	F116	F118	2	4			0	0	0	1	0	0
+curl2	wrap	29	V27	F116	F119	2	0			0	0	0	1	0	0
+curl2	wrap	29	V27	F117	F118	21	4	V06 V17	V23	0	0	0	1	2	1
+curl2	wrap	29	V27	F117	F119	21	0			0	0	0	1	0	0
+curl2	wrap	29	V27	F118	F119	4	0			0	0	0	1	0	0
+curl2	wrap	30	V27	F121	F122	140	0			0	0	0	1	0	0
+curl2	wrap	30	V27	F121	F125	140	7	V04 V16 V42	V01 V04 V16 V25 V40 V42	0	0	0	1	3	6
+curl2	wrap	30	V27	F122	F125	0	7			0	0	0	1	0	0
+curl2	wrap	32	V29	F131	F132	0	1			0	0	0	0	0	0
+curl2	wrap	32	V29	F131	F133	0	2			0	0	0	0	0	0
+curl2	wrap	32	V29	F132	F133	1	2			0	0	0	0	0	0
+curl2	wrap	33	V29	F135	F136	2	0			0	0	0	0	0	0
+curl2	wrap	33	V29	F135	F138	2	0			0	0	0	0	0	0
+curl2	wrap	33	V29	F135	F139	2	0			0	0	0	0	0	0
+curl2	wrap	33	V29	F136	F138	0	0			0	0	0	0	0	0
+curl2	wrap	33	V29	F136	F139	0	0			0	0	0	0	0	0
+curl2	wrap	33	V29	F138	F139	0	0			0	0	0	0	0	0
+curl2	wrap	34	V29	F140	F141	21	1			0	0	0	0	0	0
+curl2	wrap	34	V29	F140	F143	21	1	V29		1	0	0	0	0	0
+curl2	wrap	34	V29	F141	F143	1	1			0	0	0	0	0	0
+curl2	wrap	55	V42	F222	F223	140	21	V06 V07 V10 V17 V18 V23 V29 V41 V43	V01 V05 V06 V18 V20 V29 V41 V43 V44	0	0	1	1	9	9
+curl2	wrap	55	V42	F222	F224	140	2		V05 V37	0	0	0	1	0	2
+curl2	wrap	55	V42	F222	F225	140	0			0	0	0	1	0	0
+curl2	wrap	55	V42	F223	F224	21	2		V05	0	0	0	1	0	1
+curl2	wrap	55	V42	F223	F225	21	0			0	0	0	1	0	0
+curl2	wrap	55	V42	F224	F225	2	0			0	0	0	1	0	0
+curl2	wrap	56	V43	F231	F232	22	0			0	0	0	1	0	0
+bare2	window	3	V03	F010	F011	424	19	V05 V14 V15 V16 V20 V38 V43	V03 V05 V11 V14 V15 V16 V17 V20 V28 V36 V37 V38 V39 V40 V42 V43 V44	0	1	0	2	7	16
+bare2	window	5	V04	F015	F016	424	45	V02 V03 V04 V07 V08 V11 V12 V16 V17 V19 V21 V22 V23 V24 V28 V29 V36 V40 V42 V43 V44 V45	V01 V02 V04 V07 V08 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V24 V28 V36 V40 V42 V43 V44 V45	1	1	0	2	21	23
+bare2	window	8	V07	F023	F026	6	82	V23 V40 V44	V28 V40 V44	0	0	0	2	3	3
+bare2	window	11	V10	F034	F035	1	60			0	0	0	2	0	0
+bare2	window	11	V10	F034	F036	1	4			0	0	0	2	0	0
+bare2	window	11	V10	F035	F036	60	4		V17 V18	0	0	0	2	0	2
+bare2	window	15	V14	F052	F053	149	113	V01 V02 V03 V05 V06 V07 V09 V10 V11 V15 V17 V18 V19 V20 V21 V22 V24 V26 V27 V28 V29 V37 V38 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V24 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	0	1	1	2	28	33
+bare2	window	16	V15	F055	F057	424	23	V03 V05 V11 V12 V14 V15 V20 V24 V38 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	1	1	1	2	9	13
+bare2	window	18	V17	F062	F063	82	14	V17 V18 V20 V23 V26	V02 V09 V17 V18 V20 V23 V26 V36 V41	1	1	1	1	4	8
+bare2	window	18	V17	F062	F064	82	112	V03 V07 V09 V11 V12 V14 V15 V16 V17 V18 V22 V23 V24 V25 V26 V29 V38 V39	V03 V05 V07 V09 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V25 V26 V27 V29 V36 V39 V40	1	1	1	1	17	20
+bare2	window	18	V17	F063	F064	14	112	V09 V10 V17 V20 V23 V26	V09 V17 V18 V20 V26 V36 V45	1	1	0	1	5	6
+bare2	window	19	V18	F066	F067	7	3		V40	0	0	0	1	0	1
+bare2	window	20	V19	F069	F074	112	60	V01 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V29 V36 V38 V39 V42 V44 V45	V01 V03 V04 V08 V11 V14 V15 V16 V17 V18 V22 V29 V37 V38 V39 V42	1	0	1	3	20	16
+bare2	window	20	V19	F069	F075	112	2	V06 V40		0	0	0	3	2	0
+bare2	window	20	V19	F074	F075	60	2		V06	0	0	0	3	0	1
+bare2	window	22	V20	F081	F082	488	0			0	0	0	3	0	0
+bare2	window	22	V20	F081	F083	488	149	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	3	3	34	34
+bare2	window	22	V20	F081	F086	488	240	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V16 V17 V18 V19 V20 V21 V22 V23 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	3	3	36	35
+bare2	window	22	V20	F082	F083	0	149			0	0	0	3	0	0
+bare2	window	22	V20	F082	F086	0	240			0	0	0	3	0	0
+bare2	window	22	V20	F083	F086	149	240	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V25 V26 V27 V28 V29 V37 V41 V42 V43 V44 V45	V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	3	3	30	32
+bare2	window	25	V23	F095	F096	56	4	V12 V17 V23 V25	V17 V23	1	1	1	3	3	1
+bare2	window	25	V23	F095	F098	56	112	V03 V09 V11 V12 V14 V16 V17 V18 V23 V24 V25 V26 V29 V38 V39	V03 V05 V09 V11 V12 V14 V16 V17 V18 V20 V23 V25 V26 V29 V36 V39	1	1	3	3	14	15
+bare2	window	25	V23	F095	F101	56	82	V03 V11 V12 V14 V16 V17 V18 V23 V26 V29 V38 V39	V03 V05 V11 V12 V14 V16 V17 V18 V20 V23 V24 V26 V28 V36	1	1	1	3	11	13
+bare2	window	25	V23	F096	F098	4	112	V17 V23	V12 V17 V25	1	0	0	3	1	3
+bare2	window	25	V23	F096	F101	4	82	V12 V17 V23	V12 V17	1	0	0	3	2	2
+bare2	window	25	V23	F098	F101	112	82	V01 V03 V04 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V19 V22 V23 V27 V29 V36 V38 V39 V40 V42 V44	V01 V03 V04 V05 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V20 V22 V24 V26 V36 V37 V38 V40	1	0	0	3	23	22
+bare2	window	26	V24	F103	F105	54	60	V02 V03 V08 V11 V15 V16 V18 V19 V23 V29 V38 V42 V43 V45	V02 V03 V04 V11 V14 V15 V18 V19 V29 V36 V42	0	0	1	3	14	11
+bare2	window	26	V24	F103	F108	54	283	V02 V03 V04 V07 V08 V09 V11 V12 V14 V15 V16 V18 V19 V23 V26 V29 V38 V40 V41 V42 V43 V45	V02 V03 V04 V07 V11 V12 V14 V15 V16 V18 V19 V20 V21 V24 V25 V29 V36 V38 V40 V42 V43 V45	0	1	2	3	22	21
+bare2	window	26	V24	F105	F108	60	283	V01 V02 V03 V04 V06 V11 V14 V15 V16 V17 V19 V22 V27 V28 V29 V37 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	0	0	0	3	22	24
+bare2	window	29	V27	F115	F116	42	150	V01 V02 V05 V10 V11 V14 V15 V17 V19 V20 V21 V22 V23 V27 V28 V29 V38 V43 V44	V02 V03 V07 V11 V14 V15 V17 V19 V20 V22 V23 V27 V28 V29 V38 V43 V44	1	1	1	1	18	16
+bare2	window	29	V27	F115	F117	42	424	V01 V02 V03 V05 V10 V11 V14 V15 V17 V19 V20 V21 V23 V27 V28 V29 V38 V43 V44	V02 V03 V05 V07 V10 V11 V14 V15 V17 V19 V20 V22 V23 V27 V28 V29 V38 V43 V44	1	1	1	1	18	18
+bare2	window	29	V27	F115	F118	42	14	V02 V17 V29	V02 V14 V23 V29 V44	0	0	0	1	3	5
+bare2	window	29	V27	F115	F119	42	60	V01 V02 V15 V17 V19 V22 V23 V27 V28 V29 V38 V43 V44	V02 V03 V11 V14 V15 V19 V22 V27 V28 V29 V43 V44	1	1	1	1	12	11
+bare2	window	29	V27	F116	F117	150	424	V01 V02 V03 V04 V05 V06 V07 V08 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V42 V43 V44 V45	1	1	1	1	36	34
+bare2	window	29	V27	F116	F118	150	14	V06 V17 V18 V23 V26 V29 V39 V44	V02 V14 V17 V18 V23 V25 V26 V29 V39 V44	0	0	0	1	8	10
+bare2	window	29	V27	F116	F119	150	60	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V28 V29 V38 V39 V42 V43 V44 V45	V01 V02 V04 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V38 V39 V42 V43 V44 V45	0	1	1	1	22	21
+bare2	window	29	V27	F117	F118	424	14	V02 V06 V17 V18 V23 V25 V26 V29 V39 V44	V02 V06 V14 V17 V18 V23 V25 V26 V29 V39 V44	0	0	0	1	10	11
+bare2	window	29	V27	F117	F119	424	60	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V06 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V42 V43 V44 V45	1	1	1	1	23	22
+bare2	window	29	V27	F118	F119	14	60	V02 V06 V18 V23 V29 V44	V02 V06 V14 V17 V18 V29 V39	0	0	0	1	6	7
+bare2	window	30	V27	F121	F122	359	10	V11 V12 V21 V28 V40 V42 V45	V11 V12 V18 V21 V28 V40 V42 V45	0	0	1	1	7	8
+bare2	window	30	V27	F121	F125	359	527	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	1	1	36	37
+bare2	window	30	V27	F122	F125	10	527	V11 V18 V28 V40 V42 V45	V11 V12 V18 V21 V28 V40 V42 V45	0	0	1	1	6	8
+bare2	window	32	V29	F131	F132	132	149	V02 V03 V05 V06 V07 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V26 V27 V29 V36 V38 V39 V41 V42 V43 V44	V01 V02 V03 V04 V05 V06 V07 V09 V11 V14 V15 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V28 V29 V36 V39 V41 V42 V43 V44	1	1	0	0	26	28
+bare2	window	32	V29	F131	F133	132	23	V03 V05 V11 V12 V14 V15 V17 V18 V20 V40	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V38 V40 V43	0	0	0	0	10	13
+bare2	window	32	V29	F132	F133	149	23	V03 V11 V14 V15 V20 V37	V03 V05 V07 V11 V14 V15 V17 V18 V20 V24 V37 V38 V43	0	0	0	0	6	13
+bare2	window	33	V29	F135	F136	150	1		V10	0	0	0	0	0	1
+bare2	window	33	V29	F135	F138	150	8	V18 V19 V27 V40 V41	V02 V05 V07 V18 V19 V40	0	0	0	0	5	6
+bare2	window	33	V29	F135	F139	150	112	V01 V03 V04 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V24 V25 V26 V29 V37 V38 V39 V40 V42 V44 V45	V01 V03 V04 V05 V06 V07 V08 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V22 V23 V25 V26 V27 V29 V36 V37 V38 V39 V40 V42 V44 V45	1	1	0	0	26	30
+bare2	window	33	V29	F136	F138	1	8			0	0	0	0	0	0
+bare2	window	33	V29	F136	F139	1	112		V10	0	0	0	0	0	1
+bare2	window	33	V29	F138	F139	8	112	V05 V07 V18	V18 V19 V27 V40	0	0	0	0	3	4
+bare2	window	34	V29	F140	F141	424	81	V01 V03 V04 V05 V06 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V03 V04 V05 V06 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	0	0	31	29
+bare2	window	34	V29	F140	F143	424	149	V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	0	0	34	34
+bare2	window	34	V29	F141	F143	81	149	V03 V04 V05 V06 V10 V11 V14 V15 V16 V17 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V03 V04 V05 V06 V08 V09 V10 V11 V14 V15 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V41 V42 V43 V44	1	1	0	0	26	25
+bare2	window	55	V42	F222	F223	359	424	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	1	1	36	37
+bare2	window	55	V42	F222	F224	359	23	V03 V12 V14 V15 V24 V38 V40 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	0	0	1	1	8	14
+bare2	window	55	V42	F222	F225	359	60	V01 V02 V03 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V42 V43 V44	1	1	1	1	22	20
+bare2	window	55	V42	F223	F224	424	23	V03 V05 V11 V12 V14 V15 V20 V24 V38 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	0	0	1	1	10	14
+bare2	window	55	V42	F223	F225	424	60	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V06 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V42 V43 V44 V45	1	1	1	1	23	22
+bare2	window	55	V42	F224	F225	23	60	V11 V15 V17 V18 V38 V43	V03 V14 V15 V37	0	0	1	1	6	4
+bare2	window	56	V43	F231	F232	257	82	V05 V07 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V24 V25 V26 V28 V29 V36 V38 V39 V40 V41	V02 V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V21 V22 V23 V24 V25 V26 V27 V29 V38 V39 V40 V41	0	0	0	1	22	24
+bare2	close	3	V03	F010	F011	363	19	V05 V14 V15 V16 V20 V38 V43	V03 V05 V11 V14 V16 V17 V20 V28 V36 V37 V38 V39 V40 V42 V43 V44	0	1	0	2	7	15
+bare2	close	5	V04	F015	F016	363	45	V02 V03 V04 V07 V08 V11 V12 V16 V17 V19 V21 V22 V23 V24 V28 V29 V36 V40 V42 V43 V44 V45	V01 V02 V04 V07 V08 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V24 V28 V36 V40 V42 V43 V44 V45	1	1	0	2	21	23
+bare2	close	8	V07	F023	F026	5	82	V23 V44	V28 V44	0	0	0	2	2	2
+bare2	close	11	V10	F034	F035	1	40			0	0	0	2	0	0
+bare2	close	11	V10	F034	F036	1	4			0	0	0	2	0	0
+bare2	close	11	V10	F035	F036	40	4		V18	0	0	0	2	0	1
+bare2	close	15	V14	F052	F053	147	112	V01 V02 V03 V05 V06 V07 V09 V10 V11 V15 V17 V18 V19 V20 V21 V22 V24 V26 V27 V28 V29 V37 V38 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V24 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	0	1	1	2	28	33
+bare2	close	16	V15	F055	F057	363	23	V03 V05 V11 V12 V14 V15 V20 V24 V38 V43	V05 V07 V11 V12 V14 V17 V18 V20 V24 V37 V38 V40 V43	1	0	1	2	9	13
+bare2	close	18	V17	F062	F063	73	12	V18 V20 V23 V26	V02 V09 V18 V20 V23 V26 V36 V41	0	0	1	1	4	8
+bare2	close	18	V17	F062	F064	73	111	V03 V07 V09 V11 V12 V14 V16 V17 V18 V22 V23 V24 V25 V26 V29 V38 V39	V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V22 V23 V25 V26 V27 V29 V36 V39 V40	1	1	1	1	16	19
+bare2	close	18	V17	F063	F064	12	111	V09 V10 V20 V23 V26	V09 V18 V20 V26 V36 V45	0	0	0	1	5	6
+bare2	close	19	V18	F066	F067	7	3		V40	0	0	0	1	0	1
+bare2	close	20	V19	F069	F074	111	40	V01 V04 V06 V08 V15 V16 V18 V19 V22 V23 V27 V29 V36 V39 V44 V45	V01 V04 V08 V14 V15 V16 V18 V22 V29 V37 V39	1	0	1	3	15	11
+bare2	close	20	V19	F069	F075	111	0			0	0	0	3	0	0
+bare2	close	20	V19	F074	F075	40	0			0	0	0	3	0	0
+bare2	close	22	V20	F081	F082	474	0			0	0	0	3	0	0
+bare2	close	22	V20	F081	F083	474	147	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	3	3	34	34
+bare2	close	22	V20	F081	F086	474	237	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V16 V17 V18 V19 V20 V21 V22 V23 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	3	3	36	35
+bare2	close	22	V20	F082	F083	0	147			0	0	0	3	0	0
+bare2	close	22	V20	F082	F086	0	237			0	0	0	3	0	0
+bare2	close	22	V20	F083	F086	147	237	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V25 V26 V27 V28 V29 V37 V41 V42 V43 V44 V45	V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	3	3	30	32
+bare2	close	25	V23	F095	F096	50	4	V12 V17 V25	V23	0	1	1	3	3	0
+bare2	close	25	V23	F095	F098	50	111	V03 V09 V11 V12 V14 V16 V17 V23 V24 V25 V26 V29 V38 V39	V03 V05 V09 V11 V12 V14 V17 V18 V20 V23 V25 V26 V29 V36 V39	1	1	3	3	13	14
+bare2	close	25	V23	F095	F101	50	82	V03 V11 V12 V14 V16 V17 V23 V26 V29 V38 V39	V03 V05 V11 V12 V14 V16 V17 V18 V20 V23 V24 V26 V28 V36	1	1	1	3	10	13
+bare2	close	25	V23	F096	F098	4	111	V17 V23	V12 V17 V25	1	0	0	3	1	3
+bare2	close	25	V23	F096	F101	4	82	V12 V17 V23	V12 V17	1	0	0	3	2	2
+bare2	close	25	V23	F098	F101	111	82	V01 V03 V04 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V19 V22 V23 V27 V29 V36 V38 V39 V40 V42 V44	V01 V03 V04 V05 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V20 V22 V24 V26 V36 V37 V38 V40	1	0	0	3	23	22
+bare2	close	26	V24	F103	F105	47	40	V02 V08 V15 V16 V18 V23 V29 V43 V45	V02 V04 V14 V15 V18 V19 V29 V36	0	0	1	3	9	8
+bare2	close	26	V24	F103	F108	47	236	V02 V03 V04 V07 V08 V11 V12 V14 V15 V16 V19 V23 V26 V29 V38 V40 V41 V42 V43 V45	V02 V03 V04 V07 V11 V12 V14 V15 V16 V18 V19 V20 V21 V24 V29 V36 V38 V40 V42 V43 V45	0	1	2	3	20	20
+bare2	close	26	V24	F105	F108	40	236	V01 V02 V04 V06 V14 V15 V16 V19 V22 V27 V28 V29 V37 V39 V43 V44 V45	V01 V02 V04 V06 V08 V15 V16 V18 V22 V23 V27 V28 V29 V36 V39 V43 V44 V45	0	0	0	3	17	18
+bare2	close	29	V27	F115	F116	36	41	V21 V22 V27 V29 V38 V43	V15 V19 V22 V27 V28 V29 V38 V43 V44	1	1	0	1	5	8
+bare2	close	29	V27	F115	F117	36	363	V01 V02 V03 V10 V11 V14 V17 V19 V20 V21 V27 V28 V29 V38 V43 V44	V02 V03 V07 V10 V11 V14 V15 V17 V19 V20 V22 V27 V28 V29 V38 V43 V44	1	1	1	1	15	16
+bare2	close	29	V27	F115	F118	36	14	V02 V17 V29	V02 V14 V29 V44	0	0	0	1	3	4
+bare2	close	29	V27	F115	F119	36	40	V01 V02 V15 V22 V27 V28 V29 V43 V44	V02 V14 V15 V19 V22 V27 V28 V29	1	1	1	1	8	7
+bare2	close	29	V27	F116	F117	41	363	V04 V05 V06 V08 V12 V15 V18 V19 V21 V22 V23 V24 V26 V27 V28 V29 V36 V37 V38 V39 V40 V43 V44 V45	V04 V05 V06 V12 V18 V19 V21 V22 V26 V27 V28 V29 V36 V37 V38 V39 V40 V43 V44 V45	1	1	1	1	23	19
+bare2	close	29	V27	F116	F118	41	14	V06 V23 V26 V29 V39 V44	V18 V26 V29	0	0	0	1	6	3
+bare2	close	29	V27	F116	F119	41	40	V04 V06 V08 V15 V18 V22 V23 V28 V29 V39 V43 V44 V45	V04 V18 V19 V22 V27 V29 V36 V37 V39	0	1	1	1	13	8
+bare2	close	29	V27	F117	F118	363	14	V02 V06 V17 V18 V23 V25 V26 V29 V39 V44	V02 V06 V14 V17 V18 V23 V25 V26 V29 V39 V44	0	0	0	1	10	11
+bare2	close	29	V27	F117	F119	363	40	V01 V02 V04 V06 V08 V15 V16 V18 V19 V22 V23 V27 V28 V29 V36 V39 V43 V44 V45	V01 V02 V04 V06 V14 V15 V16 V18 V19 V22 V27 V28 V29 V36 V37 V39 V43 V44 V45	1	1	1	1	18	18
+bare2	close	29	V27	F118	F119	14	40	V02 V06 V18 V23 V29 V44	V02 V06 V14 V18 V29 V39	0	0	0	1	6	6
+bare2	close	30	V27	F121	F122	354	3	V12 V28 V45	V12 V28 V45	0	0	1	1	3	3
+bare2	close	30	V27	F121	F125	354	520	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	1	1	36	37
+bare2	close	30	V27	F122	F125	3	520	V28 V45	V12 V28 V45	0	0	1	1	2	3
+bare2	close	32	V29	F131	F132	131	147	V02 V03 V05 V06 V07 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V26 V27 V29 V36 V38 V39 V41 V42 V43 V44	V01 V02 V03 V04 V05 V06 V07 V09 V11 V14 V15 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V28 V29 V36 V39 V41 V42 V43 V44	1	1	0	0	26	28
+bare2	close	32	V29	F131	F133	131	23	V03 V05 V11 V12 V14 V15 V17 V18 V20 V40	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V38 V40 V43	0	0	0	0	10	13
+bare2	close	32	V29	F132	F133	147	23	V03 V11 V14 V15 V20 V37	V03 V05 V07 V11 V14 V15 V17 V18 V20 V24 V37 V38 V43	0	0	0	0	6	13
+bare2	close	33	V29	F135	F136	41	0			0	0	0	0	0	0
+bare2	close	33	V29	F135	F138	41	5	V19 V27	V18 V40	0	0	0	0	2	2
+bare2	close	33	V29	F135	F139	41	111	V04 V06 V08 V15 V22 V23 V24 V26 V29 V37 V38 V44 V45	V04 V05 V06 V08 V12 V18 V19 V22 V26 V27 V29 V36 V37 V38 V39 V40 V44	1	1	0	0	12	16
+bare2	close	33	V29	F136	F138	0	5			0	0	0	0	0	0
+bare2	close	33	V29	F136	F139	0	111			0	0	0	0	0	0
+bare2	close	33	V29	F138	F139	5	111	V18	V18 V19 V27 V40	0	0	0	0	1	4
+bare2	close	34	V29	F140	F141	363	47	V01 V03 V05 V06 V08 V09 V11 V12 V14 V15 V16 V17 V18 V19 V21 V27 V28 V29 V36 V37 V39 V40 V41 V42 V43 V44 V45	V03 V05 V06 V09 V11 V12 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V40 V41 V42 V43 V44 V45	1	1	0	0	26	24
+bare2	close	34	V29	F140	F143	363	147	V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	0	0	34	34
+bare2	close	34	V29	F141	F143	47	147	V03 V05 V06 V11 V14 V15 V16 V17 V18 V19 V21 V22 V27 V28 V29 V36 V39 V41 V42 V43 V45	V01 V03 V06 V08 V09 V11 V14 V15 V18 V19 V21 V27 V28 V29 V37 V41 V42 V43 V44	1	1	0	0	20	18
+bare2	close	55	V42	F222	F223	354	363	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	1	1	36	37
+bare2	close	55	V42	F222	F224	354	23	V03 V12 V14 V15 V24 V38 V40 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	0	0	1	1	8	14
+bare2	close	55	V42	F222	F225	354	40	V01 V02 V06 V08 V15 V16 V18 V19 V22 V23 V27 V28 V29 V36 V39 V43 V44 V45	V01 V02 V04 V14 V15 V16 V18 V19 V22 V27 V28 V29 V36 V37 V39 V43	0	0	1	1	18	16
+bare2	close	55	V42	F223	F224	363	23	V03 V05 V11 V12 V14 V15 V20 V24 V38 V43	V05 V07 V11 V12 V14 V17 V18 V20 V24 V37 V38 V40 V43	0	0	1	1	10	13
+bare2	close	55	V42	F223	F225	363	40	V01 V02 V04 V06 V08 V15 V16 V18 V19 V22 V23 V27 V28 V29 V36 V39 V43 V44 V45	V01 V02 V04 V06 V14 V15 V16 V18 V19 V22 V27 V28 V29 V36 V37 V39 V43 V44 V45	0	0	1	1	19	19
+bare2	close	55	V42	F224	F225	23	40	V15 V18 V43	V14 V15 V37	0	0	1	1	3	3
+bare2	close	56	V43	F231	F232	216	73	V05 V07 V11 V12 V14 V16 V17 V18 V20 V22 V23 V24 V25 V26 V28 V29 V36 V38 V40 V41	V02 V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V21 V22 V23 V24 V25 V26 V27 V29 V38 V39 V40 V41	0	0	0	1	20	24
+bare2	outer	3	V03	F010	F011	1	0			0	0	0	2	0	0
+bare2	outer	5	V04	F015	F016	1	0			0	0	0	2	0	0
+bare2	outer	8	V07	F023	F026	0	6			0	0	0	2	0	0
+bare2	outer	11	V10	F034	F035	0	0			0	0	0	2	0	0
+bare2	outer	11	V10	F034	F036	0	0			0	0	0	2	0	0
+bare2	outer	11	V10	F035	F036	0	0			0	0	0	2	0	0
+bare2	outer	15	V14	F052	F053	7	1			0	0	0	2	0	0
+bare2	outer	16	V15	F055	F057	1	0			0	0	0	2	0	0
+bare2	outer	18	V17	F062	F063	1	0			0	0	0	1	0	0
+bare2	outer	18	V17	F062	F064	1	1	V23		0	0	0	1	1	0
+bare2	outer	18	V17	F063	F064	0	1			0	0	0	1	0	0
+bare2	outer	19	V18	F066	F067	0	0			0	0	0	1	0	0
+bare2	outer	20	V19	F069	F074	1	0			0	0	0	3	0	0
+bare2	outer	20	V19	F069	F075	1	0			0	0	0	3	0	0
+bare2	outer	20	V19	F074	F075	0	0			0	0	0	3	0	0
+bare2	outer	22	V20	F081	F082	49	0			0	0	0	3	0	0
+bare2	outer	22	V20	F081	F083	49	7	V04 V11 V17	V11 V16 V17 V42	0	0	0	3	3	4
+bare2	outer	22	V20	F081	F086	49	0			0	0	0	3	0	0
+bare2	outer	22	V20	F082	F083	0	7			0	0	0	3	0	0
+bare2	outer	22	V20	F082	F086	0	0			0	0	0	3	0	0
+bare2	outer	22	V20	F083	F086	7	0			0	0	0	3	0	0
+bare2	outer	25	V23	F095	F096	20	0			0	0	0	3	0	0
+bare2	outer	25	V23	F095	F098	20	1	V23	V23	1	1	0	3	0	0
+bare2	outer	25	V23	F095	F101	20	6	V11	V17	0	0	0	3	1	1
+bare2	outer	25	V23	F096	F098	0	1			0	0	0	3	0	0
+bare2	outer	25	V23	F096	F101	0	6			0	0	0	3	0	0
+bare2	outer	25	V23	F098	F101	1	6			0	0	0	3	0	0
+bare2	outer	26	V24	F103	F105	0	0			0	0	0	3	0	0
+bare2	outer	26	V24	F103	F108	0	35			0	0	0	3	0	0
+bare2	outer	26	V24	F105	F108	0	35			0	0	0	3	0	0
+bare2	outer	29	V27	F115	F116	29	4	V10 V11	V27	0	1	0	1	2	0
+bare2	outer	29	V27	F115	F117	29	1		V23	0	0	0	1	0	1
+bare2	outer	29	V27	F115	F118	29	0			0	0	0	1	0	0
+bare2	outer	29	V27	F115	F119	29	0			0	0	0	1	0	0
+bare2	outer	29	V27	F116	F117	4	1			0	0	0	1	0	0
+bare2	outer	29	V27	F116	F118	4	0			0	0	0	1	0	0
+bare2	outer	29	V27	F116	F119	4	0			0	0	0	1	0	0
+bare2	outer	29	V27	F117	F118	1	0			0	0	0	1	0	0
+bare2	outer	29	V27	F117	F119	1	0			0	0	0	1	0	0
+bare2	outer	29	V27	F118	F119	0	0			0	0	0	1	0	0
+bare2	outer	30	V27	F121	F122	0	0			0	0	0	1	0	0
+bare2	outer	30	V27	F121	F125	0	0			0	0	0	1	0	0
+bare2	outer	30	V27	F122	F125	0	0			0	0	0	1	0	0
+bare2	outer	32	V29	F131	F132	0	7			0	0	0	0	0	0
+bare2	outer	32	V29	F131	F133	0	0			0	0	0	0	0	0
+bare2	outer	32	V29	F132	F133	7	0			0	0	0	0	0	0
+bare2	outer	33	V29	F135	F136	4	0			0	0	0	0	0	0
+bare2	outer	33	V29	F135	F138	4	0			0	0	0	0	0	0
+bare2	outer	33	V29	F135	F139	4	1			0	0	0	0	0	0
+bare2	outer	33	V29	F136	F138	0	0			0	0	0	0	0	0
+bare2	outer	33	V29	F136	F139	0	1			0	0	0	0	0	0
+bare2	outer	33	V29	F138	F139	0	1			0	0	0	0	0	0
+bare2	outer	34	V29	F140	F141	1	0			0	0	0	0	0	0
+bare2	outer	34	V29	F140	F143	1	7			0	0	0	0	0	0
+bare2	outer	34	V29	F141	F143	0	7			0	0	0	0	0	0
+bare2	outer	55	V42	F222	F223	0	1			0	0	0	1	0	0
+bare2	outer	55	V42	F222	F224	0	0			0	0	0	1	0	0
+bare2	outer	55	V42	F222	F225	0	0			0	0	0	1	0	0
+bare2	outer	55	V42	F223	F224	1	0			0	0	0	1	0	0
+bare2	outer	55	V42	F223	F225	1	0			0	0	0	1	0	0
+bare2	outer	55	V42	F224	F225	0	0			0	0	0	1	0	0
+bare2	outer	56	V43	F231	F232	0	1			0	0	0	1	0	0
+bare2	wrap	3	V03	F010	F011	424	19	V05 V14 V15 V16 V20 V38 V43	V03 V05 V11 V14 V15 V16 V17 V20 V28 V36 V37 V38 V39 V40 V42 V43 V44	0	1	0	2	7	16
+bare2	wrap	5	V04	F015	F016	424	45	V02 V03 V04 V07 V08 V11 V12 V16 V17 V19 V21 V22 V23 V24 V28 V29 V36 V40 V42 V43 V44 V45	V01 V02 V04 V07 V08 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V24 V28 V36 V40 V42 V43 V44 V45	1	1	0	2	21	23
+bare2	wrap	8	V07	F023	F026	6	82	V23 V40 V44	V28 V40 V44	0	0	0	2	3	3
+bare2	wrap	11	V10	F034	F035	1	60			0	0	0	2	0	0
+bare2	wrap	11	V10	F034	F036	1	4			0	0	0	2	0	0
+bare2	wrap	11	V10	F035	F036	60	4		V17 V18	0	0	0	2	0	2
+bare2	wrap	15	V14	F052	F053	149	113	V01 V02 V03 V05 V06 V07 V09 V10 V11 V15 V17 V18 V19 V20 V21 V22 V24 V26 V27 V28 V29 V37 V38 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V24 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	0	1	1	2	28	33
+bare2	wrap	16	V15	F055	F057	424	23	V03 V05 V11 V12 V14 V15 V20 V24 V38 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	1	1	1	2	9	13
+bare2	wrap	18	V17	F062	F063	82	14	V17 V18 V20 V23 V26	V02 V09 V17 V18 V20 V23 V26 V36 V41	1	1	1	1	4	8
+bare2	wrap	18	V17	F062	F064	82	112	V03 V07 V09 V11 V12 V14 V15 V16 V17 V18 V22 V23 V24 V25 V26 V29 V38 V39	V03 V05 V07 V09 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V25 V26 V27 V29 V36 V39 V40	1	1	1	1	17	20
+bare2	wrap	18	V17	F063	F064	14	112	V09 V10 V17 V20 V23 V26	V09 V17 V18 V20 V26 V36 V45	1	1	0	1	5	6
+bare2	wrap	19	V18	F066	F067	7	3		V40	0	0	0	1	0	1
+bare2	wrap	20	V19	F069	F074	112	60	V01 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V29 V36 V38 V39 V42 V44 V45	V01 V03 V04 V08 V11 V14 V15 V16 V17 V18 V22 V29 V37 V38 V39 V42	1	0	1	3	20	16
+bare2	wrap	20	V19	F069	F075	112	6	V06 V17 V40 V44	V17	0	0	0	3	4	1
+bare2	wrap	20	V19	F074	F075	60	6	V02 V17	V02 V06 V43 V44	0	0	0	3	2	4
+bare2	wrap	22	V20	F081	F082	488	0			0	0	0	3	0	0
+bare2	wrap	22	V20	F081	F083	488	149	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	3	3	34	34
+bare2	wrap	22	V20	F081	F086	488	240	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V16 V17 V18 V19 V20 V21 V22 V23 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	3	3	36	35
+bare2	wrap	22	V20	F082	F083	0	149			0	0	0	3	0	0
+bare2	wrap	22	V20	F082	F086	0	240			0	0	0	3	0	0
+bare2	wrap	22	V20	F083	F086	149	240	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V25 V26 V27 V28 V29 V37 V41 V42 V43 V44 V45	V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	3	3	30	32
+bare2	wrap	25	V23	F095	F096	56	4	V12 V17 V23 V25	V17 V23	1	1	1	3	3	1
+bare2	wrap	25	V23	F095	F098	56	112	V03 V09 V11 V12 V14 V16 V17 V18 V23 V24 V25 V26 V29 V38 V39	V03 V05 V09 V11 V12 V14 V16 V17 V18 V20 V23 V25 V26 V29 V36 V39	1	1	3	3	14	15
+bare2	wrap	25	V23	F095	F101	56	82	V03 V11 V12 V14 V16 V17 V18 V23 V26 V29 V38 V39	V03 V05 V11 V12 V14 V16 V17 V18 V20 V23 V24 V26 V28 V36	1	1	1	3	11	13
+bare2	wrap	25	V23	F096	F098	4	112	V17 V23	V12 V17 V25	1	0	0	3	1	3
+bare2	wrap	25	V23	F096	F101	4	82	V12 V17 V23	V12 V17	1	0	0	3	2	2
+bare2	wrap	25	V23	F098	F101	112	82	V01 V03 V04 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V19 V22 V23 V27 V29 V36 V38 V39 V40 V42 V44	V01 V03 V04 V05 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V20 V22 V24 V26 V36 V37 V38 V40	1	0	0	3	23	22
+bare2	wrap	26	V24	F103	F105	54	60	V02 V03 V08 V11 V15 V16 V18 V19 V23 V29 V38 V42 V43 V45	V02 V03 V04 V11 V14 V15 V18 V19 V29 V36 V42	0	0	1	3	14	11
+bare2	wrap	26	V24	F103	F108	54	283	V02 V03 V04 V07 V08 V09 V11 V12 V14 V15 V16 V18 V19 V23 V26 V29 V38 V40 V41 V42 V43 V45	V02 V03 V04 V07 V11 V12 V14 V15 V16 V18 V19 V20 V21 V24 V25 V29 V36 V38 V40 V42 V43 V45	0	1	2	3	22	21
+bare2	wrap	26	V24	F105	F108	60	283	V01 V02 V03 V04 V06 V11 V14 V15 V16 V17 V19 V22 V27 V28 V29 V37 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	0	0	0	3	22	24
+bare2	wrap	29	V27	F115	F116	42	152	V01 V02 V05 V10 V11 V14 V15 V17 V19 V20 V21 V22 V23 V27 V28 V29 V38 V43 V44	V02 V03 V07 V11 V14 V15 V17 V19 V20 V22 V23 V27 V28 V29 V38 V43 V44	1	1	1	1	18	16
+bare2	wrap	29	V27	F115	F117	42	424	V01 V02 V03 V05 V10 V11 V14 V15 V17 V19 V20 V21 V23 V27 V28 V29 V38 V43 V44	V02 V03 V05 V07 V10 V11 V14 V15 V17 V19 V20 V22 V23 V27 V28 V29 V38 V43 V44	1	1	1	1	18	18
+bare2	wrap	29	V27	F115	F118	42	14	V02 V17 V29	V02 V14 V23 V29 V44	0	0	0	1	3	5
+bare2	wrap	29	V27	F115	F119	42	60	V01 V02 V15 V17 V19 V22 V23 V27 V28 V29 V38 V43 V44	V02 V03 V11 V14 V15 V19 V22 V27 V28 V29 V43 V44	1	1	1	1	12	11
+bare2	wrap	29	V27	F116	F117	152	424	V01 V02 V03 V04 V05 V06 V07 V08 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V42 V43 V44 V45	1	1	1	1	36	34
+bare2	wrap	29	V27	F116	F118	152	14	V06 V17 V18 V23 V26 V29 V39 V44	V02 V14 V17 V18 V23 V25 V26 V29 V39 V44	0	0	0	1	8	10
+bare2	wrap	29	V27	F116	F119	152	60	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V28 V29 V38 V39 V42 V43 V44 V45	V01 V02 V04 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V38 V39 V42 V43 V44 V45	0	1	1	1	22	21
+bare2	wrap	29	V27	F117	F118	424	14	V02 V06 V17 V18 V23 V25 V26 V29 V39 V44	V02 V06 V14 V17 V18 V23 V25 V26 V29 V39 V44	0	0	0	1	10	11
+bare2	wrap	29	V27	F117	F119	424	60	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V06 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V42 V43 V44 V45	1	1	1	1	23	22
+bare2	wrap	29	V27	F118	F119	14	60	V02 V06 V18 V23 V29 V44	V02 V06 V14 V17 V18 V29 V39	0	0	0	1	6	7
+bare2	wrap	30	V27	F121	F122	359	10	V11 V12 V21 V28 V40 V42 V45	V11 V12 V18 V21 V28 V40 V42 V45	0	0	1	1	7	8
+bare2	wrap	30	V27	F121	F125	359	527	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	1	1	36	37
+bare2	wrap	30	V27	F122	F125	10	527	V11 V18 V28 V40 V42 V45	V11 V12 V18 V21 V28 V40 V42 V45	0	0	1	1	6	8
+bare2	wrap	32	V29	F131	F132	132	149	V02 V03 V05 V06 V07 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V26 V27 V29 V36 V38 V39 V41 V42 V43 V44	V01 V02 V03 V04 V05 V06 V07 V09 V11 V14 V15 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V28 V29 V36 V39 V41 V42 V43 V44	1	1	0	0	26	28
+bare2	wrap	32	V29	F131	F133	132	23	V03 V05 V11 V12 V14 V15 V17 V18 V20 V40	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V38 V40 V43	0	0	0	0	10	13
+bare2	wrap	32	V29	F132	F133	149	23	V03 V11 V14 V15 V20 V37	V03 V05 V07 V11 V14 V15 V17 V18 V20 V24 V37 V38 V43	0	0	0	0	6	13
+bare2	wrap	33	V29	F135	F136	152	1		V10	0	0	0	0	0	1
+bare2	wrap	33	V29	F135	F138	152	9	V18 V19 V20 V27 V40 V41	V02 V05 V07 V18 V19 V20 V40	0	0	0	0	6	7
+bare2	wrap	33	V29	F135	F139	152	112	V01 V03 V04 V06 V07 V08 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V24 V25 V26 V29 V37 V38 V39 V40 V42 V44 V45	V01 V03 V04 V05 V06 V07 V08 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V22 V23 V25 V26 V27 V29 V36 V37 V38 V39 V40 V42 V44 V45	1	1	0	0	26	30
+bare2	wrap	33	V29	F136	F138	1	9			0	0	0	0	0	0
+bare2	wrap	33	V29	F136	F139	1	112		V10	0	0	0	0	0	1
+bare2	wrap	33	V29	F138	F139	9	112	V05 V07 V18	V18 V19 V20 V27 V40	0	0	0	0	3	5
+bare2	wrap	34	V29	F140	F141	424	87	V01 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V03 V04 V05 V06 V07 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	0	0	32	30
+bare2	wrap	34	V29	F140	F143	424	149	V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	1	1	0	0	34	34
+bare2	wrap	34	V29	F141	F143	87	149	V03 V04 V05 V06 V07 V10 V11 V14 V15 V16 V17 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V39 V41 V42 V43 V44 V45	V01 V03 V04 V05 V06 V07 V08 V09 V10 V11 V14 V15 V18 V19 V21 V22 V23 V27 V28 V29 V36 V37 V38 V41 V42 V43 V44 V45	1	1	0	0	27	27
+bare2	wrap	55	V42	F222	F223	359	424	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	V01 V02 V03 V04 V05 V06 V07 V08 V09 V10 V11 V12 V14 V15 V16 V17 V18 V19 V20 V21 V22 V23 V24 V25 V26 V27 V28 V29 V36 V37 V38 V39 V40 V41 V42 V43 V44 V45	1	1	1	1	36	37
+bare2	wrap	55	V42	F222	F224	359	23	V03 V12 V14 V15 V24 V38 V40 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	0	0	1	1	8	14
+bare2	wrap	55	V42	F222	F225	359	60	V01 V02 V03 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V42 V43 V44	1	1	1	1	22	20
+bare2	wrap	55	V42	F223	F224	424	23	V03 V05 V11 V12 V14 V15 V20 V24 V38 V43	V05 V07 V11 V12 V14 V15 V17 V18 V20 V24 V37 V38 V40 V43	0	0	1	1	10	14
+bare2	wrap	55	V42	F223	F225	424	60	V01 V02 V03 V04 V06 V08 V11 V15 V16 V17 V18 V19 V22 V23 V27 V28 V29 V36 V38 V39 V42 V43 V44 V45	V01 V02 V03 V04 V06 V11 V14 V15 V16 V17 V18 V19 V22 V27 V28 V29 V36 V37 V39 V42 V43 V44 V45	1	1	1	1	23	22
+bare2	wrap	55	V42	F224	F225	23	60	V11 V15 V17 V18 V38 V43	V03 V14 V15 V37	0	0	1	1	6	4
+bare2	wrap	56	V43	F231	F232	257	82	V05 V07 V11 V12 V14 V15 V16 V17 V18 V20 V22 V23 V24 V25 V26 V28 V29 V36 V38 V39 V40 V41	V02 V03 V05 V07 V09 V11 V12 V14 V16 V17 V18 V20 V21 V22 V23 V24 V25 V26 V27 V29 V38 V39 V40 V41	0	0	0	1	22	24

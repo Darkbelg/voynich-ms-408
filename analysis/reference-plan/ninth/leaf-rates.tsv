@@ -1,0 +1,121 @@
+zone	mode	form	before	place	n	G799	G54	G63	G75	G9	G87	G296	G64	G13.1	G13.2	rest
+leaf	index	whole	*	break	7	0	4	0	3	0	0	0	0	0	0	
+leaf	index	whole	*	inner	513	3	96	66	283	4	1	0	6	50	4	
+leaf	index	whole	*	last	111	8	13	8	65	4	6	0	3	0	2	G2 1 / G57 1
+leaf	index	whole	G1	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	whole	G13.1	inner	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	whole	G2	break	1	0	0	0	1	0	0	0	0	0	0	
+leaf	index	whole	G2	inner	5	0	1	0	4	0	0	0	0	0	0	
+leaf	index	whole	G296	break	1	0	1	0	0	0	0	0	0	0	0	
+leaf	index	whole	G296	inner	77	0	0	1	70	0	0	0	6	0	0	
+leaf	index	whole	G296	last	3	0	0	0	2	0	0	0	1	0	0	
+leaf	index	whole	G3	inner	66	0	0	0	22	0	0	0	0	41	3	
+leaf	index	whole	G3	last	10	0	0	0	8	0	0	0	0	0	1	G57 1
+leaf	index	whole	G4	inner	19	0	0	0	19	0	0	0	0	0	0	
+leaf	index	whole	G5	inner	3	0	0	0	3	0	0	0	0	0	0	
+leaf	index	whole	G54	inner	4	0	0	0	2	0	0	0	0	2	0	
+leaf	index	whole	G54	last	19	0	0	0	14	0	3	0	1	0	0	G2 1
+leaf	index	whole	G57	break	1	0	1	0	0	0	0	0	0	0	0	
+leaf	index	whole	G57	inner	70	2	20	48	0	0	0	0	0	0	0	
+leaf	index	whole	G57	last	14	5	3	5	0	1	0	0	0	0	0	
+leaf	index	whole	G63	inner	3	0	0	0	2	0	0	0	0	1	0	
+leaf	index	whole	G63	last	6	0	0	0	4	0	1	0	1	0	0	
+leaf	index	whole	G64	break	2	0	0	0	2	0	0	0	0	0	0	
+leaf	index	whole	G64	inner	166	0	0	0	159	0	0	0	0	6	1	
+leaf	index	whole	G64	last	38	0	0	0	37	0	0	0	0	0	1	
+leaf	index	whole	G799	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	whole	G8	inner	8	0	1	3	0	4	0	0	0	0	0	
+leaf	index	whole	G8	last	4	0	1	0	0	3	0	0	0	0	0	
+leaf	index	whole	G87	break	2	0	2	0	0	0	0	0	0	0	0	
+leaf	index	whole	G87	inner	91	1	74	14	2	0	0	0	0	0	0	
+leaf	index	whole	G87	last	15	3	9	3	0	0	0	0	0	0	0	
+leaf	index	expanded	*	break	7	0	4	0	3	0	0	0	0	0	0	
+leaf	index	expanded	*	inner	514	3	96	66	283	59	1	0	6	0	0	
+leaf	index	expanded	*	last	112	8	13	8	65	7	6	0	3	0	0	G2 1 / G57 1
+leaf	index	expanded	G1	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	expanded	G2	break	1	0	0	0	1	0	0	0	0	0	0	
+leaf	index	expanded	G2	inner	5	0	1	0	4	0	0	0	0	0	0	
+leaf	index	expanded	G296	break	1	0	1	0	0	0	0	0	0	0	0	
+leaf	index	expanded	G296	inner	77	0	0	1	70	0	0	0	6	0	0	
+leaf	index	expanded	G296	last	3	0	0	0	2	0	0	0	1	0	0	
+leaf	index	expanded	G3	inner	22	0	0	0	22	0	0	0	0	0	0	
+leaf	index	expanded	G3	last	9	0	0	0	8	0	0	0	0	0	0	G57 1
+leaf	index	expanded	G4	inner	19	0	0	0	19	0	0	0	0	0	0	
+leaf	index	expanded	G5	inner	3	0	0	0	3	0	0	0	0	0	0	
+leaf	index	expanded	G54	inner	2	0	0	0	2	0	0	0	0	0	0	
+leaf	index	expanded	G54	last	19	0	0	0	14	0	3	0	1	0	0	G2 1
+leaf	index	expanded	G57	break	1	0	1	0	0	0	0	0	0	0	0	
+leaf	index	expanded	G57	inner	70	2	20	48	0	0	0	0	0	0	0	
+leaf	index	expanded	G57	last	14	5	3	5	0	1	0	0	0	0	0	
+leaf	index	expanded	G63	inner	2	0	0	0	2	0	0	0	0	0	0	
+leaf	index	expanded	G63	last	6	0	0	0	4	0	1	0	1	0	0	
+leaf	index	expanded	G64	break	2	0	0	0	2	0	0	0	0	0	0	
+leaf	index	expanded	G64	inner	159	0	0	0	159	0	0	0	0	0	0	
+leaf	index	expanded	G64	last	37	0	0	0	37	0	0	0	0	0	0	
+leaf	index	expanded	G799	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	expanded	G8	inner	63	0	1	3	0	59	0	0	0	0	0	
+leaf	index	expanded	G8	last	7	0	1	0	0	6	0	0	0	0	0	
+leaf	index	expanded	G87	break	2	0	2	0	0	0	0	0	0	0	0	
+leaf	index	expanded	G87	inner	91	1	74	14	2	0	0	0	0	0	0	
+leaf	index	expanded	G87	last	15	3	9	3	0	0	0	0	0	0	0	
+leaf	index	expanded	G9	inner	1	0	0	0	0	0	1	0	0	0	0	
+leaf	trial	whole	*	break	3	0	0	0	3	0	0	0	0	0	0	
+leaf	trial	whole	*	inner	513	3	96	66	283	4	1	0	6	50	4	
+leaf	trial	whole	*	last	111	8	13	8	65	4	6	0	3	0	2	G2 1 / G57 1
+leaf	trial	whole	G1	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	trial	whole	G13.1	inner	1	0	0	0	0	0	1	0	0	0	0	
+leaf	trial	whole	G2	break	1	0	0	0	1	0	0	0	0	0	0	
+leaf	trial	whole	G2	inner	5	0	1	0	4	0	0	0	0	0	0	
+leaf	trial	whole	G296	inner	77	0	0	1	70	0	0	0	6	0	0	
+leaf	trial	whole	G296	last	3	0	0	0	2	0	0	0	1	0	0	
+leaf	trial	whole	G3	inner	66	0	0	0	22	0	0	0	0	41	3	
+leaf	trial	whole	G3	last	10	0	0	0	8	0	0	0	0	0	1	G57 1
+leaf	trial	whole	G4	inner	19	0	0	0	19	0	0	0	0	0	0	
+leaf	trial	whole	G5	inner	3	0	0	0	3	0	0	0	0	0	0	
+leaf	trial	whole	G54	inner	4	0	0	0	2	0	0	0	0	2	0	
+leaf	trial	whole	G54	last	19	0	0	0	14	0	3	0	1	0	0	G2 1
+leaf	trial	whole	G57	inner	70	2	20	48	0	0	0	0	0	0	0	
+leaf	trial	whole	G57	last	14	5	3	5	0	1	0	0	0	0	0	
+leaf	trial	whole	G63	inner	3	0	0	0	2	0	0	0	0	1	0	
+leaf	trial	whole	G63	last	6	0	0	0	4	0	1	0	1	0	0	
+leaf	trial	whole	G64	break	2	0	0	0	2	0	0	0	0	0	0	
+leaf	trial	whole	G64	inner	166	0	0	0	159	0	0	0	0	6	1	
+leaf	trial	whole	G64	last	38	0	0	0	37	0	0	0	0	0	1	
+leaf	trial	whole	G799	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	trial	whole	G8	inner	8	0	1	3	0	4	0	0	0	0	0	
+leaf	trial	whole	G8	last	4	0	1	0	0	3	0	0	0	0	0	
+leaf	trial	whole	G87	inner	91	1	74	14	2	0	0	0	0	0	0	
+leaf	trial	whole	G87	last	15	3	9	3	0	0	0	0	0	0	0	
+leaf	index	tagged	*	break	7	0	4	0	3	0	0	0	0	0	0	
+leaf	index	tagged	*	inner	513	3	96	66	283	4	1	0	6	50	4	
+leaf	index	tagged	*	last	111	8	13	8	65	4	6	0	3	0	2	G2 1 / G57 1
+leaf	index	tagged	G1	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	tagged	G13.1	inner	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	tagged	G2	break	1	0	0	0	1	0	0	0	0	0	0	
+leaf	index	tagged	G2	inner	5	0	1	0	4	0	0	0	0	0	0	
+leaf	index	tagged	G296	break	1	0	1	0	0	0	0	0	0	0	0	
+leaf	index	tagged	G296	inner	77	0	0	1	70	0	0	0	6	0	0	
+leaf	index	tagged	G296	last	3	0	0	0	2	0	0	0	1	0	0	
+leaf	index	tagged	G3	inner	64	0	0	0	22	0	0	0	0	41	1	
+leaf	index	tagged	G3	last	9	0	0	0	8	0	0	0	0	0	0	G57 1
+leaf	index	tagged	G3a	inner	1	0	0	0	0	0	0	0	0	0	1	
+leaf	index	tagged	G3a	last	1	0	0	0	0	0	0	0	0	0	1	
+leaf	index	tagged	G3u	inner	1	0	0	0	0	0	0	0	0	0	1	
+leaf	index	tagged	G4	inner	19	0	0	0	19	0	0	0	0	0	0	
+leaf	index	tagged	G5	inner	3	0	0	0	3	0	0	0	0	0	0	
+leaf	index	tagged	G54	inner	4	0	0	0	2	0	0	0	0	2	0	
+leaf	index	tagged	G54	last	19	0	0	0	14	0	3	0	1	0	0	G2 1
+leaf	index	tagged	G57	break	1	0	1	0	0	0	0	0	0	0	0	
+leaf	index	tagged	G57	inner	70	2	20	48	0	0	0	0	0	0	0	
+leaf	index	tagged	G57	last	14	5	3	5	0	1	0	0	0	0	0	
+leaf	index	tagged	G63	inner	3	0	0	0	2	0	0	0	0	1	0	
+leaf	index	tagged	G63	last	6	0	0	0	4	0	1	0	1	0	0	
+leaf	index	tagged	G64	break	2	0	0	0	2	0	0	0	0	0	0	
+leaf	index	tagged	G64	inner	166	0	0	0	159	0	0	0	0	6	1	
+leaf	index	tagged	G64	last	38	0	0	0	37	0	0	0	0	0	1	
+leaf	index	tagged	G799	last	1	0	0	0	0	0	1	0	0	0	0	
+leaf	index	tagged	G8	inner	8	0	1	3	0	4	0	0	0	0	0	
+leaf	index	tagged	G8	last	4	0	1	0	0	3	0	0	0	0	0	
+leaf	index	tagged	G87	break	2	0	2	0	0	0	0	0	0	0	0	
+leaf	index	tagged	G87	inner	91	1	74	14	2	0	0	0	0	0	0	
+leaf	index	tagged	G87	last	15	3	9	3	0	0	0	0	0	0	0	

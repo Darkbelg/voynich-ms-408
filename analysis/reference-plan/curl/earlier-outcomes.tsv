@@ -1,0 +1,37 @@
+case	pairings	distinct_alternatives	includes_empty	outcome	replacement_id
+1	8	1	0	single	1
+2	36	2	1	conflict	
+3	6	1	1	empty	
+4	12	2	1	conflict	
+5	1	1	0	single	2
+6	15	10	1	conflict	
+7	63	3	1	conflict	
+8	1	1	1	empty	
+9	12	3	1	conflict	
+10	4	1	0	single	3
+11	24	3	1	conflict	
+12	3	3	1	conflict	
+13	2	2	1	conflict	
+14	1	1	0	single	4
+15	1	1	1	empty	
+16	9	9	1	conflict	
+17	1	1	0	single	5
+18	6	1	0	single	6
+19	2	1	0	single	7
+20	5	3	1	conflict	
+21	3	1	1	empty	
+22	1	1	1	empty	
+23	15	13	1	conflict	
+24	1	1	1	empty	
+25	1	1	0	single	8
+26	12	3	1	conflict	
+27	2	1	1	empty	
+28	1	1	0	single	9
+29	2	1	0	single	10
+30	2	2	1	conflict	
+31	2	1	1	empty	
+32	2	2	1	conflict	
+33	2	1	0	single	11
+34	2	2	0	conflict	
+35	1	1	0	single	12
+36	1	1	0	single	13

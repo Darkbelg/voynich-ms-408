@@ -1,0 +1,36 @@
+const {chromium}=require('playwright')
+const {pathToFileURL}=require('node:url')
+const assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:'/opt/google/chrome/chrome',headless:true})
+ try{
+ const p=await b.newPage({viewport:{width:1080,height:1100},offline:true})
+ const problems=[]
+ p.on('pageerror',e=>problems.push(e.message))
+ await p.goto(pathToFileURL(__dirname+'/index.html').href)
+ await p.evaluate(()=>document.fonts.ready)
+ const r=await p.locator('#lead').boundingBox()
+ await p.screenshot({path:__dirname+'/comparison.png',clip:{x:0,y:0,width:1080,height:r.y+r.height+16}})
+ assert.equal(await p.locator('#slots .slot').count(),4)
+ assert.equal(await p.locator('img').evaluateAll(nodes=>nodes.filter(n=>!n.naturalWidth).length),0)
+ await p.locator('#mix').click()
+ const menus=p.locator('#slots select')
+ for(let i=0;i<4;i++)await menus.nth(i).selectOption(String(9+2*i))
+ await p.locator('#score').click()
+ assert.match(await p.locator('#feedback').textContent(),/4 of 4/)
+ await p.locator('#reset').click()
+ await p.locator('#plain').click()
+ assert.equal(await p.locator('.marks:visible').count(),0)
+ await p.locator('#plain').click()
+ await p.locator('#order').screenshot({path:'/tmp/7order.png'})
+ await p.setViewportSize({width:700,height:900})
+ await p.locator('#slots').screenshot({path:__dirname+'/four-lines.png'})
+ for(let width of [385,760,960,1080]){
+   await p.setViewportSize({width,height:890})
+   const wide=await p.evaluate(()=>document.documentElement.scrollWidth)
+   assert.equal(wide,width)
+ }
+ assert.deepEqual(problems,[])
+ process.stdout.write('Offline photographs, order, swap, reset, overlays and four widths checked.\n')
+ }finally{await b.close()}
+})()

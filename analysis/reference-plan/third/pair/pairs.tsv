@@ -1,0 +1,380 @@
+mode	first	second	scan	co_placement	count1	count2	intervals1	intervals2	joint_intervals	list
+strict	F001	F005	161	same panel tier	12	38	2	3	0	
+strict	F014	F040	162	same	3	3	1	1	0	
+strict	F014	F042	162	same	3	78	1	20	0	
+strict	F040	F042	162	same panel tier	3	78	1	20	0	
+strict	F050	F053	163	same panel tier	58	107	17	18	2	183.40-41 184.14-16
+strict	F050	F058	163	same panel	58	5	17	2	0	
+strict	F053	F058	163	same panel	107	5	18	2	0	
+strict	F073	F082	175	same panel	10	1	3	1	0	
+strict	F073	F083	175	same panel	10	2	3	1	0	
+strict	F073	F089	175	same panel	10	34	3	5	0	
+strict	F082	F083	175	same panel tier	1	2	1	1	0	
+strict	F082	F089	175	same panel	1	34	1	5	0	
+strict	F083	F089	175	same panel	2	34	1	5	0	
+strict	F097	F101	176	same panel tier	22	9	2	4	0	
+strict	F097	F105	176	same panel	22	12	2	2	0	
+strict	F101	F105	176	same panel	9	12	4	2	0	
+strict	F117	F126	177	same panel	16	31	7	5	0	
+strict	F117	F130	177	same panel	16	92	7	19	1	194.15-19
+strict	F126	F130	177	same panel tier	31	92	5	19	1	183.9-12
+strict	F187	F188	180	same panel tier	9	5	2	3	0	
+strict	F187	F194	180	same panel	9	27	2	6	0	
+strict	F188	F194	180	same panel	5	27	3	6	0	
+strict	F218	F225	181	same panel	130	3	7	1	0	
+strict	F218	F229	181	same panel	130	9	7	2	0	
+strict	F225	F229	181	same panel	3	9	1	2	0	
+firm	F014	F040	162	same	1	2	1	1	0	
+firm	F014	F042	162	same	1	36	1	7	0	
+firm	F040	F042	162	same panel tier	2	36	1	7	0	
+firm	F050	F053	163	same panel tier	14	28	6	4	0	
+firm	F050	F058	163	same panel	14	5	6	2	0	
+firm	F053	F058	163	same panel	28	5	4	2	0	
+firm	F082	F083	175	same panel tier	1	2	1	1	0	
+firm	F082	F089	175	same panel	1	10	1	1	0	
+firm	F083	F089	175	same panel	2	10	1	1	0	
+firm	F101	F105	176	same panel	3	10	2	1	0	
+firm	F117	F130	177	same panel	8	39	4	3	0	
+firm	F187	F188	180	same panel tier	6	1	2	1	0	
+firm	F187	F194	180	same panel	6	11	2	2	0	
+firm	F188	F194	180	same panel	1	11	1	2	0	
+details	F001	F005	161	same panel tier	85	72	15	15	0	
+details	F001	F006	161	same panel	85	21	15	3	0	
+details	F001	F009	161	same panel	85	26	15	2	0	
+details	F005	F006	161	same panel	72	21	15	3	0	
+details	F005	F009	161	same panel	72	26	15	2	0	
+details	F006	F009	161	same panel tier	21	26	3	2	0	
+details	F014	F023	162	same	5	2	1	1	0	
+details	F014	F025	162	same	5	19	1	1	0	
+details	F014	F036	162	same	5	3	1	1	0	
+details	F014	F040	162	same	5	15	1	2	0	
+details	F014	F041	162	same	5	47	1	12	0	
+details	F014	F042	162	same	5	127	1	32	0	
+details	F023	F025	162	same panel tier	2	19	1	1	0	
+details	F023	F036	162	same	2	3	1	1	0	
+details	F023	F040	162	same	2	15	1	2	0	
+details	F023	F041	162	same	2	47	1	12	0	
+details	F023	F042	162	same	2	127	1	32	0	
+details	F025	F036	162	same	19	3	1	1	0	
+details	F025	F040	162	same	19	15	1	2	0	
+details	F025	F041	162	same	19	47	1	12	0	
+details	F025	F042	162	same	19	127	1	32	0	
+details	F036	F040	162	same panel	3	15	1	2	0	
+details	F036	F041	162	same panel	3	47	1	12	0	
+details	F036	F042	162	same panel	3	127	1	32	0	
+details	F040	F041	162	same panel tier	15	47	2	12	0	
+details	F040	F042	162	same panel tier	15	127	2	32	0	
+details	F041	F042	162	same panel tier	47	127	12	32	1	192.25-28
+details	F050	F052	163	same panel tier	101	4	25	2	1	185.12-15
+details	F050	F053	163	same panel tier	101	155	25	30	5	183.40-41 184.14-16 194.37-39 199.27-29 200.38-41
+details	F050	F058	163	same panel	101	12	25	5	0	
+details	F052	F053	163	same panel tier	4	155	2	30	0	
+details	F052	F058	163	same panel	4	12	2	5	0	
+details	F053	F058	163	same panel	155	12	30	5	0	
+details	F068	F069	175	same panel tier	2	26	1	4	0	
+details	F068	F073	175	same panel tier	2	26	1	4	0	
+details	F068	F074	175	same panel tier	2	24	1	8	0	
+details	F068	F080	175	same panel	2	16	1	4	0	
+details	F068	F081	175	same panel	2	12	1	1	0	
+details	F068	F082	175	same panel	2	7	1	3	0	
+details	F068	F083	175	same panel	2	4	1	1	0	
+details	F068	F087	175	same panel	2	6	1	1	0	
+details	F068	F089	175	same panel	2	51	1	5	0	
+details	F069	F073	175	same panel tier	26	26	4	4	0	
+details	F069	F074	175	same panel tier	26	24	4	8	0	
+details	F069	F076	175	same panel tier	26	2	4	1	0	
+details	F069	F080	175	same panel	26	16	4	4	0	
+details	F069	F081	175	same panel	26	12	4	1	0	
+details	F069	F082	175	same panel	26	7	4	3	0	
+details	F069	F083	175	same panel	26	4	4	1	0	
+details	F069	F087	175	same panel	26	6	4	1	0	
+details	F069	F089	175	same panel	26	51	4	5	1	200.4-6
+details	F073	F074	175	same panel tier	26	24	4	8	0	
+details	F073	F076	175	same panel tier	26	2	4	1	0	
+details	F073	F080	175	same panel	26	16	4	4	0	
+details	F073	F081	175	same panel	26	12	4	1	0	
+details	F073	F082	175	same panel	26	7	4	3	0	
+details	F073	F083	175	same panel	26	4	4	1	0	
+details	F073	F087	175	same panel	26	6	4	1	0	
+details	F073	F089	175	same panel	26	51	4	5	0	
+details	F074	F076	175	same panel tier	24	2	8	1	0	
+details	F074	F080	175	same panel	24	16	8	4	0	
+details	F074	F081	175	same panel	24	12	8	1	0	
+details	F074	F082	175	same panel	24	7	8	3	0	
+details	F074	F083	175	same panel	24	4	8	1	0	
+details	F074	F087	175	same panel	24	6	8	1	0	
+details	F074	F089	175	same panel	24	51	8	5	1	193.31-34
+details	F076	F080	175	same panel	2	16	1	4	0	
+details	F076	F081	175	same panel	2	12	1	1	0	
+details	F076	F082	175	same panel	2	7	1	3	0	
+details	F076	F083	175	same panel	2	4	1	1	0	
+details	F076	F087	175	same panel	2	6	1	1	0	
+details	F076	F089	175	same panel	2	51	1	5	0	
+details	F080	F081	175	same panel tier	16	12	4	1	0	
+details	F080	F082	175	same panel tier	16	7	4	3	0	
+details	F080	F083	175	same panel tier	16	4	4	1	0	
+details	F080	F087	175	same panel	16	6	4	1	0	
+details	F080	F089	175	same panel	16	51	4	5	0	
+details	F081	F082	175	same panel tier	12	7	1	3	0	
+details	F081	F083	175	same panel tier	12	4	1	1	0	
+details	F081	F087	175	same panel	12	6	1	1	0	
+details	F081	F089	175	same panel	12	51	1	5	0	
+details	F082	F083	175	same panel tier	7	4	3	1	0	
+details	F082	F087	175	same panel	7	6	3	1	0	
+details	F082	F089	175	same panel	7	51	3	5	0	
+details	F083	F087	175	same panel	4	6	1	1	0	
+details	F083	F089	175	same panel	4	51	1	5	0	
+details	F087	F089	175	same panel tier	6	51	1	5	0	
+details	F097	F101	176	same panel tier	164	198	4	39	1	194.29-33
+details	F097	F102	176	same panel tier	164	1	4	1	0	
+details	F097	F105	176	same panel	164	53	4	6	0	
+details	F097	F108	176	same panel	164	9	4	1	0	
+details	F097	F112	176	same panel	164	5	4	1	0	
+details	F101	F102	176	same panel tier	198	1	39	1	0	
+details	F101	F105	176	same panel	198	53	39	6	0	
+details	F101	F108	176	same panel	198	9	39	1	0	
+details	F101	F112	176	same panel	198	5	39	1	0	
+details	F102	F105	176	same panel	1	53	1	6	0	
+details	F102	F108	176	same panel	1	9	1	1	0	
+details	F102	F112	176	same panel	1	5	1	1	0	
+details	F105	F108	176	same panel tier	53	9	6	1	0	
+details	F105	F112	176	same panel	53	5	6	1	0	
+details	F108	F112	176	same panel	9	5	1	1	0	
+details	F117	F126	177	same panel	31	56	9	12	1	194.15-19
+details	F117	F129	177	same panel	31	3	9	1	0	
+details	F117	F130	177	same panel	31	189	9	34	2	194.15-19 195.10-12
+details	F126	F129	177	same panel tier	56	3	12	1	0	
+details	F126	F130	177	same panel tier	56	189	12	34	3	183.9-12 194.15-19 194.29-33
+details	F129	F130	177	same panel tier	3	189	1	34	0	
+details	F131	F132	178	same panel tier	11	21	1	2	0	
+details	F131	F133	178	same panel tier	11	15	1	2	0	
+details	F131	F141	178	same panel	11	37	1	1	0	
+details	F132	F133	178	same panel tier	21	15	2	2	0	
+details	F132	F141	178	same panel	21	37	2	1	0	
+details	F133	F141	178	same panel	15	37	2	1	0	
+details	F175	F178	179	same panel	348	15	23	1	0	
+details	F177	F178	179	same panel tier	348	15	23	1	0	
+details	F187	F188	180	same panel tier	109	31	14	14	0	
+details	F187	F194	180	same panel	109	162	14	24	1	188.7-12
+details	F188	F194	180	same panel	31	162	14	24	0	
+details	F218	F222	181	same panel	348	20	23	4	1	200.13-17
+details	F218	F225	181	same panel	348	35	23	9	3	192.36-39 200.10-12 200.28-32
+details	F218	F229	181	same panel	348	109	23	14	3	185.12-15 186.15-18 192.25-28
+details	F218	F231	181	same panel	348	5	23	1	0	
+details	F222	F225	181	same panel tier	20	35	4	9	0	
+details	F222	F229	181	same panel	20	109	4	14	0	
+details	F222	F231	181	same panel	20	5	4	1	0	
+details	F225	F229	181	same panel	35	109	9	14	1	189.8-9
+details	F225	F231	181	same panel	35	5	9	1	0	
+details	F229	F231	181	same panel tier	109	5	14	1	0	
+base	F001	F004	161	same panel tier	85	4	15	1	0	
+base	F001	F005	161	same panel tier	85	88	15	17	0	
+base	F001	F006	161	same panel	85	21	15	3	0	
+base	F001	F009	161	same panel	85	29	15	2	0	
+base	F004	F005	161	same panel tier	4	88	1	17	0	
+base	F004	F006	161	same panel	4	21	1	3	0	
+base	F004	F009	161	same panel	4	29	1	2	0	
+base	F005	F006	161	same panel	88	21	17	3	0	
+base	F005	F009	161	same panel	88	29	17	2	0	
+base	F006	F009	161	same panel tier	21	29	3	2	0	
+base	F014	F023	162	same	5	3	1	1	0	
+base	F014	F025	162	same	5	24	1	1	0	
+base	F014	F036	162	same	5	4	1	1	0	
+base	F014	F040	162	same	5	15	1	2	0	
+base	F014	F041	162	same	5	47	1	12	0	
+base	F014	F042	162	same	5	127	1	32	0	
+base	F014	F043	162	same	5	1	1	1	0	
+base	F023	F025	162	same panel tier	3	24	1	1	0	
+base	F023	F036	162	same	3	4	1	1	0	
+base	F023	F040	162	same	3	15	1	2	0	
+base	F023	F041	162	same	3	47	1	12	0	
+base	F023	F042	162	same	3	127	1	32	0	
+base	F023	F043	162	same	3	1	1	1	0	
+base	F025	F036	162	same	24	4	1	1	0	
+base	F025	F040	162	same	24	15	1	2	0	
+base	F025	F041	162	same	24	47	1	12	0	
+base	F025	F042	162	same	24	127	1	32	0	
+base	F025	F043	162	same	24	1	1	1	0	
+base	F036	F040	162	same panel	4	15	1	2	0	
+base	F036	F041	162	same panel	4	47	1	12	0	
+base	F036	F042	162	same panel	4	127	1	32	0	
+base	F036	F043	162	same panel	4	1	1	1	0	
+base	F040	F041	162	same panel tier	15	47	2	12	0	
+base	F040	F042	162	same panel tier	15	127	2	32	0	
+base	F040	F043	162	same panel tier	15	1	2	1	0	
+base	F041	F042	162	same panel tier	47	127	12	32	1	192.25-28
+base	F041	F043	162	same panel tier	47	1	12	1	0	
+base	F042	F043	162	same panel tier	127	1	32	1	1	189.34-35
+base	F050	F052	163	same panel tier	107	6	28	3	1	185.12-15
+base	F050	F053	163	same panel tier	107	155	28	30	6	183.40-41 184.14-16 189.7-7 194.37-39 199.27-29 200.38-41
+base	F050	F058	163	same panel	107	13	28	5	0	
+base	F052	F053	163	same panel tier	6	155	3	30	0	
+base	F052	F058	163	same panel	6	13	3	5	0	
+base	F053	F058	163	same panel	155	13	30	5	0	
+base	F068	F069	175	same panel tier	29	26	5	4	0	
+base	F068	F073	175	same panel tier	29	615	5	96	4	192.36-39 200.18-20 200.25-27 201.15-18
+base	F068	F074	175	same panel tier	29	24	5	8	0	
+base	F068	F077	175	same panel	29	167	5	30	0	
+base	F068	F078	175	same panel	29	7	5	1	0	
+base	F068	F079	175	same panel	29	24	5	1	0	
+base	F068	F080	175	same panel	29	16	5	4	0	
+base	F068	F081	175	same panel	29	12	5	1	0	
+base	F068	F082	175	same panel	29	7	5	3	0	
+base	F068	F083	175	same panel	29	82	5	4	0	
+base	F068	F085	175	same panel	29	15	5	1	0	
+base	F068	F087	175	same panel	29	141	5	16	0	
+base	F068	F089	175	same panel	29	51	5	5	0	
+base	F069	F073	175	same panel tier	26	615	4	96	1	204.37-40
+base	F069	F074	175	same panel tier	26	24	4	8	0	
+base	F069	F076	175	same panel tier	26	29	4	5	0	
+base	F069	F077	175	same panel	26	167	4	30	0	
+base	F069	F078	175	same panel	26	7	4	1	0	
+base	F069	F079	175	same panel	26	24	4	1	0	
+base	F069	F080	175	same panel	26	16	4	4	0	
+base	F069	F081	175	same panel	26	12	4	1	0	
+base	F069	F082	175	same panel	26	7	4	3	0	
+base	F069	F083	175	same panel	26	82	4	4	0	
+base	F069	F085	175	same panel	26	15	4	1	0	
+base	F069	F087	175	same panel	26	141	4	16	0	
+base	F069	F089	175	same panel	26	51	4	5	1	200.4-6
+base	F073	F074	175	same panel tier	615	24	96	8	6	192.16-19 192.20-22 192.25-28 194.12-14 196.39-43 200.36-37
+base	F073	F076	175	same panel tier	615	29	96	5	4	192.36-39 200.18-20 200.25-27 201.15-18
+base	F073	F077	175	same panel	615	167	96	30	15	185.12-15 185.5-9 187.30-33 188.25-27 191.45-47 192.16-19 192.25-28 194.4-6 197.5-10 198.6-10 199.30-33 199.4-7 200.13-17 205.15-17 205.18-20
+base	F073	F078	175	same panel	615	7	96	1	1	194.26-28
+base	F073	F079	175	same panel	615	24	96	1	0	
+base	F073	F080	175	same panel	615	16	96	4	1	189.15-17
+base	F073	F081	175	same panel	615	12	96	1	0	
+base	F073	F082	175	same panel	615	7	96	3	1	188.28-31
+base	F073	F083	175	same panel	615	82	96	4	3	187.30-33 189.34-35 190.28-31
+base	F073	F085	175	same panel	615	15	96	1	0	
+base	F073	F087	175	same panel	615	141	96	16	9	186.22-25 188.25-27 188.28-31 190.20-25 190.28-31 191.34-37 200.38-41 200.7-9 204.5-6
+base	F073	F089	175	same panel	615	51	96	5	2	199.30-33 204.14-17
+base	F074	F076	175	same panel tier	24	29	8	5	0	
+base	F074	F077	175	same panel	24	167	8	30	3	192.16-19 192.20-22 192.25-28
+base	F074	F078	175	same panel	24	7	8	1	0	
+base	F074	F079	175	same panel	24	24	8	1	0	
+base	F074	F080	175	same panel	24	16	8	4	0	
+base	F074	F081	175	same panel	24	12	8	1	0	
+base	F074	F082	175	same panel	24	7	8	3	0	
+base	F074	F083	175	same panel	24	82	8	4	0	
+base	F074	F085	175	same panel	24	15	8	1	0	
+base	F074	F087	175	same panel	24	141	8	16	0	
+base	F074	F089	175	same panel	24	51	8	5	1	193.31-34
+base	F076	F077	175	same panel	29	167	5	30	0	
+base	F076	F078	175	same panel	29	7	5	1	0	
+base	F076	F079	175	same panel	29	24	5	1	0	
+base	F076	F080	175	same panel	29	16	5	4	0	
+base	F076	F081	175	same panel	29	12	5	1	0	
+base	F076	F082	175	same panel	29	7	5	3	0	
+base	F076	F083	175	same panel	29	82	5	4	0	
+base	F076	F085	175	same panel	29	15	5	1	0	
+base	F076	F087	175	same panel	29	141	5	16	0	
+base	F076	F089	175	same panel	29	51	5	5	0	
+base	F077	F078	175	same panel tier	167	7	30	1	0	
+base	F077	F079	175	same panel tier	167	24	30	1	0	
+base	F077	F080	175	same panel	167	16	30	4	0	
+base	F077	F081	175	same panel	167	12	30	1	0	
+base	F077	F082	175	same panel	167	7	30	3	0	
+base	F077	F083	175	same panel	167	82	30	4	2	187.30-33 204.18-20
+base	F077	F085	175	same panel	167	15	30	1	0	
+base	F077	F087	175	same panel	167	141	30	16	3	185.22-25 188.25-27 193.14-16
+base	F077	F089	175	same panel	167	51	30	5	1	199.30-33
+base	F078	F079	175	same panel tier	7	24	1	1	0	
+base	F078	F080	175	same panel	7	16	1	4	0	
+base	F078	F081	175	same panel	7	12	1	1	0	
+base	F078	F082	175	same panel	7	7	1	3	0	
+base	F078	F083	175	same panel	7	82	1	4	0	
+base	F078	F085	175	same panel	7	15	1	1	0	
+base	F078	F087	175	same panel	7	141	1	16	0	
+base	F078	F089	175	same panel	7	51	1	5	0	
+base	F079	F080	175	same panel	24	16	1	4	0	
+base	F079	F081	175	same panel	24	12	1	1	0	
+base	F079	F082	175	same panel	24	7	1	3	0	
+base	F079	F083	175	same panel	24	82	1	4	0	
+base	F079	F085	175	same panel	24	15	1	1	0	
+base	F079	F087	175	same panel	24	141	1	16	0	
+base	F079	F089	175	same panel	24	51	1	5	0	
+base	F080	F081	175	same panel tier	16	12	4	1	0	
+base	F080	F082	175	same panel tier	16	7	4	3	0	
+base	F080	F083	175	same panel tier	16	82	4	4	0	
+base	F080	F085	175	same panel tier	16	15	4	1	0	
+base	F080	F087	175	same panel	16	141	4	16	0	
+base	F080	F089	175	same panel	16	51	4	5	0	
+base	F081	F082	175	same panel tier	12	7	1	3	0	
+base	F081	F083	175	same panel tier	12	82	1	4	0	
+base	F081	F085	175	same panel tier	12	15	1	1	0	
+base	F081	F087	175	same panel	12	141	1	16	1	205.4-6
+base	F081	F089	175	same panel	12	51	1	5	0	
+base	F082	F083	175	same panel tier	7	82	3	4	0	
+base	F082	F085	175	same panel tier	7	15	3	1	0	
+base	F082	F087	175	same panel	7	141	3	16	1	188.28-31
+base	F082	F089	175	same panel	7	51	3	5	0	
+base	F083	F085	175	same panel tier	82	15	4	1	0	
+base	F083	F087	175	same panel	82	141	4	16	1	190.28-31
+base	F083	F089	175	same panel	82	51	4	5	0	
+base	F085	F087	175	same panel	15	141	1	16	0	
+base	F085	F089	175	same panel	15	51	1	5	0	
+base	F087	F089	175	same panel tier	141	51	16	5	0	
+base	F095	F097	176	same panel tier	24	164	1	4	0	
+base	F095	F101	176	same panel tier	24	198	1	39	0	
+base	F095	F102	176	same panel tier	24	4	1	1	0	
+base	F095	F105	176	same panel	24	53	1	6	0	
+base	F095	F108	176	same panel	24	9	1	1	0	
+base	F095	F109	176	same panel	24	22	1	7	0	
+base	F095	F110	176	same panel	24	808	1	103	1	192.5-7
+base	F095	F112	176	same panel	24	46	1	7	0	
+base	F097	F101	176	same panel tier	164	198	4	39	1	194.29-33
+base	F097	F102	176	same panel tier	164	4	4	1	0	
+base	F097	F105	176	same panel	164	53	4	6	0	
+base	F097	F108	176	same panel	164	9	4	1	0	
+base	F097	F109	176	same panel	164	22	4	7	0	
+base	F097	F110	176	same panel	164	808	4	103	3	183.33-34 192.25-28 192.5-7
+base	F097	F112	176	same panel	164	46	4	7	0	
+base	F101	F102	176	same panel tier	198	4	39	1	0	
+base	F101	F105	176	same panel	198	53	39	6	0	
+base	F101	F108	176	same panel	198	9	39	1	0	
+base	F101	F109	176	same panel	198	22	39	7	1	195.32-33
+base	F101	F110	176	same panel	198	808	39	103	19	184.14-16 184.17-18 185.10-11 185.22-25 185.30-33 188.7-12 189.27-31 190.20-25 191.34-37 191.38-41 192.36-39 193.24-28 196.21-22 196.33-35 200.10-12 200.13-17 200.21-24 200.28-32 201.25-27
+base	F101	F112	176	same panel	198	46	39	7	0	
+base	F102	F105	176	same panel	4	53	1	6	0	
+base	F102	F108	176	same panel	4	9	1	1	0	
+base	F102	F109	176	same panel	4	22	1	7	0	
+base	F102	F110	176	same panel	4	808	1	103	0	
+base	F102	F112	176	same panel	4	46	1	7	0	
+base	F105	F108	176	same panel tier	53	9	6	1	0	
+base	F105	F109	176	same panel	53	22	6	7	0	
+base	F105	F110	176	same panel	53	808	6	103	3	191.30-33 205.15-17 205.18-20
+base	F105	F112	176	same panel	53	46	6	7	1	191.30-33
+base	F108	F109	176	same panel	9	22	1	7	0	
+base	F108	F110	176	same panel	9	808	1	103	0	
+base	F108	F112	176	same panel	9	46	1	7	0	
+base	F109	F110	176	same panel tier	22	808	7	103	2	185.12-15 193.35-36
+base	F109	F112	176	same panel tier	22	46	7	7	0	
+base	F110	F112	176	same panel tier	808	46	103	7	3	187.30-33 191.30-33 191.42-44
+base	F117	F126	177	same panel	31	62	9	14	1	194.15-19
+base	F117	F129	177	same panel	31	4	9	1	0	
+base	F117	F130	177	same panel	31	214	9	35	2	194.15-19 195.10-12
+base	F126	F129	177	same panel tier	62	4	14	1	0	
+base	F126	F130	177	same panel tier	62	214	14	35	4	183.9-12 189.4-6 194.15-19 194.29-33
+base	F129	F130	177	same panel tier	4	214	1	35	0	
+base	F131	F132	178	same panel tier	12	21	1	2	0	
+base	F131	F133	178	same panel tier	12	16	1	2	0	
+base	F131	F141	178	same panel	12	38	1	1	0	
+base	F132	F133	178	same panel tier	21	16	2	2	0	
+base	F132	F141	178	same panel	21	38	2	1	0	
+base	F133	F141	178	same panel	16	38	2	1	0	
+base	F175	F178	179	same panel	402	15	26	1	0	
+base	F177	F178	179	same panel tier	402	15	26	1	0	
+base	F187	F188	180	same panel tier	109	33	14	14	0	
+base	F187	F194	180	same panel	109	162	14	24	1	188.7-12
+base	F188	F194	180	same panel	33	162	14	24	0	
+base	F218	F222	181	same panel	402	20	26	4	1	200.13-17
+base	F218	F225	181	same panel	402	35	26	9	3	192.36-39 200.10-12 200.28-32
+base	F218	F229	181	same panel	402	109	26	14	3	185.12-15 186.15-18 192.25-28
+base	F218	F231	181	same panel	402	6	26	2	0	
+base	F222	F225	181	same panel tier	20	35	4	9	0	
+base	F222	F229	181	same panel	20	109	4	14	0	
+base	F222	F231	181	same panel	20	6	4	2	0	
+base	F225	F229	181	same panel	35	109	9	14	1	189.8-9
+base	F225	F231	181	same panel	35	6	9	2	0	
+base	F229	F231	181	same panel tier	109	6	14	2	1	189.4-6
