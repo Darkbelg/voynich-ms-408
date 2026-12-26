@@ -6,6 +6,12 @@ Our sole objective is to decipher the manuscript and recover what the author wro
 
 Before pursuing a line of research, ask **what obstacle to decipherment could this remove, and what would that let us read or test next?** When reporting findings, explain what they change about our ability to read the manuscript. Say plainly when a discovery leaves us no closer to decipherment.
 
+## Proposing and accepting translations
+
+**Future agreement among independent researchers is the standard for accepting a translation.** We can propose a complete reading of a passage now, even without a known parallel text or a secure meaning for every word. Keep it provisional until researchers have examined the evidence and reached agreement. If they agree on the sense of a passage but disagree on particular words, report exactly that. Agreement among agents cannot establish this consensus.
+
+Leave mismatches visible. Never change a meaning, boundary or rule just to make a passage fit. If evidence warrants a revision, preserve the original prediction, explain the change and test the revised rule on passages that played no part in devising it. A passage used to fit a rule cannot independently confirm it.
+
 ## Maintain one ranked list of assumptions
 
 At the start of every research session, read the [ranked assumptions](HYPOTHESES.md#ranked-assumptions), [decision history](HYPOTHESES.md#decision-history) and the relevant [section questions](analysis/section-questions/README.md). Find the claim IDs, alternatives and earlier tests. State what would favour each side. Honour a requested premise within its original scope regardless of rank.
